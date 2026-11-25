@@ -10,7 +10,7 @@ límites que mostraron sus resultados y las alternativas consideradas, y describ
 versión, que implementa la estructura de la sección~\ref{sec:estructura}, con sus resultados
 sobre el piloto. Las secciones siguientes describen la extracción del corpus completo con esa
 versión, la revisión de sus instrucciones que siguió a esa ejecución, el método de tripletas
-con que se la compara a escala del corpus y los límites de la estructura. El proceso descrito
+con que se la compara en las ejecuciones finales y los límites de la estructura. El proceso descrito
 es el que quedó fijado para las ejecuciones finales.
 
 \section{Fuente y corpus}
@@ -208,7 +208,7 @@ en las que se le pide buscar lo que omitió, como en ese mismo trabajo.
 Las tripletas de los grafos del piloto combinan dos de ellos, con las instrucciones v2. Las
 presentaciones se extraen con el procedimiento secuencial, en fragmentos de 2.000 caracteres,
 y las cronologías con el procedimiento por unidad, con la presentación del mismo minisitio
-como contexto. La comparación a escala del corpus usa otro método de tripletas, diseñado
+como contexto. La comparación de las ejecuciones finales usa otro método de tripletas, diseñado
 para diferir de la segunda versión solo en la estructura de salida
 (sección~\ref{sec:metodo-tripletas}).
 
@@ -892,9 +892,9 @@ La ejecución sobre el corpus mostró defectos sistemáticos que el piloto, por 
 podía mostrar. Se buscaron leyendo muestras de cada tipo de decisión del grafo y contando cada
 defecto en las 991 extracciones, sin nuevas llamadas al modelo. Los defectos de la alineación
 se tratan en la sección~\ref{sec:revision-alineacion}. Los de la extracción, con sus
-correcciones, se resumen en la tabla~\ref{tab:defectos-extraccion}. Las correcciones forman la
-versión v4 de las instrucciones, que es la que quedó fijada para las ejecuciones finales y se
-reproduce en el anexo~\ref{anexo:v4}.
+correcciones, se resumen en la tabla~\ref{tab:defectos-extraccion}. Las correcciones forman las
+instrucciones finales de la segunda versión, que quedaron fijadas para las ejecuciones finales y
+se reproducen en el anexo~\ref{anexo:v4}.
 
 \begin{table}[htbp]
 \centering
@@ -935,11 +935,11 @@ Chile}, el 98\,\% de las afirmaciones quedó sin entidad &
 \bottomrule
 \end{tabularx}
 \caption{Defectos de la extracción encontrados en el corpus completo y su corrección en las
-instrucciones v4 o en el procedimiento.}
+instrucciones finales o en el procedimiento.}
 \label{tab:defectos-extraccion}
 \end{table}
 
-La revisión se validó volviendo a extraer, con las instrucciones v4, los mismos 60 minisitios
+La revisión se validó volviendo a extraer, con las instrucciones finales, los mismos 60 minisitios
 de la primera etapa del corpus (tabla~\ref{tab:v4}). La comparación es directa, porque solo
 cambian las instrucciones y las comprobaciones.
 
@@ -948,7 +948,7 @@ cambian las instrucciones y las comprobaciones.
 \small
 \begin{tabularx}{\textwidth}{@{}Xrr@{}}
 \toprule
- & \textbf{v3 (\textit{corpus-v3-01})} & \textbf{v4} \\
+ & \textbf{v3 (\textit{corpus-v3-01})} & \textbf{Finales} \\
 \midrule
 Afirmaciones                                       & 4.007 & 4.041 \\
 \quad con tres o más participantes                 & 1.052 (26\,\%) & 1.154 (29\,\%) \\
@@ -965,7 +965,7 @@ Costo (USD)                                        & 0,288 & 0,314 \\
 \bottomrule
 \end{tabularx}
 \caption{Los 60 minisitios de la primera etapa del corpus, extraídos con las instrucciones v3
-y v4, con el mismo modelo y los mismos parámetros.}
+y con las finales, con el mismo modelo y los mismos parámetros.}
 \label{tab:v4}
 \end{table}
 
@@ -995,16 +995,17 @@ del día de la entrada a su año, como ``La chica del Crillón, dirigida por Jor
 pasó de 1941-07-22 a 1941, y ninguno a una fecha errada. La validación completa costó cerca de
 USD~0,45 en extracciones.
 
-\pendiente{Indicadores de la ejecución final \textit{corpus-v3-02}, con las instrucciones v4
-sobre el corpus completo, frente a \textit{corpus-v3-01} (tabla~\ref{tab:corpus-extraccion}).
-Costo proyectado: cerca de USD~4,6.}
+\pendiente{Indicadores de las ejecuciones finales (sección~\ref{sec:construcciones-finales}):
+la muestra nueva con cada modelo de extracción, y \textit{corpus-final}, el corpus completo con
+el modelo elegido, frente a \textit{corpus-v3-01} (tabla~\ref{tab:corpus-extraccion}). Costo
+proyectado de la extracción del corpus con DeepSeek V4.1 Flash: cerca de USD~4,7.}
 
 \section{Método de tripletas para la comparación}
 \label{sec:metodo-tripletas}
 
 La comparación del piloto (sección~\ref{sec:resultados-v2}) mide dos versiones que difieren en
 la estructura de salida, pero también en el procedimiento y en las instrucciones. Para la
-comparación a escala del corpus se diseñó un método de tripletas que difiere de la segunda
+comparación de las ejecuciones finales se diseñó un método de tripletas que difiere de la segunda
 versión solo en lo que el paso de las afirmaciones puede escribir. Comparte con ella los
 textos, la segmentación, las unidades numeradas, la procedencia calculada, las comprobaciones,
 los reintentos, la alineación y la carga.
@@ -1034,21 +1035,21 @@ sus dos participantes, algo que ningún extractor razonable de tripletas hace.
 
 Cada tripleta se guarda como una afirmación con los roles \textit{sujeto} y \textit{objeto}, de
 modo que las herramientas de medición, las consultas y la aplicación funcionan igual sobre
-ambos grafos. Las instrucciones (\textit{triples-v4}) se reproducen en el
+ambos grafos. Sus instrucciones se reproducen en el
 anexo~\ref{anexo:tripletas}. Existe además una línea base sin costo, la proyección de las
 afirmaciones de la segunda versión a tripletas, que une al sujeto con cada otro participante
 mediante el predicado y el rol, y que muestra cómo se verían los mismos hechos en un almacén
 de tripletas. Sirve para ilustrar la diferencia, pero no reemplaza a una extracción.
 
 El método se probó en los mismos 60 minisitios, a partir de los inventarios de la extracción
-v4 (tabla~\ref{tab:tripletas-60}).
+con las instrucciones finales (tabla~\ref{tab:tripletas-60}).
 
 \begin{table}[htbp]
 \centering
 \small
 \begin{tabularx}{\textwidth}{@{}Xrr@{}}
 \toprule
- & \textbf{Segunda versión (v4)} & \textbf{Tripletas} \\
+ & \textbf{Segunda versión} & \textbf{Tripletas} \\
 \midrule
 Elementos extraídos                              & 4.041 afirmaciones & 5.363 tripletas \\
 \quad con tres o más participantes               & 1.154 (29\,\%) & 0 \\
@@ -1079,9 +1080,11 @@ preposición. Más hechos quedan sin ubicación temporal. A cambio, las tripleta
 entradas del inventario y cubren algunas unidades más. El efecto en el grafo se describe en la
 sección~\ref{sec:revision-alineacion}.
 
-\pendiente{Indicadores de la ejecución final de tripletas sobre el corpus completo, a partir de
-los inventarios de \textit{corpus-v3-02}. Costo proyectado: cerca de USD~3,8. La comparación
-completa de ambas estructuras se presenta en el capítulo~\ref{cap:evaluacion}.}
+\pendiente{Indicadores del método de tripletas en la muestra nueva de las ejecuciones finales,
+con el mismo modelo y los inventarios de la segunda versión, y, si se construye, del grafo de
+tripletas del corpus completo a partir de los inventarios de \textit{corpus-final} (extracción
+proyectada: cerca de USD~3,9). La comparación completa de ambas estructuras se presenta en el
+capítulo~\ref{cap:evaluacion}.}
 
 \section{Límites de la estructura}
 \label{sec:limites-estructura}

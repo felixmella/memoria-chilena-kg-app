@@ -235,7 +235,11 @@ declaró como dos entradas.
 \paragraph{Candidatos por similitud.} Se recuperan las cinco entidades más cercanas según el
 \textit{embedding} del nombre de la entrada, calculado con bge-m3, y se ofrecen al juez si la
 más cercana supera un umbral mínimo de 0,50. Con este modelo, dos nombres sin relación tienen
-una similitud mediana de 0,31, de modo que el umbral todavía filtra el ruido.
+una similitud mediana de 0,31, de modo que el umbral todavía filtra el ruido. Cada entidad
+se compara por el más cercano de sus nombres, el que la creó y cada uno de los que se le
+unieron después. De otro modo, una entidad creada por una sigla queda fuera del alcance de su
+propio nombre completo: ``Corporación de Fomento de la Producción'' tiene una similitud de 0,41
+con ``CORFO''.
 
 \paragraph{Candidatos por nombre.} Los \textit{embeddings} de un nombre corto quedan lejos de
 sus formas completas, y su vecindario está lleno de otros nombres parecidos. En el grafo del
@@ -243,11 +247,21 @@ corpus, para ``Pinochet'' las cinco entidades más cercanas son Tancredo Pinoche
 Pinochet, El accidente Pinochet, José Pinochet Lebrun y los Pinocheques, y Augusto Pinochet
 Ugarte queda en el décimo lugar. Para el seudónimo ``Alone'', Hernán Díaz Arrieta queda en el
 lugar 17.357. Por eso se agregan candidatos encontrados por el nombre, cualquiera sea su
-similitud. Son las entidades que ya tienen el nombre idéntico de la entrada, de cualquier tipo,
-las que tienen el nombre de su campo \textit{known\_as} y las tres más cercanas al
-\textit{embedding} de ese nombre que superen el umbral, las que su descripción o sus formas nombran con una forma más completa de su
-propio nombre, como ``Andrés Bello'' en la descripción de ``Bello'', y, para los nombres de una
-o dos palabras significativas, las tres entidades más mencionadas cuyos nombres las contienen.
+similitud:
+\begin{itemize}
+  \item las entidades que ya tienen el nombre idéntico de la entrada, de cualquier tipo;
+  \item las que tienen el nombre de su campo \textit{known\_as}, y las tres más cercanas al
+  \textit{embedding} de ese nombre que superen el umbral;
+  \item hasta tres de las que se llaman exactamente como una de sus formas, con o sin artículo;
+  \item las que su descripción o sus formas nombran con una forma más completa de su propio
+  nombre, como ``Andrés Bello'' en la descripción de ``Bello'';
+  \item hasta dos de las que se llaman como una frase de su propio nombre, la más larga primero,
+  como ``Partido Comunista'' para ``Partido Comunista de Chile'', que el \textit{embedding}
+  dejaba en el undécimo lugar en la muestra de 60 minisitios, detrás de cinco nombres
+  terminados en ``de Chile'';
+  \item para los nombres de hasta tres palabras significativas, las tres entidades más
+  mencionadas cuyos nombres las contienen.
+\end{itemize}
 La decisión registra cómo se encontró al candidato elegido.
 
 \paragraph{Ningún nombre fusiona sin el juez.} Una entrada cuyo nombre ya existe en el grafo no
@@ -265,19 +279,30 @@ descripción, su campo \textit{known\_as}, su fecha si es un evento, y las afirm
 documento en que participa. De cada candidato, numerado, recibe su nombre, su tipo y su
 similitud, los otros nombres con que se lo ha mencionado, hasta tres descripciones de los
 documentos que lo mencionan, el intervalo de años que cubren sus afirmaciones y tres de ellas.
-Las instrucciones dicen que un nombre idéntico es un indicio a favor y no una prueba, que dos
-nombres se distinguen por otra fecha de fundación, de nacimiento o de publicación, otro autor,
-otro lugar u otra clase de cosa, y que una persona, un partido, una institución o un lugar
-duran décadas, de modo que hablar de épocas distintas no basta para separarlos. Un seudónimo es
-la misma persona que su autor, y un premio que se otorga muchas veces es una sola entidad. Ante
-una duda real, no se fusiona. El juez responde primero su justificación y después el número del
-candidato, o nulo.
+Un candidato que creó el mismo documento se muestra con lo que el documento dice de él, porque
+sus afirmaciones llegan al grafo solo cuando el documento termina de escribirse. Las
+instrucciones advierten que lo que se ve de cada lado son pistas y no hechos comprobados,
+porque cada descripción la escribió un modelo al leer un solo documento. Ante el mismo nombre
+y el mismo tipo, la entrada es el candidato, salvo que haya evidencia concreta de que son dos
+cosas distintas: dos fechas de fundación, de nacimiento o de publicación que no pueden ser de
+una sola cosa, un hecho anterior a la fundación de la otra o posterior a su fin, otro autor,
+otro país u otra clase de cosa, un padre y su hijo del mismo nombre, o un órgano o un
+acontecimiento que se repite, como dos juntas de gobierno. Que una descripción sea vaga, que
+cada una cuente un momento distinto o que las afirmaciones sean de décadas distintas no es
+evidencia, y un lugar es uno solo aunque un documento lo trate como ciudad y otro como
+provincia. Un seudónimo es la misma persona que su autor, y un premio que se otorga muchas
+veces es una sola entidad. Fuera de esa regla, ante una duda real, no se fusiona. El juez
+responde primero su justificación y después el número del candidato, o nulo.
 
 \paragraph{Registro.} La decisión, con su ruta, la similitud del candidato, su nombre, cómo se
 lo encontró y la justificación del juez, se registra en la arista \texttt{MENTIONED\_IN} entre
-la entidad y el documento, junto con la entrada tal como el documento la declaró. Una carga
-interrumpida se retoma donde quedó, y las entradas de un documento a medio cargar conservan
-las decisiones que ya se habían registrado, sin volver a consultar al juez.
+la entidad y el documento, junto con la entrada tal como el documento la declaró, en cuanto se
+toma. Las decisiones sobre los predicados de un documento quedan anotadas en su fuente hasta
+que sus afirmaciones se escriben. Una carga interrumpida se retoma donde quedó, y un documento
+a medio cargar conserva las decisiones que ya había tomado, sin volver a consultar al juez.
+Cada fuente registra además cómo se cargó: el método, el modelo y las instrucciones de su
+extracción, cuántas afirmaciones se extrajeron y cuántas llegaron al grafo, el juez, los
+\textit{embeddings}, los umbrales y la versión de las instrucciones de la alineación.
 
 \subsection{Predicados}
 
@@ -288,12 +313,19 @@ predicado canónico, y se ofrecen al juez los candidatos si el mejor supera un u
 
 \paragraph{Una decisión vale para su documento.} Solo la forma que fundó un predicado canónico
 se une a él sin consultar al juez, y solo mientras ningún otro predicado canónico la contenga.
-Todo otro uso de una forma se juzga en su documento, con cada predicado canónico que ya la
-contiene entre los candidatos, y la decisión vale para las afirmaciones de ese documento. Un
+Todo otro uso de una forma se juzga en su documento, con cada otro predicado canónico que ya
+la contiene entre los candidatos, y la decisión vale para las afirmaciones de ese documento. Un
 verbo puede tener varios sentidos (``volver a Chile'' y ``volver a la presidencia''), y el juez
 decide el sentido que tiene en las afirmaciones que recibe, no el del verbo aislado. En el
 grafo del corpus completo, en cambio, una forma que el juez unió una vez a un predicado
 canónico quedaba unida a él en todos los documentos siguientes.
+
+\paragraph{Un predicado propio por forma.} Una forma tiene a lo más un predicado canónico
+propio. El primer uso que el juez no asigna a ninguno de los otros lo funda, y los siguientes
+quedan en él. Ese predicado no se ofrece al juez, porque es adonde va el uso cuando no va a
+otro. Sin esta regla, una forma juzgada primero en otro predicado canónico fundaba uno nuevo
+cada vez que el juez respondía que ninguno correspondía: ``pasar'' fundó tres en la muestra de
+60 minisitios, los tres con la etiqueta ``pasar''.
 
 \paragraph{Veto por diátesis.} Un predicado cuyas afirmaciones del documento tienen todas un
 objeto no se ofrece a un predicado canónico en que menos de una quinta parte lo tiene, ni al
@@ -312,6 +344,11 @@ directo y otro sin él. La respuesta ``inverso'' se conserva para las conversas 
 
 \paragraph{Etiqueta y definición.} Cada predicado canónico se nombra por su miembro más usado,
 y un LLM escribe solo su definición, al terminar la carga, para los que cambiaron de miembros.
+Recibe los miembros con su frecuencia y hasta seis afirmaciones que los usan, y da una sola
+definición del sentido en que se usan. Con los nombres de los miembros solamente, definía
+``nombrar'', con 74 afirmaciones de nombramientos, como dar un nombre. Dos predicados canónicos
+pueden llevar la misma etiqueta, cuando una forma es el miembro más usado de uno y fundó otro
+para otro sentido, lo que ocurre 3 veces en la muestra de 60 minisitios.
 La firma de cada predicado canónico, con la frecuencia de cada elemento, se guarda en su nodo y
 se amplía con cada afirmación que se le agrega.
 
@@ -475,8 +512,11 @@ todas sus menciones en una sola entidad. En el corpus completo, las cifras son e
 52.069 pares y el 77\,\% de 1.148 páginas. La cifra por pares está dominada por las páginas muy
 enlazadas: el 48\,\% de los pares fallidos viene de una sola, la de la Universidad de Chile,
 porque algunos inventarios declararon entidades como ``Escuela de Derecho de la Universidad de
-Chile'' donde el editor enlazó la universidad. La cifra por página es la que se informa. El
-capítulo~\ref{cap:evaluacion} presenta esta medición para todos los grafos.
+Chile'' donde el editor enlazó la universidad. La cifra por página es la que se informa, y
+también se informa sobre los enlaces ajustados, los que nombran la entrada a que llegan y cubren
+más de la mitad de la forma por la que llegan, lo que deja fuera un enlace a la universidad dentro
+del nombre de su escuela. Con ellos, \textit{corpus-v3-01} reúne el 94\,\% de los pares y el 81\,\%
+de las páginas (888 de 1.096). El capítulo~\ref{cap:evaluacion} presenta esta medición para todos los grafos.
 
 \paragraph{Lo que mostró el grafo.} El grafo se revisó leyendo muestras de unas 25 a 30
 decisiones de cada ruta, con sus descripciones y justificaciones, y contando cada defecto en
@@ -544,7 +584,9 @@ valiosa para un historiador, y la mayor parte del resto es lo que la revisión c
 \label{sec:revision-alineacion}
 
 La revisión corrige los defectos de la tabla~\ref{tab:defectos-alineacion} con las reglas que
-la sección~\ref{sec:integracion} ya describe. Dos de ellas exigieron una decisión de diseño.
+la sección~\ref{sec:integracion} ya describe. Dos de ellas exigieron una decisión de diseño. Una
+revisión final, antes de fijar el proceso, corrigió otros defectos que la validación había
+dejado a la vista (sección~\ref{sec:revision-final}).
 
 \paragraph{Juzgar todos los nombres idénticos.} La alternativa era juzgar solo los riesgosos,
 como los de obras, eventos y organizaciones, los nombres de una sola palabra o aquellos cuyas
@@ -571,35 +613,38 @@ La revisión se validó en los 60 minisitios de la primera etapa del corpus, cad
 base de datos propia (tabla~\ref{tab:validacion-alineacion}). La primera columna es la etapa
 de 60 de \textit{corpus-v3-01}. La segunda carga las mismas 60 extracciones con el alineador
 revisado, de modo que mide solo la alineación. La tercera es el proceso revisado completo, con
-las extracciones v4 de la sección~\ref{sec:v4}.
+las extracciones de las instrucciones finales de la sección~\ref{sec:v4}. La cuarta carga esas mismas
+extracciones con el alineador final, después de la revisión final, y es el proceso final.
 
 \begin{table}[htbp]
 \centering
 \small
-\begin{tabularx}{\textwidth}{@{}Xrrr@{}}
+\begin{tabularx}{\textwidth}{@{}Xrrrr@{}}
 \toprule
- & \textbf{\textit{corpus-v3-01}} & \textbf{Alineador} & \textbf{Proceso} \\
- & \textbf{(60)} & \textbf{revisado} & \textbf{revisado} \\
+ & \textbf{\textit{corpus-v3-01}} & \textbf{Alineador} & \textbf{Proceso} & \textbf{Proceso} \\
+ & \textbf{(60)} & \textbf{revisado} & \textbf{revisado} & \textbf{final} \\
 \midrule
-Afirmaciones                                    & 3.051 & 3.051 & 3.373 \\
-Entidades                                       & 1.264 & 1.249 & 1.315 \\
-\quad en más de un minisitio                    & 287 & 298 & 301 \\
-Decisiones sobre entidades del juez             & 412 & 1.855 & 1.972 \\
-\quad detenidas por un veto                     & 50 & 55 & 60 \\
-Nombres con varias entidades de un mismo tipo   & 0 & 7 & 12 \\
-Fusiones entre tipos distintos                  & 6 & 7 & 3 \\
-Predicados canónicos (usados una vez)           & 591 (298) & 585 (292) & 645 (333) \\
-Etiquetas que no son un miembro                 & 8 & 0 & 0 \\
-Hechos en dos o más textos                      & 199 & 214 & 231 \\
-\quad con tiempos que no se superponen          & 40 & 43 & 49 \\
-Enlaces de los editores: pares en una entidad   & 89\,\% & 91\,\% & 90\,\% \\
-\quad páginas completas                         & 80\,\% & 83\,\% & 81\,\% \\
-Costo del juez (USD)                            & 0,13 & 0,35 & 0,38 \\
-Tiempo de carga (minutos)                       & 61 & 36 & 39 \\
+Afirmaciones                                    & 3.051 & 3.051 & 3.373 & 3.373 \\
+Entidades                                       & 1.264 & 1.249 & 1.315 & 1.286 \\
+\quad en más de un minisitio                    & 287 & 298 & 301 & 304 \\
+Decisiones sobre entidades del juez             & 412 & 1.855 & 1.972 & 1.978 \\
+\quad detenidas por un veto                     & 50 & 55 & 60 & 59 \\
+Nombres con varias entidades de un mismo tipo   & 0 & 7 & 12 & 8 \\
+Fusiones entre tipos distintos                  & 6 & 7 & 3 & 3 \\
+Predicados canónicos (usados una vez)           & 591 (298) & 585 (292) & 645 (333) & 638 (326) \\
+Etiquetas que no son un miembro                 & 8 & 0 & 0 & 0 \\
+Etiquetas de varios predicados canónicos        & 1 & 6 & 8 & 3 \\
+Hechos en dos o más textos                      & 199 & 214 & 231 & 233 \\
+\quad con tiempos que no se superponen          & 40 & 43 & 49 & 54 \\
+Enlaces de los editores: pares en una entidad   & 89\,\% & 91\,\% & 90\,\% & 94\,\% \\
+\quad páginas completas                         & 80\,\% & 83\,\% & 81\,\% & 82\,\% \\
+Costo del juez (USD)                            & 0,13 & 0,35 & 0,38 & 0,37 \\
+Tiempo de carga (minutos)                       & 61 & 36 & 39 & 37 \\
 \bottomrule
 \end{tabularx}
-\caption{Validación de la alineación revisada en los 60 minisitios de la primera etapa del
-corpus. La primera carga fue secuencial y las otras dos envían las consultas por adelantado.}
+\caption{Validación de la alineación revisada y de la final en los 60 minisitios de la primera
+etapa del corpus. La primera carga fue secuencial y las otras tres envían las consultas por
+adelantado.}
 \label{tab:validacion-alineacion}
 \end{table}
 
@@ -663,11 +708,89 @@ del grafo. El envío por adelantado, con cada candidato mostrado como estaba al 
 documento, aprovechó 1.843 de las 1.855 respuestas enviadas, de modo que el tiempo de carga
 bajó pese al mayor número de consultas.
 
+\subsection{Revisión final}
+\label{sec:revision-final}
+
+Antes de fijar el proceso, una segunda lectura del código, de los grafos de validación y de
+las consultas al juez en sus cargas encontró cuatro defectos de la alineación que la muestra
+de 60 minisitios era demasiado pequeña para mostrar, o que la validación había leído con
+indulgencia, y dos de la carga. Sus correcciones ya forman parte de la
+sección~\ref{sec:integracion}, y las instrucciones finales de los jueces son las del
+anexo~\ref{anexo:jueces}.
+
+\paragraph{El juez separaba lo que un nombre une.} De los 12 nombres que el proceso revisado
+deja con varias entidades de un mismo tipo, 4 son homónimos, 2 son discutibles y 6 son una sola
+entidad repartida en dos o tres nodos, como el Partido Demócrata, Antofagasta como ciudad,
+provincia y región, o Pisagua como puerto y como campo de prisioneros. Para medirlo sin depender
+de la muestra se armó un conjunto de 506 pares de entradas de \textit{corpus-v3-01} con el mismo
+nombre y el mismo tipo, cuya respuesta dan los editores. En 300 pares los editores enlazan ambas
+menciones a una misma página, de modo que son la misma entidad; 126 son homónimos, tomados de
+una tabla de 19 nombres que el corpus usa para cosas distintas, y 44 son un lugar descrito como
+pueblo en un minisitio y como provincia o región en otro. Cada par se pregunta como lo pregunta
+el alineador cuando el grafo tiene solo la primera entrada, que es el momento con menos
+información y uno por el que pasa toda entidad compartida. Con las instrucciones de la
+revisión, el juez separó 13 de los 300 pares (4,3\,\%) y 18 de los 44 lugares. Las
+instrucciones finales le dicen qué cuenta como evidencia concreta de que dos entidades del
+mismo nombre son distintas (sección~\ref{sec:integracion}), y con ellas separa 4 de los 300
+(1,3\,\%) y 7 de los 44, mientras une 8 de los 126 pares de homónimos, frente a 7 antes. Se
+ajustaron con la mitad de los nombres y se confirmaron con la otra mitad.
+
+\paragraph{Una entidad se alcanzaba solo por su primer nombre.} Cada entidad se comparaba por el
+\textit{embedding} del nombre que la creó. Una entidad creada por ``CORFO'' recibió después
+``Corporación de Fomento a la Producción'', pero ``Corporación de Fomento de la Producción''
+quedó con una similitud de 0,41, en el lugar 528, y creó otra entidad. Ahora cada nombre unido
+a una entidad conserva su \textit{embedding}.
+
+\paragraph{Los cinco más cercanos no bastaban.} ``Partido Comunista de Chile'' dejaba a
+``Partido Comunista'' en el undécimo lugar, y el partido quedó en dos nodos. Los candidatos por
+nombre agregan las formas de la entrada y las frases de su propio nombre. Repetida la búsqueda
+de candidatos sobre las 35.446 entradas de \textit{corpus-v3-01}, en el orden de una carga y sin
+el juez, una entrada que nombra a su entidad como la nombró un minisitio anterior la encuentra
+siempre (4.094 de 4.096), y una que la nombra de otra forma la encuentra 475 veces de 596,
+frente a 459 con las reglas de la revisión.
+
+\paragraph{Un candidato del mismo documento se mostraba vacío.} Dos entradas de un inventario
+con el mismo nombre se comparan, pero las afirmaciones de la primera se escribían solo al
+terminar el documento, de modo que el hijo de Germán Riesco Errázuriz se juzgó contra un
+candidato con su nombre y nada más. Ahora el candidato se muestra con lo que el documento dice
+de él.
+
+\paragraph{Una forma fundaba un predicado nuevo cada vez.} Es la regla del predicado propio de
+la sección~\ref{sec:integracion}. Con ella, las etiquetas que llevan varios predicados
+canónicos bajan de 8 a 3 en la muestra.
+
+\paragraph{Definiciones sin ejemplos.} El modelo que escribe las definiciones recibía solo los
+nombres de los miembros, y definió ``nombrar'' como dar un nombre y ``dictar'' (una ley) como
+dar una clase. Ahora recibe afirmaciones que los usan.
+
+\paragraph{La carga.} Las decisiones se escribían al terminar cada fase de un documento. Una
+consulta que el proveedor no responde detiene el documento, y el segundo intento juzgaba
+entonces cada entrada contra la entidad que el primero había creado, y contaba dos veces las
+afirmaciones de cada predicado. Ahora cada decisión se escribe en cuanto se toma, y cada fuente
+registra cómo se cargó.
+
+\paragraph{Validación.} La cuarta columna de la tabla~\ref{tab:validacion-alineacion} carga las
+extracciones de la tercera con el alineador final. Las entidades bajan de 1.315 a 1.286, y los
+nombres con varias entidades de un mismo tipo, de 12 a 8: 5 homónimos, 1 discutible y 2
+separaciones erróneas, el Código del Trabajo y el Partido Conservador Social Cristiano. Los pares
+de menciones enlazadas que llegan a una entidad suben del 90\,\% al 94\,\%, y las páginas
+completas, de 87 a 89 de 108, mientras las entidades a las que llegan enlaces hacia páginas
+distintas pasan de 33 a 34. De las 30 entidades que el alineador final une a otra, unas 22
+uniones son correctas, como CORFO, el Partido Comunista, Antofagasta, el Partido Demócrata,
+Pisagua y la Alianza Liberal, unas 5 son discutibles y 3 son erróneas, las tres una parte unida
+a su todo: las leyes de Registro Civil y de Matrimonio Civil con ``leyes de registro civil y
+matrimonio'', el motín del 20 de abril de 1851 con la Revolución de 1851, y entradas de la
+Constitución de 1823 con una ``Constitución'' genérica. Una regla para ese caso en las
+instrucciones deshizo dos de las uniones erróneas y tres correctas, y no se adoptó. La
+revisión, con el conjunto de pares, las consultas repetidas y esta carga, costó cerca de
+USD~0,92.
+
 \subsection{El grafo de tripletas}
 
 Las tripletas de la sección~\ref{sec:metodo-tripletas}, extraídas de los mismos 60 minisitios
-con los mismos inventarios, se integraron con el mismo alineador
-(tabla~\ref{tab:tripletas-grafo}).
+con los mismos inventarios, se integraron con el mismo alineador, el revisado, antes de la
+revisión final (tabla~\ref{tab:tripletas-grafo}). Las ejecuciones finales comparan los dos
+métodos con el alineador final.
 
 \begin{table}[htbp]
 \centering
@@ -707,18 +830,20 @@ que concuerda con la peor ubicación temporal de las tripletas
 \section{Construcciones finales}
 \label{sec:construcciones-finales}
 
-El proceso revisado, con las instrucciones de extracción v4, las del método de tripletas y las
-de los jueces v4, quedó fijado para las ejecuciones finales. Son dos grafos del corpus
-completo construidos con el mismo modelo, los mismos \textit{embeddings} y los mismos umbrales.
-El primero, \textit{corpus-v3-02}, es la segunda versión de la extracción sobre los 991
-minisitios, y el segundo es el método de tripletas a partir de sus inventarios. Su costo
-proyectado es de cerca de USD~10 a 11 para el primero y de USD~10 a 12 para el segundo, con la
-extracción y la alineación.
+El proceso final, con las instrucciones finales de extracción, de tripletas y de los jueces,
+quedó fijado para las ejecuciones finales, que usan todas los mismos \textit{embeddings}, el
+mismo juez y los mismos umbrales. Primero se comparan, sobre una misma muestra nueva de
+minisitios, distinta de la de 60 con que se revisaron las instrucciones, los dos métodos de
+extracción con un mismo modelo, y la segunda versión con otros modelos de extracción. Después
+se construye el grafo del corpus completo, \textit{corpus-final}, con el modelo elegido. Con
+DeepSeek V4.1 Flash, su costo proyectado es de cerca de USD~11, 4,7 de extracción y 6 de
+alineación. Un grafo de tripletas del corpus completo, a partir de sus inventarios, costaría
+cerca de USD~12 y se construye solo si el presupuesto lo permite.
 
-\pendiente{Indicadores de \textit{corpus-v3-02} y del grafo de tripletas del corpus completo,
-con la misma tabla que \textit{corpus-v3-01} (tabla~\ref{tab:corpus-grafo}), sus costos y
-tiempos, y la medición contra los enlaces de los editores. La comparación entre los grafos se
-presenta en el capítulo~\ref{cap:evaluacion}.}
+\pendiente{El tamaño de la muestra, los modelos comparados y el criterio de elección.
+Indicadores de \textit{corpus-final} con la misma tabla que \textit{corpus-v3-01}
+(tabla~\ref{tab:corpus-grafo}), sus costos y tiempos, y la medición contra los enlaces de los
+editores. La comparación entre los grafos se presenta en el capítulo~\ref{cap:evaluacion}.}
 
 \section{Límites de la construcción}
 \label{sec:limites-construccion}
@@ -739,6 +864,13 @@ repetida no reproduce exactamente el mismo grafo, que por eso se conserva como i
 Algunas afirmaciones nombran dos veces a una misma entidad, 8 en la muestra de 60 revisada,
 pero 6 de ellas vienen de la extracción y no de una fusión, como \textit{pasar} \{sujeto: MIR,
 a: MIR\} para ``pasa a la clandestinidad'' en la cronología del MIR.
+
+El juez une a veces una parte con su todo cuando sus nombres se parecen, como la Ley de
+Matrimonio Civil con ``leyes de registro civil y matrimonio'', 3 de las 30 uniones que agregó
+la revisión final en la muestra, y deja separadas algunas entidades de un mismo nombre cuya
+descripción las fecha mal: en la muestra, 8 nombres tienen varias entidades de un mismo tipo,
+5 de ellos homónimos. Las descripciones las escribe el modelo al leer un documento, y puede
+agregarles fechas que el texto no da.
 
 Por último, el costo de la alineación crece con el grafo. Mientras la extracción cuesta lo
 mismo por carácter de texto, cada documento nuevo tiene más nombres idénticos y más candidatos
