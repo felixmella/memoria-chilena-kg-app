@@ -215,6 +215,8 @@ def _graph_rows(docs: List[DocumentGraph]) -> Dict[str, str]:
         "Statements without any entity": _share(no_entity, len(statements)),
         "Statements with an entity inside a literal": _share(swallowed, len(statements)),
         "Units left unanswered": str(sum(len(d.coverage.unit_missing) for d in docs)),
+        "Units rewritten by a correction retry": str(
+            sum(len(d.coverage.corrected) for d in docs)),
         "Tokens: prompt (cached) / completion": (
             f"{sum(c.prompt_tokens for c in calls)} ({sum(c.cached_tokens for c in calls)}) / "
             f"{sum(c.completion_tokens for c in calls)}"),
@@ -278,6 +280,18 @@ def graph_indicators(snapshot: dict) -> Dict[str, str]:
         rows["Predicate labels that are no member"] = str(sum(
             1 for p in predicates if len(p.get("members") or []) > 1
             and p.get("label") not in p["members"]))
+        labels = Counter(_flat(p.get("label") or "") for p in predicates)
+        rows["Predicate labels held by several predicates"] = str(
+            sum(1 for n in labels.values() if n > 1))
+        loaded = [s for s in nodes.get("Source", []) if s.get("n_statements_extracted")]
+        if loaded:   # graphs whose Sources record their load (graph/doc_loader.py)
+            extracted = sum(s["n_statements_extracted"] for s in loaded)
+            rows["Statements extracted, of the Sources in the graph"] = str(extracted)
+            rows["  of them without any entity (not loaded)"] = _share(
+                sum(s.get("n_statements_without_entity") or 0 for s in loaded), extracted)
+            rows["Aligned with (judge; embeddings; floors; prompts)"] = "; ".join(sorted({
+                f"{s.get('judge_model')}; {s.get('embed_model')}; {s.get('entity_floor')}/"
+                f"{s.get('predicate_floor')}; {s.get('align_prompt_version')}" for s in loaded}))
         stated, disagree = facts_in_several_texts(statements, rels)
         rows["Facts stated in two or more texts"] = str(stated)
         rows["  whose times do not overlap"] = _share(disagree, stated)
