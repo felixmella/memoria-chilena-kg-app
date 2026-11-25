@@ -14,7 +14,8 @@ Chilena and builds them in Neo4j. This one holds:
 
 Read before starting a session: `docs/CONTEXT.md` (the project in one place), then
 `docs/BRIEF.md` (what to build) and `docs/DATA.md` (the data contract). `docs/reference/`
-holds copies of the pipeline's documents and code as of 2026-11-24, for reading only.
+holds copies of the pipeline's documents and code as frozen on 2026-11-25 (git tag
+`process-final` there), for reading only.
 
 ## The pipeline repository is read-only from here
 
@@ -22,10 +23,10 @@ holds copies of the pipeline's documents and code as of 2026-11-24, for reading 
   containers or its git state from a session of this project.
 - The graphs arrive here as snapshot files (`data/snapshots/`, catalogued in
   `data/graphs.json`). They are inputs: never edit or overwrite one. A new graph from the
-  pipeline (the final runs `corpus-v3-02` and the triple run are pending) is copied in and
-  gets a catalogue entry.
+  pipeline (the runs on a new sample and `corpus-final` are pending) is copied in and gets a
+  catalogue entry.
 - Do not connect to the pipeline's Neo4j ports: 7687 (its local source of truth), 7688 (its
-  test database), 7694 to 7697 (the corpus and validation builds). This project's databases
+  test database), 7694 to 7698 (the corpus and validation builds). This project's databases
   use their own containers and ports (7701 and up is free).
 
 ## Never spend tokens unasked
@@ -59,7 +60,7 @@ gitignored `.env`; `.env.example` lists the names.
 
 - Compile from `informe/` with `latexmk -pdf main.tex` (MiKTeX is installed).
 - Chapters 1 to 3 are the author's and hold. Chapters 4 and 5 were rewritten on 2026-11-24
-  for the frozen process; the numbers of the final runs are marked `\pendiente{...}` (red in
+  for the frozen process, and brought up to date with its last review on 2026-11-25; the numbers of the final runs are marked `\pendiente{...}` (red in
   the PDF) and filled in when those runs exist. Chapter 6 is for this application, 7 for the
   evaluation, 8 for the conclusion.
 - `\pendiente{}` marks what is missing; the final version redefines it to nothing.

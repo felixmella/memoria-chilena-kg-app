@@ -7,7 +7,7 @@ is undecided, so it must run whole on one machine and not depend on any hosted s
 except the model API for questions.
 
 Written 2026-11-24 from the pipeline's `ROADMAP.md` (section 5) and the author's decisions
-of that day. Nothing is implemented yet. Architecture choices below are recommendations; the
+of that day; brought up to date on 2026-11-25 with the freeze (`ROADMAP.md`, section 8.5). Nothing is implemented yet. Architecture choices below are recommendations; the
 requirements are not.
 
 ## Who uses it, for what
@@ -32,8 +32,8 @@ requirements are not.
 - **Decisions visible.** An entity shows how each mention was aligned: the name as written,
   the route, the similarity, the judge's reason.
 - **Any graph.** Every graph in `data/graphs.json` works in every view (document graphs and
-  triples share the schema). Adding the final graphs (`corpus-v3-02`, the triple run) must
-  need an import, not code.
+  triples share the schema). Adding the graphs still to come (the runs on a new sample,
+  `corpus-final`) must need an import, not code.
 - **Spanish UI**, accent-insensitive search, dates as the texts give them.
 
 ## Views
@@ -45,7 +45,10 @@ requirements are not.
   `MENTIONED_IN`), accent- and case-insensitive, with type shown; also search statements by
   predicate (canonical or as written) and by text of the sentence.
 - **Entity page:**
-  - names, type, aliases;
+  - names, type, aliases. Its display name is the name its mentions use most
+    (`MENTIONED_IN.name`): `canonical_name` is the first entry's name, which can be a short
+    form. Entities that share a name are shown with what tells them apart: type, the years
+    of their statements, a description;
   - every minisite that mentions it, with the entry as declared (name, forms, description,
     `known_as`) and the alignment decision (route, score, candidate, judge's reason, via);
   - its statements on a timeline, each with the role the entity plays in it;
@@ -68,8 +71,9 @@ requirements are not.
   anomalies.
 - **Predicate page:** label, definition, members with counts, signature with counts, inverse,
   example statements.
-- **Overview:** per graph, the counts and the indicators recorded in `graphs.json`, and the
-  figures in `docs/reference/figures/`.
+- **Overview:** per graph, the counts and the indicators recorded in `graphs.json`, the load
+  record its Sources hold (extracted, loaded, left out; the judge, embeddings and floors;
+  graphs aligned by the final aligner), and the figures in `docs/reference/figures/`.
 
 The prototype `docs/reference/explorer-prototype/` (a static page with a snapshot embedded)
 already does search, timeline with roles, sentence and minisite, date filter, neighbourhood
@@ -95,7 +99,8 @@ extend.
   not overlap (one-time events first: birth, death, founding), each to be classified as
   "the sources disagree", "genuine ambiguity" or "pipeline limit", with a note. Export.
 - **Compare graphs.** The same minisite or unit in two graphs side by side (the document
-  graph against the triples; corpus-v3-01 against corpus-v3-02).
+  graph against the triples on the same texts; corpus-v3-01 against corpus-final; one
+  extraction model against another).
 
 ### 3. Questions in natural language
 
@@ -126,7 +131,7 @@ extend.
 ## Architecture (recommended, to be confirmed in the first session)
 
 - **Neo4j 5** (Docker, `neo4j:5-community`), one container per graph, ports from 7701 up
-  (never the pipeline's: 7687, 7688, 7694–7697). The console needs it, and it serves the
+  (never the pipeline's: 7687, 7688, 7694–7698). The console needs it, and it serves the
   explorer's and the questions' queries. Neo4j Community holds one user database per
   instance.
 - **A Python API server** (FastAPI, or similar): queries, the source texts, labelling and
@@ -172,6 +177,6 @@ extend.
 ## Open questions for the author
 
 - Deployment: whether, where, and whether with questions (cost per question, abuse).
-- Which graphs the final app offers by default (probably corpus-v3-02 and the triple run,
-  with corpus-v3-01 as the first full run).
+- Which graphs the final app offers by default (probably corpus-final, with corpus-v3-01 as
+  the first full run, and the sample's graphs for the two structures and the models).
 - The competency questions themselves.

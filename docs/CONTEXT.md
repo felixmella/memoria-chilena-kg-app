@@ -1,9 +1,10 @@
 # The project in one place
 
-Written 2026-11-24, when the pipeline was frozen for its final runs. For the details behind
-any line here, `docs/reference/pipeline/` holds the pipeline's own documents:
-`EXPERIMENTS.md` (every run and its numbers), `REVISION_PLAN.md` (the last revision, its gap
-table and decisions), `ROADMAP.md` (what follows the freeze), `IMPLEMENTATION_PLAN.md` (the
+Written 2026-11-24; brought up to date on 2026-11-25, when the pipeline was frozen for its
+final runs (git tag `process-final`) after a last review. For the details behind any line
+here, `docs/reference/pipeline/` holds the pipeline's own documents: `EXPERIMENTS.md` (every
+run and its numbers), `REVISION_PLAN.md` (the revision and the review before the freeze: gaps,
+decisions, validation), `ROADMAP.md` (what follows the freeze), `IMPLEMENTATION_PLAN.md` (the
 design of record).
 
 ## The thesis
@@ -34,7 +35,7 @@ project.
 2. **Segmentation** in Python: presentations into sentences, chronologies into entries
    (blank-line blocks), each with its exact character offsets. The model sees numbered units
    and answers by number, so a statement's sentence is always an exact copy of the source.
-3. **Extraction**, one call sequence per minisite (method `document-graph`, prompt v4):
+3. **Extraction**, one call sequence per minisite (method `document-graph`, the final prompt):
    - step 1, the **inventory**: every entity the document names, declared once, with an id,
      name, type (PERSON, ORG, PLACE, EVENT, WORK, ROLE, OTHER), its forms in the text, a
      short description, and optionally `known_as` (the fuller name the text refers to);
@@ -47,12 +48,15 @@ project.
      answers are asked again (miscopied text, a thin inventory, a predicate that is not a
      verb, an entity left inside a literal).
 4. **Alignment** into Neo4j, one document at a time: each inventory entry is matched to an
-   existing entity or becomes a new one. Candidates come from bge-m3 embeddings (similarity
-   floor 0.50) and from names (identical names, `known_as`, fuller forms, surnames);
+   existing entity or becomes a new one. Candidates come from bge-m3 embeddings, an entity
+   scored by the nearest of all its names (similarity floor 0.50), and from names (identical
+   names, `known_as`, the entry's forms, fuller forms, phrases of its own name, surnames);
    deterministic vetoes; then an LLM judge (the same DeepSeek model) decides. Nothing merges
-   without the judge. Predicates are grouped into canonical predicates the same way (floor
-   0.60), with a judgment that binds only its document. Every decision is recorded with its
-   route, similarity and the judge's reason.
+   without the judge, which takes one name and one type for one entity unless something
+   concrete tells them apart. Predicates are grouped into canonical predicates the same way
+   (floor 0.60), with a judgment that binds only its document, and a form has at most one
+   canonical predicate of its own. Every decision is recorded as it is taken, with its
+   route, similarity and the judge's reason, and each Source records how it was loaded.
 5. **Snapshots**: each graph is exported to a gzipped JSON file, the form in which it reaches
    this project.
 
@@ -80,14 +84,17 @@ on the statement; they never become nodes. `docs/DATA.md` lists every property.
 |---|---|---|---|
 | `corpus-v3-01` | the whole corpus, first full run (prompt v3, aligner v3), kept as built | 47,199 | 18,216 |
 | `corpus-v3-01-60` | its first 60 minisites, the validation baseline | 3,051 | 1,264 |
-| `realign-v4-60` | the same 60 extractions with the frozen aligner | 3,051 | 1,249 |
-| `validation-v4-60` | the frozen process end to end on the 60 | 3,373 | 1,315 |
-| `validation-triples-60` | the triple method on the 60, same inventories | 4,593 | 1,330 |
+| `realign-v4-60` | the same 60 extractions with the revision's aligner | 3,051 | 1,249 |
+| `validation-v4-60` | the revised process on the 60: the final extraction prompt, the revision's aligner | 3,373 | 1,315 |
+| `validation-triples-60` | the triple method on the 60, same inventories, same aligner | 4,593 | 1,330 |
+| `validation-final-60` | the final process on the 60: validation-v4-60's extractions, the final aligner | 3,373 | 1,286 |
 | `pilot-v3-01` | the 4-minisite pilot (test fixture) | 213 | 106 |
 
-Pending in the pipeline: `corpus-v3-02` (the frozen process on the whole corpus, about USD
-10–11) and the triple run from its inventories (about USD 10–12); possibly other extraction
-models on the 60. The app must take them as new packages without code changes.
+Pending in the pipeline (its `ROADMAP.md`, section 8): the final process on one new sample of
+60 to 100 minisites, DeepSeek in both structures and other extraction models; then
+`corpus-final`, the whole corpus with the chosen model (about USD 11 with DeepSeek); a triple
+graph of the whole corpus only if the budget allows. The app must take them as new packages
+without code changes.
 
 The 60 minisites are one region of the site: Chilean political history from the 1830s to
 the 2000s (presidents, parties, Congress, labour movements, the Central Bank, CORFO, the
@@ -135,7 +142,9 @@ instrument. What the evaluation uses:
    them), with Wilson 95% intervals;
 5. discrepancies classified into the three kinds (30–50 cases), comparing time intervals,
    not start years;
-6. the comparisons: v3-01 against v3-02, document graph against triples, between models.
+6. the comparisons: corpus-v3-01 against corpus-final, and, on the new sample, the document
+   graph against triples and the extraction models against each other; and the entity
+   judge measured on 506 pairs of one name (the pipeline's `judge_bench.py`).
 
 Items 3 to 5 need the app. The supervisor's suggestion was exactly this: the app as the way
 to try examples, and possibly deployed online for people to try.
@@ -143,8 +152,8 @@ to try examples, and possibly deployed online for people to try.
 ## The report
 
 `informe/` (umemoria class, FCFM). Chapters: 1 introducción, 2 estado del arte, 3 diseño
-(the author's, they hold), 4 extracción, 5 construcción (rewritten for the frozen process;
-final-run numbers pending), 6 consultas y visualización (this app: to write), 7 evaluación
+(the author's, they hold), 4 extracción, 5 construcción (rewritten for the frozen process,
+with its last review; final-run numbers pending), 6 consultas y visualización (this app: to write), 7 evaluación
 (to write), 8 conclusión (to write). The calendar the author proposed: evaluation and
 chapters 6–7 from 2 to 8 December 2026, revision and conclusion from 9 to 15 December.
 

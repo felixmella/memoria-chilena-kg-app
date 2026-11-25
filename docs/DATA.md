@@ -1,7 +1,8 @@
 # The data contract
 
 What the application reads, exactly as the pipeline writes it. Everything in `data/` was
-copied from `../memoria_titulo/DEMO/data/` on 2026-11-24 and checked byte for byte. It is
+copied from `../memoria_titulo/DEMO/data/` on 2026-11-24 (`validation-final-60` on
+2026-11-25) and checked byte for byte. It is
 input: the app never edits it. The pipeline's own reader and writer of the snapshot format is
 `docs/reference/pipeline-code/snapshot.py`; the extraction contract is
 `docs/reference/pipeline-code/docgraph.py`.
@@ -45,6 +46,16 @@ roles `sujeto` and `objeto` only).
 | `article_id` | the minisite's stem, e.g. `Arturo Alessandri Palma (1868-1950)` (the key) |
 | `title`, `url` | as published; the URL is the minisite's page on memoriachilena.gob.cl |
 | `author`, `license` | `Memoria Chilena, Biblioteca Nacional de Chile`, `CC BY-SA 3.0` |
+| `extraction_method`, `extraction_model`, `extraction_prompt`, `extracted_at`, `extraction_trace_id` | the extraction it was loaded from |
+| `inventory_from_run` | for a triple run, the name of the run whose inventory it used |
+| `n_units`, `n_statements_extracted`, `n_statements_loaded`, `n_statements_without_entity` | the minisite's units, its statements, those in the graph and those left out for naming no entity |
+| `n_entries`, `n_entries_cited` | its inventory entries, and those a loaded statement cites (only those are aligned) |
+| `judge_model`, `embed_model`, `entity_floor`, `predicate_floor`, `align_prompt_version` | what it was aligned with |
+| `load_trace_id`, `loaded_at` | its load (Langfuse trace) |
+
+The rows after `license` are the load record, written by the final aligner
+(`validation-final-60` and the graphs after it); older graphs lack them. A Source also holds
+`pending_predicates` while its document is being loaded, never in a finished graph.
 
 ### `Entity`
 
@@ -56,14 +67,15 @@ roles `sujeto` and `objeto` only).
 | `typed_aliases` | the same as `TYPE\|name` |
 | `created_at` | when the load created it |
 | `embedding` | full snapshots only: bge-m3 vector of its name (1024 floats) |
+| `alias_embeddings` | full snapshots only, final aligner: the vectors of the names merged into it after the first, one after another (1024 floats each) |
 
 ### `Predicate`: a canonical predicate
 
 | Property | Meaning |
 |---|---|
 | `key` (= `id`) | `p_` plus 12 hex characters |
-| `label` | its name: the most used member (frozen aligner) or a generated label (corpus-v3-01) |
-| `definition`, `defined_members` | one-line definition written by a model, and how many members it covered (only on predicates with several members) |
+| `label` | its name: the most used member (the revision's and the final aligner) or a generated label (corpus-v3-01). Two canonical predicates can share a label (3 in validation-final-60) |
+| `definition`, `defined_members` | one-line definition written by a model (by the final aligner, from up to six of its statements), and how many members it covered (only on predicates with several members) |
 | `members`, `member_counts` | the normalized predicates it groups, and how many statements use each |
 | `n_statements`, `n_objeto` | its statements, and how many of them have an `objeto` |
 | `signature`, `signature_counts` | `role→TYPE` items seen in its statements (`LITERAL` for a literal), with counts, most frequent first |
@@ -115,9 +127,9 @@ The statement's sentence is the citation. Its minisite is the `Source` it points
 `MENTIONED_IN` holds the inventory entry as its document declared it and how it was
 resolved: `name`, `type`, `forms` (how the text writes it), `description`, `known_as`,
 `entry_id` (`e1`, ...), `doc_id` (the Source), `route`, `score` (similarity of the candidate
-in `candidate`), `candidate` (the chosen or nearest candidate's name), `reason` (the judge's
-reason, Spanish), `via` (how that candidate was found: `embedding`, `name`, `known_as`,
-`tokens`, `fuller`), `anomalies`, `alignment_anomalies`, `load_trace_id`.
+in `candidate`; with the final aligner, of its nearest name), `candidate` (the chosen or
+nearest candidate's name), `reason` (the judge's reason, Spanish), `via` (how that candidate
+was found: `embedding`, `name`, `known_as`, `forms`, `fuller`, `contained`, `tokens`), `anomalies`, `alignment_anomalies`, `load_trace_id`.
 
 ### Routes
 
@@ -127,9 +139,11 @@ reason, Spanish), `via` (how that candidate was found: `embedding`, `name`, `kno
   ruled out every candidate), `judge:error` (the judge failed twice: a new node). Graphs
   aligned before the revision (corpus-v3-01, pilot) also have `exact` (joined by identical
   name without the judge).
-- Predicates: `exact` (the form already belongs to the cluster), `judge:match`, `judge:new`,
-  `judge:inverse`, `new:below-threshold`, `veto:diathesis`, `judge:error`,
-  `new:empty-graph`.
+- Predicates: `exact` (the form already belongs to the cluster; with the final aligner also a
+  use that goes to the form's own canonical predicate when no other is near), `judge:match`,
+  `judge:new`, `judge:own` (final aligner: the judge took the use for none of the other
+  candidates, and it stays in the canonical predicate its form founded), `judge:inverse`,
+  `new:below-threshold`, `veto:diathesis`, `judge:error`, `new:empty-graph`.
 
 ### Anomaly names
 
@@ -152,7 +166,7 @@ statements, `Inventory._store` for entries).
 - No text has a character outside the Basic Multilingual Plane, so code points and
   JavaScript's UTF-16 indices coincide.
 - Checked on 2026-11-24: `text[char_start:char_end] == sentence` for all 47,199 statements
-  of corpus-v3-01, all of the 60-minisite graphs, and the 213 of pilot-v3-01 against
+  of corpus-v3-01, all of the 60-minisite graphs (validation-final-60 on 2026-11-25), and the 213 of pilot-v3-01 against
   `data/input`.
 
 ## `corpus/manifest.json`
@@ -184,8 +198,11 @@ One file per minisite, contract version 3 (`docgraph.py`), with what the graph l
 - `statements`: every statement (`predicate_text`, `predicate`, `args` with `entity` ids or
   `literal`s, `time`, `confidence`, `notes`, `anomalies`, provenance), including those
   without any entity (not loaded);
-- `coverage`, and `run` (method, model, params with `prompt_version`, trace id, failures,
-  calls with tokens and cost).
+- `coverage` (with `corrected`, the units a correction retry rewrote; absent in older files,
+  read as none), and `run` (method, model, params with `prompt_version`, trace id, failures,
+  calls with tokens and cost). `prompt_version` is `v3` (corpus-v3-01, the pilot), `v4` (the
+  validation runs, whose text is the final one), `final` (runs after the freeze), and
+  `triples-v4` or `triples-final` for the triple method.
 
 The graph's statements are the subset with at least one entity. Labelling "every statement
 a graph extracted from a unit" (the paired design) needs these files; showing a minisite with
@@ -199,6 +216,6 @@ its unextracted sentences too.
 | a 60-minisite graph | 3,000–4,600 | ~1,300 | 585–1,035 | 13,000–18,000 | 1.1–1.3 MB |
 | pilot-v3-01 | 213 | 106 | 96 | 919 | 2 MB (with vectors) |
 
-The final corpus graphs will be of the size of corpus-v3-01 (the triple one about a third
-larger). Aura Free holds 200,000 nodes and 400,000 relationships; corpus-v3-01 has 68,811
+The final corpus graph will be of the size of corpus-v3-01 (a triple one, if it is built,
+about a third larger). Aura Free holds 200,000 nodes and 400,000 relationships; corpus-v3-01 has 68,811
 and 212,649.
