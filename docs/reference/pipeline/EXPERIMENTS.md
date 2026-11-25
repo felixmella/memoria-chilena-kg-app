@@ -1,0 +1,916 @@
+# Extraction runs
+
+The runs up to build-02 used OpenAI models (`gpt-*`), which the project no longer uses; they
+stay as the record of that stage. Runs from `local-test-4b` on use open-weight models.
+
+One folder per named run (`python run.py ... --output-dir data/output/<name>`). Every JSON
+records its own method, model, parameters and Langfuse trace id; this table is the index.
+Costs are the Langfuse totals of each run's trace. Prompt `v1` means the run predates
+`prompt_version` being recorded (commit c318a04, 2026-09-22).
+
+"Unanchored" is the share of triples whose time is `unknown` or `atemporal`. It measures
+shape, not correctness: it is how the gpt-5.6-luna temporal regression showed up, but a low
+value does not by itself mean the dates are right.
+
+`legacy-v1/` holds the first-stage (2026-1) outputs, 434 triples, in the pre-contract
+format: they do not load as `DocumentExtraction`.
+
+## Method and model comparison, 2026-09-03/04
+
+| Folder | Article | Method | Model | Params | Triples | Unanchored | Cost USD |
+|---|---|---|---|---|---|---|---|
+| `luna` | Pedro Aguirre Cerda ¹ | unit-context | gpt-5.6-luna | | 79 | 28% | 0.034 |
+| `luna-seq` | Pedro Aguirre Cerda ¹ | sequential-state | gpt-5.6-luna | chunk 2000 | 80 | 39% | 0.016 |
+| `luna-whole` | Pedro Aguirre Cerda ¹ | sequential-state ² | gpt-5.6-luna | chunk 999999 | 68 | 28% | 0.012 |
+| `ctrl-54` | Pedro Aguirre Cerda | unit-context | gpt-5.4 | | 67 | 6% | 0.173 |
+| `ctrl-54-seq` | Pedro Aguirre Cerda | sequential-state | gpt-5.4 | chunk 2000 | 65 | 3% | 0.133 |
+| `terra-seq` | Pedro Aguirre Cerda | sequential-state | gpt-5.6-terra | chunk 2000 | 69 | 20% | 0.140 |
+| `m1` | Gabriela Mistral | unit-context | gpt-5.6-luna | | 149 | 28% | 0.068 |
+| `m3` | Gabriela Mistral | sequential-state | gpt-5.6-luna | chunk 2000 | 127 | 25% | 0.025 |
+| `m3-1000` | Gabriela Mistral | sequential-state | gpt-5.6-luna | chunk 1000 | 139 | 26% | 0.034 |
+| `m3-500` | Gabriela Mistral | sequential-state | gpt-5.6-luna | chunk 500 | 154 | 19% | 0.044 |
+| `m4` | Gabriela Mistral | whole-article | gpt-5.6-luna | | 89 | 19% | 0.013 |
+| `m4g` | Gabriela Mistral | whole-article | gpt-5.6-luna | 1 gleaning | 128 | 21% | 0.022 |
+| `boxeo-unit-context` | El boxeo en Chile | unit-context | gpt-5.6-luna | | 60 | 13% | 0.021 |
+| `boxeo-2000` | El boxeo en Chile | sequential-state | gpt-5.6-luna | chunk 2000 | 42 | 19% | 0.010 |
+| `boxeo-500` | El boxeo en Chile | sequential-state | gpt-5.6-luna | chunk 500 | 51 | 29% | 0.016 |
+| `boxeo-whole-article` | El boxeo en Chile | whole-article | gpt-5.6-luna | | 40 | 5% | 0.008 |
+| `terra-m1` | El boxeo en Chile | unit-context | gpt-5.6-terra | | 54 | 13% | 0.161 |
+| `terra-m3` | El boxeo en Chile | sequential-state | gpt-5.6-terra | chunk 2000 | 39 | 18% | 0.096 |
+| `terra-m4` | El boxeo en Chile | whole-article | gpt-5.6-terra | | 48 | 19% | 0.097 |
+
+All prompt `v1`. ¹ On the pre-rename input `Pedro_Aguirre_Cerda_Memoria_Chilena.txt`
+(5,074 chars; the current file has 4,994), so their provenance can no longer be checked
+against an input in the repo. ² A whole-article run emulated as one sequential chunk, before
+the `whole-article` method existed.
+
+What these runs established:
+
+- **gpt-5.6-luna loses temporal grounding.** On Pedro Aguirre Cerda, 28% of luna's triples
+  have no temporal anchor against 6% for gpt-5.4 (`luna` vs `ctrl-54`). It also drops
+  concrete details and shortens canonical names.
+- **The new contract, prompt and segmentation are not the cause.** gpt-5.4 through them
+  (`ctrl-54`) reproduces the first stage's quality with no contract anomalies.
+- **On gpt-5.4, sequential-state costs 23% less than unit-context** (`ctrl-54-seq` vs
+  `ctrl-54`) with similar triple count and anchoring. With prompt caching, the O(n²) input
+  term is only ~$0.04 of unit-context's $0.17; output tokens are most of the bill.
+- **Smaller chunks extract more and cost more.** On Gabriela Mistral with sequential-state,
+  chunks of 2,000, 1,000 and 500 characters gave 127, 139 and 154 triples for USD 0.025,
+  0.034 and 0.044 (`m3`, `m3-1000`, `m3-500`), approaching unit-context's 149 for 0.068
+  (`m1`); on *El boxeo*, 42 triples at 2,000 and 51 at 500.
+- **A gleaning pass adds a lot**: whole-article on Mistral went from 89 to 128 triples (+44%)
+  with one gleaning, for USD 0.013 against 0.022 (`m4`, `m4g`).
+- **gpt-5.6-terra was not worth its price**: on *El boxeo* it cost 6 to 12 times luna's for
+  similar counts (54, 39 and 48 triples against 60, 42 and 40) and no better time anchoring,
+  and on Pedro Aguirre Cerda it anchored less than gpt-5.4 for about the same cost
+  (`terra-seq` 20% unanchored, USD 0.140; `ctrl-54-seq` 3%, 0.133).
+
+## Builds
+
+| Folder | Contents | Extraction | Graph |
+|---|---|---|---|
+| `build-01` (2026-09-22) | Pedro Aguirre Cerda, González Videla, Juan Antonio Ríos (narrative + chronology), El boxeo en Chile (narrative) | gpt-5.4, prompt v2; narratives sequential-state (chunk 2000), chronologies unit-context with the narrative as context | snapshot `data/snapshots/build-01.json.gz`; judge gpt-5.4 |
+| `build-02` (2026-10-08) | the same seven files, re-aligned (no re-extraction; graph only; no folder of its own) | build-01's | snapshot `data/snapshots/build-02.json.gz`; judge **gpt-5.4-mini**; aligner after the review fixes |
+| `build-deepinfra-01` (2026-11-16) | build-01's seven files | deepseek-ai/DeepSeek-V4.1-Flash-1017 on DeepInfra, thinking off, prompt v2; same methods as build-01 | two graphs from the same extractions, same judge (the extraction model): snapshot `data/snapshots/build-deepinfra-01.json.gz` with embeddings Qwen/Qwen3-Embedding-8B, and `build-deepinfra-01-bge.json.gz` with BAAI/bge-m3 |
+| `build-local-01` (2026-10-20) | build-01's seven files plus Carlos Ibáñez del Campo (narrative + chronology) | qwen3.5-text:9b on a local Ollama, thinking off, prompt v2; same methods as build-01 | snapshot `data/snapshots/build-local-01.json.gz`; judge qwen3.5-text:9b; embeddings bge-m3 |
+
+build-01 cost USD 1.72 in Langfuse session `build-01`: extraction 0.83, alignment 0.84,
+predicate redefinition 0.06. Its alignment contradictions (the silver medal merged into the
+bronze one, converse predicates merged) were fixed after it, in the aligner; the build itself
+predates those fixes.
+
+build-02 re-aligned build-01's extractions with the fixed aligner, in build-01's load order
+and grouping, for USD 0.31 (session `build-02`). Two things changed at once, the aligner and
+the judge model (gpt-5.4 → gpt-5.4-mini, for budget), so differences are not attributable to
+either alone. Observed:
+
+- **The targeted defects are gone.** No statement is lost (363 of 363); "venciendo la
+  candidatura interna de" and "iniciada por" are judged `inverse` and kept apart; every source
+  carries its URL. The judge answered `inverse` 12 times in all.
+- **The cheaper judge merges much more, with clear contradictions.** 89 merged entity names
+  against 57, 216 entities against 248; 14 statements with the same entity as subject and
+  object against 3 (12 flagged in `alignment_anomalies`). Among the merges: "gobierno de
+  Gabriel González Videla" into "gobierno de Pedro Aguirre Cerda"; "gobierno de Juan Antonio
+  Ríos" and "política del antecesor de Juan Antonio Ríos" into Juan Antonio Ríos; "Carlos
+  Dávila" into the junta he presided; "boxeo chileno" into "logros internacionales del boxeo
+  chileno"; the bronze and silver medals both into "medallas obtenidas por Chile en ...
+  Melbourne". The pattern is an entity merged with something about it.
+- Labelling sheets: `data/audit/build-01-alignment.csv` (gpt-5.4) and
+  `data/audit/build-02-alignment.csv` (gpt-5.4-mini) measure judge precision per tier.
+
+## Open-weight models
+
+build-local-01 is the first build without OpenAI: extraction, judge and embeddings all ran on
+a local GPU through Ollama, at no cost (Langfuse session `build-local-01-9b`). Its graph has
+161 entities, 152 predicates and 279 statements from 280 triples. It was a test that the
+pipeline runs end to end on an open-weight model, not a quality build, and it has not been
+audited. What the saved files show without reading the triples:
+
+- **Temporal grounding is much weaker than gpt-5.4's.** 52% of the triples are unanchored
+  (per file, 23% to 86%).
+- **The contract is violated often.** 365 anomalies are recorded over the 280 triples; no call
+  failed.
+- **The judge sometimes answers with a key it was not shown.** 12 decisions took the
+  `judge:invalid-key` route, which creates a new node instead of merging.
+
+`local-test-4b` is the same nine files extracted with qwen3.5:4b (thinking off), extraction
+only, as a first check of the local setup: 265 triples, 27% unanchored, 308 anomalies
+(Langfuse session `build-local-01`, despite the name).
+
+These graphs embed with bge-m3 (1024 dimensions). The same model is served by DeepInfra as
+`BAAI/bge-m3`, the embedding model from here on; build-01 and build-02 hold 1536-dimension
+embeddings and cannot be extended.
+
+### build-deepinfra-01: the pipeline end to end on DeepInfra
+
+The first build on a hosted open-weight model, made to check that every stage works through
+the new endpoint: extraction, embeddings, both judges, redefinition, snapshot. It is not a
+quality build and has not been audited. Everything cost about USD 0.20, failed attempts
+included (computed from token counts at USD 0.098 and 0.294 per million input and output
+tokens; Langfuse does not price these models).
+
+Langfuse sessions: extraction `build-deepinfra-01`; loads `build-deepinfra-01-load-qwen` and
+`build-deepinfra-01-load-bge`. The first attempts at loading aborted (see below) and left
+partial load traces in `build-deepinfra-01`, `build-deepinfra-01-bge` and
+`build-deepinfra-01-bge-m3`; ignore the `graph-load` traces of those three.
+
+**Extraction against build-01** (same files, methods and prompt; the model is the only
+change):
+
+| | build-01 (gpt-5.4) | build-deepinfra-01 (DeepSeek V4.1 Flash) |
+|---|---|---|
+| Triples | 363 | 292 |
+| Units with at least one triple | 143 | 140 |
+| Unanchored | 4% | 16% |
+| Contract anomalies | 16 | 44 |
+| Mentions typed OTHER | 16% | 7% |
+| Predicates ending in a preposition | 65% | 53% |
+| Failed calls | 0 | 0 |
+| Cost USD | 0.83 | about 0.03 |
+
+- Schema-constrained output works: every call returned a valid answer.
+- The provider's prompt cache works for this model: 51% of the input of the Pedro Aguirre
+  Cerda narrative and 61 to 85% of the chronologies' was served from cache.
+- Fewer triples per unit, not fewer units. Two files carry most of the difference: the Pedro
+  Aguirre Cerda narrative (41% unanchored against 0%) and *El boxeo en Chile* (24 triples
+  against 62).
+- **The model misspells names it copies**: "Gabrel Gonzales Videla", "Gabril González
+  Videla", "Juen Antonio Ríos", "Persida Aguirre Cerda", and a surname the text does not
+  contain ("Juan Antonio Ríos Emparter"). The judge merged them back, but each is a judge
+  call and a chance to split an entity.
+- It also joins coordinated entities into one name ("Juan Ríos Ide; Carlos Ríos Ide;
+  Fernando Ríos Ide", "Arauco; Malleco; Cautín"), which prompt v2 forbids.
+
+**Alignment.** The first loads aborted: about one predicate-judge call in seven never finished
+its answer and ran to the output limit, and judge calls were not guarded. Under
+schema-constrained output the model, right after copying a candidate's hexadecimal key,
+sometimes emits whitespace without end or keeps extending the key. Judge and redefinition
+calls are now capped at 1,024 output tokens, asked a second time when they fail, and a
+judgment that still fails creates a new node with route `judge:error` instead of aborting.
+With that, both loads completed. The underlying defect remains: runaways were about half of
+the judge's output tokens, and an over-long key that does terminate is read as
+`judge:invalid-key`.
+
+| | build-02 (gpt-5.4-mini judge) | Qwen3-Embedding-8B | bge-m3 |
+|---|---|---|---|
+| Statements | 363 | 292 | 292 |
+| Entities | 216 | 199 | 192 |
+| Predicates (used once) | 153 (82) | 163 (114) | 175 (116) |
+| Decisions that reached the judge | 340 | 443 | 392 |
+| Created below the similarity floor | 222 | 36 | 87 |
+| Names merged into another entity | 87 | 36 | 43 |
+| Entities in more than one minisite | 26 | 16 | 19 |
+| Self-loops (by merging) | 14 (12) | 7 (1) | 7 (1) |
+| Type-crossing merges | 31 | 21 | 22 |
+| `judge:error` / `judge:invalid-key` | 0 / 1 | 6 / 2 | 8 / 2 |
+| Snapshot size | 2.6 MB | 6.9 MB | 3.4 MB |
+
+build-02 is not a like-for-like column: its extractions and judge are different.
+
+- **The two embedding models give graphs of similar quality.** Each has a few questionable
+  merges the other avoids (Qwen: "Premio Nobel de Literatura" into "otorgamiento del Premio
+  Nobel de Literatura a Gabriela Mistral"; bge-m3: "Congreso Nacional de Chile" into
+  "Congreso Pleno de Chile", "radicalismo" into "Partido Radical").
+- **Qwen3-Embedding-8B scores unrelated names high** (median similarity between any two of
+  build-01's 303 names is 0.52, against 0.31 for bge-m3; "Pedro Aguirre Cerda" against
+  "Gabriel González Videla" is 0.98 against 0.49). The 0.50 floor therefore filters almost
+  nothing, and 13% more decisions go to the judge. Its vectors are 4096-dimensional, the
+  most a Neo4j vector index accepts, and double the snapshot.
+- **This judge merges much less than gpt-5.4-mini did**, and both graphs avoid most of
+  build-02's catalogued wrong merges. Whether it under-merges has not been measured.
+- The floors (0.50, 0.55) were not recalibrated for either model.
+
+## Document-graph extraction (schema version 3)
+
+Runs of `--method document-graph` (prompt `v3`): one JSON per minisite, narrative and
+chronology together, holding an entity inventory and statements with roles
+(`extraction/docgraph.py`). They are read through `extraction/reader.py`; `load.py` does not
+load them yet.
+
+| Folder | Minisite | Model | Params | Entities | Statements | Units with statements | Cost USD |
+|---|---|---|---|---|---|---|---|
+| `dev-v3-smoke` (2026-11-16) | synthetic sample (narrative only) | DeepSeek V4.1 Flash, thinking off | range 2000 | 16 | 22 | 16 of 17 | 0.002 |
+| `dev-v3-smoke` | Carlos Ibáñez del Campo (narrative + chronology) | same | range 2000, 1 retry round | 42 | 99 | 46 of 46 | 0.009 |
+| `dev-v3-01` (2026-11-16) | Carlos Ibáñez del Campo | same, temperature 0 | range 2000, inventory 8000, 1 retry round | 44 | 86 | 44 of 46 | 0.005 |
+| `dev-v3-01` | Gabriela Mistral (narrative + chronology) | same | same | 225 | 214 | 117 of 119 | 0.016 |
+
+Costs are computed from the token counts in `run.calls` at USD 0.098 and 0.294 per million
+input and output tokens (Langfuse session `dev-v3-smoke`).
+
+`dev-v3-smoke` is the first run of the method, made to check that DeepInfra accepts the v3
+answer schemas. It is not a quality run: the prompt has not been adjusted, and Carlos Ibáñez
+del Campo is a development document, not a pilot one. What it shows:
+
+- **The schemas are accepted and followed.** Nine calls, none failed, no item failed
+  validation. Two units the model skipped (44 and 45 of Ibáñez) were answered on the retry.
+- **The prompt cache works across the statements calls**: 87% of the Ibáñez input was served
+  from cache (38,528 of 44,127 tokens).
+- **Output is 17,057 tokens for 7,184 source characters** in Ibáñez. A range of 2,000 source
+  characters needed up to 4,502 output tokens, so the default cap of 8,192 holds with this
+  range size but leaves little room to enlarge it.
+- **25 of the 99 Ibáñez statements have no entity** (`no_entity_argument`), all in the
+  narrative: their participants are unnamed groups and abstractions ("los militares", "la
+  inflación", "las reformas electorales"). They would not be loaded.
+- **13 of its 42 inventory entries are cited by no statement** (`entity_unused`). Most were
+  swallowed by a literal instead of becoming an argument: "la expropiación del periódico La
+  Nación", "la misión militar en El Salvador", "oficial del Estado Mayor". The rule that
+  splits such a phrase (plan 5.5, row 4) is the one the model follows least.
+- **Passives without an agent are written two ways.** The chronology mostly gets them right
+  (`ascender {objeto: Ibáñez, a: "capitán de Ejército"}`, `derrotar {sujeto: Juan Antonio
+  Ríos, objeto: Ibáñez}`), but across the two documents "fue elegido" and "es electo" put
+  the person elected as `sujeto` three times out of four, and "es electo" is normalized once
+  to `elegir` and once to an invented `electar`.
+- **The inventory splits one office in two**, because the text spells it two ways:
+  "Ministro de Interior" and "Ministro del Interior".
+- Other mechanical anomalies are rare: one literal not in its unit, one copied predicate not
+  in its unit, one normalized predicate ending in a marker (`llevar a`).
+
+### dev-v3-01: the development set with the adjusted prompt
+
+The two development minisites after adjusting prompt v3 on Carlos Ibáñez del Campo (four
+runs, Langfuse session `dev-v3-tuning`, outputs not kept) and checking it on Gabriela
+Mistral. `python metrics.py data/output/dev-v3-smoke data/output/dev-v3-01` compares them.
+The prompt is frozen here for the pilot; a change after reading pilot outputs is a new
+prompt version.
+
+What changed in the prompt, each for a defect read in `dev-v3-smoke`:
+
+- A passive without an agent has no `sujeto` and its patient is the `objeto`, with an
+  example. "Fue elegido" and "es electo" are now `elegir {objeto: ...}` every time.
+- A fact in which no entity takes part is not extracted. Statements without any entity went
+  from 25% to 14% in Ibáñez (9% over both documents).
+- A literal does not contain an inventory entity, drops the preposition that introduces it,
+  and is never a pronoun or a relative.
+- Auxiliaries that do not change the fact are dropped ("debió renunciar" is `renunciar`); a
+  negated fact keeps its "no" in the predicate.
+- An entity the text spells two ways is one entry with both forms.
+
+What the runs showed about the method:
+
+- **A long minisite's inventory does not fit one answer.** Gabriela Mistral's reached
+  DeepInfra's limit of 16,384 output tokens unfinished. The inventory is now asked for by
+  stretches of 8,000 source characters, each call seeing what the earlier ones declared;
+  shorter minisites still take one call.
+- **The model sometimes misspells what it copies, from some point of an answer to its end**:
+  "Unibersidad de Florencia", "Pabro Neruda", "Santiado", `fayeser` for "Fallece". It happened
+  in one or two calls of most runs, in different calls of otherwise identical runs, with and without
+  temperature 0 and with the repetition penalties set to neutral, so it is not something the
+  request controls. The checks catch it (`name_not_in_document`, `literal_not_in_unit`,
+  `predicate_text_not_in_unit`), and the method now treats such an answer as failed and asks
+  again. In this run it happened once (unit 36 of Ibáñez) and the retry was clean. This is the
+  same defect `build-deepinfra-01` showed in triples, where nothing detected it.
+- **Cost is output.** DeepInfra bills cached input at about 3% of the input price, and 96% of
+  the input of these runs was cached, so the two minisites cost USD 0.021 together, of which
+  0.019 is output tokens.
+
+What is still wrong after the adjustment, measured over both documents:
+
+- 40 of 300 statements (13%) keep an inventory entity inside a literal ("la expropiación
+  del periódico La Nación"), and 62 of 269 entries (23%) are cited by no statement. The model
+  often writes the noun as a literal and raises its complement (`ascender {a: "capitán", de:
+  Ejército}`) where the rule moves the noun into the predicate: it follows the alternative
+  of the plan's open decision 1 more readily than the rule.
+- Markers are sometimes invented where the text has none: `en` for an apposition ("Nueva
+  York, Estados Unidos"), `a` for an indirect object the text gives as a pronoun ("se le
+  otorga"). `marker_not_in_unit` catches these (5 in Mistral).
+- A fact is sometimes split in two statements that share the verb, each with one complement.
+
+### pilot-v3-01 and pilot-v2-01: the pilot, extraction side
+
+The four pilot minisites (Pedro Aguirre Cerda, Gabriel González Videla, Juan Antonio Ríos,
+*El boxeo en Chile*; 21,712 source characters, 146 units) extracted twice with
+`deepseek-ai/DeepSeek-V4.1-Flash-1017` at temperature 0:
+
+- `pilot-v3-01`: `--method document-graph`, prompt v3 as frozen in `dev-v3-01`. USD 0.021 as
+  reported per call (135,628 input tokens, 79,232 of them cached; 51,155 output).
+- `pilot-v2-01`: the triple baseline with the same sampling (`build-deepinfra-01` used the
+  endpoint's defaults): narratives by `sequential-state`, chronologies by `unit-context`.
+
+`python metrics.py data/output/pilot-v2-01 data/output/pilot-v3-01`:
+
+| Indicator | Triples (v2) | Document graph (v3) |
+|---|---|---|
+| Items | 296 triples | 240 statements |
+| Units with at least one item | 141 | 137 of 146 |
+| Items with three or more participants | 0 (a triple has two) | 78 (32%) |
+| Distinct predicates | 217 | 126 |
+| Predicates that are only a connective | 4 | 0 |
+| Predicates ending in a preposition | 182 (61%) | 1 |
+| Mentions typed OTHER, narratives / chronologies | 6% / 3% | 2% / 3% |
+| Distinct entity names | 222 | 108 in statements, 142 in inventories |
+| Names that contain another name | 64 | 5 |
+| Items without a time anchor | 41 (14%) | 7 (3%) |
+| Output characters per source character | 6.2 | 6.1 |
+| Items with an anomaly | 58 (20%) | 30 statements (12%), 41 entries (26%) |
+
+Against the acceptance criteria of the plan (section 13):
+
+- **Reference cases** (section 6). Obtained: 3 (first degree), 6, 8 (`rivalizar {sujeto, con,
+  por: "el liderazgo", de: Partido Radical}`), 9 (two `nombrar` statements, Francia 1939 and
+  Portugal 1940), 10 ("Fernandito" resolved to Antonio Fernández), 11 (recorded with
+  `no_entity_argument`, not loaded). Cases 1 and 2 agree in predicate and roles, but the
+  office is a literal (`atributo: "embajador"`), not an entity. Partly: 4 ("Don Tinto" is an
+  entity typed OTHER), 7 (the degrees are one literal). Not obtained: 3b (`titularse de
+  abogado`, the noun went into the predicate) and 5 (the Nobel prize and Gabriela Mistral
+  stay inside one literal).
+- **Negative tests**: none appears. No "figura de…" or "viñas" entry, the two December dates
+  are two statements, no predicate is only a connective. One normalized predicate ends in a
+  marker.
+- **Covered units drop by four** (137 against 141), so that criterion is not met. 27
+  statements (11%) have no entity and are not loaded; the prompt now tells the model not to
+  write such facts, which also removes units the triples covered with a generic subject.
+- **Copy anomalies** after retries: none (`literal_not_in_unit`, `marker_not_in_unit`,
+  `predicate_text_not_in_unit` all 0). Seven answers were detected as miscopied and all
+  seven retries were clean.
+- **Still wrong**: 38 inventory entries (24%) cited by no statement, and 27 statements (11%)
+  keep an inventory entity inside a literal: the same two defects as the development set.
+- **Stability** (`pilot-v3-01-repeat`, *El boxeo en Chile* extracted again, USD 0.003): the
+  two inventories are identical (28 names). 16 of the 17 and 18 units with statements are
+  shared, 18 of 22 and 25 unit-and-predicate pairs, and 13 statements are written identically.
+  Temperature 0 does not make the runs equal.
+- **Not reviewed by hand**: the marker sample, the entity and literal sample, and the 15
+  multi-participant units of Pedro Aguirre Cerda one by one.
+
+Cost projected to the corpus: USD 0.005 per pilot minisite and 0.016 for a long one
+(Gabriela Mistral), so the extraction of 991 minisites is on the order of USD 5 to 10.
+
+### The pilot graphs: build C (`pilot-v2-01`) and build D (`pilot-v3-01`)
+
+Both extractions aligned with the same judge (`deepseek-ai/DeepSeek-V4.1-Flash-1017`) and
+embeddings (`BAAI/bge-m3`), floors 0.50 (entities) and 0.55 (predicates), each into an empty
+database of its own; snapshots in `data/snapshots/pilot-v2-01.json.gz` and
+`pilot-v3-01.json.gz`, Langfuse sessions `pilot-v2-01-load` and `pilot-v3-01-load`.
+
+- **Build C**: the triples of `pilot-v2-01` with `load.py --align --aligner corrected` (the
+  vetoes, numbered judges and member-embedding predicate matching, one decision per mention).
+- **Build D**: the document graphs of `pilot-v3-01` (one decision per inventory entry).
+
+`python metrics.py data/snapshots/build-deepinfra-01-bge.json.gz
+data/snapshots/pilot-v2-01.json.gz data/snapshots/pilot-v3-01.json.gz`; the first column is
+the earlier triple build with the first aligner, for the effect of the corrections alone
+(its extraction used the endpoint's default sampling, so it is not the same triples).
+
+| Indicator | build-deepinfra-01 (first aligner) | C: triples, corrected | D: document graph |
+|---|---|---|---|
+| Statements | 292 | 296 | 213 |
+| Entities | 192 | 209 | 106 |
+| typed OTHER | 23 (12%) | 21 (10%) | 5 (5%) |
+| in more than one minisite | 19 | 14 | 13 |
+| Names merged into another entity | 43 | 21 | 2 |
+| Type-crossing merges | 22 | 10 | 0 |
+| Entity decisions that reached the judge | 181 | 151 | 44 |
+| stopped by a veto | - | 20 | 4 |
+| judge matches | 55 | 25 | 2 |
+| Predicates | 175 | 168 | 96 |
+| with several members | 41 | 33 | 10 |
+| used by one statement | 116 | 114 | 57 |
+| Predicate judge errors and invalid keys | 10 | 0 | 0 |
+| Statements that name one entity twice | 7 | 1 | 0 |
+| Judge tokens, input (cached) / output | - | 283,773 (133,888) / 48,025 | 134,161 (46,208) / 20,567 |
+| Alignment cost, from the tokens | - | about USD 0.03 | about USD 0.015 |
+
+What they show:
+
+- **The document graph needs far less alignment.** The inventory already resolves a
+  document's own references, so D asks the entity judge 44 times against 151, and merges
+  almost nothing afterwards (2 names) where C still merges 21. Entities shared between
+  minisites are found about as often (13 against 14), 11 of them by an identical name
+  without the judge; all 11 are right (people, parties, cities).
+- **The corrections work on triples too.** Against the first aligner: no judge error or
+  invalid key (the numbered answer), 20 mentions stopped by a veto, type-crossing merges from
+  22 to 10 and self-referring statements from 7 to 1.
+- **D's two judge matches are both right** ("Corporación de Fomento a la Producción" into
+  "… de la Producción", "Presidente de la República" into "Presidencia de la República"),
+  and its vetoes stopped "gobierno de Pedro Aguirre Cerda" and "gobierno de Arturo
+  Alessandri Palma" from joining the person. Not audited: whether it under-merges.
+- **The entity floor is too low for bge-m3.** In D the 40 judgments whose best candidate
+  scored under 0.80 all answered "new"; the two matches scored 0.84 and 0.97. The floors were
+  not recalibrated.
+- **Predicates stay fragmented in both**: 57 of D's 96 canonical predicates serve one
+  statement. Normalization halves the vocabulary (126 distinct predicates extracted against
+  217) but the judge merges few of them (13 statements).
+- 27 statements of `pilot-v3-01` are not in D because no entity takes part in them.
+
+### pilot-v2-01-first: the same triples with the first aligner
+
+Build C's 296 triples aligned again with `load.py --align --aligner first` into an empty
+database (same judge, bge-m3, same floors; Langfuse session `pilot-v2-01-load-first`; snapshot
+`data/snapshots/pilot-v2-01-first.json.gz`), so that the first and corrected aligners can be
+compared on identical input. It replaces `build-deepinfra-01-bge` as the first column of the
+report's table 5.2, which came from another extraction.
+
+| | First aligner | Corrected (build C) |
+|---|---|---|
+| Entities | 193 | 209 |
+| Names merged into another entity | 33 | 21 |
+| Type-crossing merges | 21 | 10 |
+| Entity decisions sent to the judge | 171 | 151 |
+| Canonical predicates (used once) | 194 (146) | 168 (114) |
+| Statements whose predicate judge failed | 43 | 0 |
+| Statements that name one entity twice | 0 | 1 |
+| Alignment cost, from the tokens | about USD 0.06 | about USD 0.03 |
+
+- The predicate judge ran away after copying a hex key 96 times (1,024-token answers); 42
+  decisions still failed after the retry and one returned an invalid key. Those answers are
+  about half of the build's cost.
+- The one self-referring statement of build C is a quantity extracted as an entity ("663.777
+  a 722.170 matriculados") that the judge merged into "matrícula total en todos los niveles
+  educativos"; the number veto needs numbers on both sides.
+- With bge-m3 the judge rarely merges below a similarity of 0.70 with either aligner: 5 of 91
+  entity judgments between 0.50 and 0.70 here, 2 of 128 in builds C and D together, against
+  27 of 109 in build-02 (OpenAI embeddings).
+
+## The corpus
+
+`corpus.py` (2026-11-18) collected the 991 minisites of the site's listing by format into
+`data/corpus/`: 5,617,803 characters (3.60 million of presentations, 2.02 million of
+chronologies), 17,533 chronology entries and 16,081 links written by the site's editors.
+A minisite has a median of 5,174 characters (p90 8,011, longest 38,214).
+
+### corpus-v3-01: a connected sample of 60 minisites
+
+The first build from the corpus texts: the 60 minisites of `batch.py --around 3647 3430
+3486 100580 3429 3323 --size 60`, the four pilot and two development minisites grown along
+the editors' links. That makes one region of the site, Chilean political history from the
+1830s to the 2000s (presidents, parties, Congress, labour and social movements, the Central
+Bank, CORFO, the agrarian reform); the list is in `batch.jsonl`.
+
+**Extraction.** `batch.py --run corpus-v3-01 --around ... --size 60 --budget 0.60 --workers 6
+--model deepseek-ai/DeepSeek-V4.1-Flash-1017`: the method, prompt (v3), model and parameters
+of `pilot-v3-01`. 60 of 60 written, none failed, USD 0.288 as reported per call (2,614,561
+input tokens, 2,289,920 of them cached; 849,713 output), that is USD 0.77 per million source
+characters. A minisite took a median of 77 s (p90 148 s, longest 328 s); the 60 took 15.5
+minutes, 6 at a time. DeepInfra's prices fitted exactly to the per-call costs: USD 0.098 per
+million uncached input tokens, 0.0029 cached, 0.294 output.
+
+`python metrics.py data/output/pilot-v3-01 data/output/corpus-v3-01`:
+
+| Indicator | pilot-v3-01 | corpus-v3-01 |
+|---|---|---|
+| Minisites, source characters | 4, 21,712 | 60, 372,814 |
+| Units with at least one statement | 137 of 146 (94%) | 2,247 of 2,334 (96%) |
+| Statements | 240 | 4,007 |
+| with three or more participants | 78 (32%) | 1,052 (26%) |
+| Distinct normalized predicates | 126 | 953 |
+| only a connective / ending in a marker | 0 / 1 | 0 / 20 |
+| Without a time anchor | 7 (3%) | 464 (12%) |
+| Without any entity (not loaded) | 27 (11%) | 953 (24%) |
+| With an inventory entity inside a literal | 27 (11%) | 691 (17%) |
+| Inventory entries cited by no statement | 38 (24%) | 455 (18%) |
+| Output characters per source character | 6.1 | 5.9 |
+| Failed calls or items (miscopied, cut at the token limit) | 7 (7, 0) | 92 (90, 2) |
+
+- **A quarter of the statements name no entity**, against a tenth in the pilot. They gather
+  in thematic minisites (Inflación en Chile 24 of 41, La Reforma Agraria 30 of 54, Banco
+  Central de Chile 43 of 78); biographies have almost none (Luis Emilio Recabarren 0 of 63,
+  Juan Antonio Ríos 1 of 81). A fact about a process or an institution without a proper name
+  has no entity to attach to, and is not loaded.
+- **One minisite lost its inventory to a retry.** For «Elecciones, sufragio y democracia en
+  Chile» the first inventory answer had 35 names written in the text and 4 the text writes
+  another way (completed names such as «Partido Comunista», from «partidos Comunista y
+  Socialista»), so it counted as miscopied and was asked again; the retry returned one entity
+  and was kept. 91 of the minisite's 103 statements have no entity. 9 of the 60 inventories
+  had a retry and this was the only one that came back worse. Fixed after this run (commit
+  a40133c keeps the attempt with the most names written in the document); this run keeps
+  its output as extracted.
+- **Two answers were cut at 16,384 tokens** (a statements call of the MIR and of the
+  Partido Comunista); their units were asked again in smaller ranges and none was left
+  unanswered.
+- **Stability.** Four minisites have the same text here and in `pilot-v3-01` or `dev-v3-01`
+  (Aguirre Cerda, González Videla, Ríos, Mistral), so they were extracted twice with the same
+  model, prompt and parameters. The same units have statements (35 of 36, 42 of 42, 41 of 42,
+  117 of 117), about 90% of the pairs of unit and normalized predicate recur, 58% to 76% of
+  the statements are written identically, and the inventories share 85% to 98% of their
+  names.
+
+**Graph.** `load.py --align --judge-model deepseek-ai/DeepSeek-V4.1-Flash-1017 --entity-floor
+0.70 --predicate-floor 0.60 --session corpus-v3-01-load data/output/corpus-v3-01`, bge-m3,
+into an empty database of its own (container `memoria-neo4j-corpus-v3-01`, Bolt on 7694),
+sequentially (the judge look-ahead came after it); snapshot
+`data/snapshots/corpus-v3-01.json.gz` (19.8 MB). 61 minutes for the 60 documents, about one
+minute each, almost all of it waiting on the judge. Judge tokens: entities 450,858 input
+(157,824 cached) and 61,942 output; predicates, with the redefinition of 80, 689,301
+(183,168) and 106,102: about USD 0.13 at the fitted prices, so the sample cost USD 0.42 in
+all, extraction included.
+
+`python metrics.py data/snapshots/pilot-v3-01.json.gz data/snapshots/corpus-v3-01.json.gz`:
+
+| Indicator | D: pilot-v3-01 | corpus-v3-01 |
+|---|---|---|
+| Sources, statements | 4, 213 | 60, 3,051 |
+| Entities | 106 | 1,264 |
+| in more than one minisite | 13 | 287 (23%) |
+| typed OTHER | 5 (5%) | 27 (2%) |
+| Names merged into another entity | 2 | 117 |
+| Type-crossing merges | 0 | 6 |
+| Entity decisions: exact / judged (matched) / below the floor / vetoed | 13 / 44 (2) / 42 / 4 | 725 / 412 (121) / 891 / 50 |
+| Predicates (several members, used once) | 96 (10, 57) | 591 (80, 298) |
+| Statements by predicate route: exact / judge:match / judge:new | 65 / 13 / 131 | 2,180 / 167 / 676 |
+| Statements that name one entity twice | 0 | 3 |
+| Entities joined by an identical name across minisites | 11 | 247 |
+
+`python eval_links.py data/output/corpus-v3-01 data/snapshots/corpus-v3-01.json.gz`, the
+editors' links as reference (`pilot-v3-01`: 13 of 13 pairs):
+
+| | |
+|---|---|
+| Links followed (minisite, article, object) / reaching an inventory entry / a graph entity | 677 / 492 / 370; 555 / 284 / 248; 14 / 7 / 7 |
+| Pairs of mentions in different minisites linked to the same page, on one entity | 1,196 of 1,340 (89%) |
+| Pages linked from several minisites whose mentions all reached one entity | 82 of 102 (80%) |
+| Entities reached from different pages in different minisites (to read) | 34 |
+
+- **Alignment across minisites works mostly by identical names**: 725 entity decisions took
+  the exact route against 121 judge matches, and 247 entities joined minisites that way.
+  Most are right (people, places, parties, laws), but the list holds the case of decision
+  4: generic short names merge without the judge, «Golpe de Estado», «Junta Militar»,
+  «reforma educacional», «Ministro del Interior», so different coups or juntas can be one
+  node. Not yet measured how many.
+- **The misses against the editors' links are few and specific**: «Presidente de la
+  República» is split between «Presidencia de la República» and «Presidente de la República
+  de Chile», «Congreso» between «Congreso Nacional» and «Congreso Pleno», and some minisites
+  inventoried «Escuela de Derecho de la Universidad de Chile» where the editor linked the
+  university. The 34 entities reached from two pages are mostly a minisite and an article
+  inside another about the same subject (Arturo Alessandri Palma, 3307 and 91957).
+- **The floors.** Entity judgments match more often the higher the similarity: 18% between
+  0.70 and 0.75, 31% between 0.80 and 0.85, 77% from 0.95. The 0.70 floor spared 729 judge
+  calls between 0.50 and 0.70 (412 were made); at the pilot's rate there (about 2%) that is
+  some 15 merges missed. Predicate matches stay between 12% and 25% in every band from 0.60
+  up, so the similarity does not separate them and the 0.60 floor stays.
+- **Speed is the judge's.** At a minute per document the full corpus would take some 16
+  hours to align; `load.py --judge-workers` (commit 04e3d9a) sends a document's judge calls
+  ahead and keeps the sequential decisions.
+
+### corpus-v3-01 extended to 400 minisites
+
+The same run continued: `batch.py --run corpus-v3-01 --around 3647 3430 3486 100580 3429
+3323 --size 400 --budget 2.15 --workers 8 --model deepseek-ai/DeepSeek-V4.1-Flash-1017`. The
+greedy selection is the same at any size, so its first 60 are the sample above and the batch
+skipped them; 983 of the 991 minisites are reachable this way, so a full run continues the
+same command with `--size 991` (and the 8 unreachable with no `--around`). Beyond political
+history the 400 reach literature, the arts, education, the colonial period and regions.
+
+**Extraction of the 340 new minisites**: 340 of 340 written, none failed, USD 1.572 (2,056,701
+characters, USD 0.76 per million), median 73 s each (p90 132 s), 62 minutes 8 at a time. They
+ran with the fixed inventory retry (commit a40133c): 29 of their inventory answers counted as
+miscopied, and in 6 minisites the retry came back worse and the earlier answer was kept
+(`run.params.inventory_kept_earlier`), each of which would otherwise have lost most of its
+entities. The first 60 keep the outputs of the earlier code, «Elecciones, sufragio y
+democracia en Chile» among them.
+
+`python metrics.py data/output/pilot-v3-01 data/output/corpus-v3-01`, all 400:
+
+| Indicator | pilot-v3-01 | corpus-v3-01 (400) |
+|---|---|---|
+| Source characters | 21,712 | 2,430,195 |
+| Units with at least one statement | 137 of 146 (94%) | 14,411 of 15,140 (95%) |
+| Statements | 240 | 25,689 |
+| with three or more participants | 78 (32%) | 7,816 (30%) |
+| Distinct normalized predicates | 126 | 2,578 |
+| only a connective / ending in a preposition | 0 / 1 | 4 / 167 (1%) |
+| Without a time anchor | 7 (3%) | 4,720 (18%) |
+| Without any entity (not loaded) | 27 (11%) | 4,275 (17%) |
+| With an inventory entity inside a literal | 27 (11%) | 3,836 (15%) |
+| Inventory entries (cited by no statement) | 159 (38) | 18,892 (3,155) |
+| Units left unanswered after retries | 0 | 22 |
+| Failed calls or items (miscopied, cut at the token limit) | 7 (7, 0) | 495 (487, 8) |
+| Cost USD | 0.021 | 1.860 |
+
+The structure holds over the wider sample; what changes with the kind of minisite is the
+time anchor (18% unanchored, against 12% in the 60 political ones: essays on literature and
+the arts date fewer of their facts) and the share of statements without an entity (17%,
+against 24%: the 340 include more biographies).
+
+**Graph of the 400.** The load continued in the same database (`load.py --align ...
+--entity-floor 0.70 --predicate-floor 0.60 --judge-workers 8 --session corpus-v3-01-load
+data/output/corpus-v3-01`), skipping the 60 documents already loaded. It took three
+processes: the network dropped after 278 documents (an embedding call failed past the
+client's retries, and the process's judge tokens were lost with it), and the second was
+stopped after 17 to add request timeouts (commits a527797, ce659ba). Each resumed where the
+last stopped; a document caught between its decisions and its statements finished keeping
+its first decisions. The 340 took a median of 17 s each (p90 83 s, network trouble
+included), against about 60 s for the 60 loaded sequentially: 206 minutes in all. The judge
+look-ahead used 591 of the 611 calls it sent ahead. The last process (45 documents and the
+redefinition of 265 predicates) spent USD 0.077 on the judges (entities 550,449 input tokens,
+216,192 cached, 76,753 output; predicates 167,173, 37,888 and 29,003). The two earlier ones
+did not print their tokens (load.py now does however a load ends); at the per-document cost
+of the last process and of the 60-minisite load (USD 0.0015 to 0.0021), aligning the 340
+cost about USD 0.5 to 0.7, and the 400-minisite build about USD 2.5 in all.
+
+Snapshot without vectors: `data/snapshots/corpus-v3-01-400.json.gz` (6.3 MB). The full one,
+`corpus-v3-01-400-full.json.gz` (100.8 MB, over GitHub's limit for one file), stays outside
+git with the database; continuing to align onto this graph needs one of the two.
+
+`python metrics.py data/snapshots/pilot-v3-01.json.gz data/snapshots/corpus-v3-01.json.gz
+data/snapshots/corpus-v3-01-400.json.gz`:
+
+| Indicator | D: pilot | 60 | 400 |
+|---|---|---|---|
+| Sources, statements | 4, 213 | 60, 3,051 | 400, 21,404 |
+| Entities | 106 | 1,264 | 8,047 |
+| in more than one minisite | 13 | 287 (23%) | 2,018 (25%) |
+| typed OTHER | 5% | 2% | 2% |
+| Names merged into another entity | 2 | 117 | 856 |
+| Type-crossing merges | 0 | 6 | 91 |
+| Entity decisions: exact / judged (matched) / below the floor / vetoed | 13 / 44 (2) / 42 / 4 | 725 / 412 (121) / 891 / 50 | 6,745 / 3,655 (910) / 4,981 / 288 |
+| Canonical predicates (several members, used once) | 96 (10, 57) | 591 (80, 298) | 1,535 (265, 676) |
+| Statements whose predicate matched exactly | 65 (31%) | 2,180 (71%) | 19,049 (89%) |
+| Statements that name one entity twice | 0 | 3 | 25 |
+
+`python eval_links.py data/output/corpus-v3-01 data/snapshots/corpus-v3-01-400.json.gz`:
+
+| | 60 | 400 |
+|---|---|---|
+| Pairs of mentions in different minisites linked to the same page, on one entity | 1,196 of 1,340 (89%) | 18,986 of 21,073 (90%) |
+| Pages linked from several minisites whose mentions all reached one entity | 82 of 102 (80%) | 502 of 632 (79%) |
+| Entities reached from different pages in different minisites (to read) | 34 | 218 |
+
+- **The agreement with the editors holds at seven times the size**, and the predicate
+  vocabulary converges: nine statements in ten find their canonical predicate by the exact
+  normalized form, and the judge is asked about fewer and fewer.
+- **Identical names keep joining different things**: «Revista de Santiago» of 1848-1855,
+  of 1872-1873 and of 1899 are one entity, three journals of one name. 91 type-crossing
+  merges are to be read. Decision 4's remedy (exact matches whose descriptions or dates
+  disagree go to the judge) is what this calls for.
+- **The floors.** Entity judgments match more often the higher the similarity: 8% between
+  0.70 and 0.75, 27% between 0.80 and 0.85, 75% from 0.95. The 0.70 floor spared 4,701 judge
+  calls between 0.50 and 0.70; at the pilot's rate below 0.70 (about 2%) that is on the order
+  of a hundred merges missed.
+- **The rest of the corpus** (591 minisites, 3.19 million characters) would cost about USD
+  2.4 to extract (some 90 minutes, 8 at a time) and USD 0.9 to 1.2 to align (3 to 4 hours
+  with the look-ahead): the same two commands with `--size 991`, then once without
+  `--around` for the 8 minisites no link reaches.
+
+### corpus-v3-01: the whole corpus
+
+**Extraction of the last 591 minisites**: `batch.py --run corpus-v3-01 --budget 4.60 --workers
+6 --model deepseek-ai/DeepSeek-V4.1-Flash-1017` (no `--around`: every minisite of the
+manifest, the 400 done skipped). USD 2.39 (3.2 million characters), median 63 s a minisite.
+It ran in four processes. The network hung requests for the client's default 600 s (a
+minisite in eight took over ten minutes), so the client now gives up after 300 s and retries
+8 times (commits 0295b13, 53be9bc); and DeepInfra answered «Model busy, retry later» (429)
+past those retries, at 12 workers and again at 6, so a rate-limited minisite now goes back
+in the queue and the batch pauses a minute instead of stopping. 20 attempts failed, 18 of
+them for a busy model, and none was written: each was extracted whole later.
+
+All 991, `python metrics.py data/output/corpus-v3-01`: 5,619,779 characters; 34,023 of
+35,929 units (95%) with statements, 58 left unanswered after retries; 58,354 statements,
+17,273 (30%) with three or more participants; 4,231 distinct normalized predicates, 13 only
+a connective and 401 (1%) ending in a preposition; 12,811 (22%) without a time anchor; 11,133
+(19%) without any entity and 8,854 (15%) with an inventory entity inside a literal; 42,557
+inventory entries, 7,063 cited by no statement. 90 inventory answers counted as miscopied,
+and in 15 minisites the earlier answer was kept (the fix of a40133c). USD 4.245 for the
+whole extraction (38.8 million input tokens, 86% cached; 12.3 million output), USD 0.76 per
+million source characters.
+
+**The graph of the whole corpus.** The same database, loaded in three more passes (the first
+alongside the extraction, the last two after it; `--judge-workers` 12 and then 10). Requests
+kept hanging on the connection: a judge call waited its 120 s timeout in about one document
+of three, so the timeouts came down to 45 s for judges and 30 s for embeddings (commit
+3ea8c99) and the pass was resumed. Each pass resumed where the last stopped. The last pass
+also relabelled every merged predicate (451), and the document-graph aligner now records how
+many members a label covers (commit 6f0451f; before it, every load relabelled them all
+again). Judge tokens of the last pass, 276 documents and 451 labels: entities 3,031,841 input
+(1,102,976 cached), 416,767 output; predicates 583,191 (147,840), 92,531: USD 0.385. The
+first of these passes, 121 documents and 309 labels, USD 0.179. Three of the seven load
+processes of this build stopped before printing their tokens; at the others' per-document
+cost (USD 0.0012 to 0.0021) aligning the 991 cost about USD 1.6, and the whole build about
+USD 5.9 with the extraction.
+
+68,811 nodes and 212,649 relationships; the store takes 481 MB with the vectors and their
+indexes. Snapshots: `data/snapshots/corpus-v3-01-991.json.gz` without vectors (14.3 MB,
+committed) and `corpus-v3-01-991-full.json.gz` (214 MB, outside git).
+
+| Indicator | 400 | 991 |
+|---|---|---|
+| Sources, statements | 400, 21,404 | 990, 47,199 |
+| Entities | 8,047 | 18,216 |
+| in more than one minisite | 2,018 (25%) | 4,369 (24%) |
+| typed OTHER | 2% | 4% |
+| Names merged into another entity | 856 | 1,983 |
+| Type-crossing merges | 91 | 253 |
+| Entity decisions: exact / judged (matched) / below the floor / vetoed | 6,745 / 3,655 (910) / 4,981 / 288 | 15,114 / 9,308 (2,119) / 10,280 / 712 |
+| Canonical predicates (several members, used once) | 1,535 (265, 676) | 2,406 (451, 1,132) |
+| Statements whose predicate matched exactly | 19,049 (89%) | 43,442 (92%) |
+| Statements that name one entity twice | 25 | 50 |
+
+One minisite has no Source: none of its statements names an entity.
+
+`python eval_links.py data/output/corpus-v3-01 data/snapshots/corpus-v3-01-991.json.gz`:
+
+| | 60 | 400 | 991 |
+|---|---|---|---|
+| Pairs of mentions in different minisites linked to one page, on one entity | 89% of 1,340 | 90% of 21,073 | 85% of 52,069 |
+| Pages linked from several minisites whose mentions all reached one entity | 80% of 102 | 79% of 632 | 77% of 1,148 |
+
+- **The pair figure is dominated by hubs**: 48% of the 7,995 missed pairs come from one
+  page, Universidad de Chile, where 150 mentions reached the university and 9 an entry
+  written around its name («Escuela de Derecho de la Universidad de Chile»). The per-page
+  figure is the one to report.
+- **The splits that are alignment's own**: «Universidad Católica», «Pontificia Universidad
+  Católica de Chile» and «Universidad Católica de Chile» are three entities; «Alone» and
+  «Hernán Díaz Arrieta», a pseudonym and its author, two; «golpe de Estado de 1973» and the
+  generic «Golpe de Estado», two.
+- **Homonyms by identical name**: 3,687 of the 4,369 entities in several minisites were
+  joined at least once by the exact route. 660 have mentions dated more than 20 years
+  apart, most of them long-lived things (cities, institutions, people); among the 97 works
+  and 17 events flagged are true homonyms («Obras completas» of different authors, «Gaceta
+  de Chile» of 1818 and of 1955, the juntas of 1924 and 1925).
+
+**On Aura (2026-11-19).** `snapshot.py import data/snapshots/corpus-v3-01-991.json.gz --to
+aura --reset`: 406 s, every count matching, replacing build-02 there. The instance had been
+paused, not deleted: a paused instance does not resolve in DNS. The role query of the plan
+(section 11) answers, e.g. Salvador Allende names Augusto Pinochet Comandante en Jefe del
+Ejército de Chile (1973-08-23); the canonical predicate is «designar», whose members also
+show the residue of the extraction («nombar», «>designar»).
+
+**Status (2026-11-24).** Kept as built: this is the report's first full run, and no
+correction pass is applied to it (git tag `corpus-v3-01`). The graph has 990 sources for
+991 minisites: «Hombres proletarios» names one entity in its inventory, and none of its 16
+statements cites it, so nothing of it is loaded. Queries for showing it are in
+`DEMO/queries/showcase.cypher`. Two pictures of it are in `data/figures/`
+(`overview_figure.py`): `corpus-v3-01-entidades.png` (the main component, 13,905 of the
+18,216 entities, linked when they share a statement) and `corpus-v3-01-afirmaciones.png`
+(42,086 statements and the same entities, as stored).
+
+What it showed about the process is what the revision fixes before the final runs
+(`REVISION_PLAN.md`, section 1):
+- identical names join without the judge: 1,518 entities in several minisites were joined
+  only that way, «Aurora de Chile» of 1812 and of 1938 among them;
+- names below the similarity floor never reach the judge («Pinochet»);
+- a predicate form joins a cluster for good after one judgment: 393 «asumir» and 84
+  «volver» sit under the label «reasumir»;
+- chronology entries lend their date to incidental facts.
+
+## The revised process (2026-11-24)
+
+The process after the revision of `REVISION_PLAN.md` (sections 7 and 8): extraction prompt
+v4 with three new checks, alignment prompts v4 with candidates by name and no exact route,
+predicates bound per document, and the triple method. Validated on the 60 minisites of the
+first corpus-v3-01 stage (`batch.py --around 3647 3430 3486 100580 3429 3323 --size 60`),
+each graph in a container of its own, against snapshot `corpus-v3-01.json.gz` of the same 60.
+Everything below cost about USD 2.1: extraction 0.70 (four runs), alignment about 1.23 (three
+loads), a judge replay 0.12, and about 0.08 for a first realignment attempt stopped early.
+
+### realign-v4-60: the saved corpus-v3-01 extractions, realigned
+
+The 60 extraction files of corpus-v3-01 as they are, loaded with the revised aligner (floors
+0.50 and 0.60, `--judge-workers 8`) in the order of the first load: it isolates the
+alignment changes. Snapshot `data/snapshots/realign-v4-60.json.gz`. Judge tokens: entities
+2,486,943 input (1,019,648 cached) and 274,845 output; predicates 1,276,266 (681,344) and
+194,250: about USD 0.35, against 0.13 for the first load. 60 documents in 36 minutes (B: 39).
+
+- **Every entity decision reached the judge or a veto** (1,855 judged against 412); 647 had
+  an identical-name candidate, 61 a candidate found by name. The look-ahead took 1,843 of
+  the 1,855 answers sent ahead. (Its first attempt took them almost never: the prompts
+  showed counts that changed inside a document; fixed before this load, commit 800dd83.)
+- **Homonyms are now kept apart** (names held by several entities of one type: 0 → 7): the
+  Junta de Gobierno of 1810 and of 1932; the Junta Militar of 1924–1925 and the junta of
+  1973 (which held 11 entries as one node before); Germán Riesco Errázuriz the president and
+  his son; the Código del Trabajo of 1931 and the laws of 1924; the laws of descanso
+  dominical of 1907 and 1917; the Partido Nacional Fascista of Italy and of Chile. Two were
+  false splits of long-lived parties (Partido Liberal, Partido Demócrata), described from
+  different decades; the judge rule was narrowed for it (commit dfa6c34, below).
+- **«Pinochet»**: the 12 entries that name the dictator now land on Augusto José Ramón
+  Pinochet Ugarte; corpus-v3-01 had a separate «Pinochet».
+- **Predicates.** «asumir» is its own canonical predicate (87 statements; in corpus-v3-01
+  they were labelled «reasumir»), «volver» joined «regresar», no label is a non-member (8
+  before), and clusters mixing predicates with and without a direct object went from 5 to 3.
+- **Against the editors' links** (`eval_links.py data/output/corpus-v3-01 ...`): pairs on
+  one entity 89% → 91%, pages whole 80% → 83% (tight links 85% → 87%), and the candidates
+  for wrong merges stay at 34.
+
+### validation-v4-60: the revised process end to end
+
+`batch.py --run validation-v4-60 --around ... --size 60 --budget 0.60 --workers 8`, prompt
+v4: 60 of 60 written, USD 0.314 (corpus-v3-01: 0.288; inventory 0.085, statements 0.183,
+retries 0.046), median 114 s per minisite. Then loaded as above, snapshot
+`data/snapshots/validation-v4-60.json.gz`, judge tokens about USD 0.38.
+
+Extraction, against corpus-v3-01 on the same 60:
+
+| Indicator | corpus-v3-01 | validation-v4-60 |
+|---|---|---|
+| Statements | 4,007 | 4,041 |
+| without any entity (not loaded) | 953 | 666 |
+| of those, with an entity inside a literal | 340 | 49 |
+| with an entity inside a literal | 691 | 407 |
+| Narrative statements without time | 437 of 2,162 | 327 of 2,153 |
+| Inventory entries cited by no statement | 470 of 2,580 | 355 of 2,579 |
+| Entries with known_as | — | 66 |
+| Units with statements | 2,247 | 2,226 |
+| Not an infinitive / ending in a marker | 7 / 20 | 1 / 13 |
+| Failures (kind) | miscopied 90, length 2 | entity_in_literal 252, miscopied 55 |
+| USD | 0.288 | 0.314 |
+
+- **The literal correction recovers most of what was lost**: of 227 units asked again for
+  an entity left in a literal, 197 came back with nothing lost. 21 units now state nothing:
+  20 of them had nothing loadable before either, and the rest are evaluations («la CORFO
+  constituyó una experiencia exitosa»), which rule A4 leaves out.
+- **But some retries put the entity in place of the phrase that named it** («establecer la
+  autonomía del Banco Central» → establecer {objeto: Banco Central}). The correction text
+  was sharpened after this run (commit 192bef8) and checked on the 10 minisites with the
+  most retries (`validation-v4-correction`, USD 0.055): units recovered 76 of 87 → 49 of 76,
+  the drift pattern among them 51% → 33%, and loadable statements 547 → 527 (corpus-v3-01:
+  462). Fewer facts, more faithful ones: the sharper text is the one kept.
+- **known_as** is used sparingly and sensibly: «Pinochet» → «Augusto Pinochet», «CORFO» ↔
+  «Corporación de Fomento de la Producción», «Convención» → «Convención del Partido Radical
+  de 1936».
+- **The incidental dates of G4** hardly occur in this political sample (5 participle facts).
+  `validation-v4-g4` reran the 12 minisites of corpus-v3-01 with the most of them (USD 0.069):
+  «Braulio Arenas, nacido en La Serena» no longer takes 1984; of the other 7 facts whose date
+  changed, all went from the entry's day to its year («La chica del Crillón, dirigida por
+  Jorge Délano»: 1941-07-22 → 1941), none to a wrong date.
+
+Graph, `python metrics.py data/snapshots/corpus-v3-01.json.gz data/snapshots/realign-v4-60.json.gz data/snapshots/validation-v4-60.json.gz`:
+
+| Indicator | corpus-v3-01 | realign-v4-60 | validation-v4-60 |
+|---|---|---|---|
+| Statements, entities, predicates | 3,051, 1,264, 591 | 3,051, 1,249, 585 | 3,373, 1,315, 645 |
+| Entities in more than one minisite | 287 | 298 | 301 |
+| Entity decisions that reached the judge | 412 | 1,855 | 1,972 |
+| Names held by several entities of one type | 0 | 7 | 12 |
+| Type-crossing merges | 6 | 7 | 3 |
+| Predicate labels that are no member | 8 | 0 | 0 |
+| Facts in two or more texts, times not overlapping | 40 of 199 | 43 of 214 | 49 of 231 |
+| Editors' links: pairs, pages whole | 89%, 80% | 91%, 83% | 90%, 81% |
+
+- 322 more statements reach the graph from the same texts (+11%), almost all of them facts
+  the literals had swallowed.
+- Of the 12 names kept apart, the new ones are right or defensible (the Alianza Liberal of
+  the 1870s and of the 1920s; Antofagasta as region, province and city; Pisagua as port and
+  as prison camp) except the Partido Demócrata and the Partido Conservador Social Cristiano;
+  this load ran before the judge rule was narrowed.
+- 8 statements name one entity twice (3 before), 6 of them in the MIR's chronology, where
+  the model cited one entry in two roles («pasar {sujeto: MIR, a: MIR}» for «pasa a la
+  clandestinidad»): an extraction slip, not a merge.
+
+### The judge rule on long-lived entities, replayed
+
+After the two false splits, the rule that a different era tells homonyms apart was narrowed
+to founding, birth and publication dates, authors, places and kinds of thing (commit
+dfa6c34). Replayed on the 652 judgments of realign-v4-60 whose candidates included the
+entry's identical name (from Langfuse, USD 0.12): asked again with its own prompt, the judge
+repeats 650; it had kept only 9 of the 652 apart. Under the new rule two answers change: the
+Partido Demócrata is joined, and one Partido Conservador Social Cristiano stays apart from a
+same-named entity its description misdates.
+
+### validation-triples-60: the triple method on the same 60
+
+`batch.py --run validation-triples-60 --triples-from validation-v4-60 --around ... --size 60
+--budget 0.40 --workers 6`: step 2 as triples (prompt triples-v4), step 1 taken from
+validation-v4-60's inventories. 60 of 60 written, USD 0.258 (plus the paired run's 0.085 of
+inventory). Loaded as the others (55 minutes; judge tokens about USD 0.50); snapshot
+`data/snapshots/validation-triples-60.json.gz`. The two graphs differ only in what step 2
+may write.
+
+`python metrics.py data/output/validation-v4-60 data/output/validation-triples-60` and the
+snapshots:
+
+| Indicator | document graph (validation-v4-60) | triples (validation-triples-60) |
+|---|---|---|
+| Items extracted | 4,041 statements | 5,363 triples |
+| with three or more participants | 1,154 (29%) | 0 |
+| Units with at least one | 2,226 (95%) | 2,258 (97%) |
+| Distinct normalized predicates | 936 | 1,820 |
+| ending in a preposition | 13 | 2,142 (40%) |
+| Unanchored in time | 362 (9%) | 694 (13%) |
+| Without any entity (not loaded) | 666 (16%) | 760 (14%) |
+| Inventory entries cited by none | 352 (14%) | 289 (11%) |
+| Output characters per source character | 6.1 | 7.0 |
+| In the graph: statements, entities | 3,373, 1,315 | 4,593, 1,330 |
+| Canonical predicates (used once) | 645 (333) | 1,035 (544) |
+| Facts in two or more texts, times not overlapping | 49 of 231 (21%) | 75 of 287 (26%) |
+| Editors' links: pairs, pages whole | 90%, 81% | 91%, 84% |
+| USD: extraction, alignment | 0.314, ≈0.38 | 0.258 (+0.085), ≈0.50 |
+
+- **What the triple cannot hold, it splits or loses.** «senador por Tarapacá» becomes
+  `ser elegido {objeto: "senador"}` and `ser elegido {objeto: Tarapacá}`; the 29% of
+  statements with three or more participants become two or more triples each, and the link
+  between the non-subject participants is gone.
+- **The predicate vocabulary doubles** (the preposition joins the predicate, and the voice
+  follows each triple's subject), so canonicalization works twice as hard: 2,005 predicate
+  judgments against 1,032, and 60% more canonical predicates, more of them used once.
+- **Time anchoring is worse** (13% unanchored against 9%), and more repeated facts disagree.
+- **Entity alignment is as good or slightly better**: the triples cite more inventory entries,
+  so more of the editors' links reach the graph, and pairs and pages score a point or three
+  higher. The comparison of identity is fair: same inventories, same aligner.

@@ -1,0 +1,298 @@
+{
+  "_comment": "Catalogue of the graph snapshots in data/snapshots. Counts and methods are read from the files; versions, floors and costs come from the pipeline's EXPERIMENTS.md (docs/reference/pipeline). New graphs from the pipeline get an entry here.",
+  "graphs": [
+    {
+      "name": "corpus-v3-01",
+      "file": "data/snapshots/corpus-v3-01-991.json.gz",
+      "full_file": "data/snapshots/full/corpus-v3-01-991-full.json.gz",
+      "runs": "data/runs/corpus-v3-01",
+      "text_root": "data/corpus/text",
+      "status": "built; frozen as the report's first full run, never modified",
+      "description": "The whole corpus as a document graph: the first full run, a single pass with no correction afterwards (git tag corpus-v3-01 in the pipeline repo).",
+      "minisites": 991,
+      "extraction": {
+        "prompt_version": "v3",
+        "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "usd": 4.245
+      },
+      "alignment": {
+        "align_prompt_version": "v3",
+        "judge": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "embeddings": "BAAI/bge-m3",
+        "floors": {
+          "entity": 0.7,
+          "predicate": 0.6
+        },
+        "exact_name_route": true,
+        "usd_estimate": 1.6
+      },
+      "counts": {
+        "Source": 990,
+        "Entity": 18216,
+        "Predicate": 2406,
+        "Statement": 47199,
+        "relationships": 212649
+      },
+      "has_embeddings": false,
+      "extraction_method": [
+        "document-graph"
+      ],
+      "extraction_model": [
+        "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+      ],
+      "doc_parts": {
+        "presentacion": 22788,
+        "cronologia": 24411
+      },
+      "exported_at": "2026-11-19T06:14:59+00:00"
+    },
+    {
+      "name": "corpus-v3-01-60",
+      "file": "data/snapshots/corpus-v3-01.json.gz",
+      "full_file": null,
+      "runs": "data/runs/corpus-v3-01 (the 60 of batch.py --around 3647 3430 3486 100580 3429 3323 --size 60)",
+      "text_root": "data/corpus/text",
+      "status": "built; the first stage of corpus-v3-01, kept as the baseline the validation compares against",
+      "description": "The first 60 minisites of corpus-v3-01 (Chilean political history, grown along the editors' links from the pilot), as loaded before the rest.",
+      "minisites": 60,
+      "extraction": {
+        "prompt_version": "v3",
+        "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "usd": 0.288
+      },
+      "alignment": {
+        "align_prompt_version": "v3",
+        "judge": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "embeddings": "BAAI/bge-m3",
+        "floors": {
+          "entity": 0.7,
+          "predicate": 0.6
+        },
+        "exact_name_route": true,
+        "usd_estimate": 0.13
+      },
+      "counts": {
+        "Source": 60,
+        "Entity": 1264,
+        "Predicate": 591,
+        "Statement": 3051,
+        "relationships": 13100
+      },
+      "has_embeddings": true,
+      "extraction_method": [
+        "document-graph"
+      ],
+      "extraction_model": [
+        "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+      ],
+      "doc_parts": {
+        "presentacion": 1447,
+        "cronologia": 1604
+      },
+      "exported_at": "2026-11-18T17:21:18+00:00"
+    },
+    {
+      "name": "realign-v4-60",
+      "file": "data/snapshots/realign-v4-60.json.gz",
+      "full_file": "data/snapshots/full/realign-v4-60-full.json.gz",
+      "runs": "data/runs/corpus-v3-01 (same 60 extractions as corpus-v3-01-60)",
+      "text_root": "data/corpus/text",
+      "status": "validation graph (2026-11-24)",
+      "description": "corpus-v3-01's own 60 extractions realigned with the frozen aligner: isolates the alignment revision.",
+      "minisites": 60,
+      "extraction": {
+        "prompt_version": "v3",
+        "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "usd": 0.0
+      },
+      "alignment": {
+        "align_prompt_version": "v4",
+        "judge": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "embeddings": "BAAI/bge-m3",
+        "floors": {
+          "entity": 0.5,
+          "predicate": 0.6
+        },
+        "exact_name_route": false,
+        "usd_estimate": 0.35
+      },
+      "counts": {
+        "Source": 60,
+        "Entity": 1249,
+        "Predicate": 585,
+        "Statement": 3051,
+        "relationships": 13100
+      },
+      "has_embeddings": false,
+      "extraction_method": [
+        "document-graph"
+      ],
+      "extraction_model": [
+        "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+      ],
+      "doc_parts": {
+        "presentacion": 1447,
+        "cronologia": 1604
+      },
+      "exported_at": "2026-11-24T19:13:04+00:00"
+    },
+    {
+      "name": "validation-v4-60",
+      "file": "data/snapshots/validation-v4-60.json.gz",
+      "full_file": "data/snapshots/full/validation-v4-60-full.json.gz",
+      "runs": "data/runs/validation-v4-60",
+      "text_root": "data/corpus/text",
+      "status": "validation graph (2026-11-24)",
+      "description": "The frozen process end to end (extraction prompt v4, alignment v4) on the same 60 minisites.",
+      "minisites": 60,
+      "extraction": {
+        "prompt_version": "v4",
+        "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "usd": 0.314
+      },
+      "alignment": {
+        "align_prompt_version": "v4",
+        "judge": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "embeddings": "BAAI/bge-m3",
+        "floors": {
+          "entity": 0.5,
+          "predicate": 0.6
+        },
+        "exact_name_route": false,
+        "usd_estimate": 0.38
+      },
+      "counts": {
+        "Source": 60,
+        "Entity": 1315,
+        "Predicate": 645,
+        "Statement": 3373,
+        "relationships": 14259
+      },
+      "has_embeddings": false,
+      "extraction_method": [
+        "document-graph"
+      ],
+      "extraction_model": [
+        "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+      ],
+      "doc_parts": {
+        "presentacion": 1618,
+        "cronologia": 1755
+      },
+      "exported_at": "2026-11-24T19:13:07+00:00"
+    },
+    {
+      "name": "validation-triples-60",
+      "file": "data/snapshots/validation-triples-60.json.gz",
+      "full_file": "data/snapshots/full/validation-triples-60-full.json.gz",
+      "runs": "data/runs/validation-triples-60",
+      "text_root": "data/corpus/text",
+      "status": "validation graph (2026-11-24)",
+      "description": "The triple method (document-triples, prompt triples-v4) on the same 60, from validation-v4-60's inventories: the two graphs differ only in what step 2 may write.",
+      "minisites": 60,
+      "extraction": {
+        "prompt_version": "triples-v4",
+        "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "usd": 0.258,
+        "inventory_from": "validation-v4-60"
+      },
+      "alignment": {
+        "align_prompt_version": "v4",
+        "judge": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "embeddings": "BAAI/bge-m3",
+        "floors": {
+          "entity": 0.5,
+          "predicate": 0.6
+        },
+        "exact_name_route": false,
+        "usd_estimate": 0.5
+      },
+      "counts": {
+        "Source": 60,
+        "Entity": 1330,
+        "Predicate": 1035,
+        "Statement": 4593,
+        "relationships": 17992
+      },
+      "has_embeddings": false,
+      "extraction_method": [
+        "document-triples"
+      ],
+      "extraction_model": [
+        "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+      ],
+      "doc_parts": {
+        "presentacion": 2235,
+        "cronologia": 2358
+      },
+      "exported_at": "2026-11-24T19:48:40+00:00"
+    },
+    {
+      "name": "pilot-v3-01",
+      "file": "data/snapshots/pilot-v3-01.json.gz",
+      "full_file": null,
+      "runs": "data/runs/pilot-v3-01",
+      "text_root": "data/input",
+      "status": "built; the 4-minisite pilot (small: a good test fixture)",
+      "description": "The pilot (Pedro Aguirre Cerda, Gabriel González Videla, Juan Antonio Ríos, El boxeo en Chile) as a document graph. Its texts are the hand-collected files in data/input, not data/corpus/text (one chronology differs by a leading blank line).",
+      "minisites": 4,
+      "extraction": {
+        "prompt_version": "v3",
+        "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "usd": 0.021
+      },
+      "alignment": {
+        "align_prompt_version": "v3",
+        "judge": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "embeddings": "BAAI/bge-m3",
+        "floors": {
+          "entity": 0.5,
+          "predicate": 0.55
+        },
+        "exact_name_route": true,
+        "usd_estimate": 0.015
+      },
+      "counts": {
+        "Source": 4,
+        "Entity": 106,
+        "Predicate": 96,
+        "Statement": 213,
+        "relationships": 919
+      },
+      "has_embeddings": true,
+      "extraction_method": [
+        "document-graph"
+      ],
+      "extraction_model": [
+        "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+      ],
+      "doc_parts": {
+        "presentacion": 153,
+        "cronologia": 60
+      },
+      "exported_at": "2026-11-17T04:02:06+00:00"
+    }
+  ],
+  "pending": [
+    {
+      "name": "corpus-v3-02",
+      "status": "pending: the final document-graph run (frozen process, tag process-final), whole corpus",
+      "projected_usd": {
+        "extraction": 4.6,
+        "alignment": "5-6"
+      }
+    },
+    {
+      "name": "corpus-triples (name to be set)",
+      "status": "pending: the final triple run from corpus-v3-02's inventories",
+      "projected_usd": {
+        "extraction": 3.8,
+        "alignment": "6-8"
+      }
+    },
+    {
+      "name": "model variants",
+      "status": "possible: the frozen process with other extraction models, probably on the 60 only"
+    }
+  ]
+}

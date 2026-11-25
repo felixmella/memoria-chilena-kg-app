@@ -1,0 +1,1122 @@
+% Alinea a la izquierda el texto de una celda angosta sin tocar el preámbulo.
+\providecommand{\celda}{\raggedright\arraybackslash}
+
+\chapter{Extracción de información desde texto libre}
+\label{cap:extraccion}
+
+Este capítulo describe la extracción. Presenta la fuente y el corpus, y la segmentación de la
+que depende la procedencia. Luego presenta la primera versión, que extrae tripletas, los
+límites que mostraron sus resultados y las alternativas consideradas, y describe la segunda
+versión, que implementa la estructura de la sección~\ref{sec:estructura}, con sus resultados
+sobre el piloto. Las secciones siguientes describen la extracción del corpus completo con esa
+versión, la revisión de sus instrucciones que siguió a esa ejecución, el método de tripletas
+con que se la compara a escala del corpus y los límites de la estructura. El proceso descrito
+es el que quedó fijado para las ejecuciones finales.
+
+\section{Fuente y corpus}
+\label{sec:corpus}
+
+Memoria Chilena es un sitio de la Biblioteca Nacional de Chile que publica investigaciones
+elaboradas a partir de documentos digitalizados de sus colecciones y de las de otras
+instituciones del Servicio Nacional del Patrimonio Cultural~\cite{MemoriaChilenaPortal}. Su
+contenido se organiza en minisitios. Cada uno incluye una presentación, que es un texto
+narrativo, una selección de documentos digitalizados, una bibliografía y una cronología con
+sus principales hitos. Los minisitios se publican bajo la licencia Creative Commons
+Atribución-CompartirIgual 3.0 Unported, que no cubre los objetos digitales que incluyen. Este
+trabajo usa solamente las presentaciones y las cronologías. A noviembre de 2026, el listado
+del sitio por formato registra 991
+minisitios\footnote{\url{https://www.memoriachilena.gob.cl/602/w3-propertyvalue-158119.html},
+consultado el 17 de noviembre de 2026.}.
+
+El corpus se recolectó con un programa que recorre ese listado y descarga cada minisitio, a
+razón de una página cada dos segundos, como pide el sitio en su archivo \texttt{robots.txt}.
+De cada minisitio se toman la presentación y la cronología como texto plano, y cada texto se
+registra junto con la URL de su minisitio. Quedan fuera del texto, y se registran aparte, el
+epígrafe con que se abren algunas presentaciones (209 minisitios) y las notas del sitio sobre
+el propio minisitio, como ``La actualización de este minisitio se publicó\ldots'' (42). El
+programa reproduce los textos del piloto, que se habían recolectado a mano, salvo uno que el
+sitio editó después, la cronología de Carlos Ibáñez del Campo, que perdió una entrada. Como
+el sitio modifica sus textos, el trabajo conserva su propia copia, que es la que el grafo cita.
+
+El corpus resultante tiene 5,6 millones de caracteres, de los cuales 3,6 millones son de
+presentaciones y 2,0 millones de cronologías, con 17.533 entradas. Un minisitio tiene una
+mediana de 5.174 caracteres; nueve de cada diez tienen menos de 8.011, y el más largo,
+38.214. Los textos traen además 16.081 enlaces que los editores del sitio pusieron sobre
+menciones, hacia el minisitio o el artículo que trata de lo mencionado. Se conservan con su
+posición exacta, porque dos menciones enlazadas a la misma página nombran lo mismo, lo que
+los convierte en una referencia gratuita para medir la alineación
+(capítulo~\ref{cap:construccion}).
+
+Como el grafo reproduce oraciones de la fuente y es una obra derivada de ella, queda sujeto a
+la misma licencia, Creative Commons Atribución-CompartirIgual, cuya condición de atribución
+se cumple con la URL del minisitio en cada afirmación.
+
+El trabajo usa cuatro conjuntos de minisitios (tabla~\ref{tab:conjuntos}). El piloto está
+formado por los minisitios de Pedro Aguirre Cerda, Gabriel González Videla y Juan Antonio
+Ríos, con la presentación y la cronología de cada uno, y por la presentación de \textit{El
+boxeo en Chile}. Los minisitios de Gabriela Mistral y Carlos Ibáñez del Campo forman un
+conjunto de desarrollo, que se usó para ajustar las instrucciones de la segunda versión y que
+no forma parte del piloto, de modo que este mide instrucciones que no se escribieron mirando
+sus textos. Tres de los cuatro minisitios del piloto corresponden a presidentes consecutivos
+de un mismo partido. Eso favorece que compartan entidades y permite probar la alineación, pero
+hace que el piloto no sea representativo de la variedad de temas, épocas y géneros del sitio.
+
+La muestra de 60 minisitios parte de los seis anteriores y crece siguiendo los enlaces de los
+editores, agregando en cada paso el minisitio con más enlaces hacia o desde los ya elegidos.
+Forma así
+una región conexa del sitio, la historia política de Chile desde la década de 1830 hasta la
+de 2000, con presidentes, partidos, el Congreso, los movimientos obreros y sociales, el Banco
+Central, la CORFO y la reforma agraria. Fue la primera etapa de la ejecución sobre el corpus
+completo y es el conjunto en que se validó la revisión del proceso
+(sección~\ref{sec:v4}). El corpus completo agrega la literatura, las artes, la educación, el
+período colonial y las regiones.
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabularx}{\textwidth}{@{}lrrX@{}}
+\toprule
+\textbf{Conjunto} & \textbf{Minisitios} & \textbf{Caracteres} & \textbf{Uso} \\
+\midrule
+Desarrollo     & 2   & --        & \celda ajustar las instrucciones de la segunda versión \\
+Piloto         & 4   & 21.712    & \celda comparar las dos versiones de la extracción \\
+Muestra de 60  & 60  & 372.814   & \celda primera etapa del corpus; validación de la revisión \\
+Corpus         & 991 & 5.617.803 & \celda la ejecución completa \\
+\bottomrule
+\end{tabularx}
+\caption{Conjuntos de minisitios usados en el trabajo.}
+\label{tab:conjuntos}
+\end{table}
+
+\section{Segmentación y procedencia}
+\label{sec:segmentacion}
+
+Los textos se segmentan en Python en oraciones, y para cada una se conserva su posición en el
+texto original, dada por sus caracteres de inicio y de fin. El segmentador está ajustado para
+prosa en español y reconoce abreviaturas frecuentes que no terminan una oración, como ``Sr.'',
+``Gral.'' o ``S.A.''. Las cronologías se segmentan por entradas separadas por líneas en blanco,
+de modo que la fecha de cada entrada quede unida al hecho que la acompaña.
+
+El modelo recibe las unidades numeradas y, en su respuesta, indica a qué número corresponde
+cada afirmación. Nunca reporta posiciones en el texto. La posición se obtiene en Python a
+partir del número, por lo que el fragmento asociado a una afirmación es siempre una copia
+exacta de la fuente. En el grafo del corpus completo, el fragmento de cada una de sus 47.199
+afirmaciones coincide carácter por carácter con el texto conservado. Además, se comprueba que
+las menciones de entidades que el modelo dice haber leído en una unidad aparezcan
+efectivamente en ella, lo que permite detectar afirmaciones atribuidas a la unidad
+equivocada.
+
+\section{Primera versión de la extracción}
+\label{sec:tripletas}
+
+En la primera versión, un LLM lee cada unidad junto con su contexto y razona sobre su
+significado. Resuelve correferencias (``él'', ``su gestión'', sujetos elididos), infiere fechas
+que no están en la oración, propone la forma más completa del nombre de cada entidad y le
+asigna un tipo. El resultado se expresa como una lista de tripletas sujeto--predicado--objeto.
+El objeto es opcional, lo que permite incluir afirmaciones sin una segunda entidad (``X
+murió''). El predicado se registra tal como aparece en el texto, y cada tripleta describe por
+sí misma a sus entidades. Esta versión es la línea base del piloto.
+
+\subsection{Estructura de salida}
+
+Todos los procedimientos de extracción escriben la misma estructura, definida con Pydantic y
+versionada, de modo que sus resultados se pueden comparar directamente. Tiene tres capas. La
+primera es la respuesta del modelo, que por cada unidad indica si afirma algún hecho y entrega
+la lista de tripletas. El sujeto y el objeto de cada tripleta llevan su mención literal en el
+texto, la forma completa propuesta para su nombre y su tipo. La tripleta lleva además la
+confianza, notas sobre lo que se resolvió desde el contexto y la ubicación temporal, con su
+valor normalizado, su tipo, la expresión original y si es explícita en la oración o inferida.
+La segunda capa es la procedencia, que se calcula en Python e incluye la unidad, su tipo y su
+posición exacta en la fuente. La tercera son los metadatos de la ejecución, con el
+procedimiento, el modelo, los parámetros, la versión de las instrucciones, el costo y la traza,
+que permiten atribuir a su causa una diferencia entre dos ejecuciones.
+
+Las violaciones de la estructura se registran como anomalías de cada tripleta en lugar de
+descartarla. Las llamadas que fallan, sea por una respuesta truncada, un filtro de contenido,
+un rechazo, una salida inválida o un error de la API, se registran junto con lo que el modelo
+alcanzó a devolver.
+
+\subsection{Instrucciones de extracción}
+\label{sec:prompt}
+
+Las instrucciones al modelo se componen siempre de las mismas partes, que son un objetivo, la
+descripción de la entrada propia de cada procedimiento, un conjunto de reglas común y la
+descripción del contexto disponible. Las reglas son idénticas para todos los procedimientos, de
+modo que una comparación entre ellos mide el procedimiento y no las instrucciones. Definen qué
+es una tripleta, qué es una entidad, cómo se escribe el predicado, cuándo el objeto es nulo y
+cómo se ubica cada hecho en el tiempo. Una entidad es algo identificable que existe más allá de
+la oración. No lo son las fechas, las cifras, las valoraciones ni la nominalización de la
+propia relación.
+
+Las instrucciones de esta versión se escribieron dos veces. Las primeras (v1) enunciaban sobre
+todo prohibiciones y, en los casos difíciles, no dejaban al modelo ninguna salida válida. Por
+ejemplo, una fecha no podía ser entidad, pero ``se remonta a fines del siglo XIX'' necesitaba un
+objeto. Cada defecto recurrente catalogado en los resultados obtenidos con v1 correspondía a
+uno de esos vacíos. Las segundas (v2) se reescribieron a partir de esa observación y le dan a
+cada uno de esos casos una salida explícita. Las instrucciones de todas las versiones de la
+extracción se reproducen en el anexo~\ref{anexo:instrucciones}.
+
+\subsection{Procedimientos de extracción}
+
+Se implementaron tres procedimientos, resumidos en la tabla~\ref{tab:metodos}. Difieren en
+cuántas llamadas hacen al modelo y en qué contexto le muestran, y todos producen la misma
+estructura de salida.
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabularx}{\textwidth}{@{}lp{3.4cm}X@{}}
+\toprule
+\textbf{Procedimiento} & \textbf{Llamadas} & \textbf{Contexto} \\
+\midrule
+Por unidad         & \celda una por oración o entrada & \celda el documento completo (para las cronologías, la presentación del mismo minisitio) \\
+Secuencial         & \celda una por fragmento de $N$ caracteres & \celda un estado acotado derivado de los fragmentos anteriores, con el tema del texto, el registro de entidades y el texto inmediatamente anterior \\
+Documento completo & \celda una, más pasadas opcionales de revisión & \celda el documento completo, con todas sus unidades numeradas \\
+\bottomrule
+\end{tabularx}
+\caption{Procedimientos de extracción implementados en la primera versión.}
+\label{tab:metodos}
+\end{table}
+
+\paragraph{Por unidad.} Fue el procedimiento de los primeros experimentos. Como reenvía el
+documento completo con cada oración, el costo de entrada crece cuadráticamente con el largo del
+texto. Procesar de esta forma los cinco minisitios de la primera etapa del trabajo, cada uno
+con su presentación y su cronología, costó alrededor de USD~5, casi todo en la extracción. A ese
+costo, cercano a un dólar por minisitio, procesar los 991 minisitios del corpus habría costado
+del orden de mil dólares. Con el uso de la caché de \textit{prompts} de la API, sin embargo,
+este término resultó ser una fracción menor del costo, que queda dominado por los
+\textit{tokens} de salida.
+
+\paragraph{Secuencial.} Recorre el texto una vez, en fragmentos consecutivos, y lleva hacia
+adelante un estado acotado. La idea es cercana a la de Chain of
+Agents~\cite{ZhangEtAl2024ChainOfAgents}, donde una cadena de agentes lee un texto largo por
+segmentos y cada uno entrega al siguiente lo que considera relevante. La diferencia es que aquí
+el estado no es un texto generado por el modelo, que puede perder los nombres a los que apuntan
+las referencias implícitas. Se deriva de forma determinista de las tripletas ya extraídas, por
+lo que no cuesta \textit{tokens}, no puede inventar información y se puede reconstruir desde el
+archivo de salida. Su costo es lineal en el largo del texto.
+
+\paragraph{Documento completo.} Los documentos del corpus son cortos y caben en una sola
+llamada, lo que además permite resolver una referencia con un nombre que aparece después. Su
+debilidad es la cobertura, porque un modelo extrae menos elementos por unidad de texto cuando
+el bloque que recibe es más grande. Edge et al.~\cite{EdgeEtAl2024GraphRAG} reportan que con
+fragmentos de 600 \textit{tokens} obtienen cerca del doble de referencias a entidades que con
+fragmentos de 2.400. Para mitigarlo, el modelo debe responder por cada unidad numerada,
+incluidas las que no afirman nada, y se pueden agregar pasadas de revisión (\textit{gleaning})
+en las que se le pide buscar lo que omitió, como en ese mismo trabajo.
+
+Las tripletas de los grafos del piloto combinan dos de ellos, con las instrucciones v2. Las
+presentaciones se extraen con el procedimiento secuencial, en fragmentos de 2.000 caracteres,
+y las cronologías con el procedimiento por unidad, con la presentación del mismo minisitio
+como contexto. La comparación a escala del corpus usa otro método de tripletas, diseñado
+para diferir de la segunda versión solo en la estructura de salida
+(sección~\ref{sec:metodo-tripletas}).
+
+\subsection{Modelos y ejecución}
+
+Las primeras extracciones del piloto se realizaron con modelos de OpenAI a través de su API,
+principalmente gpt-5.4, y gpt-5.6-luna y gpt-5.6-terra en la comparación de modelos. Con ellas
+se construyeron los grafos \textit{build-01} y \textit{build-02}, sobre los que se hizo el
+análisis de la sección~\ref{sec:limitaciones}. La salida estructurada se valida contra la
+estructura descrita. Cada llamada queda trazada en Langfuse con sus \textit{prompts}, su
+respuesta, sus \textit{tokens} y su costo, y cada extracción guarda el identificador de su
+traza. Las ejecuciones se guardan en el repositorio junto con un índice de sus parámetros, su
+número de afirmaciones y su costo.
+
+Con el fin de reducir el costo, y por la falta de transparencia de los modelos cerrados, el
+trabajo pasó después a modelos de pesos abiertos, a través de un proveedor cuya API es
+compatible con el código ya escrito. El código no depende del proveedor. Toda llamada se
+dirige a un único punto de acceso configurable, y los parámetros propios de cada modelo se
+declaran en un archivo aparte y quedan registrados en cada ejecución. El modelo elegido para
+la extracción, y también como juez en la construcción del grafo, es DeepSeek V4.1 Flash, en su
+versión \texttt{deepseek-ai/DeepSeek-V4.1-Flash-1017}, que DeepInfra sirve con pesos de 8 bits
+(fp8). Se usa sin razonamiento extendido y con temperatura 0, y entrega en todas las llamadas
+una respuesta con el formato pedido. Se paga por \textit{token}. A noviembre de 2026, con un
+descuento promocional, el precio es de USD~0,098 por millón de \textit{tokens} de entrada,
+USD~0,003 por millón de \textit{tokens} de entrada servidos desde la caché del proveedor y
+USD~0,294 por millón de \textit{tokens} de salida. Extraer los siete documentos del piloto con
+las instrucciones v2 costó cerca de USD~0,03, frente a los USD~0,83 que costó la extracción de
+\textit{build-01} con gpt-5.4. Todas las extracciones posteriores, incluidas las del corpus
+completo, usan este modelo con estos parámetros.
+
+El cambio de modelo tiene un costo en calidad (tabla~\ref{tab:locales}). Con las mismas
+instrucciones, DeepSeek extrae menos tripletas que gpt-5.4 desde casi las mismas unidades, deja
+más afirmaciones sin ubicación temporal y registra más anomalías, es decir, respuestas con el
+formato correcto que incumplen alguna regla de la estructura. Además, a veces escribe mal los
+nombres que copia, como en ``Gabrel Gonzales Videla''. La segunda versión de la extracción
+detecta este último defecto con sus comprobaciones (sección~\ref{sec:procedimiento-v2}).
+
+Antes de elegir ese modelo se probaron dos modelos locales pequeños, servidos con Ollama,
+sobre los mismos documentos y con las mismas instrucciones (tabla~\ref{tab:locales}). Ambos
+extraen menos tripletas y registran, en promedio, más de una violación de la estructura de
+salida por tripleta. Entre esas violaciones están escribir como mención del sujeto un texto
+que no aparece en la unidad citada y entregar valores temporales mal formados. El modelo de 9
+mil millones de parámetros agrega además, en los nombres de las entidades, detalles que el
+texto no contiene, como en ``Pedro Aguirre Cerda (1879-1964)''. Los modelos de este tamaño no
+son viables para la tarea. El resultado muestra también que la fidelidad al texto depende del
+modelo y que debe medirse en el que se elija.
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+\textbf{Modelo} & \textbf{Tripletas} & \textbf{Anomalías} & \textbf{Sin temporalidad} \\
+\midrule
+gpt-5.4 (\textit{build-01})   & 363 & 16  & 4\,\%  \\
+DeepSeek V4.1 Flash           & 292 & 44  & 21\,\% \\
+Qwen 3.5, 4b      & 216 & 256 & 39\,\% \\
+Qwen 3.5, 9b      & 196 & 265 & 64\,\% \\
+\bottomrule
+\end{tabular}
+\caption{Modelos de pesos abiertos frente a la línea base, sobre los siete documentos de
+\textit{build-01}. ``Anomalías'' son las violaciones de la estructura de salida. ``Sin
+temporalidad'' es la proporción de tripletas sin un valor temporal utilizable, porque el modelo
+no lo dio o porque el que dio no se pudo normalizar. La fila de DeepSeek corresponde a una
+primera extracción, con los parámetros de muestreo por omisión del proveedor. La comparación
+de la sección~\ref{sec:resultados-v2} usa una posterior, con temperatura 0 y 296 tripletas.}
+\label{tab:locales}
+\end{table}
+
+\section{Límites de la extracción en tripletas}
+\label{sec:limitaciones}
+
+La tripleta tiene a su favor la simplicidad de sus reglas y su uso extendido en OpenIE y en el
+modelo RDF. Sin embargo, el formato descansa en tres supuestos que los textos del piloto no
+cumplen. El primero es que un hecho tiene a lo más dos participantes, el segundo es que todo
+participante es una entidad, y el tercero es que la identidad de las entidades puede resolverse
+después, mención por mención. Esta sección muestra qué ocurre con cada uno. Usa las
+extracciones de la primera construcción del grafo (\textit{build-01}), que abarca siete
+documentos, 143 unidades con al menos una tripleta y 363 tripletas, y la alineación de la
+segunda (\textit{build-02}).
+
+\subsection{Hechos con más de dos participantes}
+
+Cuando un hecho involucra más de dos participantes, el modelo no tiene dónde ponerlos. Las
+extracciones muestran cuatro salidas distintas, que son dividir el hecho en varias tripletas,
+absorber un participante en el predicado, absorber un participante en el nombre de una entidad
+o descartarlo (tabla~\ref{tab:limitaciones}).
+
+\begin{table}[htbp]
+\centering
+\small
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{@{}p{2.5cm}XX@{}}
+\toprule
+\textbf{Mecanismo} & \textbf{Oración (fragmento)} & \textbf{Tripletas extraídas} \\
+\midrule
+\celda División del hecho &
+\celda ``logró titularse como profesor de castellano y filosofía en la Universidad de Chile en
+1900 y de abogado de la misma casa de estudios, cuatro años más tarde'' &
+\celda (PAC, \textit{logró titularse como}, profesor de castellano y filosofía) \newline
+(PAC, \textit{logró titularse en}, Universidad de Chile) \newline
+(PAC, \textit{{[}se tituló{]} de}, abogado) \newline
+(PAC, \textit{{[}se tituló{]} en}, Universidad de Chile) \\
+\celda Participante en el predicado &
+\celda ``fue nombrado embajador en Francia (1939) y Portugal (1940)'' &
+\celda (GGV, \textit{fue nombrado embajador en}, Francia) \newline
+(GGV, \textit{fue nombrado embajador en}, Portugal) \\
+\celda Participante en una entidad &
+\celda ``su viuda Juanita Aguirre Luco, quien siguió desplegando una activa función social que
+ayudó a realzar su propia figura y la de su esposo'' &
+\celda (activa función social desplegada por Juanita Aguirre Luco, \textit{ayudó a realzar},
+figura de Pedro Aguirre Cerda) \\
+\celda Participante descartado &
+\celda ``la revista Topaze lo convirtió en `Don Tinto'\,'' &
+\celda (revista Topaze, \textit{convirtió en}, Don Tinto) \\
+\bottomrule
+\end{tabularx}
+\caption{Cuatro formas en que el formato de tripletas pierde información. Ejemplos reales de
+\textit{build-01}. PAC es Pedro Aguirre Cerda y GGV es Gabriel González Videla.}
+\label{tab:limitaciones}
+\end{table}
+
+En el primer caso, cada título y su institución quedan en tripletas separadas. En el segundo,
+el cargo queda dentro del texto del predicado, donde no se puede consultar ni alinear. En el
+tercero, quien realiza la acción y el medio quedan fusionados en un nombre de entidad. El
+cuarto pierde a Pedro Aguirre Cerda, uno de los dos personajes del hecho. Una variante de la
+división produce tripletas cuyo predicado es solo un conector y que por sí solas no afirman
+nada, como (Premio Nobel de Literatura, \textit{a}, Gabriela Mistral). Hay doce de ellas en
+\textit{build-01}.
+
+El formato tampoco ofrece una manera estable de escribir estos hechos. Dos entradas de una
+misma cronología, de 1918 y 1924, comparten la construcción ``Es nombrado ministro de X por el
+Presidente Y'' y se descompusieron de dos formas distintas, con cuatro predicados para un mismo
+tipo de hecho. En la primera, el modelo convirtió la pasiva en activa y escribió \textit{es
+nombrado ministro de} y \textit{nombra}. En la segunda escribió \textit{es nombrado ministro
+del Interior por} y \textit{es nombrado}.
+
+Estos hechos no son una excepción en el piloto. En el minisitio de Pedro Aguirre Cerda, según
+un conteo manual, 15 de las 36 unidades que afirman algún hecho (42\,\%) expresan uno con más de
+dos participantes o con otro hecho como contenido. La cifra es del mismo orden que el 40\,\% que
+Akbik y Löser citan para las oraciones en inglés~\cite{AkbikLoser2012KrakeN}, aunque no es
+directamente comparable, porque aquí se cuentan solo las unidades que afirman algún hecho y la
+categoría incluye los hechos que tienen a otro como contenido. En el corpus completo, el 30\,\%
+de las afirmaciones de la segunda versión tiene tres o más participantes
+(sección~\ref{sec:extraccion-corpus}).
+
+Las instrucciones no bastan para evitar el problema. Las reglas prohíben las nominalizaciones
+como entidades y piden dividir los complementos, y aun así el modelo produce entidades como
+``nueva Junta de Gobierno presidida por Carlos Dávila''. Cuando el hecho no cabe en una
+tripleta no hay forma de cumplir todas las reglas a la vez, lo que indica que el origen del
+problema está en la estructura más que en la redacción de las instrucciones.
+
+\subsection{Participantes que no son entidades}
+
+La tripleta exige que su objeto sea una entidad y, por lo tanto, un nodo del grafo. Sin
+embargo, buena parte de lo que la prosa histórica dice de una entidad es una descripción, una
+cantidad o una cita. El modelo las extrae igualmente y las clasifica en el tipo residual. En
+las presentaciones, 106 de las 517 menciones (21\,\%) tienen tipo ``otro'', frente a 6 de 177
+(3\,\%) en las cronologías. Entre ellas están ``la de mayor cobertura'', ``viñas'' y ``espacios
+orientados a la ocupación del tiempo libre de hombres, mujeres y niños''. Ninguna es algo que
+otro texto vaya a nombrar. Como nodos no conectan nada, y en la alineación son candidatos para
+fusiones erróneas.
+
+\subsection{Entidades sin identidad dentro del documento}
+\label{sec:identidad}
+
+Como cada tripleta describe sus propias entidades, nada obliga a que dos tripletas de un mismo
+documento nombren igual a una misma entidad, como ocurre con ``gobierno de Pedro Aguirre
+Cerda'' y ``administración de Pedro Aguirre Cerda''. El formato invita además a crear nombres
+compuestos para no perder un participante. De los 303 nombres de entidad distintos, 135
+contienen, como palabras completas, el nombre de otra entidad extraída, como ``figura de Pedro
+Aguirre Cerda''. La cuenta puede incluir nombres propios que contienen a otro de forma
+legítima, por lo que es una cota superior de los nombres compuestos.
+
+Decidir cuáles de esos nombres corresponden a una misma entidad queda para la alineación, que
+fue diseñada para otra tarea, la de reconocer una entidad a través de documentos distintos. En
+\textit{build-02}, al menos 119 de las 203 decisiones del juez sobre entidades (59\,\%)
+compararon una mención con un nombre extraído únicamente del mismo minisitio, y 62 de las 89
+fusiones unieron dos nombres del mismo minisitio. Estas proporciones dependen del tamaño del
+grafo y del orden de carga, porque mientras se carga el primer minisitio toda comparación es
+interna. Aun así, muestran que la alineación dedicó buena parte de su trabajo a reconciliar
+cada minisitio consigo mismo, y con menos información que la extracción. El juez ve un nombre,
+una oración y algunos ejemplos, mientras que el extractor leyó el documento completo.
+
+\subsection{Consecuencias en el grafo}
+
+Los tres problemas llegan al grafo. La revisión de las 89 fusiones de entidades de
+\textit{build-02} encontró 21 claramente erróneas, y al menos 16 de ellas tienen en uno de sus
+lados una nominalización, un aspecto de otra entidad o una descripción. Algunas cambian los
+hechos. Tras fusionar ``gobierno de Gabriel González Videla'' con ``gobierno de Pedro Aguirre
+Cerda'', el grafo afirma que el gobierno de Aguirre Cerda desbarató un complot de 1948, siete
+años después de la muerte del presidente.
+
+El vocabulario de predicados tampoco converge. Como el predicado se copia del texto, arrastra
+la voz, el tiempo verbal y la preposición. De los 363 predicados, 237 (65\,\%) terminan en una
+preposición, que no pertenece a la relación sino que introduce a uno de sus argumentos, como en
+``titularse \textit{de}'' y ``titularse \textit{en}''. \textit{build-02} tiene 153 predicados
+canónicos para 363 afirmaciones, y 82 de ellos se usan una sola vez. La canonicalización debe
+además deducir la dirección de cada relación a partir del predicado suelto, y cuando se
+equivoca invierte el hecho. Así ocurrió en \textit{build-02} con ``apoyó'', que el juez fusionó
+con ``apoyado por'' en un predicado canónico cuya etiqueta terminó siendo ``recibir apoyo de''.
+En \textit{build-01}, con otro modelo juez, ambos predicados se habían mantenido separados.
+
+El formato es, por último, caro. El modelo escribe cerca de 7,6 caracteres de salida por cada
+carácter de texto fuente. Casi la mitad de esa salida describe entidades, y una de cada dos
+menciones repite una entidad que el mismo documento ya había descrito.
+
+Cabe una objeción. Toda relación n-aria puede representarse con tripletas mediante reificación,
+y el grafo ya reifica cada afirmación. La objeción es correcta para el almacenamiento, pero no
+para la extracción. Qué tripletas pertenecen a un mismo hecho, y cuáles de sus entidades son la
+misma, es información que el modelo tenía al leer y que se pierde al escribir tripletas
+independientes.
+
+\section{Alternativas consideradas}
+\label{sec:alternativas}
+
+Las tres formas de representar un hecho que no cabe en una arista (sección~\ref{sec:nario}) se
+evaluaron según lo que el grafo final necesita. Se buscó que cada hecho quede completo en una
+afirmación, que solo llegue a ser nodo lo que otro texto podría nombrar, que no sea necesario
+fijar de antemano los predicados ni los roles, que cada afirmación siga anclada a una oración,
+que no se agregue un problema de alineación y que la forma de la salida sea relativamente
+simple.
+
+\paragraph{Relación n-aria con roles.} El patrón del W3C~\cite{NoyRector2006NaryRelations} y
+la extracción abierta n-aria~\cite{AkbikLoser2012KrakeN} resuelven la completitud sin
+privilegiar a un par de participantes, pero dejan abierto de dónde salen los roles. Un
+inventario cerrado de roles semánticos, como agente, afectado, destinatario o lugar, repetiría
+el defecto de las instrucciones v1, porque cuando ningún rol calza el modelo queda sin una
+salida válida. Los recursos léxicos tampoco ofrecen un inventario que se pueda adoptar
+directamente, dado que PropBank define los roles para cada
+verbo~\cite{PalmerEtAl2005PropBank} y FrameNet para cada
+marco~\cite{BakerEtAl1998FrameNet}. Dejar los roles como texto libre agrega, por su parte, un
+tercer vocabulario que canonicalizar.
+
+\paragraph{Tripleta con calificadores.} El modelo de
+Wikidata~\cite{VrandecicKrotzsch2014Wikidata} y la extracción
+hiper-relacional~\cite{ChiaEtAl2022HyperRED} conservan la tripleta como eje y le agregan
+contexto. Mantienen así un par privilegiado, y cuál de los argumentos es el valor principal
+cambia con la redacción, como en las dos entradas de 1918 y 1924. Los trabajos de extracción de
+este tipo dependen además de vocabularios cerrados. HyperRED, por ejemplo, trabaja con 62 tipos
+de relación y 44 de calificador.
+
+\paragraph{Modelado centrado en eventos.} En CIDOC-CRM~\cite{Doerr2003CIDOC} y en
+EventKG~\cite{GottschalkDemidova2018EventKG} el nodo central es un evento con identidad propia,
+de modo que dos oraciones sobre un mismo evento deben llegar al mismo nodo. Eso agrega un
+tercer problema de alineación, probablemente el más difícil, y hace menos directo anclar cada
+afirmación a una oración y mantener separadas las fuentes que se contradicen.
+
+Las tres describen, además, cómo representar un hecho, pero no cómo se establece la identidad
+de sus participantes dentro del texto. Los sistemas recientes que construyen grafos con LLMs sí
+lo abordan. KGGen extrae primero las entidades de cada texto y después las relaciones entre
+ellas~\cite{MoEtAl2025KGGen}, y GraphRAG extrae entidades con una descripción y luego
+relaciones entre pares~\cite{EdgeEtAl2024GraphRAG}. Ambos producen, sin embargo, relaciones
+binarias.
+
+\section{Segunda versión de la extracción}
+\label{sec:extraccion-grafo}
+
+La segunda versión implementa la estructura de la sección~\ref{sec:estructura}, formada por un
+inventario de entidades por documento y por afirmaciones de aridad variable cuyos argumentos
+son entidades del inventario o literales. Combina elementos de las tres alternativas. Su forma
+es la de la relación n-aria. De la tripleta con calificadores adopta los valores literales y el
+tiempo como calificador de la afirmación, y del modelado centrado en eventos, la idea de que
+los eventos y períodos con nombre sean entidades con su propia extensión temporal. El
+inventario responde a lo que ninguna de las tres aborda.
+
+\subsection{Decisiones de la estructura}
+\label{sec:roles}
+
+\paragraph{Sujeto y objeto en voz activa.} Los roles \textit{sujeto} y \textit{objeto} se
+definen sobre la lectura en voz activa del hecho. El sujeto es quien lo realiza o, si nadie lo
+realiza, aquel de quien se predica, y el objeto es aquello sobre lo que recae directamente. Una
+pasiva se escribe como su activa, y una pasiva sin agente no tiene sujeto. Con esta regla, las
+entradas de 1918 y 1924 de la cronología de Pedro Aguirre Cerda (PAC) quedaron escritas de la
+misma forma (figura~\ref{fig:hecho}).
+
+\begin{center}
+\small
+\textit{nombrar} \{sujeto: Juan Luis Sanfuentes, objeto: PAC, atributo: ``ministro de Justicia
+e Instrucción Pública''\}, 1918\\[2pt]
+\textit{nombrar} \{sujeto: Arturo Alessandri Palma, objeto: PAC, atributo: ``ministro del
+Interior''\}, 1924
+\end{center}
+
+En ambas, el modelo dejó el cargo como literal y no como entidad, un comportamiento que se
+discute en la sección~\ref{sec:limites-estructura}.
+
+Quién nombra a quién se sabe al leer la oración. La tripleta lo registraba solo de forma
+implícita, en la voz y la preposición de un predicado copiado, y la canonicalización debía
+recuperarlo después con menos contexto. Las relaciones conversas que difieren en el léxico y no
+en la voz, como ``suceder a'' y ``preceder a'', siguen siendo materia de la canonicalización.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[
+  st/.style={draw, fill=gray!15, align=center, minimum width=4.2cm, font=\small, minimum height=9mm},
+  en/.style={draw, rounded corners=3mm, align=center, minimum width=3.6cm, font=\small, minimum height=8mm},
+  ar/.style={-{Stealth}, thick},
+  lb/.style={font=\scriptsize\ttfamily, fill=white, inner sep=1.5pt}
+]
+\node[font=\small\bfseries, anchor=west] at (-2.4, 1.2) {(a) Como tripletas (primera versión)};
+\node[st] (s1) at (0,0)     {Statement\\\textit{es nombrado ministro}\\\textit{del Interior por}};
+\node[st] (s2) at (9.8,0)   {Statement\\\textit{es nombrado}};
+\node[en] (aap) at (0,-2.2)   {Arturo Alessandri Palma};
+\node[en] (pac) at (4.9,-2.2) {Pedro Aguirre Cerda};
+\node[en] (mi) at (9.8,-2.2)  {Ministro del Interior\\de Chile};
+\draw[ar] (s1) -- node[lb] {OBJECT} (aap);
+\draw[ar] (s1) -- node[lb] {SUBJECT} (pac);
+\draw[ar] (s2) -- node[lb] {SUBJECT} (pac);
+\draw[ar] (s2) -- node[lb] {OBJECT} (mi);
+\node[font=\small\bfseries, anchor=west] at (-2.4, -3.5) {(b) Como una afirmación con roles (segunda versión)};
+\node[st, minimum width=6.4cm] (f) at (4.9,-4.7) {Statement\\\textit{nombrar} \quad (1924)\\{\footnotesize atributo: ``ministro del Interior''}};
+\node[en] (aap2) at (1.2,-7.0)  {Arturo Alessandri Palma};
+\node[en] (pac2) at (8.6,-7.0)  {Pedro Aguirre Cerda};
+\draw[ar] (f) -- node[lb] {sujeto} (aap2);
+\draw[ar] (f) -- node[lb] {objeto} (pac2);
+\end{tikzpicture}
+\caption{``1924. Es nombrado ministro del Interior por el Presidente Arturo Alessandri Palma'',
+como llegó al grafo con tripletas (a) y como llega con la segunda versión (b). El cargo queda
+como literal de la afirmación.}
+\label{fig:hecho}
+\end{figure}
+
+\paragraph{Roles de los demás argumentos.} Todo otro argumento lleva como rol su marcador, es
+decir, la preposición con que el texto lo introduce o una partícula que cumple esa función,
+como ``como''. El marcador se copia de la unidad citada. Los argumentos que el texto introduce
+sin marcador y que no son sujeto ni objeto, como el cargo en ``es nombrado ministro del
+Interior'', llevan un tercer rol reservado, \textit{atributo}. La razón para usar el marcador
+es que el modelo lo copia en lugar de elegirlo de un inventario, por lo que siempre dispone de
+una salida válida y lo que escribe se puede comprobar contra el texto. Los marcadores ya
+estaban en los datos. En \textit{build-01}, seis de ellos (en, de, a, por, con, como) cierran
+230 de los 363 predicados. La estructura los mueve desde el predicado, donde fragmentan el
+vocabulario, al argumento que introducen.
+
+El marcador es, sin embargo, una etiqueta de superficie y no un rol semántico. Un mismo
+marcador introduce papeles distintos, como el título en ``titularse de abogado'' y el origen en
+``regresar de Francia'', y un mismo papel puede aparecer con marcadores distintos, como en
+``titularse como profesor'' y ``titularse de abogado''. Por eso el significado de cada rol no
+se fija en la extracción. El grafo registra, para cada predicado canónico, su firma, es decir,
+los roles con que aparece y el tipo de cada argumento (sección~\ref{sec:integracion}), y una
+consulta por rol se apoya en ambos datos. La estructura no elimina entonces el problema de los
+roles. Lo deja a la vista, como un dato comprobable de cada afirmación, en lugar de esconderlo
+en el texto del predicado.
+
+\paragraph{Sustantivos que rigen a un participante.} A veces un participante no depende del
+verbo sino de un sustantivo, como la universidad en ``[se tituló] de abogado de la misma casa
+de estudios''. Cuando esa expresión no es una entidad pero contiene una, las instrucciones
+piden que el sustantivo pase a formar parte del predicado normalizado y que la entidad quede
+como argumento con su propio marcador. Así se escribió ese caso en el piloto, como
+\textit{titularse de abogado} \{sujeto: PAC, de: Universidad de Chile\}. Una expresión que no
+contiene ninguna entidad se copia completa como literal. En la práctica el modelo no aplica
+esta regla de manera uniforme, lo que se discute en la sección~\ref{sec:limites-estructura}.
+
+\paragraph{Literales.} Un literal se copia de la unidad citada, lo que permite verificarlo
+contra ella, y no debe contener entidades del inventario. En caso de duda entre entidad y
+literal se prefiere el literal, porque el error contrario es el que daña al grafo. Un literal
+que debió ser entidad pierde un vínculo, mientras que una descripción convertida en nodo es un
+candidato permanente para fusiones erróneas. Un cargo, por ejemplo, es una entidad cuando el
+texto lo nombra con su denominación propia y un literal cuando es una ocupación genérica.
+
+\paragraph{Al menos una entidad.} Toda afirmación debe tener entre sus participantes al menos
+una entidad del inventario. Un hecho en que no participa ninguna, como ``la inflación iba en
+aumento'', no conecta nada en el grafo, y las instrucciones piden no extraerlo. Tampoco se
+permite declarar como entidad algo que no lo es para poder extraerlo, que era la salida que
+tomaban las tripletas.
+
+\paragraph{Inventario.} Las afirmaciones citan identificadores del inventario, por lo que dos
+afirmaciones de un documento no pueden nombrar de dos maneras a una misma entidad, y el modelo
+deja de describir cada entidad en cada afirmación. Cada entrada lleva su nombre, en la forma
+más completa que el documento escribe, sin completarlo con lo que el modelo sabe, y todas las
+formas con que el texto la nombra. Puede llevar además una descripción breve, que sirve como
+pista para la alineación y no se considera conocimiento afirmado. Desde la revisión de la
+sección~\ref{sec:v4}, cuando el documento escribe solo una parte del nombre, un seudónimo o un
+apodo, la entrada puede llevar también el nombre completo con que se conoce a la entidad
+(\textit{known\_as}), como ``Darío Lagos Ortúzar'' para ``el Maestro Lagos''. La alineación
+decide entonces una vez por entidad y documento, en lugar de una vez por mención.
+
+\paragraph{Negación.} Un hecho negado conserva la negación en su predicado normalizado (``no
+aceptar''), de modo que la canonicalización no lo agrupe con el hecho contrario.
+
+\subsection{Ejemplos}
+
+La tabla~\ref{tab:ejemplos} muestra cómo quedaron escritos en el piloto, con esta estructura,
+algunos casos que las tripletas resolvieron mal.
+
+\begin{table}[htbp]
+\centering
+\small
+\renewcommand{\arraystretch}{1.3}
+\begin{tabularx}{\textwidth}{@{}p{4.3cm}XX@{}}
+\toprule
+\textbf{Oración (fragmento)} & \textbf{Tripletas de \textit{build-01}} & \textbf{Segunda versión} \\
+\midrule
+\celda ``haber propuesto en su libro El Problema Agrario (1929) que el Estado debía
+redistribuir las tierras improductivas'' &
+\celda (El Problema Agrario, \textit{propuso que el Estado debía redistribuir}, tierras
+improductivas) &
+\celda \textit{proponer} \{sujeto: PAC, en: El Problema Agrario, objeto: ``que el Estado debía
+redistribuir las tierras improductivas''\}, 1929 \\
+\celda ``fue profesor de Educación Cívica, Castellano y Filosofía en la Escuela de Suboficiales
+del Ejército, en el Liceo Barros Borgoño y en el Instituto Nacional'' &
+\celda Seis tripletas, tres con \textit{fue profesor de} y tres con \textit{fue profesor en} &
+\celda \textit{ser} \{sujeto: PAC, atributo: ``profesor de Educación Cívica, Castellano y
+Filosofía'', en: Escuela de Suboficiales del Ejército, en: Liceo Barros Borgoño, en: Instituto
+Nacional\}, desde 1904 \\
+\celda ``rivalizó con Juan Antonio Ríos por el liderazgo del Partido Radical'' &
+\celda (GGV, \textit{rivalizó con}, Juan Antonio Ríos) \newline
+(Juan Antonio Ríos, \textit{por el liderazgo de}, Partido Radical de Chile) &
+\celda \textit{rivalizar} \{sujeto: GGV, con: Juan Antonio Ríos, por: ``el liderazgo'', de:
+Partido Radical\}, 1939/1940 \\
+\celda ``la revista Topaze lo convirtió en `Don Tinto'\,'' &
+\celda (revista Topaze, \textit{convirtió en}, Don Tinto) &
+\celda \textit{convertir} \{sujeto: revista Topaze, objeto: PAC, en: Don Tinto\}, 1938/1941 \\
+\celda ``En 1939 promovió el otorgamiento del Premio Nobel de Literatura a Gabriela Mistral
+[\ldots] aunque ésta recién lo obtuvo en 1945'' &
+\celda (PAC, \textit{promovió el otorgamiento de}, Premio Nobel de Literatura) \newline
+(Premio Nobel de Literatura, \textit{a}, Gabriela Mistral) &
+\celda \textit{promover} \{sujeto: PAC, objeto: ``el otorgamiento del Premio Nobel de
+Literatura a Gabriela Mistral''\}, 1939 \newline
+\textit{obtener} \{sujeto: Gabriela Mistral, objeto: Premio Nobel de Literatura\}, 1945 \\
+\bottomrule
+\end{tabularx}
+\caption{Casos de \textit{build-01} y su escritura con la segunda versión en el piloto. Los
+literales van entre comillas. PAC es Pedro Aguirre Cerda y GGV, Gabriel González Videla.}
+\label{tab:ejemplos}
+\end{table}
+
+En la primera fila, la estructura no afirma que las tierras se redistribuyeron. Lo que el texto
+solo propone queda como contenido literal de la propuesta, y quien propone es la persona y no
+su libro. En la segunda, el texto no dice qué asignatura se dictó en qué establecimiento, y la
+afirmación conserva esa ambigüedad en lugar de ocultarla en seis tripletas. En la tercera, los
+tres participantes de la rivalidad quedan en una misma afirmación, y en la cuarta se recupera a
+Pedro Aguirre Cerda, que la tripleta había descartado. El apodo quedó declarado en el
+inventario como una entidad de tipo ``otro'' y no como literal, por lo que va sin comillas. La
+última fila muestra un caso que la segunda versión resuelve solo en parte. La afirmación no
+dice que el premio se otorgó en 1939, pero el premio y Gabriela Mistral quedaron dentro de un
+literal, de modo que esa afirmación no se conecta con ninguna de las dos entidades. El vínculo
+entre ambas proviene de la segunda afirmación de la misma oración.
+
+\subsection{Procedimiento y comprobaciones}
+\label{sec:procedimiento-v2}
+
+La extracción de un documento se hace en dos pasos, sobre las mismas unidades numeradas.
+
+\begin{enumerate}
+  \item \textbf{Inventario.} El modelo recibe el documento completo, con la presentación y la
+        cronología del minisitio, y devuelve sus entidades. En los documentos largos, el
+        inventario no cabe en una sola respuesta, por lo que se pide por tramos de unos 8.000
+        caracteres de texto fuente. Cada llamada recibe el documento completo y el inventario
+        reunido hasta ese momento, y una entidad que un tramo posterior vuelve a declarar se
+        incorpora a su entrada anterior con sus nuevas formas.
+  \item \textbf{Afirmaciones.} El documento se recorre por tramos de unos 2.000 caracteres,
+        que nunca cruzan de la presentación a la cronología. Cada llamada recibe el documento,
+        el inventario y las unidades numeradas del tramo, y devuelve sus afirmaciones. El
+        modelo puede declarar una entidad que el inventario omitió. Todas las llamadas
+        comparten el mismo comienzo, formado por las instrucciones, el documento y el
+        inventario, de modo que el proveedor lo sirve desde su caché y el costo queda dominado
+        por los \textit{tokens} de salida.
+\end{enumerate}
+
+El modelo debe responder por cada unidad, incluidas las que no afirman nada. Una unidad sin
+respuesta, o con una respuesta inválida, se vuelve a consultar en tramos más pequeños, y lo que
+finalmente no se obtiene queda registrado como una falla de la ejecución.
+
+La procedencia se calcula igual que en la primera versión, a partir del número de unidad. Las
+comprobaciones mecánicas se hacen en Python después de cada llamada. Sobre el inventario, se
+comprueba que cada entrada aparezca escrita en el documento con su nombre o con alguna de sus
+formas, y que no haya entradas duplicadas. Sobre cada afirmación, se comprueba que todo
+identificador citado exista en el inventario, que todo literal y todo marcador aparezcan en la
+unidad citada, que el predicado normalizado sea un infinitivo y no termine en un marcador, que
+al menos un argumento sea una entidad y que la unidad contenga alguna forma de las entidades
+citadas, el predicado o un literal, lo que permite detectar afirmaciones atribuidas a la unidad
+equivocada. Lo que no cumple estas comprobaciones se registra como anomalía y no se descarta.
+
+Algunas comprobaciones no se limitan a registrar una anomalía. Señalan una respuesta
+degenerada, y no un error puntual, por lo que la respuesta se vuelve a pedir mientras quede un
+reintento. Las tres últimas de la lista se agregaron en la revisión de la
+sección~\ref{sec:v4}.
+
+\paragraph{Errores de copia.} En algunas respuestas, a partir de cierto punto, el modelo
+escribe mal lo que copia, por ejemplo ``Unibersidad'' o ``Santiado''. El defecto no depende de
+los parámetros de muestreo y ya estaba presente en las tripletas extraídas con el mismo
+modelo, donde nada lo detectaba. Como el proveedor sirve el modelo con pesos de 8 bits y no se
+probó con otro proveedor, no se sabe si el defecto es propio del modelo o de esa forma de
+servirlo. Una respuesta cuyos predicados o literales copiados no aparecen en su unidad se trata
+como fallida y se vuelve a pedir, y se conserva el último intento. Un inventario se trata como
+fallido cuando al menos tres de sus nombres, y al menos el 10\,\% de ellos, no están escritos en
+el documento. En ese caso se conserva el intento con más nombres escritos en el documento,
+porque un reintento puede volver casi vacío. Así ocurrió en la primera etapa del corpus, antes
+de esta regla, con ``Elecciones, sufragio y democracia en Chile'', cuyo inventario quedó con una
+sola entidad y 91 de sus 103 afirmaciones sin ninguna. En el piloto, las siete respuestas con
+errores de copia se obtuvieron correctamente en el segundo intento.
+
+\paragraph{Predicados que no son verbos.} Una unidad cuyo predicado normalizado no es un
+infinitivo, como un fragmento de JSON (``:null'') de una respuesta descarrilada o un
+sustantivo (``huelga''), se vuelve a pedir igual que una con errores de copia.
+
+\paragraph{Inventarios exiguos.} Un primer tramo de inventario con menos de una entrada por
+cada 1.000 caracteres se vuelve a pedir, y se conserva el mejor intento. La mediana del corpus
+es de 7,5 entradas por cada 1.000 caracteres, y en tres minisitios temáticos la respuesta
+declaró una sola entidad. Uno de ellos, ``Hombres proletarios'', es el único minisitio del que
+nada llegó al grafo del corpus.
+
+\paragraph{Entidades dentro de literales.} Una afirmación cuyos participantes son todos
+literales no se conecta con nada y no se carga. Cuando uno de esos literales contiene una
+entidad del inventario, el hecho sí tenía un participante que lo conectara, como en
+\textit{finalizar} \{sujeto: ``las obras de reconstrucción del Fuerte Bulnes''\}. En el corpus
+completo, 3.751 de las 11.143 afirmaciones sin entidad (34\,\%) estaban en ese caso. La unidad
+se vuelve a pedir mostrando esas afirmaciones y recordando la regla que lleva el sustantivo al
+predicado y deja a la entidad como argumento (anexo~\ref{anexo:v4}). El reintento reemplaza a
+la primera respuesta solo si pierde menos afirmaciones de esta forma y no conecta menos con
+alguna entidad.
+
+Las instrucciones con que se extrajo el piloto (v3) se ajustaron sobre el conjunto de
+desarrollo antes de extraerlo, y el piloto se procesó una sola vez con las instrucciones ya
+fijadas. Sus ejemplos provienen de un minisitio inventado. Conservan de las anteriores el
+tratamiento del tiempo.
+
+\subsection{Resultados en el piloto}
+\label{sec:resultados-v2}
+
+Para comparar ambas versiones, los cuatro minisitios del piloto se extrajeron de las dos formas
+con el mismo modelo y los mismos parámetros. La tabla~\ref{tab:versiones} muestra los
+indicadores de la sección~\ref{sec:limitaciones}, calculados para ambas con una misma
+herramienta.
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabularx}{\textwidth}{@{}Xrr@{}}
+\toprule
+ & \textbf{Tripletas} & \textbf{Segunda versión} \\
+\midrule
+Afirmaciones                                        & 296 & 240 \\
+Unidades con al menos una afirmación (de 146)       & 141 & 137 \\
+Afirmaciones con tres o más participantes           & 0 & 78 (32\,\%) \\
+Predicados distintos                                & 217 & 126 \\
+Afirmaciones cuyo predicado es solo un conector     & 4 & 0 \\
+Afirmaciones cuyo predicado termina en preposición  & 182 (61\,\%) & 1 \\
+Nombres de entidad distintos                        & 222 & 142 \\
+Nombres que contienen el nombre de otra entidad     & 64 & 5 \\
+Menciones de tipo ``otro'' en las presentaciones    & 6\,\% & 2\,\% \\
+Afirmaciones sin ubicación temporal                 & 41 (14\,\%) & 7 (3\,\%) \\
+Caracteres de salida por carácter de texto fuente   & 6,2 & 6,1 \\
+\bottomrule
+\end{tabularx}
+\caption{Las dos versiones de la extracción sobre los cuatro minisitios del piloto, con el
+mismo modelo. El número de afirmaciones no es comparable directamente, porque una afirmación de
+la segunda versión puede corresponder a varias tripletas.}
+\label{tab:versiones}
+\end{table}
+
+Los tres límites de la sección~\ref{sec:limitaciones} se reducen. Un tercio de las afirmaciones
+conserva tres o más participantes, que las tripletas dividían o perdían. De los 575 argumentos
+extraídos, 203 son literales, que ya no se convierten en nodos, y los nombres compuestos a
+partir de otra entidad casi desaparecen. Los predicados dejan de arrastrar la preposición, y el
+vocabulario extraído se reduce a cerca de la mitad. El efecto sobre la identidad de las
+entidades se observa en la construcción del grafo (sección~\ref{sec:construcciones-v2}). La
+salida por carácter de texto fuente, en cambio, no disminuye, de modo que la segunda versión no
+abarata la extracción, que costó cerca de USD~0,005 por minisitio con el modelo usado. A ese
+costo se proyectaba del orden de USD~5 para los 991 minisitios del corpus, frente a los cerca
+de mil dólares estimados para el primer procedimiento (sección~\ref{sec:tripletas}). La
+ejecución sobre el corpus costó USD~4,25 (sección~\ref{sec:extraccion-corpus}).
+
+Dos salvedades acotan esta comparación. La primera es que las dos versiones no difieren solo en
+la estructura de salida. Difieren también en el procedimiento, porque la segunda une la
+presentación con la cronología, recorre el documento por tramos y vuelve a pedir las respuestas
+con errores de copia, y en las instrucciones. Los indicadores ligados a la estructura por
+construcción, como el número de participantes, las preposiciones y los nombres compuestos, se
+pueden atribuir a ella. Otros, como la ubicación temporal, pueden deberse al procedimiento. El
+método de tripletas de la sección~\ref{sec:metodo-tripletas} elimina esta salvedad para la
+comparación final. La segunda es que las menciones de tipo ``otro'' ya eran pocas en las
+tripletas de esta comparación, 6\,\% frente al 21\,\% de \textit{build-01}, que se extrajo con
+las mismas instrucciones y los mismos procedimientos, pero con gpt-5.4. Ese indicador depende
+entonces sobre todo del modelo, y la segunda versión lo reduce menos de lo que lo redujo el
+cambio de modelo.
+
+La completitud de los hechos con más de dos participantes se revisó una por una en las 15
+unidades del minisitio de Pedro Aguirre Cerda que identificó el conteo manual de la
+sección~\ref{sec:limitaciones}. En 10 de ellas, la segunda versión escribió el hecho completo
+en una sola afirmación, como en las entradas de 1918 y 1924, que reúnen a quien nombra, al
+nombrado y el cargo. En otras 3 lo escribió completo, pero con una entidad dentro de un literal,
+como el premio y Gabriela Mistral en la última fila de la tabla~\ref{tab:ejemplos}. En las 2
+restantes el hecho quedó incompleto. En una de ellas, la entrada de 1927 de la cronología
+(``Se autoexilia en Europa durante el gobierno de Carlos Ibáñez del Campo''), la afirmación
+omite el gobierno de Ibáñez y escribe Francia donde el texto dice Europa. Las comprobaciones no
+lo detectaron, porque Francia es una entidad del inventario y la unidad contiene el predicado
+copiado.
+
+La comparación muestra también lo que la segunda versión no logra. Cubre cuatro unidades menos
+que las tripletas. En 27 afirmaciones (11\,\%) no participa ninguna entidad, pese a la regla
+que pide no extraerlas, y esas afirmaciones no llegan al grafo. Otras 27 conservan una entidad
+del inventario dentro de un literal, como en la última fila de la tabla~\ref{tab:ejemplos}. Por
+último, 38 de las 159 entradas de los inventarios (24\,\%) no son citadas por ninguna
+afirmación.
+
+La extracción tampoco es determinista. Al extraer por segunda vez \textit{El boxeo en Chile}
+con los mismos parámetros, el inventario resultó idéntico, con 28 entidades, pero solo 13 de
+las 23 afirmaciones de la primera ejecución se repitieron de forma exacta. Las demás difieren
+en cómo se reparte un hecho entre el predicado, los roles y los literales. Estos indicadores
+miden la forma de lo extraído. Su fidelidad al texto se mide en el
+capítulo~\ref{cap:evaluacion}.
+
+\section{Extracción del corpus completo}
+\label{sec:extraccion-corpus}
+
+La segunda versión, con las instrucciones v3 tal como se fijaron para el piloto, se ejecutó
+sobre los 991 minisitios del corpus con el mismo modelo y los mismos parámetros, entre el 18 y
+el 19 de noviembre de 2026. Es la ejecución \textit{corpus-v3-01}, la primera completa del
+trabajo, que se conserva tal como resultó, sin correcciones posteriores. Se hizo por etapas,
+primero la muestra de 60 minisitios, después 400 y finalmente el resto, con un programa que
+procesa de seis a ocho minisitios a la vez, retoma una ejecución interrumpida y no inicia un
+minisitio si lo gastado más lo reservado para los que están en curso supera un presupuesto
+fijado de antemano. Un minisitio tomó una mediana de entre 63 y 77 segundos según la etapa.
+La red y el proveedor obligaron a dos ajustes. Las llamadas que quedaban colgadas se cortan a
+los 300 segundos y se reintentan, y un minisitio rechazado porque el modelo estaba saturado
+vuelve a la cola en lugar de detener la ejecución.
+
+La extracción completa costó USD~4,25, es decir, USD~0,76 por millón de caracteres de texto
+fuente, del orden de lo proyectado desde el piloto. El 86\,\% de los 38,8 millones de
+\textit{tokens} de entrada se sirvió desde la caché del proveedor, de modo que el costo quedó
+dominado por los 12,3 millones de \textit{tokens} de salida. El modelo escribió 6,0 caracteres
+de salida por carácter de texto fuente. La tabla~\ref{tab:corpus-extraccion} compara los
+indicadores de la ejecución con los del piloto.
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabularx}{\textwidth}{@{}Xrrr@{}}
+\toprule
+ & \textbf{Piloto} & \textbf{Muestra de 60} & \textbf{Corpus} \\
+\midrule
+Unidades con al menos una afirmación          & 137 (94\,\%) & 2.247 (96\,\%) & 34.023 (95\,\%) \\
+Afirmaciones                                  & 240 & 4.007 & 58.354 \\
+\quad con tres o más participantes            & 78 (32\,\%) & 1.052 (26\,\%) & 17.273 (30\,\%) \\
+\quad sin ubicación temporal                  & 7 (3\,\%) & 464 (12\,\%) & 12.811 (22\,\%) \\
+\quad sin ninguna entidad (no se cargan)      & 27 (11\,\%) & 953 (24\,\%) & 11.133 (19\,\%) \\
+\quad con una entidad dentro de un literal    & 27 (11\,\%) & 691 (17\,\%) & 8.854 (15\,\%) \\
+Predicados normalizados distintos             & 126 & 953 & 4.231 \\
+\quad que terminan en preposición             & 1 & 20 & 401 \\
+Entradas de los inventarios                   & 159 & 2.580 & 42.557 \\
+\quad citadas por ninguna afirmación          & 38 (24\,\%) & 455 (18\,\%) & 7.063 (17\,\%) \\
+Respuestas fallidas (por errores de copia)    & 7 (7) & 92 (90) & 1.143 (1.126) \\
+Unidades sin respuesta tras los reintentos    & 0 & 0 & 58 \\
+Costo (USD)                                   & 0,021 & 0,288 & 4,245 \\
+\bottomrule
+\end{tabularx}
+\caption{La segunda versión de la extracción, con las instrucciones v3, en el piloto, en la
+muestra de 60 minisitios y en el corpus completo (\textit{corpus-v3-01}). La muestra de 60 es
+la primera etapa de esa misma ejecución.}
+\label{tab:corpus-extraccion}
+\end{table}
+
+La estructura se sostiene a escala. El 30\,\% de las afirmaciones del corpus conserva tres o
+más participantes, el 1\,\% de los predicados termina en una preposición y el vocabulario
+extraído es de 4.231 predicados normalizados para 58.354 afirmaciones. Lo que cambia con el
+tipo de minisitio es la ubicación temporal y la proporción de afirmaciones sin entidad. Los
+ensayos sobre literatura y artes fechan menos sus hechos que los minisitios de historia
+política, y quedan sin tiempo el 22\,\% de las afirmaciones del corpus frente al 12\,\% de la
+muestra. Las afirmaciones sin ninguna entidad se concentran en los minisitios temáticos, como
+\textit{Inflación en Chile} (24 de 41), \textit{La Reforma Agraria} (30 de 54) y \textit{Banco
+Central de Chile} (43 de 78), mientras que las biografías casi no las tienen (\textit{Luis
+Emilio Recabarren}, 0 de 63; \textit{Juan Antonio Ríos}, 1 de 81). Un hecho sobre un proceso o
+sobre una institución sin nombre propio no tiene una entidad a la cual unirse. Esa pérdida,
+del 19\,\% en el corpus, se acepta como un límite declarado de la estructura.
+
+La ejecución permite medir también la estabilidad de la extracción. Cuatro minisitios tienen
+el mismo texto en el corpus y en el piloto o en el conjunto de desarrollo, por lo que se
+extrajeron dos veces con el mismo modelo, las mismas instrucciones y los mismos parámetros.
+Las mismas unidades tienen afirmaciones en ambas ejecuciones (35 de 36, 42 de 42, 41 de 42 y
+117 de 117), cerca del 90\,\% de los pares de unidad y predicado normalizado se repiten, entre
+el 58 y el 76\,\% de las afirmaciones se escriben de forma idéntica, y los inventarios
+comparten entre el 85 y el 98\,\% de sus nombres. La temperatura 0 no hace iguales a dos
+ejecuciones, aunque la variación se concentra en la forma de las afirmaciones y no en qué
+hechos se extraen.
+
+\section{Revisión de las instrucciones}
+\label{sec:v4}
+
+La ejecución sobre el corpus mostró defectos sistemáticos que el piloto, por su tamaño, no
+podía mostrar. Se buscaron leyendo muestras de cada tipo de decisión del grafo y contando cada
+defecto en las 991 extracciones, sin nuevas llamadas al modelo. Los defectos de la alineación
+se tratan en la sección~\ref{sec:revision-alineacion}. Los de la extracción, con sus
+correcciones, se resumen en la tabla~\ref{tab:defectos-extraccion}. Las correcciones forman la
+versión v4 de las instrucciones, que es la que quedó fijada para las ejecuciones finales y se
+reproduce en el anexo~\ref{anexo:v4}.
+
+\begin{table}[htbp]
+\centering
+\small
+\renewcommand{\arraystretch}{1.2}
+\begin{tabularx}{\textwidth}{@{}p{3.2cm}XX@{}}
+\toprule
+\textbf{Defecto} & \textbf{Evidencia en \textit{corpus-v3-01}} & \textbf{Corrección} \\
+\midrule
+\celda Hechos mencionados de paso toman la fecha de la entrada &
+\celda En la entrada de 1984 ``Braulio Arenas, nacido en La Serena, gana el Premio Nacional de
+Literatura'', Arenas nace en 1984. Hay 63 hechos en participio fechados con el año de su
+entrada, cerca de un tercio de ellos errados &
+\celda Un hecho mencionado de paso (participio, relativa, aposición) lleva su propia fecha si
+el texto la da, y si no, queda desconocida o acotada \\
+\celda Tiempo desconocido donde el texto lo permite calcular &
+\celda ``a los nueve años'', ``al estallar la Primera Guerra Mundial''. El 38\,\% de las
+afirmaciones de las presentaciones queda sin tiempo &
+\celda Una edad o un hecho fechado ubican el hecho, como tiempo inferido \\
+\celda Premios con tipos distintos &
+\celda 569 entradas de premios repartidas entre los tipos ``otro'' (365), evento (141), obra
+(42), cargo (14) y organización (7) &
+\celda Un premio, una beca o una distinción es de tipo ``otro''; su entrega es un hecho \\
+\celda Nombres abreviados &
+\celda ``Pinochet'', ``Bello'' o el seudónimo ``Alone'' quedan lejos de la entidad completa en
+los \textit{embeddings} (sección~\ref{sec:revision-alineacion}) &
+\celda Campo opcional \textit{known\_as} con el nombre completo \\
+\celda Entidades dentro de literales &
+\celda 3.751 de las 11.143 afirmaciones sin entidad tenían una dentro de un literal &
+\celda La unidad se vuelve a pedir mostrando esas afirmaciones \\
+\celda Predicados que no son verbos &
+\celda 133 afirmaciones, entre fragmentos de JSON, sustantivos y conectores &
+\celda La unidad se vuelve a pedir \\
+\celda Inventarios exiguos &
+\celda Tres minisitios temáticos con una sola entidad; en \textit{La energía hidráulica en
+Chile}, el 98\,\% de las afirmaciones quedó sin entidad &
+\celda El tramo se vuelve a pedir \\
+\bottomrule
+\end{tabularx}
+\caption{Defectos de la extracción encontrados en el corpus completo y su corrección en las
+instrucciones v4 o en el procedimiento.}
+\label{tab:defectos-extraccion}
+\end{table}
+
+La revisión se validó volviendo a extraer, con las instrucciones v4, los mismos 60 minisitios
+de la primera etapa del corpus (tabla~\ref{tab:v4}). La comparación es directa, porque solo
+cambian las instrucciones y las comprobaciones.
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabularx}{\textwidth}{@{}Xrr@{}}
+\toprule
+ & \textbf{v3 (\textit{corpus-v3-01})} & \textbf{v4} \\
+\midrule
+Afirmaciones                                       & 4.007 & 4.041 \\
+\quad con tres o más participantes                 & 1.052 (26\,\%) & 1.154 (29\,\%) \\
+\quad sin ninguna entidad (no se cargan)           & 953 (24\,\%) & 666 (16\,\%) \\
+\quad\quad de ellas, con una entidad dentro de un literal & 340 & 49 \\
+\quad con una entidad dentro de un literal         & 691 (17\,\%) & 407 (10\,\%) \\
+\quad sin ubicación temporal                       & 464 (12\,\%) & 362 (9\,\%) \\
+\quad cuyo predicado no es un infinitivo           & 7 & 1 \\
+Unidades con al menos una afirmación               & 2.247 & 2.226 \\
+Entradas citadas por ninguna afirmación            & 455 (18\,\%) & 352 (14\,\%) \\
+Entradas con \textit{known\_as}                    & -- & 66 \\
+Afirmaciones que llegan al grafo                   & 3.051 & 3.373 \\
+Costo (USD)                                        & 0,288 & 0,314 \\
+\bottomrule
+\end{tabularx}
+\caption{Los 60 minisitios de la primera etapa del corpus, extraídos con las instrucciones v3
+y v4, con el mismo modelo y los mismos parámetros.}
+\label{tab:v4}
+\end{table}
+
+La revisión recupera la mayor parte de lo que los literales perdían. Las afirmaciones sin
+ninguna entidad que tenían una dentro de un literal bajan de 340 a 49, y 322 afirmaciones más
+llegan al grafo a partir de los mismos textos, un 11\,\% más. De las 227 unidades que se
+volvieron a pedir por este motivo, 197 volvieron sin pérdidas. Las 21 unidades que dejan de
+tener afirmaciones no tenían nada que cargar antes, o son valoraciones, como ``la CORFO
+constituyó una experiencia exitosa'', que las instrucciones piden no extraer. Las afirmaciones
+sin ubicación temporal bajan de 464 a 362, y en las presentaciones, de 437 a 327. El campo
+\textit{known\_as} se usa poco y con sentido, como en ``Pinochet'', que lleva ``Augusto
+Pinochet'', y ``CORFO'', que lleva ``Corporación de Fomento de la Producción''. El costo de
+la extracción sube un 9\,\%.
+
+La corrección de las entidades dentro de literales tiene un riesgo. Algunos reintentos ponían
+la entidad en lugar de la expresión que la contenía, como en ``establecer la autonomía del
+Banco Central'', que pasó a ser \textit{establecer} \{objeto: Banco Central\} y afirma otro
+hecho. Las instrucciones de la corrección se precisaron después de la validación, con el
+ejemplo de lo que no se debe hacer (anexo~\ref{anexo:v4}), y se probaron en los 10 minisitios
+con más reintentos. Las unidades recuperadas bajaron de 76 de 87 a 49 de 76, la proporción de
+recuperaciones con ese defecto bajó del 51 al 33\,\%, y las afirmaciones cargables pasaron de
+547 a 527, frente a 462 con las instrucciones v3. Se recuperan menos hechos, pero más fieles, y
+esa es la versión que se fijó. Los hechos mencionados de paso casi no aparecen en la muestra
+política, por lo que la regla correspondiente se probó en los 12 minisitios del corpus con más
+de ellos. Arenas ya no nace en 1984, y de los otros 7 hechos cuya fecha cambió, todos pasaron
+del día de la entrada a su año, como ``La chica del Crillón, dirigida por Jorge Délano'', que
+pasó de 1941-07-22 a 1941, y ninguno a una fecha errada. La validación completa costó cerca de
+USD~0,45 en extracciones.
+
+\pendiente{Indicadores de la ejecución final \textit{corpus-v3-02}, con las instrucciones v4
+sobre el corpus completo, frente a \textit{corpus-v3-01} (tabla~\ref{tab:corpus-extraccion}).
+Costo proyectado: cerca de USD~4,6.}
+
+\section{Método de tripletas para la comparación}
+\label{sec:metodo-tripletas}
+
+La comparación del piloto (sección~\ref{sec:resultados-v2}) mide dos versiones que difieren en
+la estructura de salida, pero también en el procedimiento y en las instrucciones. Para la
+comparación a escala del corpus se diseñó un método de tripletas que difiere de la segunda
+versión solo en lo que el paso de las afirmaciones puede escribir. Comparte con ella los
+textos, la segmentación, las unidades numeradas, la procedencia calculada, las comprobaciones,
+los reintentos, la alineación y la carga.
+
+\paragraph{El mismo inventario.} El paso del inventario no se repite. El método toma el
+inventario de la ejecución de la segunda versión con que se compara, sin las entidades que ese
+paso de afirmaciones agregó, y lo vuelve a comprobar contra los mismos textos. Los dos grafos
+difieren entonces solo en el segundo paso, y el inventario no se paga dos veces.
+
+\paragraph{Las tripletas.} Por cada unidad, el modelo devuelve tripletas con un sujeto, que es
+una entidad del inventario o un literal copiado de la unidad, un predicado normalizado en
+infinitivo y un objeto, que es una entidad, un literal o nulo. Como la tripleta no tiene dónde
+poner un marcador, el predicado lleva la preposición que introduce al objeto (``nacer en''). La
+ubicación temporal y la confianza se escriben como en la segunda versión, porque no son parte
+de la estructura y quitarlas haría injusta la comparación de los indicadores de tiempo. El
+esquema de la respuesta no admite un tercer participante.
+
+\paragraph{Hechos con más participantes.} Una oración con más participantes se escribe como
+varias tripletas, que es la práctica habitual. Las instrucciones lo dicen sin rodeos, porque el
+método no debe ser una línea base deliberadamente mala.
+
+\paragraph{La voz sigue al sujeto de cada tripleta.} En una pasiva sin agente, el participante
+afectado es el sujeto de la tripleta, como en \textit{ser elegido presidenta de}
+\{sujeto: X, objeto: Sociedad\} para ``es elegida presidenta de la Sociedad''. Con la regla de
+la voz activa de la segunda versión, esa tripleta no tendría sujeto y perdería el vínculo entre
+sus dos participantes, algo que ningún extractor razonable de tripletas hace.
+
+Cada tripleta se guarda como una afirmación con los roles \textit{sujeto} y \textit{objeto}, de
+modo que las herramientas de medición, las consultas y la aplicación funcionan igual sobre
+ambos grafos. Las instrucciones (\textit{triples-v4}) se reproducen en el
+anexo~\ref{anexo:tripletas}. Existe además una línea base sin costo, la proyección de las
+afirmaciones de la segunda versión a tripletas, que une al sujeto con cada otro participante
+mediante el predicado y el rol, y que muestra cómo se verían los mismos hechos en un almacén
+de tripletas. Sirve para ilustrar la diferencia, pero no reemplaza a una extracción.
+
+El método se probó en los mismos 60 minisitios, a partir de los inventarios de la extracción
+v4 (tabla~\ref{tab:tripletas-60}).
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabularx}{\textwidth}{@{}Xrr@{}}
+\toprule
+ & \textbf{Segunda versión (v4)} & \textbf{Tripletas} \\
+\midrule
+Elementos extraídos                              & 4.041 afirmaciones & 5.363 tripletas \\
+\quad con tres o más participantes               & 1.154 (29\,\%) & 0 \\
+\quad sin ubicación temporal                     & 362 (9\,\%) & 694 (13\,\%) \\
+\quad sin ninguna entidad (no se cargan)         & 666 (16\,\%) & 760 (14\,\%) \\
+\quad con una entidad dentro de un literal       & 407 (10\,\%) & 453 (8\,\%) \\
+Unidades con al menos uno                        & 2.226 (95\,\%) & 2.258 (97\,\%) \\
+Predicados normalizados distintos                & 936 & 1.820 \\
+\quad que terminan en preposición                & 13 & 2.142 (40\,\%) \\
+Entradas citadas por ninguno                     & 352 (14\,\%) & 289 (11\,\%) \\
+Caracteres de salida por carácter de texto fuente & 6,1 & 7,0 \\
+Costo (USD)                                      & 0,314 & 0,258 + 0,085 \\
+\bottomrule
+\end{tabularx}
+\caption{La segunda versión y el método de tripletas sobre los mismos 60 minisitios y con los
+mismos inventarios. El costo de las tripletas no incluye el inventario, que se toma de la otra
+ejecución (USD~0,085).}
+\label{tab:tripletas-60}
+\end{table}
+
+Lo que la tripleta no puede contener, lo divide o lo pierde. El 29\,\% de las afirmaciones con
+tres o más participantes se convierte en dos o más tripletas cada una, y el vínculo entre los
+participantes que no son el sujeto desaparece. ``Senador por Tarapacá'', por ejemplo, queda
+como \textit{ser elegido} \{objeto: ``senador''\} y \textit{ser elegido} \{objeto:
+Tarapacá\}. El vocabulario de predicados se duplica, porque la preposición vuelve al predicado
+y la voz sigue al sujeto de cada tripleta, y el 40\,\% de los predicados termina en una
+preposición. Más hechos quedan sin ubicación temporal. A cambio, las tripletas citan más
+entradas del inventario y cubren algunas unidades más. El efecto en el grafo se describe en la
+sección~\ref{sec:revision-alineacion}.
+
+\pendiente{Indicadores de la ejecución final de tripletas sobre el corpus completo, a partir de
+los inventarios de \textit{corpus-v3-02}. Costo proyectado: cerca de USD~3,8. La comparación
+completa de ambas estructuras se presenta en el capítulo~\ref{cap:evaluacion}.}
+
+\section{Límites de la estructura}
+\label{sec:limites-estructura}
+
+La estructura tiene tres límites conocidos. El primero es la frontera entre el predicado, las
+entidades y los literales, que es donde el modelo fue menos consistente. Para una expresión
+como ``embajador en Francia'' o ``el liderazgo del Partido Radical'', la regla pide llevar el
+sustantivo al predicado. El modelo lo hizo en algunos casos (``titularse de abogado'') y en
+otros dejó el sustantivo como literal y elevó su complemento a argumento de la afirmación, como
+en \textit{nombrar} \{objeto: GGV, atributo: ``embajador'', en: Francia\} y en la fila de la
+rivalidad de la tabla~\ref{tab:ejemplos}. Ambas escrituras conservan a la entidad como
+argumento, y la segunda evita predicados tan específicos como ``rivalizar por el liderazgo'',
+que la canonicalización tendría que agrupar después. Su costo es que el complemento del
+sustantivo se lee como si dependiera del verbo. Cuando el modelo no hace ninguna de las dos
+cosas, la entidad queda dentro de un literal, como en el 15\,\% de las afirmaciones del
+corpus. La revisión reduce ese caso, al 10\,\% en la muestra de 60, sin eliminarlo. Del mismo
+modo, los cargos quedaron a menudo como literales, de manera que un cargo como el de ministro
+del Interior no siempre es un nodo que reúna a quienes lo ocuparon.
+
+El segundo límite es que el marcador no distingue por sí solo el papel de un argumento. En la
+oración de la figura~\ref{fig:grafo-documento}, ``de'' introduce a la institución, y en otras
+introduce el título o el origen, de modo que una consulta por rol debe considerar también el
+tipo del argumento. El tercero es que, al salir del predicado, la preposición deja de
+distinguir dos sentidos de un mismo verbo, como ``contar'' y ``contar con'', que quedan bajo un
+mismo predicado normalizado y solo se diferencian por sus roles. El caso contrario también
+ocurre, y 401 predicados normalizados del corpus (0,7\,\%) conservan un marcador al final, como
+``contar con'', con 70 afirmaciones.
+
+Hay además casos que la estructura no representa. Un hecho en que no participa ninguna entidad
+no llega al grafo, lo que en el corpus es el 19\,\% de las afirmaciones. La causa o la
+finalidad entre dos hechos (``lo que provocó la caída de todos los ministros'') solo queda en el
+grafo si uno de los dos es un evento con nombre y, por lo tanto, una entidad. Permitir que una
+afirmación tenga a otra como argumento resolvería estos casos, pero exige distinguir lo
+afirmado de lo meramente referido y vuelve recursiva una estructura de salida que se quiere
+plana. Tampoco se fusionan dos afirmaciones de un mismo hecho hechas por oraciones distintas,
+aunque pueden reconocerse al consultar (sección~\ref{sec:repetidas}). Por último, la
+extracción no es determinista. Dos ejecuciones idénticas extraen casi los mismos hechos, pero
+escriben de forma distinta entre un cuarto y un tercio de ellos.

@@ -1,0 +1,4 @@
+# Statement offsets index these files exactly: never convert their line ends.
+data/corpus/text/*.txt -text
+data/input/*.txt -text
+*.json.gz binary

@@ -1,0 +1,35 @@
+# Secrets
+.env
+
+# Graph snapshots with vectors and the raw extraction runs: large, local only
+data/snapshots/full/
+data/runs/
+
+# Python, Node, editors
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+dist/
+.DS_Store
+.vscode/
+.idea/
+
+# LaTeX build products
+informe/*.aux
+informe/*.log
+informe/*.out
+informe/*.toc
+informe/*.lof
+informe/*.lot
+informe/*.bbl
+informe/*.blg
+informe/*.fls
+informe/*.fdb_latexmk
+informe/*.synctex.gz
+informe/main.pdf
+
+# Local stores and databases
+*.sqlite
+*.db
+neo4j-data/

@@ -1,0 +1,98 @@
+% Borrador de la memoria. Misma clase y portada que la plantilla (umemoria v1.6.1).
+%
+% Todos los capítulos se leen de esta carpeta (intro.tex, estado_arte.tex, diseno.tex, ...).
+% ../borrador_revision no se usa aquí.
+%
+% Compilar desde esta carpeta: latexmk -pdf main.tex
+%
+% Cambios respecto de la plantilla: paquetes para figuras y tablas, el comando \pendiente,
+% un archivo por capítulo con nombre según su contenido, y el anexo desactivado
+% (\input{} vacío no compila fuera de Overleaf).
+\documentclass{umemoria}
+
+\depto{Departamento de Ciencias de la Computación}
+\author{Félix Mella}
+\title{Desarrollo de un Knowledge Graph sobre la Historia Chilena usando IA}
+
+\memoria{Ingeniero Civil en Computación}
+\guia{Claudio Gutiérrez}
+\comision{}
+
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usetikzlibrary{positioning, arrows.meta, babel}
+
+% Notas de borrador: lo que falta escribir, decidir o verificar. Para la versión final,
+% redefinir como \newcommand{\pendiente}[1]{} y revisar que no quede ninguna.
+\newcommand{\pendiente}[1]{\textcolor{red}{[\textit{#1}]}}
+
+% "literate" permite tildes y eñes dentro de los listados con pdflatex.
+\lstset{basicstyle=\ttfamily\small, breaklines=true, columns=fullflexible, keepspaces=true,
+  literate={á}{{\'a}}1 {é}{{\'e}}1 {í}{{\'i}}1 {ó}{{\'o}}1 {ú}{{\'u}}1 {ñ}{{\~n}}1
+           {Á}{{\'A}}1 {É}{{\'E}}1 {Í}{{\'I}}1 {Ó}{{\'O}}1 {Ú}{{\'U}}1 {Ñ}{{\~N}}1
+           {ü}{{\"u}}1 {·}{{\textperiodcentered}}1 {¿}{{?`}}1 {¡}{{!`}}1
+           {–}{{\textendash}}1 {—}{{\textemdash}}1}
+
+\begin{document}
+
+\frontmatter
+\maketitle
+
+\begin{resumen}
+Memoria Chilena, el sitio de la Biblioteca Nacional de Chile, reúne 991 minisitios con
+investigaciones sobre la historia y la cultura del país. Están escritos como prosa, de modo que
+las relaciones entre las personas, instituciones y acontecimientos que mencionan quedan en el texto y no se pueden consultar. Esta memoria presenta el diseño y la
+implementación de un proceso que construye un grafo de conocimiento a partir de esos textos con
+apoyo de modelos de lenguaje. Un modelo extrae de cada minisitio un inventario de sus entidades
+y afirmaciones sobre ellas, cada una ligada a la oración que la sustenta. Las extracciones se
+integran a un grafo de propiedades después de alinear sus entidades y canonicalizar sus
+predicados con \textit{embeddings} y un modelo que actúa como juez. Cada afirmación conserva a
+sus participantes con el papel de cada uno, su ubicación en el tiempo, su procedencia y el
+registro de las decisiones que la integraron. Una primera versión del proceso extraía tripletas
+sujeto--predicado--objeto. El análisis de sus
+resultados muestra que esa estructura divide, deforma o pierde los hechos con más de dos
+participantes, convierte descripciones en nodos y deja para la construcción del grafo
+decisiones de identidad que corresponden a la lectura del texto. Estos defectos llegan al grafo
+como fusiones erróneas y como un vocabulario de predicados que no converge, y motivaron la
+segunda estructura. En un piloto de cuatro minisitios, extraído de ambas formas con un mismo
+modelo de pesos abiertos, un tercio de las afirmaciones de la segunda versión conserva tres o
+más participantes, los predicados dejan de arrastrar preposiciones y la construcción del grafo
+requiere menos de un tercio de las decisiones del juez sobre entidades, sin fusiones entre
+entidades de tipos distintos.
+
+\end{resumen}
+
+% REVISAR: dedicatoria y agradecimientos desactivados en el borrador (tenían texto de relleno).
+% \begin{dedicatoria}
+% Una dedicatoria corta.
+% \end{dedicatoria}
+%
+% \begin{thanks}
+% b
+% \end{thanks}
+
+\tableofcontents
+\listoftables
+\listoffigures
+
+\mainmatter
+
+\input{intro.tex}
+\input{estado_arte.tex}
+\input{diseno.tex}
+\input{extraccion.tex}
+\input{construccion.tex}
+\input{consultas.tex}
+\input{evaluacion.tex}
+\input{conclu.tex}
+
+\nocite{*}
+\bibliographystyle{plain}
+\bibliography{bibliografia}
+
+\begin{appendices}
+\input{anexoA.tex}
+\end{appendices}
+\end{document}

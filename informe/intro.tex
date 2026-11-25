@@ -1,0 +1,134 @@
+% Hace visibles las notas \pendiente en todo el documento (texto en rojo, con la marca
+% [Pendiente]). Estas dos líneas se pueden borrar al preparar la versión final.
+\providecommand{\pendiente}[1]{#1}
+\renewcommand{\pendiente}[1]{\leavevmode{\color{red!70!black}\textbf{[Pendiente]} #1}}
+
+\chapter{Introducción}
+\label{cap:introduccion}
+
+\pendiente{Nota para la lectura de este borrador. Faltan los capítulos 6 a 8.}
+
+\section{Contexto}
+
+La preservación, exploración y análisis de la información textual sobre la historia y la
+sociedad chilena son fundamentales tanto para comprender e interpretar nuestro pasado como para
+orientar la construcción de nuestro futuro. Las disciplinas humanísticas cumplen un rol central
+en la interpretación y el sentido que se le da a esta información. Este trabajo presenta un
+proyecto que hace uso de los avances recientes de la computación, y especialmente de la
+inteligencia artificial (IA), para aportar al estudio de la historia de Chile.
+
+A través de la convergencia de las disciplinas humanísticas y la computación surge el área de
+las humanidades digitales, cuyo objetivo es usar las nuevas tecnologías para intervenir en los
+campos de conocimiento propios de las ciencias humanas. Así se busca contribuir a la difusión
+del conocimiento, a la reorganización de información a gran escala y a la investigación en
+humanidades. Este enfoque ha permitido avanzar en la digitalización y ha facilitado nuevas
+formas de estudio en disciplinas como la historia. De especial interés es el potencial de
+representar fuentes masivas de conocimiento y de analizar relaciones complejas entre entidades
+históricas con herramientas y métodos computacionales.
+
+En los últimos años, los avances en IA han abierto nuevas oportunidades para las humanidades
+digitales. Con modelos de lenguaje, técnicas de extracción de información y representación de
+conocimiento, es posible construir herramientas que organizan, exploran y analizan información
+que antes era difícil o imposible de procesar computacionalmente. En una disciplina con la
+riqueza y complejidad de la historia, es importante resaltar las relaciones que se establecen
+entre distintas entidades a lo largo del tiempo. De ahí la relevancia de representar el
+conocimiento histórico en un grafo, una estructura con una abstracción simple e intuitiva para
+representar todo tipo de relaciones. Ya existen propuestas académicas en otros países que
+muestran la factibilidad de representar información de disciplinas humanísticas en forma de
+grafos de conocimiento o \textit{knowledge graphs} (KG), como las que se revisan en el
+capítulo~\ref{cap:estado-arte}.
+
+En Chile, una fuente abierta y de buena calidad para un trabajo de este tipo es Memoria
+Chilena, el sitio de la Biblioteca Nacional que publica investigaciones sobre personajes,
+acontecimientos, obras y procesos de la historia y la cultura del
+país~\cite{MemoriaChilenaPortal}. Sus contenidos se organizan en unidades llamadas minisitios,
+que a noviembre de 2026 suman 991. Este trabajo toma esos textos como fuente.
+
+\section{Problema}
+
+Los textos de Memoria Chilena están escritos como prosa y organizados por minisitio. Las
+personas, instituciones y acontecimientos que un minisitio menciona aparecen también en muchos
+otros, pero esas relaciones quedan implícitas en el texto. Para saber qué cargos ocupó una
+persona, quiénes participaron en un mismo gobierno o si dos minisitios fechan de forma distinta
+un mismo hecho, hoy es necesario leerlos uno por uno. Lo mismo ocurre, a mayor escala, con el
+resto de las fuentes textuales sobre la historia del país. Un KG permitiría recorrer y
+consultar esas relaciones, pero construirlo a partir de texto en lenguaje natural requiere
+resolver varios problemas.
+
+El primero es la extracción de afirmaciones estructuradas a partir de texto narrativo sin
+perder fidelidad respecto de la fuente. Los modelos de lenguaje de gran escala (\textit{Large
+Language Models}, LLMs) hacen factible esta tarea a una escala antes impracticable, pero pueden
+interpretar mal una relación, omitir información o producir resultados difíciles de verificar.
+Además, la estructura en la que se pide expresar cada afirmación condiciona lo que se puede
+capturar. Como se muestra en este trabajo, exigir que todo hecho sea una tripleta
+sujeto--predicado--objeto obliga, ya en la extracción, a dividir, deformar o descartar los
+hechos que involucran a más de dos entidades, y ese defecto se arrastra después al grafo.
+
+El segundo es la construcción del grafo. Una misma persona, institución o relación aparece
+escrita de muchas formas, y entidades distintas pueden compartir el mismo nombre. Si las
+entidades no se alinean y los predicados no se canonicalizan, el resultado es una colección de
+afirmaciones inconexas que no se puede recorrer ni consultar como un grafo de conocimiento.
+
+El tercero es la confianza en el resultado. Los errores de extracción y de alineación no
+siempre son evidentes, y en un dominio como la historia no basta con que una afirmación sea
+plausible. Cada afirmación debe poder rastrearse hasta el fragmento de texto en la fuente que la sustenta.
+
+Por último, el grafo debe poder ser consultado por personas que no conocen un lenguaje de
+consultas, con resultados que muestren de dónde proviene cada afirmación. A estos problemas se
+suman otros que se discuten a lo largo del trabajo, como la ubicación temporal de cada
+afirmación y el costo de procesar el corpus completo con modelos de lenguaje.
+
+\section{Objetivos}
+
+% REVISAR: objetivos redactados a partir del estado del trabajo. Contrastarlos con los de la
+% propuesta de memoria aprobada.
+\subsection{Objetivo general}
+
+Diseñar, implementar y evaluar un proceso que construya, con apoyo de modelos de lenguaje, un
+grafo de conocimiento sobre la historia de Chile a partir de los textos de Memoria Chilena, en
+el que cada afirmación conserve su fuente y su ubicación en el tiempo.
+
+\subsection{Objetivos específicos}
+
+\begin{enumerate}
+  \item Extraer afirmaciones estructuradas desde los textos de Memoria Chilena con un LLM, de
+        modo que la procedencia de cada una se pueda verificar mecánicamente contra la fuente.
+  \item Analizar cómo la estructura de la extracción condiciona el grafo resultante, y definir
+        una estructura capaz de representar hechos con más de dos participantes.
+  \item Construir el grafo integrando las extracciones mediante alineación de entidades y
+        canonicalización de predicados, con un registro de cada decisión que permita auditarla.
+  \item Ofrecer una forma de consultar y visualizar el grafo que no requiera conocer un lenguaje
+        de consultas y que muestre la procedencia de cada afirmación.
+  \item Evaluar la calidad de la extracción y de la construcción del grafo, y el costo del
+        proceso.
+\end{enumerate}
+
+\section{Solución propuesta}
+
+La solución es un \textit{pipeline} implementado en Python. El texto de cada minisitio se
+segmenta en oraciones, y un LLM extrae de ellas un grafo del documento, formado por un
+inventario de las entidades que el texto nombra y por afirmaciones sobre ellas, cada una ligada
+a la oración que la sustenta. Estos grafos se integran a un grafo en Neo4j después de alinear
+sus entidades y canonicalizar sus predicados con \textit{embeddings} y un LLM que actúa como
+juez. En el grafo, cada afirmación es un nodo que conserva a sus participantes con el papel de
+cada uno, su ubicación temporal, la oración de origen y el registro de las decisiones que la
+integraron.
+
+El diseño es el resultado de dos iteraciones. La primera versión de la extracción entregaba
+tripletas sujeto--predicado--objeto, y con ella se construyeron dos grafos sobre un piloto de
+cuatro minisitios. El análisis de esos grafos mostró que varios de sus errores se originan en
+la estructura de tripletas y que las etapas posteriores no los corrigen. La segunda versión
+reemplaza las tripletas por afirmaciones con un número variable de participantes, y resuelve
+durante la extracción la identidad de las entidades dentro de cada documento. Ambas versiones
+se compararon sobre el mismo piloto y con el mismo modelo, y con cada una se construyó un
+grafo.
+
+\section{Estructura del documento}
+
+El capítulo~\ref{cap:estado-arte} presenta el marco teórico y el estado del arte. El
+capítulo~\ref{cap:diseno} describe el diseño de la solución y el modelo del grafo. Los
+capítulos~\ref{cap:extraccion} y~\ref{cap:construccion} describen la extracción y la
+construcción del grafo, con las dos versiones de la extracción y el análisis que llevó de una a
+otra. El capítulo~\ref{cap:consultas} presenta la interfaz de consulta y visualización, el
+capítulo~\ref{cap:evaluacion} la evaluación y sus resultados, y el
+capítulo~\ref{cap:conclusion} las conclusiones y el trabajo futuro.
