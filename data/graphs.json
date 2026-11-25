@@ -98,7 +98,7 @@
       "runs": "data/runs/corpus-v3-01 (same 60 extractions as corpus-v3-01-60)",
       "text_root": "data/corpus/text",
       "status": "validation graph (2026-11-24)",
-      "description": "corpus-v3-01's own 60 extractions realigned with the frozen aligner: isolates the alignment revision.",
+      "description": "corpus-v3-01's own 60 extractions realigned with the revision's aligner (v4): isolates the alignment revision.",
       "minisites": 60,
       "extraction": {
         "prompt_version": "v3",
@@ -143,7 +143,7 @@
       "runs": "data/runs/validation-v4-60",
       "text_root": "data/corpus/text",
       "status": "validation graph (2026-11-24)",
-      "description": "The frozen process end to end (extraction prompt v4, alignment v4) on the same 60 minisites.",
+      "description": "The revised process end to end on the same 60 minisites: the final extraction prompt (recorded as v4) and the revision's aligner (v4).",
       "minisites": 60,
       "extraction": {
         "prompt_version": "v4",
@@ -188,7 +188,7 @@
       "runs": "data/runs/validation-triples-60",
       "text_root": "data/corpus/text",
       "status": "validation graph (2026-11-24)",
-      "description": "The triple method (document-triples, prompt triples-v4) on the same 60, from validation-v4-60's inventories: the two graphs differ only in what step 2 may write.",
+      "description": "The triple method (document-triples, prompt triples-v4, the final text) on the same 60, from validation-v4-60's inventories and with the same aligner (the revision's, v4): the two graphs differ only in what step 2 may write.",
       "minisites": 60,
       "extraction": {
         "prompt_version": "triples-v4",
@@ -226,6 +226,51 @@
         "cronologia": 2358
       },
       "exported_at": "2026-11-24T19:48:40+00:00"
+    },
+    {
+      "name": "validation-final-60",
+      "file": "data/snapshots/validation-final-60.json.gz",
+      "full_file": "data/snapshots/full/validation-final-60-full.json.gz",
+      "runs": "data/runs/validation-v4-60 (the same extractions)",
+      "text_root": "data/corpus/text",
+      "status": "validation graph (2026-11-25): the final process",
+      "description": "The final process on the 60: validation-v4-60's extractions (the final extraction prompt, recorded as v4) aligned with the final aligner (tag process-final in the pipeline). Its Sources record their load.",
+      "minisites": 60,
+      "extraction": {
+        "prompt_version": "v4",
+        "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "usd": 0.0
+      },
+      "alignment": {
+        "align_prompt_version": "final",
+        "judge": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "embeddings": "BAAI/bge-m3",
+        "floors": {
+          "entity": 0.5,
+          "predicate": 0.6
+        },
+        "exact_name_route": false,
+        "usd_estimate": 0.37
+      },
+      "counts": {
+        "Source": 60,
+        "Entity": 1286,
+        "Predicate": 638,
+        "Statement": 3373,
+        "relationships": 14259
+      },
+      "has_embeddings": false,
+      "extraction_method": [
+        "document-graph"
+      ],
+      "extraction_model": [
+        "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+      ],
+      "doc_parts": {
+        "presentacion": 1618,
+        "cronologia": 1755
+      },
+      "exported_at": "2026-11-25T18:15:01+00:00"
     },
     {
       "name": "pilot-v3-01",
@@ -275,24 +320,34 @@
   ],
   "pending": [
     {
-      "name": "corpus-v3-02",
-      "status": "pending: the final document-graph run (frozen process, tag process-final), whole corpus",
-      "projected_usd": {
-        "extraction": 4.6,
-        "alignment": "5-6"
+      "name": "sample runs (names to be set)",
+      "status": "pending: the final process on one new sample of 60 to 100 minisites, none of the 60: DeepSeek as a document graph and as triples, and other extraction models (the pipeline's ROADMAP.md, section 8.1)",
+      "projected_usd_per_60_minisites": {
+        "document-graph": {
+          "extraction": 0.31,
+          "alignment": 0.37
+        },
+        "document-triples": {
+          "extraction": 0.26,
+          "alignment": 0.5
+        }
       }
     },
     {
-      "name": "corpus-triples (name to be set)",
-      "status": "pending: the final triple run from corpus-v3-02's inventories",
+      "name": "corpus-final",
+      "status": "pending: the final process on the whole corpus with the chosen extraction model (ROADMAP.md, section 8.2)",
       "projected_usd": {
-        "extraction": 3.8,
-        "alignment": "6-8"
+        "extraction": 4.7,
+        "alignment": 6
       }
     },
     {
-      "name": "model variants",
-      "status": "possible: the frozen process with other extraction models, probably on the 60 only"
+      "name": "corpus-final triples (name to be set)",
+      "status": "optional: the triple method from corpus-final's inventories, if the budget allows",
+      "projected_usd": {
+        "extraction": 3.9,
+        "alignment": 8
+      }
     }
   ]
 }
