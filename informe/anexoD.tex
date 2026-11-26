@@ -1,0 +1,278 @@
+\chapter{Resultados complementarios de la evaluación}
+\label{anexo:evaluacion}
+
+Este anexo completa el capítulo~\ref{cap:evaluacion} con las tablas completas de sus
+ejecuciones, la revisión informal que confirmó la elección del modelo de extracción y la forma de
+reproducir cada cifra.
+
+\section{Pilotos de los modelos candidatos}
+\label{sec:eval-pilotos}
+
+Antes de su ejecución en la muestra, cada candidato extrajo dos minisitios del piloto, \textit{El
+boxeo en Chile} y Juan Antonio Ríos, con 11.404 caracteres y 86 unidades
+(tabla~\ref{tab:pilotos}). Todos menos Ling-3.0-flash respondieron con las estructuras pedidas y
+pasaron a la muestra.
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabularx}{\textwidth}{@{}Xrrrrrrrrr@{}}
+\toprule
+ & \textbf{V4 0731} & \textbf{V4 Pro} & \textbf{GLM} & \textbf{Gemma 4} & \textbf{Qwen3} &
+\multicolumn{2}{c}{\textbf{Ling}} & \multicolumn{2}{c}{\textbf{Hy4}} \\
+\cmidrule(lr){7-8}\cmidrule(l){9-10}
+ & & & & & & sin & con & sin & con \\
+\midrule
+Unidades sin respuesta             & 1    & 0     & 5     & 0     & 0     & 19    & 42    & 0     & 0 \\
+Llamadas                           & 11   & 11    & 14    & 14    & 15    & 21    & 11    & 13    & 9 \\
+\quad fallidas                     & 1    & 0     & 2     & 0     & 0     & 6     & 4     & 0     & 0 \\
+Afirmaciones                       & 131  & 148   & 118   & 112   & 144   & 90    & 49    & 155   & 136 \\
+\quad sin entidad (\%)             & 9,9  & 8,8   & 2,5   & 0,9   & 6,9   & 1,1   & 2,0   & 12,9  & 0,7 \\
+\quad sin tiempo (\%)              & 10,7 & 11,5  & 6,8   & 8,9   & 0,0   & 1,1   & 6,1   & 11,6  & 9,6 \\
+\quad con anomalía (\%)            & 3,8  & 0,0   & 1,7   & 55,4  & 8,3   & 64,4  & 24,5  & 6,5   & 1,5 \\
+Entradas con anomalía (\%)         & 4,7  & 3,4   & 2,3   & 0,0   & 13,9  & 15,7  & 4,3   & 1,9   & 0,0 \\
+USD                                & 0,010 & 0,130 & 0,026 & 0,016 & 0,035 & 0,030 & 0,051 & 0,012 & 0,068 \\
+\bottomrule
+\end{tabularx}
+\caption{Los candidatos en dos minisitios del piloto, con 86 unidades. Ling-3.0-flash y
+Hy4-flash se probaron sin y con razonamiento extendido. Las llamadas fallidas no incluyen las que
+se repiten por una detección.}
+\label{tab:pilotos}
+\end{table}
+
+Gemma 4 escribió la forma de la respuesta pero no sus reglas, con 38 argumentos mal formados, 30
+identificadores que no estaban en el inventario y 24 predicados y 12 literales que no estaban en
+su unidad. GLM-5.3-Flash dos veces y V4 Flash 0731 una escribieron 16.384 \textit{tokens} y
+perdieron las unidades de esa llamada. Qwen3 235B ubicó en el tiempo todas sus afirmaciones y fue
+cuatro veces más lento que los demás. Las respuestas de Ling-3.0-flash, y no su razonamiento,
+llegaron al límite, de 16.384 \textit{tokens} sin razonamiento y de 65.536 con él, y con
+razonamiento perdió un minisitio. El predicado del 57\,\% de sus afirmaciones no estaba en su
+unidad, por lo que no pasó a la muestra.
+
+\section{La etapa de extracción, completa}
+\label{sec:eval-modelos-completa}
+
+La tabla~\ref{tab:modelos-completa} tiene todas las medidas de las ocho ejecuciones de la
+tabla~\ref{tab:modelos}, en la muestra de evaluación.
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\textwidth}{@{}Xrrrrrrrr@{}}
+\toprule
+ & \textbf{Ref.} & \textbf{Ref. 2} & \textbf{GLM} & \textbf{V4 0731} & \textbf{Hy4} & \textbf{Gemma 4} & \textbf{Qwen3} & \textbf{V4 Pro} \\
+\midrule
+Unidades sin respuesta (de 3.598)      & 1 & 2 & 0 & 19 & 0 & 22 & 19 & 0 \\
+Llamadas                               & 656 & 656 & 577 & 610 & 679 & 700 & 693 & 662 \\
+\quad fallidas                         & 0 & 1 & 1 & 4 & 0 & 2 & 0 & 0 \\
+\quad repetidas por una detección      & 387 & 412 & 147 & 254 & 510 & 641 & 467 & 459 \\
+Afirmaciones                           & 5.663 & 5.794 & 5.445 & 5.552 & 6.852 & 4.725 & 6.219 & 6.004 \\
+\quad por unidad                       & 1,57 & 1,61 & 1,51 & 1,54 & 1,90 & 1,31 & 1,73 & 1,67 \\
+\quad con tres o más participantes (\%) & 32,8 & 32,0 & 32,5 & 20,9 & 32,3 & 29,3 & 19,2 & 29,4 \\
+\quad sin entidad (\%)                 & 15,5 & 15,8 & 4,7 & 10,1 & 15,1 & 4,5 & 8,1 & 20,6 \\
+\quad sin ubicación temporal (\%)      & 20,1 & 20,1 & 15,2 & 24,5 & 23,8 & 23,9 & 7,1 & 26,5 \\
+\quad con una anomalía (\%)            & 4,6 & 5,4 & 4,6 & 7,6 & 8,0 & 41,1 & 14,6 & 2,9 \\
+\quad con una entidad en un literal (\%) & 10,7 & 9,9 & 2,8 & 5,0 & 10,3 & 12,5 & 6,2 & 13,6 \\
+Entradas del inventario                & 4.268 & 4.332 & 4.499 & 4.622 & 5.187 & 4.525 & 4.586 & 4.466 \\
+\quad citadas por ninguna (\%)         & 13,4 & 13,6 & 8,7 & 17,8 & 15,2 & 15,8 & 14,9 & 16,9 \\
+\quad con una anomalía (\%)            & 1,9 & 2,1 & 4,5 & 1,4 & 2,0 & 3,6 & 22,2 & 2,4 \\
+Enlaces declarados, de 647 (\%)        & 73,7 & 75,3 & 74,8 & 75,6 & 81,0 & 77,0 & 77,3 & 74,2 \\
+\quad ajustados (\%)                   & 70,5 & 71,4 & 71,4 & 72,6 & 77,0 & 73,9 & 72,8 & 71,3 \\
+\textit{Tokens} de salida (miles)      & 1.298 & 1.347 & 1.782 & 1.303 & 1.763 & 1.266 & 2.007 & 1.673 \\
+USD                                    & 0,447 & 0,429 & 0,707 & 0,337 & 0,559 & 0,758 & 1,553 & 5,642 \\
+USD para el corpus                     & 4,5 & 4,3 & 7,1 & 3,4 & 5,6 & 7,6 & 15,6 & 56,6 \\
+Segundos por minisitio                 & 97 & 96 & 107 & 93 & 148 & 213 & 873 & 181 \\
+\bottomrule
+\end{tabularx}
+\caption{Las ocho ejecuciones de la etapa de extracción en la muestra de evaluación. Ref. es
+DeepSeek V4.1 Flash, y Ref. 2, su segunda ejecución.}
+\label{tab:modelos-completa}
+\end{table}
+
+\paragraph{GLM-5.3-Flash.} Ubica en el tiempo más afirmaciones, el 84,8\,\% frente al 79,9\,\% de
+la referencia, con la misma proporción de fechas escritas en el texto, 72,9 frente a 73,9\,\%, y
+deja menos entradas sin citar. Sus inventarios tienen más nombres que no están escritos en el
+documento, 172 frente a 74. Son nombres reordenados, como ``Ovando, Patricio'' declarado como
+Patricio Ovando, erratas corregidas y eventos nombrados por su año, como ``el décimo censo de
+población'' declarado como censo de 1930, que toma conocimiento externo al texto. Razona en todas
+sus llamadas aunque se le pida no hacerlo: 574.788 de sus 1.765.557 \textit{tokens} de salida
+(33\,\%) son razonamiento. Las trazas no registran razonamiento para la referencia, V4 Flash 0731,
+el techo, Gemma 4 ni Qwen3.
+
+\paragraph{Qwen3 235B.} Ubica en el tiempo el 92,9\,\% de sus afirmaciones, pero solo el 53,7\,\%
+de esas fechas está escrito en el texto. Tiene 251 predicados que no están en su unidad y una
+anomalía temporal en el 17,7\,\% de sus entradas.
+
+\section{Razonamiento extendido en 84 minisitios}
+\label{sec:eval-razonamiento-84}
+
+La referencia con razonamiento en el nivel bajo, con un límite de 65.536 \textit{tokens}, escribió
+84 de los 100 minisitios (tabla~\ref{tab:razonamiento-84}). En 21 minisitios, una llamada de
+inventario escribió 65.536 \textit{tokens} de razonamiento y ninguna respuesta. Dieciséis
+minisitios no se escribieron, porque su inventario llegó al límite en los dos intentos, tres se
+escribieron sin el inventario de su presentación y dos terminaron en el segundo intento. Los
+inventarios que terminaron escribieron una mediana de 22.313 \textit{tokens} de salida. La
+ejecución costó USD~3,03, de los cuales 1,00 fue a minisitios que no se escribieron, y el 83\,\%
+de su salida es razonamiento.
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabularx}{\textwidth}{@{}XR{1.7cm}R{1.7cm}R{1.7cm}r@{}}
+\toprule
+ & \multicolumn{3}{c}{\textbf{DeepSeek V4.1 Flash}} & \textbf{GLM-5.3-Flash} \\
+\cmidrule(lr){2-4}
+ & sin & sin, otra vez & con & \\
+\midrule
+Unidades sin respuesta                  & 1 & 2 & 0 & 0 \\
+Llamadas fallidas                       & 0 de 550 & 1 de 552 & 10 de 432 & 1 de 484 \\
+Llamadas repetidas por una detección    & 328 & 355 & 20 & 125 \\
+Afirmaciones                            & 4.809 & 4.896 & 4.673 & 4.612 \\
+\quad con tres o más participantes (\%) & 33,3 & 33,1 & 36,0 & 32,8 \\
+\quad sin entidad (\%)                  & 14,4 & 15,2 & 0,8 & 4,6 \\
+\quad sin ubicación temporal (\%)       & 20,9 & 21,3 & 21,7 & 15,6 \\
+\quad con una anomalía (\%)             & 4,3 & 5,0 & 4,2 & 4,4 \\
+\quad con una entidad en un literal (\%)& 11,1 & 10,3 & 1,5 & 2,8 \\
+Entradas citadas por ninguna (\%)       & 13,5 & 13,9 & 12,4 & 8,5 \\
+Enlaces declarados, de 535 (\%)         & 75,5 & 77,4 & 76,6 & 76,3 \\
+\textit{Tokens} de salida (miles)       & 1.091 & 1.147 & 6.749 & 1.500 \\
+USD                                     & 0,376 & 0,365 & 2,026 & 0,596 \\
+Segundos por minisitio                  & 98 & 96 & 1.347 & 107 \\
+\bottomrule
+\end{tabularx}
+\caption{La referencia sin y con razonamiento extendido, y GLM-5.3-Flash sin él, en los 84
+minisitios que escribió la ejecución con razonamiento.}
+\label{tab:razonamiento-84}
+\end{table}
+
+\section{Revisión informal de la elección}
+\label{sec:revision-informal}
+
+%% NOTE for the author: as EXPERIMENTS.md records, the reader was the coding assistant (Claude).
+%% The sheets and keys are in DEMO/data/audit/step1-accuracy/ and can be labelled again, blind.
+La revisión tomó 50 unidades al azar, con la semilla 20261126: 25 oraciones de presentaciones y
+25 entradas de cronologías, de 38 minisitios. Las afirmaciones que cada uno de tres modelos
+extrajo de cada unidad se mostraron como A, B y C, en un orden sorteado por unidad, y se leyeron
+contra la unidad y su contexto. La hizo un solo lector, el asistente de programación con que se
+desarrolló el código, que es a su vez un LLM, en la sesión en que se eligió el modelo, y no se
+midió acuerdo. Hy4-flash se agregó después en una segunda planilla, que no fue ciega, porque las
+afirmaciones de GLM-5.3-Flash se reconocían de la primera (tabla~\ref{tab:revision-informal}).
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabularx}{\textwidth}{@{}Xrrrr@{}}
+\toprule
+ & \textbf{Referencia} & \textbf{GLM-5.3-Flash} & \textbf{V4 Flash 0731} & \textbf{Hy4-flash} \\
+\midrule
+Afirmaciones                                 & 86 & 75 & 71 & 107 \\
+\quad falsas o deformadas                    & 3 (3\,\%) & 3 (4\,\%) & 6 (8\,\%) & 4 (4\,\%) \\
+\quad con un rol o la fecha equivocados      & 5 (6\,\%) & 2 (3\,\%) & 6 (8\,\%) & 11 (10\,\%) \\
+\quad fieles, con menos de lo que da la unidad & 17 (20\,\%) & 3 (4\,\%) & 7 (10\,\%) & 13 (12\,\%) \\
+\quad correctas                              & 61 (71\,\%) & 67 (89\,\%) & 52 (73\,\%) & 79 (74\,\%) \\
+Unidades completas, de 50                    & 29 & 33 & 21 & 34 \\
+Unidades sin ninguna afirmación              & 1 & 3 & 4 & 0 \\
+\bottomrule
+\end{tabularx}
+\caption{La revisión informal de 50 unidades. ``Con menos de lo que da la unidad'' reúne una
+entidad dentro de un literal, una afirmación sin entidad donde participa una y una afirmación
+repetida. Una unidad está completa cuando están todos los hechos que afirma con todos sus
+participantes, y como la regla de las instrucciones excluye los hechos sin entidad, cuatro
+unidades no deben nada.}
+\label{tab:revision-informal}
+\end{table}
+
+Ni la referencia ni GLM-5.3-Flash inventan. Sus afirmaciones equivocadas leen mal la unidad, y
+ambos toman ``los hermanos coadjutores de la Compañía de Jesús'' por la orden, que llega así a
+Chile en 1748. V4 Flash 0731 tiene el doble de afirmaciones equivocadas, entre ellas la única
+invención de la muestra: para el primer voto presidencial de las mujeres, en 1952, escribe que
+Clotilde Garretón de Soffia participó en la ley electoral. Ninguna fecha de GLM-5.3-Flash está
+equivocada. La referencia tiene dos, y V4 Flash 0731, tres, entre ellas fiestas fechadas por
+las batallas que recuerdan. Las afirmaciones débiles de la referencia son entidades dentro de
+literales y afirmaciones sin entidad, como Matta, que colabora ``con la biografía de Manuel
+Rodríguez'' donde GLM-5.3-Flash declara a Manuel Rodríguez como entidad. Hy4-flash es tan fiel
+como los dos primeros y el más completo, con ninguna unidad sin afirmaciones, pero tiene más roles
+y fechas equivocados, la mayoría tomados de un contexto que el texto no da.
+
+En la muestra completa, GLM-5.3-Flash no escribe nada para el 20,0\,\% de las oraciones de las
+presentaciones, frente al 11,9\,\% de la referencia (11,1\,\% en su segunda ejecución), al
+9,1\,\% de V4 Flash 0731 y al 3,3\,\% de Hy4-flash. Hay 198 oraciones sin afirmaciones solo en
+GLM-5.3-Flash y 45 solo en la referencia. En una muestra de 30 de las primeras, 12 afirman un
+hecho con una entidad que el modelo omitió, como ``no todos los militares compartían la adhesión
+al neoliberalismo'', y las otras 18 no tienen nada que extraer: no tienen entidad, son una
+valoración o son una oración cortada antes de su verbo. En 12 de las segundas, 9 eran omisiones
+de la referencia. El saldo es de unos 45 hechos con una entidad perdidos en 1.895 oraciones, en
+su mayoría de contexto.
+
+\section{Las dos cargas de la extracción elegida}
+\label{sec:eval-cargas}
+
+La extracción de GLM-5.3-Flash se cargó dos veces con DeepSeek V4.1 Flash como juez, cada vez en
+una base de datos propia (tabla~\ref{tab:cargas}). Durante parte de ambas cargas el proveedor
+estuvo saturado. Las consultas al juez tomaron una mediana de 17 a 20 segundos y entre el 16 y el
+18\,\% superó el tiempo de espera de 45 segundos, de modo que un documento tardó de 10 a 25
+minutos en cargarse, frente a unos 36 segundos en \textit{corpus-v3-01}. Entre las 16:00 y las
+17:27 UTC fallaron 7 de 792 consultas y ninguna decisión se perdió: una consulta que el proveedor
+no responde detiene el documento, y la carga lo retoma. En esa ventana el proveedor facturó
+USD~0,228 por el modelo, y las trazas de las cargas y de dos ejecuciones del cribado de jueces
+suman 0,227, de modo que los intentos fallidos no se cobraron. La repetición costó menos solo
+porque encontró más de su entrada en la caché del proveedor, 7,8 millones de \textit{tokens}
+frente a 5,6.
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabularx}{\textwidth}{@{}Xrr@{}}
+\toprule
+ & \textbf{Primera carga} & \textbf{Repetición} \\
+\midrule
+Afirmaciones en el grafo, de 5.445 extraídas    & 5.188 & 5.188 \\
+Entidades                                       & 3.165 & 3.160 \\
+\quad en más de un minisitio                    & 390 & 394 \\
+Nombres fusionados con otra entidad             & 196 & 200 \\
+Nombres con varias entidades de un mismo tipo   & 13 & 12 \\
+Predicados canónicos                            & 1.177 & 1.200 \\
+\quad con varios miembros                       & 219 & 219 \\
+Decisiones con una falla del juez               & 1 & 1 \\
+Hechos en dos o más textos                      & 258 & 252 \\
+\quad con tiempos que no se superponen          & 38 (15\,\%) & 34 (13\,\%) \\
+Enlaces: pares en una entidad                   & 419 de 548 (76\,\%) & 419 de 548 (76\,\%) \\
+\quad páginas completas                         & 98 de 116 (84\,\%) & 98 de 116 (84\,\%) \\
+\quad enlaces ajustados: pares, páginas         & 87\,\%, 99 de 112 & 87\,\%, 99 de 112 \\
+Entidades con enlaces hacia páginas distintas   & 30 & 32 \\
+Consultas al juez                               & 6.384 & 6.384 \\
+USD                                             & 0,665 & 0,461 \\
+\bottomrule
+\end{tabularx}
+\caption{Dos cargas de la misma extracción con el mismo juez.}
+\label{tab:cargas}
+\end{table}
+
+\section{Reproducción}
+\label{sec:reproduccion}
+
+% Los nombres de archivos en \texttt no se cortan; \sloppy evita que salgan del margen.
+{\sloppy
+Las ejecuciones se guardan en el repositorio del proceso, cada una en una carpeta propia bajo
+\texttt{data/output/}, con un índice de sus parámetros, sus resultados y su costo
+(\texttt{EXPERIMENTS.md}). Cada grafo se guarda como una instantánea en \texttt{data/snapshots/}.
+Las cifras de este capítulo se calculan a partir de esos archivos, sin nuevas llamadas a los
+modelos:
+\begin{itemize}
+  \item \texttt{compare\_runs.py} produce las tablas de extracción a partir de las carpetas de
+  las ejecuciones, y con \texttt{--only} las restringe a los minisitios que todas escribieron;
+  \item \texttt{metrics.py} calcula los indicadores de una ejecución o de una instantánea, y
+  \texttt{eval\_links.py}, la medición contra los enlaces de los editores;
+  \item \texttt{judge\_bench.py report} resume el cribado de los jueces sobre los 506 pares;
+  \item \texttt{audit\_alignment.py} exporta las decisiones del juez de una carga a una planilla
+  para revisarlas;
+  \item \texttt{data/audit/step1-accuracy/} contiene las planillas, las claves y el conteo de la
+  revisión informal.
+\end{itemize}
+El costo facturado se lee con \texttt{billing.py}, y los \textit{tokens} de razonamiento y las
+llamadas de una ventana de tiempo, con \texttt{langfuse\_report.py}. Ambas consultas son
+gratuitas. Las ejecuciones de la evaluación se llaman \texttt{eval100-<modelo>}, la de
+tripletas \texttt{eval100-glm-5.3-flash-triples}, y las del corpus completo
+\texttt{corpus-final} y \texttt{corpus-final-triples}.\par}

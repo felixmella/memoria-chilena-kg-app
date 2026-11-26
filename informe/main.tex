@@ -24,9 +24,17 @@
 \usepackage{tikz}
 \usetikzlibrary{positioning, arrows.meta, babel}
 
+% El texto llama "anexos" a los apéndices; la clase los titula "Apéndice".
+\addto\captionsspanish{\renewcommand{\appendixname}{Anexo}}
+
 % Notas de borrador: lo que falta escribir, decidir o verificar. Para la versión final,
 % redefinir como \newcommand{\pendiente}[1]{} y revisar que no quede ninguna.
 \newcommand{\pendiente}[1]{\textcolor{red}{[\textit{#1}]}}
+% Celda de tabla cuyo valor falta (resultados de las ejecuciones finales).
+\newcommand{\falta}{\textcolor{red!70!black}{?}}
+% Columna angosta alineada a la derecha, para encabezados de varias líneas. \hspace{0pt}
+% permite dividir en sílabas también la primera palabra de la celda.
+\newcolumntype{R}[1]{>{\raggedleft\arraybackslash\hspace{0pt}}p{#1}}
 
 % "literate" permite tildes y eñes dentro de los listados con pdflatex.
 \lstset{basicstyle=\ttfamily\small, breaklines=true, columns=fullflexible, keepspaces=true,
@@ -43,24 +51,25 @@
 \begin{resumen}
 Memoria Chilena, el sitio de la Biblioteca Nacional de Chile, reúne 991 minisitios con
 investigaciones sobre la historia y la cultura del país. Están escritos como prosa, de modo que
-las relaciones entre las personas, instituciones y acontecimientos que mencionan quedan en el texto y no se pueden consultar. Esta memoria presenta el diseño y la
-implementación de un proceso que construye un grafo de conocimiento a partir de esos textos con
-apoyo de modelos de lenguaje. Un modelo extrae de cada minisitio un inventario de sus entidades
-y afirmaciones sobre ellas, cada una ligada a la oración que la sustenta. Las extracciones se
-integran a un grafo de propiedades después de alinear sus entidades y canonicalizar sus
-predicados con \textit{embeddings} y un modelo que actúa como juez. Cada afirmación conserva a
-sus participantes con el papel de cada uno, su ubicación en el tiempo, su procedencia y el
-registro de las decisiones que la integraron. Una primera versión del proceso extraía tripletas
-sujeto--predicado--objeto. El análisis de sus
-resultados muestra que esa estructura divide, deforma o pierde los hechos con más de dos
-participantes, convierte descripciones en nodos y deja para la construcción del grafo
-decisiones de identidad que corresponden a la lectura del texto. Estos defectos llegan al grafo
-como fusiones erróneas y como un vocabulario de predicados que no converge, y motivaron la
-segunda estructura. En un piloto de cuatro minisitios, extraído de ambas formas con un mismo
-modelo de pesos abiertos, un tercio de las afirmaciones de la segunda versión conserva tres o
-más participantes, los predicados dejan de arrastrar preposiciones y la construcción del grafo
-requiere menos de un tercio de las decisiones del juez sobre entidades, sin fusiones entre
-entidades de tipos distintos.
+las relaciones entre las personas, instituciones y acontecimientos que mencionan quedan en el
+texto y no se pueden consultar. Esta memoria presenta el diseño, la implementación y la
+evaluación de un proceso que construye un grafo de conocimiento a partir de esos textos con
+modelos de lenguaje de pesos abiertos. Un modelo extrae de cada minisitio un inventario de sus
+entidades y afirmaciones sobre ellas con un número variable de participantes, cada una ligada a
+la oración que la sustenta, cuya posición se calcula y no se genera. Las extracciones se integran
+a un grafo de propiedades después de alinear sus entidades y canonicalizar sus predicados con
+\textit{embeddings} y un modelo que actúa como juez, y cada decisión queda registrada. Una primera
+versión del proceso extraía tripletas sujeto--predicado--objeto. El análisis de sus resultados
+muestra que esa estructura divide, deforma o pierde los hechos con más de dos participantes,
+convierte descripciones en nodos y deja para la construcción del grafo decisiones de identidad
+que corresponden a la lectura del texto. El proceso final se evaluó en una muestra de 100
+minisitios que no se usó en su desarrollo. Entre ocho modelos de extracción, GLM-5.3-Flash fue
+el que dejó menos afirmaciones sin entidad y menos entidades dentro de literales, y ningún juez
+alternativo cumplió la regla para reemplazar al de referencia. Con todo lo demás igual, un tercio
+de las afirmaciones tiene tres o más participantes, que las tripletas dividen, y el vocabulario
+de predicados de las tripletas es un 60\,\% mayor, con una alineación de entidades igual de
+buena y un costo de extracción similar. \pendiente{Cifras de los dos grafos del corpus
+completo.}
 
 \end{resumen}
 
@@ -94,5 +103,8 @@ entidades de tipos distintos.
 
 \begin{appendices}
 \input{anexoA.tex}
+\input{anexoB.tex}
+\input{anexoC.tex}
+\input{anexoD.tex}
 \end{appendices}
 \end{document}
