@@ -15,19 +15,8 @@ dist/
 .vscode/
 .idea/
 
-# LaTeX build products
-informe/*.aux
-informe/*.log
-informe/*.out
-informe/*.toc
-informe/*.lof
-informe/*.lot
-informe/*.bbl
-informe/*.blg
-informe/*.fls
-informe/*.fdb_latexmk
-informe/*.synctex.gz
-informe/main.pdf
+# The thesis report (LaTeX): kept locally for context, not part of this repository
+informe/
 
 # Local stores and databases
 *.sqlite
