@@ -2,8 +2,8 @@
 \label{anexo:evaluacion}
 
 Este anexo completa el capítulo~\ref{cap:evaluacion} con las tablas completas de sus
-ejecuciones, la revisión informal que confirmó la elección del modelo de extracción y la forma de
-reproducir cada cifra.
+ejecuciones, la revisión informal que confirmó la elección del modelo de extracción, las cargas
+de los dos grafos del corpus completo y la forma de reproducir cada cifra.
 
 \section{Pilotos de los modelos candidatos}
 \label{sec:eval-pilotos}
@@ -250,14 +250,69 @@ USD                                             & 0,665 & 0,461 \\
 \label{tab:cargas}
 \end{table}
 
+\section{Los dos grafos del corpus completo}
+\label{sec:eval-corpus-completa}
+
+Las dos extracciones del corpus se hicieron el 26 de noviembre de 2026, con ocho minisitios a
+la vez, y ningún minisitio falló. Cada grafo partió del grafo de la muestra, restaurado desde su
+instantánea, y sobre él se cargaron los otros 891 minisitios en el orden de sus nombres de
+archivo, cada grafo en una base de datos propia (tabla~\ref{tab:corpus-cargas}). Las respuestas
+del juez que llegaron al límite de 1.024 \textit{tokens} se preguntaron de nuevo, y una decisión
+cuya segunda respuesta tampoco servía quedó como un predicado nuevo. Las tripletas repetidas
+dentro de un documento se reúnen en una, 31 en los 891 minisitios y 2 en la muestra.
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabularx}{\textwidth}{@{}Xrr@{}}
+\toprule
+ & \textbf{\textit{corpus-final}} & \textbf{\textit{corpus-final-triples}} \\
+\midrule
+Horas de carga de los 891 minisitios            & 6,0 & 7,6 \\
+Decisiones de entidades que llegaron al juez    & 35.790 & 35.941 \\
+\quad unidas a una entidad del grafo            & 19.773 & 19.793 \\
+Decisiones de predicados que llegaron al juez   & 15.026 & 25.736 \\
+\quad unidas a un predicado canónico            & 9.933 & 18.090 \\
+\quad unidas como su inverso                    & 43 & 240 \\
+Predicados canónicos redefinidos                & 1.162 & 2.124 \\
+Respuestas cortadas por el límite y repetidas   & 33 & 64 \\
+Decisiones con una falla del juez               & 3 & 7 \\
+\quad afirmaciones afectadas (con la muestra)   & 6 (7) & 15 (17) \\
+\textit{Tokens} de entrada del juez, en millones (en caché) & 89,4 (46,1) & 102,5 (54,2) \\
+\textit{Tokens} de salida del juez, en millones & 8,3 & 10,3 \\
+Costo de la alineación de los 891 (USD)         & 6,83 & 7,93 \\
+\midrule
+Extracción de los 991: inventario (USD)         & 1.189 llamadas, 1,55 & el mismo \\
+\quad segundo paso (USD)                        & 4.597 llamadas, 5,76 & 5.180 llamadas, 5,92 \\
+\bottomrule
+\end{tabularx}
+\caption{Las cargas de los dos grafos del corpus completo, y su extracción por paso.}
+\label{tab:corpus-cargas}
+\end{table}
+
+El proveedor facturó USD~11,93 por el modelo de extracción, lo que registraron las dos
+extracciones, y USD~14,77 por el juez desde el inicio de las cargas hasta su fin, lo que suman
+los \textit{tokens} de ambas a los precios del modelo.
+
+Por nombre canónico, los nombres con varias entidades de un mismo tipo son 217 en 487
+entidades en \textit{corpus-final} y 209 en 467 en \textit{corpus-final-triples}, y 169 de ellos
+son comunes a ambos grafos. Los más frecuentes en \textit{corpus-final} son Junta de Gobierno,
+en 8 entidades, Doctor Honoris Causa, en 7, \textit{Obras completas}, en 6, \textit{Prospecto} y
+\textit{Poesías}, en 5, y \textit{Manuel Rodríguez}, una obra, \textit{Real Cédula}, \textit{El
+Día}, \textit{El Heraldo}, Ricardo García y ``diputado'', en 4. En \textit{corpus-final-triples}
+aparece además el Teatro Victoria, un lugar, en 4 entidades.
+
 \section{Reproducción}
 \label{sec:reproduccion}
 
 % Los nombres de archivos en \texttt no se cortan; \sloppy evita que salgan del margen.
 {\sloppy
-Las ejecuciones se guardan en el repositorio del proceso, cada una en una carpeta propia bajo
+Las ejecuciones se guardan en el repositorio del proceso
+(\url{https://github.com/felixmella/memoria-chilena-kg}), cada una en una carpeta propia bajo
 \texttt{data/output/}, con un índice de sus parámetros, sus resultados y su costo
-(\texttt{EXPERIMENTS.md}). Cada grafo se guarda como una instantánea en \texttt{data/snapshots/}.
+(\texttt{EXPERIMENTS.md}). Cada grafo se guarda como una instantánea en \texttt{data/snapshots/}:
+los dos grafos finales son \texttt{corpus-final-991.json.gz} y
+\texttt{corpus-final-triples-991.json.gz}.
 Las cifras de este capítulo se calculan a partir de esos archivos, sin nuevas llamadas a los
 modelos:
 \begin{itemize}

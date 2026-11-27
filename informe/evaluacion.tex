@@ -1,10 +1,10 @@
 \chapter{Evaluación y resultados}
 \label{cap:evaluacion}
 
-%% DRAFT (2026-11-26). Sections 7.2 to 7.5 have the results of the runs on the evaluation
-%% sample (DEMO/data/output/EXPERIMENTS.md, "The evaluation"). Section 7.6 waits for the two
-%% corpus graphs (ROADMAP.md 8.5), and 7.7 for the labelling and the competency questions,
-%% which need the application (chapter 6). The complete tables are in anexoD.tex.
+%% DRAFT (2026-11-27). Sections 7.2 to 7.6 have the results of every run: the evaluation
+%% sample and the two corpus graphs (DEMO/data/output/EXPERIMENTS.md, "The evaluation" and
+%% "Step 4"). Section 7.7 waits for the labelling and the competency questions, which need
+%% the application (chapter 6). The complete tables are in anexoD.tex.
 
 Este capítulo evalúa el proceso fijado en los capítulos~\ref{cap:extraccion}
 y~\ref{cap:construccion}. Responde cuatro preguntas: qué modelo de pesos abiertos extrae mejor
@@ -25,7 +25,7 @@ etapas. Primero compara los modelos de extracción sobre la extracción sola, si
 compara los jueces sobre la extracción elegida, luego las dos estructuras con el modelo y el
 juez elegidos, y por último construye el corpus completo en ambas estructuras. Las reglas para
 elegir en cada etapa se fijaron antes de conocer sus resultados. Las ejecuciones se hicieron
-desde el 25 de noviembre de 2026, a los precios de esos días.
+entre el 25 y el 27 de noviembre de 2026, a los precios de esos días.
 
 Las medidas son de tres clases. Las primeras se calculan sin costo a partir de los archivos de
 cada ejecución, con una misma herramienta para todas. Son las unidades sin respuesta y las
@@ -340,13 +340,13 @@ inventario en ambas, cuesta 0,707 y 0,738.
 \section{El corpus completo}
 \label{sec:eval-corpus}
 
-Las ejecuciones finales extraen los 991 minisitios con GLM-5.3-Flash y los integran con DeepSeek
-V4.1 Flash como juez, en dos grafos: \textit{corpus-final}, con la estructura del grafo del
-documento, y \textit{corpus-final-triples}, con el método de tripletas a partir de los mismos
-inventarios. Así la aplicación puede comparar las dos estructuras a escala completa. Ambos parten
-de las extracciones y los grafos de la muestra de evaluación, porque el proceso, el modelo y los
-parámetros son los mismos y cada documento se extrae por separado. Sobre ellos cargan los otros
-891 minisitios, en el mismo orden. La tabla~\ref{tab:corpus-final} los compara con
+Las ejecuciones finales extrajeron los 991 minisitios con GLM-5.3-Flash y los integraron con
+DeepSeek V4.1 Flash como juez, en dos grafos: \textit{corpus-final}, con la estructura del grafo
+del documento, y \textit{corpus-final-triples}, con el método de tripletas a partir de los mismos
+inventarios. Así la aplicación puede comparar las dos estructuras a escala completa. Ambos
+partieron de las extracciones y los grafos de la muestra de evaluación, porque el proceso, el
+modelo y los parámetros son los mismos y cada documento se extrae por separado. Sobre ellos se
+cargaron los otros 891 minisitios, en el mismo orden. La tabla~\ref{tab:corpus-final} los compara con
 \textit{corpus-v3-01}.
 
 \begin{table}[htbp]
@@ -356,30 +356,37 @@ parámetros son los mismos y cada documento se extrae por separado. Sobre ellos 
 \toprule
  & \textbf{\textit{corpus-v3-01}} & \textbf{\textit{corpus-final}} & \textbf{\textit{corpus-final-triples}} \\
 \midrule
-Elementos extraídos                       & 58.354 & \falta & \falta \\
-\quad con tres o más participantes        & 30\,\% & \falta & 0 \\
-\quad sin ninguna entidad (no se cargan)  & 19\,\% & \falta & \falta \\
-\quad sin ubicación temporal              & 22\,\% & \falta & \falta \\
-Elementos en el grafo                     & 47.199 & \falta & \falta \\
-Entidades                                 & 18.216 & \falta & \falta \\
-\quad en más de un minisitio              & 4.369 (24\,\%) & \falta & \falta \\
-Nombres con varias entidades de un tipo   & 0 & \falta & \falta \\
-Predicados canónicos (usados una vez)     & 2.406 (1.132) & \falta & \falta \\
-Enlaces: pares en una entidad             & 85\,\% & \falta & \falta \\
-\quad páginas completas                   & 77\,\% & \falta & \falta \\
-\quad enlaces ajustados: pares, páginas   & 94\,\%, 81\,\% & \falta & \falta \\
-Costo: extracción y alineación (USD)      & 4,25 y 1,6 & \falta & \falta \\
+Elementos extraídos                       & 58.354 & 55.571 & 76.318 \\
+\quad con tres o más participantes        & 30\,\% & 32\,\% & 0 \\
+\quad sin ninguna entidad (no se cargan)  & 19\,\% & 4\,\% & 1\,\% \\
+\quad con una entidad dentro de un literal & 15\,\% & 2\,\% & 2\,\% \\
+\quad sin ubicación temporal              & 22\,\% & 12\,\% & 13\,\% \\
+\quad cuyo predicado termina en preposición & 1\,\% & 0\,\% & 57\,\% \\
+Predicados normalizados distintos         & 4.231 & 9.868 & 17.165 \\
+Elementos en el grafo                     & 47.199 & 53.331 & 75.266 \\
+Entidades                                 & 18.216 & 19.531 & 19.729 \\
+\quad en más de un minisitio              & 4.369 (24\,\%) & 4.822 (25\,\%) & 4.870 (25\,\%) \\
+Nombres con varias entidades de un tipo   & 0 & 255 & 245 \\
+Predicados canónicos (usados una vez)     & 2.406 (1.132) & 5.749 (3.587) & 8.986 (5.003) \\
+Enlaces: pares en una entidad             & 85\,\% & 91\,\% & 91\,\% \\
+\quad páginas completas                   & 77\,\% & 78\,\% & 78\,\% \\
+\quad enlaces ajustados: pares, páginas   & 94\,\%, 81\,\% & 94\,\%, 82\,\% & 95\,\%, 82\,\% \\
+Costo: extracción y alineación (USD)      & 4,25 y 1,6 & 7,31 y 7,50 & 7,47 y 8,79 \\
 \bottomrule
 \end{tabularx}
 \caption{Los grafos del corpus completo. \textit{corpus-v3-01} se extrajo con DeepSeek V4.1 Flash
 y las instrucciones v3, y se integró con el alineador anterior a la revisión. Los otros dos usan
-el proceso final.}
+el proceso final, con GLM-5.3-Flash como modelo de extracción y DeepSeek V4.1 Flash como juez. La
+extracción de las tripletas incluye el inventario que comparten con \textit{corpus-final}
+(USD~1,55). Las cifras completas están en el anexo~\ref{sec:eval-corpus-completa}.}
 \label{tab:corpus-final}
 \end{table}
 
-\pendiente{Resultados de \textit{corpus-final} y \textit{corpus-final-triples}: la tabla, el
-tiempo de cada carga y lo que muestran. La extracción del corpus con GLM-5.3-Flash está en
-curso desde el 26 de noviembre de 2026; las cargas siguen a la extracción.}
+Las dos extracciones terminaron el 26 de noviembre de 2026 sin que fallara ningún minisitio.
+Las dos cargas corrieron en paralelo e integraron los 891 minisitios en 6,0 y 7,6 horas, sin
+interrupciones del proveedor. De las 112.493 decisiones que llegaron al juez en ambas cargas,
+solo 10, todas de predicados, quedaron sin una respuesta útil después de dos intentos, y esos
+predicados quedaron como nuevos.
 
 La comparación de \textit{corpus-v3-01} con \textit{corpus-final} mide dos cambios a la vez, la
 revisión del proceso y el cambio de modelo de extracción. Sus efectos por separado se midieron
@@ -389,10 +396,45 @@ evaluación, con el mismo proceso (sección~\ref{sec:eval-modelos}). La comparac
 \textit{corpus-final} con \textit{corpus-final-triples} repite a escala completa la de la
 sección anterior.
 
-\pendiente{Los nombres con varias entidades de un mismo tipo serán algunos cientos en el corpus:
-homónimos bien separados y entidades que el juez dividió. Leer una muestra de 30 en
-\textit{corpus-final} e informar la proporción de cada caso, como en la muestra de 60
-(anexo~\ref{sec:revision-final}).}
+\paragraph{El proceso final corrige a escala completa lo que corrigió en las muestras.} Frente
+a \textit{corpus-v3-01}, las afirmaciones sin ninguna entidad bajan del 19 al 4\,\%, las que
+dejan una entidad dentro de un literal, del 15 al 2\,\%, y las que no tienen ubicación temporal,
+del 22 al 12\,\%. Se extraen menos afirmaciones, pero llegan más al grafo, 53.331 frente a
+47.199, porque se descartan menos por no tener entidad.
+
+\paragraph{La identidad de las entidades mejora.} El 91\,\% de los pares de menciones enlazadas
+a una misma página llega a una sola entidad, frente al 85\,\% de \textit{corpus-v3-01}, sobre
+más pares, porque se cargan más menciones. Las páginas completas y los enlaces ajustados quedan
+a la par.
+
+\paragraph{Las dos estructuras se comportan como en la muestra.} Las 55.571 afirmaciones de
+\textit{corpus-final} se proyectan a 82.731 tripletas, y el método de tripletas escribió 76.318,
+que no se pueden volver a reunir en sus hechos. La preposición vuelve al predicado en el
+57\,\% de las tripletas, y hay un 74\,\% más de predicados normalizados distintos y un 56\,\%
+más de predicados canónicos, 5.003 de ellos usados una sola vez. La identidad de las entidades
+es la misma en ambos grafos, con unas 19.600 entidades, un cuarto de ellas en más de un
+minisitio, el 91\,\% de los pares en una entidad y el 78\,\% de las páginas completas. La
+ubicación temporal queda a la par.
+
+\paragraph{El costo adicional de las tripletas es menor que en la muestra.} El segundo paso de
+la extracción cuesta un 3\,\% más en las tripletas, USD~5,92 frente a 5,76, y su alineación de
+los 891 minisitios, 1,16 veces la del grafo del documento, frente a 1,29 veces en la muestra.
+Los predicados cuestan 1,8 veces más de alinear, pero las entidades, que se juzgan igual en
+ambas estructuras, son la mayor parte del costo a esta escala: las consultas al juez de
+entidades crecieron unas 9,4 veces para 8,9 veces más documentos, y las de predicados, unas
+6,4 veces.
+
+\paragraph{Nombres con varias entidades de un mismo tipo.} \textit{corpus-v3-01} no tiene
+ninguno, porque unía sin consultar al juez las entradas de nombre idéntico, y así unió
+homónimos. El alineador final juzga todo par de un mismo nombre, y \textit{corpus-final} tiene
+255 nombres con varias entidades de un mismo tipo, y \textit{corpus-final-triples}, 245. Los
+más frecuentes son obras y organizaciones de un mismo nombre en textos y épocas distintos, como
+ocho entidades llamadas Junta de Gobierno, seis \textit{Obras completas} y cinco
+\textit{Poesías}, que son homónimos bien separados. Otros pueden ser fusiones que el juez no
+hizo, como el cargo de ``diputado'' en cuatro entidades.
+
+\pendiente{Leer una muestra de 30 de esos nombres en \textit{corpus-final} e informar la
+proporción de cada caso, como en la muestra de 60 (anexo~\ref{sec:revision-final}).}
 
 \section{Fidelidad y preguntas de competencia}
 \label{sec:eval-fidelidad}
@@ -451,22 +493,26 @@ contra la facturación de una ventana de las cargas.
 Modelos de extracción & ocho modelos en la muestra, sus pilotos, el razonamiento extendido (3,4) y el techo (5,8) & 15,2 \\
 Jueces & el cribado de nueve configuraciones (0,7) y las dos cargas (1,1) & 1,8 \\
 Estructuras & la extracción de tripletas (0,6) y su carga (0,9) & 1,5 \\
-Corpus completo & los otros 891 minisitios, en ambas estructuras: extracción y alineación & \falta \\
+Corpus completo & los otros 891 minisitios, en ambas estructuras: la extracción (11,9) y la alineación (14,8) & 26,7 \\
+\midrule
+Total & & 45,2 \\
 \bottomrule
 \end{tabularx}
-\caption{Costo de la evaluación por etapa. El del corpus completo se estima en USD~25,2.}
+\caption{Costo de la evaluación por etapa. El del corpus completo se había estimado en
+USD~25,2.}
 \label{tab:costos}
 \end{table}
 
-A las tarifas medidas en la muestra, el grafo del documento del corpus completo cuesta unos
-USD~7,1 de extracción y 6,6 de alineación, y el de tripletas, unos 5,9 de extracción, sin contar
-el inventario compartido, y 8,5 de alineación. \textit{corpus-v3-01} costó cerca de USD~5,9 en
+Con los 100 minisitios de la muestra, el grafo del documento del corpus completo costó USD~7,31
+de extracción y 7,50 de alineación, y el de tripletas, 5,92 de extracción, sin contar el
+inventario compartido, y 8,79 de alineación. \textit{corpus-v3-01} costó cerca de USD~5,9 en
 total. La diferencia viene sobre todo de la alineación, que con la revisión juzga todo nombre
 idéntico y consulta al juez por más candidatos, y del modelo de extracción, que escribe su
-razonamiento.
-
-\pendiente{Costo real de \textit{corpus-final} y \textit{corpus-final-triples}, de la
-facturación.}
+razonamiento. La alineación de los 891 minisitios del grafo del documento costó más de lo
+estimado a partir de la muestra, USD~6,8 frente a 5,9, porque un documento cuesta más de alinear
+a medida que el grafo crece y ofrece más candidatos para cada entrada, mientras que la
+estimación escalaba la muestra de forma lineal. El proveedor facturó USD~11,93 por las dos
+extracciones y 14,77 por las dos cargas, lo mismo que registraron sus llamadas.
 
 \section{Amenazas a la validez}
 \label{sec:eval-validez}
@@ -497,3 +543,7 @@ entidades.
 \paragraph{El no determinismo.} Dos extracciones idénticas escriben de forma distinta entre un
 cuarto y un tercio de las afirmaciones, y dos cargas idénticas difieren en algunas decisiones.
 Cada grafo se conserva como una instantánea, y las cifras son las de esas instantáneas.
+
+\paragraph{Una sola construcción del corpus.} Cada grafo del corpus se construyó una vez, en un
+orden de carga, a partir del grafo de la muestra. El ruido del juez se midió con dos cargas de
+la muestra (sección~\ref{sec:eval-jueces}), y no a escala completa.
