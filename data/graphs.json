@@ -2,6 +2,97 @@
   "_comment": "Catalogue of the graph snapshots in data/snapshots. Counts and methods are read from the files; versions, floors and costs come from the pipeline's EXPERIMENTS.md (docs/reference/pipeline). New graphs from the pipeline get an entry here.",
   "graphs": [
     {
+      "name": "corpus-final",
+      "file": "data/snapshots/corpus-final-991.json.gz",
+      "full_file": "data/snapshots/full/corpus-final-991-full.json.gz",
+      "runs": "data/runs/corpus-final",
+      "text_root": "data/corpus/text",
+      "status": "built (2026-11-27): the final graph of the corpus, as a document graph",
+      "description": "The whole corpus with the final process (tag process-final in the pipeline), extracted by GLM-5.3-Flash, the model the evaluation chose, and aligned by DeepSeek V4.1 Flash. Its first 100 minisites are eval100-glm-5.3-flash, reused; the other 891 were loaded on top of that graph in file-name order. Its Sources record their load.",
+      "minisites": 991,
+      "extraction": {
+        "prompt_version": "final",
+        "model": "zai-org/GLM-5.3-Flash",
+        "usd": 7.307
+      },
+      "alignment": {
+        "align_prompt_version": "final",
+        "judge": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "embeddings": "BAAI/bge-m3",
+        "floors": {
+          "entity": 0.5,
+          "predicate": 0.6
+        },
+        "exact_name_route": false,
+        "usd_estimate": 7.5
+      },
+      "counts": {
+        "Source": 991,
+        "Entity": 19531,
+        "Predicate": 5749,
+        "Statement": 53331,
+        "relationships": 247902
+      },
+      "has_embeddings": false,
+      "extraction_method": [
+        "document-graph"
+      ],
+      "extraction_model": [
+        "zai-org/GLM-5.3-Flash"
+      ],
+      "doc_parts": {
+        "presentacion": 26922,
+        "cronologia": 26409
+      },
+      "exported_at": "2026-11-27T05:10:55+00:00"
+    },
+    {
+      "name": "corpus-final-triples",
+      "file": "data/snapshots/corpus-final-triples-991.json.gz",
+      "full_file": "data/snapshots/full/corpus-final-triples-991-full.json.gz",
+      "runs": "data/runs/corpus-final-triples",
+      "text_root": "data/corpus/text",
+      "status": "built (2026-11-27): the final graph of the corpus, by the triple method",
+      "description": "The triple method (document-triples, prompt triples-final) on the whole corpus, from corpus-final's inventories, with the same model, judge and aligner: the two graphs differ only in what step 2 of the extraction may write. Its first 100 are eval100-glm-5.3-flash-triples, reused; their Sources name eval100-glm-5.3-flash as the inventory's run, whose files are the same.",
+      "minisites": 991,
+      "extraction": {
+        "prompt_version": "triples-final",
+        "model": "zai-org/GLM-5.3-Flash",
+        "usd": 5.919,
+        "inventory_from": "corpus-final"
+      },
+      "alignment": {
+        "align_prompt_version": "final",
+        "judge": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "embeddings": "BAAI/bge-m3",
+        "floors": {
+          "entity": 0.5,
+          "predicate": 0.6
+        },
+        "exact_name_route": false,
+        "usd_estimate": 8.8
+      },
+      "counts": {
+        "Source": 991,
+        "Entity": 19729,
+        "Predicate": 8986,
+        "Statement": 75266,
+        "relationships": 312926
+      },
+      "has_embeddings": false,
+      "extraction_method": [
+        "document-triples"
+      ],
+      "extraction_model": [
+        "zai-org/GLM-5.3-Flash"
+      ],
+      "doc_parts": {
+        "presentacion": 39041,
+        "cronologia": 36225
+      },
+      "exported_at": "2026-11-27T07:26:54+00:00"
+    },
+    {
       "name": "corpus-v3-01",
       "file": "data/snapshots/corpus-v3-01-991.json.gz",
       "full_file": "data/snapshots/full/corpus-v3-01-991-full.json.gz",
@@ -45,6 +136,142 @@
         "cronologia": 24411
       },
       "exported_at": "2026-11-19T06:14:59+00:00"
+    },
+    {
+      "name": "eval100-glm-5.3-flash",
+      "file": "data/snapshots/eval100-glm-5.3-flash-100.json.gz",
+      "full_file": "data/snapshots/full/eval100-glm-5.3-flash-100-full.json.gz",
+      "runs": "data/runs/eval100-glm-5.3-flash",
+      "text_root": "data/corpus/text",
+      "status": "evaluation graph (2026-11-26): the chosen extraction on the sample eval-100",
+      "description": "The evaluation sample eval-100 (100 minisites drawn at random, none used in the process's development), extracted by GLM-5.3-Flash with the final process and aligned by DeepSeek V4.1 Flash: step 2 of the evaluation, and the start of corpus-final.",
+      "minisites": 100,
+      "extraction": {
+        "prompt_version": "final",
+        "model": "zai-org/GLM-5.3-Flash",
+        "usd": 0.707
+      },
+      "alignment": {
+        "align_prompt_version": "final",
+        "judge": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "embeddings": "BAAI/bge-m3",
+        "floors": {
+          "entity": 0.5,
+          "predicate": 0.6
+        },
+        "exact_name_route": false,
+        "usd_estimate": 0.665
+      },
+      "counts": {
+        "Source": 100,
+        "Entity": 3165,
+        "Predicate": 1177,
+        "Statement": 5188,
+        "relationships": 24324
+      },
+      "has_embeddings": false,
+      "extraction_method": [
+        "document-graph"
+      ],
+      "extraction_model": [
+        "zai-org/GLM-5.3-Flash"
+      ],
+      "doc_parts": {
+        "presentacion": 2604,
+        "cronologia": 2584
+      },
+      "exported_at": "2026-11-26T19:03:22+00:00"
+    },
+    {
+      "name": "eval100-glm-5.3-flash-repeat",
+      "file": "data/snapshots/eval100-glm-5.3-flash-repeat-100.json.gz",
+      "full_file": "data/snapshots/full/eval100-glm-5.3-flash-repeat-100-full.json.gz",
+      "runs": "data/runs/eval100-glm-5.3-flash (the same extractions)",
+      "text_root": "data/corpus/text",
+      "status": "evaluation graph (2026-11-26): the repeat load",
+      "description": "eval100-glm-5.3-flash's extractions aligned again by the same judge, into a database of their own: the judge's own noise (5 entities and 23 canonical predicates apart, the same result against the editors' links).",
+      "minisites": 100,
+      "extraction": {
+        "prompt_version": "final",
+        "model": "zai-org/GLM-5.3-Flash",
+        "usd": 0.0
+      },
+      "alignment": {
+        "align_prompt_version": "final",
+        "judge": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "embeddings": "BAAI/bge-m3",
+        "floors": {
+          "entity": 0.5,
+          "predicate": 0.6
+        },
+        "exact_name_route": false,
+        "usd_estimate": 0.461
+      },
+      "counts": {
+        "Source": 100,
+        "Entity": 3160,
+        "Predicate": 1200,
+        "Statement": 5188,
+        "relationships": 24324
+      },
+      "has_embeddings": false,
+      "extraction_method": [
+        "document-graph"
+      ],
+      "extraction_model": [
+        "zai-org/GLM-5.3-Flash"
+      ],
+      "doc_parts": {
+        "presentacion": 2604,
+        "cronologia": 2584
+      },
+      "exported_at": "2026-11-26T19:03:55+00:00"
+    },
+    {
+      "name": "eval100-glm-5.3-flash-triples",
+      "file": "data/snapshots/eval100-glm-5.3-flash-triples-100.json.gz",
+      "full_file": "data/snapshots/full/eval100-glm-5.3-flash-triples-100-full.json.gz",
+      "runs": "data/runs/eval100-glm-5.3-flash-triples",
+      "text_root": "data/corpus/text",
+      "status": "evaluation graph (2026-11-26): the triple method on eval-100",
+      "description": "The triple method on eval-100, from eval100-glm-5.3-flash's inventories, with the same model, judge and aligner: step 3 of the evaluation, and the start of corpus-final-triples.",
+      "minisites": 100,
+      "extraction": {
+        "prompt_version": "triples-final",
+        "model": "zai-org/GLM-5.3-Flash",
+        "usd": 0.585,
+        "inventory_from": "eval100-glm-5.3-flash"
+      },
+      "alignment": {
+        "align_prompt_version": "final",
+        "judge": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "embeddings": "BAAI/bge-m3",
+        "floors": {
+          "entity": 0.5,
+          "predicate": 0.6
+        },
+        "exact_name_route": false,
+        "usd_estimate": 0.857
+      },
+      "counts": {
+        "Source": 100,
+        "Entity": 3195,
+        "Predicate": 1680,
+        "Statement": 7320,
+        "relationships": 30569
+      },
+      "has_embeddings": false,
+      "extraction_method": [
+        "document-triples"
+      ],
+      "extraction_model": [
+        "zai-org/GLM-5.3-Flash"
+      ],
+      "doc_parts": {
+        "presentacion": 3782,
+        "cronologia": 3538
+      },
+      "exported_at": "2026-11-26T19:32:28+00:00"
     },
     {
       "name": "corpus-v3-01-60",
