@@ -2,7 +2,8 @@
 
 What the application reads, exactly as the pipeline writes it. Everything in `data/` was
 copied from `../memoria_titulo/DEMO/data/` on 2026-11-24 (`validation-final-60` on
-2026-11-25) and checked byte for byte. It is
+2026-11-25; the evaluation's graphs and the two final graphs, with their runs, on
+2026-11-27) and checked byte for byte. It is
 input: the app never edits it. The pipeline's own reader and writer of the snapshot format is
 `docs/reference/pipeline-code/snapshot.py`; the extraction contract is
 `docs/reference/pipeline-code/docgraph.py`.
@@ -166,8 +167,10 @@ statements, `Inventory._store` for entries).
 - No text has a character outside the Basic Multilingual Plane, so code points and
   JavaScript's UTF-16 indices coincide.
 - Checked on 2026-11-24: `text[char_start:char_end] == sentence` for all 47,199 statements
-  of corpus-v3-01, all of the 60-minisite graphs (validation-final-60 on 2026-11-25), and the 213 of pilot-v3-01 against
-  `data/input`.
+  of corpus-v3-01, all of the 60-minisite graphs (validation-final-60 on 2026-11-25), and the
+  213 of pilot-v3-01 against `data/input`. Checked on 2026-11-27 for every statement of the
+  final graphs and of the evaluation's: 53,331 in corpus-final, 75,266 in
+  corpus-final-triples, and 5,188, 5,188 and 7,320 in the three graphs of eval-100.
 
 ## `corpus/manifest.json`
 
@@ -212,10 +215,13 @@ its unextracted sentences too.
 
 | Graph | Statements | Entities | Predicates | Relationships | File |
 |---|---|---|---|---|---|
+| corpus-final | 53,331 | 19,531 | 5,749 | 247,902 | 21 MB (full: 326 MB) |
+| corpus-final-triples | 75,266 | 19,729 | 8,986 | 312,926 | 22 MB (full: 409 MB) |
 | corpus-v3-01 | 47,199 | 18,216 | 2,406 | 212,649 | 14 MB (full: 214 MB) |
+| a graph of eval-100 | 5,188–7,320 | ~3,200 | 1,177–1,680 | 24,000–31,000 | 2.0–2.2 MB (full: 49–61 MB) |
 | a 60-minisite graph | 3,000–4,600 | ~1,300 | 585–1,035 | 13,000–18,000 | 1.1–1.3 MB |
 | pilot-v3-01 | 213 | 106 | 96 | 919 | 2 MB (with vectors) |
 
-The final corpus graph will be of the size of corpus-v3-01 (a triple one, if it is built,
-about a third larger). Aura Free holds 200,000 nodes and 400,000 relationships; corpus-v3-01 has 68,811
-and 212,649.
+Aura Free holds 200,000 nodes and 400,000 relationships. corpus-final has 79,602 nodes and
+247,902 relationships, corpus-final-triples 104,972 and 312,926, and corpus-v3-01 68,811
+and 212,649, so each fits on its own.

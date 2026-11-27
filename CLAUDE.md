@@ -14,10 +14,9 @@ Chilena and builds them in Neo4j. This one holds:
 
 Read before starting a session: `docs/CONTEXT.md` (the project in one place), then
 `docs/BRIEF.md` (what to build) and `docs/DATA.md` (the data contract). `docs/reference/`
-holds copies of the pipeline's documents and code as frozen on 2026-11-25 (git tag
-`process-final` there), for reading only. These documents were written at the freeze; what
-the evaluation decided since (2026-11-26: the extraction model, two corpus graphs) is in the
-report's chapter 7.
+holds copies of the pipeline's documents and code, for reading only: the process as frozen
+on 2026-11-25 (git tag `process-final` there), and the documents as they stood after the
+final runs on 2026-11-27 (git tag `corpus-final`), with the evaluation and its outcome.
 
 ## The pipeline repository is read-only from here
 
@@ -25,12 +24,12 @@ report's chapter 7.
   containers or its git state from a session of this project.
 - The graphs arrive here as snapshot files (`data/snapshots/`, catalogued in
   `data/graphs.json`). They are inputs: never edit or overwrite one. A new graph from the
-  pipeline is copied in and gets a catalogue entry. Not copied yet: the three graphs of the
-  evaluation sample eval-100 (`eval100-glm-5.3-flash-100`, its repeat load and its triples)
-  and the two corpus graphs being built, `corpus-final` and `corpus-final-triples`.
-- Do not connect to the pipeline's Neo4j ports: 7687 (its local source of truth), 7688 (its
-  test database), 7694 to 7698 (the corpus and validation builds). This project's databases
-  use their own containers and ports (7701 and up is free).
+  pipeline is copied in and gets a catalogue entry. Every graph the pipeline built is here
+  since 2026-11-27, the final ones included: `corpus-final` and `corpus-final-triples`, and
+  the three graphs of the evaluation sample eval-100. The pipeline plans no further graph.
+- Do not connect to the pipeline's Neo4j ports: 7684 to 7700 (its local source of truth on
+  7687, its test database on 7688, and the containers of its builds). This project's
+  databases use their own containers and ports (7701 and up is free).
 
 ## Never spend tokens unasked
 
@@ -39,11 +38,11 @@ the user's explicit go-ahead for that use. Development and tests run offline, wi
 model client. Models are open-weight only, served by DeepInfra (`DEEPINFRA_API_KEY`) through
 the OpenAI-compatible HTTP protocol; OpenAI itself is not used, and its models and
 `OPENAI_*` variables must not appear. `deepseek-ai/DeepSeek-V4.1-Flash-1017` (USD 0.098
-per million uncached input tokens, 0.0029 cached, 0.294 output) extracted every graph
-catalogued so far, judges the alignment and is the model of this application's brief; the
-final runs extract with `zai-org/GLM-5.3-Flash`, chosen in the evaluation. The embeddings are
-`BAAI/bge-m3` (1024 dimensions). Keys live in a gitignored `.env`; `.env.example` lists the
-names.
+per million uncached input tokens, 0.0029 cached, 0.294 output) judges the alignment of every
+graph, extracted every graph before the evaluation, and is the model of this application's
+brief. The final graphs and the evaluation's were extracted by `zai-org/GLM-5.3-Flash`,
+chosen in the evaluation. The embeddings are `BAAI/bge-m3` (1024 dimensions). Keys live in a
+gitignored `.env`; `.env.example` lists the names.
 
 ## Conventions
 
@@ -59,7 +58,8 @@ names.
 - Commit or push only when the user asks; one small reviewed change per commit. The repository
   has no remote yet.
 - Verify offline first: tests on the pilot snapshot (`data/snapshots/pilot-v3-01.json.gz`,
-  213 statements) and the 60-minisite graphs before the 47,199-statement corpus.
+  213 statements) and the 60-minisite graphs before the corpus graphs (53,331 statements in
+  corpus-final, 75,266 in its triples).
 
 ## The report (`informe/`)
 
@@ -72,16 +72,18 @@ names.
   first corpus build, the revision) moved to annexes B and C.
 - Chapter 6 (`consultas.tex`) is for this application: a stub until the app exists.
 - Chapter 7 (`evaluacion.tex`) is the evaluation and chapter 8 (`conclu.tex`) the
-  conclusion, both drafts of 2026-11-26 written from the runs on eval-100. Their numbers come
-  from the pipeline's `../memoria_titulo/DEMO/data/output/EXPERIMENTS.md`.
+  conclusion, drafted on 2026-11-26 from the runs on eval-100 and completed on 2026-11-27
+  with the two corpus graphs. Their numbers come from the pipeline's
+  `../memoria_titulo/DEMO/data/output/EXPERIMENTS.md`.
 - Annexes: A the instructions to the models, B the development of the extraction, C that of
   the construction, D the evaluation's complete results and how to reproduce them.
 - From the introduction to the conclusion the report may not pass 60 pages; the annexes have
-  no limit. On 2026-11-26 it was at 52, with chapter 6 a stub. Detail that does not fit goes
-  to an annex.
-- `\pendiente{...}` (red in the PDF) marks what is missing: the numbers of the two corpus
-  graphs, the labelling, the competency questions, the classification of discrepancies.
-  `\falta` (a red question mark) is a table cell still to fill. `%% DRAFT` and `%% NOTE`
+  no limit. On 2026-11-27 it was at 55, with chapter 6 a stub, which leaves chapter 6 about
+  five pages. Detail that does not fit goes to an annex.
+- `\pendiente{...}` (red in the PDF) marks what is missing: the application (chapter 6), the
+  labelling, the competency questions, the classification of discrepancies, and the reading
+  of the names held by several entities. `\falta` (a red question mark) is a table cell still
+  to fill; none is left since 2026-11-27. `%% DRAFT` and `%% NOTE`
   comments are notes to the author. The final version leaves none of either macro, and
   redefines `\pendiente` to nothing as a safeguard.
 - The informal check of the chosen extraction model (section 7.2, annex D) was read by the
