@@ -1,20 +1,30 @@
 # Roadmap: the final runs, the evaluation, the application, the report
 
-Written 2026-11-24, brought up to date with the freeze on 2026-11-25. This file records what
-was decided about everything that follows the process revision (`REVISION_PLAN.md`): which graphs get built, how they are evaluated, the
+Written 2026-11-24, brought up to date with the freeze on 2026-11-25 and with the final runs
+on 2026-11-27. This file records what was decided about everything that follows the process
+revision (`REVISION_PLAN.md`): which graphs get built, how they are evaluated, the
 application for exploring and querying them, and the report. It also records the outcome
 of the November supervisor meeting, so the decisions do not live only in a conversation.
 
 ## 1. Where things stand
 
-- **`corpus-v3-01`** is the whole corpus as a document graph: 991 minisites extracted, 990
-  of them with statements in the graph. 47,199 statements, 18,216 entities (4,369 in more
-  than one minisite), 2,406 canonical predicates; about USD 5.9 in all. It is in
-  `EXPERIMENTS.md`, tagged `corpus-v3-01`, and on Aura.
+- **The final graphs are built** (2026-11-27, git tag `corpus-final`; section 8.5):
+  `corpus-final`, the whole corpus as a document graph, and `corpus-final-triples`, the
+  triple method from its inventories. Both were extracted by GLM-5.3-Flash and aligned by
+  DeepSeek V4.1 Flash. `corpus-final` has 53,331 statements and 19,531 entities, and
+  `corpus-final-triples` has 75,266 triples and 19,729 entities. No further graph-building
+  run is planned.
+- **The evaluation's runs are done** (sections 8.1 to 8.4): the extraction models, the
+  judges and the two structures on the sample `eval-100`. What is left of the evaluation
+  needs reading by hand or the application (section 8.8).
+- **`corpus-v3-01`** is the first full run, kept as built: 47,199 statements, 18,216
+  entities (4,369 in more than one minisite), 2,406 canonical predicates, about USD 5.9 in
+  all. It is in `EXPERIMENTS.md`, tagged `corpus-v3-01`, and on Aura.
 - **The process is frozen** (git tag `process-final`, 2026-11-25), after a review that
   changed alignment and the load (`REVISION_PLAN.md`, section 10). Its prompts are recorded
   as `final`; its validation graph is `validation-final-60`.
-- **The application and the report** live in `../memoria_app` since 2026-11-24.
+- **The application and the report** live in `../memoria_app` since 2026-11-24. All the
+  graphs above are catalogued there.
 - **Showing it:**
   - `DEMO/queries/showcase.cypher`: 27 Cypher queries tested on Aura. They cover a tour
     from one statement to the whole corpus, discrepancies, the judge's decisions, the
@@ -52,9 +62,9 @@ All in the same graph schema, so the same tools apply to each.
 |---|---|---|
 | `corpus-v3-01` | first full run, v3 as it was | built; never modified |
 | validation graphs | the 60 sample under the revision (`validation-v4-60`, `realign-v4-60`, `validation-triples-60`) and under the final process (`validation-final-60`) | built |
-| sample runs | the final process on a new sample: DeepSeek in both structures, other extraction models | first (section 8.1) |
-| `corpus-final` | the final process on the whole corpus, with the chosen model | last (8.2) |
-| full triple run | the triple method from `corpus-final`'s inventories | optional (8.2) |
+| `eval100-*` | the final process on the sample `eval-100`: extraction models, judges, both structures | built (sections 8.1 to 8.4) |
+| `corpus-final` | the final process on the whole corpus, with the chosen models | built (8.5) |
+| `corpus-final-triples` | the triple method from `corpus-final`'s inventories | built (8.5) |
 | pilot graphs | `pilot-v2-01`, `pilot-v3-01` (4 minisites) | built; the first comparison |
 
 ## 4. Evaluation plan
@@ -93,7 +103,7 @@ is still needed, and the application is how to get it cheaply.
      year differences look like conflicts.
 6. **The comparisons:** `corpus-v3-01` against `corpus-final` (what the revision changed,
    at corpus scale); the document graph against triples, and the extraction models against
-   each other, on one sample (section 8.1). The pilot gave the structure comparison on 4
+   each other, on one sample (sections 8.2 to 8.4). The pilot gave the structure comparison on 4
    minisites, the validation on 60.
 
 ## 5. The application
@@ -156,11 +166,13 @@ the graph and the stored texts.
 
 ## 6. The report
 
-- The report is in `../memoria_app/informe/`. Chapters 1–5 are drafted; chapters 4 and 5
-  get the final numbers.
+- The report is in `../memoria_app/informe/`. Chapters 4 and 5 describe the frozen process,
+  with its development in annexes B and C; chapters 7 and 8 have the results of every run,
+  the two corpus graphs included (2026-11-27).
 - **Chapter 6** (queries and visualization) is written from the application as built, with
   the figures (`DEMO/data/figures/`, `overview_figure.py`) and the showcase queries.
-- **Chapter 7** (evaluation) follows section 4 above, once the final graphs exist.
+- **Chapter 7** (evaluation) follows section 4 above. The labelling, the competency questions
+  and the classification of discrepancies are still to do (section 8.8).
 - **Chapter 8** (conclusion) covers:
   - discrepancies as questions, in the three kinds;
   - the declared limits (statements without entities, homonyms, what the revision did not
@@ -174,119 +186,248 @@ the graph and the stored texts.
 - The submission date and format, and whether the supervisor wants chapters one at a time
   or a full draft.
 - Whether to deploy the application publicly, and with natural-language questions.
-- Which other extraction models (section 8.1), the size of the sample, and whether the full
-  triple run is worth its cost (8.2).
+- Whether a labelled sample is needed once the free measures are in (section 8.2).
 
 ## 8. The runs (2026-11-25)
 
-The process is frozen (git tag `process-final`; its prompts are recorded as `final`). The plan
-below is the one the author proposed on 2026-11-25, small runs first and one full run last,
-with the freeze review's advice on it. The decisions are the author's.
+The process is frozen (git tag `process-final`; its prompts are recorded as `final`). What
+follows was agreed with the author on 2026-11-25: one sample for every comparison, extraction
+models compared on extraction alone, then judges on the chosen extraction, then the two
+structures, then one full run. The runs are made right away, at the prices of that day.
 
-### 8.1 Small runs first, on one sample
+### 8.1 The sample: `eval-100`
 
-- **One sample for every comparison run**: the same minisites, loaded in the same order, so
-  that a difference is the model's or the structure's and not the texts'.
-- **Not the 60 of the validation.** They served to revise the instructions with DeepSeek's
-  answers in view (`REVISION_PLAN.md`, sections 7 to 10), so a comparison of models on them
-  leans toward DeepSeek. A new sample, drawn the way the 60 were (grown along the editors'
-  links, so that the links can score alignment) from other seeds and with none of the 60,
-  also gives the final process a measure out of sample. `batch.py --around <ids> --size <n>
-  --dry-run` shows a selection and its cost without a call; the runs then name it with
-  `--ids`. The 60 gave 108 pages linked from several of them; 100 minisites would give about
-  twice the links, at 1.7 times the cost.
-- **The runs on it**, USD per 60 minisites (from `validation-v4-60`, `validation-triples-60`
-  and `validation-final-60`):
+`DEMO/data/samples/eval-100.json`: 100 minisites drawn at random (seed 20261125, the
+procedure is in the file) from the 931 outside the 60 the process was revised on and the 6
+hand-collected texts. 560,059 characters; 134 pages are linked from two or more of them, more
+than the link-grown 60 had (103 by the same count). Every compared run reads exactly these,
+whole. The 60 are the development set of chapter 5; the 100 are the test set of chapter 7.
 
-  | Run | What it answers | Extraction | Alignment |
-  |---|---|---|---|
-  | DeepSeek V4.1 Flash, document graph | the final process out of sample; the reference | ≈ 0.31 | ≈ 0.37 |
-  | DeepSeek, triples, from those inventories | the two structures compared | ≈ 0.26 | ≈ 0.50 |
-  | each other extraction model, document graph | whether another model holds the structure | ≤ 0.3 | ≈ 0.37, finalists only |
+### 8.2 Step 1: extraction models, on extraction alone
 
-- **Each new model** first takes the 4 pilot minisites (a few cents), to show that it follows
-  the answer schemas, and gets its entry in `models.json`.
-- **The judge and the embeddings stay** `deepseek-ai/DeepSeek-V4.1-Flash-1017` and
-  `BAAI/bge-m3`, so that the extraction is the only variable.
-- **Align only the finalists.** Most of what tells two extraction models apart needs no
-  alignment and no money (`metrics.py` on the run folder): units covered, arity, anomalies
-  and failures, time anchoring, entities left inside literals, cost per character. Alignment
-  costs more than extraction: align the two or three best.
-- **Say what "best" means before the results.** Faithfulness of a labelled sample first
-  (`coverage.corrected` separates the units a correction rewrote), then the editors' links,
-  then the indicators above. On the full run extraction is less than half the cost (about
-  USD 4.7 of 11 with DeepSeek), so a cheaper model saves a few dollars at most: quality
-  should decide.
-- **Read a difference of a point or two as none**: on 60 minisites that is two pages.
+No judge and no Neo4j: the judge stays out of the comparison of what the models read.
 
-### 8.2 One full run, last
+| Model | Run | What it answers | USD for the 100 |
+|---|---|---|---|
+| `deepseek-ai/DeepSeek-V4.1-Flash-1017` | `eval100-deepseek-v4.1-flash` | the reference: the prompts were written on it | 0.47 |
+| the same, again | `eval100-deepseek-v4.1-flash-repeat` | how much one model varies from run to run | 0.47 |
+| `deepseek-ai/DeepSeek-V4-Flash-0731` | `eval100-deepseek-v4-flash` | whether the newer version matters | 0.35 |
+| `deepseek-ai/DeepSeek-V4-Pro-0813` | `eval100-deepseek-v4-pro` | a much larger model of the same generation (the official release, not the preview): the ceiling | 4.76 |
+| `zai-org/GLM-5.3-Flash` | `eval100-glm-5.3-flash` | another lab's model at the same price (fp4) | 0.61 |
+| `google/gemma-4-26B-A4B-it` | `eval100-gemma-4-26b` | how small a model holds the structure (4B active) | 0.81 |
+| `Qwen/Qwen3-235B-A22B-Instruct-2507` | `eval100-qwen3-235b` | a larger model within budget | 1.20 |
+| `deepseek-ai/DeepSeek-V4.1-Flash-1017@thinking-low-64k` | `eval100-deepseek-v4.1-flash-thinking-low` | the reference with thinking on (low, with a cap of 65,536 output tokens) | 1.8 |
 
-- **`corpus-final`**: the frozen process on the whole corpus with the chosen model. With
-  DeepSeek about USD 11 (extraction ≈ 4.7; alignment ≈ 6, `validation-final-60`'s cost times
-  16.5, high rather than low since the judge's share grows with the graph). With
-  `corpus-v3-01` it gives the report what the revision changed at corpus scale, and the
-  application its main graph.
-- **The full triple run is optional, and can only come after**: it starts from
-  `corpus-final`'s inventories, with the same model. About USD 12 (≈ 3.9 + ≈ 8: the predicate
-  vocabulary doubles, and so do the predicate judgments). What it shows is a property of each
-  text, measured on the sample with the same texts and the same inventories; the application
-  can show the two structures side by side on the sample's graphs, which compares the same
-  sentence directly. Worth it if the budget remains after `corpus-final`.
-- **A cheaper judge** would cut the larger share of the full run. `judge_bench.py run --model
-  <model>` measures one on the 506 same-name pairs for about USD 0.07, and a judge that
-  matches DeepSeek there and on the sample's links could align `corpus-final`. The judge's
-  instructions were adjusted on DeepSeek's answers, which favours it.
+- **Thinking.** The other runs have it off, as the process does. With it on, the reasoning
+  alone exceeds a 16,384-token answer: at `medium` on the three models whose switch works on
+  DeepInfra (DeepSeek V4.1 Flash, V4 Flash 0731, Gemma 4; runs stopped,
+  `*-thinking-medium-stopped`), and at `low` already in the inventory. The comparison is
+  therefore the reference at `low` with room (about five times the cost and fourteen times the
+  time of the same run without thinking); V4 Flash 0731 and Gemma 4 thought longer still and
+  are left out. GLM-5.3-Flash ignores the switch and Qwen3 235B Instruct 2507 cannot think
+  (`EXPERIMENTS.md`, "Thinking"). The vendors' benchmarks are run with thinking on; without
+  it, DeepSeek's own table puts V4 Pro and V4 Flash level on reasoning and the Pro ahead on
+  world knowledge, which extraction from a given text barely needs.
 
-### 8.3 How to run them
+- **How they were chosen**, from DeepInfra's list of 2026-11-25 (96 text models): served by
+  DeepInfra itself (the "Partner" models are proprietary APIs); a context of 256k or more (the
+  longest minisite has 38,214 characters); an extraction of the corpus at most about 2.5
+  times the reference's, so that any could make the final run, except the ceiling, which is
+  there to be compared with; families that differ. Prices are on the pipeline's own tokens:
+  89% of the extraction's input is cached and 86% of its cost is output, so the output price
+  decides. Tokenizers and answer lengths differ, so about 25% either way.
+- **Alternates**, for a model that fails its pilot: `meta-llama/Llama-3.3-70B-Instruct-Turbo`
+  (0.93) and `mistralai/Mistral-Small-3.2-24B-Instruct-2506` (0.65).
+- **Left out:** the large models as candidates for the final run (GLM-5.2, DeepSeek-V4-Pro,
+  Kimi-K2.6: USD 33 to 59 to extract the corpus); the Partner models; contexts of 40k or less;
+  `openai/gpt-oss-120b`, because `CLAUDE.md` keeps OpenAI's models out.
+- **A pilot first**: two of the pilot minisites (El boxeo en Chile, Juan Antonio Ríos), runs
+  `pilot-final-<model>`. The model must answer the schemas with its thinking off; what it
+  needs goes into `models.json`, never into code.
+- **Measured, free:** `metrics.py` on each run folder (units answered, failed calls,
+  anomalies per statement, statements per unit, those with an entity, those with three or
+  more participants, unanchored times, entities left inside a literal, inventory entries no
+  statement cites, cost, time) and `eval_links.py <run>` with no graph (the editors' links
+  the inventories declare, and how many tightly). The anomaly checks catch, without reading,
+  a literal or a predicate that is not in its sentence and an entity id that is not in the
+  inventory; what they cannot catch is a wrong relation between the right words.
+- **The choice, fixed before the results.** A model must answer at least 95% of the units
+  with at most 2% failed calls. Among those eligible for the final run, the reference stays
+  unless another is better on most of the measures with a direction (anomalies, entities left
+  inside literals, statements without an entity, unanchored times: fewer; links declared:
+  more) by more than the two runs of the reference differ, or as good at half the price or
+  less. Statements per unit are reported, not ranked: more is not better by itself.
+- **The outcome** (`EXPERIMENTS.md`, "Step 1"): GLM-5.3-Flash replaces the reference as the
+  extractor. It is better than both runs of the reference, by more than they differ, on
+  entities inside literals (2.8% against 9.9 and 10.7), statements without an entity (4.7%
+  against 15.5 and 15.8) and unanchored statements (15.2% against 20.1), and level on errors
+  and links; it extracts the corpus for about USD 7.1 instead of 4.5. Of the others within
+  reach, V4 Flash 0731 and Gemma 4 are better on two measures and worse on two or three;
+  Qwen3 235B came to 3.5 times the reference's cost; the Pro is not better. The reference
+  with thinking lost 16 minisites, whose inventory's reasoning did not end within 65,536
+  tokens. Confirmed on 2026-11-26, after an informal accuracy check (`EXPERIMENTS.md`):
+  GLM-5.3-Flash is as faithful as the reference, its statements better formed, at the cost
+  of more silent sentences in the narratives. Two models were added afterwards. Ling-3.0-flash
+  failed its pilot, with thinking and without: its answers ran to the cap and its statements
+  did not copy the text. Hy4-flash is better than the reference on two measures and worse on
+  two, so it does not replace it; it covers more of the narratives, with more errors of role
+  and date.
+- **Labelling is deferred.** The run files keep every statement with its sentence, so a
+  labelled sample (the same units for every model) can be drawn later, if the report needs a
+  correctness figure. The informal check's sheet (`data/audit/step1-accuracy/`) can be
+  labelled again, blind, and compared with its labels.
 
-- **From the tag.** Every run is made from `process-final`: the files record the prompts as
-  `final`, and the load records the aligner on each `Source`.
-- **Soon.** The extraction model is pinned by its dated name
-  (`deepseek-ai/DeepSeek-V4.1-Flash-1017`); a provider retires such names.
-- **One order for every graph.** A load takes a folder's files by name. Alignment depends on
-  the order, so every graph that is compared is loaded that way, whole, into a database of
-  its own (one container each).
-- **A load of the corpus takes about ten hours** with `--judge-workers 8`, and can be left
-  alone: it waits out an outage, a stopped document is finished without asking anything
-  twice, and running the same command again continues it. Send its output to a file; each
-  document is a line as it ends.
+### 8.3 Step 2: judges, on the chosen extraction
+
+- `judge_bench.py run --model` for `deepseek-ai/DeepSeek-V4-Flash-0731`,
+  `inclusionAI/Ling-3.0-flash`, `tencent/Hy4-flash`, and the chosen extractor if it is not
+  DeepSeek: about USD 0.05 to 0.08 each. A cheaper judge saves at most about USD 2 on the
+  final run, so this step is a result (how much identity depends on the judge) more than a
+  saving.
+- The chosen extraction aligned by DeepSeek V4.1 Flash (`eval100-<extractor>`) and by each
+  judge that passes the benchmark (`eval100-<extractor>-judge-<judge>`), each into a
+  database of its own: about USD 0.4 to 0.6 each.
+- Measured: `eval_links.py` (pairs, pages whole, tight links, entities reached from
+  different pages), names held by several entities, canonical predicates, judge errors, cost,
+  time.
+- The choice: DeepSeek V4.1 Flash stays unless a judge is at least 25% cheaper and within 2
+  points of it on both error rates of the benchmark and 3 points on whole pages, or better on
+  all three.
+- **The outcome** (`EXPERIMENTS.md`, "Step 2"): no judge passes the screening, so DeepSeek
+  V4.1 Flash stays and no other judge gets a load.
+  - Gemma 4 and the current judge with thinking were screened too, and DeepSeek's thinking
+    judge is better by one to three pairs per set, at twice the cost.
+  - Hy4-flash with thinking would outrun the aligner's 1,024-token cap in 46% of its calls.
+  - The cap stays: it is what stops the runaway answers.
+- **The loads.** GLM-5.3-Flash's extraction is loaded twice with the current judge, the
+  second time for the noise, into `memoria-neo4j-eval100-glm` (7700) and `-repeat` (7686).
+  DeepSeek's overload at DeepInfra on 2026-11-26 slowed them about twentyfold, at no cost:
+  timed-out attempts are not billed.
+
+### 8.4 Step 3: the two structures
+
+The triple method from the chosen run's inventories (`batch.py --triples-from`), aligned by
+the chosen judge (`eval100-<extractor>-triples`): about USD 1.2. Measured: the structure
+table on texts the prompts were not written on, with the final aligner; canonical predicates
+against documents loaded, for both methods; the projection of the n-ary statements to
+triples, free.
+
+**The outcome** (`EXPERIMENTS.md`, "Step 3"): the triples split the 32% of statements with
+three or more participants, and their predicate vocabulary is 60% larger. Their alignment
+costs 1.29 times the document graph's. Entity alignment is as good (76% of the editors' pairs,
+84–85% of pages whole), and time anchoring is level. The document graph's statements project
+to 8,112 triples; the triples cannot be put back together.
+
+### 8.5 Step 4: the whole corpus, in both structures
+
+Decided on 2026-11-26: two graphs of the whole corpus, both extracted by GLM-5.3-Flash and
+aligned by DeepSeek V4.1 Flash, so the application can compare the two structures at full
+scale.
+- **`corpus-final`, the document graph.** The 100 of `eval100-glm-5.3-flash` are reused:
+  same frozen process, model and settings, and each document is extracted on its own. The
+  other 891 are extracted, for about USD 6.4. The graph starts from step 2's 100-document
+  graph, restored from its snapshot, and the 891 are loaded on top, for about 5.9 (the 100
+  cost 0.665). Port 7699.
+- **`corpus-final-triples`.** The triple method, from `corpus-final`'s inventories. The 100 of
+  `eval100-glm-5.3-flash-triples` are reused and the other 891 extracted, for about 5.3. The
+  graph starts from step 3's 100-document triple graph and loads the 891, for about 7.6:
+  1.29 times the document graph's, as measured on the 100. Port 7684.
+- **The order.** Each graph loads its 100 first, then the 891 in file-name order. The two are
+  built alike. The order is arbitrary as to content, and `corpus-v3-01` was built in stages
+  too.
+- **Measured** against `corpus-v3-01` and against each other: the indicators, the editors'
+  links over the corpus, names held by several entities, discrepancies in the three kinds,
+  the competency questions in the application, and a labelled sample if one is decided.
+- **Before it starts:** the 100-document graphs are saved as snapshots with embeddings. They
+  stay as they are, for steps 2 and 3 and for the application.
+
+**The outcome** (`EXPERIMENTS.md`, "Step 4"), 2026-11-27: both graphs are built, 991
+minisites each, for USD 26.7 against the 25.2 planned.
+- `corpus-final` has 53,331 statements and 19,531 entities. Against `corpus-v3-01`,
+  statements without an entity fall from 19% to 4% and entities inside literals from 15% to
+  2%. 91% of the editors' linked pairs land on one entity, against 85%.
+- `corpus-final-triples` has 75,266 triples and 19,729 entities. As on the 100, its entities
+  and links are as good, and its predicate vocabulary is 74% larger. Its alignment cost 1.16
+  times the document graph's.
+- 255 and 245 names are held by several entities of one type, to read (8.8).
+
+### 8.6 Cost
+
+| Step | USD, about |
+|---|---|
+| 1, extraction models, spent (5.8 of it the ceiling, 3.4 the thinking comparison with its stopped attempts, 0.7 the two models added afterwards, 0.9 Hy4-flash with thinking) | 15.2 |
+| 2, judges, spent (0.7 the screening, 1.1 the two loads) | 1.8 |
+| 3, structures, spent (0.6 the triples, 0.9 their load) | 1.5 |
+| 4, the two corpus graphs, the 891 each, spent: `corpus-final` (6.6 extraction, 6.8 alignment) and `corpus-final-triples` (5.3, 7.9); planned 25.2 | 26.7 |
+| In all | 45.2 |
+
+### 8.7 How to run them
+
+- **From the tag.** The extraction files record the prompts as `final`; each `Source`
+  records its load.
+- **One order for every graph.** A load takes a folder's files by name. Every graph that is
+  compared is loaded that way, whole, into a database of its own, on a port below 7701 (the
+  application's databases start there). Ports 7687 to 7698 are taken by earlier containers.
+  `corpus-final` is on 7699 (`memoria-neo4j-corpus-final`) and `corpus-final-triples` on 7684
+  (`memoria-neo4j-corpus-final-triples`). Step 2's loads hold 7700 and 7686, and step 3's
+  7685; the last two were stopped to leave Docker room for the corpus graphs, with their data
+  kept (`docker start` brings them back).
+- **The results, and how to make them again:** `EXPERIMENTS.md`, "How the evaluation's
+  numbers are made". The tools are `compare_runs.py`, `judge_bench.py report`, `billing.py`,
+  `langfuse_report.py` and `audit_alignment.py`, plus the audit folders' scripts.
+- **A load of the corpus takes six to eight hours** with `--judge-workers 8` (the 891 took
+  6.0 hours for `corpus-final` and 7.6 for the triples), and can be left alone: it waits out
+  an outage, a stopped document is finished without asking anything twice, and running the
+  same command again continues it. Send its output to a file.
 
   ```bash
-  # DEMO/, with the container of the new graph on Bolt 7699
+  # DEMO/: step 1, one model (the ids of the sample)
+  python batch.py --run eval100-glm-5.3-flash --model zai-org/GLM-5.3-Flash --workers 8 \
+      --budget 1.0 --ids $(python -c "import json; print(*json.load(open('data/samples/eval-100.json'))['article_ids'])")
+  python metrics.py data/output/eval100-deepseek-v4.1-flash data/output/eval100-glm-5.3-flash
+  python eval_links.py data/output/eval100-glm-5.3-flash
+  # step 4, once the 100-document loads end and their snapshots are saved.
+  # The 100 extractions of each structure are reused; the batch skips files that exist.
+  mkdir -p data/output/corpus-final data/output/corpus-final-triples
+  cp data/output/eval100-glm-5.3-flash/*.json data/output/corpus-final/
+  cp data/output/eval100-glm-5.3-flash-triples/*.json data/output/corpus-final-triples/
+  python batch.py --run corpus-final --model zai-org/GLM-5.3-Flash --budget 7.5 --workers 8
+  python batch.py --run corpus-final-triples --triples-from corpus-final \
+      --model zai-org/GLM-5.3-Flash --budget 6.5 --workers 8
+  # Each graph from its 100-document snapshot, then the rest of its folder (the 100 are skipped):
   export NEO4J_LOCAL_URI=bolt://127.0.0.1:7699 NEO4J_LOCAL_PASSWORD=...
-  python batch.py --run corpus-final --budget 5.50 --workers 8 \
-      --model deepseek-ai/DeepSeek-V4.1-Flash-1017
+  python snapshot.py import data/snapshots/eval100-glm-5.3-flash-100-full.json.gz --to local --reset
   python load.py --align --judge-model deepseek-ai/DeepSeek-V4.1-Flash-1017 --judge-workers 8 \
       --session corpus-final-load data/output/corpus-final > corpus-final-load.log 2>&1
   python snapshot.py export --out data/snapshots/corpus-final-991-full.json.gz
   python snapshot.py export --no-embeddings --out data/snapshots/corpus-final-991.json.gz
+  # The same for corpus-final-triples on 7684, from eval100-glm-5.3-flash-triples-100-full.json.gz.
   ```
 
-### 8.4 What to add to the evaluation plan (section 4)
+### 8.8 What the evaluation adds (section 4)
 
 - **The judge, measured.** `judge_bench.py` gives the two error rates of the question
   alignment turns on (one entity kept apart, two homonyms joined), with the editors' links
   as the answer. It belongs next to `eval_links.py` in chapter 7.
-- **The names held by several entities of one type** (`metrics.py`). At the corpus they will
-  be a few hundred: homonyms rightly apart, and entities the judge split. Read a sample of
-  30 and report the share of each.
-- **Faithfulness of the corrected units apart.** `coverage.corrected` lists the units a
-  literal correction rewrote; label a share of the sample from them.
-- **Labelling, sized to the plan**: about 150 statements of `corpus-final` (the figure put to
-  the supervisor), and about 50 of each finalist on the sample, the same units for each.
-- **Write the competency questions before the final graphs exist**, and start the labelling
-  as soon as the first one does: it is the only measure that needs a person's hours.
+- **The names held by several entities of one type** (`metrics.py`). At the corpus they are
+  a few hundred, 255 in `corpus-final` and 245 in the triples: homonyms rightly apart, and
+  entities the judge split. Read a sample of 30 and report the share of each.
+- **Write the competency questions before looking at the final graphs' answers.**
+- **If labelling is done**: faithful, roles and time per statement, and per unit whether
+  every fact it states is there with all its participants and how they relate (the direct
+  test of the thesis's claim: «senador por Tarapacá» split into two triples fails it). The
+  same units for every model and for the triples, blind and shuffled; 150 statements of
+  `corpus-final`. `coverage.corrected` separates the units a correction rewrote.
 
-### 8.5 For the application
+### 8.9 For the application
 
-- **The graphs it shows**: `corpus-final` and `corpus-v3-01` (the corpus before and after the
-  revision), and the sample's graphs (the two structures over the same texts, and the
-  models). The validation graphs of the 60 are there too, for the record.
+- **The graphs it shows**: `corpus-final` and `corpus-final-triples` (the two structures over
+  the whole corpus), `corpus-v3-01` (the corpus before the revision), and the sample's graphs.
+  The validation graphs of the 60 are there too, for the record. All of them are in
+  `../memoria_app/data/graphs.json` since 2026-11-27.
 - **An entity's display name.** `canonical_name` is the name of the first entry that reached
   the entity, which can be a short form. The most frequent `MENTIONED_IN.name` reads better.
 - **Entities of one name** need what tells them apart next to the name: type, the years of
   their statements, a description.
 - **The Source's load record** gives each minisite's numbers (extracted, loaded, without an
   entity) and each graph's settings without reading the run folder.
-- A triple graph of the whole corpus would have about 300,000 relationships, under Aura
-  Free's 400,000.
