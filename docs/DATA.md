@@ -207,9 +207,8 @@ One file per minisite, contract version 3 (`docgraph.py`), with what the graph l
   validation runs, whose text is the final one), `final` (runs after the freeze), and
   `triples-v4` or `triples-final` for the triple method.
 
-The graph's statements are the subset with at least one entity. Labelling "every statement
-a graph extracted from a unit" (the paired design) needs these files; showing a minisite with
-its unextracted sentences too.
+The graph's statements are the subset with at least one entity. Showing a minisite with every
+sentence, the ones nothing was extracted from included, needs these files.
 
 ## Volumes
 

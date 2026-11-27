@@ -135,35 +135,27 @@ and the regions.
   of the pages linked from several minisites have all their mentions on one entity (77%).
   The triple graph scores the same as corpus-final.
 
-## The evaluation the app serves (ROADMAP section 4)
+## The evaluation, for context
 
-The author decided: no LLM-judge evaluation, and no curated manual audit as the main
-instrument. What the evaluation uses:
+The evaluation of the graphs is the pipeline's, and is done in its repository; this project
+does not take part in it. Done (the report's chapter 7):
+- the structural measures of each graph (`metrics.py`);
+- alignment against the editors' links (`eval_links.py`);
+- the entity judge, measured on 506 pairs of one name (`judge_bench.py`);
+- the comparisons: corpus-v3-01 against corpus-final, the document graph against the triples
+  (on eval-100 and on the whole corpus), and the extraction models against each other on
+  eval-100.
 
-1. structural metrics per graph (computed in the pipeline, `metrics.py`);
-2. alignment against the editors' links (`eval_links.py`);
-3. **competency questions**: 20–30 questions written before looking at the answers
-   (timelines, by role, two entities, from a statement to its source, discrepancies,
-   aggregates), answered through the app on each graph and scored answerable / correct /
-   complete against the text;
-4. **faithfulness by labelling in the app**: random statements next to their highlighted
-   sentence, marked faithful / roles / complete / time. 100 statements per final graph, or a
-   paired design (the same 50 units across graphs, every statement each graph extracted from
-   them), with Wilson 95% intervals;
-5. discrepancies classified into the three kinds (30–50 cases), comparing time intervals,
-   not start years;
-6. the comparisons: corpus-v3-01 against corpus-final, the document graph against triples
-   (on eval-100 and on the whole corpus), the extraction models against each other on
-   eval-100; and the entity judge measured on 506 pairs of one name (the pipeline's
-   `judge_bench.py`).
+Still to do there: labelling a sample of statements against their sentences, the competency
+questions and the classification of discrepancies (its `docs/ROADMAP.md`, section 8.8).
 
-Items 1, 2 and 6 are done (the report's chapter 7). Items 3 to 5 need the app. The
-supervisor's suggestion was exactly this: the app as the way to try examples, and possibly
+The app is what the supervisor suggested for trying examples on the graphs, and it may be
 deployed online for people to try.
 
 ## The report
 
-`informe/` (umemoria class, FCFM). Chapters: 1 introducción, 2 estado del arte, 3 diseño
+`informe/` holds the thesis report, kept here for context and not part of this repository.
+It is in the umemoria class (FCFM). Chapters: 1 introducción, 2 estado del arte, 3 diseño
 (the author's, they hold), 4 extracción, 5 construcción (the frozen process; its development
 in annexes B and C), 6 consultas y visualización (this app: to write), 7 evaluación and 8
 conclusión (drafted with the results of every run, the two corpus graphs included; the
