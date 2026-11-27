@@ -215,10 +215,10 @@ its unextracted sentences too.
 
 | Graph | Statements | Entities | Predicates | Relationships | File |
 |---|---|---|---|---|---|
-| corpus-final | 53,331 | 19,531 | 5,749 | 247,902 | 21 MB (full: 326 MB) |
-| corpus-final-triples | 75,266 | 19,729 | 8,986 | 312,926 | 22 MB (full: 409 MB) |
-| corpus-v3-01 | 47,199 | 18,216 | 2,406 | 212,649 | 14 MB (full: 214 MB) |
-| a graph of eval-100 | 5,188–7,320 | ~3,200 | 1,177–1,680 | 24,000–31,000 | 2.0–2.2 MB (full: 49–61 MB) |
+| corpus-final | 53,331 | 19,531 | 5,749 | 247,902 | 20 MB (full: 311 MB) |
+| corpus-final-triples | 75,266 | 19,729 | 8,986 | 312,926 | 21 MB (full: 390 MB) |
+| corpus-v3-01 | 47,199 | 18,216 | 2,406 | 212,649 | 14 MB (full: 204 MB) |
+| a graph of eval-100 | 5,188–7,320 | ~3,200 | 1,177–1,680 | 24,000–31,000 | 1.9–2.1 MB (full: 47–58 MB) |
 | a 60-minisite graph | 3,000–4,600 | ~1,300 | 585–1,035 | 13,000–18,000 | 1.1–1.3 MB |
 | pilot-v3-01 | 213 | 106 | 96 | 919 | 2 MB (with vectors) |
 
