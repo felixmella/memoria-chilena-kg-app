@@ -2,8 +2,9 @@
 
 This folder is the second project of the thesis "Desarrollo de un Knowledge Graph sobre la
 Historia Chilena usando IA" (Félix Mella, FCFM, Universidad de Chile; supervisor Claudio
-Gutiérrez). The first project, `../memoria_titulo`, extracts knowledge graphs from Memoria
-Chilena and builds them in Neo4j. This one holds:
+Gutiérrez). The first project, `../memoria_titulo` (on GitHub as
+`felixmella/memoria-chilena-kg`, finished), extracts knowledge graphs from Memoria Chilena
+and builds them in Neo4j. This one (on GitHub as `felixmella/memoria-chilena-kg-app`) holds:
 
 - **the application**: one web app to explore and query those graphs, with every statement
   traced to its exact sentence in a stored copy of the source text. It is also the
@@ -55,8 +56,9 @@ gitignored `.env`; `.env.example` lists the names.
 - Provenance is computed, never generated: a statement's excerpt is a lookup by its offsets
   (`docs/DATA.md`), and an answer to a question cites statements by number and is checked.
 - The Cypher console runs read transactions only, with a timeout and a row limit.
-- Commit or push only when the user asks; one small reviewed change per commit. The repository
-  has no remote yet.
+- Commit or push only when the user asks; one small reviewed change per commit. The branch is
+  `main`, pushed to `origin` (https://github.com/felixmella/memoria-chilena-kg-app, private
+  for now).
 - Verify offline first: tests on the pilot snapshot (`data/snapshots/pilot-v3-01.json.gz`,
   213 statements) and the 60-minisite graphs before the corpus graphs (53,331 statements in
   corpus-final, 75,266 in its triples).
