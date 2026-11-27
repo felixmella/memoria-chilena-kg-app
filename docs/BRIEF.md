@@ -142,7 +142,12 @@ extend.
   can draw statements as nodes with labelled edges (Cytoscape.js is a good fit).
 - **An importer** that loads a snapshot, its texts and its catalogue entry into a graph's
   database, with the indexes the app needs (full-text on names and aliases, the time
-  interval, `doc_id`), and checks the offsets on import.
+  interval, `doc_id`), and checks the offsets on import. It loads the vector-free snapshots
+  (`data/snapshots/*.json.gz`). Measured on corpus-final (2026-11-27), the vectors make
+  results that return whole entities or predicates, as the Neo4j interface does, 14 to 100
+  times slower (0.8 to 3.3 s against 32 to 54 ms, with 12 to 17 MB of vectors per result).
+  Queries that return only the properties they need take tens of milliseconds either way
+  (the pipeline's `DEMO/README.md`, "Copy the graph").
 - **Local store** for labels, competency answers, discrepancy classes and question logs:
   SQLite, exported to files that are committed.
 - `docker compose up` starts it all; a `make`-style command imports a graph.
