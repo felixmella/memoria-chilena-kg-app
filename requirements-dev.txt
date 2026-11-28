@@ -1,0 +1,4 @@
+-r requirements.txt
+pytest==9.2.0
+# Screenshots and browser checks of the running app (uses the installed Edge or Chrome).
+playwright==1.65.2

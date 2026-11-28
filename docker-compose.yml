@@ -1,0 +1,95 @@
+# The graph databases: one Neo4j container per graph, since Community Edition holds one user
+# database per instance. Their data comes only from `python -m kgapp.importer <graph>`, which
+# loads a snapshot of data/snapshots/ into the container's volume and restarts it read-only.
+#
+#   docker compose up -d                  the corpus graphs (after importing them)
+#   docker compose --profile dev up -d    also the pilot (tests, quick checks)
+#   docker compose stop                   stop; the imported data stays in the volumes
+#
+# Served read-only to anyone who opens the Cypher view, including Neo4j's own Browser:
+# - the database is read-only (KG_READ_ONLY is set to false only by the importer, for one
+#   container, while it loads);
+# - every transaction has a timeout and a memory ceiling;
+# - LOAD CSV can reach neither files nor the network; APOC is limited to the virtual
+#   nodes and relationships that the example queries draw (no loads, exports or jobs);
+# - no telemetry is sent (the Browser makes no outgoing requests unless the server sets
+#   browser.allow_outgoing_connections, which this version does not even declare);
+# - no authentication: there is no account to take over, and nothing to write anyway.
+#
+# Ports are bound to 127.0.0.1 and stay clear of the pipeline's (7684-7700): Bolt on 77xx,
+# for the Browser in the user's page and for the app server; HTTP (the Browser's files and
+# the discovery document) on 771x, reached only through the app server's proxy.
+
+name: kgapp
+
+x-neo4j: &neo4j
+  image: neo4j:5.26.30-community
+  restart: unless-stopped
+  healthcheck:
+    test: ["CMD-SHELL", "wget -q -O /dev/null http://localhost:7474/ || exit 1"]
+    interval: 5s
+    timeout: 3s
+    retries: 30
+
+x-neo4j-env: &neo4j-env
+  NEO4J_AUTH: none
+  NEO4J_server_databases_default__to__read__only: ${KG_READ_ONLY:-true}
+  NEO4J_db_transaction_timeout: 30s
+  NEO4J_db_memory_transaction_max: 512m
+  NEO4J_db_memory_transaction_total_max: 768m
+  NEO4J_dbms_security_allow__csv__import__from__file__urls: "false"
+  NEO4J_internal_dbms_cypher__ip__blocklist: 0.0.0.0/0,::/0
+  NEO4J_PLUGINS: '["apoc"]'
+  NEO4J_dbms_security_procedures_allowlist: apoc.create.vNode,apoc.create.vNodes,apoc.create.vRelationship,apoc.create.vPattern,apoc.create.vPatternFull,apoc.nodes.group,apoc.coll.*,apoc.text.*,apoc.map.*,apoc.convert.*,apoc.meta.*,apoc.agg.*,apoc.label.*,apoc.node.*,apoc.nodes.*,apoc.path.*,apoc.date.*,apoc.temporal.*,apoc.number.*,apoc.math.*,apoc.util.md5,apoc.util.sha1
+  NEO4J_dbms_usage__report_enabled: "false"
+  NEO4J_client_allow__telemetry: "false"
+  NEO4J_browser_post__connect__cmd: access-mode read
+  NEO4J_server_memory_heap_initial__size: 512m
+  NEO4J_server_memory_heap_max__size: 1G
+  NEO4J_server_memory_pagecache_size: 384m
+
+services:
+  # The application: http://localhost:8080 (the development server, uvicorn on the host,
+  # uses 8000 and reaches the databases on their host ports).
+  app:
+    build: .
+    container_name: kgapp-app
+    restart: unless-stopped
+    ports: ["127.0.0.1:${KG_APP_PORT:-8080}:8000"]
+    volumes: ["./data:/app/data:ro"]
+    depends_on: [neo4j-corpus-final, neo4j-corpus-final-triples]
+
+  neo4j-corpus-final:
+    <<: *neo4j
+    container_name: kgapp-neo4j-corpus-final
+    ports: ["127.0.0.1:7701:7687", "127.0.0.1:7711:7474"]
+    environment:
+      <<: *neo4j-env
+      NEO4J_server_bolt_advertised__address: localhost:7701
+    volumes: ["corpus-final-data:/data"]
+
+  neo4j-corpus-final-triples:
+    <<: *neo4j
+    container_name: kgapp-neo4j-corpus-final-triples
+    ports: ["127.0.0.1:7702:7687", "127.0.0.1:7712:7474"]
+    environment:
+      <<: *neo4j-env
+      NEO4J_server_bolt_advertised__address: localhost:7702
+    volumes: ["corpus-final-triples-data:/data"]
+
+  neo4j-pilot:
+    <<: *neo4j
+    profiles: ["dev"]
+    container_name: kgapp-neo4j-pilot
+    ports: ["127.0.0.1:7709:7687", "127.0.0.1:7719:7474"]
+    environment:
+      <<: *neo4j-env
+      NEO4J_server_bolt_advertised__address: localhost:7709
+      NEO4J_server_memory_heap_max__size: 512m
+      NEO4J_server_memory_pagecache_size: 64m
+    volumes: ["pilot-data:/data"]
+
+volumes:
+  corpus-final-data:
+  corpus-final-triples-data:
+  pilot-data:

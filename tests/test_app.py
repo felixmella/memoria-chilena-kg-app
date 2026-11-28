@@ -1,0 +1,84 @@
+"""The API, the example queries and the Browser proxy's headers, without any database."""
+
+import httpx
+import pytest
+from fastapi.testclient import TestClient
+
+from kgapp import browser_proxy, examples
+from kgapp.main import app
+
+
+@pytest.fixture
+def client(monkeypatch):
+    monkeypatch.delenv("KG_DEV", raising=False)
+    return TestClient(app)
+
+
+def test_graphs_lists_the_corpus_graphs(client):
+    body = client.get("/api/graphs").json()
+    assert body["default"] == "corpus-final"
+    names = [g["name"] for g in body["graphs"]]
+    assert names == ["corpus-final", "corpus-final-triples"]
+    final = body["graphs"][0]
+    assert final["counts"]["Statement"] == 53331 and final["label"] == "Grafo final"
+
+
+def test_unknown_graph_is_404(client):
+    assert client.get("/api/graphs/nope/status").status_code == 404
+    assert client.get("/neo4j/nope/browser/").status_code == 404
+    # A dev graph is not served outside dev mode.
+    assert client.get("/neo4j/pilot-v3-01/browser/").status_code == 404
+
+
+def test_sources_api(client):
+    listing = client.get("/api/sources").json()
+    assert len(listing["minisites"]) == 991 and listing["attribution"]["license"] == "CC BY-SA 3.0"
+    doc = client.get("/api/sources/Pedro Aguirre Cerda (1879-1941)").json()
+    assert doc["url"].startswith("https://www.memoriachilena.gob.cl/")
+    assert client.get("/api/sources/nada").status_code == 404
+
+
+def test_examples_file_parses_completely():
+    exs = examples.load()
+    numbers = [e["number"] for e in exs]
+    assert len(exs) == 29 and len(set(numbers)) == len(numbers)
+    assert {e["kind"] for e in exs} == {"grafo", "tabla"}
+    assert [e["number"] for e in exs if e["apoc"]] == ["15", "25", "26", "27"]
+    assert len({e["section"] for e in exs}) == 3
+    for e in exs:
+        assert e["title"] and e["query"] and not e["query"].startswith("//")
+
+
+def test_example_format():
+    text = """// preamble, ignored
+// ## Sección uno
+// === 1. Primera  [grafo]
+// Una descripción
+// en dos líneas.
+MATCH (n) RETURN n
+// un comentario dentro de la consulta
+LIMIT 1
+
+// === 1b. Segunda  [tabla; APOC]
+RETURN 1
+"""
+    first, second = examples.parse(text)
+    assert first.title == "Primera" and first.section == "Sección uno" and first.kind == "grafo"
+    assert first.description == "Una descripción en dos líneas."
+    assert first.query == "MATCH (n) RETURN n\n// un comentario dentro de la consulta\nLIMIT 1"
+    assert second.number == "1b" and second.kind == "tabla" and second.apoc
+
+
+def test_proxy_allows_framing_by_this_origin_only():
+    neo4j_csp = ("default-src 'self'; script-src 'self' cdn.segment.com; base-uri 'none'; "
+                 "frame-ancestors 'none'; connect-src 'self' ws: wss:")
+    csp = browser_proxy.frameable_csp(neo4j_csp)
+    assert "frame-ancestors 'self'" in csp and "'none'; connect-src" not in csp
+    assert "base-uri 'none'" in csp and "script-src 'self' cdn.segment.com" in csp
+    headers = browser_proxy.response_headers(httpx.Headers({
+        "X-Frame-Options": "DENY", "Content-Security-Policy": neo4j_csp,
+        "Content-Type": "text/html", "Content-Length": "10", "Connection": "keep-alive"}))
+    lower = {k.lower(): v for k, v in headers.items()}
+    assert "x-frame-options" not in lower and "content-length" not in lower and "connection" not in lower
+    assert lower["content-type"] == "text/html"
+    assert "frame-ancestors 'self'" in lower["content-security-policy"]

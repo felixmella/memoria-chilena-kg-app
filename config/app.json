@@ -1,0 +1,31 @@
+{
+  "_comment": "The graphs this application serves, each in its own Neo4j container (docker-compose.yml). The data of each graph is its entry in data/graphs.json; here only how it is served and what the interface calls it. Adding a graph: an entry here, a service in docker-compose.yml, and `python -m kgapp.importer <name>`. Entries with \"dev\": true are offered only when KG_DEV=1 (the pilot, for tests and quick checks).",
+  "default_graph": "corpus-final",
+  "graphs": [
+    {
+      "name": "corpus-final",
+      "label": "Grafo final",
+      "summary": "El grafo definitivo: cada afirmación conserva a todos sus participantes, con el rol de cada uno.",
+      "service": "neo4j-corpus-final",
+      "bolt_port": 7701,
+      "http_port": 7711
+    },
+    {
+      "name": "corpus-final-triples",
+      "label": "Grafo de tripletas",
+      "summary": "Los mismos minisitios extraídos con el método de tripletas sujeto–predicado–objeto, para comparar: los hechos con más de dos participantes quedan divididos.",
+      "service": "neo4j-corpus-final-triples",
+      "bolt_port": 7702,
+      "http_port": 7712
+    },
+    {
+      "name": "pilot-v3-01",
+      "label": "Piloto",
+      "summary": "El piloto de cuatro minisitios, para pruebas.",
+      "service": "neo4j-pilot",
+      "bolt_port": 7709,
+      "http_port": 7719,
+      "dev": true
+    }
+  ]
+}

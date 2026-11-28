@@ -1,0 +1,5 @@
+# The app server (kgapp). Pinned to the versions it was developed and tested with.
+fastapi==0.165.0
+uvicorn[standard]==0.54.0
+httpx==0.29.0
+neo4j==6.4.1
