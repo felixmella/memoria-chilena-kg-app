@@ -4,7 +4,8 @@ This project builds the web application of the Memoria de Título "Desarrollo de
 Graph sobre la Historia Chilena usando IA" (Félix Mella, FCFM, Universidad de Chile;
 supervisor Claudio Gutiérrez): one app to explore and query the knowledge graphs built from
 Memoria Chilena, with every statement traced to its exact sentence in a stored copy of the
-source text. Nothing is implemented yet: `docs/BRIEF.md` says what to build. This project is
+source text. `docs/BRIEF.md` says what to build; `docs/PLAN.md` what was checked, what is built
+(the layout, view 1 and the source reader, on 2026-11-27) and what comes next. This project is
 the application and nothing else.
 
 The graphs come from the pipeline, `../memoria_titulo` (on GitHub as
@@ -12,7 +13,8 @@ The graphs come from the pipeline, `../memoria_titulo` (on GitHub as
 labelling, the competency questions, the discrepancies) is done there, with its own tools.
 
 Read before starting a session: `docs/CONTEXT.md` (the project in one place), then
-`docs/BRIEF.md` (what to build) and `docs/DATA.md` (the data contract). `docs/reference/`
+`docs/PLAN.md` (the state and the next steps), `docs/BRIEF.md` (the requirements) and
+`docs/DATA.md` (the data contract). `docs/reference/`
 holds copies of the pipeline's documents and code, for reading only: the process as frozen
 on 2026-11-25 (git tag `process-final` there), and the documents as they stood after the
 final runs on 2026-11-27 (git tag `corpus-final`), with the evaluation and its outcome.
@@ -28,7 +30,9 @@ final runs on 2026-11-27 (git tag `corpus-final`), with the evaluation and its o
   the three graphs of the evaluation sample eval-100. The pipeline plans no further graph.
 - Do not connect to the pipeline's Neo4j ports: 7684 to 7700 (its local source of truth on
   7687, its test database on 7688, and the containers of its builds). This project's
-  databases use their own containers and ports (7701 and up is free).
+  databases use their own containers and ports: Bolt 7701 (corpus-final), 7702
+  (corpus-final-triples), 7709 (the pilot); their HTTP on 7711, 7712, 7719 (`config/app.json`).
+  The app: 8080 in compose, 8000 for the development server, 5173 for Vite.
 
 ## Never spend tokens unasked
 
@@ -47,6 +51,13 @@ gitignored `.env`; `.env.example` lists the names.
 
 - The user interface is in Spanish (its readers are Chilean historians and the thesis
   committee); code, comments, commits and these documents are in English.
+- The look is plain and institutional, after the Universidad de Chile's sites
+  (`web/src/styles.css`, `docs/PLAN.md`): white pages, one blue accent, Roboto, a serif only
+  for the stored texts. No cards, badges, uppercase labels or warm beige; the author found the
+  first, more ornate version wrong for the project. Pages are simple and welcoming: the home
+  page fits one screen, and explanations are shown only to whoever asks (Acerca, a
+  "¿…?" disclosure). Terms follow the report: "Grafo de la Historia Chilena", "grafo final",
+  "grafo de tripletas", afirmación, minisitio, unidad, procedencia.
 - Every statement shown carries its source: minisite, URL, the sentence highlighted in the
   stored text, and the CC BY-SA 3.0 attribution to Memoria Chilena / Biblioteca Nacional de
   Chile. The graph and the texts are shared under the same licence.
@@ -60,6 +71,18 @@ gitignored `.env`; `.env.example` lists the names.
 - Verify offline first: tests on the pilot snapshot (`data/snapshots/pilot-v3-01.json.gz`,
   213 statements) and the 60-minisite graphs before the corpus graphs (53,331 statements in
   corpus-final, 75,266 in its triples).
+
+## Running it (README.md has the commands)
+
+- `python -m kgapp.importer <graph>` is the only thing that writes to a database: it starts the
+  graph's container writable, loads the snapshot, and restarts it read-only. Everything else
+  connects to read-only databases.
+- The Cypher view presets the connection and captions of the Browser bundled with
+  `neo4j:5.26.30-community`, through its storage keys (`web/src/pages/Cypher.tsx`). The image
+  is pinned for that reason: a new version needs those checked again.
+- On Windows, `uvicorn --reload` can hang on reload while the Browser proxy holds a streaming
+  connection; restart the server instead. Screenshots for checks: Playwright with the
+  installed Edge (`channel="msedge"`), no browser download needed.
 
 ## The report (`informe/`), for context
 

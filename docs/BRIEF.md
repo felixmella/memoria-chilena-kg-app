@@ -9,8 +9,9 @@ Written 2026-11-24 from the pipeline's `ROADMAP.md` (section 5) and the author's
 of that day; brought up to date on 2026-11-25 with the freeze and on 2026-11-27 with the
 final graphs. On 2026-11-27 it was also narrowed to the application alone, with the author's
 three views: the evaluation's labelling, competency questions and discrepancies are done in
-the pipeline's repository, not here. Nothing is implemented yet. Architecture choices below
-are recommendations; the requirements are not.
+the pipeline's repository, not here. Architecture choices below were recommendations; the
+requirements are not. What was built on 2026-11-27, and how it settled the architecture and
+the open question on Neo4j's interface (framed in the app), is in `docs/PLAN.md`.
 
 ## Who uses it, for what
 
