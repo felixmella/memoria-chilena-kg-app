@@ -77,13 +77,20 @@ browser ──► app server (FastAPI, kgapp/) ──► neo4j-corpus-final     
   final graph against the triples (the same sentence in both graphs side by side, and the
   report's table of the two corpus graphs, its in-graph counts read from the catalogue);
   credits and licence. The drawings show what the graphs hold: in corpus-final the post is an
-  entity (`ROLE`), where the report's figure of the second version has it as a literal.
-- **Importer** (`python -m kgapp.importer`), **tests** (offline, plus read-only checks on the
-  pilot's container), and `docker compose up -d` for the whole app on port 8080.
+  entity (`ROLE`), where the report's figure of the second version has it as a literal (the
+  report now says so, in the extraction chapter).
+- **Downloads** (Acerca, and a link on Fuentes): each served graph's snapshot unchanged
+  (`grafo-final.json.gz`, `grafo-de-tripletas.json.gz`) and the stored texts as a zip with the
+  manifest and a LEEME.txt (attribution, licence, how offsets point into the texts), at
+  `/api/downloads/<file>` (`kgapp/downloads.py`).
+- **Importer** (`python -m kgapp.importer`), **tests** (offline; read-only checks on the
+  pilot's container; and browser checks of every page against the running app,
+  `tests/test_ui.py`), and `docker compose up -d` for the whole app on port 8080.
 
 ## Beyond the outline
 
-The author approved these on 2026-11-28; items 2 to 4 come with view 2.
+The author approved these on 2026-11-28. Item 4 is built (2026-11-29); items 2 and 3 come with
+view 2.
 
 1. **The source reader as a section of its own** (built, basic): it shows the corpus as stored,
    which is also the archive the author wanted, and every statement will point into it.
@@ -91,8 +98,8 @@ The author approved these on 2026-11-28; items 2 to 4 come with view 2.
    highlighted, its minisite. Citable from the report and shareable.
 3. **The two graphs side by side** for any sentence or minisite: the thesis's central
    comparison, made explorable. The home page shows one example; view 2 can do it for all.
-4. **The data for download**: the two snapshots and the texts, under the same licence (the
-   share-alike clause makes offering them natural, and a historian may want the graph itself).
+4. **The data for download** (built): the two snapshots and the texts, under the same licence
+   (the share-alike clause makes offering them natural, and a historian may want the graph itself).
 5. **For a public deployment**: Bolt must be reachable from the visitor's browser
    (WebSocket, and `bolt+s`/`wss` under HTTPS, so Neo4j needs a certificate or a TLS proxy);
    a public Cypher console is the part most exposed to abuse. The author wants Cypher easily
