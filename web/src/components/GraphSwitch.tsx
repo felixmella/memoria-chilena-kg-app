@@ -1,5 +1,5 @@
-// The choice of graph, shown where it changes what a view shows (the Cypher view now; the
-// explorer and the questions later). The choice itself is app-wide (graphs.tsx).
+// The choice of graph, shown where it changes what a view shows (the Cypher view, the explorer
+// and the questions). The choice itself is app-wide (graphs.tsx).
 
 import { fmt } from '../api'
 import { useGraph } from '../graphs'

@@ -14,6 +14,7 @@ const SECTIONS = [
   ['afirmacion', 'Cómo se lee una afirmación'],
   ['construccion', 'Cómo se construyó'],
   ['tripletas', 'Grafo final y grafo de tripletas'],
+  ['preguntas', 'Cómo se responde una pregunta'],
   ['datos', 'Descargar los datos'],
   ['creditos', 'Créditos y licencia'],
 ] as const
@@ -254,7 +255,51 @@ export default function About() {
         </dd>
       </dl>
       <p>
-        Los dos grafos se pueden consultar en la vista <GLink to="/cypher">Cypher</GLink>, que permite elegir uno u otro.
+        Los dos grafos se pueden consultar en las vistas <GLink to="/explorar">Explorar</GLink>,{' '}
+        <GLink to="/preguntar">Preguntar</GLink> y <GLink to="/cypher">Cypher</GLink>, que permiten elegir uno u otro.
+      </p>
+
+      <h2 id="preguntas">Cómo se responde una pregunta</h2>
+      <p>
+        En <GLink to="/preguntar">Preguntar</GLink>, una pregunta en castellano se responde con lo que el grafo contiene, y
+        nada más. Ningún modelo de lenguaje responde de memoria ni escribe consultas por su cuenta: usa los mismos filtros del
+        explorador.
+      </p>
+      <ol>
+        <li>
+          Un modelo lee la pregunta y anota lo que nombra («Pedro Aguirre Cerda», «ministro del Interior») y el período del
+          que trata, si lo dice.
+        </li>
+        <li>
+          La aplicación busca esos nombres en el grafo. De cada entidad que encuentra reúne en qué roles participa, en qué
+          predicados y con quiénes.
+        </li>
+        <li>
+          Con eso a la vista, el modelo plantea la pregunta como consultas del explorador: qué entidades, en qué rol, con qué
+          predicados y en qué período. La pregunta «¿Quién nombró a Pedro Aguirre Cerda ministro del Interior?» queda como
+          una afirmación a la que le falta una parte: <code>nombrar {'{'}sujeto: ¿?, objeto: Pedro Aguirre Cerda, atributo: Ministro
+          del Interior{'}'}</code>.
+        </li>
+        <li>
+          La aplicación ejecuta las consultas. Si una no encuentra nada, la amplía: primero sin fijar los roles, luego con
+          todo lo que el grafo dice de esas entidades.
+        </li>
+        <li>
+          Otro modelo redacta la respuesta leyendo solo las afirmaciones encontradas, numeradas, sin las oraciones ni otra
+          fuente, y cita cada dato con el número de su afirmación.
+        </li>
+        <li>
+          La aplicación comprueba el texto: que cada cita sea una afirmación que el modelo leyó, y que los años y los
+          nombres de cada frase estén en lo que cita. Lo que no lo cumple se quita o queda subrayado.
+        </li>
+      </ol>
+      <p>
+        La respuesta se muestra junto a las afirmaciones que cita, dibujadas como en el explorador, y cada una lleva a su
+        oración en el texto conservado. Las consultas que se hicieron quedan a la vista y se pueden abrir en el explorador.
+        Si ninguna consulta encuentra afirmaciones, ningún modelo redacta: la aplicación dice qué buscó. Como la respuesta
+        proviene del grafo y no de los textos, hereda lo que el grafo tiene y lo que le falta, incluidos sus errores; por
+        eso cada afirmación va junto a su oración. Los modelos son de pesos abiertos, y las preguntas y sus respuestas se
+        guardan.
       </p>
 
       <h2 id="datos">Descargar los datos</h2>

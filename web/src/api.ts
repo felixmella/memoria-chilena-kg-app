@@ -1,5 +1,7 @@
-// The app server's API (kgapp/main.py). Every call is a read.
+// The app server's API (kgapp/main.py). Every call is a read, except a question (view 3), which
+// the server answers with a model and keeps in its own log.
 
+import type { Answer, AskEvent, AskExample, AskStatus } from './ask/types'
 import type { EntityCard, Explored, StatementDetail, Suggestion } from './explorer/types'
 
 export type Counts = {
@@ -118,6 +120,53 @@ export const api = {
 }
 
 const graphPath = (graph: string) => `/api/graphs/${encodeURIComponent(graph)}`
+
+/** The questions (kgapp/ask.py). */
+export const ask = {
+  status: () => get<AskStatus>('/api/ask'),
+  examples: (graph: string) => get<AskExample[]>(`${graphPath(graph)}/ask/examples`),
+  answer: (id: string, signal?: AbortSignal) => get<Answer>(`/api/answers/${encodeURIComponent(id)}`, signal),
+  /** Ask a question. The server answers one JSON object per line: each step as it finishes
+      (`onEvent`), and last the answer, which this returns. `again`: ask the model even if an
+      answer to this question is kept. */
+  question: async (graph: string, question: string, again: boolean, onEvent: (e: AskEvent) => void, signal?: AbortSignal): Promise<Answer> => {
+    const res = await fetch(`${graphPath(graph)}/ask`, {
+      method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ question, again }), signal,
+    })
+    if (!res.ok || !res.body) {
+      let detail = `${res.status} ${res.statusText}`
+      try {
+        const body = await res.json()
+        if (typeof body?.detail === 'string') detail = body.detail
+      } catch {
+        /* not JSON */
+      }
+      throw new Error(detail)
+    }
+    const reader = res.body.getReader()
+    const decoder = new TextDecoder()
+    let pending = ''
+    let answer: Answer | null = null
+    const take = (line: string) => {
+      if (!line.trim()) return
+      const event = JSON.parse(line) as AskEvent
+      if (event.step === 'error') throw new Error(event.message)
+      if (event.step === 'respuesta') answer = event.answer
+      onEvent(event)
+    }
+    for (;;) {
+      const { done, value } = await reader.read()
+      pending += decoder.decode(value ?? new Uint8Array(), { stream: !done })
+      const lines = pending.split(/\r?\n/)
+      pending = lines.pop() ?? ''
+      lines.forEach(take)
+      if (done) break
+    }
+    take(pending)
+    if (!answer) throw new Error('La pregunta no se pudo responder.')
+    return answer
+  },
+}
 
 export const fmt = (n: number | undefined) =>
   n === undefined ? '—' : n.toLocaleString('es-CL')

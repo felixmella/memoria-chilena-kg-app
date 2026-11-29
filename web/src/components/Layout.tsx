@@ -29,9 +29,10 @@ export function Attribution() {
 export default function Layout() {
   const { pathname, search } = useLocation()
   const { error } = useGraph()
-  // The views that fill the window and scroll inside it: the Cypher console, and the explorer
-  // once it has something to draw (its start page is an ordinary page).
+  // The views that fill the window and scroll inside it: the Cypher console, the explorer once
+  // it has something to draw (its start page is an ordinary page), and an answer to a question.
   const fullHeight = pathname.startsWith('/cypher') || (pathname.startsWith('/explorar') && hasExplorerQuery(new URLSearchParams(search)))
+    || /^\/preguntar\/./.test(pathname)
   return (
     <div className={fullHeight ? 'app full-height' : 'app'}>
       <div className="masthead">

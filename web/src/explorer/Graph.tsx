@@ -112,8 +112,12 @@ function RowDrawn({ r, lay, entities }: { r: Row; lay: Layout; entities: Names }
   )
 }
 
+/** A label per statement, beside its row: the number of its citation, in the questions.
+    `strong`: whether it stands out (the answer cites it) or is only there (the model read it). */
+export type Labels = Map<string, { text: string; strong: boolean }>
+
 /** The drawing, rendered once per layout. */
-const Drawing = memo(function Drawing({ lay, entities }: { lay: Layout; entities: Names }) {
+const Drawing = memo(function Drawing({ lay, entities, labels }: { lay: Layout; entities: Names; labels?: Labels }) {
   const { rows, boxes, lanes, marks, axis, X } = lay
   return (
     <svg
@@ -150,6 +154,15 @@ const Drawing = memo(function Drawing({ lay, entities }: { lay: Layout; entities
         ),
       )}
       {rows.map((r) => <RowDrawn key={r.st.id} r={r} lay={lay} entities={entities} />)}
+      {labels && rows.map((r) => {
+        const label = labels.get(r.st.id)
+        return label && (
+          <g key={r.st.id} className={label.strong ? 'g-label strong' : 'g-label'} data-row={r.i}>
+            <rect x={3} y={f(r.cy - 9)} width={Math.max(18, 8 + label.text.length * 6.5)} height={18} rx={2} />
+            <text x={3 + Math.max(18, 8 + label.text.length * 6.5) / 2} y={f(r.cy + 4)} textAnchor="middle">{label.text}</text>
+          </g>
+        )
+      })}
       {/* entity boxes on top */}
       {boxes.map((b) => {
         const e = entities[b.e] ?? { name: b.e, type: 'OTHER' as const }
@@ -182,11 +195,14 @@ const Head = memo(function Head({ lay, entities, year }: { lay: Layout; entities
         return list.map((ln, k) => {
           // The lane nearest the statements is named towards them when it is not alone.
           const outwards = list.length === 1 || k > 0
-          const before = (side === 'L') === outwards
+          const name = clip(entities[ln.e]?.name ?? ln.e, 'year', 230)
+          // Towards the side it has room on: a lane at the edge of the drawing is named inwards.
+          const wants = (side === 'L') === outwards
+          const before = wants ? ln.x - 7 - width(name, 'year') >= 2 : ln.x + 7 + width(name, 'year') > lay.width - 2
           return (
             <g key={side + ln.e}>
               <text className={`g-headlane k${ln.k}`} data-e={ln.e} x={before ? ln.x - 7 : ln.x + 7} y={13} textAnchor={before ? 'end' : 'start'}>
-                {clip(entities[ln.e]?.name ?? ln.e, 'year', 230)}
+                {name}
               </text>
               <line className={`g-lane k${ln.k}`} x1={ln.x} x2={ln.x} y1={6} y2={H} />
             </g>
@@ -240,11 +256,15 @@ type Props = {
   selected: Selection
   onSelect: (selection: Selection) => void
   onExplore: (entity: string) => void
+  /** A label per statement, drawn beside its row (the layout must have left a margin for it). */
+  labels?: Labels
+  /** A statement pointed at from outside the drawing (a citation in an answer): its row lights. */
+  pointed?: string | null
   /** What follows the drawing in the pane (how much of the result is drawn, and the rest). */
   children?: ReactNode
 }
 
-export default function Graph({ lay, entities, selected, onSelect, onExplore, children }: Props) {
+export default function Graph({ lay, entities, selected, onSelect, onExplore, labels, pointed, children }: Props) {
   const canvas = useRef<HTMLDivElement>(null)
   const year = useRef<SVGTextElement>(null)
   const timer = useRef<number | undefined>(undefined)
@@ -277,6 +297,13 @@ export default function Graph({ lay, entities, selected, onSelect, onExplore, ch
       })
     }
   }
+  useEffect(() => {
+    if (pointed === undefined) return
+    const row = pointed ? rowOf.get(pointed) : undefined
+    point(row ? { row: row.i } : null)
+    svg()?.querySelectorAll('.g-label.on').forEach((n) => n.classList.remove('on'))
+    if (row) svg()?.querySelector(`.g-label[data-row="${row.i}"]`)?.classList.add('on')
+  })
   const hideQuote = () => {
     window.clearTimeout(timer.current)
     timer.current = undefined
@@ -368,7 +395,7 @@ export default function Graph({ lay, entities, selected, onSelect, onExplore, ch
       }}
     >
       <div className="ex-colhead"><Head lay={lay} entities={entities} year={year} /></div>
-      <Drawing lay={lay} entities={entities} />
+      <Drawing lay={lay} entities={entities} labels={labels} />
       {children}
       {quote && <Quote row={quote.row} rect={quote.rect} />}
     </div>

@@ -158,15 +158,16 @@ function spread(items: { want: number; h: number }[]): number[] {
 }
 
 /** The drawing of some statements in a pane `avail` pixels wide. `groups`: one per row, the
-    statements folded into it; `focal`: the entities of the query, in its order. */
-export function layout(groups: Statement[][], entities: Record<string, EntityRef>, focal: string[], avail: number): Layout {
+    statements folded into it; `focal`: the entities of the query, in its order; `margin`: room
+    left of the years for a label per row (the number of a citation, in the questions). */
+export function layout(groups: Statement[][], entities: Record<string, EntityRef>, focal: string[], avail: number, margin = 0): Layout {
   // Everything gets the width it asks for while the pane has it. In a narrower pane the long
   // names give way first, then the long roles, then the statements (their text takes more
   // lines), then the names again.
   let pill = L.pillMax
   let box = L.boxWide
   let role = L.roleMax
-  const draw = () => layoutWith(groups, entities, focal, pill, box, role)
+  const draw = () => layoutWith(groups, entities, focal, pill, box, role, margin)
   let lay = draw()
   // The widest boxes with which the drawing fits: one column may be at the limit, or both.
   const boxesThatFit = (least: number) => {
@@ -188,7 +189,9 @@ const SECTION = {
 
 function layoutWith(
   groups: Statement[][], entities: Record<string, EntityRef>, focalList: string[], pillMax: number, boxMax: number, roleMax: number,
+  margin: number,
 ): Layout {
+  const gutter = L.gutter + margin
   const focal = new Map(focalList.map((e, i) => [e, i]))
   const port = (e: string, role: string): Port => ({ e, role, y: 0, lane: null, k: 0, box: null })
 
@@ -255,13 +258,13 @@ function layoutWith(
   const rw = maxBox('R')
   const pillW = Math.max(L.pillMin, ...rows.map((r) => r.pw))
   const roleW = Math.min(roleMax, Math.ceil(Math.max(0, ...rows.flatMap((r) => r.right.map((p) => width(p.role, 'role'))))))
-  const boxL = L.gutter + 6 + lw                                              // right edge of the left boxes
+  const boxL = gutter + 6 + lw                                                // right edge of the left boxes
   const laneL0 = boxL + (lw ? L.channel : 0) + (laneL.length ? 8 : 0)          // leftmost left lane
   const pill = laneL0 + (laneL.length ? (laneL.length - 1) * L.laneGap + 6 : 0) + L.fan + L.roleL
   const pillR = pill + pillW                                                   // right edge of the widest statement
   const laneR0 = pillR + L.fan + roleW + 22                                    // first right lane
   const boxR = laneR.length ? laneR0 + (laneR.length - 1) * L.laneGap + 26 : pillR + L.fan + roleW + L.channel
-  const X: Columns = { axis: L.gutter - 10, boxL, laneL0, pill, pillR, laneR0, boxR }
+  const X: Columns = { axis: gutter - 10, boxL, laneL0, pill, pillR, laneR0, boxR }
   const total = Math.ceil((rw ? boxR + rw : laneR.length ? laneR0 + (laneR.length - 1) * L.laneGap + 8 : pillR + 8) + 14)
   const laneX = (side: 'L' | 'R', e: string) =>
     side === 'L' ? laneL0 + (laneL.length - 1 - laneL.indexOf(e)) * L.laneGap : laneR0 + laneR.indexOf(e) * L.laneGap

@@ -1,7 +1,9 @@
 """The app in a browser: every page renders, with no script error, no failed request and no
 request outside this machine; the reader highlights a statement's sentence; the explorer finds
-an entity, draws its statements in time order and leads from each to its sentence; the Cypher
-view connects Neo4j's Browser by itself.
+an entity, draws its statements in time order and leads from each to its sentence; an answer
+to a question cites rows that lead to their sentences and opens its queries in the explorer (on
+the answers kept in the repository: no test asks a model); the Cypher view connects Neo4j's
+Browser by itself.
 
 Needs the app running with both corpus graphs (`docker compose up -d`, or the development
 server) and Edge installed for Playwright. KG_APP_URL says where the app is (default
@@ -60,7 +62,7 @@ def page(browser):
 @pytest.mark.parametrize("path, heading", [
     ("/", "La historia de Chile en un grafo de conocimiento"),
     ("/explorar", "Explorar el grafo"),
-    ("/preguntar", "Preguntar"),
+    ("/preguntar", "Preguntar al grafo"),
     ("/fuentes", "Fuentes"),
     ("/acerca", "Acerca del proyecto"),
     ("/no-existe", "Página no encontrada"),
@@ -262,6 +264,104 @@ def test_explorer_entity_card_and_what_joins_two_entities(page):
     drawn(page)
     assert headline(page)[0].startswith(f"Pedro Aguirre Cerda y {name}")
     assert page.locator(".ex-head .g-headlane").count() >= 2      # each of the two is a lane
+
+
+# --- the questions ---------------------------------------------------------------------------------
+# On the answers kept in the repository (config/ask_examples) only: no test asks a model.
+
+APPOINTED = "¿Quién nombró a Pedro Aguirre Cerda ministro del Interior?"
+
+
+def open_example(page, question, graph=None):
+    page.goto(BASE + "/preguntar" + (f"?grafo={graph}" if graph else ""))
+    page.get_by_role("link", name=re.compile(re.escape(question))).click()
+    page.locator(".ask-answer").first.wait_for()
+
+
+def test_questions_start_with_the_kept_examples(page):
+    page.goto(BASE + "/preguntar")
+    page.locator(".ex-examples a").first.wait_for()
+    assert len(page.locator(".ex-examples a").all()) >= 8
+    assert page.locator(".ex-examples a").first.inner_text().startswith(APPOINTED)
+    assert page.get_by_role("link", name="¿Cómo se responde una pregunta?").get_attribute("href") == "/acerca#preguntas"
+
+
+def test_an_answer_cites_rows_that_lead_to_their_sentences(page):
+    open_example(page, APPOINTED)
+    page.locator("svg.ex-graph .g-pill").first.wait_for()
+    assert re.search(r"/preguntar/a_[0-9a-f]+$", page.url)
+    answer = page.locator(".ask-answer").first.inner_text()
+    assert "Arturo Alessandri Palma" in answer and "1924" in answer
+    cites = page.locator(".ask-cite")
+    numbers = cites.all_inner_texts()
+    # The rows drawn are the rows cited, each beside the number of its citation.
+    assert sorted(set(numbers)) == sorted(page.locator("svg.ex-graph .g-label.strong text").all_text_contents())
+    assert page.locator("svg.ex-graph .g-pill").count() == len(set(numbers))
+    assert "comprobada" in page.locator(".ask-check").first.inner_text()
+    cites.first.hover()                                           # pointing at a citation lights its row
+    page.locator("svg.ex-graph .g-pill.hl").first.wait_for()
+    assert page.locator("svg.ex-graph .g-label.on text").text_content() == numbers[0]
+    cites.first.click()                                           # selecting it opens the statement's detail
+    page.wait_for_url(lambda url: "sel=s_" in url)
+    quoted = page.locator(".ex-detail .ex-sentence mark").first
+    quoted.wait_for()
+    assert "nombrado ministro del Interior por el Presidente Arturo Alessandri Palma" in quoted.inner_text()
+    page.locator(".ex-detail").get_by_role("link", name="Ver en el texto").first.click()
+    mark = page.locator("mark.sentence-mark")                     # and from there, the sentence in its stored text
+    mark.wait_for()
+    assert mark.text_content() == SENTENCE
+    page.go_back()
+    page.locator(".ask-answer").first.wait_for()
+
+
+def test_an_answer_shows_what_was_asked_of_the_graph_and_opens_it_in_the_explorer(page):
+    open_example(page, APPOINTED)
+    query = page.locator(".ask-queries li").first
+    assert "Pedro Aguirre Cerda (objeto) y Ministro del Interior (atributo)" in query.locator(".ask-query").inner_text()
+    found = int(re.match(r"(\d+) afirmaci", query.locator(".ask-found").inner_text()).group(1))
+    page.locator(".ask-how summary").click()                      # how it was answered, for whoever asks
+    how = page.locator(".ask-how").inner_text()
+    assert "Un modelo leyó la pregunta" in how and "Pedro Aguirre Cerda" in how and "La aplicación comprobó el texto" in how
+    query.get_by_role("link", name="Ver en el explorador").click()
+    page.wait_for_url(lambda url: "/explorar?" in url and f"e={PAC}" in url)
+    drawn(page)
+    assert headline(page)[1].startswith(f"{found} afirmaci")      # the explorer finds what the answer said it found
+
+
+def test_every_row_the_model_read_can_be_seen(page):
+    open_example(page, "¿En qué año nació Pedro Lemebel?")
+    page.locator("svg.ex-graph .g-pill").first.wait_for()
+    cited = page.locator("svg.ex-graph .g-pill").count()
+    assert "1952" in page.locator(".ask-answer").first.inner_text() and "1955" in page.locator(".ask-answer").first.inner_text()
+    page.get_by_role("button", name=re.compile("Ver las \\d+ que leyó")).click()
+    page.wait_for_url(lambda url: "ver=leidas" in url)
+    page.wait_for_function(f"document.querySelectorAll('svg.ex-graph .g-pill').length > {cited}")
+    assert page.locator("svg.ex-graph .g-label.strong").count() == cited
+    assert page.locator("svg.ex-graph .g-label").count() == page.locator("svg.ex-graph .g-pill").count()
+
+
+def test_when_the_graph_has_no_answer_the_application_says_so(page):
+    open_example(page, "¿En qué año recibió Vicente Huidobro el Premio Nobel de Literatura?")
+    assert "no tiene ninguna afirmación en que participen a la vez Vicente Huidobro y Premio Nobel de Literatura" in page.locator(".ask-answer").first.inner_text()
+    assert "ningún modelo la redactó" in page.locator(".ask-check").first.inner_text()
+    page.get_by_role("heading", level=1, name="Ninguna afirmación").wait_for()
+    assert page.locator("svg.ex-graph").count() == 0
+    bridge = page.locator(".ask-answer a").first                  # the entities that join the two, as in the explorer
+    assert bridge.get_attribute("href").count("e=e_") == 3
+
+
+def test_the_same_question_on_the_other_graph(page):
+    open_example(page, APPOINTED, graph="corpus-final-triples")
+    assert "grafo=corpus-final-triples" in page.url
+    assert page.locator(".ask-form .panel-label").inner_text() == "Pregunta al grafo de tripletas"
+    assert "no indica quién lo nombró" in page.locator(".ask-answer").first.inner_text()
+    final = page.locator(".ask-answer").first.inner_text()
+    # The other graph's answer is kept too: asking it there costs no model call.
+    page.get_by_role("link", name="Preguntar lo mismo al grafo final").click()
+    page.wait_for_url(lambda url: re.search(r"/preguntar/a_[0-9a-f]+", url) is not None and "corpus-final-triples" not in url)
+    page.locator(".ask-answer").first.wait_for()
+    assert page.locator(".ask-form .panel-label").inner_text() == "Pregunta al grafo final"
+    assert "Arturo Alessandri Palma nombró" in page.locator(".ask-answer").first.inner_text() != final
 
 
 # --- the Cypher view -----------------------------------------------------------------------------

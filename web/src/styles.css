@@ -434,6 +434,12 @@ pre.cypher {
 .g-role { font: 10.5px var(--mono); fill: var(--ink-3); }
 .g-date { font: 11px var(--sans); fill: var(--ink-3); font-variant-numeric: tabular-nums; }
 .g-more { font: 11px var(--sans); fill: var(--ink-3); }
+.g-label rect { fill: none; }
+.g-label text { font: 11px var(--sans); fill: var(--ink-3); font-variant-numeric: tabular-nums; }
+.g-label.strong rect { fill: var(--blue-soft); }
+.g-label.strong text { font-weight: 500; fill: var(--blue); }
+.g-label.on rect { fill: var(--blue); }
+.g-label.on text { fill: #fff; }
 .g-ent { cursor: pointer; outline: none; }
 .g-ent rect { fill: var(--bg); stroke: #8b949e; }
 .g-ent text { font: 12.5px var(--sans); fill: var(--ink); }
@@ -555,4 +561,71 @@ pre.cypher {
   .source-list { columns: 1; }
   .cypher-view { grid-template-columns: 0 12px minmax(0, 1fr); }
   .cypher-view .cypher-panel { visibility: hidden; }
+}
+
+/* ---- the questions (view 3): the explorer's page, with the answer where the filters are ---- */
+
+.ex.ask { grid-template-columns: 420px minmax(0, 1fr); }
+.ex.ask.with-detail { grid-template-columns: 420px minmax(0, 1fr) 372px; }
+.ask-side { border-right: 1px solid var(--line); overflow-y: auto; padding: 18px 22px 48px; min-height: 0; min-width: 0; }
+
+.ask-form { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 8px; align-items: end; }
+.ask-form .panel-label { grid-column: 1 / -1; }
+.ask-form textarea {
+  font: inherit; font-size: 0.95rem; line-height: 1.4; resize: none; padding: 7px 10px;
+  border: 1px solid var(--line-2); border-radius: 3px; color: var(--ink); background: var(--bg);
+}
+.ask-form textarea:focus { outline: 2px solid var(--blue-mid); outline-offset: 0; border-color: var(--blue); }
+.ask-form.big textarea { font-size: 1.05rem; padding: 10px 12px; }
+.ask-form.big .btn { padding-top: 10px; padding-bottom: 10px; }
+.ask-start .ask-form { margin-bottom: 14px; }
+.ask-note { margin-top: 28px; max-width: 68ch; }
+
+.ask-steps { margin: 22px 0 0; padding-left: 22px; color: var(--ink-2); font-size: 0.95rem; }
+.ask-steps li { margin-bottom: 8px; line-height: 1.45; }
+.ask-steps li.now { color: var(--ink-3); }
+.ask-step-query { display: block; color: var(--ink-3); font-size: 0.88rem; }
+
+.ask-h { font-size: 0.8rem; font-weight: 500; color: var(--ink-3); margin: 22px 0 6px; }
+.ask-answer { font-size: 1rem; line-height: 1.62; margin: 0 0 10px; color: var(--ink); overflow-wrap: break-word; }
+.ask-answer.failed { color: var(--ink-2); }
+.ask-cite {
+  font: inherit; font-size: 0.72em; font-weight: 500; font-variant-numeric: tabular-nums; line-height: 1;
+  vertical-align: 0.42em; margin: 0 1px; padding: 1px 3px; border: 0; border-radius: 2px;
+  background: var(--blue-soft); color: var(--blue); cursor: pointer;
+}
+.ask-cite:hover, .ask-cite:focus-visible { background: var(--blue); color: #fff; outline: none; }
+.ask-count { font-size: 0.72em; vertical-align: 0.42em; margin-left: 1px; }
+.ask-flagged { text-decoration: underline dotted var(--bad); text-underline-offset: 4px; }
+.ask-check { font-size: 0.82rem; color: var(--ink-3); margin: 0 0 4px; line-height: 1.45; }
+.ask-check .ex-link { font-size: inherit; }
+
+.ask-queries { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.ask-queries li { padding: 8px 0; border-bottom: 1px solid var(--line); display: grid; gap: 2px; }
+.ask-query { font-size: 0.9rem; color: var(--ink); }
+.ask-found, .ask-widened { font-size: 0.82rem; color: var(--ink-3); }
+
+.ask-how { margin-top: 18px; font-size: 0.86rem; color: var(--ink-2); }
+.ask-how summary { cursor: pointer; color: var(--blue); }
+.ask-how ol { margin: 10px 0 10px; padding-left: 20px; }
+.ask-how li { margin-bottom: 8px; line-height: 1.45; }
+.ask-how b { font-weight: 500; color: var(--ink); }
+.ask-entity { display: block; margin-top: 3px; }
+.ask-entity small { color: var(--ink-3); font-size: 0.92em; }
+.ask-calls { border-collapse: collapse; width: 100%; font-size: 0.8rem; color: var(--ink-3); margin-bottom: 6px; }
+.ask-calls td { padding: 2px 8px 2px 0; border-top: 1px solid var(--line); }
+.ask-other { margin: 18px 0 0; font-size: 0.86rem; display: grid; gap: 4px; }
+.ask-summary { padding-bottom: 10px; }
+
+/* On a laptop screen the three columns narrow, and all stay: an answer is read against the
+   sentence of what it cites. */
+@media (max-width: 1500px) {
+  .ex.ask { grid-template-columns: 380px minmax(0, 1fr); }
+  .ex.ask.with-detail { grid-template-columns: 330px minmax(0, 1fr) 340px; }
+  .ex.ask.with-detail > .ask-side { padding: 16px 16px 40px; }
+}
+@media (max-width: 1000px) {
+  .ex.ask, .ex.ask.with-detail { display: block; overflow-y: auto; }
+  .ex.ask.with-detail > .ask-side { display: block; }
+  .ask-side { border-right: 0; border-bottom: 1px solid var(--line); overflow: visible; }
 }
