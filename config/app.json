@@ -27,5 +27,33 @@
       "http_port": 7719,
       "dev": true
     }
-  ]
+  ],
+  "ask": {
+    "_comment": "The questions in natural language (view 3, kgapp/ask.py). Which open-weight model does each step, and the request parameters each model gets on top of the defaults (kgapp/llm.py): reasoning_effort none turns off a reasoning model's thinking; \"json\": \"object\" is for a model whose server does not take a JSON schema. The limits protect a demonstration key from one visitor or a script spending it: a question's length, questions per visitor and for everyone per minute, and how many are answered at once. There is no budget here: the key's own limit is the budget.",
+    "models": {
+      "leer": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "consultar": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "responder": "zai-org/GLM-5.3-Flash"
+    },
+    "params": {
+      "defaults": {
+        "temperature": 0
+      },
+      "models": {
+        "deepseek-ai/DeepSeek-V4.1-Flash-1017": {
+          "reasoning_effort": "none"
+        },
+        "zai-org/GLM-5.3-Flash": {
+          "reasoning_effort": "none"
+        }
+      }
+    },
+    "limits": {
+      "question_chars": 300,
+      "visitor_per_minute": 4,
+      "visitor_per_hour": 30,
+      "everyone_per_minute": 20,
+      "at_once": 4
+    }
+  }
 }

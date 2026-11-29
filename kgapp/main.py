@@ -2,23 +2,27 @@
 
     uvicorn kgapp.main:app --port 8000          (KG_DEV=1 also offers the pilot graph)
 
-Every route under /api is read-only. The frontend (web/, built to web/dist) is served at /,
-with any path that is not a file falling back to its index.html.
+Every route under /api only reads, except the questions (view 3), which keep each answer in
+their own log (kgapp/asklog.py): nothing ever writes to a graph. The frontend (web/, built to
+web/dist) is served at /, with any path that is not a file falling back to its index.html.
 """
 
 from __future__ import annotations
 
+import json
+import sys
 import threading
 from contextlib import asynccontextmanager
 from pathlib import Path
 
 from fastapi import FastAPI, HTTPException, Request
 from fastapi import Query as Param
-from fastapi.responses import FileResponse, RedirectResponse, Response
+from fastapi.responses import FileResponse, RedirectResponse, Response, StreamingResponse
 from fastapi.staticfiles import StaticFiles
 from neo4j.exceptions import Neo4jError, ServiceUnavailable
+from pydantic import BaseModel
 
-from . import browser_proxy, config, db, downloads, examples, explorer, sources, texts
+from . import ask, asklog, browser_proxy, config, db, downloads, examples, explorer, llm, sources, texts
 
 
 @asynccontextmanager
@@ -28,8 +32,9 @@ async def lifespan(_app: FastAPI):
     served = list(config.served_graphs().values())
     for graph in served:
         threading.Thread(target=explorer.warm, args=(graph,), daemon=True).start()
+    # The texts, and then their words: the dictionary an answer to a question is checked against.
     for root in {graph.text_root for graph in served}:
-        threading.Thread(target=texts.warm, args=(root,), daemon=True).start()
+        threading.Thread(target=lambda r=root: (texts.warm(r), texts.vocabulary(r)), daemon=True).start()
     yield
     await browser_proxy.close()
     db.close_all()
@@ -167,6 +172,106 @@ def get_statement(name: str, sid: str) -> dict:
     if found is None:
         raise HTTPException(404, "Esa afirmación no está en este grafo.")
     return found
+
+
+# --- the questions (view 3): kgapp/ask.py ------------------------------------------------------
+
+_ask: dict = {}
+_ask_lock = threading.Lock()
+
+
+def ask_client() -> llm.Client | None:
+    """The model client the environment describes (None without a key), made once."""
+    with _ask_lock:
+        if "client" not in _ask:
+            _ask["client"] = llm.from_env()
+        return _ask["client"]
+
+
+def ask_limits() -> asklog.Limits:
+    with _ask_lock:
+        if "limits" not in _ask:
+            _ask["limits"] = asklog.Limits(**llm.settings().get("limits", {}))
+        return _ask["limits"]
+
+
+class Asked(BaseModel):
+    question: str
+    again: bool = False          # ask the model even if an answer to this question is kept
+
+
+@app.get("/api/ask")
+def ask_status() -> dict:
+    """Whether questions can be asked here (there is a key), and how long one may be."""
+    return {"available": ask_client() is not None, "question_chars": llm.settings().get("limits", {}).get("question_chars", 300),
+            "models": ask.models()}
+
+
+@app.get("/api/graphs/{name}/ask/examples")
+def ask_examples(name: str) -> list[dict]:
+    """The questions whose answers are kept in the repository: shown without any model call."""
+    graph = _graph(name)
+    return [{"id": a["id"], "question": a["question"], "inGraph": a["inGraph"]} for a in asklog.examples(graph.name)]
+
+
+@app.get("/api/answers/{answer_id}")
+def get_answer(answer_id: str) -> dict:
+    found = asklog.get(answer_id) if len(answer_id) <= 40 else None
+    if found is None:
+        raise HTTPException(404, "Esa respuesta no está guardada.")
+    return found
+
+
+@app.post("/api/graphs/{name}/ask")
+def ask_question(name: str, body: Asked, request: Request) -> StreamingResponse:
+    """A question, answered: one JSON object per line, the steps as they finish and last the
+    answer. The same question on the same graph gets the answer already kept, unless `again`."""
+    graph = _graph(name)
+    limit = llm.settings().get("limits", {}).get("question_chars", 300)
+    question = " ".join(body.question.split())
+    key = ask.normal(question)
+    if not key:
+        raise HTTPException(400, "Escriba una pregunta.")
+    if len(question) > limit:
+        raise HTTPException(400, f"Una pregunta admite hasta {limit} caracteres.")
+    using = ask.models()
+    setup = ask.setup(using)
+
+    def line(event: dict) -> str:
+        return json.dumps(event, ensure_ascii=False) + "\n"
+
+    kept = None if body.again else asklog.find(graph.name, key, setup)
+    if kept is not None:
+        return StreamingResponse(iter([line({"step": "respuesta", "answer": {**kept, "kept": True}})]), media_type="application/x-ndjson")
+    client = ask_client()
+    if client is None:
+        raise HTTPException(503, "Esta instalación no tiene un modelo de lenguaje configurado: solo muestra las respuestas guardadas.")
+    limits = ask_limits()
+    refusal = limits.take(request.client.host if request.client else "?")
+    if refusal:
+        raise HTTPException(429, refusal)
+    if not limits.slots.acquire(blocking=False):
+        raise HTTPException(429, "Hay muchas preguntas en este momento. Intente de nuevo en un minuto.")
+
+    def stream():
+        try:
+            for event in ask.answer(graph, question, client, using):
+                if event["step"] == "respuesta":
+                    try:
+                        asklog.save(event["answer"], event["trace"], key, setup)
+                    except Exception as exc:  # noqa: BLE001 (an answer is not lost for its log)
+                        print(f"ask: the answer {event['answer']['id']} was not logged: {exc}", file=sys.stderr)
+                    yield line({"step": "respuesta", "answer": event["answer"]})
+                else:
+                    yield line(event)
+        except (ServiceUnavailable, Neo4jError, OSError):
+            yield line({"step": "error", "message": "La base de datos de este grafo no responde."})
+        except Exception as exc:  # noqa: BLE001 (the page is told; the cause goes to the server's log)
+            print(f"ask: {type(exc).__name__}: {exc}", file=sys.stderr)
+            yield line({"step": "error", "message": "La pregunta no se pudo responder."})
+        finally:
+            limits.slots.release()
+    return StreamingResponse(stream(), media_type="application/x-ndjson")
 
 
 @app.get("/neo4j/{name}/browser", include_in_schema=False)

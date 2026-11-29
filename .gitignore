@@ -21,7 +21,12 @@ informe/
 # The explorer's design prototype, built with docs/explorer/prototype/build.py (10 MB a page)
 docs/explorer/prototype/explorar-*.html
 
-# Local stores and databases
+# Local stores and databases (var/: the log of the questions)
+var/
 *.sqlite
 *.db
 neo4j-data/
+
+# The intermediate passes of view 3's design session (the final one and the triples are kept)
+docs/questions/prototype/runs/pass*/
+docs/questions/__pycache__/

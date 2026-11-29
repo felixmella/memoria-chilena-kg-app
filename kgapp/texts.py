@@ -55,3 +55,26 @@ def check_offsets(statements: list[dict], text_root: Path) -> list[str]:
             problems.append(f"{st['id']}: {st['doc_id']} [{st['char_start']}:{st['char_end']}] "
                             f"is {span[:60]!r}, the statement says {st['sentence'][:60]!r}")
     return problems
+
+
+_words: dict[Path, frozenset[str]] = {}
+
+
+def vocabulary(text_root: Path, build: bool = True) -> frozenset[str] | None:
+    """Every word the texts of a root use, in lower case without accents: the dictionary that
+    an answer written by a model is checked against (kgapp/ask.py). Reading it takes seconds,
+    so it is built once, ahead of the first question (`build=False` only asks whether it is
+    there yet)."""
+    if text_root not in _words and build:
+        import re
+        import unicodedata
+        found: set[str] = set()
+        for path in sorted(text_root.glob("*.txt")):
+            try:
+                text = read_text(text_root, path.name[:-len(".txt")])
+            except (OSError, ValueError):
+                continue
+            plain = "".join(c for c in unicodedata.normalize("NFD", text.lower()) if unicodedata.category(c) != "Mn")
+            found.update(re.findall(r"[^\W_]+", plain))
+        _words[text_root] = frozenset(found)
+    return _words.get(text_root)

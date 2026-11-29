@@ -56,7 +56,14 @@ services:
     container_name: kgapp-app
     restart: unless-stopped
     ports: ["127.0.0.1:${KG_APP_PORT:-8080}:8000"]
-    volumes: ["./data:/app/data:ro"]
+    # The questions (view 3) call a model with the key of .env, if there is one (without it
+    # they show only the answers already kept), and keep their log in a volume of their own.
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      KG_VAR: /app/var
+    volumes: ["./data:/app/data:ro", "app-var:/app/var"]
     depends_on: [neo4j-corpus-final, neo4j-corpus-final-triples]
 
   neo4j-corpus-final:
@@ -90,6 +97,7 @@ services:
     volumes: ["pilot-data:/data"]
 
 volumes:
+  app-var:
   corpus-final-data:
   corpus-final-triples-data:
   pilot-data:

@@ -214,6 +214,11 @@ BY_SOURCE = f"""
 WITH {STEM} AS stem, count(*) AS n ORDER BY n DESC, stem
 WITH collect([stem, n]) AS found RETURN found[..{LISTED}] AS top, size(found) AS total
 """
+# How many different entities of each type take part, besides the queried ones.
+BY_KIND = """
+MATCH (st)-[:ARG]->(x:Entity) WHERE NOT x.key IN $focalKeys
+RETURN x.type AS type, count(DISTINCT x) AS n ORDER BY n DESC, type
+"""
 BY_ROLE = """
 MATCH (st)-[r:ARG]->(:Entity {key: $of})
 RETURN r.role AS role, count(DISTINCT st) AS n ORDER BY n DESC, role
@@ -376,7 +381,7 @@ def _page(graph_name: str, q: Query, skip: int, limit: int) -> dict:
 
 
 TAILS = {"totals": TOTALS, "histogram": HISTOGRAM, "predicates": BY_PREDICATE, "entities": BY_ENTITY,
-         "types": BY_TYPE, "sources": BY_SOURCE, "roles": BY_ROLE}
+         "types": BY_TYPE, "sources": BY_SOURCE, "roles": BY_ROLE, "kinds": BY_KIND}
 
 
 def settled(q: Query) -> Query:
@@ -474,6 +479,55 @@ def explore(graph: config.Graph, q: Query, skip: int = 0, limit: int = PAGE) -> 
         out |= _summary(graph.name, q)
     out |= page.result() if page else {"statements": [], "entities": {}, "predicates": {}, "next": None}
     return out
+
+
+def selection(graph: config.Graph, q: Query, cap: int = 1500) -> dict:
+    """What a query selects, for the questions (kgapp/ask.py), which read its statements
+    instead of drawing them: how many there are, of how many minisites and between which
+    years; who takes part in them most, and how many different entities of each type; its
+    statements in the explorer's order (the first `cap`); and, for two entities that share
+    no statement, the entities that join them."""
+    known = names(graph)
+    q = settled(replace(q, any=q.any and len(q.entities) > 1))
+    parts = {part: _pool.submit(_part, graph.name, q, part, None) for part in ("totals", "entities", "kinds")}
+    page = _pool.submit(_page, graph.name, q, 0, cap)
+    totals = (parts["totals"].result() or ({},))[0]
+    top = (parts["entities"].result() or ({"top": []},))[0]["top"]
+    ents = known["entities"]
+    out = {
+        "total": totals.get("total", 0), "minisites": totals.get("minisites", 0),
+        "years": [totals["first"], totals["last"]] if totals.get("first") is not None else None,
+        "top": [{"key": k, "name": ents[k][0], "type": ents[k][1], "n": n} for k, n in top[:15] if k in ents],
+        "kinds": {(r["type"] if r["type"] in TYPES else "OTHER"): r["n"] for r in parts["kinds"].result()},
+        "statements": page.result()["statements"], "bridges": [],
+    }
+    if out["total"] == 0 and len(q.entities) == 2 and not q.any:
+        (a, _), (b, _) = q.entities
+        out["bridges"] = [{"key": r["key"], "name": ents[r["key"]][0], "type": ents[r["key"]][1], "a": r["na"], "b": r["nb"]}
+                          for r in db.read(graph, BRIDGES, {"a": a, "b": b}) if r["key"] in ents]
+    return out
+
+
+def as_url(q: Query) -> str:
+    """A query as the parameters of its page in the explorer (web/src/explorer/query.ts)."""
+    from urllib.parse import urlencode
+    pairs: list[tuple[str, object]] = [("e", f"{k}~{r}" if r else k) for k, r in q.entities]
+    if q.any and len(q.entities) > 1:
+        pairs.append(("modo", "cualquiera"))
+    if q.year_from is not None:
+        pairs.append(("desde", q.year_from))
+    if q.year_to is not None:
+        pairs.append(("hasta", q.year_to))
+    if q.timed and not q.wider:
+        pairs.append(("amplios", "no"))
+    pairs += [("p", p) for p in q.predicates] + [("tipo", t) for t in q.types] + [("fuente", s) for s in q.sources]
+    if q.part:
+        pairs.append(("parte", q.part))
+    if q.nary:
+        pairs.append(("participantes", 3))
+    if q.text:
+        pairs.append(("texto", q.text))
+    return urlencode(pairs)
 
 
 # --- search --------------------------------------------------------------------------------------
