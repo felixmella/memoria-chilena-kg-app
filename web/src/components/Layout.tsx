@@ -1,4 +1,5 @@
 import { Outlet, useLocation } from 'react-router'
+import { hasExplorerQuery } from '../explorer/query'
 import { GLink, GNavLink, useGraph } from '../graphs'
 
 const NAV = [
@@ -26,9 +27,11 @@ export function Attribution() {
 }
 
 export default function Layout() {
-  const { pathname } = useLocation()
+  const { pathname, search } = useLocation()
   const { error } = useGraph()
-  const fullHeight = pathname.startsWith('/cypher')
+  // The views that fill the window and scroll inside it: the Cypher console, and the explorer
+  // once it has something to draw (its start page is an ordinary page).
+  const fullHeight = pathname.startsWith('/cypher') || (pathname.startsWith('/explorar') && hasExplorerQuery(new URLSearchParams(search)))
   return (
     <div className={fullHeight ? 'app full-height' : 'app'}>
       <div className="masthead">

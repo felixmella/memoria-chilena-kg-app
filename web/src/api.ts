@@ -1,5 +1,7 @@
 // The app server's API (kgapp/main.py). Every call is a read.
 
+import type { EntityCard, Explored, StatementDetail, Suggestion } from './explorer/types'
+
 export type Counts = {
   Source: number
   Entity: number
@@ -81,8 +83,8 @@ export type Download = {
   minisites?: number
 }
 
-async function get<T>(path: string): Promise<T> {
-  const res = await fetch(path)
+async function get<T>(path: string, signal?: AbortSignal): Promise<T> {
+  const res = await fetch(path, { signal })
   if (!res.ok) {
     let detail = `${res.status} ${res.statusText}`
     try {
@@ -103,7 +105,19 @@ export const api = {
   sources: () => get<SourceList>('/api/sources'),
   source: (stem: string) => get<SourceDoc>(`/api/sources/${encodeURIComponent(stem)}`),
   downloads: () => get<Download[]>('/api/downloads'),
+  // The explorer (kgapp/explorer.py). `query` is the page's own URL parameters; `from` continues
+  // a result from that statement on.
+  explore: (graph: string, query: string, from = 0, signal?: AbortSignal) =>
+    get<Explored>(`${graphPath(graph)}/explore?${query}${from ? `&fila=${from}` : ''}`, signal),
+  searchEntities: (graph: string, text: string, signal?: AbortSignal) =>
+    get<Suggestion[]>(`${graphPath(graph)}/entities?q=${encodeURIComponent(text)}`, signal),
+  entity: (graph: string, key: string, signal?: AbortSignal) =>
+    get<EntityCard>(`${graphPath(graph)}/entities/${encodeURIComponent(key)}`, signal),
+  statement: (graph: string, id: string, signal?: AbortSignal) =>
+    get<StatementDetail>(`${graphPath(graph)}/statements/${encodeURIComponent(id)}`, signal),
 }
+
+const graphPath = (graph: string) => `/api/graphs/${encodeURIComponent(graph)}`
 
 export const fmt = (n: number | undefined) =>
   n === undefined ? '—' : n.toLocaleString('es-CL')

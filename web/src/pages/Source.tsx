@@ -74,6 +74,7 @@ export default function Source() {
         <p className="source-meta">
           <span>Minisitio de Memoria Chilena, copia guardada el {saved}</span>
           <a href={doc.url} target="_blank" rel="noreferrer">Ver el original ↗</a>
+          <GLink to={`/explorar?fuente=${encodeURIComponent(doc.stem)}`}>Ver su grafo</GLink>
         </p>
         {span && (
           <p className="mark-note">

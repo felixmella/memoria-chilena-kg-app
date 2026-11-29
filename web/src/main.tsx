@@ -6,7 +6,8 @@ import { GraphProvider } from './graphs'
 import About from './pages/About'
 import Cypher from './pages/Cypher'
 import Home from './pages/Home'
-import { Ask, Explore, NotFound } from './pages/Planned'
+import Explore, { StatementLink } from './pages/Explore'
+import { Ask, NotFound } from './pages/Planned'
 import Source from './pages/Source'
 import Sources from './pages/Sources'
 import '@fontsource/roboto/latin-400.css'
@@ -29,6 +30,7 @@ const router = createBrowserRouter([
     children: [
       { path: '/', element: <Home /> },
       { path: '/explorar', element: <Explore /> },
+      { path: '/afirmacion/:id', element: <StatementLink /> },
       { path: '/preguntar', element: <Ask /> },
       { path: '/cypher', element: <Cypher /> },
       { path: '/fuentes', element: <Sources /> },

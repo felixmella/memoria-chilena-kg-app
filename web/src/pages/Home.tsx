@@ -4,7 +4,7 @@
 import { GLink } from '../graphs'
 
 const OFFER = [
-  { to: '/explorar', name: 'Explorar', text: 'Buscar a una persona, una obra o un lugar y ver lo que los textos dicen de ella.', soon: true },
+  { to: '/explorar', name: 'Explorar', text: 'Buscar a una persona, una obra o un lugar y ver lo que los textos dicen de ella.', soon: false },
   { to: '/preguntar', name: 'Preguntar', text: 'Hacer una pregunta en castellano y recibir una respuesta con sus fuentes.', soon: true },
   { to: '/cypher', name: 'Cypher', text: 'Consultar el grafo directamente, para quien conoce este lenguaje de consultas.', soon: false },
   { to: '/fuentes', name: 'Fuentes', text: 'Leer los 991 textos de Memoria Chilena de los que nace el grafo.', soon: false },
