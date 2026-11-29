@@ -10,8 +10,9 @@ repository receives its graph snapshots as files (`data/snapshots/`, catalogued 
 `data/graphs.json`) and never changes them; `docs/DATA.md` describes their format.
 
 Built so far: the app's layout (Spanish), Neo4j's own interface framed and read-only with
-example queries (view 1), and the reader of the stored source texts. The explorer (view 2)
-and the questions in natural language (view 3) are next: `docs/PLAN.md`.
+example queries (view 1), the reader of the stored source texts, the explanations (Acerca)
+and the data for download. The explorer (view 2) and the questions in natural language
+(view 3) are next, each designed before it is built: `docs/PLAN.md`.
 
 ## Run it
 
@@ -40,11 +41,11 @@ cd web && npm install && npm run dev            # the frontend: http://localhost
 
 | Path | What it holds |
 |---|---|
-| `kgapp/` | the app server (FastAPI), the importer, the example queries (`queries/ejemplos.cypher`) |
+| `kgapp/` | the app server (FastAPI), the importer, the example queries (`queries/ejemplos.cypher`), the downloads |
 | `web/` | the frontend (React, TypeScript, Vite) |
 | `config/app.json` | which graphs are served, on which ports, under which names |
 | `docker-compose.yml` | one read-only Neo4j per graph, and the app |
-| `tests/` | offline tests, and the read-only checks on the pilot's database |
+| `tests/` | offline tests; read-only checks on each graph's database that is up; browser checks of the running app |
 | `docs/` | the plan, the brief, the data contract, the project context; `reference/` holds read-only copies of the pipeline's documents, code, queries and figures |
 | `data/` | the graph snapshots and their catalogue (`graphs.json`), the corpus texts and the editors' links; the snapshots with vectors and the raw extraction runs stay local (the pipeline's repository and its release `corpus-final` have them) |
 

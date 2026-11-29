@@ -10,8 +10,9 @@ of that day; brought up to date on 2026-11-25 with the freeze and on 2026-11-27 
 final graphs. On 2026-11-27 it was also narrowed to the application alone, with the author's
 three views: the evaluation's labelling, competency questions and discrepancies are done in
 the pipeline's repository, not here. Architecture choices below were recommendations; the
-requirements are not. What was built on 2026-11-27, and how it settled the architecture and
-the open question on Neo4j's interface (framed in the app), is in `docs/PLAN.md`.
+requirements are not. What was built from 2026-11-27, how it settled the architecture and
+the open questions, and the author's decisions since (names, graphs offered, look, a design
+session for each of views 2 and 3 before it is built) are in `docs/PLAN.md`.
 
 ## Who uses it, for what
 
@@ -37,7 +38,8 @@ the open question on Neo4j's interface (framed in the app), is in `docs/PLAN.md`
 - **Any graph.** Every graph in `data/graphs.json` works in every view (document graphs and
   triples share the schema). The final graphs (`corpus-final`, `corpus-final-triples`) and
   the evaluation's (`eval100-*`) are catalogued; a graph added later must need an import, not
-  code.
+  code. The app offers the two corpus graphs for now (the author's decision, 2026-11-28); any
+  other is an entry in `config/app.json`, a service in the compose file and an import.
 - **Read-only.** Nothing in the app writes to a graph.
 - **Spanish UI**, accent-insensitive search, dates as the texts give them.
 
@@ -123,9 +125,9 @@ extend.
   cost. A daily budget and a rate limit; the key stays on the server.
 - Tests use a fake model client. No paid call without the user's go-ahead (`CLAUDE.md`).
 
-## Architecture (recommended, to be confirmed in the first session)
+## Architecture (recommended on 2026-11-24; confirmed as built, `docs/PLAN.md`)
 
-- **Neo4j 5** (Docker, `neo4j:5-community`), one container per graph, ports from 7701 up
+- **Neo4j 5** (Docker, `neo4j:5.26.30-community`, pinned for view 1), one container per graph, ports from 7701 up
   (never the pipeline's: 7684 to 7700). The first view is its interface, and it serves the
   explorer's and the questions' queries. Neo4j Community holds one user database per
   instance.
@@ -150,12 +152,12 @@ extend.
 ## Order of work
 
 1. Repository skeleton, compose file, the importer, and tests on `pilot-v3-01` (213
-   statements, texts in `data/input`).
-2. Neo4j's interface, integrated and read-only, on the imported graphs.
-3. The explorer on the 60-minisite graphs, then on the corpus graphs (corpus-final: 53,331
+   statements, texts in `data/input`). Done.
+2. Neo4j's interface, integrated and read-only, on the imported graphs. Done.
+3. The explorer, designed first in its own session from the author's brief on the 60-minisite graphs, then on the corpus graphs (corpus-final: 53,331
    statements; corpus-final-triples: 75,266): search, filters, entity page, statement card
    with the highlighted sentence, source reader, graph drawing with roles, the comparison.
-4. Questions in natural language.
+4. Questions in natural language, likewise designed first in its own session.
 5. Chapter 6 of the report (`informe/consultas.tex`), written from the app as built, if the
    author asks for it.
 
@@ -171,10 +173,11 @@ extend.
 - Nothing in the app can write to a graph, Neo4j's interface included.
 - Tests run offline; the whole app starts with one command on this machine.
 
-## Open questions for the author
+## Questions for the author, and their answers
 
-- How Neo4j's interface is integrated: embedded in the app's page or opened beside it.
-- Deployment: whether, where, and whether with questions (cost per question, abuse).
-- Which graphs the final app offers by default (probably corpus-final and
-  corpus-final-triples, with corpus-v3-01 as the first full run, and the sample's graphs for
-  the models).
+- How Neo4j's interface is integrated: framed in the app's page, same origin (built).
+- Which graphs the app offers: the two corpus graphs, "grafo final" and "grafo de tripletas"
+  (2026-11-28).
+- Deployment: whether and where is still open; the Cypher view stays openly accessible
+  unless deployment shows it cannot be; whether questions are public, and with what budget,
+  is decided with view 3.

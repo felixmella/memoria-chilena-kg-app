@@ -2,7 +2,8 @@
 
 Written 2026-11-24; brought up to date on 2026-11-25, when the pipeline was frozen for its
 final runs (git tag `process-final`) after a last review, and on 2026-11-27, when the final
-runs were done (git tag `corpus-final`). For the details behind any line here,
+runs were done (git tag `corpus-final`); the section on the application, on 2026-11-29.
+For the details behind any line here,
 `docs/reference/pipeline/` holds the pipeline's own documents: `EXPERIMENTS.md` (every run and
 its numbers), `REVISION_PLAN.md` (the revision and the review before the freeze: gaps,
 decisions, validation), `ROADMAP.md` (what follows the freeze, and the outcome of the runs),
@@ -110,7 +111,9 @@ and the regions.
 
 - **n-ary facts are common**: 32% of corpus-final's statements (30% of corpus-v3-01's) have
   three or more participants (`nombrar {sujeto: Arturo Alessandri Palma, objeto: Pedro
-  Aguirre Cerda, atributo: "ministro del Interior"}, 1924`). Showing roles is the point;
+  Aguirre Cerda, atributo: ministro del Interior}, 1924`; in corpus-final the post is an
+  entity, `Ministro del Interior`, type ROLE, in 29 statements of 18 minisites, though posts
+  are still often literals: 169 of the 398 `nombrar` statements with an `atributo`). Showing roles is the point;
   Neo4j's own browser hides them. The triple graph splits each of them into several triples;
   the preposition joins the predicate in 57% of its triples, and its predicate vocabulary is
   74% larger.
@@ -154,7 +157,8 @@ deployed online for people to try.
 
 ## The report
 
-`informe/` holds the thesis report, kept here for context and not part of this repository.
+`informe/` holds the thesis report, kept here for context and not part of this repository
+(one sentence of chapter 4 corrected on 2026-11-29, with the author's leave).
 It is in the umemoria class (FCFM). Chapters: 1 introducción, 2 estado del arte, 3 diseño
 (the author's, they hold), 4 extracción, 5 construcción (the frozen process; its development
 in annexes B and C), 6 consultas y visualización (this app: to write), 7 evaluación and 8
@@ -162,6 +166,22 @@ conclusión (drafted with the results of every run, the two corpus graphs includ
 labelling, the competency questions and the discrepancies still to do). The calendar the
 author proposed: evaluation and chapters 6–7 from 2 to 8 December 2026, revision and
 conclusion from 9 to 15 December.
+
+## The application (this repository)
+
+"Grafo de la Historia Chilena", in Spanish, after the Universidad de Chile's sites. It offers
+the two corpus graphs, named as the report names them: "grafo final" (corpus-final) and
+"grafo de tripletas" (corpus-final-triples). Built (`docs/PLAN.md` has the details):
+- a one-screen welcome, with every explanation one click away in Acerca (the report's words
+  and figures, the two graphs compared);
+- view 1, Cypher: Neo4j's own Browser framed in the app, read-only, with 29 example queries;
+- Fuentes: the 991 stored minisites, and a reader that highlights a statement's sentence;
+- downloads of both graphs and the texts, under CC BY-SA 3.0.
+
+Next, each in a dedicated session that designs it from the author's brief before it is
+built: view 2, the explorer (search, entity page, statements with roles, each one click from
+its sentence), and view 3, questions in natural language answered with checked citations.
+Then deployment, if decided, and the report's chapter 6.
 
 ## Glossary (the report's terms)
 

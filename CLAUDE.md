@@ -5,8 +5,10 @@ Graph sobre la Historia Chilena usando IA" (Félix Mella, FCFM, Universidad de C
 supervisor Claudio Gutiérrez): one app to explore and query the knowledge graphs built from
 Memoria Chilena, with every statement traced to its exact sentence in a stored copy of the
 source text. `docs/BRIEF.md` says what to build; `docs/PLAN.md` what was checked, what is built
-(the layout, view 1 and the source reader, on 2026-11-27) and what comes next. This project is
-the application and nothing else.
+(2026-11-27 to 29: the layout, view 1, the source reader, Acerca and the downloads) and what
+comes next. Views 2 (the explorer) and 3 (questions in natural language) are each designed in
+a dedicated session, from the author's brief, before any of it is built. This project is the
+application and nothing else.
 
 The graphs come from the pipeline, `../memoria_titulo` (on GitHub as
 `felixmella/memoria-chilena-kg`), which is finished. The evaluation of the graphs (the
@@ -80,6 +82,12 @@ gitignored `.env`; `.env.example` lists the names.
 - The Cypher view presets the connection and captions of the Browser bundled with
   `neo4j:5.26.30-community`, through its storage keys (`web/src/pages/Cypher.tsx`). The image
   is pinned for that reason: a new version needs those checked again.
+- Tests: `pytest` runs everything; `pytest -m "not integration"` only what needs nothing
+  running. The integration tests probe each graph's database that is up (writes,
+  administration commands, LOAD CSV, APOC: all refused) and, in `tests/test_ui.py`, the app
+  at :8080 (`KG_APP_URL`) in Edge: every page, and a write through Neo4j's Browser refused by
+  the database. Rebuild the app's image (`docker compose build app`) before running them on a
+  changed frontend.
 - On Windows, `uvicorn --reload` can hang on reload while the Browser proxy holds a streaming
   connection; restart the server instead. Screenshots for checks: Playwright with the
   installed Edge (`channel="msedge"`), no browser download needed.
@@ -89,7 +97,9 @@ gitignored `.env`; `.env.example` lists the names.
 - `informe/` holds the thesis report (LaTeX, Spanish) as it stood on 2026-11-27. It is here
   so that a session knows what the final submission is and where the application fits in it.
   It is not part of this repository (gitignored), and it is not this project's work: edit it
-  only when asked.
+  only when asked. The author allows correcting what earlier sessions wrote there where it
+  disagrees with the graphs or the app: on 2026-11-29, one sentence in `extraccion.tex` (in
+  the final graph the posts of the 1918 and 1924 examples are entities, not literals).
 - Chapter 6 (`consultas.tex`, a stub) is to describe this application. From the introduction
   to the conclusion the report may not pass 60 pages; it is at 55, which leaves chapter 6
   about five.
