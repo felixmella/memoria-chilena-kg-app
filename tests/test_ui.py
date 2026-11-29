@@ -1,13 +1,16 @@
 """The app in a browser: every page renders, with no script error, no failed request and no
-request outside this machine; the reader highlights a statement's sentence; the Cypher view
-connects Neo4j's Browser by itself.
+request outside this machine; the reader highlights a statement's sentence; the explorer finds
+an entity, draws its statements in time order and leads from each to its sentence; the Cypher
+view connects Neo4j's Browser by itself.
 
 Needs the app running with both corpus graphs (`docker compose up -d`, or the development
 server) and Edge installed for Playwright. KG_APP_URL says where the app is (default
 http://localhost:8080); the tests are skipped when it does not answer.
 """
 
+import json
 import os
+import re
 import urllib.request
 from urllib.parse import urlparse
 
@@ -19,10 +22,11 @@ BASE = os.environ.get("KG_APP_URL", "http://localhost:8080").rstrip("/")
 LOCAL = {"localhost", "127.0.0.1"}
 READER = "/fuentes/Pedro%20Aguirre%20Cerda%20(1879-1941)?parte=cronologia&desde=380&hasta=461"
 SENTENCE = "1924\nEs nombrado ministro del Interior por el Presidente Arturo Alessandri Palma."
+PAC = "e_e76a6a4ae998"
 
 
 @pytest.fixture(scope="module")
-def browser_page():
+def browser():
     try:
         urllib.request.urlopen(BASE + "/api/graphs", timeout=3)
     except OSError:
@@ -33,27 +37,29 @@ def browser_page():
             browser = p.chromium.launch(channel="msedge")
         except Exception as e:  # no Edge on this machine
             pytest.skip(f"Playwright cannot start Edge: {e}")
-        page = browser.new_context(viewport={"width": 1440, "height": 900}).new_page()
-        problems: list[str] = []
-        page.on("pageerror", lambda e: problems.append(f"script error: {e}"))
-        page.on("response", lambda r: r.status >= 400 and problems.append(f"{r.status} {r.url}"))
-        page.on("request", lambda r: urlparse(r.url).scheme in ("http", "https", "ws", "wss")
-                and urlparse(r.url).hostname not in LOCAL and problems.append(f"outside request: {r.url}"))
-        yield page, problems
+        yield browser
         browser.close()
 
 
 @pytest.fixture
-def page(browser_page):
-    page, problems = browser_page
-    problems.clear()
+def page(browser):
+    """A page of a visitor who comes for the first time: the browser remembers nothing (the graph
+    chosen in one test is not the graph of the next)."""
+    context = browser.new_context(viewport={"width": 1440, "height": 900})
+    page = context.new_page()
+    problems: list[str] = []
+    page.on("pageerror", lambda e: problems.append(f"script error: {e}"))
+    page.on("response", lambda r: r.status >= 400 and problems.append(f"{r.status} {r.url}"))
+    page.on("request", lambda r: urlparse(r.url).scheme in ("http", "https", "ws", "wss")
+            and urlparse(r.url).hostname not in LOCAL and problems.append(f"outside request: {r.url}"))
     yield page
+    context.close()
     assert problems == []
 
 
 @pytest.mark.parametrize("path, heading", [
     ("/", "La historia de Chile en un grafo de conocimiento"),
-    ("/explorar", "Explorar"),
+    ("/explorar", "Explorar el grafo"),
     ("/preguntar", "Preguntar"),
     ("/fuentes", "Fuentes"),
     ("/acerca", "Acerca del proyecto"),
@@ -91,6 +97,174 @@ def test_downloads_are_offered(page):
     assert hrefs == ["/api/downloads/grafo-final.json.gz", "/api/downloads/grafo-de-tripletas.json.gz",
                      "/api/downloads/textos-memoria-chilena.zip"]
 
+
+# --- the explorer (view 2) -----------------------------------------------------------------------
+
+def drawn(page):
+    """Wait until the explorer shows the answer to the query in the URL."""
+    page.locator("svg.ex-graph, .ex-nothing").first.wait_for()
+    page.wait_for_function("!document.querySelector('.ex.loading')")
+
+
+def headline(page):
+    return page.locator(".ex-summary h1").inner_text(), page.locator(".ex-sub span").inner_text()
+
+
+def test_explorer_finds_an_entity_and_draws_its_statements(page):
+    page.goto(BASE + "/explorar")
+    box = page.get_by_role("combobox")
+    box.fill("ibanez del campo")                                  # without accents
+    first = page.locator(".ex-suggest .name").first
+    first.wait_for()
+    assert first.inner_text() == "Carlos Ibáñez del Campo"
+    box.press("Enter")
+    page.wait_for_url(lambda url: "/explorar?e=e_" in url)
+    drawn(page)
+    assert headline(page)[0] == "Carlos Ibáñez del Campo"
+    assert page.locator(".g-row").count() > 20 and page.locator(".ex-graph .g-lane").count() >= 1
+    # A chronology: the years in the margin only grow. And the drawing fits its pane.
+    years = [int(y) for y in page.locator(".ex-graph .g-year").all_text_contents() if y.isdigit()]
+    assert len(years) > 5 and years == sorted(years)
+    assert page.evaluate("(c => c.scrollWidth <= c.clientWidth)(document.querySelector('.ex-canvas'))")
+
+
+def test_explorer_search_puts_first_whom_the_graph_says_most_about(page):
+    page.goto(BASE + "/explorar")
+    box = page.get_by_role("combobox")
+    box.fill("ohiggins")                                          # the apostrophe left out
+    first = page.locator(".ex-suggest .name").first
+    first.wait_for()
+    assert first.inner_text() == "Bernardo O'Higgins"
+    box.fill("")
+    box.press_sequentially("neruda")                              # entered at once: the poet, not the books named after him
+    box.press("Enter")
+    page.wait_for_url(lambda url: "/explorar?e=e_" in url)
+    drawn(page)
+    assert headline(page)[0] == "Pablo Neruda"
+
+
+def test_explorer_statement_leads_to_its_sentence(page):
+    page.goto(BASE + "/explorar?fuente=Pedro%20Aguirre%20Cerda%20(1879-1941)&parte=cronologia")
+    drawn(page)
+    page.locator('.g-pill[aria-label^="nombrar {sujeto: Arturo Alessandri Palma"][aria-label$="1924"]').first.click()
+    mark = page.locator(".ex-detail .ex-sentence mark").first
+    mark.wait_for()
+    assert mark.text_content() == SENTENCE
+    assert "sel=s_" in page.url and page.locator(".g-pill.sel").count() == 1
+    source = page.locator(".ex-detail .ex-source").first
+    assert "Memoria Chilena, Biblioteca Nacional de Chile. CC BY-SA 3.0." in source.inner_text()
+    source.get_by_role("link", name="Ver en el texto").click()
+    highlighted = page.locator("mark.sentence-mark")
+    highlighted.wait_for()
+    assert highlighted.text_content() == SENTENCE
+    page.go_back()                                                # back in the graph, the statement still selected
+    drawn(page)
+    page.locator(".g-pill.sel").wait_for()
+
+
+def test_explorer_filters_are_the_url(page):
+    page.goto(f"{BASE}/explorar?e={PAC}")
+    drawn(page)
+    before = headline(page)
+    page.locator(".ex-block", has_text="Predicado").locator(".ex-facet button").first.click()
+    page.wait_for_url(lambda url: "p=p_" in url)
+    drawn(page)
+    assert headline(page)[0].startswith("Pedro Aguirre Cerda · «") and headline(page) != before
+    page.go_back()
+    drawn(page)
+    assert "p=p_" not in page.url and headline(page) == before
+
+
+def test_explorer_period_keeps_its_own_statements_then_the_wider_spans(page):
+    page.goto(f"{BASE}/explorar?e={PAC}&desde=1938&hasta=1938")
+    drawn(page)
+    assert "de 1938 y" in headline(page)[1] and "de períodos más amplios" in headline(page)[1]
+    section = page.locator(".ex-graph .g-section")
+    assert section.count() == 1 and section.text_content().startswith("Períodos más amplios")
+    years = page.locator(".ex-graph .g-year")
+    assert set(years.all_text_contents()) == {"1938"}
+    assert years.last.bounding_box()["y"] < section.bounding_box()["y"]
+    page.get_by_label("Incluir períodos más amplios").uncheck()
+    page.wait_for_url(lambda url: "amplios=no" in url)
+    drawn(page)
+    assert page.locator(".ex-graph .g-section").count() == 0 and "amplios" not in headline(page)[1]
+
+
+def test_explorer_row_of_several_sentences_shows_them_all(page):
+    page.goto(f"{BASE}/explorar?e={PAC}")
+    drawn(page)
+    pill = page.locator('.g-pill[aria-label*="Lo afirman"]').first
+    n = int(re.search(r"Lo afirman (\d+) oraciones", pill.get_attribute("aria-label")).group(1))
+    pill.scroll_into_view_if_needed()
+    page.wait_for_timeout(200)                                    # the scroll hides any card
+    at = pill.bounding_box()
+    page.mouse.move(at["x"] + at["width"] / 2, at["y"] + at["height"] / 2)
+    page.mouse.move(at["x"] + at["width"] / 2 + 3, at["y"] + at["height"] / 2 + 1)
+    page.locator(".ex-quote").wait_for()
+    assert page.locator(".ex-quote-item").count() == min(n, 5) >= 2
+    pill.click()
+    page.get_by_role("heading", name=f"Las {n} oraciones que lo afirman").wait_for()
+    assert page.locator(".ex-detail .ex-sentence mark").count() >= n
+    page.keyboard.press("Escape")                                 # closes the detail
+    page.locator(".ex-detail").wait_for(state="detached")
+    assert "sel=" not in page.url
+
+
+def test_explorer_keeps_the_query_in_the_other_graph(page):
+    page.goto(f"{BASE}/explorar?e={PAC}&desde=1918&hasta=1930")
+    drawn(page)
+    assert headline(page)[0] == "Pedro Aguirre Cerda · 1918–1930"
+    page.locator(".g-pill").first.click()                         # a statement selected: it is of this graph only
+    page.locator(".ex-detail .ex-sentence mark").first.wait_for()
+    page.get_by_role("button", name="Cerrar").click()
+    page.locator(".g-pill").nth(1).click()
+    page.wait_for_url(lambda url: "sel=s_" in url)
+    page.set_viewport_size({"width": 1700, "height": 900})        # wide enough for the filters beside the detail
+    page.get_by_role("button", name="Grafo de tripletas", exact=True).click()
+    page.wait_for_url(lambda url: "grafo=corpus-final-triples" in url)
+    drawn(page)
+    assert f"e={PAC}" in page.url and "sel=" not in page.url and page.locator(".ex-detail").count() == 0
+    assert headline(page)[0] == "Pedro Aguirre Cerda · 1918–1930" and page.locator(".g-row").count() > 5
+
+
+def test_statement_link_opens_it_in_its_graph_among_its_minisite(page):
+    with urllib.request.urlopen(f"{BASE}/api/graphs/corpus-final/explore?e={PAC}&desde=1924&hasta=1924") as answer:
+        sid = json.load(answer)["statements"][0]["id"]
+    # In a browser that remembers the other graph: the link names its own, and selects it.
+    page.goto(f"{BASE}/explorar?grafo=corpus-final-triples")
+    page.get_by_role("button", name="Grafo de tripletas", exact=True).and_(page.locator("[aria-pressed=true]")).wait_for()
+    page.goto(f"{BASE}/afirmacion/{sid}?grafo=corpus-final")
+    page.wait_for_url(lambda url: "/explorar?fuente=" in url and f"sel={sid}" in url)
+    drawn(page)
+    selected = page.locator(".g-pill.sel")
+    selected.wait_for()
+    assert selected.count() == 1
+    page.locator(".ex-detail .ex-sentence mark").first.wait_for()
+    assert page.locator(".graph-switch button.active").first.text_content() == "Grafo final"
+    # The detail gives that link, with its graph in it.
+    page.locator(".ex-details summary").click()
+    link = page.get_by_role("link", name="Enlace permanente a esta afirmación")
+    assert link.get_attribute("href") == f"/afirmacion/{sid}?grafo=corpus-final"
+
+
+def test_explorer_entity_card_and_what_joins_two_entities(page):
+    page.goto(f"{BASE}/explorar?e={PAC}&desde=1918&hasta=1930")
+    drawn(page)
+    box = page.locator(".g-ent").first
+    name = box.get_attribute("aria-label").rsplit(", ", 1)[0]
+    box.click()                                                   # one click: its card
+    page.locator(".ex-detail h2", has_text=name).wait_for()
+    assert "sel=e_" in page.url and "afirmaci" in page.locator(".ex-detail .ex-hint").first.inner_text()
+    page.locator(".ex-details summary").click()
+    assert page.locator(".ex-mentions li .route").first.inner_text()
+    page.get_by_role("button", name="Ver junto a Pedro Aguirre Cerda").click()
+    page.wait_for_url(lambda url: url.count("e=e_") == 2)
+    drawn(page)
+    assert headline(page)[0].startswith(f"Pedro Aguirre Cerda y {name}")
+    assert page.locator(".ex-head .g-headlane").count() >= 2      # each of the two is a lane
+
+
+# --- the Cypher view -----------------------------------------------------------------------------
 
 def run_in_browser(page, query):
     """Put a query in the Browser's editor, as "Llevar al editor" does, and run it."""
