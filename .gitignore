@@ -18,6 +18,9 @@ dist/
 # The thesis report (LaTeX): kept locally for context, not part of this repository
 informe/
 
+# The explorer's design prototype, built with docs/explorer/prototype/build.py (10 MB a page)
+docs/explorer/prototype/explorar-*.html
+
 # Local stores and databases
 *.sqlite
 *.db

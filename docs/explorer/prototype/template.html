@@ -1,0 +1,1356 @@
+<!doctype html>
+<html lang="es">
+<head>
+<!--
+  The design prototype of the explorer (view 2), described in docs/EXPLORER.md.
+
+  One page, no server: build.py puts into it one graph (export.py's compact form) and the
+  app's fonts. It filters, lays out and draws in the browser, to try the design on the whole
+  graph. In the application the same query runs as read-only Cypher on the server, and the
+  layout and the drawing below (layoutWith, pillContent, spread, drawGraph) are ported to
+  TypeScript; this page is the reference for their behaviour, not code the app imports.
+-->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Explorar · prototipo de diseño</title>
+<style>
+/*FONTS*/
+:root {
+  --ink: #1d2125; --ink-2: #4b535c; --ink-3: #6b737c; --line: #dfe3e8; --line-2: #c5ccd4;
+  --bg: #ffffff; --bg-2: #f4f6f8; --bg-3: #eaeef2;
+  --blue: #004b93; --blue-dark: #003870; --blue-soft: #e7eff8; --blue-mid: #9dbde0;
+  --mark: #ffe27a; --mark-soft: #fff6cf; --bad: #c62f22;
+  --edge: #8f99a3; --pill: #eceff2; --pill-line: #d3d9df;
+  --lane-0: #1f5fae; --lane-1: #d9480f; --lane-2: #00875a;
+  --sans: 'Roboto', system-ui, 'Segoe UI', Arial, sans-serif;
+  --serif: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+  --mono: 'Cascadia Mono', Consolas, ui-monospace, monospace;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body { background: var(--bg); color: var(--ink); font: 15px/1.5 var(--sans); -webkit-font-smoothing: antialiased; }
+a { color: var(--blue); text-decoration: none; }
+a:hover { text-decoration: underline; text-underline-offset: 3px; }
+button { font: inherit; }
+
+.app { height: 100vh; display: flex; flex-direction: column; }
+.colorbar { display: flex; height: 4px; flex-shrink: 0; }
+.colorbar span { flex: 1; }
+.colorbar span:nth-child(1) { background: #004b93; } .colorbar span:nth-child(2) { background: #007e47; }
+.colorbar span:nth-child(3) { background: #e63329; } .colorbar span:nth-child(4) { background: #fdd757; }
+.header { display: flex; align-items: stretch; gap: 32px; height: 60px; padding: 0 28px; flex-shrink: 0; border-bottom: 1px solid var(--line); }
+.brand { display: flex; align-items: center; gap: 14px; color: var(--ink); }
+.brand-name { font-size: 1.12rem; font-weight: 700; }
+.brand-unit { padding-left: 14px; border-left: 1px solid var(--line-2); font-size: 0.72rem; line-height: 1.3; color: var(--ink-3); }
+.nav { display: flex; margin-left: auto; }
+.nav span { display: flex; align-items: center; padding: 0 14px; color: var(--ink-2); font-size: 0.95rem; border-bottom: 3px solid transparent; border-top: 3px solid transparent; }
+.nav span.active { color: var(--ink); font-weight: 500; border-bottom-color: var(--blue); }
+.proto-other { align-self: center; font-size: 0.8rem; white-space: nowrap; }
+.proto-note { align-self: center; font-size: 0.75rem; color: var(--ink-3); border: 1px solid var(--line-2); border-radius: 3px; padding: 2px 8px; }
+
+.explorer { flex: 1; min-height: 0; display: grid; grid-template-columns: 292px minmax(0, 1fr) 372px; }
+.explorer.no-detail { grid-template-columns: 292px minmax(0, 1fr) 0; }
+@media (max-width: 1500px) {
+  .explorer:not(.no-detail):not(.landing) { grid-template-columns: minmax(0, 1fr) 372px; }
+  .explorer:not(.no-detail):not(.landing) .filters { display: none; }
+}
+
+/* ---- filters ---- */
+.filters { border-right: 1px solid var(--line); overflow-y: auto; padding: 16px 16px 40px; font-size: 0.875rem; }
+.f-block { padding: 12px 0; border-bottom: 1px solid var(--line); }
+.f-block:first-child { padding-top: 0; }
+.f-label { display: flex; justify-content: space-between; align-items: baseline; font-size: 0.8rem; font-weight: 500; color: var(--ink-3); margin-bottom: 6px; }
+.f-label button { border: 0; background: none; color: var(--blue); cursor: pointer; font-size: 0.78rem; padding: 0; }
+.input { font: inherit; font-size: 0.92rem; width: 100%; padding: 7px 10px; border-radius: 3px; border: 1px solid var(--line-2); background: var(--bg); color: var(--ink); }
+.input:focus { outline: 2px solid var(--blue-soft); border-color: var(--blue); }
+.search { position: relative; }
+.suggest { position: absolute; z-index: 30; left: 0; right: -120px; top: calc(100% + 2px); background: var(--bg); border: 1px solid var(--line-2); border-radius: 3px; box-shadow: 0 6px 24px rgb(0 0 0 / 0.12); max-height: 420px; overflow-y: auto; }
+.suggest button { display: grid; grid-template-columns: 18px minmax(0, 1fr) auto; gap: 2px 8px; width: 100%; text-align: left; border: 0; background: none; padding: 7px 10px; cursor: pointer; border-bottom: 1px solid var(--line); }
+.suggest button:hover, .suggest button.cur { background: var(--blue-soft); }
+.suggest .s-name { font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.suggest .s-n { color: var(--ink-3); font-size: 0.78rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.suggest .s-d { grid-column: 2 / 4; color: var(--ink-3); font-size: 0.78rem; line-height: 1.35; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+.suggest .s-text { grid-template-columns: 1fr; color: var(--blue); }
+.chips { display: flex; flex-direction: column; gap: 6px; margin-top: 8px; }
+.chip { border-left: 4px solid var(--lane-0) !important; display: grid; grid-template-columns: 16px minmax(0, 1fr) auto; align-items: center; gap: 6px; padding: 5px 6px 5px 8px; border: 1px solid var(--blue-mid); background: var(--blue-soft); border-radius: 3px; }
+.chip.k1 { border-left-color: var(--lane-1) !important; } .chip.k2 { border-left-color: var(--lane-2) !important; }
+.chip b { font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.chip button { border: 0; background: none; color: var(--ink-3); cursor: pointer; padding: 0 4px; font-size: 1rem; line-height: 1; }
+.chip select { grid-column: 2 / 4; font: inherit; font-size: 0.78rem; border: 0; background: transparent; color: var(--ink-2); padding: 0; margin-left: -3px; }
+.seg { display: inline-flex; border: 1px solid var(--line-2); border-radius: 3px; overflow: hidden; margin-top: 8px; }
+.seg button { border: 0; background: var(--bg); color: var(--ink-2); padding: 3px 10px; cursor: pointer; font-size: 0.8rem; }
+.seg button + button { border-left: 1px solid var(--line-2); }
+.seg button.on { background: var(--blue); color: #fff; }
+.years { display: flex; align-items: center; gap: 8px; }
+.years .input { width: 84px; padding: 5px 8px; font-variant-numeric: tabular-nums; }
+.check { display: flex; align-items: center; gap: 7px; margin-top: 6px; color: var(--ink-2); cursor: pointer; }
+.facet { list-style: none; margin: 0; padding: 0; }
+.facet li { display: grid; grid-template-columns: minmax(0, 1fr) auto; }
+.facet button { display: contents; cursor: pointer; }
+.facet .v { display: flex; align-items: center; gap: 6px; text-align: left; border: 0; background: none; padding: 3px 4px 3px 0; color: var(--ink); min-width: 0; cursor: pointer; }
+.facet .v span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.facet .v:hover span { color: var(--blue); text-decoration: underline; text-underline-offset: 3px; }
+.facet .c { color: var(--ink-3); font-size: 0.78rem; font-variant-numeric: tabular-nums; padding: 3px 0 3px 8px; align-self: center; }
+.facet li.on .v { font-weight: 500; color: var(--blue); }
+.facet li.on .v::before { content: '✓'; font-size: 0.8rem; }
+.facet .bar { grid-column: 1 / 3; height: 2px; background: var(--bg-3); margin-bottom: 2px; }
+.facet .bar i { display: block; height: 2px; background: #b4c3d3; }
+.more-link { border: 0; background: none; color: var(--blue); cursor: pointer; padding: 4px 0 0; font-size: 0.8rem; }
+details.more summary { cursor: pointer; color: var(--blue); font-size: 0.85rem; padding-top: 12px; }
+.ico { width: 13px; height: 13px; flex-shrink: 0; fill: #5d6770; }
+
+/* ---- stage ---- */
+.stage { min-width: 0; display: flex; flex-direction: column; min-height: 0; }
+.summary { flex-shrink: 0; padding: 14px 24px 0; border-bottom: 1px solid var(--line); }
+.summary h1 { font-size: 1.25rem; font-weight: 500; margin: 0 0 2px; letter-spacing: -0.01em; }
+.summary .sub { color: var(--ink-3); font-size: 0.86rem; display: flex; flex-wrap: wrap; gap: 2px 14px; align-items: baseline; }
+.summary .sub button { border: 0; background: none; color: var(--blue); cursor: pointer; padding: 0; font-size: inherit; }
+.hist { display: block; width: 100%; height: 74px; margin-top: 4px; cursor: crosshair; user-select: none; }
+.hist .b { fill: var(--blue-mid); }
+.hist .b.in { fill: var(--blue); }
+.hist .axis { stroke: var(--line-2); }
+.hist text { font: 10.5px var(--sans); fill: var(--ink-3); }
+.hist .brush { fill: var(--blue); fill-opacity: 0.08; stroke: var(--blue); stroke-opacity: 0.5; }
+.hist .hover { fill: var(--ink); fill-opacity: 0.06; }
+.tip { position: fixed; z-index: 50; pointer-events: none; background: var(--ink); color: #fff; font-size: 0.78rem; padding: 4px 8px; border-radius: 3px; white-space: nowrap; }
+.tip b { font-weight: 500; }
+.quote-tip { position: fixed; z-index: 40; pointer-events: none; max-width: 440px; background: var(--bg); border: 1px solid var(--line-2); border-left: 3px solid var(--mark);
+  box-shadow: 0 6px 24px rgb(0 0 0 / 0.14); padding: 9px 12px 8px; border-radius: 2px; }
+.quote-tip q { display: block; quotes: none; font: 0.95rem/1.5 var(--serif); white-space: pre-line; }
+.quote-tip span { display: block; margin-top: 5px; font-size: 0.76rem; color: var(--ink-3); }
+.canvas { flex: 1; min-height: 0; overflow: auto; position: relative; }
+.canvas svg { display: block; margin: 0 auto; }
+.colhead { position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line); }
+.colhead svg { display: block; margin: 0 auto; }
+.pager { text-align: center; padding: 18px 0 60px; color: var(--ink-3); font-size: 0.88rem; }
+.btn { display: inline-flex; align-items: center; gap: 6px; font-size: 0.875rem; font-weight: 500; padding: 6px 12px; border-radius: 3px; cursor: pointer; border: 1px solid var(--line-2); background: var(--bg); color: var(--ink); }
+.btn:hover { background: var(--bg-2); }
+.btn.primary { background: var(--blue); border-color: var(--blue); color: #fff; }
+.btn.small { font-size: 0.8rem; padding: 4px 9px; }
+.empty { max-width: 680px; margin: 0 auto; padding: 7vh 24px 60px; }
+.empty h2 { font-size: 0.86rem; font-weight: 500; color: var(--ink-3); margin: 30px 0 8px; }
+.search.big .input { font-size: 1.05rem; padding: 11px 14px; }
+.search.big .suggest { right: 0; }
+.explorer.landing { grid-template-columns: minmax(0, 1fr); }
+.explorer.landing .filters, .explorer.landing .detail { display: none; }
+.empty h1 { font-size: 1.7rem; font-weight: 400; margin: 0 0 10px; letter-spacing: -0.01em; }
+.empty p { color: var(--ink-2); margin: 0 0 22px; }
+.empty ul { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.empty li { border-bottom: 1px solid var(--line); }
+.empty li a { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 16px; padding: 10px 2px; }
+.empty li span { color: var(--ink-3); font-size: 0.86rem; }
+
+/* ---- the drawing ---- */
+.g-year { font: 500 12.5px var(--sans); fill: var(--ink); }
+.g-year.small { font-weight: 400; fill: var(--ink-3); font-size: 11.5px; }
+.g-rule { stroke: var(--line); }
+.g-axis { stroke: var(--line-2); stroke-width: 1.5; }
+.g-dot { fill: var(--ink-2); }
+.g-dot.inferred { fill: var(--bg); stroke: var(--ink-2); stroke-width: 1.3; }
+.g-pill rect { fill: var(--pill); stroke: var(--pill-line); }
+.g-pill rect.g-stack { fill: var(--bg); stroke: var(--line-2); }
+.g-pill { cursor: pointer; }
+.g-pred { font: italic 500 13px var(--sans); fill: var(--ink); }
+.g-lit { font: 12.5px var(--serif); fill: var(--ink); }
+.g-role { font: 10.5px var(--mono); fill: var(--ink-3); }
+.g-date { font: 11px var(--sans); fill: var(--ink-3); font-variant-numeric: tabular-nums; }
+.g-ent { cursor: pointer; }
+.g-ent rect { fill: var(--bg); stroke: #8b949e; }
+.g-ent text { font: 12.5px var(--sans); fill: var(--ink); }
+.g-ent .ico { fill: #5d6770; }
+.g-edge { fill: none; stroke: var(--edge); stroke-width: 1; }
+.g-arrow { fill: var(--edge); }
+.g-lane { stroke: var(--lane-0); stroke-width: 3; stroke-linecap: round; }
+.g-lanedot { fill: var(--lane-0); stroke: var(--bg); stroke-width: 1.5; }
+.g-lane.k1 { stroke: var(--lane-1); } .g-lanedot.k1 { fill: var(--lane-1); } .g-headlane.k1 { fill: #a8380c; }
+.g-lane.k2 { stroke: var(--lane-2); } .g-lanedot.k2 { fill: var(--lane-2); } .g-headlane.k2 { fill: #006b47; }
+.g-lanehit { stroke: transparent; stroke-width: 14; cursor: pointer; }
+.g-more { font: 11px var(--sans); fill: var(--ink-3); }
+.g-head { font: 11.5px var(--sans); fill: var(--ink-3); }
+.g-headlane { font: 500 12.5px var(--sans); fill: #174a8a; cursor: pointer; }
+.g-section { font: 500 12.5px var(--sans); fill: var(--ink-2); }
+/* states */
+.g-pill.hl rect { fill: #dfe5ea; stroke: #aab3bc; }
+.g-pill.sel rect { fill: var(--mark); stroke: #d9a521; }
+.g-edge.hl { stroke: var(--ink-2); stroke-width: 1.4; }
+.g-edge.sel { stroke: var(--ink); stroke-width: 1.5; }
+.g-ent.hl rect { fill: var(--blue-soft); stroke: var(--blue); }
+.g-ent.sel rect { fill: var(--blue-soft); stroke: var(--blue); stroke-width: 2; }
+.dim .g-row:not(.keep) { opacity: 0.28; }
+.dim .g-ent:not(.hl):not(.sel) { opacity: 0.28; }
+.dim .g-edge:not(.hl):not(.sel) { opacity: 0.2; }
+
+/* ---- detail ---- */
+.detail { border-left: 1px solid var(--line); overflow-y: auto; padding: 18px 20px 48px; font-size: 0.9rem; min-width: 0; }
+.explorer.no-detail .detail { display: none; }
+.d-kind { font-size: 0.8rem; color: var(--ink-3); display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; }
+.d-kind button { border: 0; background: none; cursor: pointer; color: var(--ink-3); font-size: 1.1rem; line-height: 1; }
+.detail h2 { font-size: 1.15rem; font-weight: 500; margin: 0 0 4px; line-height: 1.3; }
+.detail h3 { font-size: 0.8rem; font-weight: 500; color: var(--ink-3); margin: 18px 0 6px; }
+.d-compact { font-family: var(--mono); font-size: 0.78rem; line-height: 1.55; background: var(--bg-2); padding: 8px 10px; border-radius: 3px; overflow-wrap: anywhere; }
+.d-compact em { font-style: italic; }
+.d-quote { margin: 0; padding: 2px 0 2px 14px; border-left: 3px solid var(--mark); font-family: var(--serif); font-size: 1.02rem; line-height: 1.55; white-space: pre-line; }
+.d-quote mark { background: var(--mark); padding: 1px 0; box-shadow: 0 0 0 2px var(--mark); }
+.d-src { margin-top: 8px; font-size: 0.84rem; color: var(--ink-3); }
+.d-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.d-args { width: 100%; border-collapse: collapse; }
+.d-args td { padding: 5px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+.d-args td:first-child { font-family: var(--mono); font-size: 0.75rem; color: var(--ink-3); padding-right: 12px; white-space: nowrap; padding-top: 8px; }
+.d-args .lit { font-family: var(--serif); }
+.d-args .as { display: block; font-size: 0.78rem; color: var(--ink-3); }
+.d-args button, .d-list button { border: 0; background: none; padding: 0; color: var(--blue); cursor: pointer; text-align: left; font: inherit; }
+.d-args button:hover, .d-list button:hover { text-decoration: underline; text-underline-offset: 3px; }
+.d-meta { margin: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 4px 14px; }
+.d-meta dt { color: var(--ink-3); font-size: 0.84rem; }
+.d-meta dd { margin: 0; }
+.d-hint { color: var(--ink-3); font-size: 0.84rem; }
+.d-list { list-style: none; margin: 0; padding: 0; }
+.d-list li { display: flex; justify-content: space-between; gap: 10px; padding: 4px 0; border-bottom: 1px solid var(--line); }
+.d-list li span { color: var(--ink-3); font-size: 0.8rem; font-variant-numeric: tabular-nums; }
+.d-alias { color: var(--ink-2); }
+details.d-more summary { cursor: pointer; color: var(--blue); margin-top: 16px; }
+.legend { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px 12px; font-size: 0.84rem; color: var(--ink-2); }
+.legend span { display: flex; align-items: center; gap: 7px; }
+.how-marks { margin: 6px 0 14px; display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 8px 14px; align-items: center; font-size: 0.86rem; }
+.how-marks dt { line-height: 0; } .how-marks dd { margin: 0; color: var(--ink-2); }
+.how-list { margin: 8px 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 5px 12px; font-size: 0.86rem; }
+.how-list dt { color: var(--ink-3); white-space: nowrap; } .how-list dd { margin: 0; color: var(--ink-2); }
+.how p { color: var(--ink-2); margin: 6px 0; font-size: 0.86rem; }
+</style>
+</head>
+<body>
+<div class="app">
+  <div class="colorbar" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+  <header class="header">
+    <a class="brand" href="#"><span class="brand-name">Grafo de la Historia Chilena</span>
+      <span class="brand-unit">Departamento de Ciencias de la Computación<br>Universidad de Chile</span></a>
+    <span class="proto-note" id="proto-note">Prototipo de diseño de la vista Explorar</span>
+    <nav class="nav"><span class="active">Explorar</span><span>Preguntar</span><span>Cypher</span><span>Fuentes</span><span>Acerca</span></nav>
+  </header>
+  <div class="explorer no-detail" id="explorer">
+    <aside class="filters" id="filters" aria-label="Filtros"></aside>
+    <section class="stage">
+      <div class="summary" id="summary"></div>
+      <div class="canvas" id="canvas"></div>
+    </section>
+    <aside class="detail" id="detail" aria-label="Detalle"></aside>
+  </div>
+</div>
+<div class="tip" id="tip" hidden></div>
+<div class="quote-tip" id="quote" hidden></div>
+
+<script>
+'use strict';
+// The graph, exported compact by build.py: fetched (development) or embedded gzipped.
+const DATA_URL = /*DATA_URL*/null;
+const DATA_GZIP = /*DATA_GZIP*/"";
+const READER = /*READER*/"http://localhost:8080";
+const GRAPH_LABEL = /*GRAPH_LABEL*/"";
+const OTHER = /*OTHER*/null;   // [label, file] of the same prototype over the other graph
+
+// ---------------------------------------------------------------------------------------
+// Vocabulary
+// ---------------------------------------------------------------------------------------
+const TYPES = { PERSON: 'Persona', ORG: 'Organización', PLACE: 'Lugar', EVENT: 'Acontecimiento', WORK: 'Obra', ROLE: 'Cargo', OTHER: 'Otro' };
+const TYPES_PL = { PERSON: 'Personas', ORG: 'Organizaciones', PLACE: 'Lugares', EVENT: 'Acontecimientos', WORK: 'Obras', ROLE: 'Cargos', OTHER: 'Otros' };
+const ICONS = {
+  PERSON: '<circle cx="6" cy="3.5" r="2.4"/><path d="M1.4 11.2c0-2.7 2-4.3 4.6-4.3s4.6 1.6 4.6 4.3z"/>',
+  ORG: '<path d="M6 .9 11.2 3.7V5H.8V3.7zM2 5.9h1.7v3.6H2zM5.15 5.9h1.7v3.6h-1.7zM8.3 5.9H10v3.6H8.3zM.8 10.1h10.4v1.3H.8z"/>',
+  PLACE: '<path fill-rule="evenodd" d="M6 .7a3.7 3.7 0 0 0-3.7 3.7C2.3 7.2 6 11.5 6 11.5s3.7-4.3 3.7-7.1A3.7 3.7 0 0 0 6 .7zm0 5.2a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2z"/>',
+  EVENT: '<path fill-rule="evenodd" d="M1.9 2h8.2a1 1 0 0 1 1 1v7.2a1 1 0 0 1-1 1H1.9a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1zm.2 3v5h7.8V5z"/><rect x="2.9" y=".6" width="1.4" height="2.4" rx=".5"/><rect x="7.7" y=".6" width="1.4" height="2.4" rx=".5"/>',
+  WORK: '<path d="M.8 2.1c1.7-.7 3.2-.5 4.7.5v8.3c-1.5-1-3-1.2-4.7-.5zM11.2 2.1c-1.7-.7-3.2-.5-4.7.5v8.3c1.5-1 3-1.2 4.7-.5z"/>',
+  ROLE: '<circle cx="6" cy="4" r="3.3"/><path d="M3.9 6.9 3 11.5l3-1.7 3 1.7-.9-4.6z"/>',
+  OTHER: '<path d="M6 1 11 6 6 11 1 6z"/>',
+};
+const icon = (t, x, y) => `<svg class="ico"${x === undefined ? '' : ` x="${x}" y="${y}"`} width="13" height="13" viewBox="0 0 12 12" aria-hidden="true">${ICONS[t] || ICONS.OTHER}</svg>`;
+const MONTHS = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
+const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const fold = (s) => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+const fmt = (n) => n.toLocaleString('es-CL');
+const $ = (s) => document.querySelector(s);
+
+// ---------------------------------------------------------------------------------------
+// Time as the texts give it
+// ---------------------------------------------------------------------------------------
+function fmtPart(p, short) {
+  let m;
+  if (!p || p === '..') return '';
+  if ((m = /^(-?\d+)-(\d\d)-(\d\d)$/.exec(p))) return short ? `${+m[3]} ${MONTHS[+m[2] - 1]}` : `${+m[3]} ${MONTHS[+m[2] - 1]} ${m[1]}`;
+  if ((m = /^(-?\d+)-(\d\d)$/.exec(p))) return short ? MONTHS[+m[2] - 1] : `${MONTHS[+m[2] - 1]} ${m[1]}`;
+  if ((m = /^-(\d+)$/.exec(p))) return `${m[1]} a. C.`;
+  if (/^\d+$/.exec(p)) return p;
+  if (/^[IVXLC]+$/.exec(p)) return `s. ${p}`;
+  return p;
+}
+/** The time of a statement in words: '11 sep 1973', '1938–1941', 'desde 1920', 's. XIX'. */
+function fmtTime(tv) {
+  if (!tv) return '';
+  const [a, b] = String(tv).split('/');
+  if (b === undefined) return fmtPart(a);
+  if (a === '..' || a === '') return `hasta ${fmtPart(b)}`;
+  if (b === '..' || b === '') return `desde ${fmtPart(a)}`;
+  return `${fmtPart(a)}–${fmtPart(b)}`;
+}
+/** What the row adds to its year in the margin: the day, the month, or the whole period. */
+function fmtInRow(st) {
+  const tv = st.tv;
+  if (!tv) return '';
+  if (String(tv).includes('/')) return fmtTime(tv);
+  if (/^-?\d+$/.test(tv) || /^[IVXLC]+$/.test(tv)) return '';
+  return fmtPart(tv, true);
+}
+function yearLabel(st) {
+  if (!st.at) return null;
+  if (st.tk === 'century' && /^[IVXLC]+/.test(st.tv || '')) return 's. ' + String(st.tv).split('/')[0];
+  return st.at[0] < 0 ? `${-st.at[0]} a. C.` : String(st.at[0]);
+}
+
+// ---------------------------------------------------------------------------------------
+// The graph in memory
+// ---------------------------------------------------------------------------------------
+let G = null;
+function prepare(data) {
+  G = data;
+  G.statements.forEach((st) => { st.at = st.ts || st.te || null; });
+  const key = (st) => st.at ? [0, st.at[0], st.at[1], st.at[2], st.ts && st.te ? -st.te[0] : st.ts ? -99999 : 0, st.ts && st.te ? -st.te[1] : 0, st.ts && st.te ? -st.te[2] : 0] : [1, 0, 0, 0, 0, 0, 0];
+  G.statements.forEach((st) => { st.k = key(st); });
+  G.statements.sort((a, b) => {
+    for (let i = 0; i < 7; i++) if (a.k[i] !== b.k[i]) return a.k[i] - b.k[i];
+    return a.u - b.u || (a.id < b.id ? -1 : 1);
+  });
+  G.byEntity = G.entities.map(() => []);
+  G.byId = new Map();
+  G.statements.forEach((st, i) => {
+    st.i = i;
+    G.byId.set(st.id, i);
+    st.ents = [...new Set(st.a.filter((a) => a[1] >= 0).map((a) => a[1]))];
+    for (const e of st.ents) G.byEntity[e].push(i);
+    st.src = G.units[st.u][0];
+    st.part = G.units[st.u][1];
+  });
+  G.entities.forEach((e, i) => { e.i = i; e.deg = G.byEntity[i].length; e.f = fold([e.n, ...e.a].join(' | ')); e.fn = fold(e.n); });
+  G.entKey = new Map(G.entities.map((e, i) => [e.k, i]));
+  G.sourceFold = G.sources.map((s) => fold(s[1]));
+  G.predFold = G.predicates.map((p) => fold(p[0]));
+}
+
+// ---------------------------------------------------------------------------------------
+// The query: a set of conditions on statements, kept in the URL
+// ---------------------------------------------------------------------------------------
+const blank = () => ({ help: false, ents: [], any: false, from: null, to: null, undated: true, preds: [], types: [], srcs: [], part: null, nary: false, text: '', sel: null, shown: 120 });
+let state = blank();
+
+function readHash() {
+  const s = blank();
+  const q = new URLSearchParams(location.hash.slice(1));
+  for (const v of q.getAll('e')) {
+    const [k, role] = v.split('~');
+    if (G.entKey.has(k)) s.ents.push({ e: G.entKey.get(k), role: role || null });
+  }
+  s.any = q.get('modo') === 'cualquiera';
+  s.from = q.has('desde') ? +q.get('desde') : null;
+  s.to = q.has('hasta') ? +q.get('hasta') : null;
+  s.undated = q.get('sinfecha') !== 'no';
+  s.preds = q.getAll('p').map(Number).filter((n) => G.predicates[n]);
+  s.types = q.getAll('tipo').filter((t) => TYPES[t]);
+  s.srcs = q.getAll('fuente').map((t) => G.sources.findIndex((x) => x[0] === t)).filter((n) => n >= 0);
+  s.part = q.has('parte') ? (q.get('parte') === 'cronologia' ? 1 : 0) : null;
+  s.nary = q.get('participantes') === '3';
+  s.text = q.get('texto') || '';
+  const sel = q.get('sel');
+  if (sel && sel.startsWith('s_') && G.byId.has(sel)) s.sel = { s: G.byId.get(sel) };
+  else if (sel && G.entKey.has(sel)) s.sel = { e: G.entKey.get(sel) };
+  s.shown = q.has('n') ? +q.get('n') : 120;
+  return s;
+}
+function writeHash(replace) {
+  const q = new URLSearchParams();
+  for (const x of state.ents) q.append('e', G.entities[x.e].k + (x.role ? '~' + x.role : ''));
+  if (state.any && state.ents.length > 1) q.set('modo', 'cualquiera');
+  if (state.from != null) q.set('desde', state.from);
+  if (state.to != null) q.set('hasta', state.to);
+  if (!state.undated) q.set('sinfecha', 'no');
+  for (const p of state.preds) q.append('p', p);
+  for (const t of state.types) q.append('tipo', t);
+  for (const s of state.srcs) q.append('fuente', G.sources[s][0]);
+  if (state.part != null) q.set('parte', state.part ? 'cronologia' : 'presentacion');
+  if (state.nary) q.set('participantes', '3');
+  if (state.text) q.set('texto', state.text);
+  if (state.sel) q.set('sel', state.sel.s != null ? G.statements[state.sel.s].id : G.entities[state.sel.e].k);
+  if (state.shown !== 120) q.set('n', state.shown);
+  const h = '#' + q.toString();
+  if (h === location.hash || (h === '#' && !location.hash)) return;
+  if (replace) history.replaceState(null, '', h); else history.pushState(null, '', h);
+}
+function update(patch, opts = {}) {
+  Object.assign(state, patch);
+  if (!opts.keepShown && !('shown' in patch) && !('sel' in patch && Object.keys(patch).length === 1)) state.shown = 120;
+  writeHash(opts.replace);
+  render();
+}
+const hasQuery = (s = state) => s.ents.length || s.from != null || s.to != null || s.preds.length || s.types.length || s.srcs.length || s.part != null || s.nary || s.text;
+
+/** The statements that meet every condition, in time order; `skip` leaves one condition out (for its facet). */
+function evaluate(skip) {
+  const s = state;
+  const focal = new Set(s.ents.map((x) => x.e));
+  let pool;
+  if (s.ents.length && skip !== 'ents') {
+    if (s.any) {
+      const set = new Set();
+      for (const x of s.ents) for (const i of G.byEntity[x.e]) set.add(i);
+      pool = [...set].sort((a, b) => a - b);
+    } else if (s.ents.length > 2) {
+      const seen = new Map();
+      for (const x of s.ents) for (const i of G.byEntity[x.e]) seen.set(i, (seen.get(i) || 0) + 1);
+      pool = [...seen.keys()].filter((i) => seen.get(i) > 1).sort((a, b) => a - b);
+    } else {
+      pool = s.ents.map((x) => G.byEntity[x.e]).sort((a, b) => a.length - b.length)[0];
+    }
+  } else {
+    pool = G.statements.map((_, i) => i);
+  }
+  const words = skip !== 'text' && s.text ? fold(s.text).split(/\s+/).filter(Boolean) : null;
+  const preds = skip !== 'preds' && s.preds.length ? new Set(s.preds) : null;
+  const srcs = skip !== 'srcs' && s.srcs.length ? new Set(s.srcs) : null;
+  const types = skip !== 'types' && s.types.length ? new Set(s.types) : null;
+  const out = [];
+  for (const i of pool) {
+    const st = G.statements[i];
+    if (s.ents.length && skip !== 'ents') {
+      const test = (x) => st.a.some((a) => a[1] === x.e && (!x.role || a[0] === x.role));
+      if (s.ents.filter(test).length < (s.any ? 1 : Math.min(2, s.ents.length))) continue;
+    }
+    if (skip !== 'time') {
+      if (!st.at) { if (!s.undated || s.from != null || s.to != null) continue; }
+      else {
+        if (s.from != null && st.at[0] < s.from) continue;
+        if (s.to != null && st.at[0] > s.to) continue;
+      }
+    }
+    if (preds && !preds.has(st.pc)) continue;
+    if (srcs && !srcs.has(st.src)) continue;
+    if (s.part != null && st.part !== s.part) continue;
+    if (s.nary && st.a.length < 3) continue;
+    if (types && !st.ents.some((e) => !focal.has(e) && types.has(G.entities[e].t))) continue;
+    if (words) {
+      const hay = st.fs || (st.fs = fold(G.units[st.u][4]));
+      if (!words.every((w) => hay.includes(w))) continue;
+    }
+    out.push(i);
+  }
+  return out;
+}
+
+// ---------------------------------------------------------------------------------------
+// Measuring text (the layout is computed, so text is measured before it is drawn)
+// ---------------------------------------------------------------------------------------
+const mctx = document.createElement('canvas').getContext('2d');
+const FONT = { pred: 'italic 500 13px Roboto', lit: '12.5px "Source Serif 4"', role: '10.5px "Cascadia Mono", Consolas, monospace', ent: '12.5px Roboto', date: '11px Roboto', year: '500 12.5px Roboto' };
+const wcache = new Map();
+function width(text, font) {
+  const k = font + '|' + text;
+  let w = wcache.get(k);
+  if (w === undefined) { mctx.font = FONT[font]; w = mctx.measureText(text).width; wcache.set(k, w); }
+  return w;
+}
+function clip(text, font, max) {
+  if (width(text, font) <= max) return text;
+  let lo = 0, hi = text.length;
+  while (lo < hi) { const mid = (lo + hi + 1) >> 1; if (width(text.slice(0, mid).trimEnd() + '…', font) <= max) lo = mid; else hi = mid - 1; }
+  return text.slice(0, lo).trimEnd() + '…';
+}
+
+// ---------------------------------------------------------------------------------------
+// The layout: a chronology drawn as a graph
+//
+//   year │ [subject] ─ sujeto ▸ ⟦ predicate  role «literal»   date ⟧ ─ role ▸ [participant]
+//
+// One row per statement, in time order. Whoever carries out the fact is on the left, every
+// other participant on the right, each edge labelled with its role. An entity that takes part
+// in several nearby statements is one box they share; the entities of the query are lanes that
+// run the length of the drawing.
+// ---------------------------------------------------------------------------------------
+const L = { gutter: 62, boxMax: 190, boxLeast: 130, boxH: 22, portH: 24, pillMax: 340, pillLeast: 190, pillMin: 56, pillH: 26, pillH2: 42, fan: 14,
+  roleL: 8, roleR: 60, channel: 46, laneGap: 15, rowGap: 7, yearGap: 11, runMax: 8, runSpan: 200, maxPorts: 8, top: 12 };
+
+function pillContent(st, inner, times = 1) {
+  // Units that stay together: the predicate; then each literal with its role.
+  const units = [[{ c: 'pred', t: st.p }]];
+  for (const a of st.a) if (a[1] < 0) units.push([{ c: 'role', t: a[0] }, { c: 'lit', t: '«' + a[2] + '»' }]);
+  // At the right end: what the row adds to the year in the margin, and how many sentences say it.
+  const date = [fmtInRow(st), times > 1 ? `×${times}` : ''].filter(Boolean).join('  ');
+  const dw = date ? width(date, 'date') + 12 : 0;
+  const dateLine = dw && inner - dw < 96 ? 1 : 0;      // a long date beside a narrow statement goes on the second line
+  const lines = [[]];
+  const wide = [0];
+  let x = 0, cut = false;
+  const put = (parts) => {
+    let px = x + (x ? 9 : 0);
+    for (const part of parts) { lines[lines.length - 1].push({ ...part, x: px }); px += width(part.t, part.c) + 4; }
+    x = px - 4; wide[wide.length - 1] = x;
+  };
+  const size = (parts) => parts.reduce((n, part) => n + width(part.t, part.c) + 4, -4);
+  const room = () => inner - (lines.length - 1 === dateLine ? dw : 0) - x - (x ? 9 : 0);
+  for (let k = 0; k < units.length; k++) {
+    const unit = units[k];
+    if (size(unit) <= room()) { put(unit); continue; }
+    if (lines.length === 1 && x > 0) { lines.push([]); wide.push(0); x = 0; k--; continue; }
+    // It does not fit even on a line of its own (or this is the second line): cut it short.
+    const last = unit[unit.length - 1];
+    const lead = size(unit) - width(last.t, last.c);
+    if (room() - lead >= 30 || last.c === 'pred') put([...unit.slice(0, -1), { ...last, t: clip(last.t, last.c, Math.max(24, room() - lead)) }]);
+    else cut = true;
+    if (k < units.length - 1) cut = true;
+    break;
+  }
+  if (cut) {
+    const ln = lines[lines.length - 1].length ? lines[lines.length - 1] : lines[0], last = ln[ln.length - 1];
+    if (last && !last.t.endsWith('…')) { const at = last.x + width(last.t, last.c) + 5; ln.push({ c: 'role', t: '…', x: at }); wide[lines.indexOf(ln)] = at + width('…', 'role'); }
+  }
+  if (lines.length === 2 && !lines[1].length && dateLine !== 1) { lines.pop(); wide.pop(); }
+  if (dateLine === 1 && lines.length === 1) { lines.push([]); wide.push(0); }
+  return { lines, date, dateLine, used: Math.max(wide[0] + (dateLine === 0 ? dw : 0), (wide[1] || 0) + (dateLine === 1 ? dw : 0)) };
+}
+
+/** Positions that stay in order and at least `sep` apart, as close as possible to the wanted ones. */
+function spread(items) {
+  // items: [{want, h}] sorted by want. Isotonic regression (pool adjacent violators) on want - offset.
+  const n = items.length;
+  if (!n) return [];
+  const off = new Array(n).fill(0);
+  for (let i = 1; i < n; i++) off[i] = off[i - 1] + (items[i - 1].h + items[i].h) / 2 + 2;
+  const blocks = [];
+  for (let i = 0; i < n; i++) {
+    blocks.push({ sum: items[i].want - off[i], n: 1 });
+    while (blocks.length > 1 && blocks[blocks.length - 2].sum / blocks[blocks.length - 2].n > blocks[blocks.length - 1].sum / blocks[blocks.length - 1].n) {
+      const b = blocks.pop(); blocks[blocks.length - 1].sum += b.sum; blocks[blocks.length - 1].n += b.n;
+    }
+  }
+  const out = [];
+  let i = 0;
+  for (const b of blocks) for (let k = 0; k < b.n; k++, i++) out.push(b.sum / b.n + off[i]);
+  return out;
+}
+
+function layout(ids, focalList, avail) {
+  // Statements get as much width as the pane leaves them.
+  let lay = layoutWith(ids, focalList, L.pillMax, L.boxMax);
+  if (avail && lay.width > avail) lay = layoutWith(ids, focalList, Math.max(L.pillLeast, L.pillMax - (lay.width - avail)), L.boxMax);
+  if (avail && lay.width > avail) lay = layoutWith(ids, focalList, L.pillLeast, Math.max(L.boxLeast, L.boxMax - Math.ceil((lay.width - avail) / 2)));
+  return lay;
+}
+function layoutWith(ids, focalList, pillMax, boxMax) {
+  const focal = new Map(focalList.map((e, i) => [e, i]));
+  const rows = [];
+  // 1. what each row holds: subjects on the left, every other entity on the right
+  for (const group of ids) {
+    const i = group[0], st = G.statements[i];
+    const left = [], right = [];
+    const seenL = new Set();
+    for (const a of st.a) {
+      if (a[1] < 0) continue;
+      if (a[0] === 'sujeto') { if (!seenL.has(a[1])) { seenL.add(a[1]); left.push({ e: a[1], role: a[0] }); } }
+      else right.push({ e: a[1], role: a[0] });
+    }
+    const moreL = Math.max(0, left.length - L.maxPorts), moreR = Math.max(0, right.length - L.maxPorts);
+    left.length = Math.min(left.length, L.maxPorts); right.length = Math.min(right.length, L.maxPorts);
+    const pc = pillContent(st, pillMax - 20, group.length);
+    rows.push({ st, i, n: group.length, left, right, moreL, moreR, pc, pw: Math.max(L.pillMin, Math.ceil(pc.used + 20)) });
+  }
+  // Within a row the order of the ports is free. The entity that closes the row above goes
+  // first, and one that the row below also names goes last: then the two rows share its box,
+  // and edges never cross. The entities of the query (lanes) stay on top.
+  for (const side of ['left', 'right']) {
+    let above = null;
+    for (let k = 0; k < rows.length; k++) {
+      const ports = rows[k][side];
+      const lanes = ports.filter((p) => focal.has(p.e)), rest = ports.filter((p) => !focal.has(p.e));
+      if (!rest.length) { rows[k][side] = lanes; continue; }
+      let below = null;
+      for (let j = k + 1; j < rows.length && !below; j++) { const nx = rows[j][side].filter((p) => !focal.has(p.e)); if (nx.length) below = new Set(nx.map((p) => p.e)); }
+      const first = rest.find((p) => p.e === above);
+      const others = rest.filter((p) => p !== first);
+      const last = below ? [...others].reverse().find((p) => below.has(p.e)) : null;
+      const ordered = [...(first ? [first] : []), ...others.filter((p) => p !== last), ...(last ? [last] : [])];
+      rows[k][side] = [...lanes, ...ordered];
+      above = ordered[ordered.length - 1].e;
+    }
+  }
+
+  // 2. columns
+  const sides = { L: new Map(), R: new Map() };
+  for (const r of rows) for (const [side, ports] of [['L', r.left], ['R', r.right]]) for (const p of ports) {
+    if (!sides[side].has(p.e)) sides[side].set(p.e, []);
+    sides[side].get(p.e).push(p);
+  }
+  const lanesOf = (side) => [...sides[side].keys()].filter((e) => focal.has(e)).sort((a, b) => sides[side].get(b).length - sides[side].get(a).length);
+  const laneL = lanesOf('L'), laneR = lanesOf('R');
+  const boxW = (e) => Math.min(boxMax, Math.ceil(width(G.entities[e].n, 'ent')) + 35);
+  const maxBox = (side) => Math.max(0, ...[...sides[side].keys()].filter((e) => !focal.has(e)).map(boxW));
+  const lw = maxBox('L'), rw = maxBox('R');
+  const pillW = Math.max(...rows.map((r) => r.pw));
+  const roleW = Math.min(L.roleR, Math.max(0, ...rows.flatMap((r) => r.right.map((p) => width(p.role, 'role')))));
+  const X = {};
+  X.axis = L.gutter - 10;
+  X.boxL = L.gutter + 6 + lw;                                              // right edge of the left boxes
+  X.laneL0 = X.boxL + (lw ? L.channel : 0) + (laneL.length ? 8 : 0);       // leftmost left lane
+  X.pill = X.laneL0 + (laneL.length ? (laneL.length - 1) * L.laneGap + 6 : 0) + L.fan + L.roleL;
+  X.pillR = X.pill + pillW;                                                // right edge of the widest pill
+  X.laneR0 = X.pillR + L.fan + roleW + 22;                                 // first right lane
+  X.boxR = laneR.length ? X.laneR0 + (laneR.length - 1) * L.laneGap + 26 : X.pillR + L.fan + roleW + L.channel;
+  X.width = Math.ceil((rw ? X.boxR + rw : laneR.length ? X.laneR0 + (laneR.length - 1) * L.laneGap + 8 : X.pillR + 8) + 14);
+  const laneX = (side, e) => side === 'L' ? X.laneL0 + (laneL.length - 1 - laneL.indexOf(e)) * L.laneGap : X.laneR0 + laneR.indexOf(e) * L.laneGap;
+
+  // 3. rows: vertical positions
+  let y = L.top, prevLabel = null, undatedStarted = false;
+  const marks = [];
+  for (const r of rows) {
+    const label = yearLabel(r.st);
+    if (!r.st.at && !undatedStarted) { undatedStarted = true; if (r !== rows[0]) y += 22; marks.push({ y, section: 'Sin fecha' }); y += 30; }
+    else if (r.st.at && label !== prevLabel) { if (prevLabel !== null) y += L.yearGap; marks.push({ y, label, century: r.st.tk === 'century', row: r }); }
+    prevLabel = label;
+    const ph = r.pc.lines.length > 1 ? L.pillH2 : L.pillH;
+    const nL = r.left.length + (r.moreL ? 1 : 0), nR = r.right.length + (r.moreR ? 1 : 0);
+    r.h = Math.max(ph, nL * L.portH - 2, nR * L.portH - 2);
+    r.top = y; r.cy = y + r.h / 2; r.ph = ph;
+    r.left.forEach((p, k) => { p.y = r.cy + (k - (nL - 1) / 2) * L.portH; p.row = r; p.side = 'L'; });
+    r.right.forEach((p, k) => { p.y = r.cy + (k - (nR - 1) / 2) * L.portH; p.row = r; p.side = 'R'; });
+    y += r.h + L.rowGap;
+  }
+  const height = y + 10;
+  for (const m of marks) if (m.row) m.ty = m.row.cy;
+
+  // 4. boxes: consecutive ports of one entity share a box, so no two edges ever cross
+  const boxes = [], count = new Map();
+  for (const side of ['L', 'R']) {
+    const ports = rows.flatMap((r) => side === 'L' ? r.left : r.right);
+    const col = [];
+    let cur = null;
+    for (const p of ports) {
+      if (focal.has(p.e)) { p.lane = laneX(side, p.e); p.k = focal.get(p.e); cur = null; continue; }
+      count.set(p.e, (count.get(p.e) || 0) + 1);
+      if (!cur || cur.e !== p.e || cur.ports.length >= L.runMax || p.y - cur.ports[0].y > L.runSpan) { cur = { e: p.e, side, ports: [] }; col.push(cur); }
+      cur.ports.push(p);
+    }
+    for (const b of col) { b.want = (b.ports[0].y + b.ports[b.ports.length - 1].y) / 2; b.h = L.boxH; b.w = boxW(b.e); }
+    const ys = spread(col);
+    col.forEach((b, k) => { b.y = ys[k]; b.x = side === 'L' ? X.boxL - b.w : X.boxR; for (const p of b.ports) p.box = b; boxes.push(b); });
+  }
+  boxes.forEach((b, k) => { b.id = k; b.n = count.get(b.e); });
+  const lanes = [];
+  for (const [side, list] of [['L', laneL], ['R', laneR]]) for (const e of list) {
+    const ports = sides[side].get(e);
+    lanes.push({ e, k: focal.get(e), side, x: laneX(side, e), y1: rows[0].top + 4, y2: rows[rows.length - 1].top + rows[rows.length - 1].h - 4, ports });
+  }
+  return { rows, boxes, lanes, marks, X, pillW, width: X.width, height };
+}
+
+// ---------------------------------------------------------------------------------------
+// Drawing the layout as SVG
+// ---------------------------------------------------------------------------------------
+function drawGraph(lay) {
+  const { rows, boxes, lanes, marks, X } = lay;
+  const out = [];
+  const f = (n) => (Math.round(n * 10) / 10);
+  const bend = (x1, y1, x2, y2) => { const m = (x1 + x2) / 2; return y1 === y2 ? `H${f(x2)}` : `C${f(m)} ${f(y1)} ${f(m)} ${f(y2)} ${f(x2)} ${f(y2)}`; };
+  const curve = (x1, y1, x2, y2) => `M${f(x1)} ${f(y1)}${bend(x1, y1, x2, y2)}`;
+  out.push(`<svg xmlns="http://www.w3.org/2000/svg" width="${lay.width}" height="${lay.height}" viewBox="0 0 ${lay.width} ${lay.height}" id="graph" role="img" aria-label="Afirmaciones en orden cronológico, cada una con sus participantes y el rol de cada uno">`);
+  out.push('<defs><marker id="arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 .8 7.4 4 0 7.2z" class="g-arrow"/></marker></defs>');
+  // the time axis
+  const dated = rows.filter((r) => r.st.at);
+  if (dated.length) out.push(`<line class="g-axis" x1="${X.axis}" x2="${X.axis}" y1="${f(dated[0].cy - 13)}" y2="${f(dated[dated.length - 1].cy + 13)}"/>`);
+  for (const m of marks) {
+    if (m.section) out.push(`<text class="g-section" x="4" y="${f(m.y + 12)}">${m.section}</text><line class="g-rule" x1="0" x2="${lay.width}" y1="${f(m.y + 20)}" y2="${f(m.y + 20)}"/>`);
+    else out.push(`<text class="g-year${m.century ? ' small' : ''}" x="${X.axis - 9}" y="${f(m.ty + 4.5)}" text-anchor="end">${esc(m.label)}</text>`);
+  }
+  // the lanes of the query's entities, under everything
+  for (const ln of lanes) {
+    out.push(`<line class="g-lane k${ln.k}" x1="${ln.x}" x2="${ln.x}" y1="${f(ln.y1)}" y2="${f(ln.y2)}"/>`);
+    out.push(`<line class="g-lanehit" data-e="${ln.e}" x1="${ln.x}" x2="${ln.x}" y1="${f(ln.y1)}" y2="${f(ln.y2)}"><title>${esc(G.entities[ln.e].n)}</title></line>`);
+  }
+  for (const r of rows) {
+    const st = r.st, cy = r.cy, xr = X.pill + r.pw;
+    out.push(`<g class="g-row" data-s="${r.i}">`);
+    if (st.at) out.push(`<circle class="g-dot${st.tx ? '' : ' inferred'}" cx="${X.axis}" cy="${f(cy)}" r="3.2"><title>${st.tx ? 'Fecha escrita en la oración' : 'Fecha inferida del contexto'}: ${esc(fmtTime(st.tv))}</title></circle>`);
+    // left: whoever carries out the fact
+    for (const p of r.left) {
+      const xf = X.pill - L.fan - L.roleL;
+      out.push(`<path class="g-edge" data-s="${r.i}" data-e="${p.e}" marker-end="url(#arr)" d="${curve(xf, p.y, X.pill - 1, cy)}"/>`);
+      if (p.lane != null) out.push(`<line class="g-edge" data-s="${r.i}" data-e="${p.e}" x1="${p.lane}" x2="${xf}" y1="${f(p.y)}" y2="${f(p.y)}"/><circle class="g-lanedot k${p.k}" data-e="${p.e}" cx="${p.lane}" cy="${f(p.y)}" r="4.2"/>`);
+      else out.push(`<path class="g-edge" data-s="${r.i}" data-e="${p.e}" data-b="${p.box.id}" d="${curve(p.box.x + p.box.w, p.box.y, xf, p.y)}"/>`);
+    }
+    if (r.moreL) out.push(`<text class="g-more" x="${X.pill - L.fan - 3}" y="${f(r.cy + (r.left.length / 2) * L.portH + 4)}" text-anchor="end">y ${r.moreL} más</text>`);
+    // right: the other participants, each with its role
+    for (const p of r.right) {
+      const xf = xr + L.fan;
+      const role = clip(p.role, 'role', L.roleR);
+      out.push(`<path class="g-edge" data-s="${r.i}" data-e="${p.e}" d="${curve(xr, cy, xf, p.y)}"/>`);
+      out.push(`<text class="g-role" x="${xf + 3}" y="${f(p.y + 3.5)}">${esc(role)}${role !== p.role ? `<title>${esc(p.role)}</title>` : ''}</text>`);
+      const x1 = xf + 3 + width(role, 'role') + 4;
+      if (p.lane != null) out.push(`<line class="g-edge" data-s="${r.i}" data-e="${p.e}" x1="${f(x1)}" x2="${p.lane - 5}" y1="${f(p.y)}" y2="${f(p.y)}" marker-end="url(#arr)"/><circle class="g-lanedot k${p.k}" data-e="${p.e}" cx="${p.lane}" cy="${f(p.y)}" r="4.2"/>`);
+      else {
+        // straight to the box column, bending only in the channel before the boxes
+        const xb = Math.max(x1, X.boxR - L.channel + 8);
+        out.push(`<path class="g-edge" data-s="${r.i}" data-e="${p.e}" data-b="${p.box.id}" marker-end="url(#arr)" d="M${f(x1)} ${f(p.y)}${xb > x1 ? `H${f(xb)}` : ''}${bend(xb, p.y, p.box.x - 1, p.box.y)}"/>`);
+      }
+    }
+    if (r.moreR) out.push(`<text class="g-more" x="${xr + L.fan + 3}" y="${f(r.cy + (r.right.length / 2) * L.portH + 4)}">y ${r.moreR} más</text>`);
+    // the statement
+    const py = cy - r.ph / 2;
+    out.push(`<g class="g-pill" data-s="${r.i}" tabindex="0" role="button" aria-label="${esc(compact(st))}">` +
+      (r.n > 1 ? `<rect class="g-stack" x="${X.pill + 3}" y="${f(py + 3)}" width="${r.pw}" height="${r.ph}" rx="3"/>` : '') +
+      `<rect x="${X.pill}" y="${f(py)}" width="${r.pw}" height="${r.ph}" rx="3"/>`);
+    r.pc.lines.forEach((ln, k) => {
+      const by = r.pc.lines.length === 1 ? cy + 4.5 : py + 17 + k * 15.5;
+      for (const tk of ln) out.push(`<text class="g-${tk.c}" x="${f(X.pill + 10 + tk.x)}" y="${f(by)}">${esc(tk.t)}</text>`);
+    });
+    if (r.pc.date) out.push(`<text class="g-date" x="${xr - 9}" y="${f(r.pc.lines.length === 1 ? cy + 4 : py + 16.5 + r.pc.dateLine * 15.5)}" text-anchor="end">${esc(r.pc.date)}</text>`);
+    out.push('</g></g>');
+  }
+  // entity boxes on top
+  for (const b of boxes) {
+    const e = G.entities[b.e];
+    const name = clip(e.n, 'ent', b.w - 35);
+    out.push(`<g class="g-ent" data-e="${b.e}" data-b="${b.id}" tabindex="0" role="button" aria-label="${esc(e.n)}, ${TYPES[e.t]}"><rect x="${f(b.x)}" y="${f(b.y - b.h / 2)}" width="${b.w}" height="${b.h}" rx="11"/>` +
+      icon(e.t, f(b.x + 8), f(b.y - 6.5)) +
+      `<text x="${f(b.x + 26)}" y="${f(b.y + 4.3)}">${esc(name)}</text><title>${esc(e.n)} · ${TYPES[e.t]}${b.n > 1 ? ` · en ${b.n} afirmaciones de esta vista` : ''}</title></g>`);
+  }
+  out.push('</svg>');
+  return out.join('');
+}
+
+function drawHead(lay) {
+  const { X, lanes } = lay;
+  const H = lanes.length ? 42 : 24;
+  const out = [`<svg width="${lay.width}" height="${H}" viewBox="0 0 ${lay.width} ${H}">`];
+  const base = H - 8;
+  const hasL = lay.boxes.some((b) => b.side === 'L'), hasR = lay.boxes.some((b) => b.side === 'R');
+  if (hasL) out.push(`<text class="g-head" x="${X.boxL}" y="${base}" text-anchor="end">sujeto</text>`);
+  out.push(`<text class="g-head" x="${X.pill + 10}" y="${base}">afirmación</text>`);
+  out.push(`<text class="g-year" id="head-year" x="${X.axis - 9}" y="${base}" text-anchor="end"></text>`);
+  if (hasR) out.push(`<text class="g-head" x="${X.boxR + 8}" y="${base}">otros participantes</text>`);
+  for (const side of ['L', 'R']) {
+    const list = lanes.filter((ln) => ln.side === side);
+    list.forEach((ln, k) => {
+      const name = clip(G.entities[ln.e].n, 'year', 230);
+      // the lane nearest the statements is labelled towards them, the others away from them
+      const inner = k === 0;
+      const away = side === 'L' ? !inner || list.length === 1 : inner && list.length > 1 ? false : true;
+      const tx = (side === 'L') === away ? ln.x - 7 : ln.x + 7;
+      out.push(`<text class="g-headlane k${ln.k}" data-e="${ln.e}" x="${tx}" y="13" text-anchor="${(side === 'L') === away ? 'end' : 'start'}">${esc(name)}</text>`);
+      out.push(`<line class="g-lane k${ln.k}" x1="${ln.x}" x2="${ln.x}" y1="6" y2="${H}"/>`);
+    });
+  }
+  out.push('</svg>');
+  return out.join('');
+}
+
+/** A statement in the report's notation: nombrar {sujeto: X, objeto: Y, atributo: «ministro»}, 1924 */
+function compact(st) {
+  const args = st.a.map((a) => `${a[0]}: ${a[1] >= 0 ? G.entities[a[1]].n : '«' + a[2] + '»'}`).join(', ');
+  return `${st.p} {${args}}${st.tv ? ', ' + fmtTime(st.tv) : ''}`;
+}
+
+// ---------------------------------------------------------------------------------------
+// The time histogram: how the result spreads over time, and the control of the period
+// ---------------------------------------------------------------------------------------
+function drawHist(ids, all) {
+  // `all`: the result without the period condition (context); `ids`: the result itself.
+  const years = [];
+  let undated = 0;
+  for (const i of all) { const st = G.statements[i]; if (st.at) years.push(st.at[0]); else undated++; }
+  if (!years.length) return { html: '', undated };
+  years.sort((a, b) => a - b);
+  // Outliers (a handful of statements centuries away) would flatten the scale: keep 1st to 99th centile, clamp the rest.
+  let lo = years[Math.floor(years.length * 0.01)], hi = years[Math.min(years.length - 1, Math.ceil(years.length * 0.99))];
+  if (state.from != null) lo = Math.min(lo, state.from);
+  if (state.to != null) hi = Math.max(hi, state.to);
+  const span = Math.max(1, hi - lo + 1);
+  const step = [1, 2, 5, 10, 20, 25, 50, 100].find((s) => span / s <= 130) || 100;
+  lo = Math.floor(lo / step) * step; hi = Math.ceil((hi + 1) / step) * step;
+  const nb = Math.max(1, Math.round((hi - lo) / step));
+  const bins = new Array(nb).fill(0), inb = new Array(nb).fill(0);
+  const bin = (y) => Math.max(0, Math.min(nb - 1, Math.floor((y - lo) / step)));
+  for (const y of years) bins[bin(y)]++;
+  for (const i of ids) { const st = G.statements[i]; if (st.at) inb[bin(st.at[0])]++; }
+  const W = 1000, H = 74, top = 6, base = 54, max = Math.max(...bins);
+  const bw = W / nb, out = [`<svg class="hist" id="hist" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" data-lo="${lo}" data-hi="${hi}" data-step="${step}" data-nb="${nb}">`];
+  const tw = Math.min(24, Math.max(1.5, bw - Math.min(2, bw * 0.25)));
+  for (let k = 0; k < nb; k++) {
+    if (!bins[k]) continue;
+    const hgt = Math.max(2, (bins[k] / max) * (base - top));
+    const x = k * bw + (bw - tw) / 2;
+    out.push(`<rect class="b" x="${x.toFixed(2)}" y="${(base - hgt).toFixed(1)}" width="${tw.toFixed(2)}" height="${hgt.toFixed(1)}"/>`);
+    if (inb[k]) { const h2 = Math.max(2, (inb[k] / max) * (base - top)); out.push(`<rect class="b in" x="${x.toFixed(2)}" y="${(base - h2).toFixed(1)}" width="${tw.toFixed(2)}" height="${h2.toFixed(1)}"/>`); }
+  }
+  out.push(`<line class="axis" x1="0" x2="${W}" y1="${base + 0.5}" y2="${base + 0.5}" vector-effect="non-scaling-stroke"/>`);
+  if (state.from != null || state.to != null) {
+    const a = ((Math.max(lo, state.from ?? lo) - lo) / (hi - lo)) * W, b = ((Math.min(hi, (state.to ?? hi - 1) + 1) - lo) / (hi - lo)) * W;
+    out.push(`<rect class="brush" x="${a.toFixed(1)}" y="${top - 4}" width="${Math.max(2, b - a).toFixed(1)}" height="${base - top + 5}" vector-effect="non-scaling-stroke"/>`);
+  }
+  out.push('<rect class="hover" id="hist-hover" y="2" height="53" width="0"/></svg>');
+  // tick labels as HTML under the svg (the svg stretches; text must not)
+  const tickStep = [1, 2, 5, 10, 20, 25, 50, 100, 200, 500].find((s) => (hi - lo) / s <= 12) || 500;
+  const ticks = [];
+  for (let y = Math.ceil(lo / tickStep) * tickStep; y <= hi; y += tickStep) ticks.push(`<span style="left:${(((y - lo) / (hi - lo)) * 100).toFixed(2)}%">${y}</span>`);
+  return { html: out.join('') + `<div class="hist-ticks">${ticks.join('')}</div>`, undated, lo, hi, step, bins, inb };
+}
+
+// ---------------------------------------------------------------------------------------
+// Rendering the page
+// ---------------------------------------------------------------------------------------
+let current = { ids: [], lay: null };
+const EXAMPLES = [
+  ['Pedro Aguirre Cerda', 'una vida armada desde 43 minisitios', (s) => { s.ents = [{ e: find('Pedro Aguirre Cerda', 'PERSON'), role: null }]; }],
+  ['Gabriela Mistral y Pedro Aguirre Cerda', 'lo que el corpus dice de ambos', (s) => { s.ents = [{ e: find('Gabriela Mistral', 'PERSON'), role: null }, { e: find('Pedro Aguirre Cerda', 'PERSON'), role: null }]; }],
+  ['Quién nombró a quién, 1920–1940', 'un predicado y un período', (s) => { s.preds = [G.predicates.findIndex((p) => p[0] === 'nombrar' && p[2] > 100)]; s.from = 1920; s.to = 1940; }],
+  ['Quiénes estudiaron en el Instituto Nacional', 'una entidad en un rol', (s) => { s.ents = [{ e: find('Instituto Nacional', 'ORG'), role: 'en' }]; s.preds = [G.predicates.findIndex((p) => p[0] === 'estudiar' && p[2] > 100)]; }],
+  ['1891', 'un año, en todos los minisitios', (s) => { s.from = 1891; s.to = 1891; }],
+  ['El minisitio de Pedro Aguirre Cerda', 'el grafo de un texto', (s) => { s.srcs = [G.sources.findIndex((x) => x[0] === 'Pedro Aguirre Cerda (1879-1941)')]; }],
+  ['Neruda en la década de 1920', 'una entidad y un período', (s) => { s.ents = [{ e: find('Pablo Neruda', 'PERSON'), role: null }]; s.from = 1920; s.to = 1929; }],
+  ['Hechos con tres o más participantes sobre el Frente Popular', 'lo que una tripleta no puede contener', (s) => { s.ents = [{ e: find('Frente Popular', 'ORG'), role: null }]; s.nary = true; }],
+];
+function find(name, type) {
+  let best = -1;
+  G.entities.forEach((e, i) => { if ((e.n === name || e.a.includes(name)) && (!type || e.t === type) && (best < 0 || e.deg > G.entities[best].deg)) best = i; });
+  return best;
+}
+function exampleHash(fn) {
+  const keep = state; state = blank(); fn(state);
+  const q = new URLSearchParams();
+  for (const x of state.ents) q.append('e', G.entities[x.e].k + (x.role ? '~' + x.role : ''));
+  if (state.from != null) q.set('desde', state.from);
+  if (state.to != null) q.set('hasta', state.to);
+  for (const p of state.preds) q.append('p', p);
+  for (const s of state.srcs) q.append('fuente', G.sources[s][0]);
+  if (state.nary) q.set('participantes', '3');
+  state = keep;
+  return '#' + q.toString();
+}
+
+function title() {
+  const s = state, parts = [];
+  if (s.ents.length) parts.push(s.ents.map((x) => G.entities[x.e].n + (x.role ? ` (${x.role})` : '')).join(s.any ? ' o ' : s.ents.length > 2 ? ' · ' : ' y ') + (s.ents.length > 2 && !s.any ? ' (entre ellas)' : ''));
+  if (s.preds.length) parts.push(s.preds.map((p) => `«${G.predicates[p][0]}»`).join(' o '));
+  if (s.srcs.length) parts.push((s.srcs.length > 1 ? 'Minisitios ' : 'Minisitio ') + s.srcs.map((x) => `«${G.sources[x][1]}»`).join(' o '));
+  if (s.text) parts.push(`oraciones con «${s.text}»`);
+  if (s.from != null || s.to != null) parts.push(s.from === s.to ? String(s.from) : `${s.from ?? '…'}–${s.to ?? '…'}`);
+  if (!parts.length && s.types.length) parts.push('Afirmaciones');
+  return parts.join(' · ') || 'Afirmaciones';
+}
+
+/** Statements that say the same of the same participants at the same time, from different
+    sentences, are drawn once: one row, which knows every sentence behind it. */
+function foldSame(ids) {
+  const groups = new Map();
+  for (const i of ids) {
+    const st = G.statements[i];
+    const key = st.pc + '|' + st.p + '|' + (st.tv || '') + '|' + st.a.map((a) => a[0] + ':' + (a[1] >= 0 ? a[1] : '«' + fold(a[2]))).sort().join(',');
+    if (!groups.has(key)) groups.set(key, []);
+    groups.get(key).push(i);
+  }
+  return [...groups.values()];
+}
+
+/** When the entities of the query never meet in one statement: the entities each of them
+    shares statements with, which is how they are connected in the graph. */
+function bridges() {
+  if (state.any || state.ents.length !== 2) return '';
+  const [a, b] = state.ents.map((x) => x.e);
+  const near = (e) => { const m = new Map(); for (const i of G.byEntity[e]) for (const o of G.statements[i].ents) if (o !== e) m.set(o, (m.get(o) || 0) + 1); return m; };
+  const na = near(a), nb = near(b);
+  const both = [...na.keys()].filter((k) => nb.has(k) && !state.ents.some((x) => x.e === k))
+    .map((k) => [k, na.get(k), nb.get(k)]).sort((x, y) => Math.min(y[1], y[2]) - Math.min(x[1], x[2]) || G.entities[x[0]].deg - G.entities[y[0]].deg).slice(0, 12);
+  if (!both.length) return '';
+  const A = G.entities[a].n, B = G.entities[b].n;
+  return `<h2>${esc(A)} y ${esc(B)} no comparten ninguna afirmación${hasQuery({ ...state, ents: [] }) ? ' con estos filtros' : ''}. Las conectan:</h2>
+    <ul>${both.map(([k, x, y]) => `<li><a href="#e=${G.entities[a].k}&e=${G.entities[b].k}&e=${G.entities[k].k}">${esc(G.entities[k].n)}<span>${fmt(x)} con ${esc(A)} · ${fmt(y)} con ${esc(B)}</span></a></li>`).join('')}</ul>
+    <p class="d-hint">O vea las afirmaciones de <a href="#e=${G.entities[a].k}&e=${G.entities[b].k}&modo=cualquiera">cualquiera de las dos</a>.</p>`;
+}
+
+function render() {
+  const canvas = $('#canvas'), summary = $('#summary');
+  renderFilters();
+  const ex = $('#explorer');
+  ex.classList.toggle('landing', !hasQuery());
+  if (!hasQuery()) {
+    const all = G.statements.map((_, i) => i);
+    const hist = drawHist(all, all);
+    current = { ids: [], lay: null, hist };
+    summary.innerHTML = '';
+    summary.style.display = 'none';
+    canvas.innerHTML = `<div class="empty"><h1>Explorar el grafo</h1>
+      <p>Busque una persona, una institución, una obra o un lugar. El resultado es la parte del grafo que le corresponde: sus afirmaciones en orden cronológico, cada una con sus participantes y a un clic de su oración.</p>
+      <div class="search big"><input class="input" id="q" type="search" placeholder="Buscar una persona, institución, obra, lugar…" autocomplete="off" aria-label="Buscar una entidad por cualquiera de sus nombres"><div class="suggest" id="suggest" hidden></div></div>
+      <h2>Por ejemplo</h2>
+      <ul>${EXAMPLES.map(([t, d, fn]) => `<li><a href="${exampleHash(fn)}">${esc(t)}<span>${esc(d)}</span></a></li>`).join('')}</ul>
+      <h2>O elija un período</h2>
+      <div class="hist-wrap">${hist.html}</div>
+      <p class="d-hint">Las ${fmt(all.length)} afirmaciones del grafo en el tiempo. Arrastre sobre el gráfico para elegir un período.</p></div>`;
+    renderDetail();
+    return;
+  }
+  summary.style.display = '';
+  ex.classList.toggle('no-detail', !(state.sel || state.help));
+  const ids = evaluate();
+  const groups = foldSame(ids);
+  const shown = groups.slice(0, state.shown);
+  const lay = layout(shown, state.ents.map((x) => x.e), Math.max(560, $('#canvas').clientWidth - 24));
+  current = { ids, groups, lay, shown, groupOf: new Map() };
+  for (const g of groups) for (const i of g) current.groupOf.set(i, g);
+  const srcs = new Set(ids.map((i) => G.statements[i].src));
+  const hist = drawHist(ids, evaluate('time'));
+  const years = ids.map((i) => G.statements[i]).filter((st) => st.at);
+  const exact = years.filter((st) => st.tk !== 'century');
+  const undatedShown = ids.length - years.length;
+  const range = exact.length ? (exact[0].at[0] === exact[exact.length - 1].at[0] ? String(exact[0].at[0]) : `${exact[0].at[0]}–${exact[exact.length - 1].at[0]}`) : '';
+  summary.innerHTML = `<h1>${esc(title())}</h1>
+    <div class="sub"><span>${!ids.length ? 'Ninguna afirmación' : `${fmt(ids.length)} ${ids.length === 1 ? 'afirmación' : 'afirmaciones'} de ${fmt(srcs.size)} ${srcs.size === 1 ? 'minisitio' : 'minisitios'}`}${range ? ' · ' + range : ''}${undatedShown ? ` · ${fmt(undatedShown)} sin fecha` : ''}</span>
+      ${state.from != null || state.to != null ? '<button id="clear-time">Ver todo el período</button>' : ''}${ids.length ? '<button id="help">¿Cómo se lee?</button>' : ''}</div>
+    <div class="hist-wrap">${hist.html}</div>`;
+  if (!ids.length) {
+    canvas.innerHTML = `<div class="empty"><p>Ninguna afirmación cumple todos los filtros. Quite alguno para ampliar la búsqueda.</p>${bridges()}</div>`;
+  } else {
+    const rest = groups.length - shown.length;
+    const upTo = shown[shown.length - 1] && G.statements[shown[shown.length - 1][0]].at;
+    canvas.innerHTML = `<div class="colhead">${drawHead(lay)}</div>${drawGraph(lay)}<div class="pager">${rest > 0
+      ? `Hasta aquí, las primeras ${fmt(shown.reduce((n, g) => n + g.length, 0))} de ${fmt(ids.length)} afirmaciones${upTo ? ` (hasta ${upTo[0]})` : ''}. <button class="btn small" id="more">Mostrar las siguientes</button>`
+      : `${fmt(ids.length)} ${ids.length === 1 ? 'afirmación' : 'afirmaciones'}`}</div>`;
+  }
+  current.hist = hist;
+  headYear();
+  applySelection();
+  renderDetail();
+  const sel = $('#graph .g-pill.sel, #graph .g-ent.sel');
+  if (sel) {
+    const c = $('#canvas'), r = sel.getBoundingClientRect(), cr = c.getBoundingClientRect();
+    if (r.top < cr.top + 60 || r.bottom > cr.bottom - 20) c.scrollTop += r.top - cr.top - cr.height / 3;
+  }
+}
+
+// ---- filters panel ---------------------------------------------------------------------
+let showAll = {}, moreOpen = false;
+function facetCount(ids, keyOf) {
+  const m = new Map();
+  for (const i of ids) for (const k of keyOf(G.statements[i])) m.set(k, (m.get(k) || 0) + 1);
+  return [...m.entries()].sort((a, b) => b[1] - a[1]);
+}
+function facetHtml(name, rows, label, isOn, max = 7) {
+  if (!rows.length) return '<p class="d-hint">Ninguno con estos filtros.</p>';
+  const top = rows[0][1];
+  const shown = showAll[name] ? rows.slice(0, 40) : rows.slice(0, max);
+  return `<ul class="facet">${shown.map(([k, c]) => `<li class="${isOn(k) ? 'on' : ''}"><button class="v" data-facet="${name}" data-k="${esc(k)}">${label(k)}</button><span class="c">${fmt(c)}</span><span class="bar"><i style="width:${Math.max(2, (c / top) * 100).toFixed(1)}%"></i></span></li>`).join('')}</ul>` +
+    (rows.length > max ? `<button class="more-link" data-more="${name}">${showAll[name] ? 'Ver menos' : `Ver más (${fmt(rows.length)})`}</button>` : '');
+}
+function renderFilters() {
+  const s = state, el = $('#filters');
+  if (!hasQuery()) { el.innerHTML = ''; return; }     // the start page has its own search
+  const focal = new Set(s.ents.map((x) => x.e));
+  const active = hasQuery();
+  const ids = active ? evaluate() : [];
+  const keepFocus = document.activeElement && document.activeElement.id === 'q' ? $('#q').value : null;
+  let html = `<div class="f-block"><div class="f-label"><span>Entidades</span>${active ? '<button id="reset">Limpiar todo</button>' : ''}</div>
+    <div class="search"><input class="input" id="q" type="search" placeholder="${s.ents.length >= 3 ? 'Hasta tres entidades' : s.ents.length ? 'Añadir otra entidad…' : 'Buscar una persona, obra, lugar…'}" ${s.ents.length >= 3 ? 'disabled' : ''} autocomplete="off" aria-label="Buscar una entidad por cualquiera de sus nombres"><div class="suggest" id="suggest" hidden></div></div>`;
+  if (s.ents.length) {
+    html += `<div class="chips">${s.ents.map((x, k) => {
+      const e = G.entities[x.e];
+      const roles = facetCount(evaluateFor(x.e), (st) => st.a.filter((a) => a[1] === x.e).map((a) => a[0])).slice(0, 9);
+      return `<div class="chip k${k}">${icon(e.t)}<b title="${esc(e.n)}">${esc(e.n)}</b><button data-rm="${k}" aria-label="Quitar ${esc(e.n)}">×</button>
+        <select data-role="${k}" aria-label="Rol de ${esc(e.n)}"><option value="">en cualquier rol</option>${roles.map(([r, c]) => `<option value="${esc(r)}"${x.role === r ? ' selected' : ''}>como ${esc(r)} (${c})</option>`).join('')}</select></div>`;
+    }).join('')}</div>`;
+    if (s.ents.length > 1) html += `<div class="seg" role="group" aria-label="Cómo se combinan las entidades"><button class="${s.any ? '' : 'on'}" data-any="0" title="Las afirmaciones que reúnen al menos a dos de ellas">entre ellas</button><button class="${s.any ? 'on' : ''}" data-any="1" title="Las afirmaciones en que participa cualquiera de ellas">de cualquiera</button></div>`;
+  }
+  html += '</div>';
+  html += `<div class="f-block"><div class="f-label"><span>Período</span>${s.from != null || s.to != null ? '<button id="clear-time2">Quitar</button>' : ''}</div>
+    <div class="years"><input class="input" id="from" type="number" placeholder="desde" value="${s.from ?? ''}" aria-label="Desde el año"><span>–</span><input class="input" id="to" type="number" placeholder="hasta" value="${s.to ?? ''}" aria-label="Hasta el año"></div>
+    <label class="check"><input type="checkbox" id="undated" ${s.undated ? 'checked' : ''} ${s.from != null || s.to != null ? 'disabled' : ''}> Incluir afirmaciones sin fecha</label></div>`;
+  if (active) {
+    const predRows = facetCount(evaluate('preds'), (st) => st.pc >= 0 ? [st.pc] : []);
+    html += `<div class="f-block"><div class="f-label"><span>Predicado</span>${s.preds.length ? '<button data-clear="preds">Quitar</button>' : ''}</div>${facetHtml('preds', predRows, (k) => `<span><i>${esc(G.predicates[k][0])}</i></span>`, (k) => s.preds.includes(+k))}</div>`;
+    const coRows = facetCount(ids, (st) => st.ents.filter((e) => !focal.has(e)));
+    html += `<div class="f-block"><div class="f-label"><span>${s.ents.length ? 'Con quién o con qué' : 'Entidades que participan'}</span></div>${facetHtml('co', coRows, (k) => `${icon(G.entities[k].t)}<span>${esc(G.entities[k].n)}</span>`, () => false)}</div>`;
+    const typeRows = facetCount(evaluate('types'), (st) => [...new Set(st.ents.filter((e) => !focal.has(e)).map((e) => G.entities[e].t))]);
+    html += `<div class="f-block"><div class="f-label"><span>Tipo de participante</span>${s.types.length ? '<button data-clear="types">Quitar</button>' : ''}</div>${facetHtml('types', typeRows, (k) => `${icon(k)}<span>${TYPES_PL[k]}</span>`, (k) => s.types.includes(k), 7)}</div>`;
+    const srcRows = facetCount(evaluate('srcs'), (st) => [st.src]);
+    html += `<div class="f-block"><div class="f-label"><span>Minisitio</span>${s.srcs.length ? '<button data-clear="srcs">Quitar</button>' : ''}</div>${facetHtml('srcs', srcRows, (k) => `<span>${esc(G.sources[k][1])}</span>`, (k) => s.srcs.includes(+k), 6)}</div>`;
+  }
+  html += `<details class="more" ${moreOpen || s.part != null || s.nary || s.text ? 'open' : ''}><summary>Más filtros</summary>
+    <div class="f-block"><div class="f-label"><span>Texto de la oración</span></div><input class="input" id="text" type="search" placeholder="palabras de la oración" value="${esc(s.text)}"></div>
+    <div class="f-block"><div class="f-label"><span>Parte del minisitio</span></div>
+      <div class="seg"><button class="${s.part == null ? 'on' : ''}" data-part="">ambas</button><button class="${s.part === 0 ? 'on' : ''}" data-part="0">presentación</button><button class="${s.part === 1 ? 'on' : ''}" data-part="1">cronología</button></div></div>
+    <div class="f-block"><label class="check"><input type="checkbox" id="nary" ${s.nary ? 'checked' : ''}> Solo con tres o más participantes</label></div>
+  </details>`;
+  el.innerHTML = html;
+  if (keepFocus !== null) { const q = $('#q'); q.value = keepFocus; q.focus(); }
+}
+/** The statements of one entity under every other condition (to count the roles it plays). */
+function evaluateFor(e) {
+  const keep = state.ents;
+  state.ents = keep.map((x) => x.e === e ? { e, role: null } : x);
+  const ids = evaluate();
+  state.ents = keep;
+  return ids;
+}
+
+function suggest(q) {
+  const box = $('#suggest');
+  const f = fold(q.trim());
+  if (f.length < 2) { box.hidden = true; return; }
+  const hits = [];
+  for (const e of G.entities) {
+    const at = e.f.indexOf(f);
+    if (at < 0) continue;
+    const score = (e.fn === f ? 0 : e.fn.startsWith(f) ? 1 : e.fn.includes(f) ? 2 : 3);
+    hits.push([score, -e.deg, e]);
+  }
+  hits.sort((a, b) => a[0] - b[0] || a[1] - b[1]);
+  const top = hits.slice(0, 9).map((h) => h[2]);
+  box.innerHTML = top.map((e) => {
+    const ys = G.byEntity[e.i].map((i) => G.statements[i]).filter((st) => st.at);
+    const span = ys.length ? (ys[0].at[0] === ys[ys.length - 1].at[0] ? String(ys[0].at[0]) : `${ys[0].at[0]}–${ys[ys.length - 1].at[0]}`) : 'sin fecha';
+    const alias = e.fn.includes(f) ? '' : (e.a.find((a) => fold(a).includes(f)) || '');
+    return `<button data-pick="${e.i}">${icon(e.t)}<span class="s-name">${esc(e.n)}${alias ? ` <span class="d-hint">(«${esc(alias)}»)</span>` : ''}</span><span class="s-n">${fmt(e.deg)} afirm. · ${span}</span>
+      <span class="s-d">${TYPES[e.t]}${e.d ? ' · ' + esc(e.d) : ''}</span></button>`;
+  }).join('') + `<button class="s-text" data-text="${esc(q.trim())}">Buscar «${esc(q.trim())}» en el texto de las oraciones</button>`;
+  box.hidden = false;
+}
+
+// ---- detail panel ----------------------------------------------------------------------
+function renderDetail() {
+  const el = $('#detail'), ex = $('#explorer');
+  const sel = state.sel;
+  if (!sel) {
+    if (!hasQuery() || !state.help) { ex.classList.add('no-detail'); el.innerHTML = ''; return; }
+    ex.classList.remove('no-detail');
+    el.innerHTML = howToRead();
+    return;
+  }
+  ex.classList.remove('no-detail');
+  el.innerHTML = sel.s != null ? statementDetail(G.statements[sel.s]) : entityDetail(G.entities[sel.e]);
+  el.scrollTop = 0;
+}
+function howToRead() {
+  const mark = (svg, text) => `<dt>${svg}</dt><dd>${text}</dd>`;
+  return `<div class="how"><div class="d-kind"><span>Cómo se lee</span><button data-close aria-label="Cerrar">×</button></div>
+    <dl class="how-marks">
+      ${mark(`<svg width="112" height="26" viewBox="0 0 112 26"><g class="g-pill"><rect x=".5" y=".5" width="111" height="25" rx="3"/><text class="g-pred" x="9" y="17.5">nombrar</text><text class="g-date" x="103" y="17" text-anchor="end">1924</text></g></svg>`, 'una afirmación')}
+      ${mark(`<svg width="112" height="24" viewBox="0 0 112 24"><g class="g-ent"><rect x=".5" y="1" width="111" height="22" rx="11"/>${icon('PERSON', 8, 5.5)}<text x="26" y="16.3">una persona</text></g></svg>`, 'una entidad; el icono dice su tipo')}
+      ${mark(`<svg width="112" height="18" viewBox="0 0 112 18"><defs><marker id="arr-how" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 .8 7.4 4 0 7.2z" class="g-arrow"/></marker></defs><path class="g-edge" d="M2 9H14"/><text class="g-role" x="18" y="12.5">atributo</text><path class="g-edge" marker-end="url(#arr-how)" d="M74 9H110"/></svg>`, 'un participante, con su rol')}
+      ${mark(`<svg width="112" height="26" viewBox="0 0 112 26"><line class="g-lane" x1="56" x2="56" y1="2" y2="24"/><circle class="g-lanedot" cx="56" cy="13" r="4.2"/></svg>`, 'una entidad que usted buscó')}
+    </dl>
+    <p>Cada fila es una <b>afirmación</b> del grafo: lo que una oración de Memoria Chilena dice. Las filas van en orden cronológico; el año está en el margen.</p>
+    <dl class="how-list">
+      <dt>A la izquierda</dt><dd>el sujeto: quien realiza el hecho.</dd>
+      <dt>Al centro</dt><dd>la afirmación: su predicado en cursiva y, si los tiene, sus literales, que son fragmentos del texto «entre comillas».</dd>
+      <dt>A la derecha</dt><dd>los demás participantes. Cada arista lleva su rol: <i>objeto</i>, <i>atributo</i> o la preposición con que el texto lo introduce (<i>en</i>, <i>de</i>, <i>por</i>…).</dd>
+    </dl>
+    <p>Las entidades que usted buscó son <b>líneas de color</b> que recorren el dibujo, con un punto en cada afirmación en que participan: a la izquierda cuando realizan el hecho, a la derecha cuando participan de otro modo.</p>
+    <p>Apunte a una afirmación para leer su oración; haga clic para ver el detalle. Un clic en una entidad muestra su ficha, y dos, la explora.</p>
+    <h3>Tipos de entidad</h3>
+    <div class="legend">${Object.keys(TYPES).map((t) => `<span>${icon(t)}${TYPES[t]}</span>`).join('')}</div>
+    <h3>Otras marcas</h3>
+    <p><svg width="12" height="10" style="vertical-align:-1px"><circle class="g-dot" cx="5" cy="5" r="3.2"/></svg> fecha escrita en la oración &nbsp; <svg width="12" height="10" style="vertical-align:-1px"><circle class="g-dot inferred" cx="5" cy="5" r="3.2"/></svg> fecha inferida del contexto</p>
+    <p><b>×2</b> dos oraciones afirman lo mismo; el detalle las muestra todas.</p>
+  </div>`;
+}
+function sentenceHtml(st) {
+  const u = G.units[st.u], src = G.sources[u[0]];
+  const href = `${READER}/fuentes/${encodeURIComponent(src[0])}?parte=${u[1] ? 'cronologia' : 'presentacion'}&desde=${u[2]}&hasta=${u[3]}`;
+  return `<blockquote class="d-quote">${esc(u[4])}</blockquote>
+    <p class="d-src">${u[1] ? 'Cronología' : 'Presentación'} de <a href="${esc(src[2])}" target="_blank" rel="noreferrer">${esc(src[1])}</a>, Memoria Chilena, Biblioteca Nacional de Chile. CC BY-SA 3.0.
+      <a href="${esc(href)}" target="_blank" rel="noreferrer">Ver en el texto</a> · <button class="more-link" style="padding:0;font-size:inherit" data-src="${u[0]}">Ver el grafo de este minisitio</button></p>`;
+}
+function statementDetail(st) {
+  const pred = st.pc >= 0 ? G.predicates[st.pc] : null;
+  const kinds = { date: 'fecha', year: 'año', period: 'período', century: 'siglo', unknown: 'ocurrió, pero el texto no dice cuándo', atemporal: 'sin ubicación temporal' };
+  const group = (current.groupOf && current.groupOf.get(st.i)) || [st.i];
+  const others = versions(st).filter((o) => !group.includes(o.i));
+  return `<div class="d-kind"><span>Afirmación</span><button data-close aria-label="Cerrar">×</button></div>
+    <p class="d-compact"><em>${esc(st.p)}</em> {${st.a.map((a) => `${esc(a[0])}: ${a[1] >= 0 ? esc(G.entities[a[1]].n) : '«' + esc(a[2]) + '»'}`).join(', ')}}${st.tv ? ', ' + esc(fmtTime(st.tv)) : ''}</p>
+    <h3>${group.length > 1 ? `Las ${group.length} oraciones que lo afirman` : 'La oración de la que proviene'}</h3>
+    ${group.map((i) => sentenceHtml(G.statements[i])).join('')}
+    <h3>Participantes</h3>
+    <table class="d-args">${st.a.map((a) => a[1] >= 0
+      ? `<tr><td>${esc(a[0])}</td><td><button data-sel-e="${a[1]}">${esc(G.entities[a[1]].n)}</button><span class="as">${TYPES[G.entities[a[1]].t]}${a[2] && a[2] !== G.entities[a[1]].n ? ` · en este texto, «${esc(a[2])}»` : ''}</span></td></tr>`
+      : `<tr><td>${esc(a[0])}</td><td class="lit">«${esc(a[2])}»<span class="as" style="font-family:var(--sans)">literal: un fragmento del texto</span></td></tr>`).join('')}</table>
+    <h3>Predicado y tiempo</h3>
+    <dl class="d-meta">
+      ${st.pt ? `<dt>En el texto</dt><dd>«${esc(st.pt)}»</dd>` : ''}
+      <dt>Normalizado</dt><dd><i>${esc(st.p)}</i></dd>
+      ${pred ? `<dt>Canónico</dt><dd><button class="more-link" style="padding:0;font-size:inherit" data-pred="${st.pc}" title="Filtrar por este predicado"><i>${esc(pred[0])}</i></button> <span class="d-hint">(${fmt(pred[2])} afirmaciones)</span>${pred[1] ? `<br><span class="d-hint">${esc(pred[1])}</span>` : ''}</dd>` : ''}
+      <dt>Tiempo</dt><dd>${st.tv ? esc(fmtTime(st.tv)) : '—'} <span class="d-hint">(${kinds[st.tk] || st.tk || ''}${st.ts ? (st.tx ? '; escrito en la oración' : '; inferido del contexto') : ''})</span></dd>
+    </dl>
+    ${others.length ? `<h3>El mismo hecho en otras oraciones</h3><ul class="d-list">${others.map((o) => `<li><button data-sel-s="${o.i}">${esc(G.sources[o.src][1])}</button><span>${o.tv ? esc(fmtTime(o.tv)) : 'sin fecha'}${differs(st, o) ? ' · otra fecha' : ''}</span></li>`).join('')}</ul>
+      <p class="d-hint">Afirmaciones con el mismo predicado canónico y los mismos participantes en los mismos roles.</p>` : ''}
+    <details class="d-more"><summary>Más detalles</summary><dl class="d-meta" style="margin-top:8px">
+      <dt>Confianza</dt><dd>${st.c != null ? String(st.c).replace('.', ',') : '—'}</dd>
+      ${st.no ? `<dt>Nota del modelo</dt><dd>${esc(st.no)}</dd>` : ''}
+      ${st.an.length ? `<dt>Anomalías</dt><dd>${st.an.map(esc).join('<br>')}</dd>` : ''}
+      <dt>Identificador</dt><dd><code>${st.id}</code></dd></dl></details>`;
+}
+/** Other statements of the same fact: same canonical predicate, same entities in the same roles. */
+function versions(st) {
+  const key = (x) => x.a.filter((a) => a[1] >= 0).map((a) => a[0] + '|' + a[1]).sort().join(',');
+  const k = key(st);
+  if (!st.ents.length) return [];
+  const pool = st.ents.map((e) => G.byEntity[e]).sort((a, b) => a.length - b.length)[0];
+  return pool.map((i) => G.statements[i]).filter((o) => o !== st && o.pc === st.pc && key(o) === k && o.u !== st.u);
+}
+function differs(a, b) {
+  if (!a.ts || !b.ts) return false;
+  const n = (d) => d[0] * 10000 + d[1] * 100 + d[2];
+  return n(a.te || a.ts) < n(b.ts) || n(b.te || b.ts) < n(a.ts);
+}
+function entityDetail(e) {
+  const sts = G.byEntity[e.i].map((i) => G.statements[i]);
+  const dated = sts.filter((st) => st.at);
+  const co = facetCount(G.byEntity[e.i], (st) => st.ents.filter((x) => x !== e.i)).slice(0, 10);
+  const roles = facetCount(G.byEntity[e.i], (st) => st.a.filter((a) => a[1] === e.i).map((a) => a[0])).slice(0, 6);
+  const inView = current.ids.filter((i) => G.statements[i].ents.includes(e.i)).length;
+  const isFocal = state.ents.some((x) => x.e === e.i);
+  const same = G.entities.filter((o) => o !== e && o.fn === e.fn);
+  return `<div class="d-kind"><span>${TYPES[e.t]}</span><button data-close aria-label="Cerrar">×</button></div>
+    <h2>${esc(e.n)}</h2>
+    ${e.a.length ? `<p class="d-alias">También: ${e.a.slice(0, 8).map((a) => '«' + esc(a) + '»').join(', ')}${e.a.length > 8 ? '…' : ''}</p>` : ''}
+    <p class="d-hint">${fmt(e.deg)} ${e.deg === 1 ? 'afirmación' : 'afirmaciones'} en ${fmt(e.m)} ${e.m === 1 ? 'minisitio' : 'minisitios'}${dated.length ? ` · ${dated[0].at[0]}–${dated[dated.length - 1].at[0]}` : ''}${!isFocal && current.ids.length ? ` · ${fmt(inView)} en esta vista` : ''}</p>
+    <div class="d-actions">
+      ${isFocal ? '' : `<button class="btn small primary" data-go="${e.i}">Explorar esta entidad</button>`}
+      ${!isFocal && state.ents.length && state.ents.length < 3 ? `<button class="btn small" data-add="${e.i}">Ver junto a ${esc(state.ents.map((x) => G.entities[x.e].n).join(' y '))}</button>` : ''}
+    </div>
+    ${e.d ? `<h3>Descripción en el inventario de un minisitio</h3><p style="margin:0">${esc(e.d)}</p><p class="d-hint">La escribió el modelo al leer un texto: sirve para reconocer a la entidad y no es una afirmación del grafo.</p>` : ''}
+    ${same.length ? `<h3>Otras entidades con este nombre</h3><ul class="d-list">${same.map((o) => `<li><button data-sel-e="${o.i}">${esc(o.n)} · ${TYPES[o.t]}</button><span>${fmt(o.deg)}</span></li>`).join('')}</ul>` : ''}
+    <h3>Roles que cumple</h3>
+    <ul class="d-list">${roles.map(([r, c]) => `<li><span style="font-family:var(--mono);font-size:.78rem;color:var(--ink-2)">${esc(r)}</span><span>${fmt(c)}</span></li>`).join('')}</ul>
+    <h3>Con quién o con qué aparece</h3>
+    <ul class="d-list">${co.map(([k, c]) => `<li><button data-pair="${e.i},${k}">${esc(G.entities[k].n)}</button><span>${fmt(c)}</span></li>`).join('')}</ul>`;
+}
+
+// ---- selection and hover ----------------------------------------------------------------
+function applySelection() {
+  const svg = $('#graph');
+  if (!svg) return;
+  svg.querySelectorAll('.sel').forEach((n) => n.classList.remove('sel'));
+  const sel = state.sel;
+  if (!sel) return;
+  if (sel.s != null) {
+    const row = (current.groupOf.get(sel.s) || [sel.s])[0];
+    svg.querySelectorAll(`.g-pill[data-s="${row}"], .g-edge[data-s="${row}"]`).forEach((n) => n.classList.add('sel'));
+  } else {
+    svg.querySelectorAll(`.g-ent[data-e="${sel.e}"]`).forEach((n) => n.classList.add('sel'));
+    svg.querySelectorAll(`.g-edge[data-e="${sel.e}"]`).forEach((n) => n.classList.add('sel'));
+  }
+}
+function hover(target) {
+  const svg = $('#graph');
+  if (!svg) return;
+  svg.querySelectorAll('.hl').forEach((n) => n.classList.remove('hl'));
+  svg.querySelectorAll('.keep').forEach((n) => n.classList.remove('keep'));
+  svg.classList.remove('dim');
+  if (!target) return;
+  if (target.s != null) {
+    svg.querySelectorAll(`.g-pill[data-s="${target.s}"]`).forEach((n) => n.classList.add('hl'));
+    svg.querySelectorAll(`.g-edge[data-s="${target.s}"]`).forEach((n) => { n.classList.add('hl'); if (n.dataset.b) svg.querySelector(`.g-ent[data-b="${n.dataset.b}"]`)?.classList.add('hl'); });
+  } else {
+    svg.classList.add('dim');
+    svg.querySelectorAll(`.g-ent[data-e="${target.e}"]`).forEach((n) => n.classList.add('hl'));
+    svg.querySelectorAll(`.g-edge[data-e="${target.e}"]`).forEach((n) => { n.classList.add('hl'); svg.querySelector(`.g-row[data-s="${n.dataset.s}"]`)?.classList.add('keep'); });
+  }
+}
+
+/** The year of the first row in sight, shown in the header once its own label has scrolled away. */
+function headYear() {
+  const el = $('#head-year'), lay = current.lay;
+  if (!el || !lay) return;
+  const top = $('#canvas').scrollTop;
+  let label = '';
+  for (const m of lay.marks) { if (m.section ? m.y > top : m.ty - 12 > top) break; label = m.section || m.label; }
+  el.textContent = label;
+}
+
+// ---- events ------------------------------------------------------------------------------
+function wire() {
+  const canvas = $('#canvas'), filters = $('#filters'), detail = $('#detail'), summary = $('#summary'), tip = $('#tip');
+  canvas.addEventListener('click', (ev) => {
+    const pill = ev.target.closest('.g-pill'), ent = ev.target.closest('.g-ent, .g-lanehit, .g-lanedot, .g-headlane');
+    if (pill) update({ sel: { s: +pill.dataset.s } }, { keepShown: true });
+    else if (ent) update({ sel: { e: +ent.dataset.e } }, { keepShown: true });
+    else if (ev.target.id === 'more') update({ shown: state.shown + 120 }, { keepShown: true, replace: true });
+    else if (ev.target.closest('svg#graph') && state.sel) update({ sel: null }, { keepShown: true });
+  });
+  canvas.addEventListener('dblclick', (ev) => {
+    const ent = ev.target.closest('.g-ent');
+    if (ent) update({ ...blank(), ents: [{ e: +ent.dataset.e, role: null }] });
+  });
+  canvas.addEventListener('keydown', (ev) => {
+    if (ev.key !== 'Enter' && ev.key !== ' ') return;
+    const pill = ev.target.closest('.g-pill'), ent = ev.target.closest('.g-ent');
+    if (pill) { ev.preventDefault(); update({ sel: { s: +pill.dataset.s } }, { keepShown: true }); }
+    else if (ent) { ev.preventDefault(); update({ sel: { e: +ent.dataset.e } }, { keepShown: true }); }
+  });
+  const quote = $('#quote');
+  let quoteTimer = null;
+  const showQuote = (pill) => {
+    clearTimeout(quoteTimer); quoteTimer = null;
+    if (!pill) { quote.hidden = true; return; }
+    quoteTimer = setTimeout(() => {
+      quoteTimer = null;
+      const group = current.groupOf.get(+pill.dataset.s) || [+pill.dataset.s];
+      const st = G.statements[group[0]], u = G.units[st.u];
+      quote.innerHTML = `<q>${esc(u[4].length > 420 ? u[4].slice(0, 420) + '…' : u[4])}</q><span>${u[1] ? 'Cronología' : 'Presentación'} de ${esc(G.sources[u[0]][1])}${group.length > 1 ? ` · y ${group.length - 1} ${group.length === 2 ? 'oración' : 'oraciones'} más` : ''}</span>`;
+      quote.hidden = false;
+      const r = pill.getBoundingClientRect(), q = quote.getBoundingClientRect();
+      const below = r.bottom + 8 + q.height < window.innerHeight;
+      quote.style.left = Math.max(8, Math.min(window.innerWidth - q.width - 8, r.left)) + 'px';
+      quote.style.top = (below ? r.bottom + 8 : r.top - q.height - 8) + 'px';
+    }, 180);
+  };
+  canvas.addEventListener('mouseover', (ev) => {
+    const pill = ev.target.closest('.g-pill'), ent = ev.target.closest('.g-ent, .g-lanehit, .g-lanedot');
+    hover(pill ? { s: +pill.dataset.s } : ent ? { e: +ent.dataset.e } : null);
+    showQuote(pill);
+  });
+  canvas.addEventListener('mousemove', (ev) => { const pill = ev.target.closest('.g-pill'); if (pill && quote.hidden && !quoteTimer) showQuote(pill); });
+  canvas.addEventListener('mouseleave', () => { hover(null); showQuote(null); });
+  canvas.addEventListener('focusin', (ev) => showQuote(ev.target.closest('.g-pill')));
+  canvas.addEventListener('focusout', () => showQuote(null));
+  canvas.addEventListener('scroll', () => showQuote(null), { passive: true });
+  canvas.addEventListener('scroll', headYear, { passive: true });
+
+  canvas.addEventListener('input', (ev) => { if (ev.target.id === 'q') suggest(ev.target.value); });
+  canvas.addEventListener('keydown', (ev) => { if (ev.target.id === 'q' && ev.key === 'Enter') { const first = $('#suggest button'); if (first) first.click(); } });
+  canvas.addEventListener('click', (ev) => {
+    const b = ev.target.closest('.suggest button');
+    if (!b) return;
+    if (b.dataset.pick !== undefined) update({ ...blank(), ents: [{ e: +b.dataset.pick, role: null }] });
+    else if (b.dataset.text !== undefined) update({ ...blank(), text: b.dataset.text });
+  });
+  filters.addEventListener('input', (ev) => { if (ev.target.id === 'q') suggest(ev.target.value); });
+  filters.addEventListener('keydown', (ev) => {
+    if (ev.target.id === 'q' && ev.key === 'Enter') { const first = $('#suggest button'); if (first) first.click(); }
+    if (ev.target.id === 'q' && ev.key === 'Escape') $('#suggest').hidden = true;
+    if (ev.target.id === 'text' && ev.key === 'Enter') update({ text: ev.target.value.trim() });
+  });
+  filters.addEventListener('toggle', (ev) => { if (ev.target.matches('details.more')) moreOpen = ev.target.open; }, true);
+  filters.addEventListener('change', (ev) => {
+    const t = ev.target;
+    if (t.id === 'from' || t.id === 'to') {
+      const v = t.value === '' ? null : +t.value;
+      update(t.id === 'from' ? { from: v } : { to: v });
+    } else if (t.id === 'undated') update({ undated: t.checked });
+    else if (t.id === 'nary') update({ nary: t.checked });
+    else if (t.id === 'text') update({ text: t.value.trim() });
+    else if (t.dataset.role !== undefined) { const ents = state.ents.slice(); ents[+t.dataset.role] = { ...ents[+t.dataset.role], role: t.value || null }; update({ ents }); }
+  });
+  filters.addEventListener('click', (ev) => {
+    const b = ev.target.closest('button');
+    if (!b) return;
+    if (b.dataset.pick !== undefined) { const e = +b.dataset.pick; if (!state.ents.some((x) => x.e === e) && state.ents.length < 3) update({ ents: [...state.ents, { e, role: null }], sel: null }); $('#q').value = ''; }
+    else if (b.dataset.text !== undefined) update({ text: b.dataset.text });
+    else if (b.dataset.rm !== undefined) update({ ents: state.ents.filter((_, k) => k !== +b.dataset.rm), sel: null });
+    else if (b.dataset.any !== undefined) update({ any: b.dataset.any === '1' });
+    else if (b.dataset.part !== undefined) update({ part: b.dataset.part === '' ? null : +b.dataset.part });
+    else if (b.dataset.clear) update({ [b.dataset.clear]: [] });
+    else if (b.id === 'reset') update(blank());
+    else if (b.id === 'clear-time2') update({ from: null, to: null });
+    else if (b.dataset.more) { showAll[b.dataset.more] = !showAll[b.dataset.more]; renderFilters(); }
+    else if (b.dataset.facet) {
+      const k = b.dataset.k, f = b.dataset.facet;
+      if (f === 'co') update(state.ents.length >= 3 ? { sel: { e: +k } } : { ents: [...state.ents, { e: +k, role: null }], any: false, sel: null });
+      else if (f === 'types') update({ types: state.types.includes(k) ? state.types.filter((x) => x !== k) : [...state.types, k] });
+      else { const n = +k; update({ [f]: state[f].includes(n) ? state[f].filter((x) => x !== n) : [...state[f], n] }); }
+    }
+  });
+  document.addEventListener('click', (ev) => { if (!ev.target.closest('.search')) { const s = $('#suggest'); if (s) s.hidden = true; } });
+
+  detail.addEventListener('click', (ev) => {
+    const b = ev.target.closest('button');
+    if (!b) return;
+    if (b.dataset.close !== undefined) { state.help = false; update({ sel: null }, { keepShown: true }); }
+    else if (b.dataset.selE !== undefined) update({ sel: { e: +b.dataset.selE } }, { keepShown: true });
+    else if (b.dataset.selS !== undefined) update({ sel: { s: +b.dataset.selS } }, { keepShown: true });
+    else if (b.dataset.go !== undefined) update({ ...blank(), ents: [{ e: +b.dataset.go, role: null }] });
+    else if (b.dataset.add !== undefined) update({ ents: [...state.ents, { e: +b.dataset.add, role: null }], any: false, sel: null });
+    else if (b.dataset.pair !== undefined) { const [a, c] = b.dataset.pair.split(',').map(Number); update({ ...blank(), ents: [{ e: a, role: null }, { e: c, role: null }] }); }
+    else if (b.dataset.src !== undefined) update({ ...blank(), srcs: [+b.dataset.src] });
+    else if (b.dataset.pred !== undefined) update({ preds: [+b.dataset.pred] });
+  });
+
+  // the histogram: hover reads a bar, dragging sets the period
+  let drag = null;
+  const yearAt = (ev) => {
+    const svg = $('#hist'); if (!svg) return null;
+    const r = svg.getBoundingClientRect(), lo = +svg.dataset.lo, hi = +svg.dataset.hi, step = +svg.dataset.step;
+    const f = Math.max(0, Math.min(0.9999, (ev.clientX - r.left) / r.width));
+    const y = lo + Math.floor((f * (hi - lo)) / step) * step;
+    return { y, step, lo, hi, r, k: Math.floor((f * (hi - lo)) / step) };
+  };
+  for (const area of [summary, canvas]) histEvents(area, tip);
+  function histEvents(summary, tip) {
+  summary.addEventListener('pointerdown', (ev) => { if (!ev.target.closest('#hist')) return; const a = yearAt(ev); drag = { a: a.y, b: a.y, step: a.step }; ev.target.closest('#hist').setPointerCapture(ev.pointerId); });
+  summary.addEventListener('pointermove', (ev) => {
+    if (!ev.target.closest('#hist') && !drag) { if (ev.currentTarget.contains($('#hist'))) tip.hidden = true; return; }
+    const at = yearAt(ev); if (!at) return;
+    const hv = $('#hist-hover'), W = 1000, nb = +$('#hist').dataset.nb;
+    if (drag) {
+      drag.b = at.y;
+      const a = Math.min(drag.a, drag.b), b = Math.max(drag.a, drag.b) + at.step;
+      hv.setAttribute('x', ((a - at.lo) / (at.hi - at.lo)) * W); hv.setAttribute('width', ((b - a) / (at.hi - at.lo)) * W);
+      tip.textContent = `${a}–${b - 1}`;
+    } else {
+      hv.setAttribute('x', (at.k / nb) * W); hv.setAttribute('width', W / nb);
+      const n = current.hist.bins[at.k] || 0, m = current.hist.inb[at.k] || 0;
+      tip.innerHTML = `<b>${at.step === 1 ? at.y : `${at.y}–${at.y + at.step - 1}`}</b> · ${fmt(n)} ${n === 1 ? 'afirmación' : 'afirmaciones'}${m !== n ? ` (${fmt(m)} en el período elegido)` : ''}`;
+    }
+    tip.hidden = false; tip.style.left = Math.min(window.innerWidth - 240, ev.clientX + 12) + 'px'; tip.style.top = (ev.clientY + 14) + 'px';
+  });
+  summary.addEventListener('pointerup', () => {
+    if (!drag) return;
+    const a = Math.min(drag.a, drag.b), b = Math.max(drag.a, drag.b) + drag.step - 1;
+    drag = null; tip.hidden = true;
+    update({ from: a, to: b });
+  });
+  summary.addEventListener('pointerleave', () => { if (!drag) { tip.hidden = true; const hv = $('#hist-hover'); if (hv) hv.setAttribute('width', 0); } });
+  }
+  summary.addEventListener('click', (ev) => {
+    if (ev.target.id === 'clear-time') update({ from: null, to: null });
+    if (ev.target.id === 'help') { state.help = !state.help || !!state.sel; state.sel = null; writeHash(true); render(); }
+  });
+  window.addEventListener('popstate', () => { state = readHash(); render(); });
+  window.addEventListener('hashchange', () => { state = readHash(); render(); });
+}
+
+// ---------------------------------------------------------------------------------------
+async function readGraph() {
+  if (DATA_URL) return (await fetch(DATA_URL)).json();
+  const bytes = Uint8Array.from(atob(DATA_GZIP), (c) => c.charCodeAt(0));
+  const stream = new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
+  return JSON.parse(await new Response(stream).text());
+}
+(async () => {
+  $('#canvas').innerHTML = '<div class="empty"><p>Cargando el grafo…</p></div>';
+  const [data] = await Promise.all([readGraph(), document.fonts.load('13px Roboto'), document.fonts.load('italic 500 13px Roboto'), document.fonts.load('500 13px Roboto'), document.fonts.load('12.5px "Source Serif 4"')]);
+  prepare(data);
+  $('#proto-note').textContent = `Prototipo de diseño · ${GRAPH_LABEL ? GRAPH_LABEL + ': ' : ''}${fmt(G.statements.length)} afirmaciones, ${fmt(G.entities.length)} entidades`;
+  if (OTHER) {
+    const a = document.createElement('a');
+    a.className = 'proto-other'; a.textContent = `Ver en el ${OTHER[0]} →`;
+    const link = () => { a.href = OTHER[1] + location.hash.replace(/&?sel=s_[0-9a-f]+/, ''); };
+    link(); window.addEventListener('hashchange', link); window.addEventListener('popstate', link);
+    a.addEventListener('mouseenter', link);
+    $('#proto-note').after(a);
+  }
+  state = readHash();
+  wire();
+  render();
+  window.__ready = true;
+})();
+</script>
+<style>
+.hist-wrap { position: relative; padding-bottom: 4px; }
+.hist-ticks { position: relative; height: 0; top: -19px; pointer-events: none; }
+.hist-ticks span { position: absolute; transform: translateX(-50%); font-size: 10.5px; color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.hist-ticks span:first-child { transform: none; } .hist-ticks span:last-child { transform: translateX(-100%); }
+</style>
+</body>
+</html>
