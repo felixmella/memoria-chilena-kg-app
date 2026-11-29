@@ -172,10 +172,11 @@ per visitor (the author's decision: a demonstration key carries its own limit).
    graphs (corpus-final: 53,331 statements; corpus-final-triples: 75,266): search, filters,
    the entity's card, the statement's detail with the highlighted sentence, the graph drawing
    with roles, the comparison. Done (2026-11-29, `docs/EXPLORER.md`).
-4. Questions in natural language, likewise designed first in its own session.
+4. Questions in natural language, likewise designed first in its own session. Done
+   (2026-11-30, `docs/QUESTIONS.md`).
 5. Chapter 6 of the report (`informe/consultas.tex`), written from the app as built. Drafted
    on 2026-11-29 at the author's request, with annex E for the detail; its section on the
-   questions waits for view 3.
+   questions was added on 2026-11-30, from view 3 as built.
 
 ## Done means
 
