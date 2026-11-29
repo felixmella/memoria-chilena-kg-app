@@ -92,6 +92,28 @@ def test_downloads_are_offered(page):
                      "/api/downloads/textos-memoria-chilena.zip"]
 
 
+def run_in_browser(page, query):
+    """Put a query in the Browser's editor, as "Llevar al editor" does, and run it."""
+    page.evaluate("""q => { const f = document.querySelector('iframe');
+        f.contentDocument.dispatchEvent(new f.contentWindow.CustomEvent('seteditorvalue', {detail: q})) }""", query)
+    page.frame_locator("iframe").locator(".cm-content").first.click()
+    page.keyboard.press("Control+Enter")
+
+
+def test_cypher_view_cannot_write(page):
+    page.goto(BASE + "/cypher")
+    browser = page.frame_locator("iframe")
+    browser.get_by_text("Grafo final (corpus-final)").first.wait_for(timeout=30000)
+    # The Browser connects in read access mode and refuses a write itself...
+    run_in_browser(page, "CREATE (n:Intruso) RETURN n")
+    browser.get_by_text("Writing in read access mode not allowed").first.wait_for(timeout=15000)
+    # ...and a visitor who switches it to write mode meets the read-only database.
+    run_in_browser(page, ":access-mode write")
+    browser.get_by_text("Access mode set to write").first.wait_for(timeout=15000)
+    run_in_browser(page, "CREATE (n:Intruso) RETURN n")
+    browser.get_by_text("The database is in read-only mode").first.wait_for(timeout=15000)
+
+
 def test_cypher_view_connects_each_graph(page):
     page.goto(BASE + "/cypher")
     frame = page.locator("iframe")
