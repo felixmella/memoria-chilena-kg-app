@@ -136,16 +136,22 @@ gitignored `.env`; `.env.example` lists the names.
   the app.
 - Chapter 6 (`consultas.tex`) presents this application, and annex E (`anexoE.tex`) describes
   it in detail: both drafted on 2026-11-29, at the author's request, from the app as built.
-  The chapter is held to four pages on purpose, with the detail in the annex; its section on
-  the questions in natural language and the app's public address are `\pendiente`. That day
+  The chapter was held to four pages on purpose, with the detail in the annex. On 2026-11-30,
+  at the author's request, its section on the questions in natural language was written from
+  view 3 as built, briefly (the chapter is five pages now; annex E still describes only the
+  first two views), with one figure, `app-pregunta.png`, taken by `docs/questions/shoot.py
+  01-un-hecho-con-roles --scale 2 --width 1500 --height 560`; the introduction's draft note
+  and the conclusion's future work were brought in line, and the files touched are backed up
+  in `informe/respaldo-2026-11-30/`. The app's public address is still `\pendiente`. On
+  2026-11-29
   also: a sentence on the app in the abstract, the introduction and the conclusion, and in
   the evaluation chapter the labelling no longer said to happen in the app (it is done with
   sheets in the pipeline's repository). Its figures are `informe/imagenes/app-*.png`, taken
   from the running app by `docs/explorer/shoot.py --set informe --out informe/imagenes
   --scale 2`.
 - From the introduction to the conclusion the report may not pass 60 pages. It ends on page
-  56 (53 before chapter 6 was written), which leaves four for the evaluation's pending
-  results. Read the last page of the conclusion off the PDF: the table of contents lists the
+  59 (56 before the section on the questions), which leaves one for the evaluation's pending
+  results: they will need room made elsewhere. Read the last page of the conclusion off the PDF: the table of contents lists the
   bibliography by its last page.
 - Compile from `informe/` with `latexmk -pdf main.tex` (MiKTeX is installed; `pdftoppm` and
   `pdftotext` are there to look at pages). `\pendiente{...}` (red in the PDF) marks what is

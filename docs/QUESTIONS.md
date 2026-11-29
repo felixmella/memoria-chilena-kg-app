@@ -501,9 +501,11 @@ through the built pipeline, about USD 0.02.
   HTTP with the keys of `.env`, and Langfuse accepted it (its older ingestion endpoint answers
   410; how the fields show there was not looked at). The app's log is its own file. `.env`
   names the address `LANGFUSE_BASE_URL`, `.env.example` said `LANGFUSE_HOST`.
-- **The report**: the section of chapter 6 on the questions and its part of annex E are still
-  to be written (the report is edited only when the author asks), and so are the competency
-  questions asked through this view on each graph, which the log's export records.
+- **The evaluation**: the competency questions asked through this view on each graph, which
+  the log's export records. The view's section of the report's chapter 6 was written on
+  2026-11-30 at the author's request, briefly; annex E has no part on the questions.
+- The runs of the design session's intermediate passes (`prototype/runs/pass*`) are not in the
+  repository: its final pass and the triples' are.
 
 ## The author's decisions (2026-11-30)
 

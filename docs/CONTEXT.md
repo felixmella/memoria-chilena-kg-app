@@ -162,10 +162,10 @@ no version control. It is in the umemoria class (FCFM). Chapters: 1 introducció
 arte, 3 diseño (the author's, they hold), 4 extracción, 5 construcción (the frozen process; its
 development in annexes B and C), 6 consultas y visualización (this app: drafted on 2026-11-29
 in four pages, with annex E for the detail; its section on the questions in natural language
-is still to be written, from view 3 as built), 7 evaluación and 8 conclusión (drafted with the results of every run, the
+was added on 2026-11-30, from view 3 as built, which makes five), 7 evaluación and 8 conclusión (drafted with the results of every run, the
 two corpus graphs included; the labelling, the competency questions and the discrepancies
 still to do). From the introduction to the conclusion it may not pass 60 pages, and stands at
-56. The calendar the author proposed: evaluation and chapters 6–7 from 2 to 8 December 2026,
+59. The calendar the author proposed: evaluation and chapters 6–7 from 2 to 8 December 2026,
 revision and conclusion from 9 to 15 December.
 
 ## The application (this repository)
@@ -195,8 +195,8 @@ the two corpus graphs, named as the report names them: "grafo final" (corpus-fin
   thesis's comparison: the final graph answers who appointed whom to what from one statement,
   and the triple graph cannot.
 
-Next: the report's section on the questions (chapter 6) and the competency questions asked
-through the view, when the author asks; then deployment, if decided, and with it the app's
+Next: the competency questions asked through the view, when the author has written them; then
+deployment, if decided, and with it the app's
 public address in chapter 6.
 
 ## Glossary (the report's terms)

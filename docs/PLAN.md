@@ -164,11 +164,10 @@ Views 2 and 3 were each designed in a dedicated session, from the author's brief
 once the author had read the design (view 2 on 2026-11-29, view 3 on 2026-11-30). What is
 left:
 
-1. **Chapter 6 of the report: the questions.** View 3 is built; its section of chapter 6 and
-   its part of annex E are to be written from it when the author asks (the figures by
-   `docs/questions/shoot.py --out informe/imagenes --scale 2`; the same question on the two
-   graphs is the one to show). And the competency questions, asked through the view on each
-   graph: `python -m kgapp.asklog --export` gives the record.
+1. **The competency questions, asked through view 3** on each graph, when the author has
+   written them: `python -m kgapp.asklog --export` gives the record. The view's section of
+   chapter 6 was written on 2026-11-30 at the author's request, briefly, with one figure; the
+   report now ends on page 59 of its 60. Annex E has no part on the questions yet.
 2. **Deployment**, if decided: where, and which views are public.
 3. **The rest of chapter 6**: drafted on 2026-11-29 from the app as it then was, in four pages,
    with annex E for the detail (`informe/consultas.tex`, `informe/anexoE.tex`; the figures by
