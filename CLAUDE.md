@@ -5,10 +5,14 @@ Graph sobre la Historia Chilena usando IA" (Félix Mella, FCFM, Universidad de C
 supervisor Claudio Gutiérrez): one app to explore and query the knowledge graphs built from
 Memoria Chilena, with every statement traced to its exact sentence in a stored copy of the
 source text. `docs/BRIEF.md` says what to build; `docs/PLAN.md` what was checked, what is built
-(2026-11-27 to 29: the layout, view 1, the source reader, Acerca and the downloads) and what
-comes next. Views 2 (the explorer) and 3 (questions in natural language) are each designed in
-a dedicated session, from the author's brief, before any of it is built. This project is the
-application and nothing else.
+(2026-11-27 to 29: the layout, view 1, view 2, the source reader, Acerca and the downloads)
+and what comes next. Views 2 (the explorer) and 3 (questions in natural language) are each
+designed in a dedicated session, from the author's brief, before any of it is built. View 2
+was designed and built on 2026-11-29: `docs/EXPLORER.md` is its design, the author's decisions
+on it and how it is built (`kgapp/explorer.py`, `web/src/explorer/`, `web/src/pages/Explore.tsx`);
+`docs/explorer/` holds its screenshots (`shoot.py` takes them from the running app) and the
+prototype the design was worked out on (the design as first proposed; the app imports none of
+it). View 3 is next, design first. This project is the application and nothing else.
 
 The graphs come from the pipeline, `../memoria_titulo` (on GitHub as
 `felixmella/memoria-chilena-kg`), which is finished. The evaluation of the graphs (the
@@ -16,7 +20,7 @@ labelling, the competency questions, the discrepancies) is done there, with its 
 
 Read before starting a session: `docs/CONTEXT.md` (the project in one place), then
 `docs/PLAN.md` (the state and the next steps), `docs/BRIEF.md` (the requirements) and
-`docs/DATA.md` (the data contract). `docs/reference/`
+`docs/DATA.md` (the data contract); to work on view 2, `docs/EXPLORER.md`. `docs/reference/`
 holds copies of the pipeline's documents and code, for reading only: the process as frozen
 on 2026-11-25 (git tag `process-final` there), and the documents as they stood after the
 final runs on 2026-11-27 (git tag `corpus-final`), with the evaluation and its outcome.
@@ -65,6 +69,10 @@ gitignored `.env`; `.env.example` lists the names.
   Chile. The graph and the texts are shared under the same licence.
 - Provenance is computed, never generated: a statement's excerpt is a lookup by its offsets
   (`docs/DATA.md`), and an answer to a question cites statements by number and is checked.
+- In the explorer nothing shown is cut without a way to read it whole (the author's rule,
+  2026-11-29): a statement's text flows over lines, roles and names are whole while the pane
+  has room, and what is cut shows on pointing at it. A period includes generously and orders
+  from the specific to the wide (`docs/EXPLORER.md`, "Time").
 - The app never writes to a graph: whatever runs Cypher, Neo4j's own interface included,
   runs read-only, with a timeout.
 - Commit or push only when the user asks; one small reviewed change per commit. The branch is
@@ -85,23 +93,41 @@ gitignored `.env`; `.env.example` lists the names.
 - Tests: `pytest` runs everything; `pytest -m "not integration"` only what needs nothing
   running. The integration tests probe each graph's database that is up (writes,
   administration commands, LOAD CSV, APOC: all refused) and, in `tests/test_ui.py`, the app
-  at :8080 (`KG_APP_URL`) in Edge: every page, and a write through Neo4j's Browser refused by
-  the database. Rebuild the app's image (`docker compose build app`) before running them on a
-  changed frontend.
+  at :8080 (`KG_APP_URL`) in Edge: every page, the explorer from a search to a sentence in the
+  reader, and a write through Neo4j's Browser refused by the database. Rebuild the app's image
+  and restart only the app (`docker compose build app`, `docker compose up -d --no-deps app`)
+  before running them on a changed frontend or server. `tests/test_explorer_db.py` compares
+  the explorer's answers on the pilot's database with a reference in plain Python: a change
+  to the explorer's rules changes both.
+- The explorer keeps its answers (a graph never changes after its import): restart the server
+  after importing a graph again. Its `WHERE` is one fixed text, and what a visitor types
+  reaches the database only as parameters; keep it so.
 - On Windows, `uvicorn --reload` can hang on reload while the Browser proxy holds a streaming
   connection; restart the server instead. Screenshots for checks: Playwright with the
   installed Edge (`channel="msedge"`), no browser download needed.
 
 ## The report (`informe/`), for context
 
-- `informe/` holds the thesis report (LaTeX, Spanish) as it stood on 2026-11-27. It is here
-  so that a session knows what the final submission is and where the application fits in it.
-  It is not part of this repository (gitignored), and it is not this project's work: edit it
-  only when asked. The author allows correcting what earlier sessions wrote there where it
-  disagrees with the graphs or the app: on 2026-11-29, one sentence in `extraccion.tex` (in
-  the final graph the posts of the 1918 and 1924 examples are entities, not literals).
-- Chapter 6 (`consultas.tex`, a stub) is to describe this application. From the introduction
-  to the conclusion the report may not pass 60 pages; it is at 55, which leaves chapter 6
-  about five.
-- Compile from `informe/` with `latexmk -pdf main.tex` (MiKTeX is installed). `\pendiente{...}`
-  (red in the PDF) marks what is still missing; the final version leaves none.
+- `informe/` holds the thesis report (LaTeX, Spanish): the working copy, kept under no version
+  control (it is gitignored here, and the pipeline's roadmap points to this folder). It is
+  here so that a session knows what the final submission is and where the application fits in
+  it. It is not this project's work: edit it only when asked, and keep the previous files
+  when you do (`informe/respaldo-2026-11-29/` holds those of that day's edit). The author
+  allows correcting what earlier sessions wrote there where it disagrees with the graphs or
+  the app.
+- Chapter 6 (`consultas.tex`) presents this application, and annex E (`anexoE.tex`) describes
+  it in detail: both drafted on 2026-11-29, at the author's request, from the app as built.
+  The chapter is held to four pages on purpose, with the detail in the annex; its section on
+  the questions in natural language and the app's public address are `\pendiente`. That day
+  also: a sentence on the app in the abstract, the introduction and the conclusion, and in
+  the evaluation chapter the labelling no longer said to happen in the app (it is done with
+  sheets in the pipeline's repository). Its figures are `informe/imagenes/app-*.png`, taken
+  from the running app by `docs/explorer/shoot.py --set informe --out informe/imagenes
+  --scale 2`.
+- From the introduction to the conclusion the report may not pass 60 pages. It ends on page
+  56 (53 before chapter 6 was written), which leaves four for the evaluation's pending
+  results. Read the last page of the conclusion off the PDF: the table of contents lists the
+  bibliography by its last page.
+- Compile from `informe/` with `latexmk -pdf main.tex` (MiKTeX is installed; `pdftoppm` and
+  `pdftotext` are there to look at pages). `\pendiente{...}` (red in the PDF) marks what is
+  still missing; the final version leaves none.

@@ -1,14 +1,14 @@
 # Plan of the application
 
 Written 2026-11-27, after checking that the author's three views are feasible and building
-the first one with the app's layout; brought up to date on 2026-11-29. `docs/BRIEF.md` stays
-the statement of requirements; this document records what was found, what is built, the
-author's decisions, and what comes next.
+the first one with the app's layout; brought up to date on 2026-11-29, when view 2 was designed
+and built. `docs/BRIEF.md` stays the statement of requirements; this document records what was
+found, what is built, the author's decisions, and what comes next.
 
 ## What was checked
 
-**The three views are feasible.** View 1 is built; views 2 and 3 have what they need in the
-graphs and the indexes (below), and are to be designed before they are built.
+**The three views are feasible.** Views 1 and 2 are built; view 3 has what it needs in the
+graphs and the indexes (below), and is to be designed before it is built.
 
 **View 1, Neo4j's own interface, works as asked, with five obstacles solved:**
 
@@ -44,15 +44,15 @@ transactions; and any read query can still use CPU for up to 30 s.
 statement's span in its stored text before loading (53,331 and 75,266, all match). The 29
 example queries (the pipeline's showcase, in Spanish, adapted to corpus-final) run on both
 graphs in under a second each. The full-text index on entity names folds accents and case
-(`ibanez del campo` finds Carlos Ibáñez del Campo), which view 2's search and view 3's
-entity linking need.
+(`ibanez del campo` finds Carlos Ibáñez del Campo), which view 2's search uses and view 3's
+entity linking needs.
 
 ## What is built
 
 ```
 browser ──► app server (FastAPI, kgapp/) ──► neo4j-corpus-final          bolt 7701 (read-only)
   │          /api/*      graphs, sources,      neo4j-corpus-final-triples  bolt 7702 (read-only)
-  │                      examples              neo4j-pilot (dev, tests)    bolt 7709 (read-only)
+  │                      examples, explorer    neo4j-pilot (dev, tests)    bolt 7709 (read-only)
   │          /neo4j/<g>/ Browser files ◄──── each container's HTTP port (771x)
   │          /           the frontend (web/, React + TypeScript, built)
   └──────── Bolt over WebSocket, straight to the graph's port (Neo4j's Browser only)
@@ -78,8 +78,25 @@ browser ──► app server (FastAPI, kgapp/) ──► neo4j-corpus-final     
   where the graph matters) and the example queries.
 - **Fuentes**: the 991 stored minisites, filterable, and a reader that highlights a span given
   by offsets (`/fuentes/<stem>?parte=cronologia&desde=380&hasta=461`). This is where every
-  provenance link of views 2 and 3 will land.
-- **Explorar** and **Preguntar**: what each will do, marked "en desarrollo".
+  provenance link lands: the explorer's "Ver en el texto" now, view 3's when it is built. A
+  minisite's page links to its graph in the explorer ("Ver su grafo").
+- **Explorar** (view 2, built 2026-11-29; `docs/EXPLORER.md` is its design and the account of
+  how it is built): the statements that a set of filters selects (up to three entities, each
+  in any role or one; a period; predicates; the type of a participant; minisites; words of the
+  sentence; the part; three or more participants), drawn as a chronology that is a graph: one
+  row per statement in time order, whoever carries out the fact on its left, every other
+  participant on its right with its role on the edge, the queried entities as coloured lanes.
+  A period keeps its own statements and then the wider spans that include it, each from the
+  specific to the wide (the author's rule). Pointing at a statement shows the sentences it
+  comes from; a click, its detail (the sentence in its text, the source and licence, the
+  roles, the predicate as written and canonical, the other sentences that state the same
+  fact) and the way into the reader; an entity has a card with its roles, its company and how
+  each of its mentions was aligned. Every list shows what each choice would leave; the
+  histogram is the timeline and sets the period; the query is the URL; `/afirmacion/<id>` is
+  a statement's permanent link. It runs on both graphs, and the graph switch keeps the query.
+  The server side is `kgapp/explorer.py` (read-only Cypher with one fixed `WHERE`), the
+  drawing is the app's own SVG (`web/src/explorer/`): no graph library.
+- **Preguntar**: what it will do, marked "en desarrollo".
 - **Acerca**: where the explanations live, with an index, in the report's words and in the
   style of its figures (a statement as a grey box, entities as rounded boxes, roles on the
   edges): what the graph is and is not (it records what the source says); how a statement
@@ -95,21 +112,26 @@ browser ──► app server (FastAPI, kgapp/) ──► neo4j-corpus-final     
   manifest and a LEEME.txt (attribution, licence, how offsets point into the texts), at
   `/api/downloads/<file>` (`kgapp/downloads.py`).
 - **Importer** (`python -m kgapp.importer`), **tests** (offline ones; read-only checks on
-  each graph's database that is up; browser checks of every page, and of a write refused
-  through the Browser, against the running app, `tests/test_ui.py`), and `docker compose up -d`
-  for the whole app on port 8080.
+  each graph's database that is up; the explorer's answers against a reference computed from
+  the pilot's snapshot file; browser checks of every page, of the explorer from a search to a
+  sentence highlighted in the reader, and of a write refused through the Browser, against the
+  running app, `tests/test_ui.py`), and `docker compose up -d` for the whole app on port 8080.
 
 ## Beyond the outline
 
-The author approved these on 2026-11-28. Item 4 is built (2026-11-29); items 2 and 3 come with
-view 2.
+The author approved these on 2026-11-28. Items 2, 3 and 4 are built (2026-11-29), items 2 and
+3 as part of view 2 (`docs/EXPLORER.md`).
 
 1. **The source reader as a section of its own** (built, basic): it shows the corpus as stored,
    which is also the archive the author wanted, and every statement will point into it.
-2. **A permanent link per statement** (`/afirmacion/<id>?grafo=...`): the card, its sentence
-   highlighted, its minisite. Citable from the report and shareable.
-3. **The two graphs side by side** for any sentence or minisite: the thesis's central
-   comparison, made explorable. The home page shows one example; view 2 can do it for all.
+2. **A permanent link per statement** (built: `/afirmacion/<id>?grafo=...`): it opens the
+   statement selected in the graph of its minisite, with its sentence, its source and its
+   roles. Citable from the report and shareable; it names its graph, since a statement is of
+   one graph.
+3. **The two graphs side by side** for any minisite, entity or period: the thesis's central
+   comparison, made explorable. Built as the explorer's graph switch, which keeps the query:
+   the same view, one click apart (two windows put them side by side). Not built: the same
+   sentence in the other graph, from a statement's detail.
 4. **The data for download** (built): the two snapshots and the texts, under the same licence
    (the share-alike clause makes offering them natural, and a historian may want the graph itself).
 5. **For a public deployment**: Bolt must be reachable from the visitor's browser
@@ -126,22 +148,24 @@ view 2.
 ## Next
 
 Views 2 and 3 are each designed in a dedicated session, from the author's brief, before any
-of it is built (the author's decision, 2026-11-29). What follows is what those designs must
-at least answer.
+of it is built (the author's decision, 2026-11-29). View 2 had its session that day and was
+built in it, after the author read the design; what follows for view 3 is what its design
+must at least answer.
 
-1. **Explorer (view 2): design first.** A short design document with sketches: what a search
-   returns, the entity page, how a statement is drawn (statement as a small node, an edge per
-   participant labelled by role, literals on the node), how the neighbourhood grows on click,
-   how filters combine, and how each statement reaches its sentence. Then the API (search,
-   entity, statement, neighbourhood, source markings) and the drawing (Cytoscape.js is the
-   likely choice). Built on the 60-minisite and pilot graphs first, then the corpus.
-2. **Questions (view 3): design first.** Retrieval from the graph (entity linking through
+1. **Questions (view 3): design first.** Retrieval from the graph (entity linking through
    the full-text index, the entities' statements and neighbourhood, time filters), the
    prompt with numbered statements, the citation check, the log, the budget; tests with a
    fake client. A paid call only with the author's go-ahead. The answer's cited statements
-   are drawn with view 2's components.
-3. **Deployment**, if decided: where, and which views are public.
-4. **Chapter 6** of the report, from the app as built, if the author asks for it.
+   are drawn with view 2's components (`web/src/explorer/`: the layout and the drawing take
+   any list of statements), and the explorer's search already ranks the entities a question
+   names (`kgapp/explorer.py`, `search`).
+2. **Deployment**, if decided: where, and which views are public.
+3. **Chapter 6 of the report**: drafted on 2026-11-29 from the app as built, in four pages,
+   with annex E for the detail (`informe/consultas.tex`, `informe/anexoE.tex`; the figures by
+   `docs/explorer/shoot.py --set informe`). Two notes stay pending in it: the section on the
+   questions in natural language, and the app's public address.
+4. **View 2, if wanted** (`docs/EXPLORER.md`, "Later"): the same sentence in the other graph;
+   the result as a table to copy or download; the Cypher behind a view.
 
 ## Decided, and still open
 
@@ -151,5 +175,15 @@ at least answer.
 - **Look**: plain and institutional, a one-screen welcome, explanations on request (above).
 - **Views 2 and 3**: each designed in its own session from the author's brief, then built
   (2026-11-29).
+- **View 2** (2026-11-29, `docs/EXPLORER.md`): the author read the design, found the
+  chronology that is a graph better than the network first imagined, and changed three of its
+  seven choices: a period includes generously and orders from the specific to the wide (its
+  own statements by date, a day before its month and year; then the wider spans up to the
+  centuries; the undated last); pointing at a row that several sentences state shows them
+  all; the literals in a statement's box are not cut. The other four stand (the left column
+  for `sujeto`, up to three entities, types as pictograms and colour for what was asked, the
+  inventory's description as a hint, the app's own SVG). Choices made while building, the
+  author's to change, are listed at the end of that document: the order inside a year, roles
+  and names shown whole, the search's ranking, and a link that names a graph selecting it.
 - **Open: deployment**: whether and where; the Cypher console stays open unless deployment
   shows it cannot be; whether the questions are public, and with what budget.

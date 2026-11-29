@@ -157,15 +157,16 @@ deployed online for people to try.
 
 ## The report
 
-`informe/` holds the thesis report, kept here for context and not part of this repository
-(one sentence of chapter 4 corrected on 2026-11-29, with the author's leave).
-It is in the umemoria class (FCFM). Chapters: 1 introducción, 2 estado del arte, 3 diseño
-(the author's, they hold), 4 extracción, 5 construcción (the frozen process; its development
-in annexes B and C), 6 consultas y visualización (this app: to write), 7 evaluación and 8
-conclusión (drafted with the results of every run, the two corpus graphs included; the
-labelling, the competency questions and the discrepancies still to do). The calendar the
-author proposed: evaluation and chapters 6–7 from 2 to 8 December 2026, revision and
-conclusion from 9 to 15 December.
+`informe/` holds the thesis report: its working copy, not part of this repository and under
+no version control. It is in the umemoria class (FCFM). Chapters: 1 introducción, 2 estado del
+arte, 3 diseño (the author's, they hold), 4 extracción, 5 construcción (the frozen process; its
+development in annexes B and C), 6 consultas y visualización (this app: drafted on 2026-11-29
+in four pages, with annex E for the detail; its section on the questions in natural language
+waits for view 3), 7 evaluación and 8 conclusión (drafted with the results of every run, the
+two corpus graphs included; the labelling, the competency questions and the discrepancies
+still to do). From the introduction to the conclusion it may not pass 60 pages, and stands at
+56. The calendar the author proposed: evaluation and chapters 6–7 from 2 to 8 December 2026,
+revision and conclusion from 9 to 15 December.
 
 ## The application (this repository)
 
@@ -175,13 +176,20 @@ the two corpus graphs, named as the report names them: "grafo final" (corpus-fin
 - a one-screen welcome, with every explanation one click away in Acerca (the report's words
   and figures, the two graphs compared);
 - view 1, Cypher: Neo4j's own Browser framed in the app, read-only, with 29 example queries;
+- view 2, Explorar (designed and built on 2026-11-29, `docs/EXPLORER.md`): no Cypher, a fixed
+  set of filters (up to three entities, a period, predicates, the type of a participant,
+  minisites, words of the sentence), and the statements they select drawn as a chronology
+  that is a graph: a row per statement in time order, the subject on its left, the other
+  participants on its right with their roles, the queried entities as lanes. A period keeps
+  its own statements and then the wider spans that include it. The sentences behind a
+  statement show on pointing at it; a click gives its detail and the way to the sentence in
+  its stored text; every view is a URL, and a statement has a permanent link;
 - Fuentes: the 991 stored minisites, and a reader that highlights a statement's sentence;
 - downloads of both graphs and the texts, under CC BY-SA 3.0.
 
-Next, each in a dedicated session that designs it from the author's brief before it is
-built: view 2, the explorer (search, entity page, statements with roles, each one click from
-its sentence), and view 3, questions in natural language answered with checked citations.
-Then deployment, if decided, and the report's chapter 6.
+Next: view 3, questions in natural language answered with checked citations, designed in its
+own session before it is built, if the author decides to build it. Then deployment, if
+decided; with either, the two notes left pending in the report's chapter 6.
 
 ## Glossary (the report's terms)
 

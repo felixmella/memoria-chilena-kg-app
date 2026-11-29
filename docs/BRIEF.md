@@ -60,7 +60,13 @@ session for each of views 2 and 3 before it is built) are in `docs/PLAN.md`.
 
 ### 2. Explorer: preset filters and a better display of results
 
-The view for anyone who does not write Cypher.
+The view for anyone who does not write Cypher. Designed and built on 2026-11-29 from the
+author's brief of that day (`docs/EXPLORER.md`): that document says how the view answers the
+list below (the entity page became a card beside the drawing, the statement card its detail,
+the comparison the same query on the other graph), and what it leaves for later. Of the list,
+not built: the filters by predicate as written, alignment route and anomalies; the predicate
+page; the reader marking every unit with its statements; the two graphs side by side on one
+screen; the overview.
 
 - **Graph selector**, always visible, with each graph's description and counts.
 - **Search** by any name or alias of an entity (canonical name, aliases, forms on
@@ -154,12 +160,14 @@ extend.
 1. Repository skeleton, compose file, the importer, and tests on `pilot-v3-01` (213
    statements, texts in `data/input`). Done.
 2. Neo4j's interface, integrated and read-only, on the imported graphs. Done.
-3. The explorer, designed first in its own session from the author's brief on the 60-minisite graphs, then on the corpus graphs (corpus-final: 53,331
-   statements; corpus-final-triples: 75,266): search, filters, entity page, statement card
-   with the highlighted sentence, source reader, graph drawing with roles, the comparison.
+3. The explorer, designed first in its own session from the author's brief, on the corpus
+   graphs (corpus-final: 53,331 statements; corpus-final-triples: 75,266): search, filters,
+   the entity's card, the statement's detail with the highlighted sentence, the graph drawing
+   with roles, the comparison. Done (2026-11-29, `docs/EXPLORER.md`).
 4. Questions in natural language, likewise designed first in its own session.
-5. Chapter 6 of the report (`informe/consultas.tex`), written from the app as built, if the
-   author asks for it.
+5. Chapter 6 of the report (`informe/consultas.tex`), written from the app as built. Drafted
+   on 2026-11-29 at the author's request, with annex E for the detail; its section on the
+   questions waits for view 3.
 
 ## Done means
 
