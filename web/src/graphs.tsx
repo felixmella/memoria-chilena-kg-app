@@ -1,5 +1,7 @@
 // The selected graph, shared by every view. It lives in the URL (?grafo=...) so that any
-// link names the graph it shows, and is remembered in this browser for the next visit.
+// link names the graph it shows, and is remembered in this browser for the next visit. A link
+// that names a graph selects it: the default graph's own links carry no name, so the pages that
+// follow such a link must not fall back to a graph remembered from before.
 
 import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from 'react'
 import { Link, NavLink, useSearchParams, type NavLinkProps } from 'react-router'
@@ -26,6 +28,14 @@ function remembered(): string | null {
   }
 }
 
+function remember(name: string) {
+  try {
+    localStorage.setItem(STORAGE_KEY, name)
+  } catch {
+    /* storage unavailable: the URL still carries it */
+  }
+}
+
 export function GraphProvider({ children }: { children: ReactNode }) {
   const [catalogue, setCatalogue] = useState<{ default: string; graphs: GraphInfo[] } | null>(null)
   const [error, setError] = useState<string | null>(null)
@@ -38,9 +48,13 @@ export function GraphProvider({ children }: { children: ReactNode }) {
 
   const graphs = useMemo(() => catalogue?.graphs ?? [], [catalogue])
   const defaultName = catalogue?.default ?? ''
-  const wanted = params.get('grafo') ?? remembered() ?? defaultName
+  const named = params.get('grafo')
+  const wanted = named ?? remembered() ?? defaultName
   const graph = graphs.find((g) => g.name === wanted) ?? graphs.find((g) => g.name === defaultName) ?? null
   const graphName = graph?.name
+  useEffect(() => {
+    if (named && named === graphName) remember(named)
+  }, [named, graphName])
 
   // The status of the selected graph's database; a status for another graph counts as none yet.
   useEffect(() => {
@@ -64,18 +78,16 @@ export function GraphProvider({ children }: { children: ReactNode }) {
       status: currentStatus,
       error,
       select: (name: string) => {
-        try {
-          localStorage.setItem(STORAGE_KEY, name)
-        } catch {
-          /* storage unavailable: the URL still carries it */
-        }
+        remember(name)
         const next = new URLSearchParams(params)
+        // A statement is of one graph: the one selected in the explorer (?sel=s_…) stays behind.
+        if (name !== graphName && next.get('sel')?.startsWith('s_')) next.delete('sel')
         if (name === defaultName) next.delete('grafo')
         else next.set('grafo', name)
         setParams(next, { replace: true })
       },
     }),
-    [graphs, defaultName, graph, currentStatus, error, params, setParams],
+    [graphs, defaultName, graph, graphName, currentStatus, error, params, setParams],
   )
 
   return <GraphContext.Provider value={value}>{children}</GraphContext.Provider>
