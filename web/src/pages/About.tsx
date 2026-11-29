@@ -2,9 +2,9 @@
 // structure (informe/diseno.tex, "Estructura de la extracción" and "Modelo del grafo") and its
 // comparison of the two corpus graphs (informe/evaluacion.tex, "El corpus completo").
 
-import { useEffect } from 'react'
+import { useEffect, useState } from 'react'
 import { useLocation } from 'react-router'
-import { fmt } from '../api'
+import { api, downloadUrl, fmt, megabytes, type Download } from '../api'
 import { EXAMPLE, ModelFigure, StatementFigure, TriplesFigure } from '../components/Figures'
 import { Attribution } from '../components/Layout'
 import { GLink, useGraph } from '../graphs'
@@ -14,6 +14,7 @@ const SECTIONS = [
   ['afirmacion', 'Cómo se lee una afirmación'],
   ['construccion', 'Cómo se construyó'],
   ['tripletas', 'Grafo final y grafo de tripletas'],
+  ['datos', 'Descargar los datos'],
   ['creditos', 'Créditos y licencia'],
 ] as const
 
@@ -22,6 +23,29 @@ const SECTIONS = [
 const EXTRACTION = {
   final: { extracted: 55571, threePlus: '32 %', preposition: '0 %', normalized: 9868, canonicalOnce: 3587, linked: '91 %' },
   triples: { extracted: 76318, threePlus: '0', preposition: '57 %', normalized: 17165, canonicalOnce: 5003, linked: '91 %' },
+}
+
+function Downloads() {
+  const [items, setItems] = useState<Download[] | null>(null)
+  useEffect(() => {
+    api.downloads().then(setItems).catch(() => setItems([]))
+  }, [])
+  if (items === null) return <p className="muted small">Cargando…</p>
+  if (items.length === 0) return <p className="muted small">No se pudo leer la lista de archivos.</p>
+  return (
+    <ul className="downloads">
+      {items.map((d) => (
+        <li key={d.file}>
+          <a href={downloadUrl(d.file)} download>{d.kind === 'graph' ? d.label : 'Textos de los minisitios'}</a>
+          <span className="muted">
+            {d.kind === 'graph' && d.counts
+              ? `${fmt(d.counts.Statement)} ${d.triples ? 'tripletas' : 'afirmaciones'} y ${fmt(d.counts.Entity)} entidades, cada una con su procedencia. JSON comprimido, ${megabytes(d.bytes)}.`
+              : `Los ${fmt(d.minisites)} minisitios tal como se guardaron, con un índice de títulos y URL. ZIP, ${megabytes(d.bytes)}.`}
+          </span>
+        </li>
+      ))}
+    </ul>
+  )
 }
 
 export default function About() {
@@ -232,6 +256,24 @@ export default function About() {
       <p>
         Los dos grafos se pueden consultar en la vista <GLink to="/cypher">Cypher</GLink>, que permite elegir uno u otro.
       </p>
+
+      <h2 id="datos">Descargar los datos</h2>
+      <p>
+        Los grafos y los textos se comparten bajo la misma licencia que los textos de Memoria Chilena, CC BY-SA 3.0:
+        se pueden usar, adaptar y redistribuir citando la fuente y compartiendo lo derivado bajo la misma licencia.
+      </p>
+      <Downloads />
+      <details className="aside">
+        <summary>Formato de los archivos</summary>
+        <p>
+          Cada grafo es un archivo JSON comprimido con gzip. <code>nodes</code> agrupa los nodos por etiqueta (
+          <code>Source</code>, <code>Entity</code>, <code>Predicate</code>, <code>Statement</code>) y{' '}
+          <code>relationships</code> lista las aristas (<code>ARG</code>, <code>FROM</code>,{' '}
+          <code>HAS_PREDICATE</code>, <code>MENTIONED_IN</code>), todos con sus propiedades. Cada afirmación señala su
+          oración en los textos: <code>doc_id</code> es el nombre del archivo, y <code>char_start</code> y{' '}
+          <code>char_end</code>, la posición de la oración en él.
+        </p>
+      </details>
 
       <h2 id="creditos">Créditos y licencia</h2>
       <p>

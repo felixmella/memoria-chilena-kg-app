@@ -1,10 +1,13 @@
 """The API, the example queries and the Browser proxy's headers, without any database."""
 
+import io
+import zipfile
+
 import httpx
 import pytest
 from fastapi.testclient import TestClient
 
-from kgapp import browser_proxy, examples
+from kgapp import browser_proxy, config, examples, sources
 from kgapp.main import app
 
 
@@ -36,6 +39,32 @@ def test_sources_api(client):
     doc = client.get("/api/sources/Pedro Aguirre Cerda (1879-1941)").json()
     assert doc["url"].startswith("https://www.memoriachilena.gob.cl/")
     assert client.get("/api/sources/nada").status_code == 404
+
+
+def test_downloads(client):
+    listing = {d["file"]: d for d in client.get("/api/downloads").json()}
+    assert set(listing) == {"grafo-final.json.gz", "grafo-de-tripletas.json.gz", "textos-memoria-chilena.zip"}
+
+    # A graph is its snapshot, byte for byte.
+    res = client.get("/api/downloads/grafo-final.json.gz")
+    assert res.status_code == 200 and res.headers["content-type"] == "application/gzip"
+    assert res.content == config.served_graphs()["corpus-final"].snapshot.read_bytes()
+    assert listing["grafo-final.json.gz"]["bytes"] == len(res.content)
+
+    # The texts: every stored file, the manifest and the attribution.
+    res = client.get("/api/downloads/textos-memoria-chilena.zip")
+    assert "attachment" in res.headers["content-disposition"]
+    with zipfile.ZipFile(io.BytesIO(res.content)) as z:
+        names = z.namelist()
+        assert "LEEME.txt" in names and "manifest.json" in names
+        assert len([n for n in names if n.startswith("textos/")]) == len(list(sources.TEXT_ROOT.glob("*.txt")))
+        leeme = z.read("LEEME.txt").decode("utf-8")
+        assert "CC BY-SA 3.0" in leeme and "18 de noviembre de 2026" in leeme
+        chronology = z.read("textos/Pedro Aguirre Cerda (1879-1941)_Chronology.txt").decode("utf-8")
+        assert chronology[380:461].endswith("por el Presidente Arturo Alessandri Palma.")
+
+    assert client.get("/api/downloads/pilot-v3-01.json.gz").status_code == 404
+    assert client.get("/api/downloads/..%2Fgraphs.json").status_code == 404
 
 
 def test_examples_file_parses_completely():

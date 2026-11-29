@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
-import { api, fmt, fold, type SourceList, type SourceSummary } from '../api'
+import { api, downloadUrl, fmt, fold, type SourceList, type SourceSummary } from '../api'
 import { GLink } from '../graphs'
 
 const collected = (iso: string) =>
@@ -69,6 +69,9 @@ export default function Sources() {
             <span className="muted small">
               {count === data.minisites.length ? `${fmt(count)} minisitios` : `${fmt(count)} de ${fmt(data.minisites.length)}`}
             </span>
+            <a className="toolbar-end small" href={downloadUrl('textos-memoria-chilena.zip')} download>
+              Descargar todos los textos
+            </a>
           </div>
           {groups.map((g) => (
             <section key={g.letter} className="source-group">

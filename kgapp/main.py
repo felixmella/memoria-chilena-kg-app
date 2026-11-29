@@ -12,11 +12,11 @@ from contextlib import asynccontextmanager
 from pathlib import Path
 
 from fastapi import FastAPI, HTTPException, Request
-from fastapi.responses import FileResponse, RedirectResponse
+from fastapi.responses import FileResponse, RedirectResponse, Response
 from fastapi.staticfiles import StaticFiles
 from neo4j.exceptions import Neo4jError, ServiceUnavailable
 
-from . import browser_proxy, config, db, examples, sources
+from . import browser_proxy, config, db, downloads, examples, sources
 
 
 @asynccontextmanager
@@ -26,7 +26,7 @@ async def lifespan(_app: FastAPI):
     db.close_all()
 
 
-app = FastAPI(title="Grafo de conocimiento de Memoria Chilena", lifespan=lifespan,
+app = FastAPI(title="Grafo de la Historia Chilena", lifespan=lifespan,
               docs_url="/api/docs", openapi_url="/api/openapi.json")
 
 
@@ -87,6 +87,22 @@ def get_source(stem: str) -> dict:
     if src is None:
         raise HTTPException(404, f"No hay un minisitio «{stem}» en el corpus.")
     return src
+
+
+@app.get("/api/downloads")
+def list_downloads() -> list[dict]:
+    return downloads.listing()
+
+
+@app.get("/api/downloads/{file}")
+def download(file: str) -> Response:
+    if file == downloads.TEXTS:
+        return Response(downloads.texts_zip(), media_type="application/zip",
+                        headers={"Content-Disposition": f'attachment; filename="{file}"'})
+    graph = downloads.graph_files().get(file)
+    if graph is None:
+        raise HTTPException(404, f"No hay un archivo «{file}».")
+    return FileResponse(graph.snapshot, media_type="application/gzip", filename=file)
 
 
 @app.get("/neo4j/{name}/browser", include_in_schema=False)

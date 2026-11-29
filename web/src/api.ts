@@ -70,6 +70,17 @@ export type SourceDoc = SourceSummary & {
   parts: SourcePart[]
 }
 
+export type Download = {
+  file: string
+  kind: 'graph' | 'texts'
+  label: string
+  bytes: number
+  graph?: string
+  triples?: boolean
+  counts?: Counts
+  minisites?: number
+}
+
 async function get<T>(path: string): Promise<T> {
   const res = await fetch(path)
   if (!res.ok) {
@@ -91,10 +102,20 @@ export const api = {
   examples: () => get<Example[]>('/api/examples'),
   sources: () => get<SourceList>('/api/sources'),
   source: (stem: string) => get<SourceDoc>(`/api/sources/${encodeURIComponent(stem)}`),
+  downloads: () => get<Download[]>('/api/downloads'),
 }
 
 export const fmt = (n: number | undefined) =>
   n === undefined ? '—' : n.toLocaleString('es-CL')
+
+/** A file size in megabytes: '21 MB', '3,4 MB'. */
+export const megabytes = (bytes: number) => {
+  const mb = bytes / 1e6
+  return `${mb.toLocaleString('es-CL', { maximumFractionDigits: mb < 10 ? 1 : 0 })} MB`
+}
+
+/** Where a download is served. */
+export const downloadUrl = (file: string) => `/api/downloads/${encodeURIComponent(file)}`
 
 /** Lower case without accents, for accent-insensitive filtering. */
 export const fold = (s: string) =>
