@@ -1,0 +1,2238 @@
+{
+ "question": "¿Dónde nació Gabriela Mistral?",
+ "graph": "corpus-final",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "writer": "zai-org/GLM-5.3-Flash",
+ "calls": [
+  {
+   "step": "leer",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "prompt_tokens": 686,
+   "completion_tokens": 41,
+   "cached": 640,
+   "cost": 1.84436e-05,
+   "seconds": 0.62,
+   "user": "¿Dónde nació Gabriela Mistral?",
+   "raw": "{\"ambito\": \"grafo\", \"menciones\": [\"Gabriela Mistral\"], \"desde\": null, \"hasta\": null, \"tipo\": \"hecho\"}"
+  },
+  {
+   "step": "consultar",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "prompt_tokens": 2197,
+   "completion_tokens": 77,
+   "cached": 2176,
+   "cost": 3.109344e-05,
+   "seconds": 0.78,
+   "user": "Pregunta: «¿Dónde nació Gabriela Mistral?»\nLeído de la pregunta: tipo «hecho»; período: no dice.\n\nEntidades del grafo para «Gabriela Mistral»:\n[E1] Gabriela Mistral · persona · 249 afirmaciones en 52 minisitios · 1881–2007 · «Poeta chilena, incluida entre los grandes poetas de Selva Lírica, donde aún firmaba como Lucila Godoy.»\n     perfil: sujeto (142): viajar 15, recibir 9, publicar 7, desempeñarse 4, escribir 4, instalarse 4, participar 4, visitar 4, colaborar 3, conocer 3, iniciar 3, no ejercer 3, pronunciar 3, regresar 3, residir 3, vivir 3, aparecer 2, asumir 2, componer 2, dictar 2, establecer lazos de amistad 2, firmar 2, fundar 2, ganar 2, morir 2, nacer 2, pedir el indulto presidencial 2, adherir, adquirir, alcanzar, aprobar, asistir a la lectura, asumir como cónsul, celebrar, comenzar a colaborar, compenetrarse, confesar, criticar, cuidar, dar, desfilar, destacar, ejercer obligaciones diplomáticas, embarcar, enviar, escoger, estar a cargo, estrechar, intentar ingresar, llevar, mantener, pasar, permanecer, publicar un artículo, y 18 más; objeto (40): nombrar 7, designar 4, declarar 3, enviar 3, nombrar director 3, aclamar 2, bautizar 2, nombrar miembro 2, y 14 más; de (25): publicar 4, ser padre 3, imprimir 2, aparecer, conmemorar el cincuentenario, y 14 más; a (21): otorgar 8, conocer 4, aparecer el interés, apoyar, y 7 más; con (11): entrar en contacto 2, reunirse 2, consolidar, y 6 más; sobre (5): escribir, escribir textos, hablar, y 2 más; como (2): firmar, tener; inspiradas en (1): estrenar; a través de (1): producir; entre (1): trabajar como reportero del encuentro; junto a (1): vivir\n     aparece con: Pablo Neruda 16, Chile 11, Premio Nobel de Literatura 9, Nueva York 8, Pedro Aguirre Cerda 8, Manuel Magallanes Moure 7, Vicente Huidobro 5, Los sonetos de la muerte 5\n[E2] Concurso Gabriela Mistral · acontecimiento · 12 afirmaciones en 6 minisitios · 1958–1967 · «Concurso literario de la Municipalidad de Santiago en el que Teófilo Cid obtuvo el primer premio de teatro en 1961.»\n     perfil: en (5): recibir 2, ganar, obtener el primer premio, otorgar el primer premio; con (3): galardonar 3; objeto (2): auspiciar, recibir; de (2): ganar, obtener el primer premio\n     aparece con: Municipalidad de Santiago 5, Jorge Teillier 3, Carlos de Rokha 2, Pavana del gallo y el arlequín 2, Teófilo Cid 2, Memorial y llaves 2, Alicia ya no sueña 2, Los conjuros 2\n[E3] Editora Nacional Gabriela Mistral · organización · 9 afirmaciones en 3 minisitios · 1973–1974 · «Editorial estatal chilena creada por CORFO a partir de Quimantú, hoy desaparecida.»\n[E4] Orden al Mérito Docente y Cultural Gabriela Mistral · otro · 6 afirmaciones en 4 minisitios · 1985–2002 · «Condecoración chilena en el grado de Gran Oficial, otorgada a Teitelboim en 1996.»",
+   "raw": "{\"consultas\": [{\"entidades\": [{\"id\": \"E1\", \"rol\": null}], \"modo\": \"todas\", \"predicados\": [\"nacer\"], \"desde\": null, \"hasta\": null, \"palabras\": \"\", \"tipo_participante\": null}], \"ver_antes\": false}"
+  },
+  {
+   "step": "responder",
+   "model": "zai-org/GLM-5.3-Flash",
+   "prompt_tokens": 2725,
+   "completion_tokens": 72,
+   "cached": 0,
+   "cost": 0.00026685,
+   "seconds": 0.84,
+   "user": "Pregunta: «¿Dónde nació Gabriela Mistral?»\n\nConsulta 1: Gabriela Mistral · «nacer».\n[1] nacer {sujeto: Gabriela Mistral, en: Vicuña}, 7 abr 1889 — «Gabriela Mistral (1889-1957)»\n[2] nacer {sujeto: Gabriela Mistral, en: Vicuña, en: calle Maipú}, 7 abr 1889 — «Gabriela Mistral (1889-1957)»\nOtras afirmaciones de las mismas entidades, como contexto (30 de 249):\n[3] divergir {sujeto: Gabriela Mistral, de: «esa línea»}, s. XIX — «Poesía religiosa en Chile»\n[4] inscribirse la poesía {de: Carlos Mondaca, en: «una promoción literaria», con: Carlos Pezoa Véliz, con: Víctor Domingo Silva, con: Diego Dublé Urrutia, con: Gabriela Mistral, con: Max Jara}, 1881–1928 — «Carlos R. Mondaca (1881-1928)»\n[5] ser hija {sujeto: Gabriela Mistral, de: Juan Jerónimo Godoy Villanueva, de: Petronila Alcayaga Rojas}, 7 abr 1889 — «Gabriela Mistral (1889-1957)»\n[6] bautizar en la parroquia {objeto: Gabriela Mistral, de: Vicuña, atributo: «con el nombre de Lucila de María»}, 1889 — «Gabriela Mistral (1889-1957)»\n[7] tener afinidad {sujeto: «la mayoría de estas mujeres», con: Gabriela Mistral}, s. XX — «Compositoras chilenas del siglo XX»\n[8] tener {sujeto: «la narrativa infantil», objeto: «importantes cultores», como: Gabriela Mistral}, s. XX — «La infancia en el siglo XX»\n[9] escribir trabajos {sujeto: Raúl Silva Castro, sobre: Rubén Darío, sobre: Gabriela Mistral, sobre: Vicente Huidobro, sobre: Pedro Prado, sobre: Pablo Neruda, sobre: Alberto Blest Gana}, 1903–1970 — «Raúl Silva Castro (1903-1970)»\n[10] nombrar ayudante {objeto: Gabriela Mistral, en: Escuela de La Compañía Baja, en: La Serena}, 1904 — «Gabriela Mistral (1889-1957)»\n[11] desempeñarse {sujeto: Gabriela Mistral, como: «maestra», en: La Cantera}, 1905–1907 — «Gabriela Mistral (1889-1957)»\n[12] trasladarse {sujeto: Gabriela Mistral, a: Santiago}, 1910 — «Gabriela Mistral (1889-1957)»\n[13] aprobar {sujeto: Gabriela Mistral, objeto: «los exámenes especiales», en: Escuela Normal de Preceptoras}, 1910 — «Gabriela Mistral (1889-1957)»\n[14] regularizar {sujeto: Gabriela Mistral, objeto: «su magisterio»}, 1910 — «Gabriela Mistral (1889-1957)»\n[15] componer {sujeto: Gabriela Mistral, objeto: Los sonetos de la muerte, en: Coquimbito, en: Los Andes}, 1913–1914 — «Gabriela Mistral (1889-1957)»\n[16] obtener {sujeto: Gabriela Mistral, objeto: «la más alta distinción», en: Juegos Florales}, sep 1914 — «Gabriela Mistral (1889-1957)»\n[17] alcanzar {sujeto: Gabriela Mistral, objeto: «el primer premio», por: Los sonetos de la muerte}, 1914 — «Manuel Magallanes Moure (1878-1924)»\n[18] nombrar {sujeto: Pedro Aguirre Cerda, objeto: Gabriela Mistral, atributo: «profesora de Castellano»}, 1918 — «Gabriela Mistral (1889-1957)»\n[19] nombrar directora {sujeto: Pedro Aguirre Cerda, objeto: Gabriela Mistral, de: Liceo de Niñas de Punta Arenas}, 1918 — «Gabriela Mistral (1889-1957)»\n[20] permanecer {sujeto: Gabriela Mistral, en: Liceo de Niñas de Punta Arenas}, 1918–1919 — «Gabriela Mistral (1889-1957)»\n[21] recibir una invitación {sujeto: Gabriela Mistral, de: Julien Luchaire}, 13 oct 1925 — «Gabriela Mistral (1889-1957)»\n[22] reunirse {sujeto: Eduardo Frei Montalva, con: Gil Robles, con: Gabriela Mistral}, 1934 — «Eduardo Frei Montalva (1911-1982)»\n[23] obtener {sujeto: Gabriela Mistral, objeto: Premio Nobel de Literatura}, 1945 ×2 — «Gabriela Mistral (1889-1957)» · «Pedro Aguirre Cerda (1879-1941)»\n[24] escoger {sujeto: Gabriela Mistral, objeto: «una selección de poemas»}, 1950 — «Gabriela Mistral (1889-1957)»\n[25] residir {sujeto: Gabriela Mistral, en: Rapallo}, 1951 — «Gabriela Mistral (1889-1957)»\n[26] entregar {objeto: Premio Nacional de Literatura, a: Gabriela Mistral}, 1951 — «Marcela Paz (1902-1985)»\n[27] asistir a la lectura {sujeto: Gabriela Mistral, de: Mensaje sobre los Derechos Humanos, en: Naciones Unidas}, 10 dic 1955 — «Gabriela Mistral (1889-1957)»\n[28] recibir el legado {sujeto: Biblioteca Nacional, de: Gabriela Mistral}, 2007 — «Revista Patrimonio Cultural (1995-2009)»\n[29] residir {sujeto: Gabriela Mistral, en: Coquimbito, en: Los Andes} — «Gabriela Mistral (1889-1957)»\n[30] ser padre {sujeto: Juan Jerónimo Godoy Villanueva, de: Gabriela Mistral} ×2 — «Gabriela Mistral (1889-1957)»\n[31] tratar la evolución de la poética {sujeto: El sentimiento americano de Gabriela Mistral, de: Gabriela Mistral} — «Luis Oyarzún Peña (1920-1972)»\n[32] tratar {sujeto: «Sus columnas y críticas», sobre: «temas de contingencia nacional», sobre: «autores europeos», sobre: Gabriela Mistral, sobre: Alone, sobre: Vicente Huidobro, sobre: Pablo Neruda, sobre: «obras de teatro y cintas cinematográficas»} — «Magdalena Petit Marfán (1903-1968)»",
+   "raw": "{\"respuesta\": \"Gabriela Mistral nació en Vicuña el 7 de abril de 1889 [1][2], en la calle Maipú [2]. Fue bautizada en la parroquia de Vicuña con el nombre de Lucila de María [6].\", \"en_grafo\": true}"
+  }
+ ],
+ "steps": [
+  {
+   "round": 1,
+   "plan": {
+    "consultas": [
+     {
+      "entidades": [
+       {
+        "id": "E1",
+        "rol": null
+       }
+      ],
+      "modo": "todas",
+      "predicados": [
+       "nacer"
+      ],
+      "desde": null,
+      "hasta": null,
+      "palabras": "",
+      "tipo_participante": null
+     }
+    ],
+    "ver_antes": false
+   },
+   "queries": [
+    {
+     "levels": [
+      {
+       "name": "como se planteó",
+       "title": "Gabriela Mistral · «nacer»",
+       "url": "/explorar?e=e_0aaf67b5ace7&p=p_d351fa946f89",
+       "total": 2,
+       "minisites": 1,
+       "years": [
+        1889,
+        1889
+       ],
+       "top_entities": [
+        {
+         "key": "e_389048fb9014",
+         "name": "Vicuña",
+         "type": "PLACE",
+         "n": 2
+        },
+        {
+         "key": "e_52beb94b36ec",
+         "name": "calle Maipú",
+         "type": "PLACE",
+         "n": 1
+        }
+       ],
+       "distinct": {
+        "PLACE": 2
+       },
+       "bridges": null
+      },
+      {
+       "name": "todo lo de estas entidades",
+       "title": "Gabriela Mistral",
+       "url": "/explorar?e=e_0aaf67b5ace7",
+       "total": 249,
+       "minisites": 52,
+       "years": [
+        1881,
+        2007
+       ],
+       "top_entities": [
+        {
+         "key": "e_c6f79bb3d074",
+         "name": "Pablo Neruda",
+         "type": "PERSON",
+         "n": 16
+        },
+        {
+         "key": "e_65051a2c090a",
+         "name": "Chile",
+         "type": "PLACE",
+         "n": 11
+        },
+        {
+         "key": "e_caccfca4715c",
+         "name": "Premio Nobel de Literatura",
+         "type": "OTHER",
+         "n": 9
+        },
+        {
+         "key": "e_6da0b455f128",
+         "name": "Nueva York",
+         "type": "PLACE",
+         "n": 8
+        },
+        {
+         "key": "e_e76a6a4ae998",
+         "name": "Pedro Aguirre Cerda",
+         "type": "PERSON",
+         "n": 8
+        },
+        {
+         "key": "e_f2e1dd0f9d9e",
+         "name": "Manuel Magallanes Moure",
+         "type": "PERSON",
+         "n": 7
+        },
+        {
+         "key": "e_0be5bd68dce0",
+         "name": "Vicente Huidobro",
+         "type": "PERSON",
+         "n": 5
+        },
+        {
+         "key": "e_72452a14edcb",
+         "name": "Los sonetos de la muerte",
+         "type": "WORK",
+         "n": 5
+        },
+        {
+         "key": "e_a612cef95ff5",
+         "name": "Estados Unidos",
+         "type": "PLACE",
+         "n": 5
+        },
+        {
+         "key": "e_08298a8a5ecd",
+         "name": "Desolación",
+         "type": "WORK",
+         "n": 4
+        },
+        {
+         "key": "e_2981930df236",
+         "name": "Liceo de Niñas de Punta Arenas",
+         "type": "ORG",
+         "n": 4
+        },
+        {
+         "key": "e_389048fb9014",
+         "name": "Vicuña",
+         "type": "PLACE",
+         "n": 4
+        },
+        {
+         "key": "e_43eef4c3d64e",
+         "name": "Jaime Quezada",
+         "type": "PERSON",
+         "n": 4
+        },
+        {
+         "key": "e_561dc3257d3e",
+         "name": "Alone",
+         "type": "PERSON",
+         "n": 4
+        },
+        {
+         "key": "e_704e5392da21",
+         "name": "Juan Jerónimo Godoy Villanueva",
+         "type": "PERSON",
+         "n": 4
+        }
+       ],
+       "distinct": {
+        "PERSON": 102,
+        "PLACE": 63,
+        "ORG": 33,
+        "WORK": 29,
+        "OTHER": 8,
+        "EVENT": 4,
+        "ROLE": 3
+       },
+       "bridges": null
+      }
+     ],
+     "unresolved": [],
+     "found": 249
+    }
+   ]
+  }
+ ],
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "Gabriela Mistral"
+  ],
+  "desde": null,
+  "hasta": null,
+  "tipo": "hecho"
+ },
+ "linked": [
+  {
+   "mention": "Gabriela Mistral",
+   "how": "nombre",
+   "candidates": [
+    {
+     "handle": "E1",
+     "key": "e_0aaf67b5ace7",
+     "name": "Gabriela Mistral",
+     "type": "PERSON",
+     "statements": 249,
+     "minisites": 52,
+     "years": [
+      1881,
+      2007
+     ],
+     "description": "Poeta chilena, incluida entre los grandes poetas de Selva Lírica, donde aún firmaba como Lucila Godoy."
+    },
+    {
+     "handle": "E2",
+     "key": "e_bb14367337e4",
+     "name": "Concurso Gabriela Mistral",
+     "type": "EVENT",
+     "statements": 12,
+     "minisites": 6,
+     "years": [
+      1958,
+      1967
+     ],
+     "description": "Concurso literario de la Municipalidad de Santiago en el que Teófilo Cid obtuvo el primer premio de teatro en 1961."
+    },
+    {
+     "handle": "E3",
+     "key": "e_4b82fcd9b956",
+     "name": "Editora Nacional Gabriela Mistral",
+     "type": "ORG",
+     "statements": 9,
+     "minisites": 3,
+     "years": [
+      1973,
+      1974
+     ],
+     "description": "Editorial estatal chilena creada por CORFO a partir de Quimantú, hoy desaparecida."
+    },
+    {
+     "handle": "E4",
+     "key": "e_c47fc3e10a4c",
+     "name": "Orden al Mérito Docente y Cultural Gabriela Mistral",
+     "type": "OTHER",
+     "statements": 6,
+     "minisites": 4,
+     "years": [
+      1985,
+      2002
+     ],
+     "description": "Condecoración chilena en el grado de Gran Oficial, otorgada a Teitelboim en 1996."
+    }
+   ]
+  }
+ ],
+ "missing": [],
+ "handles": {
+  "E1": "e_0aaf67b5ace7",
+  "E2": "e_bb14367337e4",
+  "E3": "e_4b82fcd9b956",
+  "E4": "e_c47fc3e10a4c"
+ },
+ "read_rows": 32,
+ "queries": [
+  {
+   "label": "C1",
+   "own_level": 0,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Gabriela Mistral · «nacer»",
+     "url": "/explorar?e=e_0aaf67b5ace7&p=p_d351fa946f89",
+     "total": 2,
+     "minisites": 1,
+     "years": [
+      1889,
+      1889
+     ],
+     "top_entities": [
+      {
+       "key": "e_389048fb9014",
+       "name": "Vicuña",
+       "type": "PLACE",
+       "n": 2
+      },
+      {
+       "key": "e_52beb94b36ec",
+       "name": "calle Maipú",
+       "type": "PLACE",
+       "n": 1
+      }
+     ],
+     "distinct": {
+      "PLACE": 2
+     },
+     "bridges": null
+    },
+    {
+     "name": "todo lo de estas entidades",
+     "title": "Gabriela Mistral",
+     "url": "/explorar?e=e_0aaf67b5ace7",
+     "total": 249,
+     "minisites": 52,
+     "years": [
+      1881,
+      2007
+     ],
+     "top_entities": [
+      {
+       "key": "e_c6f79bb3d074",
+       "name": "Pablo Neruda",
+       "type": "PERSON",
+       "n": 16
+      },
+      {
+       "key": "e_65051a2c090a",
+       "name": "Chile",
+       "type": "PLACE",
+       "n": 11
+      },
+      {
+       "key": "e_caccfca4715c",
+       "name": "Premio Nobel de Literatura",
+       "type": "OTHER",
+       "n": 9
+      },
+      {
+       "key": "e_6da0b455f128",
+       "name": "Nueva York",
+       "type": "PLACE",
+       "n": 8
+      },
+      {
+       "key": "e_e76a6a4ae998",
+       "name": "Pedro Aguirre Cerda",
+       "type": "PERSON",
+       "n": 8
+      },
+      {
+       "key": "e_f2e1dd0f9d9e",
+       "name": "Manuel Magallanes Moure",
+       "type": "PERSON",
+       "n": 7
+      },
+      {
+       "key": "e_0be5bd68dce0",
+       "name": "Vicente Huidobro",
+       "type": "PERSON",
+       "n": 5
+      },
+      {
+       "key": "e_72452a14edcb",
+       "name": "Los sonetos de la muerte",
+       "type": "WORK",
+       "n": 5
+      },
+      {
+       "key": "e_a612cef95ff5",
+       "name": "Estados Unidos",
+       "type": "PLACE",
+       "n": 5
+      },
+      {
+       "key": "e_08298a8a5ecd",
+       "name": "Desolación",
+       "type": "WORK",
+       "n": 4
+      },
+      {
+       "key": "e_2981930df236",
+       "name": "Liceo de Niñas de Punta Arenas",
+       "type": "ORG",
+       "n": 4
+      },
+      {
+       "key": "e_389048fb9014",
+       "name": "Vicuña",
+       "type": "PLACE",
+       "n": 4
+      },
+      {
+       "key": "e_43eef4c3d64e",
+       "name": "Jaime Quezada",
+       "type": "PERSON",
+       "n": 4
+      },
+      {
+       "key": "e_561dc3257d3e",
+       "name": "Alone",
+       "type": "PERSON",
+       "n": 4
+      },
+      {
+       "key": "e_704e5392da21",
+       "name": "Juan Jerónimo Godoy Villanueva",
+       "type": "PERSON",
+       "n": 4
+      }
+     ],
+     "distinct": {
+      "PERSON": 102,
+      "PLACE": 63,
+      "ORG": 33,
+      "WORK": 29,
+      "OTHER": 8,
+      "EVENT": 4,
+      "ROLE": 3
+     },
+     "bridges": null
+    }
+   ],
+   "read": 32,
+   "own_rows": 2,
+   "entities": [
+    "e_0aaf67b5ace7"
+   ]
+  }
+ ],
+ "context": "Pregunta: «¿Dónde nació Gabriela Mistral?»\n\nConsulta 1: Gabriela Mistral · «nacer».\n[1] nacer {sujeto: Gabriela Mistral, en: Vicuña}, 7 abr 1889 — «Gabriela Mistral (1889-1957)»\n[2] nacer {sujeto: Gabriela Mistral, en: Vicuña, en: calle Maipú}, 7 abr 1889 — «Gabriela Mistral (1889-1957)»\nOtras afirmaciones de las mismas entidades, como contexto (30 de 249):\n[3] divergir {sujeto: Gabriela Mistral, de: «esa línea»}, s. XIX — «Poesía religiosa en Chile»\n[4] inscribirse la poesía {de: Carlos Mondaca, en: «una promoción literaria», con: Carlos Pezoa Véliz, con: Víctor Domingo Silva, con: Diego Dublé Urrutia, con: Gabriela Mistral, con: Max Jara}, 1881–1928 — «Carlos R. Mondaca (1881-1928)»\n[5] ser hija {sujeto: Gabriela Mistral, de: Juan Jerónimo Godoy Villanueva, de: Petronila Alcayaga Rojas}, 7 abr 1889 — «Gabriela Mistral (1889-1957)»\n[6] bautizar en la parroquia {objeto: Gabriela Mistral, de: Vicuña, atributo: «con el nombre de Lucila de María»}, 1889 — «Gabriela Mistral (1889-1957)»\n[7] tener afinidad {sujeto: «la mayoría de estas mujeres», con: Gabriela Mistral}, s. XX — «Compositoras chilenas del siglo XX»\n[8] tener {sujeto: «la narrativa infantil», objeto: «importantes cultores», como: Gabriela Mistral}, s. XX — «La infancia en el siglo XX»\n[9] escribir trabajos {sujeto: Raúl Silva Castro, sobre: Rubén Darío, sobre: Gabriela Mistral, sobre: Vicente Huidobro, sobre: Pedro Prado, sobre: Pablo Neruda, sobre: Alberto Blest Gana}, 1903–1970 — «Raúl Silva Castro (1903-1970)»\n[10] nombrar ayudante {objeto: Gabriela Mistral, en: Escuela de La Compañía Baja, en: La Serena}, 1904 — «Gabriela Mistral (1889-1957)»\n[11] desempeñarse {sujeto: Gabriela Mistral, como: «maestra», en: La Cantera}, 1905–1907 — «Gabriela Mistral (1889-1957)»\n[12] trasladarse {sujeto: Gabriela Mistral, a: Santiago}, 1910 — «Gabriela Mistral (1889-1957)»\n[13] aprobar {sujeto: Gabriela Mistral, objeto: «los exámenes especiales», en: Escuela Normal de Preceptoras}, 1910 — «Gabriela Mistral (1889-1957)»\n[14] regularizar {sujeto: Gabriela Mistral, objeto: «su magisterio»}, 1910 — «Gabriela Mistral (1889-1957)»\n[15] componer {sujeto: Gabriela Mistral, objeto: Los sonetos de la muerte, en: Coquimbito, en: Los Andes}, 1913–1914 — «Gabriela Mistral (1889-1957)»\n[16] obtener {sujeto: Gabriela Mistral, objeto: «la más alta distinción», en: Juegos Florales}, sep 1914 — «Gabriela Mistral (1889-1957)»\n[17] alcanzar {sujeto: Gabriela Mistral, objeto: «el primer premio», por: Los sonetos de la muerte}, 1914 — «Manuel Magallanes Moure (1878-1924)»\n[18] nombrar {sujeto: Pedro Aguirre Cerda, objeto: Gabriela Mistral, atributo: «profesora de Castellano»}, 1918 — «Gabriela Mistral (1889-1957)»\n[19] nombrar directora {sujeto: Pedro Aguirre Cerda, objeto: Gabriela Mistral, de: Liceo de Niñas de Punta Arenas}, 1918 — «Gabriela Mistral (1889-1957)»\n[20] permanecer {sujeto: Gabriela Mistral, en: Liceo de Niñas de Punta Arenas}, 1918–1919 — «Gabriela Mistral (1889-1957)»\n[21] recibir una invitación {sujeto: Gabriela Mistral, de: Julien Luchaire}, 13 oct 1925 — «Gabriela Mistral (1889-1957)»\n[22] reunirse {sujeto: Eduardo Frei Montalva, con: Gil Robles, con: Gabriela Mistral}, 1934 — «Eduardo Frei Montalva (1911-1982)»\n[23] obtener {sujeto: Gabriela Mistral, objeto: Premio Nobel de Literatura}, 1945 ×2 — «Gabriela Mistral (1889-1957)» · «Pedro Aguirre Cerda (1879-1941)»\n[24] escoger {sujeto: Gabriela Mistral, objeto: «una selección de poemas»}, 1950 — «Gabriela Mistral (1889-1957)»\n[25] residir {sujeto: Gabriela Mistral, en: Rapallo}, 1951 — «Gabriela Mistral (1889-1957)»\n[26] entregar {objeto: Premio Nacional de Literatura, a: Gabriela Mistral}, 1951 — «Marcela Paz (1902-1985)»\n[27] asistir a la lectura {sujeto: Gabriela Mistral, de: Mensaje sobre los Derechos Humanos, en: Naciones Unidas}, 10 dic 1955 — «Gabriela Mistral (1889-1957)»\n[28] recibir el legado {sujeto: Biblioteca Nacional, de: Gabriela Mistral}, 2007 — «Revista Patrimonio Cultural (1995-2009)»\n[29] residir {sujeto: Gabriela Mistral, en: Coquimbito, en: Los Andes} — «Gabriela Mistral (1889-1957)»\n[30] ser padre {sujeto: Juan Jerónimo Godoy Villanueva, de: Gabriela Mistral} ×2 — «Gabriela Mistral (1889-1957)»\n[31] tratar la evolución de la poética {sujeto: El sentimiento americano de Gabriela Mistral, de: Gabriela Mistral} — «Luis Oyarzún Peña (1920-1972)»\n[32] tratar {sujeto: «Sus columnas y críticas», sobre: «temas de contingencia nacional», sobre: «autores europeos», sobre: Gabriela Mistral, sobre: Alone, sobre: Vicente Huidobro, sobre: Pablo Neruda, sobre: «obras de teatro y cintas cinematográficas»} — «Magdalena Petit Marfán (1903-1968)»",
+ "answer": "Gabriela Mistral nació en Vicuña el 7 de abril de 1889 [1][2], en la calle Maipú [2]. Fue bautizada en la parroquia de Vicuña con el nombre de Lucila de María [6].",
+ "in_graph": true,
+ "check": {
+  "text": "Gabriela Mistral nació en Vicuña el 7 de abril de 1889 [1][2], en la calle Maipú [2]. Fue bautizada en la parroquia de Vicuña con el nombre de Lucila de María [6].",
+  "sentences": [
+   {
+    "text": "Gabriela Mistral nació en Vicuña el 7 de abril de 1889 [1][2], en la calle Maipú [2].",
+    "cites": [
+     1,
+     2,
+     2
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "Fue bautizada en la parroquia de Vicuña con el nombre de Lucila de María [6].",
+    "cites": [
+     6
+    ],
+    "queries": [],
+    "flags": []
+   }
+  ],
+  "cited": [
+   1,
+   2,
+   6
+  ],
+  "queries_cited": [],
+  "dropped": [],
+  "unsupported": 0,
+  "unknown_words": []
+ },
+ "rows": [
+  {
+   "n": 1,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_b322292ddd85"
+   ],
+   "notation": "nacer {sujeto: Gabriela Mistral, en: Vicuña}, 7 abr 1889",
+   "sources": [
+    "Gabriela Mistral (1889-1957)"
+   ],
+   "sentences": [
+    "Nació el 7 de abril de 1889 en Vicuña, ciudad nortina situada en el Valle del Elqui, en la Región de Coquimbo."
+   ],
+   "statement": {
+    "id": "s_b322292ddd85",
+    "tier": "periodo",
+    "predicate": "nacer",
+    "predicate_text": "Nació",
+    "canonical": "p_d351fa946f89",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "en",
+      "entity": "e_389048fb9014",
+      "as": "Vicuña"
+     }
+    ],
+    "time": {
+     "value": "1889-04-07",
+     "kind": "date",
+     "start": "1889-04-07",
+     "end": "1889-04-07",
+     "explicit": true
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "presentacion",
+    "unit": 1,
+    "char_start": 285,
+    "char_end": 395,
+    "sentence": "Nació el 7 de abril de 1889 en Vicuña, ciudad nortina situada en el Valle del Elqui, en la Región de Coquimbo.",
+    "level": 0
+   }
+  },
+  {
+   "n": 2,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_424cb5e41c2b"
+   ],
+   "notation": "nacer {sujeto: Gabriela Mistral, en: Vicuña, en: calle Maipú}, 7 abr 1889",
+   "sources": [
+    "Gabriela Mistral (1889-1957)"
+   ],
+   "sentences": [
+    "1889\n7 de abril. Nace Gabriela Mistral en la ciudad de Vicuña, calle Maipú Nº 759 (hoy conocida como calle Gabriela Mistral). Hija de Juan Jerónimo Godoy Villanueva y Petronila Alcayaga Rojas. Fue bautizada en la parroquia de Vicuña con el nombre de Lucila de María."
+   ],
+   "statement": {
+    "id": "s_424cb5e41c2b",
+    "tier": "periodo",
+    "predicate": "nacer",
+    "predicate_text": "",
+    "canonical": "p_d351fa946f89",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "en",
+      "entity": "e_389048fb9014",
+      "as": "Vicuña"
+     },
+     {
+      "role": "en",
+      "entity": "e_52beb94b36ec",
+      "as": "calle Maipú"
+     }
+    ],
+    "time": {
+     "value": "1889-04-07",
+     "kind": "date",
+     "start": "1889-04-07",
+     "end": "1889-04-07",
+     "explicit": true
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "cronologia",
+    "unit": 39,
+    "char_start": 0,
+    "char_end": 266,
+    "sentence": "1889\n7 de abril. Nace Gabriela Mistral en la ciudad de Vicuña, calle Maipú Nº 759 (hoy conocida como calle Gabriela Mistral). Hija de Juan Jerónimo Godoy Villanueva y Petronila Alcayaga Rojas. Fue bautizada en la parroquia de Vicuña con el nombre de Lucila de María.",
+    "level": 0
+   }
+  },
+  {
+   "n": 3,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_8bb60f9eee8d"
+   ],
+   "notation": "divergir {sujeto: Gabriela Mistral, de: «esa línea»}, s. XIX",
+   "sources": [
+    "Poesía religiosa en Chile"
+   ],
+   "sentences": [
+    "Divergiendo de esa línea -que fue continuada por autores como Luis Felipe Contardo, Carlos R. Mondaca y Francisco Donoso, por ejemplo- se destacan poetas como Gabriela Mistral y su relación tensa con las doctrinas oficiales del catolicismo."
+   ],
+   "statement": {
+    "id": "s_8bb60f9eee8d",
+    "tier": "periodo",
+    "predicate": "divergir",
+    "predicate_text": "se destacan",
+    "canonical": "p_a2d60267ce62",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "de",
+      "literal": "esa línea"
+     }
+    ],
+    "time": {
+     "value": "XIX",
+     "kind": "century",
+     "start": "1800-01-01",
+     "end": "1899-12-31",
+     "explicit": false
+    },
+    "stem": "Poesía religiosa en Chile",
+    "title": "Poesía religiosa en Chile",
+    "part": "presentacion",
+    "unit": 8,
+    "char_start": 1988,
+    "char_end": 2228,
+    "sentence": "Divergiendo de esa línea -que fue continuada por autores como Luis Felipe Contardo, Carlos R. Mondaca y Francisco Donoso, por ejemplo- se destacan poetas como Gabriela Mistral y su relación tensa con las doctrinas oficiales del catolicismo.",
+    "level": 1
+   }
+  },
+  {
+   "n": 4,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_699aa83f3c83"
+   ],
+   "notation": "inscribirse la poesía {de: Carlos Mondaca, en: «una promoción literaria», con: Carlos Pezoa Véliz, con: Víctor Domingo Silva, con: Diego Dublé Urrutia, con: Gabriela Mistral, con: Max Jara}, 1881–1928",
+   "sources": [
+    "Carlos R. Mondaca (1881-1928)"
+   ],
+   "sentences": [
+    "La poesía de Carlos Mondaca se inscribe en una promoción literaria con escritores inconfundibles como Carlos Pezoa Véliz, Víctor Domingo Silva, Diego Dublé Urrutia, Gabriela Mistral y Max Jara, entre otros."
+   ],
+   "statement": {
+    "id": "s_699aa83f3c83",
+    "tier": "periodo",
+    "predicate": "inscribirse la poesía",
+    "predicate_text": "se inscribe",
+    "canonical": "p_9a51f2cff17e",
+    "args": [
+     {
+      "role": "de",
+      "entity": "e_58e884c81af8",
+      "as": "Carlos Roberto Mondaca Cortés"
+     },
+     {
+      "role": "en",
+      "literal": "una promoción literaria"
+     },
+     {
+      "role": "con",
+      "entity": "e_5a0ff20964fa",
+      "as": "Carlos Pezoa Véliz"
+     },
+     {
+      "role": "con",
+      "entity": "e_6130b34a89cd",
+      "as": "Víctor Domingo Silva"
+     },
+     {
+      "role": "con",
+      "entity": "e_8458ce52ddb6",
+      "as": "Diego Dublé Urrutia"
+     },
+     {
+      "role": "con",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "con",
+      "entity": "e_d12a06068790",
+      "as": "Max Jara"
+     }
+    ],
+    "time": {
+     "value": "1881/1928",
+     "kind": "period",
+     "start": "1881-01-01",
+     "end": "1928-12-31",
+     "explicit": false
+    },
+    "stem": "Carlos R. Mondaca (1881-1928)",
+    "title": "Carlos R. Mondaca (1881-1928)",
+    "part": "presentacion",
+    "unit": 18,
+    "char_start": 2301,
+    "char_end": 2507,
+    "sentence": "La poesía de Carlos Mondaca se inscribe en una promoción literaria con escritores inconfundibles como Carlos Pezoa Véliz, Víctor Domingo Silva, Diego Dublé Urrutia, Gabriela Mistral y Max Jara, entre otros.",
+    "level": 1
+   }
+  },
+  {
+   "n": 5,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_29256551dc51"
+   ],
+   "notation": "ser hija {sujeto: Gabriela Mistral, de: Juan Jerónimo Godoy Villanueva, de: Petronila Alcayaga Rojas}, 7 abr 1889",
+   "sources": [
+    "Gabriela Mistral (1889-1957)"
+   ],
+   "sentences": [
+    "1889\n7 de abril. Nace Gabriela Mistral en la ciudad de Vicuña, calle Maipú Nº 759 (hoy conocida como calle Gabriela Mistral). Hija de Juan Jerónimo Godoy Villanueva y Petronila Alcayaga Rojas. Fue bautizada en la parroquia de Vicuña con el nombre de Lucila de María."
+   ],
+   "statement": {
+    "id": "s_29256551dc51",
+    "tier": "periodo",
+    "predicate": "ser hija",
+    "predicate_text": "",
+    "canonical": "p_112145af82c2",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "de",
+      "entity": "e_704e5392da21",
+      "as": "Juan Jerónimo Godoy Villanueva"
+     },
+     {
+      "role": "de",
+      "entity": "e_457b6f2d8ef4",
+      "as": "Petronila Alcayaga Rojas"
+     }
+    ],
+    "time": {
+     "value": "1889-04-07",
+     "kind": "date",
+     "start": "1889-04-07",
+     "end": "1889-04-07",
+     "explicit": true
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "cronologia",
+    "unit": 39,
+    "char_start": 0,
+    "char_end": 266,
+    "sentence": "1889\n7 de abril. Nace Gabriela Mistral en la ciudad de Vicuña, calle Maipú Nº 759 (hoy conocida como calle Gabriela Mistral). Hija de Juan Jerónimo Godoy Villanueva y Petronila Alcayaga Rojas. Fue bautizada en la parroquia de Vicuña con el nombre de Lucila de María.",
+    "level": 1
+   }
+  },
+  {
+   "n": 6,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_ae0d2bbefb93"
+   ],
+   "notation": "bautizar en la parroquia {objeto: Gabriela Mistral, de: Vicuña, atributo: «con el nombre de Lucila de María»}, 1889",
+   "sources": [
+    "Gabriela Mistral (1889-1957)"
+   ],
+   "sentences": [
+    "1889\n7 de abril. Nace Gabriela Mistral en la ciudad de Vicuña, calle Maipú Nº 759 (hoy conocida como calle Gabriela Mistral). Hija de Juan Jerónimo Godoy Villanueva y Petronila Alcayaga Rojas. Fue bautizada en la parroquia de Vicuña con el nombre de Lucila de María."
+   ],
+   "statement": {
+    "id": "s_ae0d2bbefb93",
+    "tier": "periodo",
+    "predicate": "bautizar en la parroquia",
+    "predicate_text": "Fue bautizada",
+    "canonical": "p_00d025d148b4",
+    "args": [
+     {
+      "role": "objeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "de",
+      "entity": "e_389048fb9014",
+      "as": "Vicuña"
+     },
+     {
+      "role": "atributo",
+      "literal": "con el nombre de Lucila de María"
+     }
+    ],
+    "time": {
+     "value": "1889",
+     "kind": "year",
+     "start": "1889-01-01",
+     "end": "1889-12-31",
+     "explicit": false
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "cronologia",
+    "unit": 39,
+    "char_start": 0,
+    "char_end": 266,
+    "sentence": "1889\n7 de abril. Nace Gabriela Mistral en la ciudad de Vicuña, calle Maipú Nº 759 (hoy conocida como calle Gabriela Mistral). Hija de Juan Jerónimo Godoy Villanueva y Petronila Alcayaga Rojas. Fue bautizada en la parroquia de Vicuña con el nombre de Lucila de María.",
+    "level": 1
+   }
+  },
+  {
+   "n": 7,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_2e1b734207af"
+   ],
+   "notation": "tener afinidad {sujeto: «la mayoría de estas mujeres», con: Gabriela Mistral}, s. XX",
+   "sources": [
+    "Compositoras chilenas del siglo XX"
+   ],
+   "sentences": [
+    "Un eje que conecta la obra de la mayoría de estas mujeres es su afinidad con la poesía de Gabriela Mistral, lo que muestra un sentido artístico de género que, si bien no siempre se enuncia en forma explícita, está presente hasta en las condiciones más desfavorables para estas artistas."
+   ],
+   "statement": {
+    "id": "s_2e1b734207af",
+    "tier": "periodo",
+    "predicate": "tener afinidad",
+    "predicate_text": "es su afinidad con la poesía de Gabriela Mistral",
+    "canonical": "p_da1fe635143a",
+    "args": [
+     {
+      "role": "sujeto",
+      "literal": "la mayoría de estas mujeres"
+     },
+     {
+      "role": "con",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     }
+    ],
+    "time": {
+     "value": "XX",
+     "kind": "century",
+     "start": "1900-01-01",
+     "end": "1999-12-31",
+     "explicit": false
+    },
+    "stem": "Compositoras chilenas del siglo XX",
+    "title": "Compositoras chilenas del siglo XX",
+    "part": "presentacion",
+    "unit": 11,
+    "char_start": 2164,
+    "char_end": 2450,
+    "sentence": "Un eje que conecta la obra de la mayoría de estas mujeres es su afinidad con la poesía de Gabriela Mistral, lo que muestra un sentido artístico de género que, si bien no siempre se enuncia en forma explícita, está presente hasta en las condiciones más desfavorables para estas artistas.",
+    "level": 1
+   }
+  },
+  {
+   "n": 8,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_1e35c9a33e13"
+   ],
+   "notation": "tener {sujeto: «la narrativa infantil», objeto: «importantes cultores», como: Gabriela Mistral}, s. XX",
+   "sources": [
+    "La infancia en el siglo XX"
+   ],
+   "sentences": [
+    "A lo largo del siglo XX, varios escritores incorporaron a los niños en la literatura, mientras que la narrativa infantil tuvo importantes cultores, como Gabriela Mistral."
+   ],
+   "statement": {
+    "id": "s_1e35c9a33e13",
+    "tier": "periodo",
+    "predicate": "tener",
+    "predicate_text": "tuvo importantes cultores",
+    "canonical": "p_1ab1b3e3530d",
+    "args": [
+     {
+      "role": "sujeto",
+      "literal": "la narrativa infantil"
+     },
+     {
+      "role": "objeto",
+      "literal": "importantes cultores"
+     },
+     {
+      "role": "como",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     }
+    ],
+    "time": {
+     "value": "XX",
+     "kind": "century",
+     "start": "1900-01-01",
+     "end": "1999-12-31",
+     "explicit": false
+    },
+    "stem": "La infancia en el siglo XX",
+    "title": "La infancia en el siglo XX",
+    "part": "presentacion",
+    "unit": 12,
+    "char_start": 2587,
+    "char_end": 2757,
+    "sentence": "A lo largo del siglo XX, varios escritores incorporaron a los niños en la literatura, mientras que la narrativa infantil tuvo importantes cultores, como Gabriela Mistral.",
+    "level": 1
+   }
+  },
+  {
+   "n": 9,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_9f5860a18c58"
+   ],
+   "notation": "escribir trabajos {sujeto: Raúl Silva Castro, sobre: Rubén Darío, sobre: Gabriela Mistral, sobre: Vicente Huidobro, sobre: Pedro Prado, sobre: Pablo Neruda, sobre: Alberto Blest Gana}, 1903–1970",
+   "sources": [
+    "Raúl Silva Castro (1903-1970)"
+   ],
+   "sentences": [
+    "Autor de numerosos ensayos, antologías y otras obras de variada naturaleza, destacan en su extensa bibliografía sus trabajos sobre Rubén Darío, Gabriela Mistral, Vicente Huidobro, Pedro Prado, Pablo Neruda y Alberto Blest Gana."
+   ],
+   "statement": {
+    "id": "s_9f5860a18c58",
+    "tier": "periodo",
+    "predicate": "escribir trabajos",
+    "predicate_text": "sus trabajos sobre",
+    "canonical": "p_1030bf936d7b",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_c11943a8781d",
+      "as": "Raúl Silva Castro"
+     },
+     {
+      "role": "sobre",
+      "entity": "e_194536330259",
+      "as": "Rubén Darío"
+     },
+     {
+      "role": "sobre",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "sobre",
+      "entity": "e_0be5bd68dce0",
+      "as": "Vicente Huidobro"
+     },
+     {
+      "role": "sobre",
+      "entity": "e_0ba8d81380c3",
+      "as": "Pedro Prado"
+     },
+     {
+      "role": "sobre",
+      "entity": "e_c6f79bb3d074",
+      "as": "Pablo Neruda"
+     },
+     {
+      "role": "sobre",
+      "entity": "e_a4b2be75f45f",
+      "as": "Alberto Blest Gana"
+     }
+    ],
+    "time": {
+     "value": "1903/1970",
+     "kind": "period",
+     "start": "1903-01-01",
+     "end": "1970-12-31",
+     "explicit": false
+    },
+    "stem": "Raúl Silva Castro (1903-1970)",
+    "title": "Raúl Silva Castro (1903-1970)",
+    "part": "presentacion",
+    "unit": 7,
+    "char_start": 1499,
+    "char_end": 1726,
+    "sentence": "Autor de numerosos ensayos, antologías y otras obras de variada naturaleza, destacan en su extensa bibliografía sus trabajos sobre Rubén Darío, Gabriela Mistral, Vicente Huidobro, Pedro Prado, Pablo Neruda y Alberto Blest Gana.",
+    "level": 1
+   }
+  },
+  {
+   "n": 10,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_9382b1e87b0e"
+   ],
+   "notation": "nombrar ayudante {objeto: Gabriela Mistral, en: Escuela de La Compañía Baja, en: La Serena}, 1904",
+   "sources": [
+    "Gabriela Mistral (1889-1957)"
+   ],
+   "sentences": [
+    "1904\nGabriela Mistral es nombrada ayudante en la Escuela de La Compañía Baja de La Serena."
+   ],
+   "statement": {
+    "id": "s_9382b1e87b0e",
+    "tier": "periodo",
+    "predicate": "nombrar ayudante",
+    "predicate_text": "es nombrada ayudante",
+    "canonical": "p_ae55d82de076",
+    "args": [
+     {
+      "role": "objeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "en",
+      "entity": "e_09fa36185517",
+      "as": "Escuela de La Compañía Baja"
+     },
+     {
+      "role": "en",
+      "entity": "e_7a10f790e22c",
+      "as": "La Serena"
+     }
+    ],
+    "time": {
+     "value": "1904",
+     "kind": "year",
+     "start": "1904-01-01",
+     "end": "1904-12-31",
+     "explicit": true
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "cronologia",
+    "unit": 42,
+    "char_start": 751,
+    "char_end": 841,
+    "sentence": "1904\nGabriela Mistral es nombrada ayudante en la Escuela de La Compañía Baja de La Serena.",
+    "level": 1
+   }
+  },
+  {
+   "n": 11,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_fa5b9788da7c"
+   ],
+   "notation": "desempeñarse {sujeto: Gabriela Mistral, como: «maestra», en: La Cantera}, 1905–1907",
+   "sources": [
+    "Gabriela Mistral (1889-1957)"
+   ],
+   "sentences": [
+    "Según Julio Saavedra Molina (1880-1949), Mistral se desempeñó también como maestra en la localidad de La Cantera hasta 1907 y, en 1910, se trasladó a Santiago en donde -tras aprobar los exámenes especiales en la Escuela Normal de Preceptoras- \"regularizó su magisterio\" (Saavedra Molina, Julio. \"Gabriela Mistral: su vida y su obra\" Anales de la Universidad de Chile. Año 104. Número 63-64, julio-diciembre, 1946, p. 26-27)."
+   ],
+   "statement": {
+    "id": "s_fa5b9788da7c",
+    "tier": "periodo",
+    "predicate": "desempeñarse",
+    "predicate_text": "se desempeñó",
+    "canonical": "p_a8d15d3097c4",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "como",
+      "literal": "maestra"
+     },
+     {
+      "role": "en",
+      "entity": "e_20b9ccd84131",
+      "as": "La Cantera"
+     }
+    ],
+    "time": {
+     "value": "1905/1907",
+     "kind": "period",
+     "start": "1905-01-01",
+     "end": "1907-12-31",
+     "explicit": false
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "presentacion",
+    "unit": 7,
+    "char_start": 1428,
+    "char_end": 1852,
+    "sentence": "Según Julio Saavedra Molina (1880-1949), Mistral se desempeñó también como maestra en la localidad de La Cantera hasta 1907 y, en 1910, se trasladó a Santiago en donde -tras aprobar los exámenes especiales en la Escuela Normal de Preceptoras- \"regularizó su magisterio\" (Saavedra Molina, Julio. \"Gabriela Mistral: su vida y su obra\" Anales de la Universidad de Chile. Año 104. Número 63-64, julio-diciembre, 1946, p. 26-27).",
+    "level": 1
+   }
+  },
+  {
+   "n": 12,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_43d81874f455"
+   ],
+   "notation": "trasladarse {sujeto: Gabriela Mistral, a: Santiago}, 1910",
+   "sources": [
+    "Gabriela Mistral (1889-1957)"
+   ],
+   "sentences": [
+    "Según Julio Saavedra Molina (1880-1949), Mistral se desempeñó también como maestra en la localidad de La Cantera hasta 1907 y, en 1910, se trasladó a Santiago en donde -tras aprobar los exámenes especiales en la Escuela Normal de Preceptoras- \"regularizó su magisterio\" (Saavedra Molina, Julio. \"Gabriela Mistral: su vida y su obra\" Anales de la Universidad de Chile. Año 104. Número 63-64, julio-diciembre, 1946, p. 26-27)."
+   ],
+   "statement": {
+    "id": "s_43d81874f455",
+    "tier": "periodo",
+    "predicate": "trasladarse",
+    "predicate_text": "se trasladó",
+    "canonical": "p_3ce867c1d2a0",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "a",
+      "entity": "e_6e4a5777d55e",
+      "as": "Santiago"
+     }
+    ],
+    "time": {
+     "value": "1910",
+     "kind": "year",
+     "start": "1910-01-01",
+     "end": "1910-12-31",
+     "explicit": true
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "presentacion",
+    "unit": 7,
+    "char_start": 1428,
+    "char_end": 1852,
+    "sentence": "Según Julio Saavedra Molina (1880-1949), Mistral se desempeñó también como maestra en la localidad de La Cantera hasta 1907 y, en 1910, se trasladó a Santiago en donde -tras aprobar los exámenes especiales en la Escuela Normal de Preceptoras- \"regularizó su magisterio\" (Saavedra Molina, Julio. \"Gabriela Mistral: su vida y su obra\" Anales de la Universidad de Chile. Año 104. Número 63-64, julio-diciembre, 1946, p. 26-27).",
+    "level": 1
+   }
+  },
+  {
+   "n": 13,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_c4404600f19b"
+   ],
+   "notation": "aprobar {sujeto: Gabriela Mistral, objeto: «los exámenes especiales», en: Escuela Normal de Preceptoras}, 1910",
+   "sources": [
+    "Gabriela Mistral (1889-1957)"
+   ],
+   "sentences": [
+    "Según Julio Saavedra Molina (1880-1949), Mistral se desempeñó también como maestra en la localidad de La Cantera hasta 1907 y, en 1910, se trasladó a Santiago en donde -tras aprobar los exámenes especiales en la Escuela Normal de Preceptoras- \"regularizó su magisterio\" (Saavedra Molina, Julio. \"Gabriela Mistral: su vida y su obra\" Anales de la Universidad de Chile. Año 104. Número 63-64, julio-diciembre, 1946, p. 26-27)."
+   ],
+   "statement": {
+    "id": "s_c4404600f19b",
+    "tier": "periodo",
+    "predicate": "aprobar",
+    "predicate_text": "aprobar",
+    "canonical": "p_decfe0955274",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "objeto",
+      "literal": "los exámenes especiales"
+     },
+     {
+      "role": "en",
+      "entity": "e_c551908ff35b",
+      "as": "Escuela Normal de Preceptoras"
+     }
+    ],
+    "time": {
+     "value": "1910",
+     "kind": "year",
+     "start": "1910-01-01",
+     "end": "1910-12-31",
+     "explicit": false
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "presentacion",
+    "unit": 7,
+    "char_start": 1428,
+    "char_end": 1852,
+    "sentence": "Según Julio Saavedra Molina (1880-1949), Mistral se desempeñó también como maestra en la localidad de La Cantera hasta 1907 y, en 1910, se trasladó a Santiago en donde -tras aprobar los exámenes especiales en la Escuela Normal de Preceptoras- \"regularizó su magisterio\" (Saavedra Molina, Julio. \"Gabriela Mistral: su vida y su obra\" Anales de la Universidad de Chile. Año 104. Número 63-64, julio-diciembre, 1946, p. 26-27).",
+    "level": 1
+   }
+  },
+  {
+   "n": 14,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_e3de178a3acb"
+   ],
+   "notation": "regularizar {sujeto: Gabriela Mistral, objeto: «su magisterio»}, 1910",
+   "sources": [
+    "Gabriela Mistral (1889-1957)"
+   ],
+   "sentences": [
+    "Según Julio Saavedra Molina (1880-1949), Mistral se desempeñó también como maestra en la localidad de La Cantera hasta 1907 y, en 1910, se trasladó a Santiago en donde -tras aprobar los exámenes especiales en la Escuela Normal de Preceptoras- \"regularizó su magisterio\" (Saavedra Molina, Julio. \"Gabriela Mistral: su vida y su obra\" Anales de la Universidad de Chile. Año 104. Número 63-64, julio-diciembre, 1946, p. 26-27)."
+   ],
+   "statement": {
+    "id": "s_e3de178a3acb",
+    "tier": "periodo",
+    "predicate": "regularizar",
+    "predicate_text": "regularizó",
+    "canonical": "p_804e3eff0fed",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "objeto",
+      "literal": "su magisterio"
+     }
+    ],
+    "time": {
+     "value": "1910",
+     "kind": "year",
+     "start": "1910-01-01",
+     "end": "1910-12-31",
+     "explicit": false
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "presentacion",
+    "unit": 7,
+    "char_start": 1428,
+    "char_end": 1852,
+    "sentence": "Según Julio Saavedra Molina (1880-1949), Mistral se desempeñó también como maestra en la localidad de La Cantera hasta 1907 y, en 1910, se trasladó a Santiago en donde -tras aprobar los exámenes especiales en la Escuela Normal de Preceptoras- \"regularizó su magisterio\" (Saavedra Molina, Julio. \"Gabriela Mistral: su vida y su obra\" Anales de la Universidad de Chile. Año 104. Número 63-64, julio-diciembre, 1946, p. 26-27).",
+    "level": 1
+   }
+  },
+  {
+   "n": 15,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_f8d5ec9d78c2"
+   ],
+   "notation": "componer {sujeto: Gabriela Mistral, objeto: Los sonetos de la muerte, en: Coquimbito, en: Los Andes}, 1913–1914",
+   "sources": [
+    "Gabriela Mistral (1889-1957)"
+   ],
+   "sentences": [
+    "Durante su residencia en Coquimbito, Los Andes, compuso los famosos \"Sonetos de la Muerte\", conjunto por el que obtuvo en septiembre de 1914 la más alta distinción en los Juegos Florales de ese año (Decap, Carlos. \"La poesía temprana de Mistral\". En Mistral, Gabriela. Obra reunida. Tomo IV. Poesía. Santiago de Chile: Ediciones Biblioteca Nacional, 2020, p. 22-23)."
+   ],
+   "statement": {
+    "id": "s_f8d5ec9d78c2",
+    "tier": "periodo",
+    "predicate": "componer",
+    "predicate_text": "compuso",
+    "canonical": "p_aab8b9a5945c",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_72452a14edcb",
+      "as": "Sonetos de la Muerte"
+     },
+     {
+      "role": "en",
+      "entity": "e_893677936e2b",
+      "as": "Coquimbito"
+     },
+     {
+      "role": "en",
+      "entity": "e_c6ec6ed2512b",
+      "as": "Los Andes"
+     }
+    ],
+    "time": {
+     "value": "1913/1914",
+     "kind": "period",
+     "start": "1913-01-01",
+     "end": "1914-12-31",
+     "explicit": false
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "presentacion",
+    "unit": 14,
+    "char_start": 3258,
+    "char_end": 3624,
+    "sentence": "Durante su residencia en Coquimbito, Los Andes, compuso los famosos \"Sonetos de la Muerte\", conjunto por el que obtuvo en septiembre de 1914 la más alta distinción en los Juegos Florales de ese año (Decap, Carlos. \"La poesía temprana de Mistral\". En Mistral, Gabriela. Obra reunida. Tomo IV. Poesía. Santiago de Chile: Ediciones Biblioteca Nacional, 2020, p. 22-23).",
+    "level": 1
+   }
+  },
+  {
+   "n": 16,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_63c656c56f40"
+   ],
+   "notation": "obtener {sujeto: Gabriela Mistral, objeto: «la más alta distinción», en: Juegos Florales}, sep 1914",
+   "sources": [
+    "Gabriela Mistral (1889-1957)"
+   ],
+   "sentences": [
+    "Durante su residencia en Coquimbito, Los Andes, compuso los famosos \"Sonetos de la Muerte\", conjunto por el que obtuvo en septiembre de 1914 la más alta distinción en los Juegos Florales de ese año (Decap, Carlos. \"La poesía temprana de Mistral\". En Mistral, Gabriela. Obra reunida. Tomo IV. Poesía. Santiago de Chile: Ediciones Biblioteca Nacional, 2020, p. 22-23)."
+   ],
+   "statement": {
+    "id": "s_63c656c56f40",
+    "tier": "periodo",
+    "predicate": "obtener",
+    "predicate_text": "obtuvo",
+    "canonical": "p_d13ac57f4b47",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "objeto",
+      "literal": "la más alta distinción"
+     },
+     {
+      "role": "en",
+      "entity": "e_1bb28cbafb24",
+      "as": "Juegos Florales"
+     }
+    ],
+    "time": {
+     "value": "1914-09",
+     "kind": "date",
+     "start": "1914-09-01",
+     "end": "1914-09-30",
+     "explicit": true
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "presentacion",
+    "unit": 14,
+    "char_start": 3258,
+    "char_end": 3624,
+    "sentence": "Durante su residencia en Coquimbito, Los Andes, compuso los famosos \"Sonetos de la Muerte\", conjunto por el que obtuvo en septiembre de 1914 la más alta distinción en los Juegos Florales de ese año (Decap, Carlos. \"La poesía temprana de Mistral\". En Mistral, Gabriela. Obra reunida. Tomo IV. Poesía. Santiago de Chile: Ediciones Biblioteca Nacional, 2020, p. 22-23).",
+    "level": 1
+   }
+  },
+  {
+   "n": 17,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_888f5d2f900f"
+   ],
+   "notation": "alcanzar {sujeto: Gabriela Mistral, objeto: «el primer premio», por: Los sonetos de la muerte}, 1914",
+   "sources": [
+    "Manuel Magallanes Moure (1878-1924)"
+   ],
+   "sentences": [
+    "Fue invitado a formar parte del proyecto Selva Lírica, una antología que reunió a los mejores poetas del periodo, y en 1914, fue convocado como jurado para el certamen Los Juegos Florales, donde Gabriela Mistral alcanzó el primer premio por \"Los sonetos de la muerte\"."
+   ],
+   "statement": {
+    "id": "s_888f5d2f900f",
+    "tier": "periodo",
+    "predicate": "alcanzar",
+    "predicate_text": "alcanzó",
+    "canonical": "p_200c777a2613",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "objeto",
+      "literal": "el primer premio"
+     },
+     {
+      "role": "por",
+      "entity": "e_72452a14edcb",
+      "as": "Los sonetos de la muerte"
+     }
+    ],
+    "time": {
+     "value": "1914",
+     "kind": "year",
+     "start": "1914-01-01",
+     "end": "1914-12-31",
+     "explicit": true
+    },
+    "stem": "Manuel Magallanes Moure (1878-1924)",
+    "title": "Manuel Magallanes Moure (1878-1924)",
+    "part": "presentacion",
+    "unit": 7,
+    "char_start": 1217,
+    "char_end": 1485,
+    "sentence": "Fue invitado a formar parte del proyecto Selva Lírica, una antología que reunió a los mejores poetas del periodo, y en 1914, fue convocado como jurado para el certamen Los Juegos Florales, donde Gabriela Mistral alcanzó el primer premio por \"Los sonetos de la muerte\".",
+    "level": 1
+   }
+  },
+  {
+   "n": 18,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_03d6b4663c2b"
+   ],
+   "notation": "nombrar {sujeto: Pedro Aguirre Cerda, objeto: Gabriela Mistral, atributo: «profesora de Castellano»}, 1918",
+   "sources": [
+    "Gabriela Mistral (1889-1957)"
+   ],
+   "sentences": [
+    "1918\nPedro Aguirre Cerda nombra a Gabriela Mistral profesora de Castellano y Directora del Liceo de Punta Arenas, donde permanece hasta abril de 1919."
+   ],
+   "statement": {
+    "id": "s_03d6b4663c2b",
+    "tier": "periodo",
+    "predicate": "nombrar",
+    "predicate_text": "nombra",
+    "canonical": "p_aba1c00c537a",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "atributo",
+      "literal": "profesora de Castellano"
+     }
+    ],
+    "time": {
+     "value": "1918",
+     "kind": "year",
+     "start": "1918-01-01",
+     "end": "1918-12-31",
+     "explicit": true
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "cronologia",
+    "unit": 57,
+    "char_start": 2673,
+    "char_end": 2823,
+    "sentence": "1918\nPedro Aguirre Cerda nombra a Gabriela Mistral profesora de Castellano y Directora del Liceo de Punta Arenas, donde permanece hasta abril de 1919.",
+    "level": 1
+   }
+  },
+  {
+   "n": 19,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_bfa80c30acfd"
+   ],
+   "notation": "nombrar directora {sujeto: Pedro Aguirre Cerda, objeto: Gabriela Mistral, de: Liceo de Niñas de Punta Arenas}, 1918",
+   "sources": [
+    "Gabriela Mistral (1889-1957)"
+   ],
+   "sentences": [
+    "1918\nPedro Aguirre Cerda nombra a Gabriela Mistral profesora de Castellano y Directora del Liceo de Punta Arenas, donde permanece hasta abril de 1919."
+   ],
+   "statement": {
+    "id": "s_bfa80c30acfd",
+    "tier": "periodo",
+    "predicate": "nombrar directora",
+    "predicate_text": "nombra",
+    "canonical": "p_be1528991b78",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "de",
+      "entity": "e_2981930df236",
+      "as": "Liceo de Punta Arenas"
+     }
+    ],
+    "time": {
+     "value": "1918",
+     "kind": "year",
+     "start": "1918-01-01",
+     "end": "1918-12-31",
+     "explicit": true
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "cronologia",
+    "unit": 57,
+    "char_start": 2673,
+    "char_end": 2823,
+    "sentence": "1918\nPedro Aguirre Cerda nombra a Gabriela Mistral profesora de Castellano y Directora del Liceo de Punta Arenas, donde permanece hasta abril de 1919.",
+    "level": 1
+   }
+  },
+  {
+   "n": 20,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_e10e6f5bc103"
+   ],
+   "notation": "permanecer {sujeto: Gabriela Mistral, en: Liceo de Niñas de Punta Arenas}, 1918–1919",
+   "sources": [
+    "Gabriela Mistral (1889-1957)"
+   ],
+   "sentences": [
+    "1918\nPedro Aguirre Cerda nombra a Gabriela Mistral profesora de Castellano y Directora del Liceo de Punta Arenas, donde permanece hasta abril de 1919."
+   ],
+   "statement": {
+    "id": "s_e10e6f5bc103",
+    "tier": "periodo",
+    "predicate": "permanecer",
+    "predicate_text": "permanece",
+    "canonical": "p_85d03774be14",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "en",
+      "entity": "e_2981930df236",
+      "as": "Liceo de Punta Arenas"
+     }
+    ],
+    "time": {
+     "value": "1918/1919",
+     "kind": "period",
+     "start": "1918-01-01",
+     "end": "1919-12-31",
+     "explicit": true
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "cronologia",
+    "unit": 57,
+    "char_start": 2673,
+    "char_end": 2823,
+    "sentence": "1918\nPedro Aguirre Cerda nombra a Gabriela Mistral profesora de Castellano y Directora del Liceo de Punta Arenas, donde permanece hasta abril de 1919.",
+    "level": 1
+   }
+  },
+  {
+   "n": 21,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_6406c1dd8492"
+   ],
+   "notation": "recibir una invitación {sujeto: Gabriela Mistral, de: Julien Luchaire}, 13 oct 1925",
+   "sources": [
+    "Gabriela Mistral (1889-1957)"
+   ],
+   "sentences": [
+    "1925\n13 de octubre. Gabriela Mistral recibe una invitación del Director del Instituto Internacional de Cooperación Intelectual de la Sociedad de las Naciones, Julien Luchaire, para sumarse como Jefa de la Sección de Relaciones Literarias."
+   ],
+   "statement": {
+    "id": "s_6406c1dd8492",
+    "tier": "periodo",
+    "predicate": "recibir una invitación",
+    "predicate_text": "recibe una invitación",
+    "canonical": "p_81df04aa453d",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "de",
+      "entity": "e_810f89429cde",
+      "as": "Julien Luchaire"
+     }
+    ],
+    "time": {
+     "value": "1925-10-13",
+     "kind": "date",
+     "start": "1925-10-13",
+     "end": "1925-10-13",
+     "explicit": true
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "cronologia",
+    "unit": 70,
+    "char_start": 4457,
+    "char_end": 4695,
+    "sentence": "1925\n13 de octubre. Gabriela Mistral recibe una invitación del Director del Instituto Internacional de Cooperación Intelectual de la Sociedad de las Naciones, Julien Luchaire, para sumarse como Jefa de la Sección de Relaciones Literarias.",
+    "level": 1
+   }
+  },
+  {
+   "n": 22,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_fd2a2a00f3e4"
+   ],
+   "notation": "reunirse {sujeto: Eduardo Frei Montalva, con: Gil Robles, con: Gabriela Mistral}, 1934",
+   "sources": [
+    "Eduardo Frei Montalva (1911-1982)"
+   ],
+   "sentences": [
+    "1934\nAsiste en Roma al Congreso Iberoamericano de la Juventud Universitaria Católica, donde es elegido secretario general del Congreso. Durante el viaje recorre España donde se reúne con Gil Robles y la poetisa Gabriela Mistral. Además visita Francia, asistiendo en París a conferencias con el filósofo Jacques Maritain. Regresa a Chile a mediados de año, se inscribe en la Juventud Conservadora y escribe para El Diario Ilustrado"
+   ],
+   "statement": {
+    "id": "s_fd2a2a00f3e4",
+    "tier": "periodo",
+    "predicate": "reunirse",
+    "predicate_text": "se reúne",
+    "canonical": "p_34b464e3274a",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_7a7d0ecb15cd",
+      "as": "Eduardo Frei Montalva"
+     },
+     {
+      "role": "con",
+      "entity": "e_eac04f724db0",
+      "as": "Gil Robles"
+     },
+     {
+      "role": "con",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     }
+    ],
+    "time": {
+     "value": "1934",
+     "kind": "year",
+     "start": "1934-01-01",
+     "end": "1934-12-31",
+     "explicit": true
+    },
+    "stem": "Eduardo Frei Montalva (1911-1982)",
+    "title": "Eduardo Frei Montalva (1911-1982)",
+    "part": "cronologia",
+    "unit": 31,
+    "char_start": 1313,
+    "char_end": 1743,
+    "sentence": "1934\nAsiste en Roma al Congreso Iberoamericano de la Juventud Universitaria Católica, donde es elegido secretario general del Congreso. Durante el viaje recorre España donde se reúne con Gil Robles y la poetisa Gabriela Mistral. Además visita Francia, asistiendo en París a conferencias con el filósofo Jacques Maritain. Regresa a Chile a mediados de año, se inscribe en la Juventud Conservadora y escribe para El Diario Ilustrado",
+    "level": 1
+   }
+  },
+  {
+   "n": 23,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_61c2f785b4ed",
+    "s_3a77514ba167"
+   ],
+   "notation": "obtener {sujeto: Gabriela Mistral, objeto: Premio Nobel de Literatura}, 1945",
+   "sources": [
+    "Gabriela Mistral (1889-1957)",
+    "Pedro Aguirre Cerda (1879-1941)"
+   ],
+   "sentences": [
+    "La poeta Gabriela Mistral es considerada uno de los principales referentes de la literatura chilena e hispanoamericana del siglo XX; por su obra, obtuvo en 1945 el Premio Nobel de Literatura, que constituye el primer reconocimiento de la Academia Sueca a las letras latinoamericanas.",
+    "En 1939 promovió el otorgamiento del Premio Nobel de Literatura a Gabriela Mistral, con quien lo unía una estrecha amistad, aunque ésta recién lo obtuvo en 1945."
+   ],
+   "statement": {
+    "id": "s_61c2f785b4ed",
+    "tier": "periodo",
+    "predicate": "obtener",
+    "predicate_text": "obtuvo",
+    "canonical": "p_d13ac57f4b47",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_caccfca4715c",
+      "as": "Premio Nobel de Literatura"
+     }
+    ],
+    "time": {
+     "value": "1945",
+     "kind": "year",
+     "start": "1945-01-01",
+     "end": "1945-12-31",
+     "explicit": true
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "presentacion",
+    "unit": 0,
+    "char_start": 0,
+    "char_end": 283,
+    "sentence": "La poeta Gabriela Mistral es considerada uno de los principales referentes de la literatura chilena e hispanoamericana del siglo XX; por su obra, obtuvo en 1945 el Premio Nobel de Literatura, que constituye el primer reconocimiento de la Academia Sueca a las letras latinoamericanas.",
+    "level": 1
+   }
+  },
+  {
+   "n": 24,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_6f629bb70681"
+   ],
+   "notation": "escoger {sujeto: Gabriela Mistral, objeto: «una selección de poemas»}, 1950",
+   "sources": [
+    "Gabriela Mistral (1889-1957)"
+   ],
+   "sentences": [
+    "1950\nSe publica en Chile el libro Pequeña Antología, una selección de poemas escogidos por Gabriela Mistral e impreso por alumnos de la Escuela Nacional de Artes Gráficas."
+   ],
+   "statement": {
+    "id": "s_6f629bb70681",
+    "tier": "periodo",
+    "predicate": "escoger",
+    "predicate_text": "escogidos",
+    "canonical": "p_b38612cb548f",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "objeto",
+      "literal": "una selección de poemas"
+     }
+    ],
+    "time": {
+     "value": "1950",
+     "kind": "year",
+     "start": "1950-01-01",
+     "end": "1950-12-31",
+     "explicit": true
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "cronologia",
+    "unit": 101,
+    "char_start": 10456,
+    "char_end": 10627,
+    "sentence": "1950\nSe publica en Chile el libro Pequeña Antología, una selección de poemas escogidos por Gabriela Mistral e impreso por alumnos de la Escuela Nacional de Artes Gráficas.",
+    "level": 1
+   }
+  },
+  {
+   "n": 25,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_c98a58122603"
+   ],
+   "notation": "residir {sujeto: Gabriela Mistral, en: Rapallo}, 1951",
+   "sources": [
+    "Gabriela Mistral (1889-1957)"
+   ],
+   "sentences": [
+    "1951\nEn Chile, se le otorga el Premio Nacional de Literatura a Gabriela Mistral, quien reside en Rapallo, Italia."
+   ],
+   "statement": {
+    "id": "s_c98a58122603",
+    "tier": "periodo",
+    "predicate": "residir",
+    "predicate_text": "reside",
+    "canonical": "p_9cf19ded9b2f",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "en",
+      "entity": "e_d0a73e900093",
+      "as": "Rapallo"
+     }
+    ],
+    "time": {
+     "value": "1951",
+     "kind": "year",
+     "start": "1951-01-01",
+     "end": "1951-12-31",
+     "explicit": true
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "cronologia",
+    "unit": 104,
+    "char_start": 11060,
+    "char_end": 11173,
+    "sentence": "1951\nEn Chile, se le otorga el Premio Nacional de Literatura a Gabriela Mistral, quien reside en Rapallo, Italia.",
+    "level": 1
+   }
+  },
+  {
+   "n": 26,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_59ad1cc44f17"
+   ],
+   "notation": "entregar {objeto: Premio Nacional de Literatura, a: Gabriela Mistral}, 1951",
+   "sources": [
+    "Marcela Paz (1902-1985)"
+   ],
+   "sentences": [
+    "El Premio Nacional de Literatura le fue otorgado el 11 de agosto 1982, transformándose así en la tercera mujer en recibir este galardón, antes entregado a Gabriela Mistral en 1951 y Marta Brunet en 1961."
+   ],
+   "statement": {
+    "id": "s_59ad1cc44f17",
+    "tier": "periodo",
+    "predicate": "entregar",
+    "predicate_text": "entregado",
+    "canonical": "p_10a906fe81e5",
+    "args": [
+     {
+      "role": "objeto",
+      "entity": "e_76e093bd7d00",
+      "as": "Premio Nacional de Literatura"
+     },
+     {
+      "role": "a",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     }
+    ],
+    "time": {
+     "value": "1951",
+     "kind": "year",
+     "start": "1951-01-01",
+     "end": "1951-12-31",
+     "explicit": true
+    },
+    "stem": "Marcela Paz (1902-1985)",
+    "title": "Marcela Paz (1902-1985)",
+    "part": "presentacion",
+    "unit": 15,
+    "char_start": 2519,
+    "char_end": 2722,
+    "sentence": "El Premio Nacional de Literatura le fue otorgado el 11 de agosto 1982, transformándose así en la tercera mujer en recibir este galardón, antes entregado a Gabriela Mistral en 1951 y Marta Brunet en 1961.",
+    "level": 1
+   }
+  },
+  {
+   "n": 27,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_d32fe15ef75e"
+   ],
+   "notation": "asistir a la lectura {sujeto: Gabriela Mistral, de: Mensaje sobre los Derechos Humanos, en: Naciones Unidas}, 10 dic 1955",
+   "sources": [
+    "Gabriela Mistral (1889-1957)"
+   ],
+   "sentences": [
+    "1955\n10 de diciembre. En Nueva York, Gabriela Mistral asiste a la lectura de su \"Mensaje sobre los Derechos Humanos\" en la gran sala de las Naciones Unidas."
+   ],
+   "statement": {
+    "id": "s_d32fe15ef75e",
+    "tier": "periodo",
+    "predicate": "asistir a la lectura",
+    "predicate_text": "asiste",
+    "canonical": "p_e263ed8de92f",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "de",
+      "entity": "e_4e77bea0c810",
+      "as": "Mensaje sobre los Derechos Humanos"
+     },
+     {
+      "role": "en",
+      "entity": "e_9b0f673e1940",
+      "as": "Naciones Unidas"
+     }
+    ],
+    "time": {
+     "value": "1955-12-10",
+     "kind": "date",
+     "start": "1955-12-10",
+     "end": "1955-12-10",
+     "explicit": true
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "cronologia",
+    "unit": 109,
+    "char_start": 11889,
+    "char_end": 12045,
+    "sentence": "1955\n10 de diciembre. En Nueva York, Gabriela Mistral asiste a la lectura de su \"Mensaje sobre los Derechos Humanos\" en la gran sala de las Naciones Unidas.",
+    "level": 1
+   }
+  },
+  {
+   "n": 28,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_ec8ce150f405"
+   ],
+   "notation": "recibir el legado {sujeto: Biblioteca Nacional, de: Gabriela Mistral}, 2007",
+   "sources": [
+    "Revista Patrimonio Cultural (1995-2009)"
+   ],
+   "sentences": [
+    "2007\nLa Biblioteca Nacional recibe oficialmente el legado de Gabriela Mistral"
+   ],
+   "statement": {
+    "id": "s_ec8ce150f405",
+    "tier": "periodo",
+    "predicate": "recibir el legado",
+    "predicate_text": "recibe oficialmente el legado",
+    "canonical": "p_cbec76efeb34",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_9430b4d41b00",
+      "as": "Biblioteca Nacional"
+     },
+     {
+      "role": "de",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     }
+    ],
+    "time": {
+     "value": "2007",
+     "kind": "year",
+     "start": "2007-01-01",
+     "end": "2007-12-31",
+     "explicit": true
+    },
+    "stem": "Revista Patrimonio Cultural (1995-2009)",
+    "title": "Revista Patrimonio Cultural (1995-2009)",
+    "part": "cronologia",
+    "unit": 24,
+    "char_start": 770,
+    "char_end": 847,
+    "sentence": "2007\nLa Biblioteca Nacional recibe oficialmente el legado de Gabriela Mistral",
+    "level": 1
+   }
+  },
+  {
+   "n": 29,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_9684c68a5dc0"
+   ],
+   "notation": "residir {sujeto: Gabriela Mistral, en: Coquimbito, en: Los Andes}",
+   "sources": [
+    "Gabriela Mistral (1889-1957)"
+   ],
+   "sentences": [
+    "Durante su residencia en Coquimbito, Los Andes, compuso los famosos \"Sonetos de la Muerte\", conjunto por el que obtuvo en septiembre de 1914 la más alta distinción en los Juegos Florales de ese año (Decap, Carlos. \"La poesía temprana de Mistral\". En Mistral, Gabriela. Obra reunida. Tomo IV. Poesía. Santiago de Chile: Ediciones Biblioteca Nacional, 2020, p. 22-23)."
+   ],
+   "statement": {
+    "id": "s_9684c68a5dc0",
+    "tier": "sinfecha",
+    "predicate": "residir",
+    "predicate_text": "residencia",
+    "canonical": "p_9cf19ded9b2f",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "en",
+      "entity": "e_893677936e2b",
+      "as": "Coquimbito"
+     },
+     {
+      "role": "en",
+      "entity": "e_c6ec6ed2512b",
+      "as": "Los Andes"
+     }
+    ],
+    "time": {
+     "value": null,
+     "kind": "unknown",
+     "start": null,
+     "end": null,
+     "explicit": false
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "presentacion",
+    "unit": 14,
+    "char_start": 3258,
+    "char_end": 3624,
+    "sentence": "Durante su residencia en Coquimbito, Los Andes, compuso los famosos \"Sonetos de la Muerte\", conjunto por el que obtuvo en septiembre de 1914 la más alta distinción en los Juegos Florales de ese año (Decap, Carlos. \"La poesía temprana de Mistral\". En Mistral, Gabriela. Obra reunida. Tomo IV. Poesía. Santiago de Chile: Ediciones Biblioteca Nacional, 2020, p. 22-23).",
+    "level": 1
+   }
+  },
+  {
+   "n": 30,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_4c72ccf4b918",
+    "s_0b67902a41b7"
+   ],
+   "notation": "ser padre {sujeto: Juan Jerónimo Godoy Villanueva, de: Gabriela Mistral}",
+   "sources": [
+    "Gabriela Mistral (1889-1957)"
+   ],
+   "sentences": [
+    "1911\nEn Copiapó, muere Juan Jerónimo Godoy, padre de Gabriela Mistral.",
+    "1911\nEn el Liceo de Traiguén, Mistral es nombrada profesora de Higiene. Es trasladada, hacia 1912, a Antofagasta, como profesora de Historia e inspectora general."
+   ],
+   "statement": {
+    "id": "s_4c72ccf4b918",
+    "tier": "sinfecha",
+    "predicate": "ser padre",
+    "predicate_text": "",
+    "canonical": "p_06436f41a132",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_704e5392da21",
+      "as": "Juan Jerónimo Godoy Villanueva"
+     },
+     {
+      "role": "de",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     }
+    ],
+    "time": {
+     "value": null,
+     "kind": "atemporal",
+     "start": null,
+     "end": null,
+     "explicit": false
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "cronologia",
+    "unit": 51,
+    "char_start": 1885,
+    "char_end": 1955,
+    "sentence": "1911\nEn Copiapó, muere Juan Jerónimo Godoy, padre de Gabriela Mistral.",
+    "level": 1
+   }
+  },
+  {
+   "n": 31,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_5d007d74ffa9"
+   ],
+   "notation": "tratar la evolución de la poética {sujeto: El sentimiento americano de Gabriela Mistral, de: Gabriela Mistral}",
+   "sources": [
+    "Luis Oyarzún Peña (1920-1972)"
+   ],
+   "sentences": [
+    "Temas de la cultura chilena, una de sus obras más representativas en cuanto a la variedad de tópicos tratados, es una serie de ensayos sobre la identidad nacional, entre los que destacan: el replanteamiento de la realidad nacional en \"Resumen de Chile\"; la evolución de la poética de Gabriela Mistral en \"El sentimiento americano de Gabriela Mistral\"; la relación entre creación poética e historia de un autor, tema centrado en la figura de Teresa Wilms Montt en \"Lo que no se dijo\", y por último, el enigma del alma latinoamericana en \"El sentimiento de lo humano en América\"."
+   ],
+   "statement": {
+    "id": "s_5d007d74ffa9",
+    "tier": "sinfecha",
+    "predicate": "tratar la evolución de la poética",
+    "predicate_text": "destacan",
+    "canonical": "p_ee9061a63078",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_3b0667f247e2",
+      "as": "El sentimiento americano de Gabriela Mistral"
+     },
+     {
+      "role": "de",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     }
+    ],
+    "time": {
+     "value": null,
+     "kind": "unknown",
+     "start": null,
+     "end": null,
+     "explicit": false
+    },
+    "stem": "Luis Oyarzún Peña (1920-1972)",
+    "title": "Luis Oyarzún Peña (1920-1972)",
+    "part": "presentacion",
+    "unit": 13,
+    "char_start": 1610,
+    "char_end": 2187,
+    "sentence": "Temas de la cultura chilena, una de sus obras más representativas en cuanto a la variedad de tópicos tratados, es una serie de ensayos sobre la identidad nacional, entre los que destacan: el replanteamiento de la realidad nacional en \"Resumen de Chile\"; la evolución de la poética de Gabriela Mistral en \"El sentimiento americano de Gabriela Mistral\"; la relación entre creación poética e historia de un autor, tema centrado en la figura de Teresa Wilms Montt en \"Lo que no se dijo\", y por último, el enigma del alma latinoamericana en \"El sentimiento de lo humano en América\".",
+    "level": 1
+   }
+  },
+  {
+   "n": 32,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_758d6636d133"
+   ],
+   "notation": "tratar {sujeto: «Sus columnas y críticas», sobre: «temas de contingencia nacional», sobre: «autores europeos», sobre: Gabriela Mistral, sobre: Alone, sobre: Vicente Huidobro, sobre: Pablo Neruda, sobre: «obras de teatro y cintas cinematográficas»}",
+   "sources": [
+    "Magdalena Petit Marfán (1903-1968)"
+   ],
+   "sentences": [
+    "Sus columnas y críticas trataron sobre temas de contingencia nacional; autores europeos; escritores chilenos tales como Gabriela Mistral, Alone, Vicente Huidobro y Pablo Neruda y comentarios críticos sobre obras de teatro y cintas cinematográficas."
+   ],
+   "statement": {
+    "id": "s_758d6636d133",
+    "tier": "sinfecha",
+    "predicate": "tratar",
+    "predicate_text": "trataron sobre",
+    "canonical": "p_18c35a29fc2f",
+    "args": [
+     {
+      "role": "sujeto",
+      "literal": "Sus columnas y críticas"
+     },
+     {
+      "role": "sobre",
+      "literal": "temas de contingencia nacional"
+     },
+     {
+      "role": "sobre",
+      "literal": "autores europeos"
+     },
+     {
+      "role": "sobre",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "sobre",
+      "entity": "e_561dc3257d3e",
+      "as": "Alone"
+     },
+     {
+      "role": "sobre",
+      "entity": "e_0be5bd68dce0",
+      "as": "Vicente Huidobro"
+     },
+     {
+      "role": "sobre",
+      "entity": "e_c6f79bb3d074",
+      "as": "Pablo Neruda"
+     },
+     {
+      "role": "sobre",
+      "literal": "obras de teatro y cintas cinematográficas"
+     }
+    ],
+    "time": {
+     "value": null,
+     "kind": "unknown",
+     "start": null,
+     "end": null,
+     "explicit": false
+    },
+    "stem": "Magdalena Petit Marfán (1903-1968)",
+    "title": "Magdalena Petit Marfán (1903-1968)",
+    "part": "presentacion",
+    "unit": 6,
+    "char_start": 999,
+    "char_end": 1247,
+    "sentence": "Sus columnas y críticas trataron sobre temas de contingencia nacional; autores europeos; escritores chilenos tales como Gabriela Mistral, Alone, Vicente Huidobro y Pablo Neruda y comentarios críticos sobre obras de teatro y cintas cinematográficas.",
+    "level": 1
+   }
+  }
+ ],
+ "seconds": 2.39,
+ "cost": 0.00031638704,
+ "id": "hecho-1",
+ "kind": "hecho"
+}

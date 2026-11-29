@@ -1,0 +1,2028 @@
+{
+ "id": "hecho-5",
+ "espera": "si",
+ "answer": {
+  "id": "a_71916eb4985c",
+  "graph": "corpus-final",
+  "question": "donde murio balmaceda",
+  "asked_at": "2026-11-29T23:04:05+00:00",
+  "kind": "modelo",
+  "inGraph": true,
+  "text": "José Manuel Balmaceda se suicidó el 19 de septiembre de 1891 en la Legación Argentina [1][2], lugar que otro minisitio menciona como la embajada de Argentina [3]. Se había asilado allí el 29 de agosto de 1891 [32].",
+  "sentences": [
+   {
+    "text": "José Manuel Balmaceda se suicidó el 19 de septiembre de 1891 en la Legación Argentina [1][2], lugar que otro minisitio menciona como la embajada de Argentina [3].",
+    "cites": [
+     1,
+     2,
+     3
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "Se había asilado allí el 29 de agosto de 1891 [32].",
+    "cites": [
+     32
+    ],
+    "queries": [],
+    "flags": []
+   }
+  ],
+  "rows": [
+   {
+    "n": 1,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_2262fc0f2ece",
+      "tier": "periodo",
+      "predicate": "suicidarse",
+      "predicate_text": "se suicidó, disparándose un tiro en la sien",
+      "canonical": "p_0bcfdca8d41f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_cfb65a64d272",
+        "as": "José Manuel Balmaceda"
+       }
+      ],
+      "time": {
+       "value": "1891-09-19",
+       "kind": "date",
+       "start": "1891-09-19",
+       "end": "1891-09-19",
+       "explicit": true
+      },
+      "stem": "José Manuel Balmaceda (1840-1891)",
+      "title": "José Manuel Balmaceda (1840-1891)",
+      "part": "presentacion",
+      "unit": 21,
+      "char_start": 3290,
+      "char_end": 3444,
+      "sentence": "El día 19 de septiembre de 1891, al día siguiente de cumplir su mandato presidencial, el Presidente Balmaceda se suicidó, disparándose un tiro en la sien."
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_205af511bc47",
+      "tier": "periodo",
+      "predicate": "suicidarse",
+      "predicate_text": "se suicida",
+      "canonical": "p_0bcfdca8d41f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_cfb65a64d272",
+        "as": "José Manuel Balmaceda"
+       },
+       {
+        "role": "en",
+        "entity": "e_d06670403529",
+        "as": "Legación Argentina"
+       }
+      ],
+      "time": {
+       "value": "1891-09-19",
+       "kind": "date",
+       "start": "1891-09-19",
+       "end": "1891-09-19",
+       "explicit": true
+      },
+      "stem": "José Manuel Balmaceda (1840-1891)",
+      "title": "José Manuel Balmaceda (1840-1891)",
+      "part": "cronologia",
+      "unit": 38,
+      "char_start": 1341,
+      "char_end": 1460,
+      "sentence": "1891\n19 de septiembre. Un día después de expirado su mandato, José Manuel Balmaceda se suicida en la Legación Argentina"
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_751dc08712f6",
+      "tier": "periodo",
+      "predicate": "suicidarse",
+      "predicate_text": "se suicida",
+      "canonical": "p_0bcfdca8d41f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_cfb65a64d272",
+        "as": "José Manuel Balmaceda"
+       },
+       {
+        "role": "en",
+        "entity": "e_c91a2d6622fd",
+        "as": "embajada de Argentina"
+       }
+      ],
+      "time": {
+       "value": "1891-09-19",
+       "kind": "date",
+       "start": "1891-09-19",
+       "end": "1891-09-19",
+       "explicit": true
+      },
+      "stem": "La Guerra Civil de 1891",
+      "title": "La Guerra Civil de 1891",
+      "part": "cronologia",
+      "unit": 31,
+      "char_start": 1009,
+      "char_end": 1139,
+      "sentence": "1891\n19 de septiembre. José Manuel Balmaceda se suicida en la embajada argentina, un día después al fin de su mandato presidencial"
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_76844321eb6c",
+      "tier": "periodo",
+      "predicate": "suicidarse",
+      "predicate_text": "del suicidio de José Manuel Balmaceda",
+      "canonical": "p_0bcfdca8d41f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_cfb65a64d272",
+        "as": "José Manuel Balmaceda"
+       }
+      ],
+      "time": {
+       "value": "1891",
+       "kind": "year",
+       "start": "1891-01-01",
+       "end": "1891-12-31",
+       "explicit": false
+      },
+      "stem": "Eusebio Lillo Robles (1826-1910)",
+      "title": "Eusebio Lillo Robles (1826-1910)",
+      "part": "presentacion",
+      "unit": 14,
+      "char_start": 2297,
+      "char_end": 2508,
+      "sentence": "Con el paso del tiempo, se fue alejando de la vida pública, particularmente luego de la Guerra Civil de 1891 y del suicidio de José Manuel Balmaceda, de quien era muy cercano y cuyo gabinete ministerial integró."
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_9deef760c446",
+      "tier": "periodo",
+      "predicate": "egresar",
+      "predicate_text": "egresaron de sus aulas",
+      "canonical": "p_2a543d55c081",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_249971f0dd1d",
+        "as": "José Toribio Medina"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_08e54feb545e",
+        "as": "José Francisco Vergara"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_05c1dac2f5b3",
+        "as": "Arturo Prat"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_cfb65a64d272",
+        "as": "José Manuel Balmaceda"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_de6534332637",
+        "as": "Valentín Letelier"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_e76a6a4ae998",
+        "as": "Pedro Aguirre Cerda"
+       },
+       {
+        "role": "de",
+        "entity": "e_e49fbc1d0dc7",
+        "as": "Instituto Nacional"
+       }
+      ],
+      "time": {
+       "value": "XIX",
+       "kind": "century",
+       "start": "1800-01-01",
+       "end": "1899-12-31",
+       "explicit": false
+      },
+      "stem": "El Instituto Nacional",
+      "title": "El Instituto Nacional",
+      "part": "presentacion",
+      "unit": 13,
+      "char_start": 2353,
+      "char_end": 2680,
+      "sentence": "Prohombres como José Toribio Medina, José Francisco Vergara, Arturo Prat, José Manuel Balmaceda, Valentín Letelier y Pedro Aguirre Cerda egresaron de sus aulas, y en ellas hicieron clases destacados intelectuales extranjeros como Rodulfo Amando Philippi, Ignacio Domeyko, Gustave Courcelle-Seneuil, Hans Steffen y Andrés Bello."
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_bc59c340c9ea",
+      "tier": "periodo",
+      "predicate": "nacer",
+      "predicate_text": "",
+      "canonical": "p_d351fa946f89",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_cfb65a64d272",
+        "as": "José Manuel Balmaceda"
+       },
+       {
+        "role": "atributo",
+        "entity": "e_d41a054eed97",
+        "as": "Bucalemu"
+       }
+      ],
+      "time": {
+       "value": "1840-07-19",
+       "kind": "date",
+       "start": "1840-07-19",
+       "end": "1840-07-19",
+       "explicit": true
+      },
+      "stem": "José Manuel Balmaceda (1840-1891)",
+      "title": "José Manuel Balmaceda (1840-1891)",
+      "part": "presentacion",
+      "unit": 4,
+      "char_start": 662,
+      "char_end": 821,
+      "sentence": "Nació en Bucalemu el 19 de julio de 1840 en una familia de alta raigambre aristocrática, sus padres fueron Manuel José Balmaceda y María Encarnación Fernández."
+     },
+     {
+      "id": "s_5ab51754fc4d",
+      "tier": "periodo",
+      "predicate": "nacer",
+      "predicate_text": "",
+      "canonical": "p_d351fa946f89",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_cfb65a64d272",
+        "as": "José Manuel Balmaceda"
+       },
+       {
+        "role": "atributo",
+        "entity": "e_d41a054eed97",
+        "as": "Bucalemu"
+       }
+      ],
+      "time": {
+       "value": "1840-07-19",
+       "kind": "date",
+       "start": "1840-07-19",
+       "end": "1840-07-19",
+       "explicit": true
+      },
+      "stem": "José Manuel Balmaceda (1840-1891)",
+      "title": "José Manuel Balmaceda (1840-1891)",
+      "part": "cronologia",
+      "unit": 25,
+      "char_start": 0,
+      "char_end": 54,
+      "sentence": "1840\n19 de julio. Nace José Manuel Balmaceda Fernández"
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_d105f9e92c8a",
+      "tier": "periodo",
+      "predicate": "ser hijo",
+      "predicate_text": "sus padres fueron",
+      "canonical": "p_112145af82c2",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_cfb65a64d272",
+        "as": "José Manuel Balmaceda"
+       },
+       {
+        "role": "de",
+        "entity": "e_5d5c6b578453",
+        "as": "Manuel José Balmaceda"
+       },
+       {
+        "role": "de",
+        "entity": "e_d44447d0716f",
+        "as": "María Encarnación Fernández"
+       }
+      ],
+      "time": {
+       "value": "1840",
+       "kind": "year",
+       "start": "1840-01-01",
+       "end": "1840-12-31",
+       "explicit": false
+      },
+      "stem": "José Manuel Balmaceda (1840-1891)",
+      "title": "José Manuel Balmaceda (1840-1891)",
+      "part": "presentacion",
+      "unit": 4,
+      "char_start": 662,
+      "char_end": 821,
+      "sentence": "Nació en Bucalemu el 19 de julio de 1840 en una familia de alta raigambre aristocrática, sus padres fueron Manuel José Balmaceda y María Encarnación Fernández."
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_0595fc20aa29",
+      "tier": "periodo",
+      "predicate": "terminar sus humanidades",
+      "predicate_text": "terminó sus humanidades",
+      "canonical": "p_0eee41895fb3",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_cfb65a64d272",
+        "as": "José Manuel Balmaceda"
+       },
+       {
+        "role": "en",
+        "entity": "e_7ed771e6cc04",
+        "as": "Seminario Conciliar"
+       }
+      ],
+      "time": {
+       "value": "1850/1860",
+       "kind": "period",
+       "start": "1850-01-01",
+       "end": "1860-12-31",
+       "explicit": false
+      },
+      "stem": "José Manuel Balmaceda (1840-1891)",
+      "title": "José Manuel Balmaceda (1840-1891)",
+      "part": "presentacion",
+      "unit": 5,
+      "char_start": 822,
+      "char_end": 940,
+      "sentence": "Realizó sus estudios en los Sagrados Corazones (Padres Franceses) y terminó sus humanidades en el Seminario Conciliar."
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_596fd374223c",
+      "tier": "periodo",
+      "predicate": "realizar sus estudios",
+      "predicate_text": "Realizó sus estudios",
+      "canonical": "p_1d4d6c819a82",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_cfb65a64d272",
+        "as": "José Manuel Balmaceda"
+       },
+       {
+        "role": "en",
+        "entity": "e_6d8c81823130",
+        "as": "Sagrados Corazones (Padres Franceses)"
+       }
+      ],
+      "time": {
+       "value": "1850/1860",
+       "kind": "period",
+       "start": "1850-01-01",
+       "end": "1860-12-31",
+       "explicit": false
+      },
+      "stem": "José Manuel Balmaceda (1840-1891)",
+      "title": "José Manuel Balmaceda (1840-1891)",
+      "part": "presentacion",
+      "unit": 5,
+      "char_start": 822,
+      "char_end": 940,
+      "sentence": "Realizó sus estudios en los Sagrados Corazones (Padres Franceses) y terminó sus humanidades en el Seminario Conciliar."
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_a6a4f17cc3e2",
+      "tier": "periodo",
+      "predicate": "adscribir",
+      "predicate_text": "adscribió",
+      "canonical": "p_b7e0eae11191",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_cfb65a64d272",
+        "as": "José Manuel Balmaceda"
+       },
+       {
+        "role": "a",
+        "literal": "la doctrina liberal"
+       }
+      ],
+      "time": {
+       "value": "1855/1891",
+       "kind": "period",
+       "start": "1855-01-01",
+       "end": "1891-12-31",
+       "explicit": false
+      },
+      "stem": "José Manuel Balmaceda (1840-1891)",
+      "title": "José Manuel Balmaceda (1840-1891)",
+      "part": "presentacion",
+      "unit": 7,
+      "char_start": 1018,
+      "char_end": 1132,
+      "sentence": "Desde joven adscribió la doctrina liberal y militó en el Club de la Reforma, destacándose como excepcional orador."
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_695ab034c950",
+      "tier": "periodo",
+      "predicate": "ingresar",
+      "predicate_text": "Ingresó",
+      "canonical": "p_44105d11d77e",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_cfb65a64d272",
+        "as": "José Manuel Balmaceda"
+       },
+       {
+        "role": "a",
+        "literal": "la política"
+       }
+      ],
+      "time": {
+       "value": "1860/1864",
+       "kind": "period",
+       "start": "1860-01-01",
+       "end": "1864-12-31",
+       "explicit": false
+      },
+      "stem": "José Manuel Balmaceda (1840-1891)",
+      "title": "José Manuel Balmaceda (1840-1891)",
+      "part": "presentacion",
+      "unit": 6,
+      "char_start": 941,
+      "char_end": 1016,
+      "sentence": "Ingresó tempranamente a la política y con sólo 24 años fue electo diputado."
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_22f9e39a63c0",
+      "tier": "periodo",
+      "predicate": "entrar a trabajar como secretario particular",
+      "predicate_text": "entra a trabajar como secretario particular",
+      "canonical": "p_2e9bc40f7f53",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_cfb65a64d272",
+        "as": "José Manuel Balmaceda"
+       },
+       {
+        "role": "de",
+        "entity": "e_bb498edda8e5",
+        "as": "Manuel Montt"
+       },
+       {
+        "role": "en",
+        "entity": "e_c6673e865093",
+        "as": "Congreso Americano en Lima"
+       }
+      ],
+      "time": {
+       "value": "1864",
+       "kind": "year",
+       "start": "1864-01-01",
+       "end": "1864-12-31",
+       "explicit": true
+      },
+      "stem": "José Manuel Balmaceda (1840-1891)",
+      "title": "José Manuel Balmaceda (1840-1891)",
+      "part": "cronologia",
+      "unit": 26,
+      "char_start": 56,
+      "char_end": 307,
+      "sentence": "1864\nJosé Manuel Balmaceda entra a trabajar como secretario particular de Manuel Montt, en la misión ante el Congreso Americano en Lima. Ese mismo año es elegido Diputado por Carelmapu, función que desempeña, gracias a elecciones sucesivas, hasta 1882"
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_fcdfb4b002ee",
+      "tier": "periodo",
+      "predicate": "desempeñar",
+      "predicate_text": "función que desempeña, gracias a elecciones sucesivas, hasta 1882",
+      "canonical": "p_93ba94093c6f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_cfb65a64d272",
+        "as": "José Manuel Balmaceda"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_bfcd5d628f9f",
+        "as": "diputado"
+       }
+      ],
+      "time": {
+       "value": "1864/1882",
+       "kind": "period",
+       "start": "1864-01-01",
+       "end": "1882-12-31",
+       "explicit": true
+      },
+      "stem": "José Manuel Balmaceda (1840-1891)",
+      "title": "José Manuel Balmaceda (1840-1891)",
+      "part": "cronologia",
+      "unit": 26,
+      "char_start": 56,
+      "char_end": 307,
+      "sentence": "1864\nJosé Manuel Balmaceda entra a trabajar como secretario particular de Manuel Montt, en la misión ante el Congreso Americano en Lima. Ese mismo año es elegido Diputado por Carelmapu, función que desempeña, gracias a elecciones sucesivas, hasta 1882"
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_7616b420c122",
+      "tier": "periodo",
+      "predicate": "contraer matrimonio",
+      "predicate_text": "Contrae matrimonio",
+      "canonical": "p_d370edc07ceb",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_cfb65a64d272",
+        "as": "José Manuel Balmaceda"
+       },
+       {
+        "role": "con",
+        "entity": "e_088cb3fb791e",
+        "as": "Emilia Toro"
+       }
+      ],
+      "time": {
+       "value": "1865",
+       "kind": "year",
+       "start": "1865-01-01",
+       "end": "1865-12-31",
+       "explicit": true
+      },
+      "stem": "José Manuel Balmaceda (1840-1891)",
+      "title": "José Manuel Balmaceda (1840-1891)",
+      "part": "cronologia",
+      "unit": 27,
+      "char_start": 309,
+      "char_end": 359,
+      "sentence": "1865\nContrae matrimonio con Emilia de Toro Herrera"
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_ba01d0bd1726",
+      "tier": "periodo",
+      "predicate": "fundar",
+      "predicate_text": "Funda",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_cfb65a64d272",
+        "as": "José Manuel Balmaceda"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_90df6b938621",
+        "as": "diario La Libertad"
+       },
+       {
+        "role": "con",
+        "entity": "e_d12102bbaf89",
+        "as": "Justo Arteaga"
+       },
+       {
+        "role": "con",
+        "entity": "e_1f9e77c38909",
+        "as": "Domingo Arteaga"
+       }
+      ],
+      "time": {
+       "value": "1866",
+       "kind": "year",
+       "start": "1866-01-01",
+       "end": "1866-12-31",
+       "explicit": true
+      },
+      "stem": "José Manuel Balmaceda (1840-1891)",
+      "title": "José Manuel Balmaceda (1840-1891)",
+      "part": "cronologia",
+      "unit": 28,
+      "char_start": 361,
+      "char_end": 434,
+      "sentence": "1866\nFunda el diario La Libertad, en sociedad con Justo y Domingo Arteaga"
+     }
+    ]
+   },
+   {
+    "n": 16,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_a8def6e9db08",
+      "tier": "periodo",
+      "predicate": "pasar a integrar",
+      "predicate_text": "Pasa a integrar",
+      "canonical": "p_ca54394b07c3",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_cfb65a64d272",
+        "as": "José Manuel Balmaceda"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_618a3ffc1d0e",
+        "as": "Club de la Reforma"
+       }
+      ],
+      "time": {
+       "value": "1869",
+       "kind": "year",
+       "start": "1869-01-01",
+       "end": "1869-12-31",
+       "explicit": true
+      },
+      "stem": "José Manuel Balmaceda (1840-1891)",
+      "title": "José Manuel Balmaceda (1840-1891)",
+      "part": "cronologia",
+      "unit": 29,
+      "char_start": 436,
+      "char_end": 478,
+      "sentence": "1869\nPasa a integrar el Club de la Reforma"
+     }
+    ]
+   },
+   {
+    "n": 17,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_79f62a8d0674",
+      "tier": "periodo",
+      "predicate": "militar",
+      "predicate_text": "militó",
+      "canonical": "p_1707e9207ccf",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_cfb65a64d272",
+        "as": "José Manuel Balmaceda"
+       },
+       {
+        "role": "en",
+        "entity": "e_618a3ffc1d0e",
+        "as": "Club de la Reforma"
+       }
+      ],
+      "time": {
+       "value": "1869/1891",
+       "kind": "period",
+       "start": "1869-01-01",
+       "end": "1891-12-31",
+       "explicit": false
+      },
+      "stem": "José Manuel Balmaceda (1840-1891)",
+      "title": "José Manuel Balmaceda (1840-1891)",
+      "part": "presentacion",
+      "unit": 7,
+      "char_start": 1018,
+      "char_end": 1132,
+      "sentence": "Desde joven adscribió la doctrina liberal y militó en el Club de la Reforma, destacándose como excepcional orador."
+     }
+    ]
+   },
+   {
+    "n": 18,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_cde4ff433bc9",
+      "tier": "periodo",
+      "predicate": "ser presidentes",
+      "predicate_text": "son",
+      "canonical": "p_aa9174127190",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_f69e05740d94",
+        "as": "Federico Errázuriz Zañartu"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_fa08983a993b",
+        "as": "Aníbal Pinto Garmendia"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_f7477c8d6e09",
+        "as": "Domingo Santa María González"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_cfb65a64d272",
+        "as": "José Manuel Balmaceda Fernández"
+       },
+       {
+        "role": "de",
+        "literal": "este período"
+       }
+      ],
+      "time": {
+       "value": "1871/1891",
+       "kind": "period",
+       "start": "1871-01-01",
+       "end": "1891-12-31",
+       "explicit": false
+      },
+      "stem": "Presidentes de Chile (1810-2010)",
+      "title": "Presidentes de Chile (1810-2010)",
+      "part": "presentacion",
+      "unit": 4,
+      "char_start": 649,
+      "char_end": 800,
+      "sentence": "De este período son los presidentes Federico Errázuriz Zañartu, Aníbal Pinto Garmendia, Domingo Santa María González y José Manuel Balmaceda Fernández."
+     }
+    ]
+   },
+   {
+    "n": 19,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_7b3036aae322",
+      "tier": "periodo",
+      "predicate": "ejercer sus funciones",
+      "predicate_text": "ejerció sus funciones",
+      "canonical": "p_a8d15d3097c4",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_cfb65a64d272",
+        "as": "José Manuel Balmaceda"
+       },
+       {
+        "role": "en",
+        "entity": "e_2f0a3c125e67",
+        "as": "Cámara de Diputados"
+       }
+      ],
+      "time": {
+       "value": "1876/1881",
+       "kind": "period",
+       "start": "1876-01-01",
+       "end": "1881-12-31",
+       "explicit": false
+      },
+      "stem": "José Manuel Balmaceda (1840-1891)",
+      "title": "José Manuel Balmaceda (1840-1891)",
+      "part": "presentacion",
+      "unit": 8,
+      "char_start": 1133,
+      "char_end": 1423,
+      "sentence": "Durante los años en que gobernó el Presidente Aníbal Pinto, Balmaceda ejerció sus funciones en la Cámara de Diputados, pero su figuración política comenzó durante el gobierno de Domingo Santa María, quién lo nombró sucesivamente ministro de Relaciones Exteriores, de Defensa y del Interior."
+     }
+    ]
+   },
+   {
+    "n": 20,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_aa3c26d161d4",
+      "tier": "periodo",
+      "predicate": "llevar a cabo",
+      "predicate_text": "llevaron a cabo",
+      "canonical": "p_7298b429e2ad",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_fa08983a993b",
+        "as": "Aníbal Pinto"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_f7477c8d6e09",
+        "as": "Domingo Santa María"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_cfb65a64d272",
+        "as": "José Manuel Balmaceda"
+       },
+       {
+        "role": "objeto",
+        "literal": "un conjunto de reformas liberales"
+       }
+      ],
+      "time": {
+       "value": "1876/1891",
+       "kind": "period",
+       "start": "1876-01-01",
+       "end": "1891-12-31",
+       "explicit": false
+      },
+      "stem": "Partidos políticos chilenos del siglo XIX",
+      "title": "Partidos políticos chilenos del siglo XIX",
+      "part": "presentacion",
+      "unit": 13,
+      "char_start": 2776,
+      "char_end": 3068,
+      "sentence": "Los posteriores gobiernos de Aníbal Pinto, Domingo Santa María y José Manuel Balmaceda, llevaron a cabo un conjunto de reformas liberales que, junto con permitir el desarrollo de las libertades públicas, polarizaron a la elite nacional hasta sumirla en la tragedia de la Guerra Civil de 1891."
+     }
+    ]
+   },
+   {
+    "n": 21,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_d35e29cd9e4c",
+      "tier": "periodo",
+      "predicate": "convertirse",
+      "predicate_text": "se convirtió",
+      "canonical": "p_afaa4c6326f4",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_cfb65a64d272",
+        "as": "José Manuel Balmaceda"
+       },
+       {
+        "role": "atributo",
+        "literal": "el sucesor oficial"
+       },
+       {
+        "role": "de",
+        "entity": "e_f7477c8d6e09",
+        "as": "Domingo Santa María"
+       }
+      ],
+      "time": {
+       "value": "1881/1886",
+       "kind": "period",
+       "start": "1881-01-01",
+       "end": "1886-12-31",
+       "explicit": false
+      },
+      "stem": "José Manuel Balmaceda (1840-1891)",
+      "title": "José Manuel Balmaceda (1840-1891)",
+      "part": "presentacion",
+      "unit": 9,
+      "char_start": 1424,
+      "char_end": 1656,
+      "sentence": "Pronto se convirtió en el sucesor oficial del Presidente Santa María, presentándose, en 1886, como candidato único a la presidencia de la república tras conseguir que José Francisco Vergara depusiera sus aspiraciones presidenciales."
+     }
+    ]
+   },
+   {
+    "n": 22,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_be729b2f1df6",
+      "tier": "periodo",
+      "predicate": "ocupar",
+      "predicate_text": "función que ocupa hasta 1885",
+      "canonical": "p_456c21fa37f1",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_cfb65a64d272",
+        "as": "José Manuel Balmaceda"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_bfcd5d628f9f",
+        "as": "diputado"
+       }
+      ],
+      "time": {
+       "value": "1882/1885",
+       "kind": "period",
+       "start": "1882-01-01",
+       "end": "1885-12-31",
+       "explicit": true
+      },
+      "stem": "José Manuel Balmaceda (1840-1891)",
+      "title": "José Manuel Balmaceda (1840-1891)",
+      "part": "cronologia",
+      "unit": 34,
+      "char_start": 962,
+      "char_end": 1029,
+      "sentence": "1882\nEs elegido Diputado por Santiago, función que ocupa hasta 1885"
+     }
+    ]
+   },
+   {
+    "n": 23,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_5b087cedaf6c",
+      "tier": "periodo",
+      "predicate": "asistir a la inauguración",
+      "predicate_text": "asistió",
+      "canonical": "p_0b4e42e2c794",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_cfb65a64d272",
+        "as": "José Manuel Balmaceda"
+       },
+       {
+        "role": "de",
+        "entity": "e_a6e789070e2b",
+        "as": "viaducto del Malleco"
+       }
+      ],
+      "time": {
+       "value": "1884",
+       "kind": "year",
+       "start": "1884-01-01",
+       "end": "1884-12-31",
+       "explicit": false
+      },
+      "stem": "El Ferrocarril del Sur (1855-1913)",
+      "title": "El Ferrocarril del Sur (1855-1913)",
+      "part": "presentacion",
+      "unit": 17,
+      "char_start": 2397,
+      "char_end": 2549,
+      "sentence": "Ese mismo año se finalizó la construcción del puente ferroviario, viaducto del Malleco, a cuya inauguración asistió el presidente José Manuel Balmaceda."
+     }
+    ]
+   },
+   {
+    "n": 24,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_bde062e415c4",
+      "tier": "periodo",
+      "predicate": "contratar",
+      "predicate_text": "contrató",
+      "canonical": "p_f30e033a7900",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_cfb65a64d272",
+        "as": "José Manuel Balmaceda"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_8a9979fc6a1f",
+        "as": "Federico Albert"
+       },
+       {
+        "role": "atributo",
+        "literal": "profesor"
+       },
+       {
+        "role": "en",
+        "entity": "e_c505fe8595ee",
+        "as": "Instituto Pedagógico"
+       },
+       {
+        "role": "atributo",
+        "literal": "preparador"
+       },
+       {
+        "role": "de",
+        "entity": "e_ebc97e54e64d",
+        "as": "Museo de Historia Natural"
+       }
+      ],
+      "time": {
+       "value": "1885/1889",
+       "kind": "period",
+       "start": "1885-01-01",
+       "end": "1889-12-31",
+       "explicit": false
+      },
+      "stem": "Federico Albert (1867-1928)",
+      "title": "Federico Albert (1867-1928)",
+      "part": "presentacion",
+      "unit": 4,
+      "char_start": 428,
+      "char_end": 612,
+      "sentence": "Su experiencia y juventud influyó en la decisión del Presidente José Manuel Balmaceda que lo contrató como profesor del Instituto Pedagógico y preparador del Museo de Historia Natural."
+     }
+    ]
+   },
+   {
+    "n": 25,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_876f64f3c2fb",
+      "tier": "periodo",
+      "predicate": "lanzar",
+      "predicate_text": "lanza",
+      "canonical": "p_b7c450d6c16f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_cfb65a64d272",
+        "as": "José Manuel Balmaceda"
+       },
+       {
+        "role": "objeto",
+        "literal": "su candidatura"
+       },
+       {
+        "role": "a",
+        "literal": "la presidencia de la República"
+       },
+       {
+        "role": "en",
+        "entity": "e_2077d9ea0a9b",
+        "as": "Teatro Circo Nacional"
+       }
+      ],
+      "time": {
+       "value": "1886-01-17",
+       "kind": "date",
+       "start": "1886-01-17",
+       "end": "1886-01-17",
+       "explicit": true
+      },
+      "stem": "La vida musical de Valparaíso en 1900",
+      "title": "La vida musical de Valparaíso en 1900",
+      "part": "cronologia",
+      "unit": 29,
+      "char_start": 879,
+      "char_end": 1000,
+      "sentence": "1886\n17 de enero. José Manuel Balmaceda lanza su candidatura a la presidencia de la República en el Teatro Circo Nacional"
+     }
+    ]
+   },
+   {
+    "n": 26,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_0a34810c7eef",
+      "tier": "periodo",
+      "predicate": "asumir",
+      "predicate_text": "asume",
+      "canonical": "p_28bb91ab209f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_cfb65a64d272",
+        "as": "José Manuel Balmaceda"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_7bf30d359d51",
+        "as": "presidencia de la República de Chile"
+       }
+      ],
+      "time": {
+       "value": "1886-09-18",
+       "kind": "date",
+       "start": "1886-09-18",
+       "end": "1886-09-18",
+       "explicit": true
+      },
+      "stem": "José Manuel Balmaceda (1840-1891)",
+      "title": "José Manuel Balmaceda (1840-1891)",
+      "part": "presentacion",
+      "unit": 10,
+      "char_start": 1657,
+      "char_end": 1824,
+      "sentence": "El 18 de septiembre de 1886, asume finalmente la presidencia de la República de Chile encabezando la Coalición Liberal, con un ambicioso programa político de gobierno."
+     }
+    ]
+   },
+   {
+    "n": 27,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_e882e08f7b03",
+      "tier": "periodo",
+      "predicate": "encabezar",
+      "predicate_text": "encabezando",
+      "canonical": "p_2eee95e84a79",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_cfb65a64d272",
+        "as": "José Manuel Balmaceda"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_3cda5b637a3c",
+        "as": "Coalición Liberal"
+       }
+      ],
+      "time": {
+       "value": "1886-09-18",
+       "kind": "date",
+       "start": "1886-09-18",
+       "end": "1886-09-18",
+       "explicit": true
+      },
+      "stem": "José Manuel Balmaceda (1840-1891)",
+      "title": "José Manuel Balmaceda (1840-1891)",
+      "part": "presentacion",
+      "unit": 10,
+      "char_start": 1657,
+      "char_end": 1824,
+      "sentence": "El 18 de septiembre de 1886, asume finalmente la presidencia de la República de Chile encabezando la Coalición Liberal, con un ambicioso programa político de gobierno."
+     }
+    ]
+   },
+   {
+    "n": 28,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_f74ee243a68f",
+      "tier": "periodo",
+      "predicate": "prometer la construcción",
+      "predicate_text": "prometió",
+      "canonical": "p_a875f1928f99",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_cfb65a64d272",
+        "as": "José Manuel Balmaceda"
+       },
+       {
+        "role": "de",
+        "entity": "e_aeb6dd656eda",
+        "as": "ramal Talca-Constitución"
+       }
+      ],
+      "time": {
+       "value": "1886",
+       "kind": "year",
+       "start": "1886-01-01",
+       "end": "1886-12-31",
+       "explicit": false
+      },
+      "stem": "El ramal Talca-Constitución (1890-1920)",
+      "title": "El ramal Talca-Constitución (1890-1920)",
+      "part": "presentacion",
+      "unit": 4,
+      "char_start": 966,
+      "char_end": 1132,
+      "sentence": "Así, José Manuel Balmaceda prometió en su campaña presidencial a los habitantes de Talca y Constitución, la construcción de un ramal que uniese estas dos localidades."
+     }
+    ]
+   },
+   {
+    "n": 29,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_3a9c53f68bd9",
+      "tier": "periodo",
+      "predicate": "elegir",
+      "predicate_text": "es elegido Presidente de la República",
+      "canonical": "p_06e58c40c3f4",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_cfb65a64d272",
+        "as": "José Manuel Balmaceda"
+       },
+       {
+        "role": "atributo",
+        "entity": "e_7bf30d359d51",
+        "as": "presidencia de la República de Chile"
+       }
+      ],
+      "time": {
+       "value": "1886",
+       "kind": "year",
+       "start": "1886-01-01",
+       "end": "1886-12-31",
+       "explicit": true
+      },
+      "stem": "José Manuel Balmaceda (1840-1891)",
+      "title": "José Manuel Balmaceda (1840-1891)",
+      "part": "cronologia",
+      "unit": 36,
+      "char_start": 1143,
+      "char_end": 1207,
+      "sentence": "1886\nJosé Manuel Balmaceda es elegido Presidente de la República"
+     },
+     {
+      "id": "s_18f4440c9d43",
+      "tier": "periodo",
+      "predicate": "elegir",
+      "predicate_text": "es elegido",
+      "canonical": "p_06e58c40c3f4",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_cfb65a64d272",
+        "as": "José Manuel Balmaceda Fernández"
+       },
+       {
+        "role": "atributo",
+        "entity": "e_7bf30d359d51",
+        "as": "Presidente de la República"
+       }
+      ],
+      "time": {
+       "value": "1886",
+       "kind": "year",
+       "start": "1886-01-01",
+       "end": "1886-12-31",
+       "explicit": true
+      },
+      "stem": "Presidentes de Chile (1810-2010)",
+      "title": "Presidentes de Chile (1810-2010)",
+      "part": "cronologia",
+      "unit": 29,
+      "char_start": 998,
+      "char_end": 1062,
+      "sentence": "1886\nJosé Manuel Balmaceda es elegido Presidente de la república"
+     }
+    ]
+   },
+   {
+    "n": 30,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_fdf61c493305",
+      "tier": "periodo",
+      "predicate": "convencerse de la posición",
+      "predicate_text": "se convence",
+      "canonical": "p_3a1821772f8e",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_9d4979b3a802",
+        "as": "Juan Rafael Allende"
+       },
+       {
+        "role": "de",
+        "entity": "e_cfb65a64d272",
+        "as": "José Manuel Balmaceda"
+       }
+      ],
+      "time": {
+       "value": "1890",
+       "kind": "year",
+       "start": "1890-01-01",
+       "end": "1890-12-31",
+       "explicit": true
+      },
+      "stem": "Juan Rafael Allende (1848-1909)",
+      "title": "Juan Rafael Allende (1848-1909)",
+      "part": "cronologia",
+      "unit": 31,
+      "char_start": 2455,
+      "char_end": 2616,
+      "sentence": "1892\nEdita Un drama sin desenlace: drama en cuatro actos i en verso dedicado a los leales del antiguo ejército y Moro viejo: juguete cómico en un acto i en verso"
+     },
+     {
+      "id": "s_c15d12076778",
+      "tier": "periodo",
+      "predicate": "convencerse de la posición",
+      "predicate_text": "se convence de la posición del mandatario",
+      "canonical": "p_3a1821772f8e",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_9d4979b3a802",
+        "as": "Juan Rafael Allende"
+       },
+       {
+        "role": "de",
+        "entity": "e_cfb65a64d272",
+        "as": "José Manuel Balmaceda"
+       }
+      ],
+      "time": {
+       "value": "1890",
+       "kind": "year",
+       "start": "1890-01-01",
+       "end": "1890-12-31",
+       "explicit": false
+      },
+      "stem": "La prensa satírica durante la Guerra Civil de 1891",
+      "title": "La prensa satírica durante la Guerra Civil de 1891",
+      "part": "cronologia",
+      "unit": 29,
+      "char_start": 1757,
+      "char_end": 2083,
+      "sentence": "1891\nHasta 1890, Juan Rafael Allende fue acérrimo crítico del Presidente Balmaceda; pero al final de año se convence de la posición del mandatario y publica un nuevo periódico para apoyarlo: El Recluta. Su nueva postura y el desenlace de los acontecimientos, lo obligan a abandonar el país luego de salvarse al pie del cadalso"
+     }
+    ]
+   },
+   {
+    "n": 31,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_2b85be94fa9d",
+      "tier": "periodo",
+      "predicate": "clausurar",
+      "predicate_text": "fue clausurado",
+      "canonical": "p_13c4f05ae3f2",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_cfb65a64d272",
+        "as": "José Manuel Balmaceda"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_8dbe30fe6339",
+        "as": "Congreso Nacional"
+       }
+      ],
+      "time": {
+       "value": "1891-02-11",
+       "kind": "date",
+       "start": "1891-02-11",
+       "end": "1891-02-11",
+       "explicit": true
+      },
+      "stem": "La Familia (1890-1892)",
+      "title": "La Familia (1890-1892)",
+      "part": "cronologia",
+      "unit": 32,
+      "char_start": 298,
+      "char_end": 401,
+      "sentence": "1891\n11 de febrero. El Congreso Nacional fue clausurado por orden del presidente José Manuel Balmaceda."
+     },
+     {
+      "id": "s_84a580f19487",
+      "tier": "periodo",
+      "predicate": "clausurar",
+      "predicate_text": "fue clausurado",
+      "canonical": "p_13c4f05ae3f2",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_cfb65a64d272",
+        "as": "José Manuel Balmaceda"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_8dbe30fe6339",
+        "as": "Congreso Nacional"
+       }
+      ],
+      "time": {
+       "value": "1891-02-11",
+       "kind": "date",
+       "start": "1891-02-11",
+       "end": "1891-02-11",
+       "explicit": true
+      },
+      "stem": "La Guerra Civil de 1891",
+      "title": "La Guerra Civil de 1891",
+      "part": "cronologia",
+      "unit": 24,
+      "char_start": 286,
+      "char_end": 389,
+      "sentence": "1891\n11 de febrero. El Congreso Nacional fue clausurado por orden del presidente José Manuel Balmaceda."
+     }
+    ]
+   },
+   {
+    "n": 32,
+    "own": false,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_ffc81579cad0",
+      "tier": "periodo",
+      "predicate": "asilarse",
+      "predicate_text": "se asila",
+      "canonical": "p_9359819317f7",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_cfb65a64d272",
+        "as": "José Manuel Balmaceda"
+       },
+       {
+        "role": "en",
+        "entity": "e_c91a2d6622fd",
+        "as": "embajada de Argentina"
+       }
+      ],
+      "time": {
+       "value": "1891-08-29",
+       "kind": "date",
+       "start": "1891-08-29",
+       "end": "1891-08-29",
+       "explicit": true
+      },
+      "stem": "La Familia (1890-1892)",
+      "title": "La Familia (1890-1892)",
+      "part": "cronologia",
+      "unit": 38,
+      "char_start": 1252,
+      "char_end": 1433,
+      "sentence": "1891\n29 de agosto. Tras la derrota en la Batalla de Placilla, el presidente José Manuel Balmaceda dimite el mando al general Manuel Baquedano y se asila en la embajada de Argentina."
+     },
+     {
+      "id": "s_6dab2333a9f2",
+      "tier": "periodo",
+      "predicate": "asilarse",
+      "predicate_text": "se asila",
+      "canonical": "p_9359819317f7",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_cfb65a64d272",
+        "as": "José Manuel Balmaceda"
+       },
+       {
+        "role": "en",
+        "entity": "e_c91a2d6622fd",
+        "as": "embajada de Argentina"
+       }
+      ],
+      "time": {
+       "value": "1891-08-29",
+       "kind": "date",
+       "start": "1891-08-29",
+       "end": "1891-08-29",
+       "explicit": true
+      },
+      "stem": "La Guerra Civil de 1891",
+      "title": "La Guerra Civil de 1891",
+      "part": "cronologia",
+      "unit": 35,
+      "char_start": 1422,
+      "char_end": 1603,
+      "sentence": "1891\n29 de agosto. Tras la derrota en la Batalla de Placilla, el presidente José Manuel Balmaceda dimite el mando al general Manuel Baquedano y se asila en la embajada de Argentina."
+     }
+    ]
+   },
+   {
+    "n": 33,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_0d7069227883",
+      "tier": "periodo",
+      "predicate": "apoyar",
+      "predicate_text": "su apoyo al Presidente Balmaceda",
+      "canonical": "p_14d09807de7e",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_249971f0dd1d",
+        "as": "José Toribio Medina Zavala"
+       },
+       {
+        "role": "a",
+        "entity": "e_cfb65a64d272",
+        "as": "Presidente Balmaceda"
+       }
+      ],
+      "time": {
+       "value": "1891",
+       "kind": "year",
+       "start": "1891-01-01",
+       "end": "1891-12-31",
+       "explicit": false
+      },
+      "stem": "José Toribio Medina (1852-1930)",
+      "title": "José Toribio Medina (1852-1930)",
+      "part": "cronologia",
+      "unit": 38,
+      "char_start": 3628,
+      "char_end": 3984,
+      "sentence": "1892\nDebido a su apoyo al Presidente Balmaceda durante la Guerra Civil del año anterior, Medina pierde la ayuda del Estado para proseguir su labor. Entonces acepta una investigación de José Francisco Moreno para trasladarse a Argentina y se instala en el Museo de la Plata, donde publica Historia y bibliografía en el antiguo Virreinato del Río de la Plata"
+     }
+    ]
+   },
+   {
+    "n": 34,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_2758ee5bd8dd",
+      "tier": "periodo",
+      "predicate": "rescatar",
+      "predicate_text": "rescató la figura y el legado del Presidente Balmaceda",
+      "canonical": "p_17d607bd4033",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_9d4979b3a802",
+        "as": "Juan Rafael Allende"
+       },
+       {
+        "role": "objeto",
+        "literal": "la figura y el legado"
+       },
+       {
+        "role": "de",
+        "entity": "e_cfb65a64d272",
+        "as": "José Manuel Balmaceda"
+       }
+      ],
+      "time": {
+       "value": "1892/..",
+       "kind": "period",
+       "start": "1892-01-01",
+       "end": null,
+       "explicit": false
+      },
+      "stem": "Juan Rafael Allende (1848-1909)",
+      "title": "Juan Rafael Allende (1848-1909)",
+      "part": "presentacion",
+      "unit": 11,
+      "char_start": 2473,
+      "char_end": 2752,
+      "sentence": "A pesar de esta experiencia y luego de vivir un par de años en el exilio, Juan Rafael Allende continuó escribiendo comedias y creando nuevos periódicos satíricos, como El General Pililo, Poncio Pilatos y El Arzobispo, donde rescató la figura y el legado del Presidente Balmaceda."
+     }
+    ]
+   }
+  ],
+  "entities": {
+   "e_cfb65a64d272": {
+    "name": "José Manuel Balmaceda",
+    "type": "PERSON"
+   },
+   "e_d06670403529": {
+    "name": "Legación Argentina",
+    "type": "PLACE"
+   },
+   "e_c91a2d6622fd": {
+    "name": "embajada de Argentina",
+    "type": "PLACE"
+   },
+   "e_249971f0dd1d": {
+    "name": "José Toribio Medina",
+    "type": "PERSON"
+   },
+   "e_08e54feb545e": {
+    "name": "José Francisco Vergara",
+    "type": "PERSON"
+   },
+   "e_05c1dac2f5b3": {
+    "name": "Arturo Prat",
+    "type": "PERSON"
+   },
+   "e_de6534332637": {
+    "name": "Valentín Letelier",
+    "type": "PERSON"
+   },
+   "e_e76a6a4ae998": {
+    "name": "Pedro Aguirre Cerda",
+    "type": "PERSON"
+   },
+   "e_e49fbc1d0dc7": {
+    "name": "Instituto Nacional",
+    "type": "ORG"
+   },
+   "e_d41a054eed97": {
+    "name": "Bucalemu",
+    "type": "PLACE"
+   },
+   "e_5d5c6b578453": {
+    "name": "Manuel José Balmaceda",
+    "type": "PERSON"
+   },
+   "e_d44447d0716f": {
+    "name": "María Encarnación Fernández",
+    "type": "PERSON"
+   },
+   "e_7ed771e6cc04": {
+    "name": "Seminario Conciliar",
+    "type": "ORG"
+   },
+   "e_6d8c81823130": {
+    "name": "Colegio de los Padres Franceses",
+    "type": "ORG"
+   },
+   "e_bb498edda8e5": {
+    "name": "Manuel Montt",
+    "type": "PERSON"
+   },
+   "e_c6673e865093": {
+    "name": "Congreso Americano en Lima",
+    "type": "EVENT"
+   },
+   "e_bfcd5d628f9f": {
+    "name": "diputado",
+    "type": "ROLE"
+   },
+   "e_088cb3fb791e": {
+    "name": "Emilia Toro",
+    "type": "PERSON"
+   },
+   "e_90df6b938621": {
+    "name": "diario La Libertad",
+    "type": "WORK"
+   },
+   "e_d12102bbaf89": {
+    "name": "Justo Arteaga Alemparte",
+    "type": "PERSON"
+   },
+   "e_1f9e77c38909": {
+    "name": "Domingo Arteaga Alemparte",
+    "type": "PERSON"
+   },
+   "e_618a3ffc1d0e": {
+    "name": "Club de la Reforma",
+    "type": "ORG"
+   },
+   "e_f69e05740d94": {
+    "name": "Federico Errázuriz Zañartu",
+    "type": "PERSON"
+   },
+   "e_fa08983a993b": {
+    "name": "Aníbal Pinto",
+    "type": "PERSON"
+   },
+   "e_f7477c8d6e09": {
+    "name": "Domingo Santa María",
+    "type": "PERSON"
+   },
+   "e_2f0a3c125e67": {
+    "name": "Cámara de Diputados",
+    "type": "ORG"
+   },
+   "e_a6e789070e2b": {
+    "name": "viaducto del Malleco",
+    "type": "EVENT"
+   },
+   "e_8a9979fc6a1f": {
+    "name": "Federico Albert",
+    "type": "PERSON"
+   },
+   "e_c505fe8595ee": {
+    "name": "Instituto Pedagógico de la Universidad de Chile",
+    "type": "ORG"
+   },
+   "e_ebc97e54e64d": {
+    "name": "Museo Nacional de Historia Natural",
+    "type": "ORG"
+   },
+   "e_2077d9ea0a9b": {
+    "name": "Teatro Circo Nacional",
+    "type": "PLACE"
+   },
+   "e_7bf30d359d51": {
+    "name": "Presidente de la República",
+    "type": "ROLE"
+   },
+   "e_3cda5b637a3c": {
+    "name": "Coalición Liberal",
+    "type": "ORG"
+   },
+   "e_aeb6dd656eda": {
+    "name": "ramal Talca-Constitución",
+    "type": "OTHER"
+   },
+   "e_9d4979b3a802": {
+    "name": "Juan Rafael Allende",
+    "type": "PERSON"
+   },
+   "e_8dbe30fe6339": {
+    "name": "Congreso Nacional",
+    "type": "ORG"
+   }
+  },
+  "focal": [
+   "e_cfb65a64d272"
+  ],
+  "queries": [
+   {
+    "label": "C1",
+    "ownLevel": 0,
+    "read": 34,
+    "ownRows": 4,
+    "levels": [
+     {
+      "name": "como se planteó",
+      "title": "José Manuel Balmaceda (sujeto) · «morir»",
+      "url": "e=e_cfb65a64d272~sujeto&p=p_0bcfdca8d41f",
+      "total": 4,
+      "minisites": 3
+     },
+     {
+      "name": "sin fijar los roles",
+      "title": "José Manuel Balmaceda · «morir»",
+      "url": "e=e_cfb65a64d272&p=p_0bcfdca8d41f",
+      "total": 4,
+      "minisites": 3
+     },
+     {
+      "name": "todo lo de estas entidades",
+      "title": "José Manuel Balmaceda",
+      "url": "e=e_cfb65a64d272",
+      "total": 151,
+      "minisites": 48
+     }
+    ]
+   }
+  ],
+  "bridges": [],
+  "linked": [
+   {
+    "mention": "Balmaceda",
+    "how": "nombre",
+    "candidates": [
+     {
+      "key": "e_cfb65a64d272",
+      "name": "José Manuel Balmaceda",
+      "type": "PERSON",
+      "statements": 151,
+      "minisites": 48,
+      "years": [
+       1840,
+       1925
+      ],
+      "description": "Político chileno que lanzó su candidatura presidencial en el Teatro Circo Nacional en 1886; presidente de la República 1886-1891.",
+      "chosen": true
+     },
+     {
+      "key": "e_d8b8663d1db7",
+      "name": "Pedro Balmaceda Toro",
+      "type": "PERSON",
+      "statements": 44,
+      "minisites": 3,
+      "years": [
+       1868,
+       1899
+      ],
+      "description": "Escritor chileno (1868-1889), hijo del presidente José Manuel Balmaceda, impulsor del Modernismo.",
+      "chosen": false
+     },
+     {
+      "key": "e_55c0a60e6262",
+      "name": "Balmaceda",
+      "type": "WORK",
+      "statements": 1,
+      "minisites": 1,
+      "years": [
+       1925,
+       1925
+      ],
+      "description": "Conferencia dictada por Silva Cruz en 1925.",
+      "chosen": false
+     },
+     {
+      "key": "e_5726bbef704c",
+      "name": "Balmaceda",
+      "type": "PLACE",
+      "statements": 1,
+      "minisites": 1,
+      "years": [
+       1917,
+       1917
+      ],
+      "description": "Pueblo fundado en 1917 en la frontera con Argentina.",
+      "chosen": false
+     }
+    ]
+   }
+  ],
+  "missing": [],
+  "read": {
+   "ambito": "grafo",
+   "menciones": [
+    "Balmaceda"
+   ],
+   "desde": null,
+   "hasta": null,
+   "tipo": "hecho"
+  },
+  "stats": {
+   "seconds": 2.9,
+   "cost": 0.000357,
+   "readRows": 34,
+   "cited": 4,
+   "dropped": 0,
+   "flagged": 0,
+   "calls": [
+    {
+     "step": "leer",
+     "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+     "prompt_tokens": 737,
+     "completion_tokens": 40,
+     "cached_tokens": 640,
+     "reasoning_tokens": 0,
+     "cost": 2.31476e-05,
+     "seconds": 1.02,
+     "finish": "stop"
+    },
+    {
+     "step": "consultar",
+     "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+     "prompt_tokens": 2288,
+     "completion_tokens": 80,
+     "cached_tokens": 2176,
+     "reasoning_tokens": 0,
+     "cost": 4.089344000000001e-05,
+     "seconds": 0.92,
+     "finish": "stop"
+    },
+    {
+     "step": "responder",
+     "model": "zai-org/GLM-5.3-Flash",
+     "prompt_tokens": 2984,
+     "completion_tokens": 82,
+     "cached_tokens": 0,
+     "reasoning_tokens": 0,
+     "cost": 0.00029316,
+     "seconds": 0.91,
+     "finish": "stop"
+    }
+   ]
+  }
+ },
+ "trace": {
+  "steps": [
+   {
+    "round": 1,
+    "plan": {
+     "consultas": [
+      {
+       "entidades": [
+        {
+         "id": "E1",
+         "rol": "sujeto"
+        }
+       ],
+       "modo": "todas",
+       "predicados": [
+        "morir"
+       ],
+       "desde": null,
+       "hasta": null,
+       "palabras": "",
+       "tipo_participante": null
+      }
+     ],
+     "ver_antes": false
+    }
+   }
+  ],
+  "unknown_words": [],
+  "calls": [
+   {
+    "step": "leer",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "sent": "donde murio balmaceda",
+    "got": "{\"ambito\": \"grafo\", \"menciones\": [\"Balmaceda\"], \"desde\": null, \"hasta\": null, \"tipo\": \"hecho\"}"
+   },
+   {
+    "step": "consultar",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "sent": "Pregunta: «donde murio balmaceda»\nLeído de la pregunta: tipo «hecho»; período: no dice.\n\nEntidades del grafo para «Balmaceda»:\n[E1] José Manuel Balmaceda · persona · 151 afirmaciones en 48 minisitios · 1840–1925 · «Político chileno que lanzó su candidatura presidencial en el Teatro Circo Nacional en 1886; presidente de la República 1886-1891.»\n     perfil: sujeto (80): morir 4, asilarse 3, asumir 3, cerrar 2, declarar 2, dejar 2, destituir 2, entregar el mando 2, escribir 2, nacer 2, presentarse 2, retirarse 2, aceptar impulsar, adquirir el carácter, adscribir, aprobar, aprovechar, asistir a la inauguración, asumir la presidencia, buscar incrementar, casarse, contratar, convertirse, declararse, desempeñar, desempeñarse, egresar, encabezar, encargar, encargar el montaje y construcción, enfrentarse, entrar a trabajar como secretario particular, enviar, esconderse, establecer, estudiar, finalizar su mandato, financiar, fundar, impulsar, inaugurar, ingresar, integrar, lanzar, llevar a cabo, lograr, militar, ocupar, ordenar el cierre, otorgar, y 14 más; de (27): convencerse de la posición 2, ser crítico 2, adaptarse, apoyar la candidatura, colaborar, conducir a la revaloración, convertirse en partidario, criticar, criticar, desempeñarse, y 15 más; objeto (23): elegir 6, nombrar 5, derrotar 3, anotar, considerar, denostar, designar, y 5 más; a (7): apoyar 2, entregar, mantenerse leal, realizar, y 2 más; bajo (2): ocupar 2; para (2): publicar 2; entre (2): agudizarse, criticar; por encargo de (2): autorizar la tramitación legal, editar; por (1): alejar; sobre (1): derrotar; en (1): inspirar; contra (1): levantarse; debido a (1): perder; en torno a (1): perfilarse\n     aparece con: Congreso Nacional 11, Juan Rafael Allende 11, Domingo Santa María 8, Presidente de la República 6, diputado 5, Manuel Baquedano 4, Ministro del Interior 4, Eusebio Lillo 4\n[E2] Pedro Balmaceda Toro · persona · 44 afirmaciones en 3 minisitios · 1868–1899 · «Escritor chileno (1868-1889), hijo del presidente José Manuel Balmaceda, impulsor del Modernismo.»\n     perfil: sujeto (32): morir 3, conocer 2, presentar 2, publicar 2, realizar 2, compartir clases, concluir, convocar, costear, dar respaldo, dar semblanzas, editar, encontrar, estudiar, firmar, fundar, impulsar, ingresar, iniciar la publicación, invitar a participar, leer, mejorar, nacer, publicitar, reunirse, solucionar los problemas económicos; con (4): trabar amistad 2, fundar, publicar; de (4): dedicar, enterarse de la muerte, frecuentar las tertulias, ser músico predilecto; a (1): dedicar; en homenaje a (1): escribir; entre (1): provocar el distanciamiento; objeto (1): retratar\n     aparece con: Rubén Darío 16, Abrojos 7, A. de Gilbert, biografía de Pedro Balmaceda 3, Luis Orrego Luco 3, La Moneda 2, Santiago 2, La Época 2, Théophile Gautier 2\n[E3] Balmaceda · obra · 1 afirmaciones en 1 minisitios · 1925–1925 · «Conferencia dictada por Silva Cruz en 1925.»\n[E4] Balmaceda · lugar · 1 afirmaciones en 1 minisitios · 1917–1917 · «Pueblo fundado en 1917 en la frontera con Argentina.»",
+    "got": "{\"consultas\": [{\"entidades\": [{\"id\": \"E1\", \"rol\": \"sujeto\"}], \"modo\": \"todas\", \"predicados\": [\"morir\"], \"desde\": null, \"hasta\": null, \"palabras\": \"\", \"tipo_participante\": null}], \"ver_antes\": false}"
+   },
+   {
+    "step": "responder",
+    "model": "zai-org/GLM-5.3-Flash",
+    "sent": "Pregunta: «donde murio balmaceda»\n\nConsulta 1: José Manuel Balmaceda (sujeto) · «morir».\n[1] suicidarse {sujeto: José Manuel Balmaceda}, 19 sep 1891 — «José Manuel Balmaceda (1840-1891)»\n[2] suicidarse {sujeto: José Manuel Balmaceda, en: Legación Argentina}, 19 sep 1891 — «José Manuel Balmaceda (1840-1891)»\n[3] suicidarse {sujeto: José Manuel Balmaceda, en: embajada de Argentina}, 19 sep 1891 — «La Guerra Civil de 1891»\n[4] suicidarse {sujeto: José Manuel Balmaceda}, 1891 — «Eusebio Lillo Robles (1826-1910)»\nOtras afirmaciones de las mismas entidades, como contexto (30 de 151):\n[5] egresar {sujeto: José Toribio Medina, sujeto: José Francisco Vergara, sujeto: Arturo Prat, sujeto: José Manuel Balmaceda, sujeto: Valentín Letelier, sujeto: Pedro Aguirre Cerda, de: Instituto Nacional}, s. XIX — «El Instituto Nacional»\n[6] nacer {sujeto: José Manuel Balmaceda, atributo: Bucalemu}, 19 jul 1840 ×2 — «José Manuel Balmaceda (1840-1891)»\n[7] ser hijo {sujeto: José Manuel Balmaceda, de: Manuel José Balmaceda, de: María Encarnación Fernández}, 1840 — «José Manuel Balmaceda (1840-1891)»\n[8] terminar sus humanidades {sujeto: José Manuel Balmaceda, en: Seminario Conciliar}, 1850–1860 — «José Manuel Balmaceda (1840-1891)»\n[9] realizar sus estudios {sujeto: José Manuel Balmaceda, en: Colegio de los Padres Franceses}, 1850–1860 — «José Manuel Balmaceda (1840-1891)»\n[10] adscribir {sujeto: José Manuel Balmaceda, a: «la doctrina liberal»}, 1855–1891 — «José Manuel Balmaceda (1840-1891)»\n[11] ingresar {sujeto: José Manuel Balmaceda, a: «la política»}, 1860–1864 — «José Manuel Balmaceda (1840-1891)»\n[12] entrar a trabajar como secretario particular {sujeto: José Manuel Balmaceda, de: Manuel Montt, en: Congreso Americano en Lima}, 1864 — «José Manuel Balmaceda (1840-1891)»\n[13] desempeñar {sujeto: José Manuel Balmaceda, objeto: diputado}, 1864–1882 — «José Manuel Balmaceda (1840-1891)»\n[14] contraer matrimonio {sujeto: José Manuel Balmaceda, con: Emilia Toro}, 1865 — «José Manuel Balmaceda (1840-1891)»\n[15] fundar {sujeto: José Manuel Balmaceda, objeto: diario La Libertad, con: Justo Arteaga Alemparte, con: Domingo Arteaga Alemparte}, 1866 — «José Manuel Balmaceda (1840-1891)»\n[16] pasar a integrar {sujeto: José Manuel Balmaceda, objeto: Club de la Reforma}, 1869 — «José Manuel Balmaceda (1840-1891)»\n[17] militar {sujeto: José Manuel Balmaceda, en: Club de la Reforma}, 1869–1891 — «José Manuel Balmaceda (1840-1891)»\n[18] ser presidentes {sujeto: Federico Errázuriz Zañartu, sujeto: Aníbal Pinto, sujeto: Domingo Santa María, sujeto: José Manuel Balmaceda, de: «este período»}, 1871–1891 — «Presidentes de Chile (1810-2010)»\n[19] ejercer sus funciones {sujeto: José Manuel Balmaceda, en: Cámara de Diputados}, 1876–1881 — «José Manuel Balmaceda (1840-1891)»\n[20] llevar a cabo {sujeto: Aníbal Pinto, sujeto: Domingo Santa María, sujeto: José Manuel Balmaceda, objeto: «un conjunto de reformas liberales»}, 1876–1891 — «Partidos políticos chilenos del siglo XIX»\n[21] convertirse {sujeto: José Manuel Balmaceda, atributo: «el sucesor oficial», de: Domingo Santa María}, 1881–1886 — «José Manuel Balmaceda (1840-1891)»\n[22] ocupar {sujeto: José Manuel Balmaceda, objeto: diputado}, 1882–1885 — «José Manuel Balmaceda (1840-1891)»\n[23] asistir a la inauguración {sujeto: José Manuel Balmaceda, de: viaducto del Malleco}, 1884 — «El Ferrocarril del Sur (1855-1913)»\n[24] contratar {sujeto: José Manuel Balmaceda, objeto: Federico Albert, atributo: «profesor», en: Instituto Pedagógico de la Universidad de Chile, atributo: «preparador», de: Museo Nacional de Historia Natural}, 1885–1889 — «Federico Albert (1867-1928)»\n[25] lanzar {sujeto: José Manuel Balmaceda, objeto: «su candidatura», a: «la presidencia de la República», en: Teatro Circo Nacional}, 17 ene 1886 — «La vida musical de Valparaíso en 1900»\n[26] asumir {sujeto: José Manuel Balmaceda, objeto: Presidente de la República}, 18 sep 1886 — «José Manuel Balmaceda (1840-1891)»\n[27] encabezar {sujeto: José Manuel Balmaceda, objeto: Coalición Liberal}, 18 sep 1886 — «José Manuel Balmaceda (1840-1891)»\n[28] prometer la construcción {sujeto: José Manuel Balmaceda, de: ramal Talca-Constitución}, 1886 — «El ramal Talca-Constitución (1890-1920)»\n[29] elegir {objeto: José Manuel Balmaceda, atributo: Presidente de la República}, 1886 ×2 — «José Manuel Balmaceda (1840-1891)» · «Presidentes de Chile (1810-2010)»\n[30] convencerse de la posición {sujeto: Juan Rafael Allende, de: José Manuel Balmaceda}, 1890 ×2 — «Juan Rafael Allende (1848-1909)» · «La prensa satírica durante la Guerra Civil de 1891»\n[31] clausurar {sujeto: José Manuel Balmaceda, objeto: Congreso Nacional}, 11 feb 1891 ×2 — «La Familia (1890-1892)» · «La Guerra Civil de 1891»\n[32] asilarse {sujeto: José Manuel Balmaceda, en: embajada de Argentina}, 29 ago 1891 ×2 — «La Familia (1890-1892)» · «La Guerra Civil de 1891»\n[33] apoyar {sujeto: José Toribio Medina, a: José Manuel Balmaceda}, 1891 — «José Toribio Medina (1852-1930)»\n[34] rescatar {sujeto: Juan Rafael Allende, objeto: «la figura y el legado», de: José Manuel Balmaceda}, desde 1892 — «Juan Rafael Allende (1848-1909)»",
+    "got": "{\"respuesta\": \"José Manuel Balmaceda se suicidó el 19 de septiembre de 1891 en la Legación Argentina [1][2], lugar que otro minisitio menciona como la embajada de Argentina [3]. Se había asilado allí el 29 de agosto de 1891 [32].\", \"en_grafo\": true}"
+   }
+  ],
+  "setup": "2026-11-30|deepseek-ai/DeepSeek-V4.1-Flash-1017|deepseek-ai/DeepSeek-V4.1-Flash-1017|zai-org/GLM-5.3-Flash"
+ }
+}

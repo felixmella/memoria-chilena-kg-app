@@ -1,0 +1,84 @@
+{
+ "id": "vida-3",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "Pablo Neruda inició su carrera diplomática en 1927, cuando fue nombrado cónsul ad honorem en Birmania [1] y cónsul chileno en Birmania [2][3], con destino en Rangoon [4][5]. En 1930 fue nombrado cónsul en Batavia, en Java [6], y en 1931 cónsul en Singapur [7]. En 1934 fue nombrado cónsul de Chile en Barcelona [8][9], cargo que desempeñó entre 1934 y 1936 [10], y en 1935 asumió como cónsul en Madrid [11]. En 1939 fue designado cónsul delegado para la inmigración española en París [13][14][16][17]. En 1940 fue designado cónsul en México [18] y asumió como cónsul general de Chile [42]. En 1970 fue designado embajador de Chile ante el gobierno de Francia [27][28].",
+ "sentences": [
+  {
+   "text": "Pablo Neruda inició su carrera diplomática en 1927, cuando fue nombrado cónsul ad honorem en Birmania [1] y cónsul chileno en Birmania [2][3], con destino en Rangoon [4][5].",
+   "cites": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1930 fue nombrado cónsul en Batavia, en Java [6], y en 1931 cónsul en Singapur [7].",
+   "cites": [
+    6,
+    7
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1934 fue nombrado cónsul de Chile en Barcelona [8][9], cargo que desempeñó entre 1934 y 1936 [10], y en 1935 asumió como cónsul en Madrid [11].",
+   "cites": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1939 fue designado cónsul delegado para la inmigración española en París [13][14][16][17].",
+   "cites": [
+    13,
+    14,
+    16,
+    17
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1940 fue designado cónsul en México [18] y asumió como cónsul general de Chile [42].",
+   "cites": [
+    18,
+    42
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1970 fue designado embajador de Chile ante el gobierno de Francia [27][28].",
+   "cites": [
+    27,
+    28
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 49,
+  "cited": 19,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 1.65,
+ "cost": 0.00032082456000000003,
+ "calls": 1,
+ "tokens_in": 3526,
+ "tokens_out": 247,
+ "reasoning": 0
+}

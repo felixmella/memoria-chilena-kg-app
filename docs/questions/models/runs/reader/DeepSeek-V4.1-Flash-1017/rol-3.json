@@ -1,0 +1,15 @@
+{
+ "id": "rol-3",
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "Instituto Nacional"
+  ],
+  "desde": null,
+  "hasta": null,
+  "tipo": "lista"
+ },
+ "seconds": 0.83,
+ "cost": 2.2853599999999997e-05,
+ "calls": 1
+}

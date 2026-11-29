@@ -1,0 +1,5627 @@
+{
+ "id": "naive-5",
+ "espera": "si",
+ "answer": {
+  "id": "a_5372b8a9c092",
+  "graph": "corpus-final",
+  "question": "háblame de la Guerra del Pacífico",
+  "asked_at": "2026-11-29T23:05:43+00:00",
+  "kind": "modelo",
+  "inGraph": true,
+  "text": "La Guerra del Pacífico estalló en 1879 [19] y enfrentó a Chile con Bolivia y Perú por Tarapacá y Antofagasta [62], en el marco de una larga disputa territorial en el desierto de Atacama [100]; se agravó con la violación del tratado de 1874 por parte de Bolivia y la intervención de Perú [12]. Se prolongó por cuatro años y medio [41], con la movilización de cuantiosos recursos humanos y materiales por parte de los tres países [40]. Bolivia se retiró el 26 de mayo de 1880 [74], el Ejército ocupó Arica en 1880 [76] y Chile derrotó a Perú y Bolivia [82]. El Tratado de Ancón puso término a la guerra en 1883 [89], aunque también se señala su finalización en 1884 [96]. El gobierno de Aníbal Pinto enfrentó su inicio [18] y la guerra tuvo un desarrollo y victorioso desenlace [35], llevando al restablecimiento de la economía chilena y la recuperación del prestigio internacional de Chile [34]. Tuvo un enorme influjo en el ámbito social [70], generó una sostenida migración de la población chilena hacia los nuevos territorios incorporados [71] y produjo impacto en la vida política [42]. Suscitó gran interés para la historiografía decimonónica y de comienzos del siglo XX [4], y fue registrada por álbumes fotográficos [95], con Díaz y Spencer como reporteros gráficos que acompañaron al ejército [28].",
+  "sentences": [
+   {
+    "text": "La Guerra del Pacífico estalló en 1879 [19] y enfrentó a Chile con Bolivia y Perú por Tarapacá y Antofagasta [62], en el marco de una larga disputa territorial en el desierto de Atacama [100]; se agravó con la violación del tratado de 1874 por parte de Bolivia y la intervención de Perú [12].",
+    "cites": [
+     19,
+     62,
+     100,
+     12
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "Se prolongó por cuatro años y medio [41], con la movilización de cuantiosos recursos humanos y materiales por parte de los tres países [40].",
+    "cites": [
+     41,
+     40
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "Bolivia se retiró el 26 de mayo de 1880 [74], el Ejército ocupó Arica en 1880 [76] y Chile derrotó a Perú y Bolivia [82].",
+    "cites": [
+     74,
+     76,
+     82
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "El Tratado de Ancón puso término a la guerra en 1883 [89], aunque también se señala su finalización en 1884 [96].",
+    "cites": [
+     89,
+     96
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "El gobierno de Aníbal Pinto enfrentó su inicio [18] y la guerra tuvo un desarrollo y victorioso desenlace [35], llevando al restablecimiento de la economía chilena y la recuperación del prestigio internacional de Chile [34].",
+    "cites": [
+     18,
+     35,
+     34
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "Tuvo un enorme influjo en el ámbito social [70], generó una sostenida migración de la población chilena hacia los nuevos territorios incorporados [71] y produjo impacto en la vida política [42].",
+    "cites": [
+     70,
+     71,
+     42
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "Suscitó gran interés para la historiografía decimonónica y de comienzos del siglo XX [4], y fue registrada por álbumes fotográficos [95], con Díaz y Spencer como reporteros gráficos que acompañaron al ejército [28].",
+    "cites": [
+     4,
+     95,
+     28
+    ],
+    "queries": [],
+    "flags": []
+   }
+  ],
+  "rows": [
+   {
+    "n": 1,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_fc538cdf496d",
+      "tier": "periodo",
+      "predicate": "centrar su atención",
+      "predicate_text": "centraron su atención",
+      "canonical": "p_06295e2c984f",
+      "args": [
+       {
+        "role": "sujeto",
+        "literal": "los escritores del siglo XIX"
+       },
+       {
+        "role": "en",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       },
+       {
+        "role": "en",
+        "entity": "e_c3ea304a4d0b",
+        "as": "Independencia de Chile"
+       }
+      ],
+      "time": {
+       "value": "XIX",
+       "kind": "century",
+       "start": "1800-01-01",
+       "end": "1899-12-31",
+       "explicit": false
+      },
+      "stem": "La novela histórica en Chile (1840-1940)",
+      "title": "La novela histórica en Chile (1840-1940)",
+      "part": "presentacion",
+      "unit": 5,
+      "char_start": 1203,
+      "char_end": 1375,
+      "sentence": "En definitiva, los escritores del siglo XIX centraron su atención en dos ciclos temáticos de reconstitución histórica: la Guerra del Pacífico y el proceso de Independencia."
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_2ea4cfead9f0",
+      "tier": "periodo",
+      "predicate": "generar",
+      "predicate_text": "generaban",
+      "canonical": "p_d458b7543e5d",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       },
+       {
+        "role": "objeto",
+        "literal": "nuevas condiciones económicas, políticas y sociales"
+       }
+      ],
+      "time": {
+       "value": "XIX",
+       "kind": "century",
+       "start": "1800-01-01",
+       "end": "1899-12-31",
+       "explicit": true
+      },
+      "stem": "La vida musical de Valparaíso en 1900",
+      "title": "La vida musical de Valparaíso en 1900",
+      "part": "presentacion",
+      "unit": 3,
+      "char_start": 405,
+      "char_end": 770,
+      "sentence": "A fines del siglo XIX, mientras en Europa se sucedían las transformaciones sociales y culturales, en Chile, el término de la Guerra del Pacífico y el comienzo del auge del salitre, generaban nuevas condiciones económicas, políticas y sociales que propiciaban la realización de fiestas, recepciones, tertulias y veladas en los salones familiares y espacios públicos."
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_fb0695d52080",
+      "tier": "periodo",
+      "predicate": "terminar",
+      "predicate_text": "el término de la Guerra del Pacífico",
+      "canonical": "p_0eee41895fb3",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "XIX",
+       "kind": "century",
+       "start": "1800-01-01",
+       "end": "1899-12-31",
+       "explicit": true
+      },
+      "stem": "La vida musical de Valparaíso en 1900",
+      "title": "La vida musical de Valparaíso en 1900",
+      "part": "presentacion",
+      "unit": 3,
+      "char_start": 405,
+      "char_end": 770,
+      "sentence": "A fines del siglo XIX, mientras en Europa se sucedían las transformaciones sociales y culturales, en Chile, el término de la Guerra del Pacífico y el comienzo del auge del salitre, generaban nuevas condiciones económicas, políticas y sociales que propiciaban la realización de fiestas, recepciones, tertulias y veladas en los salones familiares y espacios públicos."
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_eabad4f6ee78",
+      "tier": "periodo",
+      "predicate": "suscitar",
+      "predicate_text": "suscitó",
+      "canonical": "p_0ff9c1b950df",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       },
+       {
+        "role": "objeto",
+        "literal": "gran interés"
+       },
+       {
+        "role": "para",
+        "literal": "la historiografía decimonónica y de comienzos del siglo XX"
+       }
+      ],
+      "time": {
+       "value": "XIX/XX",
+       "kind": "period",
+       "start": "1800-01-01",
+       "end": "1999-12-31",
+       "explicit": false
+      },
+      "stem": "Las operaciones militares de la Guerra del Pacífico (1879-1884)",
+      "title": "Las operaciones militares de la Guerra del Pacífico (1879-1884)",
+      "part": "presentacion",
+      "unit": 15,
+      "char_start": 3500,
+      "char_end": 3750,
+      "sentence": "Con todo, la Guerra del Pacífico suscitó gran interés para la historiografía decimonónica y de comienzos del siglo XX, encontrándose un gran número de obras al respecto como el trabajo de Gonzalo Bulnes, Benjamín Vicuña Mackenna y Diego Barros Arana."
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_3c618a936a1a",
+      "tier": "periodo",
+      "predicate": "cumplir una destacada actuación en la captura",
+      "predicate_text": "cumplió una destacada actuación",
+      "canonical": "p_424d42c1d2ba",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_05c1dac2f5b3",
+        "as": "Arturo Prat Chacón"
+       },
+       {
+        "role": "de",
+        "entity": "e_592ec2bd470b",
+        "as": "Covadonga"
+       },
+       {
+        "role": "en",
+        "entity": "e_48ccd4f726f2",
+        "as": "combate naval de Papudo"
+       },
+       {
+        "role": "durante",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1865-11",
+       "kind": "year",
+       "start": "1865-11-01",
+       "end": "1865-11-30",
+       "explicit": true
+      },
+      "stem": "Arturo Prat Chacón (1848-1879)",
+      "title": "Arturo Prat Chacón (1848-1879)",
+      "part": "presentacion",
+      "unit": 9,
+      "char_start": 1282,
+      "char_end": 1492,
+      "sentence": "En noviembre de 1865, con solo 17 años, cumplió una destacada actuación en la captura de la Covadonga, en el combate naval de Papudo durante la guerra con España y fue ascendido a teniente segundo de la Marina."
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_eda79bdb84b2",
+      "tier": "periodo",
+      "predicate": "improvisar",
+      "predicate_text": "hubiera que improvisar en materia naval",
+      "canonical": "p_07404974b939",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_89f68eb34315",
+        "as": "Armada de Chile"
+       },
+       {
+        "role": "para",
+        "entity": "e_2433ac749d0c",
+        "as": "Guerra contra España"
+       },
+       {
+        "role": "para",
+        "entity": "e_4b56accb52a0",
+        "as": "guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1865/1879",
+       "kind": "period",
+       "start": "1865-01-01",
+       "end": "1879-12-31",
+       "explicit": false
+      },
+      "stem": "La Armada de Chile en el siglo XIX",
+      "title": "La Armada de Chile en el siglo XIX",
+      "part": "presentacion",
+      "unit": 14,
+      "char_start": 1970,
+      "char_end": 2137,
+      "sentence": "Esto permitió su mejor institucionalización pero significó también que hubiera que improvisar en materia naval para la guerra con España y para la guerra del Pacífico."
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_7d198a8e5af9",
+      "tier": "periodo",
+      "predicate": "publicar",
+      "predicate_text": "publicó",
+      "canonical": "p_6dcdad719fe7",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_ee07a7003b13",
+        "as": "Jean Gustave Courcelle-Seneuil"
+       },
+       {
+        "role": "objeto",
+        "literal": "artículos"
+       },
+       {
+        "role": "en",
+        "entity": "e_a52fa11e6e12",
+        "as": "Francia"
+       },
+       {
+        "role": "durante",
+        "entity": "e_2433ac749d0c",
+        "as": "guerra de Chile con España"
+       },
+       {
+        "role": "durante",
+        "entity": "e_4b56accb52a0",
+        "as": "guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1865/1883",
+       "kind": "period",
+       "start": "1865-01-01",
+       "end": "1883-12-31",
+       "explicit": false
+      },
+      "stem": "Jean Gustave Courcelle-Seneuil (1813-1892)",
+      "title": "Jean Gustave Courcelle-Seneuil (1813-1892)",
+      "part": "presentacion",
+      "unit": 14,
+      "char_start": 2407,
+      "char_end": 2572,
+      "sentence": "El recuerdo de Chile siempre estuvo presente, y durante la breve guerra de Chile con España y la guerra del Pacífico, publicó en Francia artículos en favor del país."
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_38d8661117e2",
+      "tier": "periodo",
+      "predicate": "participar",
+      "predicate_text": "participando en",
+      "canonical": "p_0317c965acb6",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_73222855eee8",
+        "as": "Jorge Montt Álvarez"
+       },
+       {
+        "role": "en",
+        "entity": "e_2433ac749d0c",
+        "as": "Guerra contra España"
+       },
+       {
+        "role": "en",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1865/1884",
+       "kind": "period",
+       "start": "1865-01-01",
+       "end": "1884-12-31",
+       "explicit": false
+      },
+      "stem": "Jorge Montt Álvarez (1845-1922)",
+      "title": "Jorge Montt Álvarez (1845-1922)",
+      "part": "presentacion",
+      "unit": 3,
+      "char_start": 192,
+      "char_end": 375,
+      "sentence": "En la Marina, Montt desarrolló una sobresaliente carrera, participando en importantes conflictos bélicos como la Guerra contra España (1865-1866) y la Guerra del Pacífico (1879-1884)."
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_6648fb7ab4a3",
+      "tier": "periodo",
+      "predicate": "mezclar la relación vívida de los sucesos de actualidad",
+      "predicate_text": "se mezclaba",
+      "canonical": "p_94d10e6cd288",
+      "args": [
+       {
+        "role": "en",
+        "entity": "e_32f00c202b37",
+        "as": "Lira Popular"
+       },
+       {
+        "role": "con",
+        "literal": "referencias a ciclos y personajes bíblicos características del a lo divino"
+       },
+       {
+        "role": "con",
+        "literal": "los brindis, payas, cuecas, tonadas y contrapuntos poéticos típicos del canto a lo humano"
+       },
+       {
+        "role": "sobre",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       },
+       {
+        "role": "durante",
+        "entity": "e_dd7daad51524",
+        "as": "gobierno de José Manuel Balmaceda"
+       }
+      ],
+      "time": {
+       "value": "1866/1920",
+       "kind": "period",
+       "start": "1866-01-01",
+       "end": "1920-12-31",
+       "explicit": false
+      },
+      "stem": "Lira Popular (1866-1930)",
+      "title": "Lira Popular (1866-1930)",
+      "part": "presentacion",
+      "unit": 6,
+      "char_start": 1582,
+      "char_end": 2147,
+      "sentence": "En los versos de la Lira se mezclaba, así, la relación vívida de los sucesos de actualidad -desde crímenes, catástrofes naturales y toda suerte de fenómenos prodigiosos, hasta las vicisitudes de la Guerra del Pacífico, de las contiendas electorales o de la crisis política durante el gobierno de José Manuel Balmaceda- con referencias a ciclos y personajes bíblicos características del a lo divino o con los brindis, payas, cuecas, tonadas y contrapuntos poéticos típicos del canto a lo humano, las dos vertientes de la poesía tradicional del Valle Central chileno."
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_bdffb5f70a39",
+      "tier": "periodo",
+      "predicate": "expandirse",
+      "predicate_text": "se expandió considerablemente",
+      "canonical": "p_6a4ee29ba2e1",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_65051a2c090a",
+        "as": "Chile"
+       },
+       {
+        "role": "tras",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       },
+       {
+        "role": "tras",
+        "entity": "e_22595b2cc79c",
+        "as": "ocupación de la Araucanía"
+       }
+      ],
+      "time": {
+       "value": "1870/1900",
+       "kind": "period",
+       "start": "1870-01-01",
+       "end": "1900-12-31",
+       "explicit": false
+      },
+      "stem": "La hidrografía en Chile",
+      "title": "La hidrografía en Chile",
+      "part": "presentacion",
+      "unit": 5,
+      "char_start": 874,
+      "char_end": 1172,
+      "sentence": "Durante las últimas décadas del siglo XIX, cuando el territorio chileno se expandió considerablemente tras la Guerra del Pacífico y la ocupación de la Araucanía, el gobierno concentró parte importante de sus esfuerzos en reconocer y estudiar las nuevas regiones incorporadas al territorio nacional."
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_68ede7d44521",
+      "tier": "periodo",
+      "predicate": "interrumpir",
+      "predicate_text": "interrumpen",
+      "canonical": "p_df115535638d",
+      "args": [
+       {
+        "role": "sujeto",
+        "literal": "los efectos"
+       },
+       {
+        "role": "de",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       },
+       {
+        "role": "objeto",
+        "literal": "la construcción de obras ferroviarias"
+       }
+      ],
+      "time": {
+       "value": "1876",
+       "kind": "year",
+       "start": "1876-01-01",
+       "end": "1876-12-31",
+       "explicit": true
+      },
+      "stem": "El Ferrocarril del Sur (1855-1913)",
+      "title": "El Ferrocarril del Sur (1855-1913)",
+      "part": "cronologia",
+      "unit": 35,
+      "char_start": 812,
+      "char_end": 949,
+      "sentence": "1876\nLas hostilidades límitrofes con Argentina y los efectos de la Guerra del Pacífico, interrumpen la construcción de obras ferroviarias"
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_faf52bed5d6e",
+      "tier": "periodo",
+      "predicate": "agravarse",
+      "predicate_text": "se agravó",
+      "canonical": "p_149e460d85d6",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_4b56accb52a0",
+        "as": "guerra del Pacífico"
+       },
+       {
+        "role": "con",
+        "literal": "la violación"
+       },
+       {
+        "role": "de",
+        "entity": "e_f734d09a6c1e",
+        "as": "Tratado de Límites de 1874"
+       },
+       {
+        "role": "por parte de",
+        "entity": "e_acc61e8a37a0",
+        "as": "Bolivia"
+       },
+       {
+        "role": "con",
+        "literal": "la intervención"
+       },
+       {
+        "role": "de",
+        "entity": "e_671b6e45dc7a",
+        "as": "Perú"
+       }
+      ],
+      "time": {
+       "value": "1878",
+       "kind": "year",
+       "start": "1878-01-01",
+       "end": "1878-12-31",
+       "explicit": true
+      },
+      "stem": "El impacto de la guerra del Pacífico (1879-1929)",
+      "title": "El impacto de la guerra del Pacífico (1879-1929)",
+      "part": "presentacion",
+      "unit": 2,
+      "char_start": 341,
+      "char_end": 576,
+      "sentence": "En 1878 el conflicto se agravó con la violación del Tratado de Límites de 1874, por parte de Bolivia, y la intervención de Perú en su apoyo, lo que desencadenó un conflicto bélico que los enfrentó con Chile a partir de febrero de 1879."
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_f0185a1be512",
+      "tier": "periodo",
+      "predicate": "impedir la participación",
+      "predicate_text": "para impedir la participación",
+      "canonical": "p_0581981f38bc",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_d64758a0ab47",
+        "as": "José Victorino Lastarria"
+       },
+       {
+        "role": "de",
+        "entity": "e_ad956b22c93c",
+        "as": "Brasil"
+       },
+       {
+        "role": "en",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1878",
+       "kind": "year",
+       "start": "1878-01-01",
+       "end": "1878-12-31",
+       "explicit": false
+      },
+      "stem": "José Victorino Lastarria (1817-1888)",
+      "title": "José Victorino Lastarria (1817-1888)",
+      "part": "presentacion",
+      "unit": 21,
+      "char_start": 3053,
+      "char_end": 3196,
+      "sentence": "También fue ministro y diplomático, siendo incluso enviado a Río de Janeiro para impedir la participación del Brasil en la Guerra del Pacífico."
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_56a1681eb8a6",
+      "tier": "periodo",
+      "predicate": "evitar la participación",
+      "predicate_text": "evitar la participación de Brasil en la Guerra del Pacífico",
+      "canonical": "p_0581981f38bc",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_d64758a0ab47",
+        "as": "José Victorino Lastarria"
+       },
+       {
+        "role": "de",
+        "entity": "e_ad956b22c93c",
+        "as": "Brasil"
+       },
+       {
+        "role": "en",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1878",
+       "kind": "year",
+       "start": "1878-01-01",
+       "end": "1878-12-31",
+       "explicit": true
+      },
+      "stem": "José Victorino Lastarria (1817-1888)",
+      "title": "José Victorino Lastarria (1817-1888)",
+      "part": "cronologia",
+      "unit": 53,
+      "char_start": 2986,
+      "char_end": 3124,
+      "sentence": "1878\nEs designado como Ministro especial en Río de Janeiro con el objetivo de evitar la participación de Brasil en la Guerra del Pacífico."
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_21eb79498d84",
+      "tier": "periodo",
+      "predicate": "desencadenar",
+      "predicate_text": "desencadenó",
+      "canonical": "p_787bbaea75c2",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_4b56accb52a0",
+        "as": "guerra del Pacífico"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_4b56accb52a0",
+        "as": "guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1879-02",
+       "kind": "date",
+       "start": "1879-02-01",
+       "end": "1879-02-28",
+       "explicit": false
+      },
+      "stem": "El impacto de la guerra del Pacífico (1879-1929)",
+      "title": "El impacto de la guerra del Pacífico (1879-1929)",
+      "part": "presentacion",
+      "unit": 2,
+      "char_start": 341,
+      "char_end": 576,
+      "sentence": "En 1878 el conflicto se agravó con la violación del Tratado de Límites de 1874, por parte de Bolivia, y la intervención de Perú en su apoyo, lo que desencadenó un conflicto bélico que los enfrentó con Chile a partir de febrero de 1879."
+     }
+    ]
+   },
+   {
+    "n": 16,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_855f32fa8c9d",
+      "tier": "periodo",
+      "predicate": "enfrentar",
+      "predicate_text": "los enfrentó",
+      "canonical": "p_399ae37e928f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_4b56accb52a0",
+        "as": "guerra del Pacífico"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_acc61e8a37a0",
+        "as": "Bolivia"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_671b6e45dc7a",
+        "as": "Perú"
+       },
+       {
+        "role": "con",
+        "entity": "e_65051a2c090a",
+        "as": "Chile"
+       }
+      ],
+      "time": {
+       "value": "1879-02",
+       "kind": "date",
+       "start": "1879-02-01",
+       "end": "1879-02-28",
+       "explicit": true
+      },
+      "stem": "El impacto de la guerra del Pacífico (1879-1929)",
+      "title": "El impacto de la guerra del Pacífico (1879-1929)",
+      "part": "presentacion",
+      "unit": 2,
+      "char_start": 341,
+      "char_end": 576,
+      "sentence": "En 1878 el conflicto se agravó con la violación del Tratado de Límites de 1874, por parte de Bolivia, y la intervención de Perú en su apoyo, lo que desencadenó un conflicto bélico que los enfrentó con Chile a partir de febrero de 1879."
+     }
+    ]
+   },
+   {
+    "n": 17,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_e703b025ffc1",
+      "tier": "periodo",
+      "predicate": "combatir",
+      "predicate_text": "combatía en las costas de Iquique",
+      "canonical": "p_049339be06de",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_465293e843e0",
+        "as": "Luis Uribe"
+       },
+       {
+        "role": "en",
+        "entity": "e_788a7dcce12b",
+        "as": "Iquique"
+       },
+       {
+        "role": "en",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1879-05-21",
+       "kind": "date",
+       "start": "1879-05-21",
+       "end": "1879-05-21",
+       "explicit": true
+      },
+      "stem": "Rosario Orrego (1831-1879)",
+      "title": "Rosario Orrego (1831-1879)",
+      "part": "presentacion",
+      "unit": 18,
+      "char_start": 3574,
+      "char_end": 3781,
+      "sentence": "Rosario Orrego falleció en 1879, el día 21 de mayo, mismo día en que su hijo, Luis Uribe, combatía en las costas de Iquique en calidad de segundo comandante de la corbeta Esmeralda en la Guerra del Pacífico."
+     }
+    ]
+   },
+   {
+    "n": 18,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_1a957915f2f4",
+      "tier": "periodo",
+      "predicate": "enfrentar el inicio",
+      "predicate_text": "enfrenta",
+      "canonical": "p_05017de14e33",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_e9839e31cc73",
+        "as": "gobierno de Aníbal Pinto"
+       },
+       {
+        "role": "de",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1879",
+       "kind": "year",
+       "start": "1879-01-01",
+       "end": "1879-12-31",
+       "explicit": true
+      },
+      "stem": "Aníbal Pinto Garmendia (1825-1884)",
+      "title": "Aníbal Pinto Garmendia (1825-1884)",
+      "part": "cronologia",
+      "unit": 25,
+      "char_start": 682,
+      "char_end": 759,
+      "sentence": "1879\nEl gobierno de Aníbal Pinto enfrenta el inicio de la Guerra del Pacífico"
+     }
+    ]
+   },
+   {
+    "n": 19,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_fb0b22aa71ae",
+      "tier": "periodo",
+      "predicate": "estallar",
+      "predicate_text": "estallar",
+      "canonical": "p_01777eb771f2",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1879",
+       "kind": "year",
+       "start": "1879-01-01",
+       "end": "1879-12-31",
+       "explicit": false
+      },
+      "stem": "Arturo Prat Chacón (1848-1879)",
+      "title": "Arturo Prat Chacón (1848-1879)",
+      "part": "presentacion",
+      "unit": 16,
+      "char_start": 2441,
+      "char_end": 2653,
+      "sentence": "Luego de estallar la Guerra del Pacífico, y bajo las órdenes del Almirante Juan Williams Rebolledo, Arturo Prat tomó el mando de la Esmeralda con la orden de iniciar el plan de ataque al puerto peruano de Callao."
+     },
+     {
+      "id": "s_a28dfd89c21d",
+      "tier": "periodo",
+      "predicate": "estallar",
+      "predicate_text": "Estalla",
+      "canonical": "p_01777eb771f2",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1879",
+       "kind": "year",
+       "start": "1879-01-01",
+       "end": "1879-12-31",
+       "explicit": true
+      },
+      "stem": "Licán Antai",
+      "title": "Licán Antai",
+      "part": "cronologia",
+      "unit": 29,
+      "char_start": 1913,
+      "char_end": 1948,
+      "sentence": "1879\nEstalla la Guerra del Pacífico"
+     },
+     {
+      "id": "s_05412667487a",
+      "tier": "periodo",
+      "predicate": "estallar",
+      "predicate_text": "Estalla",
+      "canonical": "p_01777eb771f2",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1879",
+       "kind": "year",
+       "start": "1879-01-01",
+       "end": "1879-12-31",
+       "explicit": true
+      },
+      "stem": "Ocupación militar y colonización de la Araucanía (1851-1883)",
+      "title": "Ocupación militar y colonización de la Araucanía (1851-1883)",
+      "part": "cronologia",
+      "unit": 73,
+      "char_start": 9172,
+      "char_end": 9376,
+      "sentence": "1879\nEstalla la Guerra del Pacífico y el Ejército de la Frontera se moviliza hacia el norte. En la Araucanía quedan dispuestos otros grupos armados, como la Guardia Civil y el Cuerpo de Gendarmes del Sur."
+     },
+     {
+      "id": "s_d18e723a7d41",
+      "tier": "periodo",
+      "predicate": "estallar",
+      "predicate_text": "Estalla",
+      "canonical": "p_01777eb771f2",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1879",
+       "kind": "year",
+       "start": "1879-01-01",
+       "end": "1879-12-31",
+       "explicit": true
+      },
+      "stem": "Revista Chilena (1875-1880)",
+      "title": "Revista Chilena (1875-1880)",
+      "part": "cronologia",
+      "unit": 25,
+      "char_start": 1649,
+      "char_end": 1685,
+      "sentence": "1879\nEstalla la Guerra del Pacífico."
+     }
+    ]
+   },
+   {
+    "n": 20,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_1c63aed7b855",
+      "tier": "periodo",
+      "predicate": "apoderarse",
+      "predicate_text": "se apodera",
+      "canonical": "p_6b86272b5d3e",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_65051a2c090a",
+        "as": "Chile"
+       },
+       {
+        "role": "de",
+        "entity": "e_f1ef585864e4",
+        "as": "altiplano de Tarapacá"
+       },
+       {
+        "role": "de",
+        "entity": "e_c80e8496d266",
+        "as": "Antofagasta"
+       },
+       {
+        "role": "durante",
+        "entity": "e_4b56accb52a0",
+        "as": "guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1879",
+       "kind": "year",
+       "start": "1879-01-01",
+       "end": "1879-12-31",
+       "explicit": true
+      },
+      "stem": "El pueblo aymara",
+      "title": "El pueblo aymara",
+      "part": "cronologia",
+      "unit": 30,
+      "char_start": 1617,
+      "char_end": 1714,
+      "sentence": "1879\nDurante la guerra del Pacífico, Chile se apodera de las provincias de Tarapacá y Antofagasta"
+     }
+    ]
+   },
+   {
+    "n": 21,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_f36df68179b7",
+      "tier": "periodo",
+      "predicate": "comisionar",
+      "predicate_text": "es comisionado",
+      "canonical": "p_005e08ad2225",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_e9601b223565",
+        "as": "Gobierno de Chile"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_ada38b9e7a45",
+        "as": "Eusebio Lillo Robles"
+       },
+       {
+        "role": "atributo",
+        "literal": "consejero y representante"
+       },
+       {
+        "role": "en",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1879",
+       "kind": "year",
+       "start": "1879-01-01",
+       "end": "1879-12-31",
+       "explicit": true
+      },
+      "stem": "Eusebio Lillo Robles (1826-1910)",
+      "title": "Eusebio Lillo Robles (1826-1910)",
+      "part": "cronologia",
+      "unit": 28,
+      "char_start": 1740,
+      "char_end": 2032,
+      "sentence": "1879\nCuando estalla la Guerra del Pacífico, Eusebio Lillo es comisionado por el Gobierno chileno como consejero y representante en el conflicto, por su experiencia y conocimiento de Perú y Bolivia. Se radica en Antofagasta y ocupa diversos cargos de confianza, como ministro plenipotenciario."
+     }
+    ]
+   },
+   {
+    "n": 22,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_f6f8fe3bceba",
+      "tier": "periodo",
+      "predicate": "ocurrir",
+      "predicate_text": "",
+      "canonical": "p_93aaffb160b8",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1879",
+       "kind": "year",
+       "start": "1879-01-01",
+       "end": "1879-12-31",
+       "explicit": true
+      },
+      "stem": "Fotografía industrial",
+      "title": "Fotografía industrial",
+      "part": "cronologia",
+      "unit": 26,
+      "char_start": 514,
+      "char_end": 542,
+      "sentence": "1879\nLa Guerra del Pacífico."
+     },
+     {
+      "id": "s_377eeb081dff",
+      "tier": "periodo",
+      "predicate": "ocurrir",
+      "predicate_text": "",
+      "canonical": "p_93aaffb160b8",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1879",
+       "kind": "year",
+       "start": "1879-01-01",
+       "end": "1879-12-31",
+       "explicit": true
+      },
+      "stem": "La vida cotidiana en la pampa salitrera (1830-1930)",
+      "title": "La vida cotidiana en la pampa salitrera (1830-1930)",
+      "part": "cronologia",
+      "unit": 31,
+      "char_start": 1105,
+      "char_end": 1129,
+      "sentence": "1879\nGuerra del Pacífico"
+     }
+    ]
+   },
+   {
+    "n": 23,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_48ca00d6f907",
+      "tier": "periodo",
+      "predicate": "iniciar",
+      "predicate_text": "Se inicia",
+      "canonical": "p_931e78502f18",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1879",
+       "kind": "year",
+       "start": "1879-01-01",
+       "end": "1879-12-31",
+       "explicit": true
+      },
+      "stem": "Iquique (1556-2004)",
+      "title": "Iquique (1556-2004)",
+      "part": "cronologia",
+      "unit": 25,
+      "char_start": 636,
+      "char_end": 673,
+      "sentence": "1879\nSe inicia la Guerra del Pacífico"
+     },
+     {
+      "id": "s_1addf90c23f3",
+      "tier": "periodo",
+      "predicate": "iniciar",
+      "predicate_text": "Se inicia",
+      "canonical": "p_931e78502f18",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1879",
+       "kind": "year",
+       "start": "1879-01-01",
+       "end": "1879-12-31",
+       "explicit": true
+      },
+      "stem": "Representaciones cartográficas de Chile (1768-1929)",
+      "title": "Representaciones cartográficas de Chile (1768-1929)",
+      "part": "cronologia",
+      "unit": 29,
+      "char_start": 1502,
+      "char_end": 1560,
+      "sentence": "1879\nSe inicia la Guerra del Salitre o Guerra del Pacífico"
+     }
+    ]
+   },
+   {
+    "n": 24,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_00ab8e2461b6",
+      "tier": "periodo",
+      "predicate": "participar",
+      "predicate_text": "participa",
+      "canonical": "p_0317c965acb6",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_73222855eee8",
+        "as": "Jorge Montt Álvarez"
+       },
+       {
+        "role": "en",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1879",
+       "kind": "year",
+       "start": "1879-01-01",
+       "end": "1879-12-31",
+       "explicit": true
+      },
+      "stem": "Jorge Montt Álvarez (1845-1922)",
+      "title": "Jorge Montt Álvarez (1845-1922)",
+      "part": "cronologia",
+      "unit": 36,
+      "char_start": 378,
+      "char_end": 540,
+      "sentence": "1879\nJorge Montt participa en la Guerra del Pacífico, en el Combate de Angamos, del 8 de octubre de 1879, y en la toma de Pisagua, el 2 de noviembre del mismo año"
+     }
+    ]
+   },
+   {
+    "n": 25,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_078c0e82daeb",
+      "tier": "periodo",
+      "predicate": "sacrificar",
+      "predicate_text": "el sacrificio de Arturo Prat",
+      "canonical": "p_f2d1bd4212fb",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_05c1dac2f5b3",
+        "as": "Arturo Prat"
+       },
+       {
+        "role": "en",
+        "entity": "e_4b56accb52a0",
+        "as": "guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1879",
+       "kind": "year",
+       "start": "1879-01-01",
+       "end": "1879-12-31",
+       "explicit": false
+      },
+      "stem": "La Armada de Chile en el siglo XIX",
+      "title": "La Armada de Chile en el siglo XIX",
+      "part": "presentacion",
+      "unit": 17,
+      "char_start": 2591,
+      "char_end": 2805,
+      "sentence": "No obstante, el sacrificio de Arturo Prat en la guerra del Pacífico fecundó el mito necesario para restituir a la Marina en el estrado del heroísmo militar y entregar un símbolo incomparable al patriotismo popular."
+     }
+    ]
+   },
+   {
+    "n": 26,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_d21a479f4bfb",
+      "tier": "periodo",
+      "predicate": "nacer",
+      "predicate_text": "nacen",
+      "canonical": "p_d351fa946f89",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_4b615bd22392",
+        "as": "Primeras Asociaciones de la Cruz Roja"
+       },
+       {
+        "role": "en",
+        "entity": "e_65051a2c090a",
+        "as": "Chile"
+       },
+       {
+        "role": "con motivo de",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1879",
+       "kind": "year",
+       "start": "1879-01-01",
+       "end": "1879-12-31",
+       "explicit": true
+      },
+      "stem": "La Cruz Roja Chilena (1903)",
+      "title": "La Cruz Roja Chilena (1903)",
+      "part": "cronologia",
+      "unit": 16,
+      "char_start": 281,
+      "char_end": 380,
+      "sentence": "1879\nCon motivo de la Guerra del Pacífico, nacen en Chile las Primeras Asociaciones de la Cruz Roja"
+     }
+    ]
+   },
+   {
+    "n": 27,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_5328f193e69f",
+      "tier": "periodo",
+      "predicate": "acompañar",
+      "predicate_text": "acompañan",
+      "canonical": "p_61aa4274a55d",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_87a48e2dee63",
+        "as": "Díaz y Spencer"
+       },
+       {
+        "role": "a",
+        "literal": "al ejército chileno"
+       },
+       {
+        "role": "en",
+        "entity": "e_ebd96e77e07c",
+        "as": "Campaña al Norte"
+       },
+       {
+        "role": "durante",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1879",
+       "kind": "year",
+       "start": "1879-01-01",
+       "end": "1879-12-31",
+       "explicit": true
+      },
+      "stem": "La fotografía de prensa en Chile (1897-1988)",
+      "title": "La fotografía de prensa en Chile (1897-1988)",
+      "part": "cronologia",
+      "unit": 15,
+      "char_start": 0,
+      "char_end": 130,
+      "sentence": "1879\nLa sociedad de fotógrafos Díaz y Spencer acompañan al ejército chileno en la Campaña al Norte, durante la Guerra del Pacífico"
+     }
+    ]
+   },
+   {
+    "n": 28,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_813dee3f1f1e",
+      "tier": "periodo",
+      "predicate": "acompañar",
+      "predicate_text": "acompañan",
+      "canonical": "p_61aa4274a55d",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_f0ab23c478b6",
+        "as": "Eduardo Spencer"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_3676142cd82a",
+        "as": "Carlos Díaz"
+       },
+       {
+        "role": "a",
+        "entity": "e_77ba0a945357",
+        "as": "ejército chileno"
+       },
+       {
+        "role": "como",
+        "literal": "reporteros gráficos"
+       },
+       {
+        "role": "durante",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1879",
+       "kind": "year",
+       "start": "1879-01-01",
+       "end": "1879-12-31",
+       "explicit": true
+      },
+      "stem": "La fotografía en Chile (1840-1911)",
+      "title": "La fotografía en Chile (1840-1911)",
+      "part": "cronologia",
+      "unit": 39,
+      "char_start": 2818,
+      "char_end": 2969,
+      "sentence": "1879\nEl fotógrafo Eduardo Spencer junto con su socio Carlos Díaz acompañan como reporteros gráficos al ejército chileno durante la Guerra del Pacífico."
+     }
+    ]
+   },
+   {
+    "n": 29,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_c60a4a508cb3",
+      "tier": "periodo",
+      "predicate": "comentar",
+      "predicate_text": "es comentada",
+      "canonical": "p_c998d7f0bbe4",
+      "args": [
+       {
+        "role": "sujeto",
+        "literal": "los poetas populares"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       },
+       {
+        "role": "a través de",
+        "entity": "e_32f00c202b37",
+        "as": "Lira Popular"
+       }
+      ],
+      "time": {
+       "value": "1879",
+       "kind": "year",
+       "start": "1879-01-01",
+       "end": "1879-12-31",
+       "explicit": true
+      },
+      "stem": "Lira Popular (1866-1930)",
+      "title": "Lira Popular (1866-1930)",
+      "part": "cronologia",
+      "unit": 17,
+      "char_start": 311,
+      "char_end": 404,
+      "sentence": "1879\nLa Guerra del Pacífico es comentada por los poetas populares a través de la Lira Popular"
+     },
+     {
+      "id": "s_603d4794ed4a",
+      "tier": "periodo",
+      "predicate": "comentar",
+      "predicate_text": "es comentada",
+      "canonical": "p_c998d7f0bbe4",
+      "args": [
+       {
+        "role": "sujeto",
+        "literal": "los poetas populares"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       },
+       {
+        "role": "a través de",
+        "entity": "e_32f00c202b37",
+        "as": "lira popular"
+       }
+      ],
+      "time": {
+       "value": "1879",
+       "kind": "year",
+       "start": "1879-01-01",
+       "end": "1879-12-31",
+       "explicit": true
+      },
+      "stem": "Poetas populares del siglo XIX",
+      "title": "Poetas populares del siglo XIX",
+      "part": "cronologia",
+      "unit": 22,
+      "char_start": 948,
+      "char_end": 1042,
+      "sentence": "1879\nLa Guerra del Pacífico es comentada por los poetas populares a través de la Lira Popular."
+     }
+    ]
+   },
+   {
+    "n": 30,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_51b7e0cff2ab",
+      "tier": "periodo",
+      "predicate": "iniciarse",
+      "predicate_text": "",
+      "canonical": "p_2421c74488c6",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1879",
+       "kind": "year",
+       "start": "1879-01-01",
+       "end": "1879-12-31",
+       "explicit": true
+      },
+      "stem": "Memorias de formación de la nación (1810-1879)",
+      "title": "Memorias de formación de la nación (1810-1879)",
+      "part": "cronologia",
+      "unit": 32,
+      "char_start": 1874,
+      "char_end": 1906,
+      "sentence": "1879\nInicio Guerra del Pacífico."
+     }
+    ]
+   },
+   {
+    "n": 31,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_c3c00967163e",
+      "tier": "periodo",
+      "predicate": "afectar",
+      "predicate_text": "afectaron",
+      "canonical": "p_86e1bae9cc45",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       },
+       {
+        "role": "objeto",
+        "literal": "la regularidad de su publicación"
+       },
+       {
+        "role": "objeto",
+        "literal": "la cantidad y puntualidad de sus trabajos"
+       }
+      ],
+      "time": {
+       "value": "1879",
+       "kind": "year",
+       "start": "1879-01-01",
+       "end": "1879-12-31",
+       "explicit": false
+      },
+      "stem": "Revista Chilena (1875-1880)",
+      "title": "Revista Chilena (1875-1880)",
+      "part": "presentacion",
+      "unit": 13,
+      "char_start": 3404,
+      "char_end": 3583,
+      "sentence": "Sin embargo, las circunstancias derivadas del estallido de la Guerra del Pacífico afectaron tanto la regularidad de su publicación, como la cantidad y puntualidad de sus trabajos."
+     }
+    ]
+   },
+   {
+    "n": 32,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_398179a08846",
+      "tier": "periodo",
+      "predicate": "acoger a prisioneros",
+      "predicate_text": "acogió",
+      "canonical": "p_523946312fbb",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_5cae80028f0b",
+        "as": "San Bernardo"
+       },
+       {
+        "role": "de",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Salitre"
+       }
+      ],
+      "time": {
+       "value": "1879",
+       "kind": "year",
+       "start": "1879-01-01",
+       "end": "1879-12-31",
+       "explicit": true
+      },
+      "stem": "San Bernardo (1821-1979)",
+      "title": "San Bernardo (1821-1979)",
+      "part": "presentacion",
+      "unit": 7,
+      "char_start": 1324,
+      "char_end": 1461,
+      "sentence": "Además, en 1879 la ciudad acogió a prisioneros de la Guerra del Salitre, los que luego fueron liberados fruto de un canje de prisioneros."
+     }
+    ]
+   },
+   {
+    "n": 33,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_5e65dcaf1376",
+      "tier": "periodo",
+      "predicate": "decretar la apertura de una casa",
+      "predicate_text": "Se decreta la apertura de una casa",
+      "canonical": "p_ea4550e25f23",
+      "args": [
+       {
+        "role": "para",
+        "literal": "albergar a prisioneros"
+       },
+       {
+        "role": "de",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Salitre"
+       },
+       {
+        "role": "en",
+        "entity": "e_5cae80028f0b",
+        "as": "San Bernardo"
+       }
+      ],
+      "time": {
+       "value": "1879",
+       "kind": "year",
+       "start": "1879-01-01",
+       "end": "1879-12-31",
+       "explicit": true
+      },
+      "stem": "San Bernardo (1821-1979)",
+      "title": "San Bernardo (1821-1979)",
+      "part": "cronologia",
+      "unit": 25,
+      "char_start": 592,
+      "char_end": 722,
+      "sentence": "1879\nSe decreta la apertura de una casa para albergar a prisioneros de la Guerra del Pacífico o Guerra del Salitre en San Bernardo"
+     }
+    ]
+   },
+   {
+    "n": 34,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_682dc45fb50c",
+      "tier": "periodo",
+      "predicate": "llevar",
+      "predicate_text": "la que llevó",
+      "canonical": "p_14fdf15fe412",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       },
+       {
+        "role": "a",
+        "literal": "el restablecimiento de la economía chilena"
+       },
+       {
+        "role": "a",
+        "literal": "la recuperación del prestigio internacional"
+       },
+       {
+        "role": "de",
+        "entity": "e_65051a2c090a",
+        "as": "Chile"
+       }
+      ],
+      "time": {
+       "value": "1879/1881",
+       "kind": "period",
+       "start": "1879-01-01",
+       "end": "1881-12-31",
+       "explicit": false
+      },
+      "stem": "Aníbal Pinto Garmendia (1825-1884)",
+      "title": "Aníbal Pinto Garmendia (1825-1884)",
+      "part": "presentacion",
+      "unit": 10,
+      "char_start": 1740,
+      "char_end": 1995,
+      "sentence": "Sin embargo, uno de los acontecimientos más importantes de su mandato fue el desarrollo y victorioso desenlace que tuvo la Guerra del Pacífico, la que llevó al restablecimiento de la economía chilena y la recuperación del prestigio internacional de Chile."
+     }
+    ]
+   },
+   {
+    "n": 35,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_e635f8271358",
+      "tier": "periodo",
+      "predicate": "tener",
+      "predicate_text": "fue el desarrollo y victorioso desenlace que tuvo",
+      "canonical": "p_1ab1b3e3530d",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       },
+       {
+        "role": "objeto",
+        "literal": "un desarrollo y victorioso desenlace"
+       }
+      ],
+      "time": {
+       "value": "1879/1881",
+       "kind": "period",
+       "start": "1879-01-01",
+       "end": "1881-12-31",
+       "explicit": false
+      },
+      "stem": "Aníbal Pinto Garmendia (1825-1884)",
+      "title": "Aníbal Pinto Garmendia (1825-1884)",
+      "part": "presentacion",
+      "unit": 10,
+      "char_start": 1740,
+      "char_end": 1995,
+      "sentence": "Sin embargo, uno de los acontecimientos más importantes de su mandato fue el desarrollo y victorioso desenlace que tuvo la Guerra del Pacífico, la que llevó al restablecimiento de la economía chilena y la recuperación del prestigio internacional de Chile."
+     }
+    ]
+   },
+   {
+    "n": 36,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_8f6f1f785682",
+      "tier": "periodo",
+      "predicate": "lograr una extraordinaria y sana administración financiera",
+      "predicate_text": "logró una extraordinaria y sana administración financiera de la guerra",
+      "canonical": "p_5fdbfc4ea148",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_fa08983a993b",
+        "as": "Aníbal Pinto Garmendia"
+       },
+       {
+        "role": "de",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1879/1881",
+       "kind": "period",
+       "start": "1879-01-01",
+       "end": "1881-12-31",
+       "explicit": false
+      },
+      "stem": "Aníbal Pinto Garmendia (1825-1884)",
+      "title": "Aníbal Pinto Garmendia (1825-1884)",
+      "part": "presentacion",
+      "unit": 11,
+      "char_start": 1996,
+      "char_end": 2297,
+      "sentence": "Aníbal Pinto, celoso guardián de los recursos nacionales, logró una extraordinaria y sana administración financiera de la guerra, la cual consiguió ganar en base a una férrea organización nacional y militar, aun cuando debió enfrentar la oposición cotidiana de los partidos políticos y del parlamento."
+     }
+    ]
+   },
+   {
+    "n": 37,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_8fc0378ac93e",
+      "tier": "periodo",
+      "predicate": "ganar",
+      "predicate_text": "consiguió ganar",
+      "canonical": "p_13cfd60b91e8",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_fa08983a993b",
+        "as": "Aníbal Pinto Garmendia"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1879/1881",
+       "kind": "period",
+       "start": "1879-01-01",
+       "end": "1881-12-31",
+       "explicit": false
+      },
+      "stem": "Aníbal Pinto Garmendia (1825-1884)",
+      "title": "Aníbal Pinto Garmendia (1825-1884)",
+      "part": "presentacion",
+      "unit": 11,
+      "char_start": 1996,
+      "char_end": 2297,
+      "sentence": "Aníbal Pinto, celoso guardián de los recursos nacionales, logró una extraordinaria y sana administración financiera de la guerra, la cual consiguió ganar en base a una férrea organización nacional y militar, aun cuando debió enfrentar la oposición cotidiana de los partidos políticos y del parlamento."
+     }
+    ]
+   },
+   {
+    "n": 38,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_025c96d0efc2",
+      "tier": "periodo",
+      "predicate": "participar",
+      "predicate_text": "Participó",
+      "canonical": "p_0317c965acb6",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_f2c0e7ec9a1f",
+        "as": "Justo Abel Rosales"
+       },
+       {
+        "role": "en",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1879/1881",
+       "kind": "period",
+       "start": "1879-01-01",
+       "end": "1881-12-31",
+       "explicit": false
+      },
+      "stem": "Justo Abel Rosales (1855-1896)",
+      "title": "Justo Abel Rosales (1855-1896)",
+      "part": "presentacion",
+      "unit": 6,
+      "char_start": 753,
+      "char_end": 900,
+      "sentence": "Participó en la Guerra del Pacífico y luego abandonó el Ejército en 1881, año en que reasumió su escribanía en la Corte de Apelaciones de Santiago."
+     }
+    ]
+   },
+   {
+    "n": 39,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_03f79509cbe9",
+      "tier": "periodo",
+      "predicate": "fallecer",
+      "predicate_text": "fallecido",
+      "canonical": "p_0bcfdca8d41f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_39861e441715",
+        "as": "Baldomero Dublé Almeida"
+       },
+       {
+        "role": "en",
+        "entity": "e_9838d39a99a7",
+        "as": "Batalla de Chorrillos"
+       },
+       {
+        "role": "en",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1879/1883",
+       "kind": "period",
+       "start": "1879-01-01",
+       "end": "1883-12-31",
+       "explicit": false
+      },
+      "stem": "Diego Dublé Urrutia (1877-1967)",
+      "title": "Diego Dublé Urrutia (1877-1967)",
+      "part": "presentacion",
+      "unit": 1,
+      "char_start": 95,
+      "char_end": 265,
+      "sentence": "Hijo de Teodorinda Urrutia Anguita y Baldomero Dublé Almeida, ingeniero y teniente coronel del Ejército, fallecido en la Batalla de Chorrillos, en la Guerra del Pacífico."
+     }
+    ]
+   },
+   {
+    "n": 40,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_8a00310df826",
+      "tier": "periodo",
+      "predicate": "involucrar",
+      "predicate_text": "involucrando",
+      "canonical": "p_6327c5c273d3",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_4b56accb52a0",
+        "as": "guerra del Pacífico"
+       },
+       {
+        "role": "objeto",
+        "literal": "la movilización de cuantiosos recursos humanos y materiales"
+       },
+       {
+        "role": "por parte de",
+        "entity": "e_65051a2c090a",
+        "as": "Chile"
+       },
+       {
+        "role": "por parte de",
+        "entity": "e_acc61e8a37a0",
+        "as": "Bolivia"
+       },
+       {
+        "role": "por parte de",
+        "entity": "e_671b6e45dc7a",
+        "as": "Perú"
+       }
+      ],
+      "time": {
+       "value": "1879/1883",
+       "kind": "period",
+       "start": "1879-01-01",
+       "end": "1883-12-31",
+       "explicit": false
+      },
+      "stem": "El impacto de la guerra del Pacífico (1879-1929)",
+      "title": "El impacto de la guerra del Pacífico (1879-1929)",
+      "part": "presentacion",
+      "unit": 3,
+      "char_start": 577,
+      "char_end": 745,
+      "sentence": "Las operaciones militares se prolongaron por cuatro años y medio, involucrando la movilización de cuantiosos recursos humanos y materiales por parte de los tres países."
+     }
+    ]
+   },
+   {
+    "n": 41,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_a3ab91b3d8b0",
+      "tier": "periodo",
+      "predicate": "prolongarse",
+      "predicate_text": "se prolongaron",
+      "canonical": "p_827b53b852aa",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_4b56accb52a0",
+        "as": "guerra del Pacífico"
+       },
+       {
+        "role": "atributo",
+        "literal": "por cuatro años y medio"
+       }
+      ],
+      "time": {
+       "value": "1879/1883",
+       "kind": "period",
+       "start": "1879-01-01",
+       "end": "1883-12-31",
+       "explicit": false
+      },
+      "stem": "El impacto de la guerra del Pacífico (1879-1929)",
+      "title": "El impacto de la guerra del Pacífico (1879-1929)",
+      "part": "presentacion",
+      "unit": 3,
+      "char_start": 577,
+      "char_end": 745,
+      "sentence": "Las operaciones militares se prolongaron por cuatro años y medio, involucrando la movilización de cuantiosos recursos humanos y materiales por parte de los tres países."
+     }
+    ]
+   },
+   {
+    "n": 42,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_b97c3253d827",
+      "tier": "periodo",
+      "predicate": "producir impacto",
+      "predicate_text": "produjo impacto",
+      "canonical": "p_a378f9956799",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_4b56accb52a0",
+        "as": "guerra del Pacífico"
+       },
+       {
+        "role": "en",
+        "literal": "la vida política"
+       }
+      ],
+      "time": {
+       "value": "1879/1883",
+       "kind": "period",
+       "start": "1879-01-01",
+       "end": "1883-12-31",
+       "explicit": false
+      },
+      "stem": "El impacto de la guerra del Pacífico (1879-1929)",
+      "title": "El impacto de la guerra del Pacífico (1879-1929)",
+      "part": "presentacion",
+      "unit": 11,
+      "char_start": 1934,
+      "char_end": 2035,
+      "sentence": "La guerra también produjo impacto en la vida política, al fortalecer a la Alianza Liberal gobernante."
+     }
+    ]
+   },
+   {
+    "n": 43,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_f0e8289b6866",
+      "tier": "periodo",
+      "predicate": "fortalecer",
+      "predicate_text": "al fortalecer",
+      "canonical": "p_a741a0202e82",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_4b56accb52a0",
+        "as": "guerra del Pacífico"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_45ed99180cc2",
+        "as": "Alianza Liberal"
+       }
+      ],
+      "time": {
+       "value": "1879/1883",
+       "kind": "period",
+       "start": "1879-01-01",
+       "end": "1883-12-31",
+       "explicit": false
+      },
+      "stem": "El impacto de la guerra del Pacífico (1879-1929)",
+      "title": "El impacto de la guerra del Pacífico (1879-1929)",
+      "part": "presentacion",
+      "unit": 11,
+      "char_start": 1934,
+      "char_end": 2035,
+      "sentence": "La guerra también produjo impacto en la vida política, al fortalecer a la Alianza Liberal gobernante."
+     }
+    ]
+   },
+   {
+    "n": 44,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_f4c72c991000",
+      "tier": "periodo",
+      "predicate": "conocer",
+      "predicate_text": "el país conoció un nuevo ciclo de crecimiento económico",
+      "canonical": "p_b61e0db66a0a",
+      "args": [
+       {
+        "role": "sujeto",
+        "literal": "el país"
+       },
+       {
+        "role": "tras",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       },
+       {
+        "role": "tras",
+        "entity": "e_01a90f1cf8fc",
+        "as": "Tarapacá"
+       },
+       {
+        "role": "tras",
+        "entity": "e_c80e8496d266",
+        "as": "Antofagasta"
+       }
+      ],
+      "time": {
+       "value": "1879/1883",
+       "kind": "period",
+       "start": "1879-01-01",
+       "end": "1883-12-31",
+       "explicit": false
+      },
+      "stem": "Inicios de la industria en Chile (1860-1930)",
+      "title": "Inicios de la industria en Chile (1860-1930)",
+      "part": "presentacion",
+      "unit": 7,
+      "char_start": 1406,
+      "char_end": 1614,
+      "sentence": "Tras la Guerra del Pacífico y la incorporación de las ricas regiones salitreras de Tarapacá y Antofagasta, el país conoció un nuevo ciclo de crecimiento económico, esta vez ligado a la exportación de salitre."
+     }
+    ]
+   },
+   {
+    "n": 45,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_9f15c8005816",
+      "tier": "periodo",
+      "predicate": "prestigiar",
+      "predicate_text": "prestigió a la Armada",
+      "canonical": "p_b5dc2b9b0327",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_4b56accb52a0",
+        "as": "guerra del Pacífico"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_89f68eb34315",
+        "as": "Armada de Chile"
+       }
+      ],
+      "time": {
+       "value": "1879/1883",
+       "kind": "period",
+       "start": "1879-01-01",
+       "end": "1883-12-31",
+       "explicit": false
+      },
+      "stem": "La Armada de Chile en el siglo XIX",
+      "title": "La Armada de Chile en el siglo XIX",
+      "part": "presentacion",
+      "unit": 19,
+      "char_start": 2918,
+      "char_end": 3109,
+      "sentence": "La guerra en sí prestigió a la Armada y demostró la importancia de que fuera poderosa, lo que se vio confirmado después por la prolongación de los problemas limítrofes con los países vecinos."
+     }
+    ]
+   },
+   {
+    "n": 46,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_dd4aa00b7da6",
+      "tier": "periodo",
+      "predicate": "interrumpir",
+      "predicate_text": "fue interrumpido",
+      "canonical": "p_df115535638d",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_4b56accb52a0",
+        "as": "guerra del Pacífico"
+       },
+       {
+        "role": "objeto",
+        "literal": "flujo"
+       }
+      ],
+      "time": {
+       "value": "1879/1883",
+       "kind": "period",
+       "start": "1879-01-01",
+       "end": "1883-12-31",
+       "explicit": false
+      },
+      "stem": "La deuda pública externa de Chile (1810-2004)",
+      "title": "La deuda pública externa de Chile (1810-2004)",
+      "part": "presentacion",
+      "unit": 3,
+      "char_start": 399,
+      "char_end": 686,
+      "sentence": "A partir de 1858, el Estado de Chile normalizó su acceso a los préstamos internacionales sucediéndose una serie de créditos destinados a financiar los primeros ferrocarriles, obras públicas y la guerra contra España, flujo que fue interrumpido momentáneamente por la guerra del Pacífico."
+     }
+    ]
+   },
+   {
+    "n": 47,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_885ba6db902f",
+      "tier": "periodo",
+      "predicate": "acompañar",
+      "predicate_text": "al acompañar",
+      "canonical": "p_61aa4274a55d",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_87a48e2dee63",
+        "as": "Díaz y Spencer"
+       },
+       {
+        "role": "a",
+        "literal": "el ejército chileno"
+       },
+       {
+        "role": "en",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1879/1883",
+       "kind": "period",
+       "start": "1879-01-01",
+       "end": "1883-12-31",
+       "explicit": false
+      },
+      "stem": "La fotografía de prensa en Chile (1897-1988)",
+      "title": "La fotografía de prensa en Chile (1897-1988)",
+      "part": "presentacion",
+      "unit": 3,
+      "char_start": 571,
+      "char_end": 753,
+      "sentence": "No obstante, se tiende a considerar a los fotógrafos Díaz y Spencer como los primeros reporteros gráficos, al acompañar al ejército chileno en las campañas de la Guerra del Pacífico."
+     }
+    ]
+   },
+   {
+    "n": 48,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_81db17a36adc",
+      "tier": "periodo",
+      "predicate": "alcanzar vasta circulación",
+      "predicate_text": "alcanza vasta circulación",
+      "canonical": "p_be1458f0b449",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_1145198d478c",
+        "as": "El Padre Cobos"
+       },
+       {
+        "role": "durante",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1879/1883",
+       "kind": "period",
+       "start": "1879-01-01",
+       "end": "1883-12-31",
+       "explicit": false
+      },
+      "stem": "La prensa satírica durante la Guerra Civil de 1891",
+      "title": "La prensa satírica durante la Guerra Civil de 1891",
+      "part": "cronologia",
+      "unit": 21,
+      "char_start": 142,
+      "char_end": 420,
+      "sentence": "1875\n6 de mayo. Juan Rafael Allende funda, junto con Buenaventura Morán, El Padre Cobos. Este es un diario satírico de propaganda anticlerical y democrática, que alcanza vasta circulación durante la Guerra del Pacífico, período donde además funda otro diario, El Ferrocarrilito."
+     }
+    ]
+   },
+   {
+    "n": 49,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_a66260ce2c21",
+      "tier": "periodo",
+      "predicate": "satirizar",
+      "predicate_text": "fue satirizado también por la prensa del momento",
+      "canonical": "p_9fb96a8c2ecb",
+      "args": [
+       {
+        "role": "sujeto",
+        "literal": "la prensa del momento"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1879/1883",
+       "kind": "period",
+       "start": "1879-01-01",
+       "end": "1883-12-31",
+       "explicit": false
+      },
+      "stem": "La sátira política en Chile (1811-1898)",
+      "title": "La sátira política en Chile (1811-1898)",
+      "part": "presentacion",
+      "unit": 18,
+      "char_start": 3640,
+      "char_end": 4106,
+      "sentence": "Un suceso importante acaecido durante la segunda mitad del siglo XIX fue la Guerra del Pacífico, conflicto que fue satirizado también por la prensa del momento, destacando periódicos como El Barbero, que se dedicaron principalmente a destacar los triunfos en batalla del ejército chileno, a denostar a los gobernantes de Perú, Bolivia y a los líderes de esos ejércitos, y criticar además al gobierno chileno por abandonar y no dar ayuda a los veteranos de la guerra."
+     }
+    ]
+   },
+   {
+    "n": 50,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_47ddb873758e",
+      "tier": "periodo",
+      "predicate": "generar",
+      "predicate_text": "generó",
+      "canonical": "p_d458b7543e5d",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       },
+       {
+        "role": "objeto",
+        "literal": "necesidades"
+       }
+      ],
+      "time": {
+       "value": "1879/1883",
+       "kind": "period",
+       "start": "1879-01-01",
+       "end": "1883-12-31",
+       "explicit": false
+      },
+      "stem": "Profesionalización de la medicina en Chile (1750-1930)",
+      "title": "Profesionalización de la medicina en Chile (1750-1930)",
+      "part": "presentacion",
+      "unit": 8,
+      "char_start": 1502,
+      "char_end": 1720,
+      "sentence": "La Guerra del Pacífico, por ejemplo, generó necesidades que permitieron lograr notables avances en la medicina de urgencia, como la creación del Hospital de Sangre y la aplicación de prácticas asépticas y antisépticas."
+     }
+    ]
+   },
+   {
+    "n": 51,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_22a2cffad2a7",
+      "tier": "periodo",
+      "predicate": "liberar a prisioneros",
+      "predicate_text": "fueron liberados",
+      "canonical": "p_448d43b31f09",
+      "args": [
+       {
+        "role": "objeto",
+        "literal": "prisioneros"
+       },
+       {
+        "role": "de",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Salitre"
+       }
+      ],
+      "time": {
+       "value": "1879/1883",
+       "kind": "period",
+       "start": "1879-01-01",
+       "end": "1883-12-31",
+       "explicit": false
+      },
+      "stem": "San Bernardo (1821-1979)",
+      "title": "San Bernardo (1821-1979)",
+      "part": "presentacion",
+      "unit": 7,
+      "char_start": 1324,
+      "char_end": 1461,
+      "sentence": "Además, en 1879 la ciudad acogió a prisioneros de la Guerra del Salitre, los que luego fueron liberados fruto de un canje de prisioneros."
+     }
+    ]
+   },
+   {
+    "n": 52,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_572537c7707a",
+      "tier": "periodo",
+      "predicate": "participar",
+      "predicate_text": "participa",
+      "canonical": "p_0317c965acb6",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_ca9e6662eda5",
+        "as": "Batallón Talca"
+       },
+       {
+        "role": "en",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       },
+       {
+        "role": "en",
+        "entity": "e_9838d39a99a7",
+        "as": "Batalla de Chorrillos"
+       },
+       {
+        "role": "en",
+        "entity": "e_21489b4b8faf",
+        "as": "Batalla de Miraflores"
+       }
+      ],
+      "time": {
+       "value": "1879/1883",
+       "kind": "period",
+       "start": "1879-01-01",
+       "end": "1883-12-31",
+       "explicit": false
+      },
+      "stem": "Talca (1742-1928)",
+      "title": "Talca (1742-1928)",
+      "part": "cronologia",
+      "unit": 31,
+      "char_start": 2744,
+      "char_end": 2933,
+      "sentence": "1880\nMarzo. Por Decreto Supremo se organiza el Batallón Talca a partir de los cuerpos de cívicos de la ciudad. En la Guerra del Pacífico participa en las batallas de Chorrillos y Miraflores"
+     }
+    ]
+   },
+   {
+    "n": 53,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_aa046c92761d",
+      "tier": "periodo",
+      "predicate": "registrar",
+      "predicate_text": "fue registrado por las cámaras fotográficas",
+      "canonical": "p_cd89b1537c0e",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1879/1884",
+       "kind": "period",
+       "start": "1879-01-01",
+       "end": "1884-12-31",
+       "explicit": false
+      },
+      "stem": "Fotografía de Guerra (1879-1884)",
+      "title": "Fotografía de Guerra (1879-1884)",
+      "part": "presentacion",
+      "unit": 5,
+      "char_start": 603,
+      "char_end": 752,
+      "sentence": "Entre 1879 y 1884 nuestro país participó en la Guerra del Pacífico, primer conflicto bélico nacional que fue registrado por las cámaras fotográficas."
+     }
+    ]
+   },
+   {
+    "n": 54,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_ea4271daf664",
+      "tier": "periodo",
+      "predicate": "participar",
+      "predicate_text": "participó",
+      "canonical": "p_0317c965acb6",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_65051a2c090a",
+        "as": "Chile"
+       },
+       {
+        "role": "en",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1879/1884",
+       "kind": "period",
+       "start": "1879-01-01",
+       "end": "1884-12-31",
+       "explicit": true
+      },
+      "stem": "Fotografía de Guerra (1879-1884)",
+      "title": "Fotografía de Guerra (1879-1884)",
+      "part": "presentacion",
+      "unit": 5,
+      "char_start": 603,
+      "char_end": 752,
+      "sentence": "Entre 1879 y 1884 nuestro país participó en la Guerra del Pacífico, primer conflicto bélico nacional que fue registrado por las cámaras fotográficas."
+     }
+    ]
+   },
+   {
+    "n": 55,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_b24ce1c85cb7",
+      "tier": "periodo",
+      "predicate": "publicar los álbumes fotográficos",
+      "predicate_text": "se publicaron",
+      "canonical": "p_296887a90b99",
+      "args": [
+       {
+        "role": "objeto",
+        "literal": "los álbumes fotográficos"
+       },
+       {
+        "role": "de",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1879/1884",
+       "kind": "period",
+       "start": "1879-01-01",
+       "end": "1884-12-31",
+       "explicit": false
+      },
+      "stem": "Fotografía de Guerra (1879-1884)",
+      "title": "Fotografía de Guerra (1879-1884)",
+      "part": "presentacion",
+      "unit": 6,
+      "char_start": 753,
+      "char_end": 839,
+      "sentence": "Numerosos fueron los álbumes fotográficos de la Guerra del Pacífico que se publicaron."
+     }
+    ]
+   },
+   {
+    "n": 56,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_8b3875dcf5bf",
+      "tier": "periodo",
+      "predicate": "cubrir",
+      "predicate_text": "viajaron a cubrir",
+      "canonical": "p_97b1ea1f1cab",
+      "args": [
+       {
+        "role": "sujeto",
+        "literal": "Algunos estudios fotográficos chilenos"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1879/1884",
+       "kind": "period",
+       "start": "1879-01-01",
+       "end": "1884-12-31",
+       "explicit": false
+      },
+      "stem": "Fotografía de Guerra (1879-1884)",
+      "title": "Fotografía de Guerra (1879-1884)",
+      "part": "presentacion",
+      "unit": 7,
+      "char_start": 840,
+      "char_end": 1024,
+      "sentence": "Algunos estudios fotográficos chilenos viajaron a cubrir la contienda, siendo los más importantes, la sociedad conformada por Díaz y Spencer; los primeros reporteros gráficos del país."
+     }
+    ]
+   },
+   {
+    "n": 57,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_4e395b008458",
+      "tier": "periodo",
+      "predicate": "informar el avance",
+      "predicate_text": "para informar el avance de la guerra",
+      "canonical": "p_0d5a9b13dad4",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_5e632b5c4425",
+        "as": "El Mercurio de Valparaíso"
+       },
+       {
+        "role": "de",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1879/1884",
+       "kind": "period",
+       "start": "1879-01-01",
+       "end": "1884-12-31",
+       "explicit": false
+      },
+      "stem": "Fotografía de Guerra (1879-1884)",
+      "title": "Fotografía de Guerra (1879-1884)",
+      "part": "presentacion",
+      "unit": 11,
+      "char_start": 1773,
+      "char_end": 1972,
+      "sentence": "Las imágenes de Díaz y Spencer se comercializaron para la venta al público y para periódicos como El Mercurio de Valparaíso que las utilizaba para los grabados y para informar el avance de la guerra."
+     }
+    ]
+   },
+   {
+    "n": 58,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_5488dccfd959",
+      "tier": "periodo",
+      "predicate": "conformar un testimonio gráfico",
+      "predicate_text": "conformaron un testimonio gráfico de la guerra",
+      "canonical": "p_e05ac3a03b8f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_87a48e2dee63",
+        "as": "Díaz y Spencer"
+       },
+       {
+        "role": "de",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1879/1884",
+       "kind": "period",
+       "start": "1879-01-01",
+       "end": "1884-12-31",
+       "explicit": false
+      },
+      "stem": "Fotografía de Guerra (1879-1884)",
+      "title": "Fotografía de Guerra (1879-1884)",
+      "part": "presentacion",
+      "unit": 12,
+      "char_start": 1973,
+      "char_end": 2083,
+      "sentence": "Al mismo tiempo, conformaron un testimonio gráfico de la guerra que influyó en un creciente espíritu nacional."
+     }
+    ]
+   },
+   {
+    "n": 59,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_da02b1a3f416",
+      "tier": "periodo",
+      "predicate": "retratar",
+      "predicate_text": "retrata",
+      "canonical": "p_1e14721cdd49",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_87a48e2dee63",
+        "as": "Díaz y Spencer"
+       },
+       {
+        "role": "objeto",
+        "literal": "las diferentes campañas y enfrentamientos"
+       },
+       {
+        "role": "de",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1879/1884",
+       "kind": "period",
+       "start": "1879-01-01",
+       "end": "1884-12-31",
+       "explicit": false
+      },
+      "stem": "Fotografía de Guerra (1879-1884)",
+      "title": "Fotografía de Guerra (1879-1884)",
+      "part": "cronologia",
+      "unit": 20,
+      "char_start": 452,
+      "char_end": 610,
+      "sentence": "1879\nCarlos Díaz y Eduardo Spencer forman la sociedad Díaz y Spencer. Sociedad que retrata las diferentes campañas y enfrentamientos de la Guerra del Pacífico"
+     }
+    ]
+   },
+   {
+    "n": 60,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_7394055cecb2",
+      "tier": "periodo",
+      "predicate": "tomar",
+      "predicate_text": "tomadas",
+      "canonical": "p_026a02225735",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_a22e625adacf",
+        "as": "estudio de Díaz y Spencer"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_8d35035f588b",
+        "as": "Eugene Courret"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_8d35035f588b",
+        "as": "Aquiles Courret"
+       },
+       {
+        "role": "objeto",
+        "literal": "fotografías"
+       },
+       {
+        "role": "de",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1879/1884",
+       "kind": "period",
+       "start": "1879-01-01",
+       "end": "1884-12-31",
+       "explicit": false
+      },
+      "stem": "La fotografía en Chile (1840-1911)",
+      "title": "La fotografía en Chile (1840-1911)",
+      "part": "presentacion",
+      "unit": 14,
+      "char_start": 3745,
+      "char_end": 4041,
+      "sentence": "Dedicados a distintas temáticas, existieron álbumes de carácter familiar, de espacios geográficos, como el Álbum del Santa Lucía (1874), de personajes ilustres o de héroes de guerra, como los que reunían fotografías de la Guerra del Pacífico tomadas por Díaz y Spencer o Eugene y Aquiles Courret."
+     }
+    ]
+   },
+   {
+    "n": 61,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_92a9a742da15",
+      "tier": "periodo",
+      "predicate": "reflejarse",
+      "predicate_text": "se vio reflejada",
+      "canonical": "p_93e8798d538f",
+      "args": [
+       {
+        "role": "sujeto",
+        "literal": "la dimensión social y humana"
+       },
+       {
+        "role": "de",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       },
+       {
+        "role": "en",
+        "literal": "los testimonios de sus protagonistas"
+       },
+       {
+        "role": "en",
+        "literal": "el registro gráfico"
+       },
+       {
+        "role": "de",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1879/1884",
+       "kind": "period",
+       "start": "1879-01-01",
+       "end": "1884-12-31",
+       "explicit": false
+      },
+      "stem": "Las operaciones militares de la Guerra del Pacífico (1879-1884)",
+      "title": "Las operaciones militares de la Guerra del Pacífico (1879-1884)",
+      "part": "presentacion",
+      "unit": 14,
+      "char_start": 3243,
+      "char_end": 3499,
+      "sentence": "Además de las implicancias económicas, políticas y territoriales propias del conflicto armado, la dimensión social y humana de la Guerra del Pacífico se vio reflejada tanto en los testimonios de sus protagonistas, como en el registro gráfico del conflicto."
+     }
+    ]
+   },
+   {
+    "n": 62,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_9c3caef4b5aa",
+      "tier": "periodo",
+      "predicate": "enfrentar",
+      "predicate_text": "enfrentó",
+      "canonical": "p_399ae37e928f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_65051a2c090a",
+        "as": "Chile"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_acc61e8a37a0",
+        "as": "Bolivia"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_671b6e45dc7a",
+        "as": "Perú"
+       },
+       {
+        "role": "por",
+        "entity": "e_01a90f1cf8fc",
+        "as": "Tarapacá"
+       },
+       {
+        "role": "por",
+        "entity": "e_c80e8496d266",
+        "as": "Antofagasta"
+       }
+      ],
+      "time": {
+       "value": "1879/1884",
+       "kind": "period",
+       "start": "1879-01-01",
+       "end": "1884-12-31",
+       "explicit": true
+      },
+      "stem": "Mujeres en la Guerra del Pacífico (1879-1884)",
+      "title": "Mujeres en la Guerra del Pacífico (1879-1884)",
+      "part": "presentacion",
+      "unit": 0,
+      "char_start": 0,
+      "char_end": 159,
+      "sentence": "La Guerra del Pacífico (1879-1884) enfrentó a Chile, Bolivia y Perú por los territorios de Tarapacá y Antofagasta, ricos en salitre y otros recursos naturales."
+     }
+    ]
+   },
+   {
+    "n": 63,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_82fd2c5f841a",
+      "tier": "periodo",
+      "predicate": "involucrarse",
+      "predicate_text": "se involucró y comprometió",
+      "canonical": "p_d1acb7f66f5b",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_65051a2c090a",
+        "as": "Chile"
+       },
+       {
+        "role": "en",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1879/1884",
+       "kind": "period",
+       "start": "1879-01-01",
+       "end": "1884-12-31",
+       "explicit": false
+      },
+      "stem": "Mujeres en la Guerra del Pacífico (1879-1884)",
+      "title": "Mujeres en la Guerra del Pacífico (1879-1884)",
+      "part": "presentacion",
+      "unit": 1,
+      "char_start": 160,
+      "char_end": 293,
+      "sentence": "Durante este conflicto, gran parte de la sociedad chilena se involucró y comprometió en la contienda, incluyendo a numerosas mujeres."
+     }
+    ]
+   },
+   {
+    "n": 64,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_f31f2d245b75",
+      "tier": "periodo",
+      "predicate": "hacer carrera",
+      "predicate_text": "hizo carrera",
+      "canonical": "p_d0217dc011cb",
+      "args": [
+       {
+        "role": "sujeto",
+        "literal": "un militar"
+       },
+       {
+        "role": "en",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1879/1884",
+       "kind": "period",
+       "start": "1879-01-01",
+       "end": "1884-12-31",
+       "explicit": false
+      },
+      "stem": "Pedro Sienna (1893-1972)",
+      "title": "Pedro Sienna (1893-1972)",
+      "part": "presentacion",
+      "unit": 6,
+      "char_start": 1265,
+      "char_end": 1385,
+      "sentence": "Pedro Sienna nació en San Fernando el 13 de mayo de 1893, hijo de un militar que hizo carrera en la Guerra del Pacífico."
+     }
+    ]
+   },
+   {
+    "n": 65,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_2e9b29a51068",
+      "tier": "periodo",
+      "predicate": "deber su fama",
+      "predicate_text": "debe su fama",
+      "canonical": "p_0dee3b59f701",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_2c125f0de2b7",
+        "as": "Bernardino Guajardo"
+       },
+       {
+        "role": "a",
+        "literal": "haber sido el cantor"
+       },
+       {
+        "role": "de",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1879/1884",
+       "kind": "period",
+       "start": "1879-01-01",
+       "end": "1884-12-31",
+       "explicit": false
+      },
+      "stem": "Poetas populares del siglo XIX",
+      "title": "Poetas populares del siglo XIX",
+      "part": "presentacion",
+      "unit": 9,
+      "char_start": 1882,
+      "char_end": 2155,
+      "sentence": "El primer poeta en dar a imprimir sus versos fue el santiaguino Bernardino Guajardo, quien debe su fama no solo a haber sido el cantor de los hechos de la Guerra del Pacífico (1879-1884), sino también al recocimiento de sus sucesores, quienes lo consideraron como el mejor."
+     }
+    ]
+   },
+   {
+    "n": 66,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_58200017255c",
+      "tier": "periodo",
+      "predicate": "afectar",
+      "predicate_text": "afectó profundamente",
+      "canonical": "p_86e1bae9cc45",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       },
+       {
+        "role": "objeto",
+        "literal": "la realidad política, económica y cultural"
+       },
+       {
+        "role": "de",
+        "entity": "e_86c88b4c180d",
+        "as": "República de Chile"
+       }
+      ],
+      "time": {
+       "value": "1879/1884",
+       "kind": "period",
+       "start": "1879-01-01",
+       "end": "1884-12-31",
+       "explicit": false
+      },
+      "stem": "Revista de Artes y Letras (1884-1890)",
+      "title": "Revista de Artes y Letras (1884-1890)",
+      "part": "presentacion",
+      "unit": 4,
+      "char_start": 798,
+      "char_end": 906,
+      "sentence": "La Guerra del Pacífico (1879-1884) afectó profundamente la realidad política, económica y cultural de Chile."
+     }
+    ]
+   },
+   {
+    "n": 67,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_ef3a7016b8d7",
+      "tier": "periodo",
+      "predicate": "experimentar un decaimiento",
+      "predicate_text": "experimentó un pronunciado decaimiento",
+      "canonical": "p_cfbc9837b49c",
+      "args": [
+       {
+        "role": "sujeto",
+        "literal": "la producción intelectual"
+       },
+       {
+        "role": "en",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1879/1884",
+       "kind": "period",
+       "start": "1879-01-01",
+       "end": "1884-12-31",
+       "explicit": false
+      },
+      "stem": "Revista de Artes y Letras (1884-1890)",
+      "title": "Revista de Artes y Letras (1884-1890)",
+      "part": "presentacion",
+      "unit": 5,
+      "char_start": 907,
+      "char_end": 1295,
+      "sentence": "En particular, la producción intelectual, próspera y efervescente hasta entonces, experimentó un pronunciado decaimiento durante el conflicto bélico, asociado además al desgaste de agentes culturales como el Movimiento Literario de 1842, encabezado por José Victorino Lastarria y animado por Andrés Bello, que ni siquiera los dividendos económicos obtenidos del salitre lograron reanimar."
+     }
+    ]
+   },
+   {
+    "n": 68,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_4fcbb06cfdef",
+      "tier": "periodo",
+      "predicate": "experimentar un cierto retraso tecnológico",
+      "predicate_text": "experimentó un cierto retraso tecnológico",
+      "canonical": "p_5defb9d9fb86",
+      "args": [
+       {
+        "role": "sujeto",
+        "literal": "el sector agrícola"
+       },
+       {
+        "role": "entre",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       },
+       {
+        "role": "entre",
+        "entity": "e_9bb086c14995",
+        "as": "Gran Depresión de 1929"
+       }
+      ],
+      "time": {
+       "value": "1879/1929",
+       "kind": "period",
+       "start": "1879-01-01",
+       "end": "1929-12-31",
+       "explicit": true
+      },
+      "stem": "La propiedad industrial en Chile",
+      "title": "La propiedad industrial en Chile",
+      "part": "presentacion",
+      "unit": 10,
+      "char_start": 2341,
+      "char_end": 2554,
+      "sentence": "Entre la Guerra del Pacífico (1879 y 1884) y la Gran Depresión de 1929, comúnmente llamada la \"Era del Salitre\", el sector agrícola experimentó un cierto retraso tecnológico, no obstante diversificó su producción."
+     }
+    ]
+   },
+   {
+    "n": 69,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_a5bdf9f0a116",
+      "tier": "periodo",
+      "predicate": "diversificar su producción",
+      "predicate_text": "diversificó su producción",
+      "canonical": "p_68ec61aeecaf",
+      "args": [
+       {
+        "role": "sujeto",
+        "literal": "el sector agrícola"
+       },
+       {
+        "role": "entre",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       },
+       {
+        "role": "entre",
+        "entity": "e_9bb086c14995",
+        "as": "Gran Depresión de 1929"
+       }
+      ],
+      "time": {
+       "value": "1879/1929",
+       "kind": "period",
+       "start": "1879-01-01",
+       "end": "1929-12-31",
+       "explicit": true
+      },
+      "stem": "La propiedad industrial en Chile",
+      "title": "La propiedad industrial en Chile",
+      "part": "presentacion",
+      "unit": 10,
+      "char_start": 2341,
+      "char_end": 2554,
+      "sentence": "Entre la Guerra del Pacífico (1879 y 1884) y la Gran Depresión de 1929, comúnmente llamada la \"Era del Salitre\", el sector agrícola experimentó un cierto retraso tecnológico, no obstante diversificó su producción."
+     }
+    ]
+   },
+   {
+    "n": 70,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_4bf2976ffb92",
+      "tier": "periodo",
+      "predicate": "tener",
+      "predicate_text": "tuvo",
+      "canonical": "p_1ab1b3e3530d",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_4b56accb52a0",
+        "as": "guerra del Pacífico"
+       },
+       {
+        "role": "objeto",
+        "literal": "un enorme influjo"
+       },
+       {
+        "role": "en",
+        "literal": "el ámbito social"
+       }
+      ],
+      "time": {
+       "value": "1879/1930",
+       "kind": "period",
+       "start": "1879-01-01",
+       "end": "1930-12-31",
+       "explicit": false
+      },
+      "stem": "El impacto de la guerra del Pacífico (1879-1929)",
+      "title": "El impacto de la guerra del Pacífico (1879-1929)",
+      "part": "presentacion",
+      "unit": 13,
+      "char_start": 2291,
+      "char_end": 2505,
+      "sentence": "También tuvo un enorme influjo en el ámbito social, pues generó una sostenida migración de la población chilena a los nuevos territorios incorporados, cuya industria salitrera demandó gran cantidad de mano de obra."
+     }
+    ]
+   },
+   {
+    "n": 71,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_53a6cb39ee9a",
+      "tier": "periodo",
+      "predicate": "generar",
+      "predicate_text": "generó",
+      "canonical": "p_d458b7543e5d",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_4b56accb52a0",
+        "as": "guerra del Pacífico"
+       },
+       {
+        "role": "objeto",
+        "literal": "una sostenida migración de la población chilena"
+       },
+       {
+        "role": "a",
+        "literal": "los nuevos territorios incorporados"
+       }
+      ],
+      "time": {
+       "value": "1879/1930",
+       "kind": "period",
+       "start": "1879-01-01",
+       "end": "1930-12-31",
+       "explicit": false
+      },
+      "stem": "El impacto de la guerra del Pacífico (1879-1929)",
+      "title": "El impacto de la guerra del Pacífico (1879-1929)",
+      "part": "presentacion",
+      "unit": 13,
+      "char_start": 2291,
+      "char_end": 2505,
+      "sentence": "También tuvo un enorme influjo en el ámbito social, pues generó una sostenida migración de la población chilena a los nuevos territorios incorporados, cuya industria salitrera demandó gran cantidad de mano de obra."
+     }
+    ]
+   },
+   {
+    "n": 72,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_6098ed5d31e5",
+      "tier": "periodo",
+      "predicate": "realizar",
+      "predicate_text": "realiza una intensa labor",
+      "canonical": "p_42d652e4f94c",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_4bce83953cb3",
+        "as": "Benjamín Vicuña Mackenna"
+       },
+       {
+        "role": "objeto",
+        "literal": "una intensa labor"
+       },
+       {
+        "role": "a favor de",
+        "entity": "e_65051a2c090a",
+        "as": "Chile"
+       },
+       {
+        "role": "desde",
+        "entity": "e_8dbe30fe6339",
+        "as": "Parlamento"
+       },
+       {
+        "role": "hasta",
+        "entity": "e_4b56accb52a0",
+        "as": "guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1879/..",
+       "kind": "period",
+       "start": "1879-01-01",
+       "end": null,
+       "explicit": false
+      },
+      "stem": "Benjamín Vicuña Mackenna (1831-1886)",
+      "title": "Benjamín Vicuña Mackenna (1831-1886)",
+      "part": "cronologia",
+      "unit": 42,
+      "char_start": 2216,
+      "char_end": 2474,
+      "sentence": "1879\nEs elegido Senador por la provincia de Coquimbo. Desde el Parlamento y hasta el final de la guerra del Pacífico realiza una intensa labor a favor de Chile, creando numerosas instituciones de beneficencia para auxiliar a los familiares y soldados heridos"
+     }
+    ]
+   },
+   {
+    "n": 73,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_d9cb0d45980a",
+      "tier": "periodo",
+      "predicate": "definir",
+      "predicate_text": "definió",
+      "canonical": "p_43de66ba085a",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       },
+       {
+        "role": "objeto",
+        "literal": "un espacio fronterizo"
+       }
+      ],
+      "time": {
+       "value": "1879/..",
+       "kind": "period",
+       "start": "1879-01-01",
+       "end": null,
+       "explicit": false
+      },
+      "stem": "Iquique (1556-2004)",
+      "title": "Iquique (1556-2004)",
+      "part": "presentacion",
+      "unit": 7,
+      "char_start": 1197,
+      "char_end": 1436,
+      "sentence": "La Guerra del Pacífico y el inicio de la administración chilena, definió un espacio fronterizo que determinó el desarrollo urbano de Iquique, especialmente después de la decadencia del comercio del salitre hacia fines de la década de 1920."
+     }
+    ]
+   },
+   {
+    "n": 74,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_904198ac360a",
+      "tier": "periodo",
+      "predicate": "retirarse",
+      "predicate_text": "se retira de",
+      "canonical": "p_1a593bde3742",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_acc61e8a37a0",
+        "as": "Bolivia"
+       },
+       {
+        "role": "de",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1880-05-26",
+       "kind": "date",
+       "start": "1880-05-26",
+       "end": "1880-05-26",
+       "explicit": true
+      },
+      "stem": "Las operaciones militares de la Guerra del Pacífico (1879-1884)",
+      "title": "Las operaciones militares de la Guerra del Pacífico (1879-1884)",
+      "part": "cronologia",
+      "unit": 37,
+      "char_start": 2717,
+      "char_end": 2880,
+      "sentence": "1880\n26 de mayo: El Ejército chileno derrota al Ejército Perú-boliviano en Tacna. Éste último tenía 13.650 hombres, y pierde 5 mil. Bolivia se retira de la guerra."
+     },
+     {
+      "id": "s_89ce535fbaa7",
+      "tier": "periodo",
+      "predicate": "retirarse",
+      "predicate_text": "se retira",
+      "canonical": "p_1a593bde3742",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_acc61e8a37a0",
+        "as": "Bolivia"
+       },
+       {
+        "role": "de",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1880-05-26",
+       "kind": "date",
+       "start": "1880-05-26",
+       "end": "1880-05-26",
+       "explicit": true
+      },
+      "stem": "Testimonios de la Guerra del Pacífico",
+      "title": "Testimonios de la Guerra del Pacífico",
+      "part": "cronologia",
+      "unit": 23,
+      "char_start": 1654,
+      "char_end": 1815,
+      "sentence": "1880\n26 de mayo. El Ejército chileno derrota al Ejército Perú-Boliviano en Tacna. Este último tenía 13.650 hombres y pierde 5 mil. Bolivia se retira de la guerra"
+     }
+    ]
+   },
+   {
+    "n": 75,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_9f50580153f7",
+      "tier": "periodo",
+      "predicate": "publicar",
+      "predicate_text": "Se publica",
+      "canonical": "p_6dcdad719fe7",
+      "args": [
+       {
+        "role": "objeto",
+        "literal": "el primer texto"
+       },
+       {
+        "role": "de",
+        "entity": "e_1bc8840014d7",
+        "as": "Daniel Riquelme Venegas"
+       },
+       {
+        "role": "como",
+        "literal": "corresponsal"
+       },
+       {
+        "role": "de",
+        "entity": "e_a6cf55567e99",
+        "as": "El Heraldo"
+       },
+       {
+        "role": "en",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1880-12-15",
+       "kind": "date",
+       "start": "1880-12-15",
+       "end": "1880-12-15",
+       "explicit": true
+      },
+      "stem": "Daniel Riquelme Venegas (1857-1912)",
+      "title": "Daniel Riquelme Venegas (1857-1912)",
+      "part": "cronologia",
+      "unit": 28,
+      "char_start": 657,
+      "char_end": 818,
+      "sentence": "1880\n15 de diciembre. Se publica el primer texto de Riquelme como corresponsal de El Heraldo de Santiago en la Guerra del Pacífico, rol que desempeña hasta 1881."
+     }
+    ]
+   },
+   {
+    "n": 76,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_854a264494a5",
+      "tier": "periodo",
+      "predicate": "ocupar",
+      "predicate_text": "fue ocupada",
+      "canonical": "p_456c21fa37f1",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_77ba0a945357",
+        "as": "ejército chileno"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_5ae296ed7da3",
+        "as": "Arica"
+       },
+       {
+        "role": "durante",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1880",
+       "kind": "year",
+       "start": "1880-01-01",
+       "end": "1880-12-31",
+       "explicit": false
+      },
+      "stem": "Arica (1540-1929)",
+      "title": "Arica (1540-1929)",
+      "part": "presentacion",
+      "unit": 11,
+      "char_start": 2542,
+      "char_end": 2786,
+      "sentence": "Durante la Guerra del Pacífico, Arica fue ocupada por el ejército chileno y se integró definitivamente al territorio nacional luego del tratado de 1929, mediante el cual las cancillerías de Perú y Chile fijaron los límites entre ambas naciones."
+     }
+    ]
+   },
+   {
+    "n": 77,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_8cc6650c347e",
+      "tier": "periodo",
+      "predicate": "reiniciar las faenas productivas y de exportación",
+      "predicate_text": "Se reinician las faenas productivas y de exportación",
+      "canonical": "p_cab830419d54",
+      "args": [
+       {
+        "role": "de",
+        "entity": "e_bb4e4c6b9aaf",
+        "as": "salitre"
+       },
+       {
+        "role": "tras",
+        "entity": "e_4b56accb52a0",
+        "as": "guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1880",
+       "kind": "year",
+       "start": "1880-01-01",
+       "end": "1880-12-31",
+       "explicit": true
+      },
+      "stem": "La industria del salitre en Chile (1880-1930)",
+      "title": "La industria del salitre en Chile (1880-1930)",
+      "part": "cronologia",
+      "unit": 27,
+      "char_start": 780,
+      "char_end": 876,
+      "sentence": "1880\nSe reinician las faenas productivas y de exportación de salitre tras la Guerra del Pacífico"
+     }
+    ]
+   },
+   {
+    "n": 78,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_adf71023ff4b",
+      "tier": "periodo",
+      "predicate": "partir",
+      "predicate_text": "parte",
+      "canonical": "p_3ce867c1d2a0",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_68a9b565e51a",
+        "as": "Batallón Cívico Movilizado de La Victoria"
+       },
+       {
+        "role": "rumbo a",
+        "literal": "el norte"
+       },
+       {
+        "role": "a",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Salitre"
+       }
+      ],
+      "time": {
+       "value": "1880",
+       "kind": "year",
+       "start": "1880-01-01",
+       "end": "1880-12-31",
+       "explicit": true
+      },
+      "stem": "San Bernardo (1821-1979)",
+      "title": "San Bernardo (1821-1979)",
+      "part": "cronologia",
+      "unit": 26,
+      "char_start": 724,
+      "char_end": 855,
+      "sentence": "1880\nEl Batallón Cívico Movilizado de La Victoria parte rumbo al norte, a participar en la Guerra del Pacífico o Guerra del Salitre"
+     }
+    ]
+   },
+   {
+    "n": 79,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_328913c9cb1f",
+      "tier": "periodo",
+      "predicate": "participar",
+      "predicate_text": "participa",
+      "canonical": "p_0317c965acb6",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c16e0fff00c7",
+        "as": "Tomás Guevara Silva"
+       },
+       {
+        "role": "en",
+        "entity": "e_c33b856ad2b4",
+        "as": "batalla de Tacna"
+       },
+       {
+        "role": "en",
+        "entity": "e_9838d39a99a7",
+        "as": "batalla de Chorrillos"
+       },
+       {
+        "role": "en",
+        "entity": "e_21489b4b8faf",
+        "as": "batalla de Miraflores"
+       },
+       {
+        "role": "en",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1880",
+       "kind": "year",
+       "start": "1880-01-01",
+       "end": "1880-12-31",
+       "explicit": true
+      },
+      "stem": "Tomás Guevara Silva (1865-1935)",
+      "title": "Tomás Guevara Silva (1865-1935)",
+      "part": "cronologia",
+      "unit": 30,
+      "char_start": 158,
+      "char_end": 331,
+      "sentence": "1880\nTomás Guevara Silva Ingresa al Ejército, específicamente al batallón Valparaíso y participa en las batallas de Tacna, Chorrillos y Miraflores en la Guerra del Pacífico."
+     }
+    ]
+   },
+   {
+    "n": 80,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_81634a4c6430",
+      "tier": "periodo",
+      "predicate": "trabajar",
+      "predicate_text": "trabajó como corresponsal de esta guerra",
+      "canonical": "p_a4adaa626dee",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_1bc8840014d7",
+        "as": "Daniel Riquelme Venegas"
+       },
+       {
+        "role": "como",
+        "literal": "corresponsal"
+       },
+       {
+        "role": "de",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       },
+       {
+        "role": "para",
+        "entity": "e_a6cf55567e99",
+        "as": "El Heraldo"
+       }
+      ],
+      "time": {
+       "value": "1880/1881",
+       "kind": "period",
+       "start": "1880-01-01",
+       "end": "1881-12-31",
+       "explicit": true
+      },
+      "stem": "Daniel Riquelme Venegas (1857-1912)",
+      "title": "Daniel Riquelme Venegas (1857-1912)",
+      "part": "presentacion",
+      "unit": 11,
+      "char_start": 2214,
+      "char_end": 2414,
+      "sentence": "Entre 1880 y 1881, Riquelme trabajó como corresponsal de esta guerra para el periódico El Heraldo de Santiago, enviando reportes sobre el diario vivir de los militares chilenos y su avance hacia Lima."
+     }
+    ]
+   },
+   {
+    "n": 81,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_af3d285cadec",
+      "tier": "periodo",
+      "predicate": "ser corresponsal",
+      "predicate_text": "corresponsal de El Heraldo de Santiago en la Guerra del Pacífico",
+      "canonical": "p_6ccea4a3477c",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_1bc8840014d7",
+        "as": "Daniel Riquelme Venegas"
+       },
+       {
+        "role": "de",
+        "entity": "e_a6cf55567e99",
+        "as": "El Heraldo"
+       },
+       {
+        "role": "en",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1880/1881",
+       "kind": "period",
+       "start": "1880-01-01",
+       "end": "1881-12-31",
+       "explicit": false
+      },
+      "stem": "Daniel Riquelme Venegas (1857-1912)",
+      "title": "Daniel Riquelme Venegas (1857-1912)",
+      "part": "cronologia",
+      "unit": 28,
+      "char_start": 657,
+      "char_end": 818,
+      "sentence": "1880\n15 de diciembre. Se publica el primer texto de Riquelme como corresponsal de El Heraldo de Santiago en la Guerra del Pacífico, rol que desempeña hasta 1881."
+     }
+    ]
+   },
+   {
+    "n": 82,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_3e8d7c9d935d",
+      "tier": "periodo",
+      "predicate": "derrotar",
+      "predicate_text": "derrotó",
+      "canonical": "p_13cfd60b91e8",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_65051a2c090a",
+        "as": "Chile"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_671b6e45dc7a",
+        "as": "Perú"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_acc61e8a37a0",
+        "as": "Bolivia"
+       },
+       {
+        "role": "en",
+        "entity": "e_4b56accb52a0",
+        "as": "guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1880/1889",
+       "kind": "period",
+       "start": "1880-01-01",
+       "end": "1889-12-31",
+       "explicit": true
+      },
+      "stem": "La industria del salitre en Chile (1880-1930)",
+      "title": "La industria del salitre en Chile (1880-1930)",
+      "part": "presentacion",
+      "unit": 3,
+      "char_start": 506,
+      "char_end": 654,
+      "sentence": "En la década de 1880, Chile derrotó a Perú y Bolivia en la guerra del Pacífico e incorporó a su territorio las provincias de Tarapacá y Antofagasta."
+     }
+    ]
+   },
+   {
+    "n": 83,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_1264acf41a7c",
+      "tier": "periodo",
+      "predicate": "vivir",
+      "predicate_text": "vivió",
+      "canonical": "p_a8c28ff883d0",
+      "args": [
+       {
+        "role": "sujeto",
+        "literal": "gran parte de la población chilena"
+       },
+       {
+        "role": "tras",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1880/1900",
+       "kind": "period",
+       "start": "1880-01-01",
+       "end": "1900-12-31",
+       "explicit": false
+      },
+      "stem": "Inicios de la industria musical en Chile (1851-1930)",
+      "title": "Inicios de la industria musical en Chile (1851-1930)",
+      "part": "presentacion",
+      "unit": 0,
+      "char_start": 0,
+      "char_end": 235,
+      "sentence": "Tras la Guerra del Pacífico y la bonanza económica que gozaba la industria del salitre, gran parte de la población chilena vivió un proceso de transformaciones sociales y culturales que modificó sus costumbres y formas de sociabilidad."
+     }
+    ]
+   },
+   {
+    "n": 84,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_a1170139efb4",
+      "tier": "periodo",
+      "predicate": "formar parte",
+      "predicate_text": "formó parte de",
+      "canonical": "p_d6a8de10ac60",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_302ccda3d8af",
+        "as": "Recuerdos del pasado"
+       },
+       {
+        "role": "de",
+        "literal": "los textos centrales de la construcción discursiva del nacionalismo y el patriotismo chileno"
+       },
+       {
+        "role": "posterior a",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       },
+       {
+        "role": "durante",
+        "entity": "e_ebcd31101742",
+        "as": "Centenario de la República"
+       }
+      ],
+      "time": {
+       "value": "1880/1910",
+       "kind": "period",
+       "start": "1880-01-01",
+       "end": "1910-12-31",
+       "explicit": false
+      },
+      "stem": "Vicente Pérez Rosales (1807-1886)",
+      "title": "Vicente Pérez Rosales (1807-1886)",
+      "part": "presentacion",
+      "unit": 25,
+      "char_start": 6052,
+      "char_end": 6452,
+      "sentence": "Ese libro fue ampliamente valorado y difundido por sus contemporáneos, sobre todo la edición de 1886, considerada como la definitiva, y formó parte de los textos centrales de la construcción discursiva del nacionalismo y el patriotismo chileno posterior a la Guerra del Pacífico y durante las celebraciones del Centenario de la República, siendo reeditado en 1910 en el contexto de tal conmemoración."
+     }
+    ]
+   },
+   {
+    "n": 85,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_14da734c9c17",
+      "tier": "periodo",
+      "predicate": "recrudecer el bandolerismo",
+      "predicate_text": "Recrudece",
+      "canonical": "p_419e58c25735",
+      "args": [
+       {
+        "role": "sujeto",
+        "literal": "el bandolerismo"
+       },
+       {
+        "role": "en",
+        "entity": "e_a122a25cb0c7",
+        "as": "Araucanía"
+       },
+       {
+        "role": "a raíz de",
+        "literal": "la ocupación definitiva"
+       },
+       {
+        "role": "de",
+        "entity": "e_a122a25cb0c7",
+        "as": "Araucanía"
+       },
+       {
+        "role": "a raíz de",
+        "literal": "el regreso de los veteranos"
+       },
+       {
+        "role": "de",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1881",
+       "kind": "year",
+       "start": "1881-01-01",
+       "end": "1881-12-31",
+       "explicit": true
+      },
+      "stem": "Bandidaje rural en Chile central (1820-1920)",
+      "title": "Bandidaje rural en Chile central (1820-1920)",
+      "part": "cronologia",
+      "unit": 24,
+      "char_start": 783,
+      "char_end": 945,
+      "sentence": "1881\nRecrudece el bandolerismo en la región sur del país a raíz de la ocupación definitiva de la Araucanía y el regreso de los veteranos de la Guerra del Pacífico"
+     }
+    ]
+   },
+   {
+    "n": 86,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_2ea7e7422f15",
+      "tier": "periodo",
+      "predicate": "culminar",
+      "predicate_text": "culminó con éxito",
+      "canonical": "p_0eee41895fb3",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_f7477c8d6e09",
+        "as": "Domingo Santa María"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra de Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1881/1886",
+       "kind": "period",
+       "start": "1881-01-01",
+       "end": "1886-12-31",
+       "explicit": false
+      },
+      "stem": "Domingo Santa María (1825-1889)",
+      "title": "Domingo Santa María (1825-1889)",
+      "part": "presentacion",
+      "unit": 13,
+      "char_start": 2100,
+      "char_end": 2316,
+      "sentence": "En el ámbito internacional culminó con éxito la Guerra de Pacífico, celebrando el Tratado de Ancón con Perú y un Tratado de Tregua con Bolivia, donde se reconocía a Chile la soberanía sobre ricos territorios mineros."
+     }
+    ]
+   },
+   {
+    "n": 87,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_d5e9ae528c30",
+      "tier": "periodo",
+      "predicate": "dejar",
+      "predicate_text": "Deja",
+      "canonical": "p_e05ccb484845",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_ada38b9e7a45",
+        "as": "Eusebio Lillo Robles"
+       },
+       {
+        "role": "objeto",
+        "literal": "sus funciones"
+       },
+       {
+        "role": "en",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1882",
+       "kind": "year",
+       "start": "1882-01-01",
+       "end": "1882-12-31",
+       "explicit": true
+      },
+      "stem": "Eusebio Lillo Robles (1826-1910)",
+      "title": "Eusebio Lillo Robles (1826-1910)",
+      "part": "cronologia",
+      "unit": 29,
+      "char_start": 2034,
+      "char_end": 2117,
+      "sentence": "1882\nEs elegido Senador de la República por Talca. Deja sus funciones en la guerra."
+     }
+    ]
+   },
+   {
+    "n": 88,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_e1eb63fe7e7b",
+      "tier": "periodo",
+      "predicate": "marcar el fin",
+      "predicate_text": "marcaron el fin",
+      "canonical": "p_a18c117091c1",
+      "args": [
+       {
+        "role": "sujeto",
+        "literal": "hechos"
+       },
+       {
+        "role": "de",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1883-10",
+       "kind": "date",
+       "start": "1883-10-01",
+       "end": "1883-10-31",
+       "explicit": false
+      },
+      "stem": "Las operaciones militares de la Guerra del Pacífico (1879-1884)",
+      "title": "Las operaciones militares de la Guerra del Pacífico (1879-1884)",
+      "part": "presentacion",
+      "unit": 12,
+      "char_start": 2933,
+      "char_end": 3081,
+      "sentence": "Ambas fuerzas fueron abatidas, respectivamente, en julio de 1883 en Huamachuco y en octubre del mismo año, hechos que marcaron el fin del conflicto."
+     }
+    ]
+   },
+   {
+    "n": 89,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_0c00a69d3e88",
+      "tier": "periodo",
+      "predicate": "poner término",
+      "predicate_text": "puso término",
+      "canonical": "p_0eee41895fb3",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_9afd60001310",
+        "as": "Tratado de Ancón"
+       },
+       {
+        "role": "a",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra de Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1883",
+       "kind": "year",
+       "start": "1883-01-01",
+       "end": "1883-12-31",
+       "explicit": false
+      },
+      "stem": "Domingo Santa María (1825-1889)",
+      "title": "Domingo Santa María (1825-1889)",
+      "part": "cronologia",
+      "unit": 34,
+      "char_start": 754,
+      "char_end": 826,
+      "sentence": "1883\nSe firma el Tratado de Ancón, que puso término a la guerra con Perú"
+     }
+    ]
+   },
+   {
+    "n": 90,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_97d2e9633280",
+      "tier": "periodo",
+      "predicate": "finalizar",
+      "predicate_text": "finalizada",
+      "canonical": "p_c36380eaabcf",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1883",
+       "kind": "year",
+       "start": "1883-01-01",
+       "end": "1883-12-31",
+       "explicit": false
+      },
+      "stem": "La profesionalización y modernización del Ejército de Chile (1885-1974)",
+      "title": "La profesionalización y modernización del Ejército de Chile (1885-1974)",
+      "part": "presentacion",
+      "unit": 0,
+      "char_start": 0,
+      "char_end": 275,
+      "sentence": "Una vez finalizada la Guerra del Pacífico comenzó un proceso de autocrítica dentro del Ejército chileno, especialmente relacionado con la indisciplina de la tropa, la falta de profesionalismo de los oficiales y la improvisación general con que se había abordado el conflicto."
+     }
+    ]
+   },
+   {
+    "n": 91,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_74ddfadeb7eb",
+      "tier": "periodo",
+      "predicate": "finalizar",
+      "predicate_text": "finalizó",
+      "canonical": "p_0eee41895fb3",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_4b56accb52a0",
+        "as": "guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1883",
+       "kind": "year",
+       "start": "1883-01-01",
+       "end": "1883-12-31",
+       "explicit": false
+      },
+      "stem": "Los cementerios en el siglo XIX",
+      "title": "Los cementerios en el siglo XIX",
+      "part": "presentacion",
+      "unit": 14,
+      "char_start": 2491,
+      "char_end": 2753,
+      "sentence": "Una vez que finalizó la guerra del Pacífico la pugna entre el Estado y la Iglesia emergió nuevamente, después de intensas discusiones parlamentarias, el 2 de agosto de 1883, el gobierno de Domingo Santa María logró la aprobación de la ley de cementerios civiles."
+     }
+    ]
+   },
+   {
+    "n": 92,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_21f0bd75f319",
+      "tier": "periodo",
+      "predicate": "incorporar",
+      "predicate_text": "se incorporan",
+      "canonical": "p_b30aa57a98aa",
+      "args": [
+       {
+        "role": "objeto",
+        "literal": "las regiones salitreras"
+       },
+       {
+        "role": "a",
+        "literal": "el país"
+       },
+       {
+        "role": "tras",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1883",
+       "kind": "year",
+       "start": "1883-01-01",
+       "end": "1883-12-31",
+       "explicit": true
+      },
+      "stem": "Vida agrícola y trashumancia en el Norte Chico",
+      "title": "Vida agrícola y trashumancia en el Norte Chico",
+      "part": "cronologia",
+      "unit": 22,
+      "char_start": 892,
+      "char_end": 1024,
+      "sentence": "1883\nTras la Guerra del Pacífico se incorporan las regiones salitreras al país lo que abre nuevos mercados a la producción agrícola."
+     }
+    ]
+   },
+   {
+    "n": 93,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_971df3b49db8",
+      "tier": "periodo",
+      "predicate": "recibir",
+      "predicate_text": "recibe",
+      "canonical": "p_d13ac57f4b47",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_f0ab23c478b6",
+        "as": "Eduardo Clifford Spencer"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_89eba7125e97",
+        "as": "condecoración a Eduardo Spencer"
+       },
+       {
+        "role": "por",
+        "literal": "su participación como fotógrafo"
+       },
+       {
+        "role": "en",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1884",
+       "kind": "year",
+       "start": "1884-01-01",
+       "end": "1884-12-31",
+       "explicit": true
+      },
+      "stem": "Fotografía de Guerra (1879-1884)",
+      "title": "Fotografía de Guerra (1879-1884)",
+      "part": "cronologia",
+      "unit": 27,
+      "char_start": 1055,
+      "char_end": 1162,
+      "sentence": "1884\nEduardo Spencer recibe una condecoración por su participación como fotógrafo en la Guerra del Pacífico"
+     }
+    ]
+   },
+   {
+    "n": 94,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_15756efc089c",
+      "tier": "periodo",
+      "predicate": "cambiar de nombre",
+      "predicate_text": "cambia de nombre",
+      "canonical": "p_01e70bf7cbde",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_0510a8cc0904",
+        "as": "cueca"
+       },
+       {
+        "role": "en",
+        "entity": "e_671b6e45dc7a",
+        "as": "Perú"
+       },
+       {
+        "role": "debido a",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1884",
+       "kind": "year",
+       "start": "1884-01-01",
+       "end": "1884-12-31",
+       "explicit": true
+      },
+      "stem": "La cueca",
+      "title": "La cueca",
+      "part": "cronologia",
+      "unit": 29,
+      "char_start": 332,
+      "char_end": 436,
+      "sentence": "1884\nLa cueca en Perú cambia de nombre debido a la Guerra del Pacífico. Pasa a ser denominada \"marinera\""
+     }
+    ]
+   },
+   {
+    "n": 95,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_377e0af47356",
+      "tier": "periodo",
+      "predicate": "registrar",
+      "predicate_text": "registraban",
+      "canonical": "p_cd89b1537c0e",
+      "args": [
+       {
+        "role": "sujeto",
+        "literal": "álbumes fotográficos"
+       },
+       {
+        "role": "objeto",
+        "literal": "las diferentes campañas"
+       },
+       {
+        "role": "de",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1884",
+       "kind": "year",
+       "start": "1884-01-01",
+       "end": "1884-12-31",
+       "explicit": false
+      },
+      "stem": "La fotografía en Chile (1840-1911)",
+      "title": "La fotografía en Chile (1840-1911)",
+      "part": "cronologia",
+      "unit": 40,
+      "char_start": 2971,
+      "char_end": 3123,
+      "sentence": "1884\nAl finalizar la Guerra del Pacífico, Spencer y Díaz realizan álbumes fotográficos que registraban paso a paso las diferentes campañas de la guerra."
+     }
+    ]
+   },
+   {
+    "n": 96,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_c1161e2c1df9",
+      "tier": "periodo",
+      "predicate": "finalizar",
+      "predicate_text": "finaliza",
+      "canonical": "p_0eee41895fb3",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1884",
+       "kind": "year",
+       "start": "1884-01-01",
+       "end": "1884-12-31",
+       "explicit": true
+      },
+      "stem": "Revista de Artes y Letras (1884-1890)",
+      "title": "Revista de Artes y Letras (1884-1890)",
+      "part": "cronologia",
+      "unit": 18,
+      "char_start": 390,
+      "char_end": 442,
+      "sentence": "1884\nEste mismo año finaliza la Guerra del Pacífico."
+     }
+    ]
+   },
+   {
+    "n": 97,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_e541a1915e4e",
+      "tier": "periodo",
+      "predicate": "morir combatiendo",
+      "predicate_text": "murió combatiendo",
+      "canonical": "p_0bcfdca8d41f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_403423d98775",
+        "as": "Eduardo Barrios Achurra"
+       },
+       {
+        "role": "en",
+        "entity": "e_4b56accb52a0",
+        "as": "campaña del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1889",
+       "kind": "year",
+       "start": "1889-01-01",
+       "end": "1889-12-31",
+       "explicit": false
+      },
+      "stem": "Eduardo Barrios (1884-1963)",
+      "title": "Eduardo Barrios (1884-1963)",
+      "part": "presentacion",
+      "unit": 1,
+      "char_start": 62,
+      "char_end": 277,
+      "sentence": "Sus padres fueron Eduardo Barrios Achurra, oficial del ejército chileno que murió combatiendo en la campaña del Pacífico, cuando el futuro escritor tenía 5 años, e Isabel Hudtwalcker Jounny, de nacionalidad peruana."
+     }
+    ]
+   },
+   {
+    "n": 98,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_96ca1e8fa307",
+      "tier": "periodo",
+      "predicate": "contener",
+      "predicate_text": "contiene",
+      "canonical": "p_e7c7f9f9b8a4",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_2481fbd7d545",
+        "as": "Álbum Gráfico Militar de Chile"
+       },
+       {
+        "role": "objeto",
+        "literal": "algunas imágenes fotográficas"
+       },
+       {
+        "role": "de",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1909",
+       "kind": "year",
+       "start": "1909-01-01",
+       "end": "1909-12-31",
+       "explicit": true
+      },
+      "stem": "Fotografía de Guerra (1879-1884)",
+      "title": "Fotografía de Guerra (1879-1884)",
+      "part": "cronologia",
+      "unit": 29,
+      "char_start": 1257,
+      "char_end": 1422,
+      "sentence": "1909\nAntonio Bisama Cuevas realiza su Álbum Gráfico Militar de Chile, que contiene algunas imágenes fotográficas de la Guerra del Pacífico tomadas por Díaz y Spencer"
+     }
+    ]
+   },
+   {
+    "n": 99,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_059b3210f139",
+      "tier": "periodo",
+      "predicate": "realizar un homenaje público a las cantineras que participaron en",
+      "predicate_text": "Se realiza",
+      "canonical": "p_7155311e4032",
+      "args": [
+       {
+        "role": "en",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1910-08-06",
+       "kind": "date",
+       "start": "1910-08-06",
+       "end": "1910-08-06",
+       "explicit": true
+      },
+      "stem": "Mujeres en la Guerra del Pacífico (1879-1884)",
+      "title": "Mujeres en la Guerra del Pacífico (1879-1884)",
+      "part": "cronologia",
+      "unit": 48,
+      "char_start": 3685,
+      "char_end": 3912,
+      "sentence": "1910\n6 de agosto. Pablo Urzúa Vergara, intendente de Santiago, inaugura la tumba de la cantinera Juana López, en el Cementerio General. Se realiza un homenaje público a las cantineras que participaron en la Guerra del Pacífico."
+     }
+    ]
+   },
+   {
+    "n": 100,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_aec96a175fa3",
+      "tier": "sinfecha",
+      "predicate": "remontarse",
+      "predicate_text": "se remontan",
+      "canonical": "p_e1335e7c281a",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_4b56accb52a0",
+        "as": "guerra del Pacífico"
+       },
+       {
+        "role": "a",
+        "literal": "una larga disputa territorial"
+       },
+       {
+        "role": "entre",
+        "entity": "e_65051a2c090a",
+        "as": "Chile"
+       },
+       {
+        "role": "entre",
+        "entity": "e_acc61e8a37a0",
+        "as": "Bolivia"
+       },
+       {
+        "role": "en",
+        "entity": "e_30c05c0cc3d6",
+        "as": "Desierto de Atacama"
+       }
+      ],
+      "time": {
+       "value": null,
+       "kind": "unknown",
+       "start": null,
+       "end": null,
+       "explicit": false
+      },
+      "stem": "El impacto de la guerra del Pacífico (1879-1929)",
+      "title": "El impacto de la guerra del Pacífico (1879-1929)",
+      "part": "presentacion",
+      "unit": 0,
+      "char_start": 0,
+      "char_end": 145,
+      "sentence": "Los orígenes de la guerra se remontan a una larga disputa territorial entre Chile y Bolivia para definir sus fronteras en el Desierto de Atacama."
+     }
+    ]
+   },
+   {
+    "n": 101,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_b5318c0f81eb",
+      "tier": "sinfecha",
+      "predicate": "favorecer",
+      "predicate_text": "favorecida luego de la Guerra del Salitre por",
+      "canonical": "p_f133c29ce99a",
+      "args": [
+       {
+        "role": "objeto",
+        "literal": "la construcción de ferrocarriles estatales"
+       },
+       {
+        "role": "luego de",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Salitre"
+       }
+      ],
+      "time": {
+       "value": null,
+       "kind": "unknown",
+       "start": null,
+       "end": null,
+       "explicit": false
+      },
+      "stem": "Empresa de Ferrocarriles del Estado (1858-1979)",
+      "title": "Empresa de Ferrocarriles del Estado (1858-1979)",
+      "part": "presentacion",
+      "unit": 7,
+      "char_start": 1305,
+      "char_end": 1577,
+      "sentence": "Desde el gobierno de José Manuel Balmaceda (quien realizó giras presidenciales en tren a lo largo del país) en adelante, el Estado promovió la construcción de ferrocarriles estatales, favorecida luego de la Guerra del Salitre por el auge económico que generó este mineral."
+     }
+    ]
+   },
+   {
+    "n": 102,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_1881ea25c7a5",
+      "tier": "sinfecha",
+      "predicate": "llevar",
+      "predicate_text": "llevó a la Guerra del Pacífico",
+      "canonical": "p_14fdf15fe412",
+      "args": [
+       {
+        "role": "sujeto",
+        "literal": "el conflicto diplomático con los países vecinos"
+       },
+       {
+        "role": "a",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": null,
+       "kind": "unknown",
+       "start": null,
+       "end": null,
+       "explicit": false
+      },
+      "stem": "Formación y desarrollo del Ejército de Chile (1810-1890)",
+      "title": "Formación y desarrollo del Ejército de Chile (1810-1890)",
+      "part": "presentacion",
+      "unit": 10,
+      "char_start": 2036,
+      "char_end": 2159,
+      "sentence": "Mientras se ocupaba la Araucanía surgió el conflicto diplomático con los países vecinos que llevó a la Guerra del Pacífico."
+     }
+    ]
+   },
+   {
+    "n": 103,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_651829abe4ef",
+      "tier": "sinfecha",
+      "predicate": "tomar",
+      "predicate_text": "tomadas por",
+      "canonical": "p_026a02225735",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_87a48e2dee63",
+        "as": "Díaz y Spencer"
+       },
+       {
+        "role": "objeto",
+        "literal": "algunas imágenes fotográficas"
+       },
+       {
+        "role": "de",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": null,
+       "kind": "unknown",
+       "start": null,
+       "end": null,
+       "explicit": false
+      },
+      "stem": "Fotografía de Guerra (1879-1884)",
+      "title": "Fotografía de Guerra (1879-1884)",
+      "part": "cronologia",
+      "unit": 29,
+      "char_start": 1257,
+      "char_end": 1422,
+      "sentence": "1909\nAntonio Bisama Cuevas realiza su Álbum Gráfico Militar de Chile, que contiene algunas imágenes fotográficas de la Guerra del Pacífico tomadas por Díaz y Spencer"
+     }
+    ]
+   },
+   {
+    "n": 104,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_32cf67677331",
+      "tier": "sinfecha",
+      "predicate": "alcanzar",
+      "predicate_text": "alcanza",
+      "canonical": "p_200c777a2613",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_1145198d478c",
+        "as": "El Padre Cobos"
+       },
+       {
+        "role": "objeto",
+        "literal": "vasta circulación"
+       },
+       {
+        "role": "durante",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": null,
+       "kind": "unknown",
+       "start": null,
+       "end": null,
+       "explicit": false
+      },
+      "stem": "Juan Rafael Allende (1848-1909)",
+      "title": "Juan Rafael Allende (1848-1909)",
+      "part": "cronologia",
+      "unit": 22,
+      "char_start": 855,
+      "char_end": 1130,
+      "sentence": "1875\n6 de mayo. Juan Rafael Allende, funda, junto con Buenaventura Morán, El Padre Cobos, diario satírico-jocoso, de propaganda anticlerical y democrática, que alcanza vasta circulación durante la Guerra del Pacífico, período donde además funda otro diario, El Ferrocarrilito"
+     }
+    ]
+   },
+   {
+    "n": 105,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_e1b5be2cf4b8",
+      "tier": "sinfecha",
+      "predicate": "adquirir",
+      "predicate_text": "adquiridos",
+      "canonical": "p_f6675b7bf4b1",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_d0fe885324c3",
+        "as": "Estado chileno"
+       },
+       {
+        "role": "objeto",
+        "literal": "los nuevos territorios"
+       },
+       {
+        "role": "luego de",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": null,
+       "kind": "unknown",
+       "start": null,
+       "end": null,
+       "explicit": false
+      },
+      "stem": "La Educación Física en Chile (1889-1930)",
+      "title": "La Educación Física en Chile (1889-1930)",
+      "part": "presentacion",
+      "unit": 5,
+      "char_start": 1062,
+      "char_end": 1369,
+      "sentence": "Asimismo, la defensa de los nuevos territorios adquiridos por el Estado chileno luego de la Guerra del Pacífico, fue posicionando públicamente la necesidad de la implementación de la Educación Física en los liceos nacionales, actividad indispensable para mejorar el orden social y la salud pública del país."
+     }
+    ]
+   },
+   {
+    "n": 106,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_365eeb2b98f5",
+      "tier": "sinfecha",
+      "predicate": "generar",
+      "predicate_text": "generaron nuevos mercados",
+      "canonical": "p_d458b7543e5d",
+      "args": [
+       {
+        "role": "sujeto",
+        "literal": "la incorporación de la región salitrera a la economía nacional"
+       },
+       {
+        "role": "sujeto",
+        "literal": "el rápido crecimiento de los centros urbanos"
+       },
+       {
+        "role": "de",
+        "entity": "e_336654875ce5",
+        "as": "Valparaíso"
+       },
+       {
+        "role": "de",
+        "entity": "e_6e4a5777d55e",
+        "as": "Santiago"
+       },
+       {
+        "role": "objeto",
+        "literal": "nuevos mercados"
+       },
+       {
+        "role": "para",
+        "literal": "la agricultura"
+       },
+       {
+        "role": "tras",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": null,
+       "kind": "unknown",
+       "start": null,
+       "end": null,
+       "explicit": false
+      },
+      "stem": "La Hacienda (1830-1930)",
+      "title": "La Hacienda (1830-1930)",
+      "part": "presentacion",
+      "unit": 7,
+      "char_start": 1379,
+      "char_end": 1589,
+      "sentence": "Tras la Guerra del Pacífico, la incorporación de la región salitrera a la economía nacional y el rápido crecimiento de los centros urbanos de Valparaíso y Santiago generaron nuevos mercados para la agricultura."
+     }
+    ]
+   },
+   {
+    "n": 107,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_69f74ea3a1ee",
+      "tier": "sinfecha",
+      "predicate": "participar",
+      "predicate_text": "participan",
+      "canonical": "p_0317c965acb6",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_77ba0a945357",
+        "as": "Ejército de Chile"
+       },
+       {
+        "role": "en",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": null,
+       "kind": "unknown",
+       "start": null,
+       "end": null,
+       "explicit": false
+      },
+      "stem": "Ocupación militar y colonización de la Araucanía (1851-1883)",
+      "title": "Ocupación militar y colonización de la Araucanía (1851-1883)",
+      "part": "cronologia",
+      "unit": 71,
+      "char_start": 8684,
+      "char_end": 8998,
+      "sentence": "1878\nCornelio Saavedra es designado ministro de Guerra y Marina, es reemplazado en sus labores en el sur por Manuel García de la Huerta y Basilio Urrutia. Se integra a las fuerzas chilenas que participan en la Guerra del Pacífico. Comienza el fortalecimiento de la línea del Traiguén luego de los ataques wenteche."
+     }
+    ]
+   },
+   {
+    "n": 108,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_64e6024aab47",
+      "tier": "sinfecha",
+      "predicate": "debatir",
+      "predicate_text": "la más reciente con",
+      "canonical": "p_6c334304e218",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c14d1d518d2c",
+        "as": "Sergio Villalobos Rivera"
+       },
+       {
+        "role": "con",
+        "entity": "e_531b4d6e2236",
+        "as": "José Miguel Barros"
+       },
+       {
+        "role": "sobre",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": null,
+       "kind": "unknown",
+       "start": null,
+       "end": null,
+       "explicit": false
+      },
+      "stem": "Sergio Villalobos Rivera (1930-)",
+      "title": "Sergio Villalobos Rivera (1930-)",
+      "part": "presentacion",
+      "unit": 13,
+      "char_start": 2265,
+      "char_end": 2499,
+      "sentence": "Igual de atractiva fue la polémica con Mario Góngora del Campo y su Ensayo histórico sobre la noción de Estado en Chile en los siglos XIX y XX y la más reciente con José Miguel Barros sobre diversos aspectos de la Guerra del Pacífico."
+     }
+    ]
+   },
+   {
+    "n": 109,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_fbb9f6bc4fca",
+      "tier": "sinfecha",
+      "predicate": "realizar campañas",
+      "predicate_text": "realizó campañas",
+      "canonical": "p_8cdc76e9e8f5",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_dcf125c04e1d",
+        "as": "batallón Valparaíso"
+       },
+       {
+        "role": "durante",
+        "entity": "e_4b56accb52a0",
+        "as": "Guerra del Pacífico"
+       }
+      ],
+      "time": {
+       "value": null,
+       "kind": "unknown",
+       "start": null,
+       "end": null,
+       "explicit": false
+      },
+      "stem": "Tomás Guevara Silva (1865-1935)",
+      "title": "Tomás Guevara Silva (1865-1935)",
+      "part": "presentacion",
+      "unit": 3,
+      "char_start": 459,
+      "char_end": 598,
+      "sentence": "Al terminar, ingresó en 1880 al batallón Valparaíso del Ejército, que realizó campañas durante los meses finales de la Guerra del Pacífico."
+     }
+    ]
+   }
+  ],
+  "entities": {
+   "e_4b56accb52a0": {
+    "name": "Guerra del Pacífico",
+    "type": "EVENT"
+   },
+   "e_c3ea304a4d0b": {
+    "name": "Independencia de Chile",
+    "type": "EVENT"
+   },
+   "e_05c1dac2f5b3": {
+    "name": "Arturo Prat",
+    "type": "PERSON"
+   },
+   "e_592ec2bd470b": {
+    "name": "Covadonga",
+    "type": "ORG"
+   },
+   "e_48ccd4f726f2": {
+    "name": "combate naval de Papudo",
+    "type": "EVENT"
+   },
+   "e_89f68eb34315": {
+    "name": "Armada",
+    "type": "ORG"
+   },
+   "e_2433ac749d0c": {
+    "name": "Guerra contra España",
+    "type": "EVENT"
+   },
+   "e_ee07a7003b13": {
+    "name": "Jean Gustave Courcelle-Seneuil",
+    "type": "PERSON"
+   },
+   "e_a52fa11e6e12": {
+    "name": "Francia",
+    "type": "PLACE"
+   },
+   "e_73222855eee8": {
+    "name": "Jorge Montt",
+    "type": "PERSON"
+   },
+   "e_32f00c202b37": {
+    "name": "Lira Popular",
+    "type": "WORK"
+   },
+   "e_dd7daad51524": {
+    "name": "gobierno de José Manuel Balmaceda",
+    "type": "EVENT"
+   },
+   "e_65051a2c090a": {
+    "name": "Chile",
+    "type": "PLACE"
+   },
+   "e_22595b2cc79c": {
+    "name": "ocupación de la Araucanía",
+    "type": "EVENT"
+   },
+   "e_f734d09a6c1e": {
+    "name": "tratado de 1874",
+    "type": "OTHER"
+   },
+   "e_acc61e8a37a0": {
+    "name": "Bolivia",
+    "type": "PLACE"
+   },
+   "e_671b6e45dc7a": {
+    "name": "Perú",
+    "type": "PLACE"
+   },
+   "e_d64758a0ab47": {
+    "name": "José Victorino Lastarria",
+    "type": "PERSON"
+   },
+   "e_ad956b22c93c": {
+    "name": "Brasil",
+    "type": "PLACE"
+   },
+   "e_465293e843e0": {
+    "name": "Luis Uribe",
+    "type": "PERSON"
+   },
+   "e_788a7dcce12b": {
+    "name": "Iquique",
+    "type": "PLACE"
+   },
+   "e_e9839e31cc73": {
+    "name": "gobierno de Aníbal Pinto",
+    "type": "EVENT"
+   },
+   "e_f1ef585864e4": {
+    "name": "altiplano",
+    "type": "PLACE"
+   },
+   "e_c80e8496d266": {
+    "name": "Antofagasta",
+    "type": "PLACE"
+   },
+   "e_e9601b223565": {
+    "name": "Gobierno de Chile",
+    "type": "ORG"
+   },
+   "e_ada38b9e7a45": {
+    "name": "Eusebio Lillo",
+    "type": "PERSON"
+   },
+   "e_4b615bd22392": {
+    "name": "Primeras Asociaciones de la Cruz Roja",
+    "type": "ORG"
+   },
+   "e_87a48e2dee63": {
+    "name": "Díaz y Spencer",
+    "type": "ORG"
+   },
+   "e_ebd96e77e07c": {
+    "name": "Campaña al Norte",
+    "type": "EVENT"
+   },
+   "e_f0ab23c478b6": {
+    "name": "Eduardo Clifford Spencer",
+    "type": "PERSON"
+   },
+   "e_3676142cd82a": {
+    "name": "Carlos Díaz Escudero",
+    "type": "PERSON"
+   },
+   "e_77ba0a945357": {
+    "name": "Ejército",
+    "type": "ORG"
+   },
+   "e_5cae80028f0b": {
+    "name": "San Bernardo",
+    "type": "PLACE"
+   },
+   "e_fa08983a993b": {
+    "name": "Aníbal Pinto",
+    "type": "PERSON"
+   },
+   "e_f2c0e7ec9a1f": {
+    "name": "Justo Abel Rosales",
+    "type": "PERSON"
+   },
+   "e_39861e441715": {
+    "name": "Baldomero Dublé Almeida",
+    "type": "PERSON"
+   },
+   "e_9838d39a99a7": {
+    "name": "batalla de Chorrillos",
+    "type": "EVENT"
+   },
+   "e_45ed99180cc2": {
+    "name": "Alianza Liberal",
+    "type": "ORG"
+   },
+   "e_01a90f1cf8fc": {
+    "name": "Tarapacá",
+    "type": "PLACE"
+   },
+   "e_1145198d478c": {
+    "name": "El Padre Cobos",
+    "type": "WORK"
+   },
+   "e_ca9e6662eda5": {
+    "name": "Batallón Talca",
+    "type": "ORG"
+   },
+   "e_21489b4b8faf": {
+    "name": "batalla de Miraflores",
+    "type": "EVENT"
+   },
+   "e_5e632b5c4425": {
+    "name": "El Mercurio de Valparaíso",
+    "type": "WORK"
+   },
+   "e_a22e625adacf": {
+    "name": "Spencer y Cía",
+    "type": "ORG"
+   },
+   "e_8d35035f588b": {
+    "name": "hermanos Courret",
+    "type": "PERSON"
+   },
+   "e_2c125f0de2b7": {
+    "name": "Bernardino Guajardo",
+    "type": "PERSON"
+   },
+   "e_86c88b4c180d": {
+    "name": "República de Chile",
+    "type": "PLACE"
+   },
+   "e_9bb086c14995": {
+    "name": "Gran Depresión de 1929",
+    "type": "EVENT"
+   },
+   "e_4bce83953cb3": {
+    "name": "Benjamín Vicuña Mackenna",
+    "type": "PERSON"
+   },
+   "e_8dbe30fe6339": {
+    "name": "Congreso Nacional",
+    "type": "ORG"
+   },
+   "e_1bc8840014d7": {
+    "name": "Daniel Riquelme Venegas",
+    "type": "PERSON"
+   },
+   "e_a6cf55567e99": {
+    "name": "El Heraldo",
+    "type": "WORK"
+   },
+   "e_5ae296ed7da3": {
+    "name": "Arica",
+    "type": "PLACE"
+   },
+   "e_bb4e4c6b9aaf": {
+    "name": "salitre",
+    "type": "OTHER"
+   },
+   "e_68a9b565e51a": {
+    "name": "Batallón Cívico Movilizado de La Victoria",
+    "type": "ORG"
+   },
+   "e_c16e0fff00c7": {
+    "name": "Tomás Guevara",
+    "type": "PERSON"
+   },
+   "e_c33b856ad2b4": {
+    "name": "batalla y toma de Tacna",
+    "type": "EVENT"
+   },
+   "e_302ccda3d8af": {
+    "name": "Recuerdos del pasado",
+    "type": "WORK"
+   },
+   "e_ebcd31101742": {
+    "name": "Centenario de la Independencia",
+    "type": "EVENT"
+   },
+   "e_a122a25cb0c7": {
+    "name": "Araucanía",
+    "type": "PLACE"
+   },
+   "e_f7477c8d6e09": {
+    "name": "Domingo Santa María",
+    "type": "PERSON"
+   },
+   "e_9afd60001310": {
+    "name": "Tratado de Ancón",
+    "type": "EVENT"
+   },
+   "e_89eba7125e97": {
+    "name": "condecoración a Eduardo Spencer",
+    "type": "OTHER"
+   },
+   "e_0510a8cc0904": {
+    "name": "cueca",
+    "type": "WORK"
+   },
+   "e_403423d98775": {
+    "name": "Eduardo Barrios Achurra",
+    "type": "PERSON"
+   },
+   "e_2481fbd7d545": {
+    "name": "Álbum Gráfico Militar de Chile",
+    "type": "WORK"
+   },
+   "e_30c05c0cc3d6": {
+    "name": "desierto de Atacama",
+    "type": "PLACE"
+   },
+   "e_d0fe885324c3": {
+    "name": "Estado",
+    "type": "ORG"
+   },
+   "e_336654875ce5": {
+    "name": "Valparaíso",
+    "type": "PLACE"
+   },
+   "e_6e4a5777d55e": {
+    "name": "Santiago",
+    "type": "PLACE"
+   },
+   "e_c14d1d518d2c": {
+    "name": "Sergio Villalobos",
+    "type": "PERSON"
+   },
+   "e_531b4d6e2236": {
+    "name": "José Miguel Barros",
+    "type": "PERSON"
+   },
+   "e_dcf125c04e1d": {
+    "name": "batallón Valparaíso",
+    "type": "ORG"
+   }
+  },
+  "focal": [
+   "e_4b56accb52a0"
+  ],
+  "queries": [
+   {
+    "label": "C1",
+    "ownLevel": 0,
+    "read": 109,
+    "ownRows": 109,
+    "levels": [
+     {
+      "name": "como se planteó",
+      "title": "Guerra del Pacífico",
+      "url": "e=e_4b56accb52a0",
+      "total": 116,
+      "minisites": 63
+     }
+    ]
+   }
+  ],
+  "bridges": [],
+  "linked": [
+   {
+    "mention": "Guerra del Pacífico",
+    "how": "nombre",
+    "candidates": [
+     {
+      "key": "e_4b56accb52a0",
+      "name": "Guerra del Pacífico",
+      "type": "EVENT",
+      "statements": 116,
+      "minisites": 63,
+      "years": [
+       1800,
+       1910
+      ],
+      "description": "Guerra entre Chile y la alianza de Perú y Bolivia (1879-1883), originada en la disputa por los territorios salitreros del Desierto de Atacama.",
+      "chosen": true
+     },
+     {
+      "key": "e_ae04fc2c14a5",
+      "name": "Recuerdos del soldado desconocido: episodios de la Guerra del Pacífico que no menciona la historia",
+      "type": "WORK",
+      "statements": 2,
+      "minisites": 1,
+      "years": [
+       1931,
+       1931
+      ],
+      "description": "Obra de Sienna (1931) inspirada en las experiencias militares de su padre.",
+      "chosen": false
+     },
+     {
+      "key": "e_dd7953cd649e",
+      "name": "Canciones y poesías de la Guerra del Pacífico: 1879",
+      "type": "WORK",
+      "statements": 1,
+      "minisites": 1,
+      "years": [
+       1979,
+       1979
+      ],
+      "description": "Obra publicada en 1979.",
+      "chosen": false
+     }
+    ]
+   }
+  ],
+  "missing": [],
+  "read": {
+   "ambito": "grafo",
+   "menciones": [
+    "Guerra del Pacífico"
+   ],
+   "desde": null,
+   "hasta": null,
+   "tipo": "vida"
+  },
+  "stats": {
+   "seconds": 3.8,
+   "cost": 0.000808,
+   "readRows": 109,
+   "cited": 20,
+   "dropped": 0,
+   "flagged": 0,
+   "calls": [
+    {
+     "step": "leer",
+     "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+     "prompt_tokens": 739,
+     "completion_tokens": 43,
+     "cached_tokens": 640,
+     "reasoning_tokens": 0,
+     "cost": 2.4225599999999997e-05,
+     "seconds": 0.54,
+     "finish": "stop"
+    },
+    {
+     "step": "consultar",
+     "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+     "prompt_tokens": 2011,
+     "completion_tokens": 76,
+     "cached_tokens": 1920,
+     "reasoning_tokens": 0,
+     "cost": 3.69068e-05,
+     "seconds": 0.83,
+     "finish": "stop"
+    },
+    {
+     "step": "responder",
+     "model": "zai-org/GLM-5.3-Flash",
+     "prompt_tokens": 7072,
+     "completion_tokens": 367,
+     "cached_tokens": 0,
+     "reasoning_tokens": 0,
+     "cost": 0.00074658,
+     "seconds": 2.39,
+     "finish": "stop"
+    }
+   ]
+  }
+ },
+ "trace": {
+  "steps": [
+   {
+    "round": 1,
+    "plan": {
+     "consultas": [
+      {
+       "entidades": [
+        {
+         "id": "E1",
+         "rol": null
+        }
+       ],
+       "modo": "cualquiera",
+       "predicados": [],
+       "desde": null,
+       "hasta": null,
+       "palabras": "",
+       "tipo_participante": null
+      }
+     ],
+     "ver_antes": false
+    }
+   }
+  ],
+  "unknown_words": [],
+  "calls": [
+   {
+    "step": "leer",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "sent": "háblame de la Guerra del Pacífico",
+    "got": "{\"ambito\": \"grafo\", \"menciones\": [\"Guerra del Pacífico\"], \"desde\": null, \"hasta\": null, \"tipo\": \"vida\"}"
+   },
+   {
+    "step": "consultar",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "sent": "Pregunta: «háblame de la Guerra del Pacífico»\nLeído de la pregunta: tipo «vida»; período: no dice.\n\nEntidades del grafo para «Guerra del Pacífico»:\n[E1] Guerra del Pacífico · acontecimiento · 116 afirmaciones en 63 minisitios · 1800–1910 · «Guerra entre Chile y la alianza de Perú y Bolivia (1879-1883), originada en la disputa por los territorios salitreros del Desierto de Atacama.»\n     perfil: sujeto (31): estallar 4, generar 3, terminar 3, destruir 2, enfrentar 2, ocurrir 2, tener 2, agudizarse, consolidar, definir, desencadenar, extenderse, implicar, iniciarse, interrumpir, llevar, prestigiar, provocar, remontarse, tener influencia; en (25): participar 7, impedir la participación 2, morir 2, acompañar, asesinar, combatir, comisionar, concentrarse, dejar, derrotar, experimentar un decaimiento, hacer carrera, involucrarse, publicar, recibir, rendir homenaje, ser corresponsal; de (21): retirarse 2, tomar 2, acoger a prisioneros, conformar un testimonio gráfico, contener, deber su fama, disponer la creación, enfrentar el inicio, informar el avance, interrumpir, liberar, lograr una extraordinaria y sana administración financiera, y 7 más; objeto (11): comentar 2, iniciar 2, concluir, criticar, cubrir, derrotar, y 3 más; durante (9): acompañar 2, alcanzar, apoderarse, entrar en circulación, ocupar, y 3 más; tras (6): conocer, extenderse, generar, incorporar, y 2 más; a (3): llevar, terminar, viajar; luego de (2): adquirir, favorecer; sobre (2): debatir, mezclar la relación vívida de los sucesos de actualidad; entre (2): diversificar su producción, experimentar un cierto retraso tecnológico; posterior a (1): formar parte; para (1): improvisar; con motivo de (1): nacer; debido a (1): pasar a llamarse; hasta (1): realizar\n     aparece con: Chile 12, Bolivia 8, Perú 6, Díaz y Spencer 5, Daniel Riquelme Venegas 3, Guerra contra España 3, Lira Popular 3, Ejército 3\n[E2] Recuerdos del soldado desconocido: episodios de la Guerra del Pacífico que no menciona la historia · obra · 2 afirmaciones en 1 minisitios · 1931–1931 · «Obra de Sienna (1931) inspirada en las experiencias militares de su padre.»\n     perfil: objeto (2): inspirar, publicar\n     aparece con: Pedro Sienna 1\n[E3] Canciones y poesías de la Guerra del Pacífico: 1879 · obra · 1 afirmaciones en 1 minisitios · 1979–1979 · «Obra publicada en 1979.»",
+    "got": "{\"consultas\": [{\"entidades\": [{\"id\": \"E1\", \"rol\": null}], \"modo\": \"cualquiera\", \"predicados\": [], \"desde\": null, \"hasta\": null, \"palabras\": \"\", \"tipo_participante\": null}], \"ver_antes\": false}"
+   },
+   {
+    "step": "responder",
+    "model": "zai-org/GLM-5.3-Flash",
+    "sent": "Pregunta: «háblame de la Guerra del Pacífico»\n\nConsulta 1: Guerra del Pacífico.\n[1] centrar su atención {sujeto: «los escritores del siglo XIX», en: Guerra del Pacífico, en: Independencia de Chile}, s. XIX — «La novela histórica en Chile (1840-1940)»\n[2] generar {sujeto: Guerra del Pacífico, objeto: «nuevas condiciones económicas, políticas y sociales»}, s. XIX — «La vida musical de Valparaíso en 1900»\n[3] terminar {sujeto: Guerra del Pacífico}, s. XIX — «La vida musical de Valparaíso en 1900»\n[4] suscitar {sujeto: Guerra del Pacífico, objeto: «gran interés», para: «la historiografía decimonónica y de comienzos del siglo XX»}, s. XIX–s. XX — «Las operaciones militares de la Guerra del Pacífico (1879-1884)»\n[5] cumplir una destacada actuación en la captura {sujeto: Arturo Prat, de: Covadonga, en: combate naval de Papudo, durante: Guerra del Pacífico}, nov 1865 — «Arturo Prat Chacón (1848-1879)»\n[6] improvisar {sujeto: Armada, para: Guerra contra España, para: Guerra del Pacífico}, 1865–1879 — «La Armada de Chile en el siglo XIX»\n[7] publicar {sujeto: Jean Gustave Courcelle-Seneuil, objeto: «artículos», en: Francia, durante: Guerra contra España, durante: Guerra del Pacífico}, 1865–1883 — «Jean Gustave Courcelle-Seneuil (1813-1892)»\n[8] participar {sujeto: Jorge Montt, en: Guerra contra España, en: Guerra del Pacífico}, 1865–1884 — «Jorge Montt Álvarez (1845-1922)»\n[9] mezclar la relación vívida de los sucesos de actualidad {en: Lira Popular, con: «referencias a ciclos y personajes bíblicos características del a lo divino», con: «los brindis, payas, cuecas, tonadas y contrapuntos poéticos típicos del canto a lo humano», sobre: Guerra del Pacífico, durante: gobierno de José Manuel Balmaceda}, 1866–1920 — «Lira Popular (1866-1930)»\n[10] expandirse {sujeto: Chile, tras: Guerra del Pacífico, tras: ocupación de la Araucanía}, 1870–1900 — «La hidrografía en Chile»\n[11] interrumpir {sujeto: «los efectos», de: Guerra del Pacífico, objeto: «la construcción de obras ferroviarias»}, 1876 — «El Ferrocarril del Sur (1855-1913)»\n[12] agravarse {sujeto: Guerra del Pacífico, con: «la violación», de: tratado de 1874, por parte de: Bolivia, con: «la intervención», de: Perú}, 1878 — «El impacto de la guerra del Pacífico (1879-1929)»\n[13] impedir la participación {sujeto: José Victorino Lastarria, de: Brasil, en: Guerra del Pacífico}, 1878 — «José Victorino Lastarria (1817-1888)»\n[14] evitar la participación {sujeto: José Victorino Lastarria, de: Brasil, en: Guerra del Pacífico}, 1878 — «José Victorino Lastarria (1817-1888)»\n[15] desencadenar {sujeto: Guerra del Pacífico, objeto: Guerra del Pacífico}, feb 1879 — «El impacto de la guerra del Pacífico (1879-1929)»\n[16] enfrentar {sujeto: Guerra del Pacífico, objeto: Bolivia, objeto: Perú, con: Chile}, feb 1879 — «El impacto de la guerra del Pacífico (1879-1929)»\n[17] combatir {sujeto: Luis Uribe, en: Iquique, en: Guerra del Pacífico}, 21 may 1879 — «Rosario Orrego (1831-1879)»\n[18] enfrentar el inicio {sujeto: gobierno de Aníbal Pinto, de: Guerra del Pacífico}, 1879 — «Aníbal Pinto Garmendia (1825-1884)»\n[19] estallar {sujeto: Guerra del Pacífico}, 1879 ×4 — «Arturo Prat Chacón (1848-1879)» · «Licán Antai» · «Ocupación militar y colonización de la Araucanía (1851-1883)» …\n[20] apoderarse {sujeto: Chile, de: altiplano, de: Antofagasta, durante: Guerra del Pacífico}, 1879 — «El pueblo aymara»\n[21] comisionar {sujeto: Gobierno de Chile, objeto: Eusebio Lillo, atributo: «consejero y representante», en: Guerra del Pacífico}, 1879 — «Eusebio Lillo Robles (1826-1910)»\n[22] ocurrir {sujeto: Guerra del Pacífico}, 1879 ×2 — «Fotografía industrial» · «La vida cotidiana en la pampa salitrera (1830-1930)»\n[23] iniciar {objeto: Guerra del Pacífico}, 1879 ×2 — «Iquique (1556-2004)» · «Representaciones cartográficas de Chile (1768-1929)»\n[24] participar {sujeto: Jorge Montt, en: Guerra del Pacífico}, 1879 — «Jorge Montt Álvarez (1845-1922)»\n[25] sacrificar {objeto: Arturo Prat, en: Guerra del Pacífico}, 1879 — «La Armada de Chile en el siglo XIX»\n[26] nacer {sujeto: Primeras Asociaciones de la Cruz Roja, en: Chile, con motivo de: Guerra del Pacífico}, 1879 — «La Cruz Roja Chilena (1903)»\n[27] acompañar {sujeto: Díaz y Spencer, a: «al ejército chileno», en: Campaña al Norte, durante: Guerra del Pacífico}, 1879 — «La fotografía de prensa en Chile (1897-1988)»\n[28] acompañar {sujeto: Eduardo Clifford Spencer, sujeto: Carlos Díaz Escudero, a: Ejército, como: «reporteros gráficos», durante: Guerra del Pacífico}, 1879 — «La fotografía en Chile (1840-1911)»\n[29] comentar {sujeto: «los poetas populares», objeto: Guerra del Pacífico, a través de: Lira Popular}, 1879 ×2 — «Lira Popular (1866-1930)» · «Poetas populares del siglo XIX»\n[30] iniciarse {sujeto: Guerra del Pacífico}, 1879 — «Memorias de formación de la nación (1810-1879)»\n[31] afectar {sujeto: Guerra del Pacífico, objeto: «la regularidad de su publicación», objeto: «la cantidad y puntualidad de sus trabajos»}, 1879 — «Revista Chilena (1875-1880)»\n[32] acoger a prisioneros {sujeto: San Bernardo, de: Guerra del Pacífico}, 1879 — «San Bernardo (1821-1979)»\n[33] decretar la apertura de una casa {para: «albergar a prisioneros», de: Guerra del Pacífico, en: San Bernardo}, 1879 — «San Bernardo (1821-1979)»\n[34] llevar {sujeto: Guerra del Pacífico, a: «el restablecimiento de la economía chilena», a: «la recuperación del prestigio internacional», de: Chile}, 1879–1881 — «Aníbal Pinto Garmendia (1825-1884)»\n[35] tener {sujeto: Guerra del Pacífico, objeto: «un desarrollo y victorioso desenlace»}, 1879–1881 — «Aníbal Pinto Garmendia (1825-1884)»\n[36] lograr una extraordinaria y sana administración financiera {sujeto: Aníbal Pinto, de: Guerra del Pacífico}, 1879–1881 — «Aníbal Pinto Garmendia (1825-1884)»\n[37] ganar {sujeto: Aníbal Pinto, objeto: Guerra del Pacífico}, 1879–1881 — «Aníbal Pinto Garmendia (1825-1884)»\n[38] participar {sujeto: Justo Abel Rosales, en: Guerra del Pacífico}, 1879–1881 — «Justo Abel Rosales (1855-1896)»\n[39] fallecer {sujeto: Baldomero Dublé Almeida, en: batalla de Chorrillos, en: Guerra del Pacífico}, 1879–1883 — «Diego Dublé Urrutia (1877-1967)»\n[40] involucrar {sujeto: Guerra del Pacífico, objeto: «la movilización de cuantiosos recursos humanos y materiales», por parte de: Chile, por parte de: Bolivia, por parte de: Perú}, 1879–1883 — «El impacto de la guerra del Pacífico (1879-1929)»\n[41] prolongarse {sujeto: Guerra del Pacífico, atributo: «por cuatro años y medio»}, 1879–1883 — «El impacto de la guerra del Pacífico (1879-1929)»\n[42] producir impacto {sujeto: Guerra del Pacífico, en: «la vida política»}, 1879–1883 — «El impacto de la guerra del Pacífico (1879-1929)»\n[43] fortalecer {sujeto: Guerra del Pacífico, objeto: Alianza Liberal}, 1879–1883 — «El impacto de la guerra del Pacífico (1879-1929)»\n[44] conocer {sujeto: «el país», tras: Guerra del Pacífico, tras: Tarapacá, tras: Antofagasta}, 1879–1883 — «Inicios de la industria en Chile (1860-1930)»\n[45] prestigiar {sujeto: Guerra del Pacífico, objeto: Armada}, 1879–1883 — «La Armada de Chile en el siglo XIX»\n[46] interrumpir {sujeto: Guerra del Pacífico, objeto: «flujo»}, 1879–1883 — «La deuda pública externa de Chile (1810-2004)»\n[47] acompañar {sujeto: Díaz y Spencer, a: «el ejército chileno», en: Guerra del Pacífico}, 1879–1883 — «La fotografía de prensa en Chile (1897-1988)»\n[48] alcanzar vasta circulación {sujeto: El Padre Cobos, durante: Guerra del Pacífico}, 1879–1883 — «La prensa satírica durante la Guerra Civil de 1891»\n[49] satirizar {sujeto: «la prensa del momento», objeto: Guerra del Pacífico}, 1879–1883 — «La sátira política en Chile (1811-1898)»\n[50] generar {sujeto: Guerra del Pacífico, objeto: «necesidades»}, 1879–1883 — «Profesionalización de la medicina en Chile (1750-1930)»\n[51] liberar a prisioneros {objeto: «prisioneros», de: Guerra del Pacífico}, 1879–1883 — «San Bernardo (1821-1979)»\n[52] participar {sujeto: Batallón Talca, en: Guerra del Pacífico, en: batalla de Chorrillos, en: batalla de Miraflores}, 1879–1883 — «Talca (1742-1928)»\n[53] registrar {objeto: Guerra del Pacífico}, 1879–1884 — «Fotografía de Guerra (1879-1884)»\n[54] participar {sujeto: Chile, en: Guerra del Pacífico}, 1879–1884 — «Fotografía de Guerra (1879-1884)»\n[55] publicar los álbumes fotográficos {objeto: «los álbumes fotográficos», de: Guerra del Pacífico}, 1879–1884 — «Fotografía de Guerra (1879-1884)»\n[56] cubrir {sujeto: «Algunos estudios fotográficos chilenos», objeto: Guerra del Pacífico}, 1879–1884 — «Fotografía de Guerra (1879-1884)»\n[57] informar el avance {sujeto: El Mercurio de Valparaíso, de: Guerra del Pacífico}, 1879–1884 — «Fotografía de Guerra (1879-1884)»\n[58] conformar un testimonio gráfico {sujeto: Díaz y Spencer, de: Guerra del Pacífico}, 1879–1884 — «Fotografía de Guerra (1879-1884)»\n[59] retratar {sujeto: Díaz y Spencer, objeto: «las diferentes campañas y enfrentamientos», de: Guerra del Pacífico}, 1879–1884 — «Fotografía de Guerra (1879-1884)»\n[60] tomar {sujeto: Spencer y Cía, sujeto: hermanos Courret, sujeto: hermanos Courret, objeto: «fotografías», de: Guerra del Pacífico}, 1879–1884 — «La fotografía en Chile (1840-1911)»\n[61] reflejarse {sujeto: «la dimensión social y humana», de: Guerra del Pacífico, en: «los testimonios de sus protagonistas», en: «el registro gráfico», de: Guerra del Pacífico}, 1879–1884 — «Las operaciones militares de la Guerra del Pacífico (1879-1884)»\n[62] enfrentar {sujeto: Guerra del Pacífico, objeto: Chile, objeto: Bolivia, objeto: Perú, por: Tarapacá, por: Antofagasta}, 1879–1884 — «Mujeres en la Guerra del Pacífico (1879-1884)»\n[63] involucrarse {sujeto: Chile, en: Guerra del Pacífico}, 1879–1884 — «Mujeres en la Guerra del Pacífico (1879-1884)»\n[64] hacer carrera {sujeto: «un militar», en: Guerra del Pacífico}, 1879–1884 — «Pedro Sienna (1893-1972)»\n[65] deber su fama {sujeto: Bernardino Guajardo, a: «haber sido el cantor», de: Guerra del Pacífico}, 1879–1884 — «Poetas populares del siglo XIX»\n[66] afectar {sujeto: Guerra del Pacífico, objeto: «la realidad política, económica y cultural», de: República de Chile}, 1879–1884 — «Revista de Artes y Letras (1884-1890)»\n[67] experimentar un decaimiento {sujeto: «la producción intelectual», en: Guerra del Pacífico}, 1879–1884 — «Revista de Artes y Letras (1884-1890)»\n[68] experimentar un cierto retraso tecnológico {sujeto: «el sector agrícola», entre: Guerra del Pacífico, entre: Gran Depresión de 1929}, 1879–1929 — «La propiedad industrial en Chile»\n[69] diversificar su producción {sujeto: «el sector agrícola», entre: Guerra del Pacífico, entre: Gran Depresión de 1929}, 1879–1929 — «La propiedad industrial en Chile»\n[70] tener {sujeto: Guerra del Pacífico, objeto: «un enorme influjo», en: «el ámbito social»}, 1879–1930 — «El impacto de la guerra del Pacífico (1879-1929)»\n[71] generar {sujeto: Guerra del Pacífico, objeto: «una sostenida migración de la población chilena», a: «los nuevos territorios incorporados»}, 1879–1930 — «El impacto de la guerra del Pacífico (1879-1929)»\n[72] realizar {sujeto: Benjamín Vicuña Mackenna, objeto: «una intensa labor», a favor de: Chile, desde: Congreso Nacional, hasta: Guerra del Pacífico}, desde 1879 — «Benjamín Vicuña Mackenna (1831-1886)»\n[73] definir {sujeto: Guerra del Pacífico, objeto: «un espacio fronterizo»}, desde 1879 — «Iquique (1556-2004)»\n[74] retirarse {sujeto: Bolivia, de: Guerra del Pacífico}, 26 may 1880 ×2 — «Las operaciones militares de la Guerra del Pacífico (1879-1884)» · «Testimonios de la Guerra del Pacífico»\n[75] publicar {objeto: «el primer texto», de: Daniel Riquelme Venegas, como: «corresponsal», de: El Heraldo, en: Guerra del Pacífico}, 15 dic 1880 — «Daniel Riquelme Venegas (1857-1912)»\n[76] ocupar {sujeto: Ejército, objeto: Arica, durante: Guerra del Pacífico}, 1880 — «Arica (1540-1929)»\n[77] reiniciar las faenas productivas y de exportación {de: salitre, tras: Guerra del Pacífico}, 1880 — «La industria del salitre en Chile (1880-1930)»\n[78] partir {sujeto: Batallón Cívico Movilizado de La Victoria, rumbo a: «el norte», a: Guerra del Pacífico}, 1880 — «San Bernardo (1821-1979)»\n[79] participar {sujeto: Tomás Guevara, en: batalla y toma de Tacna, en: batalla de Chorrillos, en: batalla de Miraflores, en: Guerra del Pacífico}, 1880 — «Tomás Guevara Silva (1865-1935)»\n[80] trabajar {sujeto: Daniel Riquelme Venegas, como: «corresponsal», de: Guerra del Pacífico, para: El Heraldo}, 1880–1881 — «Daniel Riquelme Venegas (1857-1912)»\n[81] ser corresponsal {sujeto: Daniel Riquelme Venegas, de: El Heraldo, en: Guerra del Pacífico}, 1880–1881 — «Daniel Riquelme Venegas (1857-1912)»\n[82] derrotar {sujeto: Chile, objeto: Perú, objeto: Bolivia, en: Guerra del Pacífico}, 1880–1889 — «La industria del salitre en Chile (1880-1930)»\n[83] vivir {sujeto: «gran parte de la población chilena», tras: Guerra del Pacífico}, 1880–1900 — «Inicios de la industria musical en Chile (1851-1930)»\n[84] formar parte {sujeto: Recuerdos del pasado, de: «los textos centrales de la construcción discursiva del nacionalismo y el patriotismo chileno», posterior a: Guerra del Pacífico, durante: Centenario de la Independencia}, 1880–1910 — «Vicente Pérez Rosales (1807-1886)»\n[85] recrudecer el bandolerismo {sujeto: «el bandolerismo», en: Araucanía, a raíz de: «la ocupación definitiva», de: Araucanía, a raíz de: «el regreso de los veteranos», de: Guerra del Pacífico}, 1881 — «Bandidaje rural en Chile central (1820-1920)»\n[86] culminar {sujeto: Domingo Santa María, objeto: Guerra del Pacífico}, 1881–1886 — «Domingo Santa María (1825-1889)»\n[87] dejar {sujeto: Eusebio Lillo, objeto: «sus funciones», en: Guerra del Pacífico}, 1882 — «Eusebio Lillo Robles (1826-1910)»\n[88] marcar el fin {sujeto: «hechos», de: Guerra del Pacífico}, oct 1883 — «Las operaciones militares de la Guerra del Pacífico (1879-1884)»\n[89] poner término {sujeto: Tratado de Ancón, a: Guerra del Pacífico}, 1883 — «Domingo Santa María (1825-1889)»\n[90] finalizar {objeto: Guerra del Pacífico}, 1883 — «La profesionalización y modernización del Ejército de Chile (1885-1974)»\n[91] finalizar {sujeto: Guerra del Pacífico}, 1883 — «Los cementerios en el siglo XIX»\n[92] incorporar {objeto: «las regiones salitreras», a: «el país», tras: Guerra del Pacífico}, 1883 — «Vida agrícola y trashumancia en el Norte Chico»\n[93] recibir {sujeto: Eduardo Clifford Spencer, objeto: condecoración a Eduardo Spencer, por: «su participación como fotógrafo», en: Guerra del Pacífico}, 1884 — «Fotografía de Guerra (1879-1884)»\n[94] cambiar de nombre {sujeto: cueca, en: Perú, debido a: Guerra del Pacífico}, 1884 — «La cueca»\n[95] registrar {sujeto: «álbumes fotográficos», objeto: «las diferentes campañas», de: Guerra del Pacífico}, 1884 — «La fotografía en Chile (1840-1911)»\n[96] finalizar {sujeto: Guerra del Pacífico}, 1884 — «Revista de Artes y Letras (1884-1890)»\n[97] morir combatiendo {sujeto: Eduardo Barrios Achurra, en: Guerra del Pacífico}, 1889 — «Eduardo Barrios (1884-1963)»\n[98] contener {sujeto: Álbum Gráfico Militar de Chile, objeto: «algunas imágenes fotográficas», de: Guerra del Pacífico}, 1909 — «Fotografía de Guerra (1879-1884)»\n[99] realizar un homenaje público a las cantineras que participaron en {en: Guerra del Pacífico}, 6 ago 1910 — «Mujeres en la Guerra del Pacífico (1879-1884)»\n[100] remontarse {sujeto: Guerra del Pacífico, a: «una larga disputa territorial», entre: Chile, entre: Bolivia, en: desierto de Atacama} — «El impacto de la guerra del Pacífico (1879-1929)»\n[101] favorecer {objeto: «la construcción de ferrocarriles estatales», luego de: Guerra del Pacífico} — «Empresa de Ferrocarriles del Estado (1858-1979)»\n[102] llevar {sujeto: «el conflicto diplomático con los países vecinos», a: Guerra del Pacífico} — «Formación y desarrollo del Ejército de Chile (1810-1890)»\n[103] tomar {sujeto: Díaz y Spencer, objeto: «algunas imágenes fotográficas», de: Guerra del Pacífico} — «Fotografía de Guerra (1879-1884)»\n[104] alcanzar {sujeto: El Padre Cobos, objeto: «vasta circulación», durante: Guerra del Pacífico} — «Juan Rafael Allende (1848-1909)»\n[105] adquirir {sujeto: Estado, objeto: «los nuevos territorios», luego de: Guerra del Pacífico} — «La Educación Física en Chile (1889-1930)»\n[106] generar {sujeto: «la incorporación de la región salitrera a la economía nacional», sujeto: «el rápido crecimiento de los centros urbanos», de: Valparaíso, de: Santiago, objeto: «nuevos mercados», para: «la agricultura», tras: Guerra del Pacífico} — «La Hacienda (1830-1930)»\n[107] participar {sujeto: Ejército, en: Guerra del Pacífico} — «Ocupación militar y colonización de la Araucanía (1851-1883)»\n[108] debatir {sujeto: Sergio Villalobos, con: José Miguel Barros, sobre: Guerra del Pacífico} — «Sergio Villalobos Rivera (1930-)»\n[109] realizar campañas {sujeto: batallón Valparaíso, durante: Guerra del Pacífico} — «Tomás Guevara Silva (1865-1935)»",
+    "got": "{\"respuesta\": \"La Guerra del Pacífico estalló en 1879 [19] y enfrentó a Chile con Bolivia y Perú por Tarapacá y Antofagasta [62], en el marco de una larga disputa territorial en el desierto de Atacama [100]; se agravó con la violación del tratado de 1874 por parte de Bolivia y la intervención de Perú [12]. Se prolongó por cuatro años y medio [41], con la movilización de cuantiosos recursos humanos y materiales por parte de los tres países [40]. Bolivia se retiró el 26 de mayo de 1880 [74], el Ejército ocupó Arica en 1880 [76] y Chile derrotó a Perú y Bolivia [82]. El Tratado de Ancón puso término a la guerra en 1883 [89], aunque también se señala su finalización en 1884 [96]. El gobierno de Aníbal Pinto enfrentó su inicio [18] y la guerra tuvo un desarrollo y victorioso desenlace [35], llevando al restablecimiento de la economía chilena y la recuperación del prestigio internacional de Chile [34]. Tuvo un enorme influjo en el ámbito social [70], generó una sostenida migración de la población chilena hacia los nuevos territorios incorporados [71] y produjo impacto en la vida política [42]. Suscitó gran interés para la historiografía decimonónica y de comienzos del siglo XX [4], y fue registrada por álbumes fotográficos [95], con Díaz y Spencer como reporteros gráficos que acompañaron al ejército [28].\", \"en_grafo\": true}"
+   }
+  ],
+  "setup": "2026-11-30|deepseek-ai/DeepSeek-V4.1-Flash-1017|deepseek-ai/DeepSeek-V4.1-Flash-1017|zai-org/GLM-5.3-Flash"
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "id": "rol-3",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "En el Instituto Nacional estudiaron numerosas figuras de la historia y cultura chilenas. Entre los alumnos del siglo XIX se cuentan Francisco Bilbao, Benjamín Vicuña Mackenna, José Victorino Lastarria y Miguel Luis Amunátegui [1]; egresaron José Toribio Medina, José Francisco Vergara, Arturo Prat, José Manuel Balmaceda, Valentín Letelier y Pedro Aguirre Cerda [2]. También cursaron estudios allí Ramón Briseño (1825) [3], Alberto Blest Gana (1843) [8], Adolfo Murillo (1855) [12][13], Federico Gana (1867–1890) [15], Tomás Guevara (1875) [18], Manuel Magallanes Moure (1888) [21], Francisco Contreras (1890) [22], Jorge González Bastías (1898) [24][25], Pedro Prado (1902) [27], Sady Zañartu (1906) [29], Fernando Alegría (1918–1945) [32], Miguel Arteche (1926–1947) [35], Guillermo Atías (1930) [36][37], José Miguel Varas (1934) [38], Manuel Silva Acevedo (1942–1959) [40] y Jorge Guzmán (1958) [41], entre otros. El grafo registra 59 afirmaciones de 50 minisitios sobre este tema [C1].",
+ "sentences": [
+  {
+   "text": "En el Instituto Nacional estudiaron numerosas figuras de la historia y cultura chilenas.",
+   "cites": [],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Entre los alumnos del siglo XIX se cuentan Francisco Bilbao, Benjamín Vicuña Mackenna, José Victorino Lastarria y Miguel Luis Amunátegui [1]; egresaron José Toribio Medina, José Francisco Vergara, Arturo Prat, José Manuel Balmaceda, Valentín Letelier y Pedro Aguirre Cerda [2].",
+   "cites": [
+    1,
+    2
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "También cursaron estudios allí Ramón Briseño (1825) [3], Alberto Blest Gana (1843) [8], Adolfo Murillo (1855) [12][13], Federico Gana (1867–1890) [15], Tomás Guevara (1875) [18], Manuel Magallanes Moure (1888) [21], Francisco Contreras (1890) [22], Jorge González Bastías (1898) [24][25], Pedro Prado (1902) [27], Sady Zañartu (1906) [29], Fernando Alegría (1918–1945) [32], Miguel Arteche (1926–1947) [35], Guillermo Atías (1930) [36][37], José Miguel Varas (1934) [38], Manuel Silva Acevedo (1942–1959) [40] y Jorge Guzmán (1958) [41], entre otros.",
+   "cites": [
+    3,
+    8,
+    12,
+    13,
+    15,
+    18,
+    21,
+    22,
+    24,
+    25,
+    27,
+    29,
+    32,
+    35,
+    36,
+    37,
+    38,
+    40,
+    41
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "El grafo registra 59 afirmaciones de 50 minisitios sobre este tema [C1].",
+   "cites": [],
+   "queries": [
+    "C1"
+   ],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 88,
+  "cited": 21,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 2.62,
+ "cost": 0.00056961,
+ "calls": 1,
+ "tokens_in": 5641,
+ "tokens_out": 344,
+ "reasoning": 0
+}

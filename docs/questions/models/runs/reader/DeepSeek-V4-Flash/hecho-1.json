@@ -1,0 +1,15 @@
+{
+ "id": "hecho-1",
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "Gabriela Mistral"
+  ],
+  "desde": null,
+  "hasta": null,
+  "tipo": "hecho"
+ },
+ "seconds": 1.58,
+ "cost": 3.7134e-05,
+ "calls": 1
+}

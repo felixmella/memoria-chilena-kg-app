@@ -12,7 +12,12 @@ was designed and built on 2026-11-29: `docs/EXPLORER.md` is its design, the auth
 on it and how it is built (`kgapp/explorer.py`, `web/src/explorer/`, `web/src/pages/Explore.tsx`);
 `docs/explorer/` holds its screenshots (`shoot.py` takes them from the running app) and the
 prototype the design was worked out on (the design as first proposed; the app imports none of
-it). View 3 is next, design first. This project is the application and nothing else.
+it). View 3 was designed on 2026-11-29 and built on 2026-11-30: `docs/QUESTIONS.md` is its
+design, what was measured (a prototype, a comparison of open models, the built view), the
+author's decisions and how it is built (`kgapp/ask.py`, `kgapp/llm.py`, `kgapp/asklog.py`,
+`web/src/pages/Ask.tsx`, `web/src/ask/`); `docs/questions/` holds its development questions,
+the runs, the screenshots (`shoot.py`) and the design session's prototype (the app imports none
+of it). This project is the application and nothing else.
 
 The graphs come from the pipeline, `../memoria_titulo` (on GitHub as
 `felixmella/memoria-chilena-kg`), which is finished. The evaluation of the graphs (the
@@ -44,13 +49,19 @@ final runs on 2026-11-27 (git tag `corpus-final`), with the evaluation and its o
 
 The project is budget-constrained. No paid model call (DeepInfra: chat, embeddings) without
 the user's explicit go-ahead for that use. Development and tests run offline, with a fake
-model client. Models are open-weight only, served by DeepInfra (`DEEPINFRA_API_KEY`) through
+model client (`kgapp.llm.Fake`); the browser tests open only the answers kept in
+`config/ask_examples/`. What does call a model, and so needs that go-ahead: asking a question in
+the running app when `.env` has a key (the compose file gives it to the app), `python -m
+kgapp.ask`, and the scripts of `docs/questions/` (`pass.py`, `models/compare.py`, the
+prototype). Models are open-weight only, served by DeepInfra (`DEEPINFRA_API_KEY`) through
 the OpenAI-compatible HTTP protocol; OpenAI itself is not used, and its models and
 `OPENAI_*` variables must not appear. `deepseek-ai/DeepSeek-V4.1-Flash-1017` (USD 0.098
 per million uncached input tokens, 0.0029 cached, 0.294 output) judges the alignment of every
-graph, extracted every graph before the evaluation, and is the model of this application's
-brief. The final graphs and the evaluation's were extracted by `zai-org/GLM-5.3-Flash`,
-chosen in the evaluation. The embeddings are `BAAI/bge-m3` (1024 dimensions). Keys live in a
+graph, extracted every graph before the evaluation, and in this application reads a question
+and plans its queries. The final graphs and the evaluation's were extracted by
+`zai-org/GLM-5.3-Flash`, chosen in the evaluation; here it writes the answer. Both were chosen
+for these steps by a comparison of open models (`docs/QUESTIONS.md`); the models and their
+parameters are `config/app.json`, section `ask`. The embeddings are `BAAI/bge-m3` (1024 dimensions). Keys live in a
 gitignored `.env`; `.env.example` lists the names.
 
 ## Conventions
@@ -74,7 +85,11 @@ gitignored `.env`; `.env.example` lists the names.
   has room, and what is cut shows on pointing at it. A period includes generously and orders
   from the specific to the wide (`docs/EXPLORER.md`, "Time").
 - The app never writes to a graph: whatever runs Cypher, Neo4j's own interface included,
-  runs read-only, with a timeout.
+  runs read-only, with a timeout. The one thing the app writes is the log of the questions
+  (`var/ask.sqlite`, a volume in compose).
+- A model never writes a query and never answers from memory: it fills the explorer's filters
+  with what the graph offered, and the writer reads numbered statements and nothing else. What
+  a model returns is reduced to what it may hold before it is used (`kgapp/ask.py`).
 - Commit or push only when the user asks; one small reviewed change per commit. The branch is
   `main`, pushed to `origin` (https://github.com/felixmella/memoria-chilena-kg-app, private
   for now).
@@ -84,6 +99,10 @@ gitignored `.env`; `.env.example` lists the names.
 
 ## Running it (README.md has the commands)
 
+- The questions need `DEEPINFRA_API_KEY` in `.env`; without it the view shows the kept answers.
+  `python -m kgapp.ask "…"` asks from the command line (`--example` keeps the answer in
+  `config/ask_examples/`, which the server reads at start-up); `python -m kgapp.asklog` lists
+  what was asked, `--export FILE` writes it out.
 - `python -m kgapp.importer <graph>` is the only thing that writes to a database: it starts the
   graph's container writable, loads the snapshot, and restarts it read-only. Everything else
   connects to read-only databases.

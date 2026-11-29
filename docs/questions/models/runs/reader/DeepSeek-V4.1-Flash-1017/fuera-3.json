@@ -1,0 +1,13 @@
+{
+ "id": "fuera-3",
+ "read": {
+  "ambito": "fuera",
+  "menciones": [],
+  "desde": null,
+  "hasta": null,
+  "tipo": "cuenta"
+ },
+ "seconds": 0.66,
+ "cost": 2.2167599999999994e-05,
+ "calls": 1
+}

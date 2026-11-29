@@ -1,0 +1,417 @@
+{
+ "id": "hecho-7",
+ "espera": "si",
+ "answer": {
+  "id": "a_20c8897ac23c",
+  "graph": "corpus-final",
+  "question": "¿Cuándo asumió la presidencia Pedro Aguirre Serda?",
+  "asked_at": "2026-11-29T23:04:11+00:00",
+  "kind": "modelo",
+  "inGraph": true,
+  "text": "Pedro Aguirre Cerda asumió la presidencia de la República el 24 de diciembre de 1938 [1], aunque otra fuente indica el 25 de diciembre de 1938 [2]. Había sido elegido Presidente de la República en 1938 [3].",
+  "sentences": [
+   {
+    "text": "Pedro Aguirre Cerda asumió la presidencia de la República el 24 de diciembre de 1938 [1], aunque otra fuente indica el 25 de diciembre de 1938 [2].",
+    "cites": [
+     1,
+     2
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "Había sido elegido Presidente de la República en 1938 [3].",
+    "cites": [
+     3
+    ],
+    "queries": [],
+    "flags": []
+   }
+  ],
+  "rows": [
+   {
+    "n": 1,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_eb81edee3063",
+      "tier": "periodo",
+      "predicate": "asumir",
+      "predicate_text": "asumió",
+      "canonical": "p_28bb91ab209f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_e76a6a4ae998",
+        "as": "Pedro Aguirre Cerda"
+       },
+       {
+        "role": "como",
+        "entity": "e_7bf30d359d51",
+        "as": "Presidente de la República"
+       }
+      ],
+      "time": {
+       "value": "1938-12-24",
+       "kind": "date",
+       "start": "1938-12-24",
+       "end": "1938-12-24",
+       "explicit": true
+      },
+      "stem": "Pedro Aguirre Cerda (1879-1941)",
+      "title": "Pedro Aguirre Cerda (1879-1941)",
+      "part": "presentacion",
+      "unit": 7,
+      "char_start": 1124,
+      "char_end": 1374,
+      "sentence": "En 1910, continuó sus estudios superiores en derecho y economía en Francia y de regreso a Chile, inició una exitosa carrera política que culminó el 24 de diciembre de 1938, cuando asumió como Presidente de la República, apoyado por el Frente Popular."
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_9e0731c7df73",
+      "tier": "periodo",
+      "predicate": "asumir",
+      "predicate_text": "asume como Presidente de la República",
+      "canonical": "p_28bb91ab209f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_e76a6a4ae998",
+        "as": "Pedro Aguirre Cerda"
+       },
+       {
+        "role": "atributo",
+        "entity": "e_7bf30d359d51",
+        "as": "Presidente de la República"
+       }
+      ],
+      "time": {
+       "value": "1938-12-25",
+       "kind": "date",
+       "start": "1938-12-25",
+       "end": "1938-12-25",
+       "explicit": true
+      },
+      "stem": "Pedro Aguirre Cerda (1879-1941)",
+      "title": "Pedro Aguirre Cerda (1879-1941)",
+      "part": "cronologia",
+      "unit": 30,
+      "char_start": 748,
+      "char_end": 828,
+      "sentence": "1938\n25 de diciembre. Pedro Aguirre Cerda asume como Presidente de la República."
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "own": false,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_5a2781ff6f3a",
+      "tier": "periodo",
+      "predicate": "elegir",
+      "predicate_text": "es elegido Presidente de Chile",
+      "canonical": "p_06e58c40c3f4",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_e76a6a4ae998",
+        "as": "Pedro Aguirre Cerda"
+       },
+       {
+        "role": "atributo",
+        "entity": "e_7bf30d359d51",
+        "as": "Presidente de la República"
+       }
+      ],
+      "time": {
+       "value": "1938",
+       "kind": "year",
+       "start": "1938-01-01",
+       "end": "1938-12-31",
+       "explicit": true
+      },
+      "stem": "Presidentes de Chile (1810-2010)",
+      "title": "Presidentes de Chile (1810-2010)",
+      "part": "cronologia",
+      "unit": 45,
+      "char_start": 2082,
+      "char_end": 2137,
+      "sentence": "1938\nPedro Aguirre Cerda es elegido Presidente de Chile"
+     }
+    ]
+   }
+  ],
+  "entities": {
+   "e_e76a6a4ae998": {
+    "name": "Pedro Aguirre Cerda",
+    "type": "PERSON"
+   },
+   "e_7bf30d359d51": {
+    "name": "Presidente de la República",
+    "type": "ROLE"
+   }
+  },
+  "focal": [
+   "e_e76a6a4ae998",
+   "e_7bf30d359d51"
+  ],
+  "queries": [
+   {
+    "label": "C1",
+    "ownLevel": 1,
+    "read": 3,
+    "ownRows": 2,
+    "levels": [
+     {
+      "name": "como se planteó",
+      "title": "Pedro Aguirre Cerda (sujeto) y Presidente de la República (objeto) · «asumir» o «asumir la presidencia» o «asumir el Gobierno»",
+      "url": "e=e_e76a6a4ae998~sujeto&e=e_7bf30d359d51~objeto&p=p_28bb91ab209f&p=p_d7ebcd784635&p=p_98a475ec8444",
+      "total": 0,
+      "minisites": 0
+     },
+     {
+      "name": "sin fijar los roles",
+      "title": "Pedro Aguirre Cerda y Presidente de la República · «asumir» o «asumir la presidencia» o «asumir el Gobierno»",
+      "url": "e=e_e76a6a4ae998&e=e_7bf30d359d51&p=p_28bb91ab209f&p=p_d7ebcd784635&p=p_98a475ec8444",
+      "total": 2,
+      "minisites": 1
+     },
+     {
+      "name": "todo lo de estas entidades",
+      "title": "Pedro Aguirre Cerda y Presidente de la República",
+      "url": "e=e_e76a6a4ae998&e=e_7bf30d359d51",
+      "total": 3,
+      "minisites": 2
+     }
+    ]
+   }
+  ],
+  "bridges": [],
+  "linked": [
+   {
+    "mention": "Pedro Aguirre Cerda",
+    "how": "nombre",
+    "candidates": [
+     {
+      "key": "e_e76a6a4ae998",
+      "name": "Pedro Aguirre Cerda",
+      "type": "PERSON",
+      "statements": 125,
+      "minisites": 43,
+      "years": [
+       1879,
+       1950
+      ],
+      "description": "Parlamentario chileno que pidió nombrar a Gabriela Mistral directora en Los Andes; luego presidente de Chile.",
+      "chosen": true
+     },
+     {
+      "key": "e_37f619265c71",
+      "name": "gobierno de Pedro Aguirre Cerda",
+      "type": "EVENT",
+      "statements": 18,
+      "minisites": 10,
+      "years": [
+       1938,
+       1940
+      ],
+      "description": "Gobierno de Chile encabezado por Pedro Aguirre Cerda, durante el cual Juan Antonio Ríos presidió la Caja de Crédito Hipotecario.",
+      "chosen": false
+     },
+     {
+      "key": "e_f379a27821a1",
+      "name": "Campaña presidencial de Pedro Aguirre Cerda \"Pan, techo y abrigo\"",
+      "type": "EVENT",
+      "statements": 1,
+      "minisites": 1,
+      "years": [
+       1938,
+       1938
+      ],
+      "description": "Campaña presidencial de 1938 de Pedro Aguirre Cerda.",
+      "chosen": false
+     }
+    ]
+   },
+   {
+    "mention": "presidencia",
+    "how": "nombre",
+    "candidates": [
+     {
+      "key": "e_7bf30d359d51",
+      "name": "Presidente de la República",
+      "type": "ROLE",
+      "statements": 114,
+      "minisites": 28,
+      "years": [
+       1810,
+       2010
+      ],
+      "description": "Cargo de jefe de Estado de Chile; el Instituto Nacional cuenta con el mayor número de presidentes entre sus exalumnos.",
+      "chosen": true
+     },
+     {
+      "key": "e_d367939eea12",
+      "name": "Presidente de la República",
+      "type": "ROLE",
+      "statements": 76,
+      "minisites": 26,
+      "years": [
+       1826,
+       2010
+      ],
+      "description": "Cargo que en 1840 otorgó la prórroga de concesión para usar una lancha cisterna en Valparaíso.",
+      "chosen": false
+     },
+     {
+      "key": "e_a620b9942492",
+      "name": "Presidencia de la República argentina",
+      "type": "ROLE",
+      "statements": 5,
+      "minisites": 1,
+      "years": [
+       1868,
+       1880
+      ],
+      "description": "Cargo al que Sarmiento fue elegido en 1868 y que ocupó hasta 1874.",
+      "chosen": false
+     },
+     {
+      "key": "e_be86211ab7a4",
+      "name": "Presidencia de la Sociedad de Escritores de Chile",
+      "type": "ROLE",
+      "statements": 5,
+      "minisites": 2,
+      "years": [
+       1943,
+       1987
+      ],
+      "description": "Cargo que Cerda asumió en 1984 y renunció en 1987.",
+      "chosen": false
+     }
+    ]
+   }
+  ],
+  "missing": [],
+  "read": {
+   "ambito": "grafo",
+   "menciones": [
+    "Pedro Aguirre Cerda",
+    "presidencia"
+   ],
+   "desde": null,
+   "hasta": null,
+   "tipo": "hecho"
+  },
+  "stats": {
+   "seconds": 2.68,
+   "cost": 0.000296,
+   "readRows": 3,
+   "cited": 3,
+   "dropped": 0,
+   "flagged": 0,
+   "calls": [
+    {
+     "step": "leer",
+     "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+     "prompt_tokens": 746,
+     "completion_tokens": 47,
+     "cached_tokens": 640,
+     "reasoning_tokens": 0,
+     "cost": 2.6087599999999997e-05,
+     "seconds": 0.61,
+     "finish": "stop"
+    },
+    {
+     "step": "consultar",
+     "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+     "prompt_tokens": 3015,
+     "completion_tokens": 122,
+     "cached_tokens": 2176,
+     "reasoning_tokens": 0,
+     "cost": 0.00012448744,
+     "seconds": 1.17,
+     "finish": "stop"
+    },
+    {
+     "step": "responder",
+     "model": "zai-org/GLM-5.3-Flash",
+     "prompt_tokens": 1359,
+     "completion_tokens": 78,
+     "cached_tokens": 0,
+     "reasoning_tokens": 0,
+     "cost": 0.00014571,
+     "seconds": 0.85,
+     "finish": "stop"
+    }
+   ]
+  }
+ },
+ "trace": {
+  "steps": [
+   {
+    "round": 1,
+    "plan": {
+     "consultas": [
+      {
+       "entidades": [
+        {
+         "id": "E1",
+         "rol": "sujeto"
+        },
+        {
+         "id": "E4",
+         "rol": "objeto"
+        }
+       ],
+       "modo": "todas",
+       "predicados": [
+        "asumir",
+        "asumir la presidencia"
+       ],
+       "desde": null,
+       "hasta": null,
+       "palabras": "",
+       "tipo_participante": null
+      }
+     ],
+     "ver_antes": false
+    }
+   }
+  ],
+  "unknown_words": [],
+  "calls": [
+   {
+    "step": "leer",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "sent": "¿Cuándo asumió la presidencia Pedro Aguirre Serda?",
+    "got": "{\"ambito\": \"grafo\", \"menciones\": [\"Pedro Aguirre Cerda\", \"presidencia\"], \"desde\": null, \"hasta\": null, \"tipo\": \"hecho\"}"
+   },
+   {
+    "step": "consultar",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "sent": "Pregunta: «¿Cuándo asumió la presidencia Pedro Aguirre Serda?»\nLeído de la pregunta: tipo «hecho»; período: no dice.\n\nEntidades del grafo para «Pedro Aguirre Cerda»:\n[E1] Pedro Aguirre Cerda · persona · 125 afirmaciones en 43 minisitios · 1879–1950 · «Parlamentario chileno que pidió nombrar a Gabriela Mistral directora en Los Andes; luego presidente de Chile.»\n     perfil: sujeto (80): asumir 5, morir 5, desempeñarse 4, encabezar 3, nombrar 3, ser candidato 3, convertirse en Presidente 2, designar 2, exiliarse 2, fundar 2, ganar 2, ingresar 2, iniciar 2, nacer 2, promulgar 2, proponer 2, recibir 2, titularse 2, triunfar 2, apoyar el traslado, asumir la presidencia, comprometer los esfuerzos, consolidarse, convertirse, crear espacios de participación, dar pie atrás, derrotar, egresar, enfrentar, enfrentarse, enseñar, establecer, estudiar, financiar el traslado, gestionar el traslado, impulsar, interesarse, llevar a cabo, nombrar director, ordenar elaborar un proyecto de ley, ordenar redactar, permitir la creación, plantear, promover el otorgamiento, promover la traducción, provocar la reacción, quedar huérfano de padre, regresar, tener como lema, visitar; objeto (20): apoyar 5, elegir 5, nombrar 3, convertir, convertir en Presidente de la República, decidir apoyar, declarar electo, llevar, proclamar, y 1 más; a (8): otorgar 2, adherir, apoyar, conformar el apoyo, y 3 más; de (7): apoyar la candidatura, destacar, destacar las figuras, instalar, y 3 más; durante (2): elegir diputado, obtener mayoría; bajo (1): asumir el Gobierno; en honor a (1): bautizar; a petición de (1): inaugurar; en contra de (1): intentar golpe de estado; a pedido de (1): nombrar director; frente a (1): perder; a partir de (1): suprimir; entre (1): tener\n     aparece con: Frente Popular 16, Gabriela Mistral 8, Chile 6, Carlos Ibáñez del Campo 5, Juan Antonio Ríos 4, Arturo Alessandri Palma 3, Presidente de la República 3, Partido Radical 3\n[E2] gobierno de Pedro Aguirre Cerda · acontecimiento · 18 afirmaciones en 10 minisitios · 1938–1940 · «Gobierno de Chile encabezado por Pedro Aguirre Cerda, durante el cual Juan Antonio Ríos presidió la Caja de Crédito Hipotecario.»\n     perfil: sujeto (10): construir, declarar, desarrollar, fijar el límite urbano, fundar, impulsar, nombrar, ser eje fundamental, ser el primero de tres administraciones sucesivas encabezadas, socorrer; en (4): nombrar 2, contribuir en dar refugio, pasar; durante (2): desempeñarse, ser presidente; objeto (1): asumir; de (1): nombrar; con (1): presentar\n     aparece con: Salvador Allende 2, Ministro de Salubridad, Previsión y Asistencia Social 2, terremoto de Chillán 1, Territorio Chileno Antártico 1, Corporación de Fomento de la Producción 1, cónsul delegado para la inmigración española 1, Lima 1, Chile 1\n[E3] Campaña presidencial de Pedro Aguirre Cerda \"Pan, techo y abrigo\" · acontecimiento · 1 afirmaciones en 1 minisitios · 1938–1938 · «Campaña presidencial de 1938 de Pedro Aguirre Cerda.»\n\nEntidades del grafo para «presidencia»:\n[E4] Presidente de la República · cargo · 114 afirmaciones en 28 minisitios · 1810–2010 · «Cargo de jefe de Estado de Chile; el Instituto Nacional cuenta con el mayor número de presidentes entre sus exalumnos.»\n     perfil: atributo (57): elegir 34, asumir 9, nombrar 3, reelegir 3, ser 2, advertir, designar, investir, proclamar, ratificar, ser presidente; objeto (32): asumir 24, convertir, dejar, desempeñarse, elegir, entregar, facultar, poder ser reelecto, tener entre sus exalumnos al mayor número; a (9): ser candidato 5, presentarse 2, otorgar, transferir el poder; como (7): asumir 5, acelerar la elección, no recibir; de (7): asumir la presidencia 5, extender, reducir; sujeto (2): encabezar, iniciar\n     aparece con: Salvador Allende 15, Patricio Aylwin 8, Manuel Bulnes 8, José Joaquín Pérez 6, José Manuel Balmaceda 6, Carlos Ibáñez del Campo 5, Augusto Pinochet 5, Congreso Nacional 4\n[E5] Presidente de la República · cargo · 76 afirmaciones en 26 minisitios · 1826–2010 · «Cargo que en 1840 otorgó la prórroga de concesión para usar una lancha cisterna en Valparaíso.»\n     perfil: atributo (28): elegir 13, asumir 6, reelegir 3, nombrar 2, ser 2, designar, resultar electo; objeto (19): asumir 12, reasumir 2, dejar, entregar, obtener, ocupar, terminar; a (8): retirarse 2, elegir, llegar, nominar candidato, regresar, restar atribuciones, ser candidato; de (7): obtener la presidencia 3, asumir la presidencia 2, reducir, retirarse; sujeto (7): elegir 2, conciliar, designar, encabezar, encargar, otorgar; como (2): asumir, asumir la presidencia; en (2): morir, ser la primera mujer chilena en asumir; por (1): encaminarse; bajo el título de (1): gobernar; desde (1): intentar llevar a cabo\n     aparece con: Arturo Alessandri Palma 7, José Joaquín Prieto 7, Jorge Montt 5, Juan Antonio Ríos 5, Jorge Alessandri Rodríguez 4, Pedro Montt 4, Eduardo Frei Montalva 4, Domingo Santa María 4\n[E6] Presidencia de la República argentina · cargo · 5 afirmaciones en 1 minisitios · 1868–1880 · «Cargo al que Sarmiento fue elegido en 1868 y que ocupó hasta 1874.»\n[E7] Presidencia de la Sociedad de Escritores de Chile · cargo · 5 afirmaciones en 2 minisitios · 1943–1987 · «Cargo que Cerda asumió en 1984 y renunció en 1987.»",
+    "got": "{\n  \"consultas\": [\n    {\n      \"entidades\": [\n        {\"id\": \"E1\", \"rol\": \"sujeto\"},\n        {\"id\": \"E4\", \"rol\": \"objeto\"}\n      ],\n      \"modo\": \"todas\",\n      \"predicados\": [\"asumir\", \"asumir la presidencia\"],\n      \"desde\": null,\n      \"hasta\": null,\n      \"palabras\": \"\",\n      \"tipo_participante\": null\n    }\n  ],\n  \"ver_antes\": false\n}"
+   },
+   {
+    "step": "responder",
+    "model": "zai-org/GLM-5.3-Flash",
+    "sent": "Pregunta: «¿Cuándo asumió la presidencia Pedro Aguirre Serda?»\n\nConsulta 1, tal como se planteó (Pedro Aguirre Cerda (sujeto) y Presidente de la República (objeto) · «asumir» o «asumir la presidencia» o «asumir el Gobierno»): ninguna afirmación. Se amplió:\nConsulta 1: Pedro Aguirre Cerda y Presidente de la República · «asumir» o «asumir la presidencia» o «asumir el Gobierno».\n[1] asumir {sujeto: Pedro Aguirre Cerda, como: Presidente de la República}, 24 dic 1938 — «Pedro Aguirre Cerda (1879-1941)»\n[2] asumir {sujeto: Pedro Aguirre Cerda, atributo: Presidente de la República}, 25 dic 1938 — «Pedro Aguirre Cerda (1879-1941)»\nOtras afirmaciones de las mismas entidades, como contexto (1 de 3):\n[3] elegir {objeto: Pedro Aguirre Cerda, atributo: Presidente de la República}, 1938 — «Presidentes de Chile (1810-2010)»",
+    "got": "{\"respuesta\": \"Pedro Aguirre Cerda asumió la presidencia de la República el 24 de diciembre de 1938 [1], aunque otra fuente indica el 25 de diciembre de 1938 [2]. Había sido elegido Presidente de la República en 1938 [3].\", \"en_grafo\": true}"
+   }
+  ],
+  "setup": "2026-11-30|deepseek-ai/DeepSeek-V4.1-Flash-1017|deepseek-ai/DeepSeek-V4.1-Flash-1017|zai-org/GLM-5.3-Flash"
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "id": "causa-1",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "La Guerra Civil de 1891 estalló durante el gobierno de José Manuel Balmaceda [5] y fue causada por un conflicto entre los poderes ejecutivo y legislativo [3], lo que también es descrito como una pugna constante entre ambos poderes [4]. Otros factores que influyeron fueron la defensa de las prerrogativas presidenciales frente a elementos políticos y económicos [9], así como los mecanismos de intervención electoral y la obstrucción de proyectos de ley [19]. El conflicto fue desencadenado por el acta de deposición [1] y estalló tras la sublevación de la Armada [7], la cual dio comienzo a la guerra el 7 de enero de 1891 [14].",
+ "sentences": [
+  {
+   "text": "La Guerra Civil de 1891 estalló durante el gobierno de José Manuel Balmaceda [5] y fue causada por un conflicto entre los poderes ejecutivo y legislativo [3], lo que también es descrito como una pugna constante entre ambos poderes [4].",
+   "cites": [
+    5,
+    3,
+    4
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Otros factores que influyeron fueron la defensa de las prerrogativas presidenciales frente a elementos políticos y económicos [9], así como los mecanismos de intervención electoral y la obstrucción de proyectos de ley [19].",
+   "cites": [
+    9,
+    19
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "El conflicto fue desencadenado por el acta de deposición [1] y estalló tras la sublevación de la Armada [7], la cual dio comienzo a la guerra el 7 de enero de 1891 [14].",
+   "cites": [
+    1,
+    7,
+    14
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 41,
+  "cited": 8,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": {
+  "first": "La Guerra Civil de 1891 fue causada por un conflicto entre los poderes ejecutivo y legislativo [3], el cual se manifestó como una pugna constante entre ambos poderes [4]. Asimismo, decantaron en este conflicto los mecanismos de intervención electoral y la obstrucción de proyectos de ley [19]. Otros factores políticos y económicos, junto con la defensa de las prerrogativas presidenciales, también desencadenaron el enfrentamiento [9]. El conflicto estalló durante el gobierno de José Manuel Balmaceda [5], derivando de dicho gobierno [10] y tras la sublevación de la Armada [7], la cual dio comienzo a la guerra el 7 de enero de 1891 [14]. Finalmente, el acta de deposición también desencadenó el proceso [1].",
+  "unknown": [
+   "desencadenaron",
+   "derivando"
+  ]
+ },
+ "failed": null,
+ "seconds": 5.63,
+ "cost": 0.0006457800007040001,
+ "calls": 2,
+ "tokens_in": 6624,
+ "tokens_out": 353,
+ "reasoning": 0
+}

@@ -1,0 +1,447 @@
+{
+ "question": "¿Quién nombró a Pedro Aguirre Cerda ministro del Interior?",
+ "graph": "corpus-final-triples",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "writer": "zai-org/GLM-5.3-Flash",
+ "calls": [
+  {
+   "step": "leer",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "prompt_tokens": 693,
+   "completion_tokens": 49,
+   "cached": 640,
+   "cost": 2.14816e-05,
+   "seconds": 1.0,
+   "user": "¿Quién nombró a Pedro Aguirre Cerda ministro del Interior?",
+   "raw": "{\"ambito\": \"grafo\", \"menciones\": [\"Pedro Aguirre Cerda\", \"ministro del Interior\"], \"desde\": null, \"hasta\": null, \"tipo\": \"hecho\"}"
+  },
+  {
+   "step": "consultar",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "prompt_tokens": 2453,
+   "completion_tokens": 109,
+   "cached": 1280,
+   "cost": 0.0001507632,
+   "seconds": 1.12,
+   "user": "Pregunta: «¿Quién nombró a Pedro Aguirre Cerda ministro del Interior?»\nLeído de la pregunta: tipo «hecho»; período: no dice.\n\nEntidades del grafo para «Pedro Aguirre Cerda»:\n[E1] Pedro Aguirre Cerda · persona · 154 afirmaciones en 45 minisitios · 1879–1950 · «Parlamentario chileno que pidió nombrar a Gabriela Mistral directora en Los Andes; luego presidente de Chile.»\n     perfil: sujeto (118): ser candidato de 8, ser nombrado 6, ser profesor de 5, enfrentar 4, morir 4, ser elegido presidente de 4, convertirse en Presidente de 3, proponer 3, ser elegido 3, triunfar en 3, apoyar 2, asumir 2, asumir como 2, autoexiliarse durante 2, designar 2, exiliarse en 2, fundar 2, gestionar el traslado de 2, ingresar a 2, iniciar 2, liderar 2, nacer en 2, obtener el título de 2, promulgar 2, solicitar a 2, tener como lema 2, titularse de 2, alcanzar, asumir como director de, comprometer, continuar, crear, dar pie atrás, desempeñarse en, egresar de, encargar la redacción de, establecer, estudiar en, firmar, impulsar, iniciar el gobierno de, iniciar la fundación de, llevar a cabo, morir de, morir en, mostrar interés en respaldar la candidatura de, ordenar elaborar un proyecto de ley para crear, permitir la creación de, plantear, promover, promover el otorgamiento de, promover el otorgamiento de e20 a, promover la traducción de, provocar la reacción de, quedar huérfano de padre, recibir, recibir a, representar a, ser candidato a, ser defensor de, ser hijo de, ser presidente de, ser proclamado, solicitar la inauguración de, trabajar como, trabar amistad con, triunfar sobre, visitar; objeto (36): apoyar 8, ser dirigido por 4, designar 2, entregar su adhesión a 2, llevar a la presidencia a 2, adherir a la candidatura de, convertir en, decidir apoyar a, y 15 más\n     aparece con: Frente Popular 21, Gabriela Mistral 6, Carlos Ibáñez del Campo 5, Chile 4, Partido Radical 4, Juan Antonio Ríos 3, Europa 2, Corporación de Fomento de la Producción 2\n[E2] gobierno de Pedro Aguirre Cerda · acontecimiento · 20 afirmaciones en 9 minisitios · 1938–1940 · «Gobierno de Chile durante el cual Opazo fue nombrado fotógrafo oficial.»\n     perfil: sujeto (13): promover 3, caracterizarse por, construir, crear, declarar, definir los límites de, impulsar, mantener como eje, ser, ser dirigido por, socorrer a los damnificados de; objeto (7): ser nombrado durante 2, asumir, asumir como director de, llevar a cabo, ser fundado por iniciativa de, surgir durante\n     aparece con: Corporación de Fomento de la Producción 2, Pedro Aguirre Cerda 2, terremoto de Chillán 1, Territorio Chileno Antártico 1, Sady Zañartu 1, Salvador Allende 1, Partido Radical 1, Jorge Opazo 1\n[E3] Campaña presidencial de Pedro Aguirre Cerda \"Pan, techo y abrigo\" · acontecimiento · 2 afirmaciones en 1 minisitios · 1938–1938 · «Campaña presidencial de 1938 de Pedro Aguirre Cerda.»\n\nEntidades del grafo para «ministro del Interior»:\n[E4] Ministro del Interior · cargo · 29 afirmaciones en 17 minisitios · 1831–1988 · «Cargo ministerial chileno ocupado por el almirante Holger durante el gobierno de González Videla.»\n     perfil: objeto (29): ser nombrado 17, ser 4, asumir como, asumir como director de, ocupar, participar en, permanecer en, ser Ministro del Interior, ser ministro de, trabajar como\n     aparece con: Carlos Ibáñez del Campo 3, Eusebio Lillo 3, Ramón Barros Luco 3, Emiliano Figueroa 2, Carlos Cáceres 2, Miguel Luis Amunátegui 2, José Manuel Balmaceda 2, José Victorino Lastarria 2\n[E5] Ministro del Interior, Relaciones Exteriores, de Guerra y Marina · cargo · 6 afirmaciones en 4 minisitios · 1830–1845 · «Cargo ministerial que ocupó Diego Portales bajo Ovalle y Prieto.»\n     perfil: objeto (6): ser nombrado 3, asumir como 2, ser\n     aparece con: Diego Portales 4, Ramón Luis Irarrázaval 1, Manuel Montt 1",
+   "raw": "{\"consultas\": [{\"entidades\": [{\"id\": \"E1\", \"rol\": \"objeto\"}, {\"id\": \"E4\", \"rol\": \"atributo\"}], \"modo\": \"todas\", \"predicados\": [\"nombrar\", \"designar\", \"ser nombrado\", \"ser designado\"], \"desde\": null, \"hasta\": null, \"palabras\": \"\", \"tipo_participante\": null}], \"ver_antes\": false}"
+  },
+  {
+   "step": "responder",
+   "model": "zai-org/GLM-5.3-Flash",
+   "prompt_tokens": 1188,
+   "completion_tokens": 76,
+   "cached": 0,
+   "cost": 0.00012972,
+   "seconds": 0.82,
+   "user": "Pregunta: «¿Quién nombró a Pedro Aguirre Cerda ministro del Interior?»\n\nConsulta 1, tal como se planteó (Pedro Aguirre Cerda (objeto) y Ministro del Interior (atributo) · «ser nombrado» o «designar»): ninguna afirmación. Se amplió:\nConsulta 1: Pedro Aguirre Cerda y Ministro del Interior · «ser nombrado» o «designar».\n[1] ser designado {sujeto: Pedro Aguirre Cerda, objeto: Ministro del Interior}, 1924 — «Pedro Aguirre Cerda (1879-1941)»\nOtras afirmaciones de las mismas entidades, como contexto (1 de 2):\n[2] desempeñarse como {sujeto: Pedro Aguirre Cerda, objeto: Ministro del Interior}, 1920 — «Pedro Aguirre Cerda (1879-1941)»",
+   "raw": "{\"respuesta\": \"El grafo no contiene quién nombró a Pedro Aguirre Cerda ministro del Interior; solo registra que fue designado en ese cargo en 1924 [1] y que se desempeñó como ministro del Interior en 1920 [2].\", \"en_grafo\": false}"
+  }
+ ],
+ "steps": [
+  {
+   "round": 1,
+   "plan": {
+    "consultas": [
+     {
+      "entidades": [
+       {
+        "id": "E1",
+        "rol": "objeto"
+       },
+       {
+        "id": "E4",
+        "rol": "atributo"
+       }
+      ],
+      "modo": "todas",
+      "predicados": [
+       "nombrar",
+       "designar",
+       "ser nombrado",
+       "ser designado"
+      ],
+      "desde": null,
+      "hasta": null,
+      "palabras": "",
+      "tipo_participante": null
+     }
+    ],
+    "ver_antes": false
+   },
+   "queries": [
+    {
+     "levels": [
+      {
+       "name": "como se planteó",
+       "title": "Pedro Aguirre Cerda (objeto) y Ministro del Interior (atributo) · «ser nombrado» o «designar»",
+       "url": "/explorar?e=e_e76a6a4ae998~objeto&e=e_2e1400214302~atributo&p=p_aba1c00c537a&p=p_8f77ae06ca75",
+       "total": 0,
+       "minisites": 0,
+       "years": null,
+       "top_entities": [],
+       "distinct": {},
+       "bridges": [
+        {
+         "key": "e_10e2fe394047",
+         "name": "Carlos Ibáñez del Campo",
+         "type": "PERSON",
+         "a": 5,
+         "b": 3
+        },
+        {
+         "key": "e_ba239fd2943f",
+         "name": "Juan Antonio Ríos",
+         "type": "PERSON",
+         "a": 3,
+         "b": 1
+        },
+        {
+         "key": "e_1d6efc515d2c",
+         "name": "Arturo Alessandri Palma",
+         "type": "PERSON",
+         "a": 1,
+         "b": 1
+        }
+       ]
+      },
+      {
+       "name": "sin fijar los roles",
+       "title": "Pedro Aguirre Cerda y Ministro del Interior · «ser nombrado» o «designar»",
+       "url": "/explorar?e=e_e76a6a4ae998&e=e_2e1400214302&p=p_aba1c00c537a&p=p_8f77ae06ca75",
+       "total": 1,
+       "minisites": 1,
+       "years": [
+        1924,
+        1924
+       ],
+       "top_entities": [],
+       "distinct": {},
+       "bridges": null
+      },
+      {
+       "name": "todo lo de estas entidades",
+       "title": "Pedro Aguirre Cerda y Ministro del Interior",
+       "url": "/explorar?e=e_e76a6a4ae998&e=e_2e1400214302",
+       "total": 2,
+       "minisites": 1,
+       "years": [
+        1920,
+        1924
+       ],
+       "top_entities": [],
+       "distinct": {},
+       "bridges": null
+      }
+     ],
+     "unresolved": [],
+     "found": 2
+    }
+   ]
+  }
+ ],
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "Pedro Aguirre Cerda",
+   "ministro del Interior"
+  ],
+  "desde": null,
+  "hasta": null,
+  "tipo": "hecho"
+ },
+ "linked": [
+  {
+   "mention": "Pedro Aguirre Cerda",
+   "how": "nombre",
+   "candidates": [
+    {
+     "handle": "E1",
+     "key": "e_e76a6a4ae998",
+     "name": "Pedro Aguirre Cerda",
+     "type": "PERSON",
+     "statements": 154,
+     "minisites": 45,
+     "years": [
+      1879,
+      1950
+     ],
+     "description": "Parlamentario chileno que pidió nombrar a Gabriela Mistral directora en Los Andes; luego presidente de Chile."
+    },
+    {
+     "handle": "E2",
+     "key": "e_37f619265c71",
+     "name": "gobierno de Pedro Aguirre Cerda",
+     "type": "EVENT",
+     "statements": 20,
+     "minisites": 9,
+     "years": [
+      1938,
+      1940
+     ],
+     "description": "Gobierno de Chile durante el cual Opazo fue nombrado fotógrafo oficial."
+    },
+    {
+     "handle": "E3",
+     "key": "e_f379a27821a1",
+     "name": "Campaña presidencial de Pedro Aguirre Cerda \"Pan, techo y abrigo\"",
+     "type": "EVENT",
+     "statements": 2,
+     "minisites": 1,
+     "years": [
+      1938,
+      1938
+     ],
+     "description": "Campaña presidencial de 1938 de Pedro Aguirre Cerda."
+    }
+   ]
+  },
+  {
+   "mention": "ministro del Interior",
+   "how": "nombre",
+   "candidates": [
+    {
+     "handle": "E4",
+     "key": "e_2e1400214302",
+     "name": "Ministro del Interior",
+     "type": "ROLE",
+     "statements": 29,
+     "minisites": 17,
+     "years": [
+      1831,
+      1988
+     ],
+     "description": "Cargo ministerial chileno ocupado por el almirante Holger durante el gobierno de González Videla."
+    },
+    {
+     "handle": "E5",
+     "key": "e_17b5c0410d38",
+     "name": "Ministro del Interior, Relaciones Exteriores, de Guerra y Marina",
+     "type": "ROLE",
+     "statements": 6,
+     "minisites": 4,
+     "years": [
+      1830,
+      1845
+     ],
+     "description": "Cargo ministerial que ocupó Diego Portales bajo Ovalle y Prieto."
+    }
+   ]
+  }
+ ],
+ "missing": [],
+ "handles": {
+  "E1": "e_e76a6a4ae998",
+  "E2": "e_37f619265c71",
+  "E3": "e_f379a27821a1",
+  "E4": "e_2e1400214302",
+  "E5": "e_17b5c0410d38"
+ },
+ "read_rows": 2,
+ "queries": [
+  {
+   "label": "C1",
+   "own_level": 1,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Pedro Aguirre Cerda (objeto) y Ministro del Interior (atributo) · «ser nombrado» o «designar»",
+     "url": "/explorar?e=e_e76a6a4ae998~objeto&e=e_2e1400214302~atributo&p=p_aba1c00c537a&p=p_8f77ae06ca75",
+     "total": 0,
+     "minisites": 0,
+     "years": null,
+     "top_entities": [],
+     "distinct": {},
+     "bridges": [
+      {
+       "key": "e_10e2fe394047",
+       "name": "Carlos Ibáñez del Campo",
+       "type": "PERSON",
+       "a": 5,
+       "b": 3
+      },
+      {
+       "key": "e_ba239fd2943f",
+       "name": "Juan Antonio Ríos",
+       "type": "PERSON",
+       "a": 3,
+       "b": 1
+      },
+      {
+       "key": "e_1d6efc515d2c",
+       "name": "Arturo Alessandri Palma",
+       "type": "PERSON",
+       "a": 1,
+       "b": 1
+      }
+     ]
+    },
+    {
+     "name": "sin fijar los roles",
+     "title": "Pedro Aguirre Cerda y Ministro del Interior · «ser nombrado» o «designar»",
+     "url": "/explorar?e=e_e76a6a4ae998&e=e_2e1400214302&p=p_aba1c00c537a&p=p_8f77ae06ca75",
+     "total": 1,
+     "minisites": 1,
+     "years": [
+      1924,
+      1924
+     ],
+     "top_entities": [],
+     "distinct": {},
+     "bridges": null
+    },
+    {
+     "name": "todo lo de estas entidades",
+     "title": "Pedro Aguirre Cerda y Ministro del Interior",
+     "url": "/explorar?e=e_e76a6a4ae998&e=e_2e1400214302",
+     "total": 2,
+     "minisites": 1,
+     "years": [
+      1920,
+      1924
+     ],
+     "top_entities": [],
+     "distinct": {},
+     "bridges": null
+    }
+   ],
+   "read": 2,
+   "own_rows": 1,
+   "entities": [
+    "e_e76a6a4ae998",
+    "e_2e1400214302"
+   ]
+  }
+ ],
+ "context": "Pregunta: «¿Quién nombró a Pedro Aguirre Cerda ministro del Interior?»\n\nConsulta 1, tal como se planteó (Pedro Aguirre Cerda (objeto) y Ministro del Interior (atributo) · «ser nombrado» o «designar»): ninguna afirmación. Se amplió:\nConsulta 1: Pedro Aguirre Cerda y Ministro del Interior · «ser nombrado» o «designar».\n[1] ser designado {sujeto: Pedro Aguirre Cerda, objeto: Ministro del Interior}, 1924 — «Pedro Aguirre Cerda (1879-1941)»\nOtras afirmaciones de las mismas entidades, como contexto (1 de 2):\n[2] desempeñarse como {sujeto: Pedro Aguirre Cerda, objeto: Ministro del Interior}, 1920 — «Pedro Aguirre Cerda (1879-1941)»",
+ "answer": "El grafo no contiene quién nombró a Pedro Aguirre Cerda ministro del Interior; solo registra que fue designado en ese cargo en 1924 [1] y que se desempeñó como ministro del Interior en 1920 [2].",
+ "in_graph": false,
+ "check": {
+  "text": "El grafo no contiene quién nombró a Pedro Aguirre Cerda ministro del Interior; solo registra que fue designado en ese cargo en 1924 [1] y que se desempeñó como ministro del Interior en 1920 [2].",
+  "sentences": [
+   {
+    "text": "El grafo no contiene quién nombró a Pedro Aguirre Cerda ministro del Interior; solo registra que fue designado en ese cargo en 1924 [1] y que se desempeñó como ministro del Interior en 1920 [2].",
+    "cites": [
+     1,
+     2
+    ],
+    "queries": [],
+    "flags": []
+   }
+  ],
+  "cited": [
+   1,
+   2
+  ],
+  "queries_cited": [],
+  "dropped": [],
+  "unsupported": 0,
+  "unknown_words": []
+ },
+ "rows": [
+  {
+   "n": 1,
+   "query": 0,
+   "level": 1,
+   "own": true,
+   "ids": [
+    "s_fd91ce55c316"
+   ],
+   "notation": "ser designado {sujeto: Pedro Aguirre Cerda, objeto: Ministro del Interior}, 1924",
+   "sources": [
+    "Pedro Aguirre Cerda (1879-1941)"
+   ],
+   "sentences": [
+    "1924\nEs nombrado ministro del Interior por el Presidente Arturo Alessandri Palma."
+   ],
+   "statement": {
+    "id": "s_fd91ce55c316",
+    "tier": "periodo",
+    "predicate": "ser designado",
+    "predicate_text": "Es nombrado",
+    "canonical": "p_aba1c00c537a",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_2e1400214302",
+      "as": "ministro del Interior"
+     }
+    ],
+    "time": {
+     "value": "1924",
+     "kind": "year",
+     "start": "1924-01-01",
+     "end": "1924-12-31",
+     "explicit": true
+    },
+    "stem": "Pedro Aguirre Cerda (1879-1941)",
+    "title": "Pedro Aguirre Cerda (1879-1941)",
+    "part": "cronologia",
+    "unit": 26,
+    "char_start": 380,
+    "char_end": 461,
+    "sentence": "1924\nEs nombrado ministro del Interior por el Presidente Arturo Alessandri Palma.",
+    "level": 1
+   }
+  },
+  {
+   "n": 2,
+   "query": 0,
+   "level": 2,
+   "own": false,
+   "ids": [
+    "s_2622004230f8"
+   ],
+   "notation": "desempeñarse como {sujeto: Pedro Aguirre Cerda, objeto: Ministro del Interior}, 1920",
+   "sources": [
+    "Pedro Aguirre Cerda (1879-1941)"
+   ],
+   "sentences": [
+    "1920\nSe desempeña como ministro del Interior en el gobierno de Arturo Alessandri Palma."
+   ],
+   "statement": {
+    "id": "s_2622004230f8",
+    "tier": "periodo",
+    "predicate": "desempeñarse como",
+    "predicate_text": "Se desempeña como",
+    "canonical": "p_4a679bd435b2",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_2e1400214302",
+      "as": "ministro del Interior"
+     }
+    ],
+    "time": {
+     "value": "1920",
+     "kind": "year",
+     "start": "1920-01-01",
+     "end": "1920-12-31",
+     "explicit": true
+    },
+    "stem": "Pedro Aguirre Cerda (1879-1941)",
+    "title": "Pedro Aguirre Cerda (1879-1941)",
+    "part": "cronologia",
+    "unit": 24,
+    "char_start": 177,
+    "char_end": 264,
+    "sentence": "1920\nSe desempeña como ministro del Interior en el gobierno de Arturo Alessandri Palma.",
+    "level": 2
+   }
+  }
+ ],
+ "seconds": 6.44,
+ "cost": 0.0003019648,
+ "id": "rol-1",
+ "kind": "hecho por rol"
+}

@@ -1,0 +1,36 @@
+{
+ "id": "rol-2",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "Pedro Aguirre Cerda nombró o designó a las siguientes personas: Gabriela Mistral como profesora de Castellano [1], directora del Liceo de Niñas de Punta Arenas [2] y Enviado Extraordinario y Ministro Plenipotenciario ante América Central, en San José de Costa Rica [3]; a Pablo Neruda como cónsul delegado para la inmigración española [4]; a Marta Brunet como Cónsul Honoraria en La Plata [5] y a Elena Caffarena como representante de gobierno en el Consejo de Defensa del Niño [6].",
+ "sentences": [
+  {
+   "text": "Pedro Aguirre Cerda nombró o designó a las siguientes personas: Gabriela Mistral como profesora de Castellano [1], directora del Liceo de Niñas de Punta Arenas [2] y Enviado Extraordinario y Ministro Plenipotenciario ante América Central, en San José de Costa Rica [3]; a Pablo Neruda como cónsul delegado para la inmigración española [4]; a Marta Brunet como Cónsul Honoraria en La Plata [5] y a Elena Caffarena como representante de gobierno en el Consejo de Defensa del Niño [6].",
+   "cites": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 36,
+  "cited": 6,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 2.12,
+ "cost": 0.0003063500003072,
+ "calls": 1,
+ "tokens_in": 3239,
+ "tokens_out": 134,
+ "reasoning": 0
+}

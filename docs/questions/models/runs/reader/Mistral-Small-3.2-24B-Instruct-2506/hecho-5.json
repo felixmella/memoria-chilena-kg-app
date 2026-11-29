@@ -1,0 +1,15 @@
+{
+ "id": "hecho-5",
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "José Manuel Balmaceda"
+  ],
+  "desde": null,
+  "hasta": null,
+  "tipo": "hecho"
+ },
+ "seconds": 1.88,
+ "cost": 6.275000000000001e-05,
+ "calls": 1
+}

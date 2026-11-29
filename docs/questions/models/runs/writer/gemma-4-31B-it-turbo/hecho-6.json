@@ -1,0 +1,40 @@
+{
+ "id": "hecho-6",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "Gabriela Mistral recibió los siguientes premios: La Flor Natural en los Juegos Florales en 1914 [1]; el Premio Nobel de Literatura en 1945, recibiendo la noticia el 15 de noviembre y el galardón de Gustavo V de Suecia el 10 de diciembre [2][3][4][5][6]; la Medalla Enrique José Varona, otorgada por la Asociación Bibliográfica y Cultural de Cuba en 1945 [7]; el Premio Serra de las Américas en 1950 [8]; y el Premio Nacional de Literatura en Chile en 1951 [9][10].",
+ "sentences": [
+  {
+   "text": "Gabriela Mistral recibió los siguientes premios: La Flor Natural en los Juegos Florales en 1914 [1]; el Premio Nobel de Literatura en 1945, recibiendo la noticia el 15 de noviembre y el galardón de Gustavo V de Suecia el 10 de diciembre [2][3][4][5][6]; la Medalla Enrique José Varona, otorgada por la Asociación Bibliográfica y Cultural de Cuba en 1945 [7]; el Premio Serra de las Américas en 1950 [8]; y el Premio Nacional de Literatura en Chile en 1951 [9][10].",
+   "cites": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 40,
+  "cited": 10,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 2.81,
+ "cost": 0.00032992000030720005,
+ "calls": 1,
+ "tokens_in": 3414,
+ "tokens_out": 157,
+ "reasoning": 0
+}

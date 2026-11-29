@@ -1,0 +1,59 @@
+{
+ "id": "amb-1",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "La Junta de Gobierno proclamó la República Socialista el 4 de junio de 1932 e ingresó a La Moneda ese mismo día [1][2]. El 7 de junio ordenó a la Caja de Crédito Prendario devolver las prendas empeñadas [3]. El 16 de junio nombró a Juan Antonio Ríos como Ministro del Interior, y Carlos Dávila la presidía [4][5]. En 1932 tomó el poder, conformada por Carlos Dávila, Antonio Puga y Eugenio Matte Hurtado, y luego Dávila la revocó [6][7][8].",
+ "sentences": [
+  {
+   "text": "La Junta de Gobierno proclamó la República Socialista el 4 de junio de 1932 e ingresó a La Moneda ese mismo día [1][2].",
+   "cites": [
+    1,
+    2
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "El 7 de junio ordenó a la Caja de Crédito Prendario devolver las prendas empeñadas [3].",
+   "cites": [
+    3
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "El 16 de junio nombró a Juan Antonio Ríos como Ministro del Interior, y Carlos Dávila la presidía [4][5].",
+   "cites": [
+    4,
+    5
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1932 tomó el poder, conformada por Carlos Dávila, Antonio Puga y Eugenio Matte Hurtado, y luego Dávila la revocó [6][7][8].",
+   "cites": [
+    6,
+    7,
+    8
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 8,
+  "cited": 8,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 1.75,
+ "cost": 0.00011311200000000001,
+ "calls": 1,
+ "tokens_in": 1754,
+ "tokens_out": 161,
+ "reasoning": 0
+}

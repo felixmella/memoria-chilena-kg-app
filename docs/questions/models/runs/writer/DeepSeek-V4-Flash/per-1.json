@@ -1,0 +1,60 @@
+{
+ "id": "per-1",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "En 1891 ocurrió la Guerra Civil de 1891 [90][92][94], que comenzó el 7 de enero cuando la Armada se sublevó contra José Manuel Balmaceda [6][8][10]. El conflicto incluyó las batallas de Concón (22 de agosto) [42] y Placilla (28 de agosto) [43], y culminó con la derrota y el suicidio de Balmaceda el 19 de septiembre [62][63][64]. Tras la guerra, Jorge Montt asumió la presidencia [65][113] y se dictó la Ley de Comuna Autónoma el 22 de diciembre [76][77][89].",
+ "sentences": [
+  {
+   "text": "En 1891 ocurrió la Guerra Civil de 1891 [90][92][94], que comenzó el 7 de enero cuando la Armada se sublevó contra José Manuel Balmaceda [6][8][10].",
+   "cites": [
+    90,
+    92,
+    94,
+    6,
+    8,
+    10
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "El conflicto incluyó las batallas de Concón (22 de agosto) [42] y Placilla (28 de agosto) [43], y culminó con la derrota y el suicidio de Balmaceda el 19 de septiembre [62][63][64].",
+   "cites": [
+    42,
+    43,
+    62,
+    63,
+    64
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Tras la guerra, Jorge Montt asumió la presidencia [65][113] y se dictó la Ley de Comuna Autónoma el 22 de diciembre [76][77][89].",
+   "cites": [
+    65,
+    113,
+    76,
+    77,
+    89
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 120,
+  "cited": 16,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 2.62,
+ "cost": 0.0006753600000000002,
+ "calls": 1,
+ "tokens_in": 7158,
+ "tokens_out": 173,
+ "reasoning": 0
+}

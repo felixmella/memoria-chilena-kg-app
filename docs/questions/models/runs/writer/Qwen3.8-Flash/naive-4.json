@@ -1,0 +1,89 @@
+{
+ "id": "naive-4",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "La Corporación de Fomento de la Producción (CORFO) fue creada por la ley Nº6.334 el 29 de abril de 1939 [4][5][6][7][13][15][16][18][19]. Su objetivo era el fomento de la economía nacional [12] y encargarse de elaborar un vasto plan de fomento productivo [8]. Lideró una industrialización por sustitución de importaciones [2][17] e impulsó el desarrollo de la electricidad, el acero y el petróleo [20][29]. Durante su gestión, creó empresas estatales básicas [3], aprobó planes de electrificación [14][30], fundó Chile Films [25][26][27][28][40] y descubrió petróleo en Magallanes [31]. También aportó a la Editora Nacional Quimantú [36] y estimuló las ciencias aplicadas [39].",
+ "sentences": [
+  {
+   "text": "La Corporación de Fomento de la Producción (CORFO) fue creada por la ley Nº6.334 el 29 de abril de 1939 [4][5][6][7][13][15][16][18][19].",
+   "cites": [
+    4,
+    5,
+    6,
+    7,
+    13,
+    15,
+    16,
+    18,
+    19
+   ],
+   "queries": [],
+   "flags": [
+    "nombre CORFO"
+   ]
+  },
+  {
+   "text": "Su objetivo era el fomento de la economía nacional [12] y encargarse de elaborar un vasto plan de fomento productivo [8].",
+   "cites": [
+    12,
+    8
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Lideró una industrialización por sustitución de importaciones [2][17] e impulsó el desarrollo de la electricidad, el acero y el petróleo [20][29].",
+   "cites": [
+    2,
+    17,
+    20,
+    29
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Durante su gestión, creó empresas estatales básicas [3], aprobó planes de electrificación [14][30], fundó Chile Films [25][26][27][28][40] y descubrió petróleo en Magallanes [31].",
+   "cites": [
+    3,
+    14,
+    30,
+    25,
+    26,
+    27,
+    28,
+    40,
+    31
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "También aportó a la Editora Nacional Quimantú [36] y estimuló las ciencias aplicadas [39].",
+   "cites": [
+    36,
+    39
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 40,
+  "cited": 26,
+  "dropped": 0,
+  "flagged": 1
+ },
+ "unknown": [],
+ "rewritten": {
+  "first": "La Corporación de Fomento de la Producción (CORFO) fue creada por la ley Nº6.334 el 29 de abril de 1939 [4][5][6][7][15]. Su objetivo era el fomento de la economía nacional [12] y la elaboración de un vasto plan de fomento productivo [8]. Durante el gobierno de Pedro Aguirre Cerda, impulsó la industrialización por sustitución de importaciones [2][17][20], lideró la creación de empresas estatales básicas [3] y permitió el surgimiento de un plan de electrificación nacional [14][30]. También descubrió petróleo en Magallanes en 1945 [31] y creó la filial Chile Films en 1942 [25][27][28][40].",
+  "unknown": []
+ },
+ "failed": null,
+ "seconds": 5.87,
+ "cost": 0.0005523651994777599,
+ "calls": 2,
+ "tokens_in": 7230,
+ "tokens_out": 434,
+ "reasoning": 0
+}

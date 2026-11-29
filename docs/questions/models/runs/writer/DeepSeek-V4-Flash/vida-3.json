@@ -1,0 +1,94 @@
+{
+ "id": "vida-3",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "Pablo Neruda fue nombrado cónsul ad honorem en Birmania en 1927 [1][2][3][4][5]. En 1930 fue designado cónsul en Batavia, Java [6], y en 1931 en Singapur [7]. En 1933 asumió como cónsul en Buenos Aires [31], y en 1934 fue nombrado cónsul en Barcelona [8][9][10]. En 1935 asumió como cónsul en Madrid [11][34]. En 1939 fue designado cónsul delegado para la inmigración española en París [13][14][15][16][17]. En 1940 fue designado cónsul en México [18]. Finalmente, en 1970 fue designado cónsul en París por el gobierno de Salvador Allende [19] y también embajador de Chile ante Francia [27][28].",
+ "sentences": [
+  {
+   "text": "Pablo Neruda fue nombrado cónsul ad honorem en Birmania en 1927 [1][2][3][4][5].",
+   "cites": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1930 fue designado cónsul en Batavia, Java [6], y en 1931 en Singapur [7].",
+   "cites": [
+    6,
+    7
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1933 asumió como cónsul en Buenos Aires [31], y en 1934 fue nombrado cónsul en Barcelona [8][9][10].",
+   "cites": [
+    31,
+    8,
+    9,
+    10
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1935 asumió como cónsul en Madrid [11][34].",
+   "cites": [
+    11,
+    34
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1939 fue designado cónsul delegado para la inmigración española en París [13][14][15][16][17].",
+   "cites": [
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1940 fue designado cónsul en México [18].",
+   "cites": [
+    18
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Finalmente, en 1970 fue designado cónsul en París por el gobierno de Salvador Allende [19] y también embajador de Chile ante Francia [27][28].",
+   "cites": [
+    19,
+    27,
+    28
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 49,
+  "cited": 22,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 2.21,
+ "cost": 0.00036675,
+ "calls": 1,
+ "tokens_in": 3615,
+ "tokens_out": 230,
+ "reasoning": 0
+}

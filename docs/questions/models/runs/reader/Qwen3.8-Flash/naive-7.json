@@ -1,0 +1,15 @@
+{
+ "id": "naive-7",
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "Violeta Parra"
+  ],
+  "desde": null,
+  "hasta": null,
+  "tipo": "vida"
+ },
+ "seconds": 1.36,
+ "cost": 0.00012251099999999998,
+ "calls": 1
+}

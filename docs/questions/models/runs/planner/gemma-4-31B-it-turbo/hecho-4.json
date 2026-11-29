@@ -1,0 +1,103 @@
+{
+ "id": "hecho-4",
+ "kind": "modelo",
+ "plans": [
+  {
+   "consultas": [
+    {
+     "entidades": [
+      {
+       "id": "E1",
+       "rol": null
+      }
+     ],
+     "modo": "cualquiera",
+     "predicados": [
+      "publicar"
+     ],
+     "desde": null,
+     "hasta": null,
+     "palabras": "diario",
+     "tipo_participante": "ORG"
+    }
+   ],
+   "ver_antes": false
+  }
+ ],
+ "failed": null,
+ "queries": [
+  {
+   "label": "C1",
+   "ownLevel": 2,
+   "read": 12,
+   "ownRows": 12,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Martín Rivas · «publicar» · con organización · oraciones con «diario»",
+     "url": "e=e_91b1381b7705&p=p_6dcdad719fe7&tipo=ORG&texto=diario",
+     "total": 0,
+     "minisites": 0
+    },
+    {
+     "name": "sin exigir las palabras",
+     "title": "Martín Rivas · «publicar» · con organización",
+     "url": "e=e_91b1381b7705&p=p_6dcdad719fe7&tipo=ORG",
+     "total": 0,
+     "minisites": 0
+    },
+    {
+     "name": "todo lo de estas entidades",
+     "title": "Martín Rivas",
+     "url": "e=e_91b1381b7705",
+     "total": 13,
+     "minisites": 8
+    }
+   ]
+  }
+ ],
+ "read": [
+  [
+   "s_4838b97de0fb"
+  ],
+  [
+   "s_a0fd3f623700"
+  ],
+  [
+   "s_04d02e2b67af"
+  ],
+  [
+   "s_8e32a3fab4e5",
+   "s_50362408239c"
+  ],
+  [
+   "s_31a5cf6499e7"
+  ],
+  [
+   "s_87835ab3379f"
+  ],
+  [
+   "s_421e832cc9d3"
+  ],
+  [
+   "s_252098d06549"
+  ],
+  [
+   "s_bda64cd4abbd"
+  ],
+  [
+   "s_a690f03748d0"
+  ],
+  [
+   "s_6910ee5e1096"
+  ],
+  [
+   "s_01cd84fb36da"
+  ]
+ ],
+ "own": 12,
+ "seconds": 2.61,
+ "cost": 0.000131810000448,
+ "calls": 1,
+ "tokens_out": 120
+}

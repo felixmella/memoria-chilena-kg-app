@@ -113,6 +113,14 @@ extend.
 
 ### 3. Questions in natural language
 
+Designed on 2026-11-29 and built on 2026-11-30 (`docs/QUESTIONS.md`): that document says how the
+view answers the outline below, which was written before it. What changed: the model does more
+than name what the question refers to (a second call writes the question as queries of the
+explorer, from the roles and predicates the graph shows it); a description is resolved by the
+graph, not by the model («el autor de *Martín Rivas*» is a first query); one model reads and
+plans and another writes, both chosen by a comparison; there is no daily budget, only limits
+per visitor (the author's decision: a demonstration key carries its own limit).
+
 - The user asks in Spanish. The model first turns the question into the names and terms it
   refers to («el autor de *Martín Rivas*» → Alberto Blest Gana). The server then retrieves
   from the selected graph: entity linking by names and aliases (a full-text index,
@@ -187,5 +195,5 @@ extend.
 - Which graphs the app offers: the two corpus graphs, "grafo final" and "grafo de tripletas"
   (2026-11-28).
 - Deployment: whether and where is still open; the Cypher view stays openly accessible
-  unless deployment shows it cannot be; whether questions are public, and with what budget,
-  is decided with view 3.
+  unless deployment shows it cannot be; if the questions are public, they run on a key limited
+  to a small amount, and the app only keeps a visitor from spending it (2026-11-30).

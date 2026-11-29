@@ -1,0 +1,293 @@
+{
+ "id": "causa-1",
+ "kind": "modelo",
+ "plans": [
+  {
+   "consultas": [
+    {
+     "entidades": [
+      {
+       "id": "E1",
+       "rol": null
+      }
+     ],
+     "modo": "todas",
+     "predicados": [
+      "estallar",
+      "desatarse",
+      "iniciar",
+      "iniciarse",
+      "provocar",
+      "desencadenar",
+      "generar",
+      "producir"
+     ],
+     "desde": null,
+     "hasta": null,
+     "palabras": "",
+     "tipo_participante": null
+    },
+    {
+     "entidades": [
+      {
+       "id": "E1",
+       "rol": "debido a"
+      }
+     ],
+     "modo": "todas",
+     "predicados": [],
+     "desde": null,
+     "hasta": null,
+     "palabras": "",
+     "tipo_participante": null
+    }
+   ],
+   "ver_antes": false
+  }
+ ],
+ "failed": null,
+ "queries": [
+  {
+   "label": "C1",
+   "ownLevel": 0,
+   "read": 42,
+   "ownRows": 12,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Guerra Civil de 1891 · «iniciar» o «producir» o «iniciarse» o «provocar» o «estallar» o «generar» …",
+     "url": "e=e_e334c8960e7a&p=p_931e78502f18&p=p_be08bcede508&p=p_2421c74488c6&p=p_0ff9c1b950df&p=p_01777eb771f2&p=p_d458b7543e5d&p=p_787bbaea75c2&p=p_1beeb95c9c84",
+     "total": 16,
+     "minisites": 15
+    },
+    {
+     "name": "todo lo de estas entidades",
+     "title": "Guerra Civil de 1891",
+     "url": "e=e_e334c8960e7a",
+     "total": 67,
+     "minisites": 37
+    }
+   ]
+  },
+  {
+   "label": "C2",
+   "ownLevel": 0,
+   "read": 20,
+   "ownRows": 2,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Guerra Civil de 1891 (debido a)",
+     "url": "e=e_e334c8960e7a~debido+a",
+     "total": 2,
+     "minisites": 2
+    },
+    {
+     "name": "sin fijar los roles",
+     "title": "Guerra Civil de 1891",
+     "url": "e=e_e334c8960e7a",
+     "total": 67,
+     "minisites": 37
+    }
+   ]
+  }
+ ],
+ "read": [
+  [
+   "s_7943ee0852a5"
+  ],
+  [
+   "s_ae0a6cd3902e",
+   "s_d2b1df3242d6",
+   "s_7eb81e979054",
+   "s_bae1eeb08954"
+  ],
+  [
+   "s_2d6fd11679f8"
+  ],
+  [
+   "s_69a09944dd42"
+  ],
+  [
+   "s_f07bd60cbc08"
+  ],
+  [
+   "s_455120105ab6",
+   "s_edebcd962d01"
+  ],
+  [
+   "s_b085278316a6"
+  ],
+  [
+   "s_f85942f9efb2"
+  ],
+  [
+   "s_9173b276367e"
+  ],
+  [
+   "s_602c7018ba07"
+  ],
+  [
+   "s_08a7c36b3846"
+  ],
+  [
+   "s_d99c3908af29"
+  ],
+  [
+   "s_a6f611317b87"
+  ],
+  [
+   "s_0d8475dc34b1"
+  ],
+  [
+   "s_1e7d595590da"
+  ],
+  [
+   "s_b1ad8d8ca01c"
+  ],
+  [
+   "s_59c9a2cb155d"
+  ],
+  [
+   "s_d2559e79b252"
+  ],
+  [
+   "s_de7d5339d635"
+  ],
+  [
+   "s_164c5291f5a9"
+  ],
+  [
+   "s_978499dca226"
+  ],
+  [
+   "s_c6a414c7f130"
+  ],
+  [
+   "s_d6edc8741d73"
+  ],
+  [
+   "s_ea6515d092bb"
+  ],
+  [
+   "s_4a1c0aef304b",
+   "s_1662874dc8fa"
+  ],
+  [
+   "s_b51727a0d1d9"
+  ],
+  [
+   "s_0efe5d5864c9"
+  ],
+  [
+   "s_5ece457b5589"
+  ],
+  [
+   "s_6bcf0372191e"
+  ],
+  [
+   "s_68e789c9117c"
+  ],
+  [
+   "s_b1acd5c1c1f5"
+  ],
+  [
+   "s_2f805136b7dc"
+  ],
+  [
+   "s_fa74fa566671"
+  ],
+  [
+   "s_bc41b28d8701"
+  ],
+  [
+   "s_d91f3af8665e"
+  ],
+  [
+   "s_a72551b19f1c"
+  ],
+  [
+   "s_5dca838c3de9"
+  ],
+  [
+   "s_fe6b579e060b"
+  ],
+  [
+   "s_55a90ba048c9"
+  ],
+  [
+   "s_afa33a684f99"
+  ],
+  [
+   "s_81f9ff50089c"
+  ],
+  [
+   "s_86c2515a8ca3"
+  ],
+  [
+   "s_4c5de7eff1dc"
+  ],
+  [
+   "s_41a71b423e3f"
+  ],
+  [
+   "s_1dab951b40ad"
+  ],
+  [
+   "s_700efb7a2574"
+  ],
+  [
+   "s_d384781217bd"
+  ],
+  [
+   "s_58e3ad679689"
+  ],
+  [
+   "s_d49ff62b85a6"
+  ],
+  [
+   "s_3c523a9f0340"
+  ],
+  [
+   "s_4b98a92e1272"
+  ],
+  [
+   "s_141684b52ce6"
+  ],
+  [
+   "s_fed06a8cd98d"
+  ],
+  [
+   "s_2a6d09ea0206"
+  ],
+  [
+   "s_bc9a2ad26058"
+  ],
+  [
+   "s_5400efd1cef7"
+  ],
+  [
+   "s_7b9112bc99f6"
+  ],
+  [
+   "s_841a821333fc"
+  ],
+  [
+   "s_9fe3d71781b3"
+  ],
+  [
+   "s_36b388b7c433"
+  ],
+  [
+   "s_9120e2bd1002"
+  ],
+  [
+   "s_ce7bd6910f7f"
+  ]
+ ],
+ "own": 14,
+ "seconds": 2.63,
+ "cost": 0.00021968839987712002,
+ "calls": 1,
+ "tokens_out": 248
+}

@@ -1,0 +1,2944 @@
+{
+ "question": "¿A quiénes nombró Pedro Aguirre Cerda en algún cargo?",
+ "graph": "corpus-final-triples",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "writer": "zai-org/GLM-5.3-Flash",
+ "calls": [
+  {
+   "step": "leer",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "prompt_tokens": 693,
+   "completion_tokens": 42,
+   "cached": 640,
+   "cost": 1.94236e-05,
+   "seconds": 0.59,
+   "user": "¿A quiénes nombró Pedro Aguirre Cerda en algún cargo?",
+   "raw": "{\"ambito\": \"grafo\", \"menciones\": [\"Pedro Aguirre Cerda\"], \"desde\": null, \"hasta\": null, \"tipo\": \"lista\"}"
+  },
+  {
+   "step": "consultar",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "prompt_tokens": 2149,
+   "completion_tokens": 102,
+   "cached": 1280,
+   "cost": 0.00011891320000000002,
+   "seconds": 1.09,
+   "user": "Pregunta: «¿A quiénes nombró Pedro Aguirre Cerda en algún cargo?»\nLeído de la pregunta: tipo «lista»; período: no dice.\n\nEntidades del grafo para «Pedro Aguirre Cerda»:\n[E1] Pedro Aguirre Cerda · persona · 154 afirmaciones en 45 minisitios · 1879–1950 · «Parlamentario chileno que pidió nombrar a Gabriela Mistral directora en Los Andes; luego presidente de Chile.»\n     perfil: sujeto (118): ser candidato de 8, ser nombrado 6, ser profesor de 5, enfrentar 4, morir 4, ser elegido presidente de 4, convertirse en Presidente de 3, proponer 3, ser elegido 3, triunfar en 3, apoyar 2, asumir 2, asumir como 2, autoexiliarse durante 2, designar 2, exiliarse en 2, fundar 2, gestionar el traslado de 2, ingresar a 2, iniciar 2, liderar 2, nacer en 2, obtener el título de 2, promulgar 2, solicitar a 2, tener como lema 2, titularse de 2, alcanzar, asumir como director de, comprometer, continuar, crear, dar pie atrás, desempeñarse en, egresar de, encargar la redacción de, establecer, estudiar en, firmar, impulsar, iniciar el gobierno de, iniciar la fundación de, llevar a cabo, morir de, morir en, mostrar interés en respaldar la candidatura de, ordenar elaborar un proyecto de ley para crear, permitir la creación de, plantear, promover, promover el otorgamiento de, promover el otorgamiento de e20 a, promover la traducción de, provocar la reacción de, quedar huérfano de padre, recibir, recibir a, representar a, ser candidato a, ser defensor de, ser hijo de, ser presidente de, ser proclamado, solicitar la inauguración de, trabajar como, trabar amistad con, triunfar sobre, visitar; objeto (36): apoyar 8, ser dirigido por 4, designar 2, entregar su adhesión a 2, llevar a la presidencia a 2, adherir a la candidatura de, convertir en, decidir apoyar a, y 15 más\n     aparece con: Frente Popular 21, Gabriela Mistral 6, Carlos Ibáñez del Campo 5, Chile 4, Partido Radical 4, Juan Antonio Ríos 3, Europa 2, Corporación de Fomento de la Producción 2\n[E2] gobierno de Pedro Aguirre Cerda · acontecimiento · 20 afirmaciones en 9 minisitios · 1938–1940 · «Gobierno de Chile durante el cual Opazo fue nombrado fotógrafo oficial.»\n     perfil: sujeto (13): promover 3, caracterizarse por, construir, crear, declarar, definir los límites de, impulsar, mantener como eje, ser, ser dirigido por, socorrer a los damnificados de; objeto (7): ser nombrado durante 2, asumir, asumir como director de, llevar a cabo, ser fundado por iniciativa de, surgir durante\n     aparece con: Corporación de Fomento de la Producción 2, Pedro Aguirre Cerda 2, terremoto de Chillán 1, Territorio Chileno Antártico 1, Sady Zañartu 1, Salvador Allende 1, Partido Radical 1, Jorge Opazo 1\n[E3] Campaña presidencial de Pedro Aguirre Cerda \"Pan, techo y abrigo\" · acontecimiento · 2 afirmaciones en 1 minisitios · 1938–1938 · «Campaña presidencial de 1938 de Pedro Aguirre Cerda.»",
+   "raw": "{\"consultas\": [{\"entidades\": [{\"id\": \"E1\", \"rol\": \"sujeto\"}], \"modo\": \"todas\", \"predicados\": [\"nombrar\", \"designar\", \"nombrar director\", \"proponer\", \"solicitar a\"], \"desde\": null, \"hasta\": null, \"palabras\": \"\", \"tipo_participante\": null}], \"ver_antes\": false}"
+  },
+  {
+   "step": "responder",
+   "model": "zai-org/GLM-5.3-Flash",
+   "prompt_tokens": 3357,
+   "completion_tokens": 287,
+   "cached": 0,
+   "cost": 0.00038823,
+   "seconds": 2.26,
+   "user": "Pregunta: «¿A quiénes nombró Pedro Aguirre Cerda en algún cargo?»\n\n[C1] Consulta 1: Pedro Aguirre Cerda (sujeto) · «ser nombrado» o «proponer» o «designar» o «solicitar a». La base de datos cuenta 13 afirmaciones de 9 minisitios, entre 1918 y 1941.\nEn ellas participan, en cualquier rol y además de lo consultado, estas entidades distintas: 7 personas, 2 cargos, 1 obras (no todas son lo que se pregunta). Las más frecuentes, con su número de afirmaciones: Gabriela Mistral (2), Ministro del Interior (1), Ministro de Justicia e Instrucción Pública (1), Tótila Albert (1), Los doce puntos para la juventud (1), Elena Caffarena (1), Salvador Allende (1), Pablo Neruda (1), Luis Orrego Luco (1), Marta Brunet (1).\n[1] nombrar {sujeto: Pedro Aguirre Cerda, objeto: Gabriela Mistral}, 1918 — «Gabriela Mistral (1889-1957)»\n[2] ser designado {sujeto: Pedro Aguirre Cerda, objeto: Ministro de Justicia e Instrucción Pública}, 1918 — «Pedro Aguirre Cerda (1879-1941)»\n[3] pedir a {sujeto: Pedro Aguirre Cerda, objeto: Luis Orrego Luco}, 1919 — «Luis Orrego Luco (1866-1948)»\n[4] ser designado {sujeto: Pedro Aguirre Cerda, objeto: Ministro del Interior}, 1924 — «Pedro Aguirre Cerda (1879-1941)»\n[5] proponer {sujeto: Pedro Aguirre Cerda, objeto: «el Estado debía redistribuir las tierras improductivas»}, 1929 — «Pedro Aguirre Cerda (1879-1941)»\n[6] proponer {sujeto: Pedro Aguirre Cerda, objeto: «su propio programa de gobierno contemplaba la reforma agraria»}, 1929 — «Pedro Aguirre Cerda (1879-1941)»\n[7] proponer {sujeto: Pedro Aguirre Cerda, objeto: Los doce puntos para la juventud}, 1938 — «Juventud chilena y participación política durante el siglo XX»\n[8] nombrar {sujeto: Pedro Aguirre Cerda, objeto: Salvador Allende}, 1938–1941 — «Salvador Allende Gossens (1908-1973)»\n[9] designar {sujeto: Pedro Aguirre Cerda, objeto: Gabriela Mistral}, 1939 — «Gabriela Mistral (1889-1957)»\n[10] designar {sujeto: Pedro Aguirre Cerda, objeto: Pablo Neruda}, 1939 — «Los refugiados españoles en Chile (1939)»\n[11] nombrar {sujeto: Pedro Aguirre Cerda, objeto: Marta Brunet}, 1939 — «Marta Brunet (1897-1967)»\n[12] nombrar {sujeto: Pedro Aguirre Cerda, objeto: Elena Caffarena}, 1940 — «Elena Caffarena (1903-2003)»\n[13] solicitar a {sujeto: Pedro Aguirre Cerda, objeto: Tótila Albert}, 1941 — «Tótila Albert Schneider (1892-1967)»\nOtras afirmaciones de las mismas entidades, como contexto (30 de 154):\n[14] designar {sujeto: Juan Luis Sanfuentes, objeto: Pedro Aguirre Cerda}, 1918 — «Pedro Aguirre Cerda (1879-1941)»\n[15] designar {sujeto: Arturo Alessandri Palma, objeto: Pedro Aguirre Cerda}, 1924 — «Pedro Aguirre Cerda (1879-1941)»\n[16] desempeñar {sujeto: Pedro Aguirre Cerda, objeto: Ministro de Justicia e Instrucción Pública}, 1918 — «Juan Luis Sanfuentes (1858-1930)»\n[17] ser impulsor de {sujeto: Pedro Aguirre Cerda, objeto: Ley de Instrucción Primaria Obligatoria}, 1918 — «Juan Luis Sanfuentes (1858-1930)»\n[18] escribir a {sujeto: Gabriela Mistral, objeto: Pedro Aguirre Cerda}, dic 1926 — «Gabriela Mistral (1889-1957)»\n[19] plantear {sujeto: Pedro Aguirre Cerda, objeto: «caminos similares para la salida de la crisis»}, 1929–1932 — «El impacto de la Gran Depresión en Chile (1929-1932)»\n[20] promover la traducción de {sujeto: Pedro Aguirre Cerda, objeto: «sus obras»}, 1930–1939 — «Gabriela Mistral (1889-1957)»\n[21] mostrar interés en respaldar la candidatura de {sujeto: Pedro Aguirre Cerda, objeto: Gabriela Mistral}, 1930–1939 — «Gabriela Mistral (1889-1957)»\n[22] ser elegido presidente de {sujeto: Pedro Aguirre Cerda, objeto: Partido Radical}, 1934 — «El Frente Popular (1936-1941)»\n[23] iniciar {sujeto: Pedro Aguirre Cerda, objeto: gobiernos radicales}, 1936 — «Gabriel González Videla (1898-1980)»\n[24] proclamar la candidatura de {sujeto: Frente Popular, objeto: Pedro Aguirre Cerda}, 1936–1938 — «El Frente Popular (1936-1941)»\n[25] ser encabezado por {sujeto: Frente Popular, objeto: Pedro Aguirre Cerda}, 1937–1939 — «Dramaturgia chilena (1900-1950)»\n[26] apoyar {sujeto: Falange Nacional, objeto: Pedro Aguirre Cerda}, 9 mar 1938 — «La Falange Nacional (1891-1957)»\n[27] llevar a {sujeto: Partido Radical, objeto: Pedro Aguirre Cerda}, 15 abr 1938 — «El Frente Popular (1936-1941)»\n[28] ser elegido {sujeto: Pedro Aguirre Cerda}, 15 abr 1938 — «El Frente Popular (1936-1941)»\n[29] apoyar a {sujeto: Carlos Ibáñez del Campo, objeto: Pedro Aguirre Cerda}, 1938 ×2 — «Carlos Ibáñez del Campo (1877-1960)» · «Nacionalismo, fascismo y corporativismo en Chile (1932-1945)»\n[30] asumir el gobierno {sujeto: Pedro Aguirre Cerda}, 1938 — «El Ministerio de Educación y el Estado docente (1927-2006)»\n[31] tener como lema {sujeto: Pedro Aguirre Cerda, objeto: «Gobernar es educar»}, 1938 — «El Ministerio de Educación y el Estado docente (1927-2006)»\n[32] ser candidato de {sujeto: Pedro Aguirre Cerda, objeto: Frente Popular}, 1938 ×4 — «El Partido Radical (1858-1938)» · «Elecciones, sufragio y democracia en Chile (1810-2012)» · «Juventud chilena y participación política durante el siglo XX» …\n[33] ser electo presidente de {sujeto: Pedro Aguirre Cerda, objeto: Chile}, 1938 ×2 — «El Partido Radical (1858-1938)» · «El Partido Socialista de Chile (1932-2010)»\n[34] ser dirigido por {sujeto: Frente Popular, objeto: Pedro Aguirre Cerda}, 1938 — «Generación Literaria de 1938»\n[35] ser derrotado por {sujeto: Juan Antonio Ríos, objeto: Pedro Aguirre Cerda}, 1938 — «Juan Antonio Ríos (1888-1946)»\n[36] declarar electo {sujeto: Congreso Nacional, objeto: Pedro Aguirre Cerda}, 1938 — «Juventud chilena y participación política durante el siglo XX»\n[37] ser encabezado por {sujeto: gobierno del Frente Popular, objeto: Pedro Aguirre Cerda}, 1938–1941 — «Estadio (1941-1982)»\n[38] apoyar {sujeto: Pedro Aguirre Cerda, objeto: «nuevos proyectos de ley»}, 1938–1952 — «El sufragio de las mujeres en Chile (1865-1952)»\n[39] visitar {sujeto: Pedro Aguirre Cerda, objeto: Chillán}, 20 ago 1939 — «Chillán (1580-1939)»\n[40] ser defensor de {sujeto: Pedro Aguirre Cerda, objeto: Premio Nacional de Literatura}, 1940 — «Premio Nacional de Literatura»\n[41] ordenar redactar {sujeto: Pedro Aguirre Cerda, objeto: ley número 7368}, 1940 — «Premio Nacional de Literatura»\n[42] llegar a manos de {sujeto: «el pre-proyecto de ley», objeto: Pedro Aguirre Cerda}, 1940 — «Premio Nacional de Literatura»\n[43] solicitar la inauguración de {sujeto: Pedro Aguirre Cerda, objeto: El vuelo del genio}, 1941 — «Tótila Albert Schneider (1892-1967)»",
+   "raw": "{\"respuesta\": \"Según el grafo, Pedro Aguirre Cerda nombró o designó a Gabriela Mistral en 1918 y nuevamente en 1939 [1][9], a Salvador Allende entre 1938 y 1941 [8], a Pablo Neruda en 1939 [10], a Marta Brunet en 1939 [11] y a Elena Caffarena en 1940 [12]. Además, en 1919 pidió algo a Luis Orrego Luco [3] y en 1941 solicitó a Tótila Albert la inauguración de la obra El vuelo del genio [13][43]. Las afirmaciones no indican los cargos exactos en la mayoría de estos casos. Cabe señalar que también él mismo fue designado ministro de Justicia e Instrucción Pública en 1918 y ministro del Interior en 1924 [2][4][14][15].\", \"en_grafo\": true}"
+  }
+ ],
+ "steps": [
+  {
+   "round": 1,
+   "plan": {
+    "consultas": [
+     {
+      "entidades": [
+       {
+        "id": "E1",
+        "rol": "sujeto"
+       }
+      ],
+      "modo": "todas",
+      "predicados": [
+       "nombrar",
+       "designar",
+       "nombrar director",
+       "proponer",
+       "solicitar a"
+      ],
+      "desde": null,
+      "hasta": null,
+      "palabras": "",
+      "tipo_participante": null
+     }
+    ],
+    "ver_antes": false
+   },
+   "queries": [
+    {
+     "levels": [
+      {
+       "name": "como se planteó",
+       "title": "Pedro Aguirre Cerda (sujeto) · «ser nombrado» o «proponer» o «designar» o «solicitar a»",
+       "url": "/explorar?e=e_e76a6a4ae998~sujeto&p=p_aba1c00c537a&p=p_6a66d6c3d696&p=p_8f77ae06ca75&p=p_d7d504332750",
+       "total": 13,
+       "minisites": 9,
+       "years": [
+        1918,
+        1941
+       ],
+       "top_entities": [
+        {
+         "key": "e_0aaf67b5ace7",
+         "name": "Gabriela Mistral",
+         "type": "PERSON",
+         "n": 2
+        },
+        {
+         "key": "e_2e1400214302",
+         "name": "Ministro del Interior",
+         "type": "ROLE",
+         "n": 1
+        },
+        {
+         "key": "e_6830f4c94981",
+         "name": "Ministro de Justicia e Instrucción Pública",
+         "type": "ROLE",
+         "n": 1
+        },
+        {
+         "key": "e_9675f7d19f70",
+         "name": "Tótila Albert",
+         "type": "PERSON",
+         "n": 1
+        },
+        {
+         "key": "e_ad2469d7b75b",
+         "name": "Los doce puntos para la juventud",
+         "type": "WORK",
+         "n": 1
+        },
+        {
+         "key": "e_b8f1ddf8b440",
+         "name": "Elena Caffarena",
+         "type": "PERSON",
+         "n": 1
+        },
+        {
+         "key": "e_b9ea386d3944",
+         "name": "Salvador Allende",
+         "type": "PERSON",
+         "n": 1
+        },
+        {
+         "key": "e_c6f79bb3d074",
+         "name": "Pablo Neruda",
+         "type": "PERSON",
+         "n": 1
+        },
+        {
+         "key": "e_d57f71d22381",
+         "name": "Luis Orrego Luco",
+         "type": "PERSON",
+         "n": 1
+        },
+        {
+         "key": "e_f6c9176812c8",
+         "name": "Marta Brunet",
+         "type": "PERSON",
+         "n": 1
+        }
+       ],
+       "distinct": {
+        "PERSON": 7,
+        "ROLE": 2,
+        "WORK": 1
+       },
+       "bridges": null
+      },
+      {
+       "name": "sin fijar los roles",
+       "title": "Pedro Aguirre Cerda · «ser nombrado» o «proponer» o «designar» o «solicitar a»",
+       "url": "/explorar?e=e_e76a6a4ae998&p=p_aba1c00c537a&p=p_6a66d6c3d696&p=p_8f77ae06ca75&p=p_d7d504332750",
+       "total": 15,
+       "minisites": 9,
+       "years": [
+        1918,
+        1941
+       ],
+       "top_entities": [
+        {
+         "key": "e_0aaf67b5ace7",
+         "name": "Gabriela Mistral",
+         "type": "PERSON",
+         "n": 2
+        },
+        {
+         "key": "e_1d6efc515d2c",
+         "name": "Arturo Alessandri Palma",
+         "type": "PERSON",
+         "n": 1
+        },
+        {
+         "key": "e_2e1400214302",
+         "name": "Ministro del Interior",
+         "type": "ROLE",
+         "n": 1
+        },
+        {
+         "key": "e_6830f4c94981",
+         "name": "Ministro de Justicia e Instrucción Pública",
+         "type": "ROLE",
+         "n": 1
+        },
+        {
+         "key": "e_9675f7d19f70",
+         "name": "Tótila Albert",
+         "type": "PERSON",
+         "n": 1
+        },
+        {
+         "key": "e_ad2469d7b75b",
+         "name": "Los doce puntos para la juventud",
+         "type": "WORK",
+         "n": 1
+        },
+        {
+         "key": "e_b8f1ddf8b440",
+         "name": "Elena Caffarena",
+         "type": "PERSON",
+         "n": 1
+        },
+        {
+         "key": "e_b9ea386d3944",
+         "name": "Salvador Allende",
+         "type": "PERSON",
+         "n": 1
+        },
+        {
+         "key": "e_c6f79bb3d074",
+         "name": "Pablo Neruda",
+         "type": "PERSON",
+         "n": 1
+        },
+        {
+         "key": "e_d57f71d22381",
+         "name": "Luis Orrego Luco",
+         "type": "PERSON",
+         "n": 1
+        },
+        {
+         "key": "e_e2a0a0aef8d0",
+         "name": "Juan Luis Sanfuentes",
+         "type": "PERSON",
+         "n": 1
+        },
+        {
+         "key": "e_f6c9176812c8",
+         "name": "Marta Brunet",
+         "type": "PERSON",
+         "n": 1
+        }
+       ],
+       "distinct": {
+        "PERSON": 9,
+        "ROLE": 2,
+        "WORK": 1
+       },
+       "bridges": null
+      },
+      {
+       "name": "todo lo de estas entidades",
+       "title": "Pedro Aguirre Cerda",
+       "url": "/explorar?e=e_e76a6a4ae998",
+       "total": 154,
+       "minisites": 45,
+       "years": [
+        1879,
+        1950
+       ],
+       "top_entities": [
+        {
+         "key": "e_fefa0102d749",
+         "name": "Frente Popular",
+         "type": "ORG",
+         "n": 21
+        },
+        {
+         "key": "e_0aaf67b5ace7",
+         "name": "Gabriela Mistral",
+         "type": "PERSON",
+         "n": 6
+        },
+        {
+         "key": "e_10e2fe394047",
+         "name": "Carlos Ibáñez del Campo",
+         "type": "PERSON",
+         "n": 5
+        },
+        {
+         "key": "e_65051a2c090a",
+         "name": "Chile",
+         "type": "PLACE",
+         "n": 4
+        },
+        {
+         "key": "e_c3b52a90d5de",
+         "name": "Partido Radical",
+         "type": "ORG",
+         "n": 4
+        },
+        {
+         "key": "e_ba239fd2943f",
+         "name": "Juan Antonio Ríos",
+         "type": "PERSON",
+         "n": 3
+        },
+        {
+         "key": "e_0248e52bda4d",
+         "name": "Europa",
+         "type": "PLACE",
+         "n": 2
+        },
+        {
+         "key": "e_06882b115c73",
+         "name": "Corporación de Fomento de la Producción",
+         "type": "ORG",
+         "n": 2
+        },
+        {
+         "key": "e_2e1400214302",
+         "name": "Ministro del Interior",
+         "type": "ROLE",
+         "n": 2
+        },
+        {
+         "key": "e_37f619265c71",
+         "name": "gobierno de Pedro Aguirre Cerda",
+         "type": "EVENT",
+         "n": 2
+        },
+        {
+         "key": "e_436ec446f0a0",
+         "name": "Gustavo Ross Santa María",
+         "type": "PERSON",
+         "n": 2
+        },
+        {
+         "key": "e_68261cf8ecf9",
+         "name": "Universidad de Chile",
+         "type": "ORG",
+         "n": 2
+        },
+        {
+         "key": "e_6830f4c94981",
+         "name": "Ministro de Justicia e Instrucción Pública",
+         "type": "ROLE",
+         "n": 2
+        },
+        {
+         "key": "e_76e093bd7d00",
+         "name": "Premio Nacional de Literatura",
+         "type": "OTHER",
+         "n": 2
+        },
+        {
+         "key": "e_9675f7d19f70",
+         "name": "Tótila Albert",
+         "type": "PERSON",
+         "n": 2
+        }
+       ],
+       "distinct": {
+        "ORG": 16,
+        "PERSON": 14,
+        "EVENT": 10,
+        "WORK": 6,
+        "OTHER": 5,
+        "PLACE": 5,
+        "ROLE": 4
+       },
+       "bridges": null
+      }
+     ],
+     "unresolved": [],
+     "found": 154
+    }
+   ]
+  }
+ ],
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "Pedro Aguirre Cerda"
+  ],
+  "desde": null,
+  "hasta": null,
+  "tipo": "lista"
+ },
+ "linked": [
+  {
+   "mention": "Pedro Aguirre Cerda",
+   "how": "nombre",
+   "candidates": [
+    {
+     "handle": "E1",
+     "key": "e_e76a6a4ae998",
+     "name": "Pedro Aguirre Cerda",
+     "type": "PERSON",
+     "statements": 154,
+     "minisites": 45,
+     "years": [
+      1879,
+      1950
+     ],
+     "description": "Parlamentario chileno que pidió nombrar a Gabriela Mistral directora en Los Andes; luego presidente de Chile."
+    },
+    {
+     "handle": "E2",
+     "key": "e_37f619265c71",
+     "name": "gobierno de Pedro Aguirre Cerda",
+     "type": "EVENT",
+     "statements": 20,
+     "minisites": 9,
+     "years": [
+      1938,
+      1940
+     ],
+     "description": "Gobierno de Chile durante el cual Opazo fue nombrado fotógrafo oficial."
+    },
+    {
+     "handle": "E3",
+     "key": "e_f379a27821a1",
+     "name": "Campaña presidencial de Pedro Aguirre Cerda \"Pan, techo y abrigo\"",
+     "type": "EVENT",
+     "statements": 2,
+     "minisites": 1,
+     "years": [
+      1938,
+      1938
+     ],
+     "description": "Campaña presidencial de 1938 de Pedro Aguirre Cerda."
+    }
+   ]
+  }
+ ],
+ "missing": [],
+ "handles": {
+  "E1": "e_e76a6a4ae998",
+  "E2": "e_37f619265c71",
+  "E3": "e_f379a27821a1"
+ },
+ "read_rows": 43,
+ "queries": [
+  {
+   "label": "C1",
+   "own_level": 0,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Pedro Aguirre Cerda (sujeto) · «ser nombrado» o «proponer» o «designar» o «solicitar a»",
+     "url": "/explorar?e=e_e76a6a4ae998~sujeto&p=p_aba1c00c537a&p=p_6a66d6c3d696&p=p_8f77ae06ca75&p=p_d7d504332750",
+     "total": 13,
+     "minisites": 9,
+     "years": [
+      1918,
+      1941
+     ],
+     "top_entities": [
+      {
+       "key": "e_0aaf67b5ace7",
+       "name": "Gabriela Mistral",
+       "type": "PERSON",
+       "n": 2
+      },
+      {
+       "key": "e_2e1400214302",
+       "name": "Ministro del Interior",
+       "type": "ROLE",
+       "n": 1
+      },
+      {
+       "key": "e_6830f4c94981",
+       "name": "Ministro de Justicia e Instrucción Pública",
+       "type": "ROLE",
+       "n": 1
+      },
+      {
+       "key": "e_9675f7d19f70",
+       "name": "Tótila Albert",
+       "type": "PERSON",
+       "n": 1
+      },
+      {
+       "key": "e_ad2469d7b75b",
+       "name": "Los doce puntos para la juventud",
+       "type": "WORK",
+       "n": 1
+      },
+      {
+       "key": "e_b8f1ddf8b440",
+       "name": "Elena Caffarena",
+       "type": "PERSON",
+       "n": 1
+      },
+      {
+       "key": "e_b9ea386d3944",
+       "name": "Salvador Allende",
+       "type": "PERSON",
+       "n": 1
+      },
+      {
+       "key": "e_c6f79bb3d074",
+       "name": "Pablo Neruda",
+       "type": "PERSON",
+       "n": 1
+      },
+      {
+       "key": "e_d57f71d22381",
+       "name": "Luis Orrego Luco",
+       "type": "PERSON",
+       "n": 1
+      },
+      {
+       "key": "e_f6c9176812c8",
+       "name": "Marta Brunet",
+       "type": "PERSON",
+       "n": 1
+      }
+     ],
+     "distinct": {
+      "PERSON": 7,
+      "ROLE": 2,
+      "WORK": 1
+     },
+     "bridges": null
+    },
+    {
+     "name": "sin fijar los roles",
+     "title": "Pedro Aguirre Cerda · «ser nombrado» o «proponer» o «designar» o «solicitar a»",
+     "url": "/explorar?e=e_e76a6a4ae998&p=p_aba1c00c537a&p=p_6a66d6c3d696&p=p_8f77ae06ca75&p=p_d7d504332750",
+     "total": 15,
+     "minisites": 9,
+     "years": [
+      1918,
+      1941
+     ],
+     "top_entities": [
+      {
+       "key": "e_0aaf67b5ace7",
+       "name": "Gabriela Mistral",
+       "type": "PERSON",
+       "n": 2
+      },
+      {
+       "key": "e_1d6efc515d2c",
+       "name": "Arturo Alessandri Palma",
+       "type": "PERSON",
+       "n": 1
+      },
+      {
+       "key": "e_2e1400214302",
+       "name": "Ministro del Interior",
+       "type": "ROLE",
+       "n": 1
+      },
+      {
+       "key": "e_6830f4c94981",
+       "name": "Ministro de Justicia e Instrucción Pública",
+       "type": "ROLE",
+       "n": 1
+      },
+      {
+       "key": "e_9675f7d19f70",
+       "name": "Tótila Albert",
+       "type": "PERSON",
+       "n": 1
+      },
+      {
+       "key": "e_ad2469d7b75b",
+       "name": "Los doce puntos para la juventud",
+       "type": "WORK",
+       "n": 1
+      },
+      {
+       "key": "e_b8f1ddf8b440",
+       "name": "Elena Caffarena",
+       "type": "PERSON",
+       "n": 1
+      },
+      {
+       "key": "e_b9ea386d3944",
+       "name": "Salvador Allende",
+       "type": "PERSON",
+       "n": 1
+      },
+      {
+       "key": "e_c6f79bb3d074",
+       "name": "Pablo Neruda",
+       "type": "PERSON",
+       "n": 1
+      },
+      {
+       "key": "e_d57f71d22381",
+       "name": "Luis Orrego Luco",
+       "type": "PERSON",
+       "n": 1
+      },
+      {
+       "key": "e_e2a0a0aef8d0",
+       "name": "Juan Luis Sanfuentes",
+       "type": "PERSON",
+       "n": 1
+      },
+      {
+       "key": "e_f6c9176812c8",
+       "name": "Marta Brunet",
+       "type": "PERSON",
+       "n": 1
+      }
+     ],
+     "distinct": {
+      "PERSON": 9,
+      "ROLE": 2,
+      "WORK": 1
+     },
+     "bridges": null
+    },
+    {
+     "name": "todo lo de estas entidades",
+     "title": "Pedro Aguirre Cerda",
+     "url": "/explorar?e=e_e76a6a4ae998",
+     "total": 154,
+     "minisites": 45,
+     "years": [
+      1879,
+      1950
+     ],
+     "top_entities": [
+      {
+       "key": "e_fefa0102d749",
+       "name": "Frente Popular",
+       "type": "ORG",
+       "n": 21
+      },
+      {
+       "key": "e_0aaf67b5ace7",
+       "name": "Gabriela Mistral",
+       "type": "PERSON",
+       "n": 6
+      },
+      {
+       "key": "e_10e2fe394047",
+       "name": "Carlos Ibáñez del Campo",
+       "type": "PERSON",
+       "n": 5
+      },
+      {
+       "key": "e_65051a2c090a",
+       "name": "Chile",
+       "type": "PLACE",
+       "n": 4
+      },
+      {
+       "key": "e_c3b52a90d5de",
+       "name": "Partido Radical",
+       "type": "ORG",
+       "n": 4
+      },
+      {
+       "key": "e_ba239fd2943f",
+       "name": "Juan Antonio Ríos",
+       "type": "PERSON",
+       "n": 3
+      },
+      {
+       "key": "e_0248e52bda4d",
+       "name": "Europa",
+       "type": "PLACE",
+       "n": 2
+      },
+      {
+       "key": "e_06882b115c73",
+       "name": "Corporación de Fomento de la Producción",
+       "type": "ORG",
+       "n": 2
+      },
+      {
+       "key": "e_2e1400214302",
+       "name": "Ministro del Interior",
+       "type": "ROLE",
+       "n": 2
+      },
+      {
+       "key": "e_37f619265c71",
+       "name": "gobierno de Pedro Aguirre Cerda",
+       "type": "EVENT",
+       "n": 2
+      },
+      {
+       "key": "e_436ec446f0a0",
+       "name": "Gustavo Ross Santa María",
+       "type": "PERSON",
+       "n": 2
+      },
+      {
+       "key": "e_68261cf8ecf9",
+       "name": "Universidad de Chile",
+       "type": "ORG",
+       "n": 2
+      },
+      {
+       "key": "e_6830f4c94981",
+       "name": "Ministro de Justicia e Instrucción Pública",
+       "type": "ROLE",
+       "n": 2
+      },
+      {
+       "key": "e_76e093bd7d00",
+       "name": "Premio Nacional de Literatura",
+       "type": "OTHER",
+       "n": 2
+      },
+      {
+       "key": "e_9675f7d19f70",
+       "name": "Tótila Albert",
+       "type": "PERSON",
+       "n": 2
+      }
+     ],
+     "distinct": {
+      "ORG": 16,
+      "PERSON": 14,
+      "EVENT": 10,
+      "WORK": 6,
+      "OTHER": 5,
+      "PLACE": 5,
+      "ROLE": 4
+     },
+     "bridges": null
+    }
+   ],
+   "read": 43,
+   "own_rows": 13,
+   "entities": [
+    "e_e76a6a4ae998"
+   ]
+  }
+ ],
+ "context": "Pregunta: «¿A quiénes nombró Pedro Aguirre Cerda en algún cargo?»\n\n[C1] Consulta 1: Pedro Aguirre Cerda (sujeto) · «ser nombrado» o «proponer» o «designar» o «solicitar a». La base de datos cuenta 13 afirmaciones de 9 minisitios, entre 1918 y 1941.\nEn ellas participan, en cualquier rol y además de lo consultado, estas entidades distintas: 7 personas, 2 cargos, 1 obras (no todas son lo que se pregunta). Las más frecuentes, con su número de afirmaciones: Gabriela Mistral (2), Ministro del Interior (1), Ministro de Justicia e Instrucción Pública (1), Tótila Albert (1), Los doce puntos para la juventud (1), Elena Caffarena (1), Salvador Allende (1), Pablo Neruda (1), Luis Orrego Luco (1), Marta Brunet (1).\n[1] nombrar {sujeto: Pedro Aguirre Cerda, objeto: Gabriela Mistral}, 1918 — «Gabriela Mistral (1889-1957)»\n[2] ser designado {sujeto: Pedro Aguirre Cerda, objeto: Ministro de Justicia e Instrucción Pública}, 1918 — «Pedro Aguirre Cerda (1879-1941)»\n[3] pedir a {sujeto: Pedro Aguirre Cerda, objeto: Luis Orrego Luco}, 1919 — «Luis Orrego Luco (1866-1948)»\n[4] ser designado {sujeto: Pedro Aguirre Cerda, objeto: Ministro del Interior}, 1924 — «Pedro Aguirre Cerda (1879-1941)»\n[5] proponer {sujeto: Pedro Aguirre Cerda, objeto: «el Estado debía redistribuir las tierras improductivas»}, 1929 — «Pedro Aguirre Cerda (1879-1941)»\n[6] proponer {sujeto: Pedro Aguirre Cerda, objeto: «su propio programa de gobierno contemplaba la reforma agraria»}, 1929 — «Pedro Aguirre Cerda (1879-1941)»\n[7] proponer {sujeto: Pedro Aguirre Cerda, objeto: Los doce puntos para la juventud}, 1938 — «Juventud chilena y participación política durante el siglo XX»\n[8] nombrar {sujeto: Pedro Aguirre Cerda, objeto: Salvador Allende}, 1938–1941 — «Salvador Allende Gossens (1908-1973)»\n[9] designar {sujeto: Pedro Aguirre Cerda, objeto: Gabriela Mistral}, 1939 — «Gabriela Mistral (1889-1957)»\n[10] designar {sujeto: Pedro Aguirre Cerda, objeto: Pablo Neruda}, 1939 — «Los refugiados españoles en Chile (1939)»\n[11] nombrar {sujeto: Pedro Aguirre Cerda, objeto: Marta Brunet}, 1939 — «Marta Brunet (1897-1967)»\n[12] nombrar {sujeto: Pedro Aguirre Cerda, objeto: Elena Caffarena}, 1940 — «Elena Caffarena (1903-2003)»\n[13] solicitar a {sujeto: Pedro Aguirre Cerda, objeto: Tótila Albert}, 1941 — «Tótila Albert Schneider (1892-1967)»\nOtras afirmaciones de las mismas entidades, como contexto (30 de 154):\n[14] designar {sujeto: Juan Luis Sanfuentes, objeto: Pedro Aguirre Cerda}, 1918 — «Pedro Aguirre Cerda (1879-1941)»\n[15] designar {sujeto: Arturo Alessandri Palma, objeto: Pedro Aguirre Cerda}, 1924 — «Pedro Aguirre Cerda (1879-1941)»\n[16] desempeñar {sujeto: Pedro Aguirre Cerda, objeto: Ministro de Justicia e Instrucción Pública}, 1918 — «Juan Luis Sanfuentes (1858-1930)»\n[17] ser impulsor de {sujeto: Pedro Aguirre Cerda, objeto: Ley de Instrucción Primaria Obligatoria}, 1918 — «Juan Luis Sanfuentes (1858-1930)»\n[18] escribir a {sujeto: Gabriela Mistral, objeto: Pedro Aguirre Cerda}, dic 1926 — «Gabriela Mistral (1889-1957)»\n[19] plantear {sujeto: Pedro Aguirre Cerda, objeto: «caminos similares para la salida de la crisis»}, 1929–1932 — «El impacto de la Gran Depresión en Chile (1929-1932)»\n[20] promover la traducción de {sujeto: Pedro Aguirre Cerda, objeto: «sus obras»}, 1930–1939 — «Gabriela Mistral (1889-1957)»\n[21] mostrar interés en respaldar la candidatura de {sujeto: Pedro Aguirre Cerda, objeto: Gabriela Mistral}, 1930–1939 — «Gabriela Mistral (1889-1957)»\n[22] ser elegido presidente de {sujeto: Pedro Aguirre Cerda, objeto: Partido Radical}, 1934 — «El Frente Popular (1936-1941)»\n[23] iniciar {sujeto: Pedro Aguirre Cerda, objeto: gobiernos radicales}, 1936 — «Gabriel González Videla (1898-1980)»\n[24] proclamar la candidatura de {sujeto: Frente Popular, objeto: Pedro Aguirre Cerda}, 1936–1938 — «El Frente Popular (1936-1941)»\n[25] ser encabezado por {sujeto: Frente Popular, objeto: Pedro Aguirre Cerda}, 1937–1939 — «Dramaturgia chilena (1900-1950)»\n[26] apoyar {sujeto: Falange Nacional, objeto: Pedro Aguirre Cerda}, 9 mar 1938 — «La Falange Nacional (1891-1957)»\n[27] llevar a {sujeto: Partido Radical, objeto: Pedro Aguirre Cerda}, 15 abr 1938 — «El Frente Popular (1936-1941)»\n[28] ser elegido {sujeto: Pedro Aguirre Cerda}, 15 abr 1938 — «El Frente Popular (1936-1941)»\n[29] apoyar a {sujeto: Carlos Ibáñez del Campo, objeto: Pedro Aguirre Cerda}, 1938 ×2 — «Carlos Ibáñez del Campo (1877-1960)» · «Nacionalismo, fascismo y corporativismo en Chile (1932-1945)»\n[30] asumir el gobierno {sujeto: Pedro Aguirre Cerda}, 1938 — «El Ministerio de Educación y el Estado docente (1927-2006)»\n[31] tener como lema {sujeto: Pedro Aguirre Cerda, objeto: «Gobernar es educar»}, 1938 — «El Ministerio de Educación y el Estado docente (1927-2006)»\n[32] ser candidato de {sujeto: Pedro Aguirre Cerda, objeto: Frente Popular}, 1938 ×4 — «El Partido Radical (1858-1938)» · «Elecciones, sufragio y democracia en Chile (1810-2012)» · «Juventud chilena y participación política durante el siglo XX» …\n[33] ser electo presidente de {sujeto: Pedro Aguirre Cerda, objeto: Chile}, 1938 ×2 — «El Partido Radical (1858-1938)» · «El Partido Socialista de Chile (1932-2010)»\n[34] ser dirigido por {sujeto: Frente Popular, objeto: Pedro Aguirre Cerda}, 1938 — «Generación Literaria de 1938»\n[35] ser derrotado por {sujeto: Juan Antonio Ríos, objeto: Pedro Aguirre Cerda}, 1938 — «Juan Antonio Ríos (1888-1946)»\n[36] declarar electo {sujeto: Congreso Nacional, objeto: Pedro Aguirre Cerda}, 1938 — «Juventud chilena y participación política durante el siglo XX»\n[37] ser encabezado por {sujeto: gobierno del Frente Popular, objeto: Pedro Aguirre Cerda}, 1938–1941 — «Estadio (1941-1982)»\n[38] apoyar {sujeto: Pedro Aguirre Cerda, objeto: «nuevos proyectos de ley»}, 1938–1952 — «El sufragio de las mujeres en Chile (1865-1952)»\n[39] visitar {sujeto: Pedro Aguirre Cerda, objeto: Chillán}, 20 ago 1939 — «Chillán (1580-1939)»\n[40] ser defensor de {sujeto: Pedro Aguirre Cerda, objeto: Premio Nacional de Literatura}, 1940 — «Premio Nacional de Literatura»\n[41] ordenar redactar {sujeto: Pedro Aguirre Cerda, objeto: ley número 7368}, 1940 — «Premio Nacional de Literatura»\n[42] llegar a manos de {sujeto: «el pre-proyecto de ley», objeto: Pedro Aguirre Cerda}, 1940 — «Premio Nacional de Literatura»\n[43] solicitar la inauguración de {sujeto: Pedro Aguirre Cerda, objeto: El vuelo del genio}, 1941 — «Tótila Albert Schneider (1892-1967)»",
+ "answer": "Según el grafo, Pedro Aguirre Cerda nombró o designó a Gabriela Mistral en 1918 y nuevamente en 1939 [1][9], a Salvador Allende entre 1938 y 1941 [8], a Pablo Neruda en 1939 [10], a Marta Brunet en 1939 [11] y a Elena Caffarena en 1940 [12]. Además, en 1919 pidió algo a Luis Orrego Luco [3] y en 1941 solicitó a Tótila Albert la inauguración de la obra El vuelo del genio [13][43]. Las afirmaciones no indican los cargos exactos en la mayoría de estos casos. Cabe señalar que también él mismo fue designado ministro de Justicia e Instrucción Pública en 1918 y ministro del Interior en 1924 [2][4][14][15].",
+ "in_graph": true,
+ "check": {
+  "text": "Según el grafo, Pedro Aguirre Cerda nombró o designó a Gabriela Mistral en 1918 y nuevamente en 1939 [1][9], a Salvador Allende entre 1938 y 1941 [8], a Pablo Neruda en 1939 [10], a Marta Brunet en 1939 [11] y a Elena Caffarena en 1940 [12]. Además, en 1919 pidió algo a Luis Orrego Luco [3] y en 1941 solicitó a Tótila Albert la inauguración de la obra El vuelo del genio [13][43]. Las afirmaciones no indican los cargos exactos en la mayoría de estos casos. Cabe señalar que también él mismo fue designado ministro de Justicia e Instrucción Pública en 1918 y ministro del Interior en 1924 [2][4][14][15].",
+  "sentences": [
+   {
+    "text": "Según el grafo, Pedro Aguirre Cerda nombró o designó a Gabriela Mistral en 1918 y nuevamente en 1939 [1][9], a Salvador Allende entre 1938 y 1941 [8], a Pablo Neruda en 1939 [10], a Marta Brunet en 1939 [11] y a Elena Caffarena en 1940 [12].",
+    "cites": [
+     1,
+     9,
+     8,
+     10,
+     11,
+     12
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "Además, en 1919 pidió algo a Luis Orrego Luco [3] y en 1941 solicitó a Tótila Albert la inauguración de la obra El vuelo del genio [13][43].",
+    "cites": [
+     3,
+     13,
+     43
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "Las afirmaciones no indican los cargos exactos en la mayoría de estos casos.",
+    "cites": [],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "Cabe señalar que también él mismo fue designado ministro de Justicia e Instrucción Pública en 1918 y ministro del Interior en 1924 [2][4][14][15].",
+    "cites": [
+     2,
+     4,
+     14,
+     15
+    ],
+    "queries": [],
+    "flags": []
+   }
+  ],
+  "cited": [
+   1,
+   9,
+   8,
+   10,
+   11,
+   12,
+   3,
+   13,
+   43,
+   2,
+   4,
+   14,
+   15
+  ],
+  "queries_cited": [],
+  "dropped": [],
+  "unsupported": 0,
+  "unknown_words": [
+   "exactos"
+  ]
+ },
+ "rows": [
+  {
+   "n": 1,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_4081a677cda9"
+   ],
+   "notation": "nombrar {sujeto: Pedro Aguirre Cerda, objeto: Gabriela Mistral}, 1918",
+   "sources": [
+    "Gabriela Mistral (1889-1957)"
+   ],
+   "sentences": [
+    "1918\nPedro Aguirre Cerda nombra a Gabriela Mistral profesora de Castellano y Directora del Liceo de Punta Arenas, donde permanece hasta abril de 1919."
+   ],
+   "statement": {
+    "id": "s_4081a677cda9",
+    "tier": "periodo",
+    "predicate": "nombrar",
+    "predicate_text": "nombra",
+    "canonical": "p_aba1c00c537a",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     }
+    ],
+    "time": {
+     "value": "1918",
+     "kind": "year",
+     "start": "1918-01-01",
+     "end": "1918-12-31",
+     "explicit": true
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "cronologia",
+    "unit": 57,
+    "char_start": 2673,
+    "char_end": 2823,
+    "sentence": "1918\nPedro Aguirre Cerda nombra a Gabriela Mistral profesora de Castellano y Directora del Liceo de Punta Arenas, donde permanece hasta abril de 1919.",
+    "level": 0
+   }
+  },
+  {
+   "n": 2,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_fb92c238f15b"
+   ],
+   "notation": "ser designado {sujeto: Pedro Aguirre Cerda, objeto: Ministro de Justicia e Instrucción Pública}, 1918",
+   "sources": [
+    "Pedro Aguirre Cerda (1879-1941)"
+   ],
+   "sentences": [
+    "1918\nEs nombrado ministro de Justicia e Instrucción Pública por el Presidente Juan Luis Sanfuentes."
+   ],
+   "statement": {
+    "id": "s_fb92c238f15b",
+    "tier": "periodo",
+    "predicate": "ser designado",
+    "predicate_text": "Es nombrado",
+    "canonical": "p_aba1c00c537a",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_6830f4c94981",
+      "as": "ministro de Justicia e Instrucción Pública"
+     }
+    ],
+    "time": {
+     "value": "1918",
+     "kind": "year",
+     "start": "1918-01-01",
+     "end": "1918-12-31",
+     "explicit": true
+    },
+    "stem": "Pedro Aguirre Cerda (1879-1941)",
+    "title": "Pedro Aguirre Cerda (1879-1941)",
+    "part": "cronologia",
+    "unit": 23,
+    "char_start": 76,
+    "char_end": 175,
+    "sentence": "1918\nEs nombrado ministro de Justicia e Instrucción Pública por el Presidente Juan Luis Sanfuentes.",
+    "level": 0
+   }
+  },
+  {
+   "n": 3,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_bab7c4de5ce2"
+   ],
+   "notation": "pedir a {sujeto: Pedro Aguirre Cerda, objeto: Luis Orrego Luco}, 1919",
+   "sources": [
+    "Luis Orrego Luco (1866-1948)"
+   ],
+   "sentences": [
+    "1919\nRealiza una gira por el sur del país, para evaluar y remediar las necesidades de esa región. A pedido de su colega parlamentario; Pedro Aguirre Cerda, nombra directora del colegio de la ciudad de Los Andes a la poeta Gabriela Mistral. Su obra más destacada, sin embargo, fue la promulgación de la \"Ley de Instrucción Primaria Obligatoria\""
+   ],
+   "statement": {
+    "id": "s_bab7c4de5ce2",
+    "tier": "periodo",
+    "predicate": "pedir a",
+    "predicate_text": "A pedido de su colega parlamentario; Pedro Aguirre Cerda",
+    "canonical": "p_d7d504332750",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_d57f71d22381",
+      "as": "Luis Orrego Luco"
+     }
+    ],
+    "time": {
+     "value": "1919",
+     "kind": "year",
+     "start": "1919-01-01",
+     "end": "1919-12-31",
+     "explicit": true
+    },
+    "stem": "Luis Orrego Luco (1866-1948)",
+    "title": "Luis Orrego Luco (1866-1948)",
+    "part": "cronologia",
+    "unit": 42,
+    "char_start": 4017,
+    "char_end": 4360,
+    "sentence": "1919\nRealiza una gira por el sur del país, para evaluar y remediar las necesidades de esa región. A pedido de su colega parlamentario; Pedro Aguirre Cerda, nombra directora del colegio de la ciudad de Los Andes a la poeta Gabriela Mistral. Su obra más destacada, sin embargo, fue la promulgación de la \"Ley de Instrucción Primaria Obligatoria\"",
+    "level": 0
+   }
+  },
+  {
+   "n": 4,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_fd91ce55c316"
+   ],
+   "notation": "ser designado {sujeto: Pedro Aguirre Cerda, objeto: Ministro del Interior}, 1924",
+   "sources": [
+    "Pedro Aguirre Cerda (1879-1941)"
+   ],
+   "sentences": [
+    "1924\nEs nombrado ministro del Interior por el Presidente Arturo Alessandri Palma."
+   ],
+   "statement": {
+    "id": "s_fd91ce55c316",
+    "tier": "periodo",
+    "predicate": "ser designado",
+    "predicate_text": "Es nombrado",
+    "canonical": "p_aba1c00c537a",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_2e1400214302",
+      "as": "ministro del Interior"
+     }
+    ],
+    "time": {
+     "value": "1924",
+     "kind": "year",
+     "start": "1924-01-01",
+     "end": "1924-12-31",
+     "explicit": true
+    },
+    "stem": "Pedro Aguirre Cerda (1879-1941)",
+    "title": "Pedro Aguirre Cerda (1879-1941)",
+    "part": "cronologia",
+    "unit": 26,
+    "char_start": 380,
+    "char_end": 461,
+    "sentence": "1924\nEs nombrado ministro del Interior por el Presidente Arturo Alessandri Palma.",
+    "level": 0
+   }
+  },
+  {
+   "n": 5,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_0b10d20445fb"
+   ],
+   "notation": "proponer {sujeto: Pedro Aguirre Cerda, objeto: «el Estado debía redistribuir las tierras improductivas»}, 1929",
+   "sources": [
+    "Pedro Aguirre Cerda (1879-1941)"
+   ],
+   "sentences": [
+    "Referente a este último tema, no obstante haber propuesto en su libro El Problema Agrario (1929) que el Estado debía redistribuir las tierras improductivas y que su propio programa de gobierno contemplaba la reforma agraria, la que nunca llegó a efectuarse en estos años."
+   ],
+   "statement": {
+    "id": "s_0b10d20445fb",
+    "tier": "periodo",
+    "predicate": "proponer",
+    "predicate_text": "haber propuesto",
+    "canonical": "p_6a66d6c3d696",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     },
+     {
+      "role": "objeto",
+      "literal": "el Estado debía redistribuir las tierras improductivas"
+     }
+    ],
+    "time": {
+     "value": "1929",
+     "kind": "year",
+     "start": "1929-01-01",
+     "end": "1929-12-31",
+     "explicit": true
+    },
+    "stem": "Pedro Aguirre Cerda (1879-1941)",
+    "title": "Pedro Aguirre Cerda (1879-1941)",
+    "part": "presentacion",
+    "unit": 10,
+    "char_start": 1835,
+    "char_end": 2106,
+    "sentence": "Referente a este último tema, no obstante haber propuesto en su libro El Problema Agrario (1929) que el Estado debía redistribuir las tierras improductivas y que su propio programa de gobierno contemplaba la reforma agraria, la que nunca llegó a efectuarse en estos años.",
+    "level": 0
+   }
+  },
+  {
+   "n": 6,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_3dafbdf48f51"
+   ],
+   "notation": "proponer {sujeto: Pedro Aguirre Cerda, objeto: «su propio programa de gobierno contemplaba la reforma agraria»}, 1929",
+   "sources": [
+    "Pedro Aguirre Cerda (1879-1941)"
+   ],
+   "sentences": [
+    "Referente a este último tema, no obstante haber propuesto en su libro El Problema Agrario (1929) que el Estado debía redistribuir las tierras improductivas y que su propio programa de gobierno contemplaba la reforma agraria, la que nunca llegó a efectuarse en estos años."
+   ],
+   "statement": {
+    "id": "s_3dafbdf48f51",
+    "tier": "periodo",
+    "predicate": "proponer",
+    "predicate_text": "haber propuesto",
+    "canonical": "p_6a66d6c3d696",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     },
+     {
+      "role": "objeto",
+      "literal": "su propio programa de gobierno contemplaba la reforma agraria"
+     }
+    ],
+    "time": {
+     "value": "1929",
+     "kind": "year",
+     "start": "1929-01-01",
+     "end": "1929-12-31",
+     "explicit": true
+    },
+    "stem": "Pedro Aguirre Cerda (1879-1941)",
+    "title": "Pedro Aguirre Cerda (1879-1941)",
+    "part": "presentacion",
+    "unit": 10,
+    "char_start": 1835,
+    "char_end": 2106,
+    "sentence": "Referente a este último tema, no obstante haber propuesto en su libro El Problema Agrario (1929) que el Estado debía redistribuir las tierras improductivas y que su propio programa de gobierno contemplaba la reforma agraria, la que nunca llegó a efectuarse en estos años.",
+    "level": 0
+   }
+  },
+  {
+   "n": 7,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_936c574da141"
+   ],
+   "notation": "proponer {sujeto: Pedro Aguirre Cerda, objeto: Los doce puntos para la juventud}, 1938",
+   "sources": [
+    "Juventud chilena y participación política durante el siglo XX"
+   ],
+   "sentences": [
+    "1938\nEl Congreso Pleno declara definitivamente electo al candidato del Frente Popular Pedro Aguirre Cerda, quien para su programa de gobierno propuso \"Los doce puntos para la juventud\"."
+   ],
+   "statement": {
+    "id": "s_936c574da141",
+    "tier": "periodo",
+    "predicate": "proponer",
+    "predicate_text": "propuso",
+    "canonical": "p_6a66d6c3d696",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_ad2469d7b75b",
+      "as": "Los doce puntos para la juventud"
+     }
+    ],
+    "time": {
+     "value": "1938",
+     "kind": "year",
+     "start": "1938-01-01",
+     "end": "1938-12-31",
+     "explicit": false
+    },
+    "stem": "Juventud chilena y participación política durante el siglo XX",
+    "title": "Juventud chilena y participación política durante el siglo XX",
+    "part": "cronologia",
+    "unit": 27,
+    "char_start": 608,
+    "char_end": 793,
+    "sentence": "1938\nEl Congreso Pleno declara definitivamente electo al candidato del Frente Popular Pedro Aguirre Cerda, quien para su programa de gobierno propuso \"Los doce puntos para la juventud\".",
+    "level": 0
+   }
+  },
+  {
+   "n": 8,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_d719d2d1cc28"
+   ],
+   "notation": "nombrar {sujeto: Pedro Aguirre Cerda, objeto: Salvador Allende}, 1938–1941",
+   "sources": [
+    "Salvador Allende Gossens (1908-1973)"
+   ],
+   "sentences": [
+    "Participó activamente en la fundación del Frente Popular y fue nombrado Ministro de Salubridad, Previsión y Asistencia Social en el gobierno de Pedro Aguirre Cerda."
+   ],
+   "statement": {
+    "id": "s_d719d2d1cc28",
+    "tier": "periodo",
+    "predicate": "nombrar",
+    "predicate_text": "fue nombrado",
+    "canonical": "p_aba1c00c537a",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_b9ea386d3944",
+      "as": "Salvador Allende"
+     }
+    ],
+    "time": {
+     "value": "1938/1941",
+     "kind": "period",
+     "start": "1938-01-01",
+     "end": "1941-12-31",
+     "explicit": false
+    },
+    "stem": "Salvador Allende Gossens (1908-1973)",
+    "title": "Salvador Allende Gossens (1908-1973)",
+    "part": "presentacion",
+    "unit": 8,
+    "char_start": 960,
+    "char_end": 1124,
+    "sentence": "Participó activamente en la fundación del Frente Popular y fue nombrado Ministro de Salubridad, Previsión y Asistencia Social en el gobierno de Pedro Aguirre Cerda.",
+    "level": 0
+   }
+  },
+  {
+   "n": 9,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_f89241764636"
+   ],
+   "notation": "designar {sujeto: Pedro Aguirre Cerda, objeto: Gabriela Mistral}, 1939",
+   "sources": [
+    "Gabriela Mistral (1889-1957)"
+   ],
+   "sentences": [
+    "1939\nEl Presidente de Chile, don Pedro Aguirre Cerda, la designa \"Enviado Extraordinario y Ministro Plenipotenciario\", ante los gobiernos de América Central, con residencia en San José de Costa Rica, cargo que ella no acepta por razones de salud"
+   ],
+   "statement": {
+    "id": "s_f89241764636",
+    "tier": "periodo",
+    "predicate": "designar",
+    "predicate_text": "la designa",
+    "canonical": "p_8f77ae06ca75",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     }
+    ],
+    "time": {
+     "value": "1939",
+     "kind": "year",
+     "start": "1939-01-01",
+     "end": "1939-12-31",
+     "explicit": true
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "cronologia",
+    "unit": 89,
+    "char_start": 8716,
+    "char_end": 8961,
+    "sentence": "1939\nEl Presidente de Chile, don Pedro Aguirre Cerda, la designa \"Enviado Extraordinario y Ministro Plenipotenciario\", ante los gobiernos de América Central, con residencia en San José de Costa Rica, cargo que ella no acepta por razones de salud",
+    "level": 0
+   }
+  },
+  {
+   "n": 10,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_b913330e0aa8"
+   ],
+   "notation": "designar {sujeto: Pedro Aguirre Cerda, objeto: Pablo Neruda}, 1939",
+   "sources": [
+    "Los refugiados españoles en Chile (1939)"
+   ],
+   "sentences": [
+    "Para tal efecto, designó cónsul delegado para la inmigración española en París a Pablo Neruda, a fin de que se hiciera cargo de la organización y ejecución del traslado de miles de españoles prisioneros en los campos de concentración del sur de Francia."
+   ],
+   "statement": {
+    "id": "s_b913330e0aa8",
+    "tier": "periodo",
+    "predicate": "designar",
+    "predicate_text": "designó",
+    "canonical": "p_8f77ae06ca75",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_c6f79bb3d074",
+      "as": "Pablo Neruda"
+     }
+    ],
+    "time": {
+     "value": "1939",
+     "kind": "year",
+     "start": "1939-01-01",
+     "end": "1939-12-31",
+     "explicit": false
+    },
+    "stem": "Los refugiados españoles en Chile (1939)",
+    "title": "Los refugiados españoles en Chile (1939)",
+    "part": "presentacion",
+    "unit": 3,
+    "char_start": 706,
+    "char_end": 959,
+    "sentence": "Para tal efecto, designó cónsul delegado para la inmigración española en París a Pablo Neruda, a fin de que se hiciera cargo de la organización y ejecución del traslado de miles de españoles prisioneros en los campos de concentración del sur de Francia.",
+    "level": 0
+   }
+  },
+  {
+   "n": 11,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_7eeea132a8c3"
+   ],
+   "notation": "nombrar {sujeto: Pedro Aguirre Cerda, objeto: Marta Brunet}, 1939",
+   "sources": [
+    "Marta Brunet (1897-1967)"
+   ],
+   "sentences": [
+    "1939\nEl presidente Pedro Aguirre Cerda la nombra Cónsul Honoraria en La Plata. Aprovechando su estadía en Buenos Aires, colabora con La Nación de esa ciudad"
+   ],
+   "statement": {
+    "id": "s_7eeea132a8c3",
+    "tier": "periodo",
+    "predicate": "nombrar",
+    "predicate_text": "nombra",
+    "canonical": "p_aba1c00c537a",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_f6c9176812c8",
+      "as": "Marta Brunet"
+     }
+    ],
+    "time": {
+     "value": "1939",
+     "kind": "year",
+     "start": "1939-01-01",
+     "end": "1939-12-31",
+     "explicit": true
+    },
+    "stem": "Marta Brunet (1897-1967)",
+    "title": "Marta Brunet (1897-1967)",
+    "part": "cronologia",
+    "unit": 28,
+    "char_start": 784,
+    "char_end": 940,
+    "sentence": "1939\nEl presidente Pedro Aguirre Cerda la nombra Cónsul Honoraria en La Plata. Aprovechando su estadía en Buenos Aires, colabora con La Nación de esa ciudad",
+    "level": 0
+   }
+  },
+  {
+   "n": 12,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_b5725f766329"
+   ],
+   "notation": "nombrar {sujeto: Pedro Aguirre Cerda, objeto: Elena Caffarena}, 1940",
+   "sources": [
+    "Elena Caffarena (1903-2003)"
+   ],
+   "sentences": [
+    "1940\nEs nombrada por el Presidente Pedro Aguirre Cerda, representante de gobierno en el directorio del Consejo de Defensa del Niño, cargo que mantendrá hasta 1974"
+   ],
+   "statement": {
+    "id": "s_b5725f766329",
+    "tier": "periodo",
+    "predicate": "nombrar",
+    "predicate_text": "Es nombrada por",
+    "canonical": "p_aba1c00c537a",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_b8f1ddf8b440",
+      "as": "Elena Caffarena"
+     }
+    ],
+    "time": {
+     "value": "1940",
+     "kind": "year",
+     "start": "1940-01-01",
+     "end": "1940-12-31",
+     "explicit": true
+    },
+    "stem": "Elena Caffarena (1903-2003)",
+    "title": "Elena Caffarena (1903-2003)",
+    "part": "cronologia",
+    "unit": 44,
+    "char_start": 508,
+    "char_end": 670,
+    "sentence": "1940\nEs nombrada por el Presidente Pedro Aguirre Cerda, representante de gobierno en el directorio del Consejo de Defensa del Niño, cargo que mantendrá hasta 1974",
+    "level": 0
+   }
+  },
+  {
+   "n": 13,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_1b4e137bf6b9"
+   ],
+   "notation": "solicitar a {sujeto: Pedro Aguirre Cerda, objeto: Tótila Albert}, 1941",
+   "sources": [
+    "Tótila Albert Schneider (1892-1967)"
+   ],
+   "sentences": [
+    "1944\nInaugura en el actual parque Balmaceda de Providencia, una escultura en homenaje al intelectual uruguayo José Enrique Rodó."
+   ],
+   "statement": {
+    "id": "s_1b4e137bf6b9",
+    "tier": "periodo",
+    "predicate": "solicitar a",
+    "predicate_text": "A petición del presidente Pedro Aguirre Cerda",
+    "canonical": "p_d7d504332750",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_9675f7d19f70",
+      "as": "Tótila Albert Schneider"
+     }
+    ],
+    "time": {
+     "value": "1941",
+     "kind": "year",
+     "start": "1941-01-01",
+     "end": "1941-12-31",
+     "explicit": true
+    },
+    "stem": "Tótila Albert Schneider (1892-1967)",
+    "title": "Tótila Albert Schneider (1892-1967)",
+    "part": "cronologia",
+    "unit": 34,
+    "char_start": 1839,
+    "char_end": 1967,
+    "sentence": "1944\nInaugura en el actual parque Balmaceda de Providencia, una escultura en homenaje al intelectual uruguayo José Enrique Rodó.",
+    "level": 0
+   }
+  },
+  {
+   "n": 14,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_306311bcf2b1"
+   ],
+   "notation": "designar {sujeto: Juan Luis Sanfuentes, objeto: Pedro Aguirre Cerda}, 1918",
+   "sources": [
+    "Pedro Aguirre Cerda (1879-1941)"
+   ],
+   "sentences": [
+    "1918\nEs nombrado ministro de Justicia e Instrucción Pública por el Presidente Juan Luis Sanfuentes."
+   ],
+   "statement": {
+    "id": "s_306311bcf2b1",
+    "tier": "periodo",
+    "predicate": "designar",
+    "predicate_text": "Es nombrado",
+    "canonical": "p_8f77ae06ca75",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e2a0a0aef8d0",
+      "as": "Juan Luis Sanfuentes"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     }
+    ],
+    "time": {
+     "value": "1918",
+     "kind": "year",
+     "start": "1918-01-01",
+     "end": "1918-12-31",
+     "explicit": true
+    },
+    "stem": "Pedro Aguirre Cerda (1879-1941)",
+    "title": "Pedro Aguirre Cerda (1879-1941)",
+    "part": "cronologia",
+    "unit": 23,
+    "char_start": 76,
+    "char_end": 175,
+    "sentence": "1918\nEs nombrado ministro de Justicia e Instrucción Pública por el Presidente Juan Luis Sanfuentes.",
+    "level": 1
+   }
+  },
+  {
+   "n": 15,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_ace656a7950b"
+   ],
+   "notation": "designar {sujeto: Arturo Alessandri Palma, objeto: Pedro Aguirre Cerda}, 1924",
+   "sources": [
+    "Pedro Aguirre Cerda (1879-1941)"
+   ],
+   "sentences": [
+    "1924\nEs nombrado ministro del Interior por el Presidente Arturo Alessandri Palma."
+   ],
+   "statement": {
+    "id": "s_ace656a7950b",
+    "tier": "periodo",
+    "predicate": "designar",
+    "predicate_text": "Es nombrado",
+    "canonical": "p_8f77ae06ca75",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_1d6efc515d2c",
+      "as": "Arturo Alessandri Palma"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     }
+    ],
+    "time": {
+     "value": "1924",
+     "kind": "year",
+     "start": "1924-01-01",
+     "end": "1924-12-31",
+     "explicit": true
+    },
+    "stem": "Pedro Aguirre Cerda (1879-1941)",
+    "title": "Pedro Aguirre Cerda (1879-1941)",
+    "part": "cronologia",
+    "unit": 26,
+    "char_start": 380,
+    "char_end": 461,
+    "sentence": "1924\nEs nombrado ministro del Interior por el Presidente Arturo Alessandri Palma.",
+    "level": 1
+   }
+  },
+  {
+   "n": 16,
+   "query": 0,
+   "level": 2,
+   "own": false,
+   "ids": [
+    "s_c6cc77f1a0b9"
+   ],
+   "notation": "desempeñar {sujeto: Pedro Aguirre Cerda, objeto: Ministro de Justicia e Instrucción Pública}, 1918",
+   "sources": [
+    "Juan Luis Sanfuentes (1858-1930)"
+   ],
+   "sentences": [
+    "Con respecto a la educación, se llevó a cabo un vasto programa de construcción de escuelas públicas, se edificó un establecimeinto de alimentación para los niños pobres de educación primaria (1918), se promulgó la ley que dio vida a la Universidad de Concepción (1919), y se decretó la Ley de Instrucción Primaria Obligatoria (1920), que tuvo entre sus más activos impulsores a Pedro Aguirre Cerda, durante su desempeño como ministro de Justicia e Instrucción Pública en 1918."
+   ],
+   "statement": {
+    "id": "s_c6cc77f1a0b9",
+    "tier": "periodo",
+    "predicate": "desempeñar",
+    "predicate_text": "durante su desempeño como",
+    "canonical": "p_a95120c7aec9",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_6830f4c94981",
+      "as": "ministro de Justicia e Instrucción Pública"
+     }
+    ],
+    "time": {
+     "value": "1918",
+     "kind": "year",
+     "start": "1918-01-01",
+     "end": "1918-12-31",
+     "explicit": true
+    },
+    "stem": "Juan Luis Sanfuentes (1858-1930)",
+    "title": "Juan Luis Sanfuentes (1858-1930)",
+    "part": "presentacion",
+    "unit": 13,
+    "char_start": 1954,
+    "char_end": 2430,
+    "sentence": "Con respecto a la educación, se llevó a cabo un vasto programa de construcción de escuelas públicas, se edificó un establecimeinto de alimentación para los niños pobres de educación primaria (1918), se promulgó la ley que dio vida a la Universidad de Concepción (1919), y se decretó la Ley de Instrucción Primaria Obligatoria (1920), que tuvo entre sus más activos impulsores a Pedro Aguirre Cerda, durante su desempeño como ministro de Justicia e Instrucción Pública en 1918.",
+    "level": 2
+   }
+  },
+  {
+   "n": 17,
+   "query": 0,
+   "level": 2,
+   "own": false,
+   "ids": [
+    "s_d93649f63a72"
+   ],
+   "notation": "ser impulsor de {sujeto: Pedro Aguirre Cerda, objeto: Ley de Instrucción Primaria Obligatoria}, 1918",
+   "sources": [
+    "Juan Luis Sanfuentes (1858-1930)"
+   ],
+   "sentences": [
+    "Con respecto a la educación, se llevó a cabo un vasto programa de construcción de escuelas públicas, se edificó un establecimeinto de alimentación para los niños pobres de educación primaria (1918), se promulgó la ley que dio vida a la Universidad de Concepción (1919), y se decretó la Ley de Instrucción Primaria Obligatoria (1920), que tuvo entre sus más activos impulsores a Pedro Aguirre Cerda, durante su desempeño como ministro de Justicia e Instrucción Pública en 1918."
+   ],
+   "statement": {
+    "id": "s_d93649f63a72",
+    "tier": "periodo",
+    "predicate": "ser impulsor de",
+    "predicate_text": "tuvo entre sus más activos impulsores a",
+    "canonical": "p_6f250dfaaccf",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_3b3a35139ad3",
+      "as": "Ley de Instrucción Primaria Obligatoria"
+     }
+    ],
+    "time": {
+     "value": "1918",
+     "kind": "year",
+     "start": "1918-01-01",
+     "end": "1918-12-31",
+     "explicit": false
+    },
+    "stem": "Juan Luis Sanfuentes (1858-1930)",
+    "title": "Juan Luis Sanfuentes (1858-1930)",
+    "part": "presentacion",
+    "unit": 13,
+    "char_start": 1954,
+    "char_end": 2430,
+    "sentence": "Con respecto a la educación, se llevó a cabo un vasto programa de construcción de escuelas públicas, se edificó un establecimeinto de alimentación para los niños pobres de educación primaria (1918), se promulgó la ley que dio vida a la Universidad de Concepción (1919), y se decretó la Ley de Instrucción Primaria Obligatoria (1920), que tuvo entre sus más activos impulsores a Pedro Aguirre Cerda, durante su desempeño como ministro de Justicia e Instrucción Pública en 1918.",
+    "level": 2
+   }
+  },
+  {
+   "n": 18,
+   "query": 0,
+   "level": 2,
+   "own": false,
+   "ids": [
+    "s_622d8679c39c"
+   ],
+   "notation": "escribir a {sujeto: Gabriela Mistral, objeto: Pedro Aguirre Cerda}, dic 1926",
+   "sources": [
+    "Gabriela Mistral (1889-1957)"
+   ],
+   "sentences": [
+    "1926\nMistral se traslada a vivir a Fontainebleau, Francia. En diciembre escribe a Pedro Aguirre Cerda. Se desempeña como Consejera del Instituto Internacional de Cooperación Intelectual de la Sociedad de las Naciones."
+   ],
+   "statement": {
+    "id": "s_622d8679c39c",
+    "tier": "periodo",
+    "predicate": "escribir a",
+    "predicate_text": "escribe a Pedro Aguirre Cerda",
+    "canonical": "p_dfd0366752ee",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     }
+    ],
+    "time": {
+     "value": "1926-12",
+     "kind": "year",
+     "start": "1926-12-01",
+     "end": "1926-12-31",
+     "explicit": true
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "cronologia",
+    "unit": 71,
+    "char_start": 4697,
+    "char_end": 4914,
+    "sentence": "1926\nMistral se traslada a vivir a Fontainebleau, Francia. En diciembre escribe a Pedro Aguirre Cerda. Se desempeña como Consejera del Instituto Internacional de Cooperación Intelectual de la Sociedad de las Naciones.",
+    "level": 2
+   }
+  },
+  {
+   "n": 19,
+   "query": 0,
+   "level": 2,
+   "own": false,
+   "ids": [
+    "s_f5cc6739f92b"
+   ],
+   "notation": "plantear {sujeto: Pedro Aguirre Cerda, objeto: «caminos similares para la salida de la crisis»}, 1929–1932",
+   "sources": [
+    "El impacto de la Gran Depresión en Chile (1929-1932)"
+   ],
+   "sentences": [
+    "Entre los críticos se encontraron Carlos Keller Rueff (1898-1974) y Pedro Aguirre Cerda (1879-1941), quienes, desde diferentes perspectivas e ideologías políticas, plantearon caminos similares para la salida de la crisis."
+   ],
+   "statement": {
+    "id": "s_f5cc6739f92b",
+    "tier": "periodo",
+    "predicate": "plantear",
+    "predicate_text": "plantearon",
+    "canonical": "p_d19d95fdce1d",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     },
+     {
+      "role": "objeto",
+      "literal": "caminos similares para la salida de la crisis"
+     }
+    ],
+    "time": {
+     "value": "1929/1932",
+     "kind": "period",
+     "start": "1929-01-01",
+     "end": "1932-12-31",
+     "explicit": false
+    },
+    "stem": "El impacto de la Gran Depresión en Chile (1929-1932)",
+    "title": "El impacto de la Gran Depresión en Chile (1929-1932)",
+    "part": "presentacion",
+    "unit": 13,
+    "char_start": 3047,
+    "char_end": 3268,
+    "sentence": "Entre los críticos se encontraron Carlos Keller Rueff (1898-1974) y Pedro Aguirre Cerda (1879-1941), quienes, desde diferentes perspectivas e ideologías políticas, plantearon caminos similares para la salida de la crisis.",
+    "level": 2
+   }
+  },
+  {
+   "n": 20,
+   "query": 0,
+   "level": 2,
+   "own": false,
+   "ids": [
+    "s_a48ad5e4f125"
+   ],
+   "notation": "promover la traducción de {sujeto: Pedro Aguirre Cerda, objeto: «sus obras»}, 1930–1939",
+   "sources": [
+    "Gabriela Mistral (1889-1957)"
+   ],
+   "sentences": [
+    "Pedro Aguirre Cerda (1879-1941), con quien tuvo una estrecha relación de amistad, y la escritora ecuatoriana Adelaida Velasco Galdós (1894-1967) mostraron interés en respaldar su candidatura promoviendo la traducción de sus obras."
+   ],
+   "statement": {
+    "id": "s_a48ad5e4f125",
+    "tier": "periodo",
+    "predicate": "promover la traducción de",
+    "predicate_text": "promoviendo",
+    "canonical": "p_9b51d46a9ee7",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     },
+     {
+      "role": "objeto",
+      "literal": "sus obras"
+     }
+    ],
+    "time": {
+     "value": "1930/1939",
+     "kind": "period",
+     "start": "1930-01-01",
+     "end": "1939-12-31",
+     "explicit": false
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "presentacion",
+    "unit": 27,
+    "char_start": 5756,
+    "char_end": 5986,
+    "sentence": "Pedro Aguirre Cerda (1879-1941), con quien tuvo una estrecha relación de amistad, y la escritora ecuatoriana Adelaida Velasco Galdós (1894-1967) mostraron interés en respaldar su candidatura promoviendo la traducción de sus obras.",
+    "level": 2
+   }
+  },
+  {
+   "n": 21,
+   "query": 0,
+   "level": 2,
+   "own": false,
+   "ids": [
+    "s_a983508208a7"
+   ],
+   "notation": "mostrar interés en respaldar la candidatura de {sujeto: Pedro Aguirre Cerda, objeto: Gabriela Mistral}, 1930–1939",
+   "sources": [
+    "Gabriela Mistral (1889-1957)"
+   ],
+   "sentences": [
+    "Pedro Aguirre Cerda (1879-1941), con quien tuvo una estrecha relación de amistad, y la escritora ecuatoriana Adelaida Velasco Galdós (1894-1967) mostraron interés en respaldar su candidatura promoviendo la traducción de sus obras."
+   ],
+   "statement": {
+    "id": "s_a983508208a7",
+    "tier": "periodo",
+    "predicate": "mostrar interés en respaldar la candidatura de",
+    "predicate_text": "mostraron interés en respaldar",
+    "canonical": "p_e8f4cf14d058",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     }
+    ],
+    "time": {
+     "value": "1930/1939",
+     "kind": "period",
+     "start": "1930-01-01",
+     "end": "1939-12-31",
+     "explicit": false
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "presentacion",
+    "unit": 27,
+    "char_start": 5756,
+    "char_end": 5986,
+    "sentence": "Pedro Aguirre Cerda (1879-1941), con quien tuvo una estrecha relación de amistad, y la escritora ecuatoriana Adelaida Velasco Galdós (1894-1967) mostraron interés en respaldar su candidatura promoviendo la traducción de sus obras.",
+    "level": 2
+   }
+  },
+  {
+   "n": 22,
+   "query": 0,
+   "level": 2,
+   "own": false,
+   "ids": [
+    "s_8e08ccb5ba4f"
+   ],
+   "notation": "ser elegido presidente de {sujeto: Pedro Aguirre Cerda, objeto: Partido Radical}, 1934",
+   "sources": [
+    "El Frente Popular (1936-1941)"
+   ],
+   "sentences": [
+    "1934\nPedro Aguirre Cerda es elegido Presidente del Partido Radical"
+   ],
+   "statement": {
+    "id": "s_8e08ccb5ba4f",
+    "tier": "periodo",
+    "predicate": "ser elegido presidente de",
+    "predicate_text": "es elegido Presidente del",
+    "canonical": "p_bac6a8072dbe",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_c3b52a90d5de",
+      "as": "Partido Radical"
+     }
+    ],
+    "time": {
+     "value": "1934",
+     "kind": "year",
+     "start": "1934-01-01",
+     "end": "1934-12-31",
+     "explicit": true
+    },
+    "stem": "El Frente Popular (1936-1941)",
+    "title": "El Frente Popular (1936-1941)",
+    "part": "cronologia",
+    "unit": 19,
+    "char_start": 0,
+    "char_end": 66,
+    "sentence": "1934\nPedro Aguirre Cerda es elegido Presidente del Partido Radical",
+    "level": 2
+   }
+  },
+  {
+   "n": 23,
+   "query": 0,
+   "level": 2,
+   "own": false,
+   "ids": [
+    "s_a673c01f529c"
+   ],
+   "notation": "iniciar {sujeto: Pedro Aguirre Cerda, objeto: gobiernos radicales}, 1936",
+   "sources": [
+    "Gabriel González Videla (1898-1980)"
+   ],
+   "sentences": [
+    "El nuevo gabinete de \"Sensibilidad Social\" no contó con mayoría en el Congreso, lo que debilitó considerablemente al presidente en sus últimos años de gobierno y dio término a la llamada \"era radical\", iniciada en 1936 por el presidente Pedro Aguirre Cerda."
+   ],
+   "statement": {
+    "id": "s_a673c01f529c",
+    "tier": "periodo",
+    "predicate": "iniciar",
+    "predicate_text": "iniciada en 1936 por el presidente Pedro Aguirre Cerda",
+    "canonical": "p_931e78502f18",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_cd8e3513d5fe",
+      "as": "era radical"
+     }
+    ],
+    "time": {
+     "value": "1936",
+     "kind": "year",
+     "start": "1936-01-01",
+     "end": "1936-12-31",
+     "explicit": true
+    },
+    "stem": "Gabriel González Videla (1898-1980)",
+    "title": "Gabriel González Videla (1898-1980)",
+    "part": "presentacion",
+    "unit": 22,
+    "char_start": 3890,
+    "char_end": 4147,
+    "sentence": "El nuevo gabinete de \"Sensibilidad Social\" no contó con mayoría en el Congreso, lo que debilitó considerablemente al presidente en sus últimos años de gobierno y dio término a la llamada \"era radical\", iniciada en 1936 por el presidente Pedro Aguirre Cerda.",
+    "level": 2
+   }
+  },
+  {
+   "n": 24,
+   "query": 0,
+   "level": 2,
+   "own": false,
+   "ids": [
+    "s_7a0b7fd9d8c4"
+   ],
+   "notation": "proclamar la candidatura de {sujeto: Frente Popular, objeto: Pedro Aguirre Cerda}, 1936–1938",
+   "sources": [
+    "El Frente Popular (1936-1941)"
+   ],
+   "sentences": [
+    "Se sumaron también los sindicatos obreros agrupados en la Central de Trabajadores de Chile (CTCH), la Federación de Estudiantes de la Universidad de Chile (FECH) y el movimiento mapuche organizado en el Frente Único Araucano, conformando un amplio bloque de izquierdas que proclamó la candidatura del dirigente radical Pedro Aguirre Cerda."
+   ],
+   "statement": {
+    "id": "s_7a0b7fd9d8c4",
+    "tier": "periodo",
+    "predicate": "proclamar la candidatura de",
+    "predicate_text": "proclamó la candidatura del dirigente radical Pedro Aguirre Cerda",
+    "canonical": "p_2229ba9a6b38",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_fefa0102d749",
+      "as": "Frente Popular"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     }
+    ],
+    "time": {
+     "value": "1936/1938",
+     "kind": "period",
+     "start": "1936-01-01",
+     "end": "1938-12-31",
+     "explicit": false
+    },
+    "stem": "El Frente Popular (1936-1941)",
+    "title": "El Frente Popular (1936-1941)",
+    "part": "presentacion",
+    "unit": 7,
+    "char_start": 1429,
+    "char_end": 1768,
+    "sentence": "Se sumaron también los sindicatos obreros agrupados en la Central de Trabajadores de Chile (CTCH), la Federación de Estudiantes de la Universidad de Chile (FECH) y el movimiento mapuche organizado en el Frente Único Araucano, conformando un amplio bloque de izquierdas que proclamó la candidatura del dirigente radical Pedro Aguirre Cerda.",
+    "level": 2
+   }
+  },
+  {
+   "n": 25,
+   "query": 0,
+   "level": 2,
+   "own": false,
+   "ids": [
+    "s_222a1b23be74"
+   ],
+   "notation": "ser encabezado por {sujeto: Frente Popular, objeto: Pedro Aguirre Cerda}, 1937–1939",
+   "sources": [
+    "Dramaturgia chilena (1900-1950)"
+   ],
+   "sentences": [
+    "Hacia fines de la década del '30, con el triunfo del Frente Popular, encabezado por Pedro Aguirre Cerda, nuestro país concentró sus esfuerzos en la educación."
+   ],
+   "statement": {
+    "id": "s_222a1b23be74",
+    "tier": "periodo",
+    "predicate": "ser encabezado por",
+    "predicate_text": "encabezado por",
+    "canonical": "p_1c57677df755",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_fefa0102d749",
+      "as": "Frente Popular"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     }
+    ],
+    "time": {
+     "value": "1937/1939",
+     "kind": "period",
+     "start": "1937-01-01",
+     "end": "1939-12-31",
+     "explicit": false
+    },
+    "stem": "Dramaturgia chilena (1900-1950)",
+    "title": "Dramaturgia chilena (1900-1950)",
+    "part": "presentacion",
+    "unit": 16,
+    "char_start": 2162,
+    "char_end": 2320,
+    "sentence": "Hacia fines de la década del '30, con el triunfo del Frente Popular, encabezado por Pedro Aguirre Cerda, nuestro país concentró sus esfuerzos en la educación.",
+    "level": 2
+   }
+  },
+  {
+   "n": 26,
+   "query": 0,
+   "level": 2,
+   "own": false,
+   "ids": [
+    "s_717507a84e87"
+   ],
+   "notation": "apoyar {sujeto: Falange Nacional, objeto: Pedro Aguirre Cerda}, 9 mar 1938",
+   "sources": [
+    "La Falange Nacional (1891-1957)"
+   ],
+   "sentences": [
+    "1938\n9 de marzo. Los Partidos Conservador, Liberal y Demócrata acuerdan apoyar a Gustavo Ross, candidato de la derecha, en las próximas elecciones presidenciales. La Falange reacciona volcando su apoyo a Pedro Aguirre Cerda, candidato del Frente Popular"
+   ],
+   "statement": {
+    "id": "s_717507a84e87",
+    "tier": "periodo",
+    "predicate": "apoyar",
+    "predicate_text": "volcando su apoyo a Pedro Aguirre Cerda",
+    "canonical": "p_14d09807de7e",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_942de9fd8ccb",
+      "as": "Falange Nacional"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     }
+    ],
+    "time": {
+     "value": "1938-03-09",
+     "kind": "date",
+     "start": "1938-03-09",
+     "end": "1938-03-09",
+     "explicit": true
+    },
+    "stem": "La Falange Nacional (1891-1957)",
+    "title": "La Falange Nacional (1891-1957)",
+    "part": "cronologia",
+    "unit": 26,
+    "char_start": 3288,
+    "char_end": 3541,
+    "sentence": "1938\n9 de marzo. Los Partidos Conservador, Liberal y Demócrata acuerdan apoyar a Gustavo Ross, candidato de la derecha, en las próximas elecciones presidenciales. La Falange reacciona volcando su apoyo a Pedro Aguirre Cerda, candidato del Frente Popular",
+    "level": 2
+   }
+  },
+  {
+   "n": 27,
+   "query": 0,
+   "level": 2,
+   "own": false,
+   "ids": [
+    "s_43e639458edb"
+   ],
+   "notation": "llevar a {sujeto: Partido Radical, objeto: Pedro Aguirre Cerda}, 15 abr 1938",
+   "sources": [
+    "El Frente Popular (1936-1941)"
+   ],
+   "sentences": [
+    "1938\n15 de abril. Se efectúa la jornada para nominar al candidato presidencial del Frente Popular. El Partido Radical lleva a Pedro Aguirre Cerda, quien resulta elegido entre otros tres candidatos."
+   ],
+   "statement": {
+    "id": "s_43e639458edb",
+    "tier": "periodo",
+    "predicate": "llevar a",
+    "predicate_text": "lleva a",
+    "canonical": "p_335d627b6dfc",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_c3b52a90d5de",
+      "as": "Partido Radical"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     }
+    ],
+    "time": {
+     "value": "1938-04-15",
+     "kind": "date",
+     "start": "1938-04-15",
+     "end": "1938-04-15",
+     "explicit": true
+    },
+    "stem": "El Frente Popular (1936-1941)",
+    "title": "El Frente Popular (1936-1941)",
+    "part": "cronologia",
+    "unit": 26,
+    "char_start": 979,
+    "char_end": 1176,
+    "sentence": "1938\n15 de abril. Se efectúa la jornada para nominar al candidato presidencial del Frente Popular. El Partido Radical lleva a Pedro Aguirre Cerda, quien resulta elegido entre otros tres candidatos.",
+    "level": 2
+   }
+  },
+  {
+   "n": 28,
+   "query": 0,
+   "level": 2,
+   "own": false,
+   "ids": [
+    "s_ddb7aa4303a6"
+   ],
+   "notation": "ser elegido {sujeto: Pedro Aguirre Cerda}, 15 abr 1938",
+   "sources": [
+    "El Frente Popular (1936-1941)"
+   ],
+   "sentences": [
+    "1938\n15 de abril. Se efectúa la jornada para nominar al candidato presidencial del Frente Popular. El Partido Radical lleva a Pedro Aguirre Cerda, quien resulta elegido entre otros tres candidatos."
+   ],
+   "statement": {
+    "id": "s_ddb7aa4303a6",
+    "tier": "periodo",
+    "predicate": "ser elegido",
+    "predicate_text": "resulta elegido",
+    "canonical": "p_827f49ba671b",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     }
+    ],
+    "time": {
+     "value": "1938-04-15",
+     "kind": "date",
+     "start": "1938-04-15",
+     "end": "1938-04-15",
+     "explicit": true
+    },
+    "stem": "El Frente Popular (1936-1941)",
+    "title": "El Frente Popular (1936-1941)",
+    "part": "cronologia",
+    "unit": 26,
+    "char_start": 979,
+    "char_end": 1176,
+    "sentence": "1938\n15 de abril. Se efectúa la jornada para nominar al candidato presidencial del Frente Popular. El Partido Radical lleva a Pedro Aguirre Cerda, quien resulta elegido entre otros tres candidatos.",
+    "level": 2
+   }
+  },
+  {
+   "n": 29,
+   "query": 0,
+   "level": 2,
+   "own": false,
+   "ids": [
+    "s_aaaadd411cce",
+    "s_9845e9241327"
+   ],
+   "notation": "apoyar a {sujeto: Carlos Ibáñez del Campo, objeto: Pedro Aguirre Cerda}, 1938",
+   "sources": [
+    "Carlos Ibáñez del Campo (1877-1960)",
+    "Nacionalismo, fascismo y corporativismo en Chile (1932-1945)"
+   ],
+   "sentences": [
+    "Aunque Ibáñez acabó por apoyar a Pedro Aguirre Cerda, el candidato del Frente Popular, en la siguiente elección presidencial de 1942 se presentó apoyado por la derecha contra la coalición de centroizquierda, que venció con su candidato Juan Antonio Ríos.",
+    "1938\nEn respuesta a un intento de golpe de Estado, la policía masacra a un grupo de jóvenes nacistas en el edificio del Seguro Obrero. Como consecuencia de la masacre, el general Carlos Ibáñez depone su candidatura presidencial y apoya al candidato del Frente Popular, Pedro Aguirre Cerda"
+   ],
+   "statement": {
+    "id": "s_aaaadd411cce",
+    "tier": "periodo",
+    "predicate": "apoyar a",
+    "predicate_text": "acabó por apoyar a",
+    "canonical": "p_14d09807de7e",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_10e2fe394047",
+      "as": "Carlos Ibáñez del Campo"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     }
+    ],
+    "time": {
+     "value": "1938",
+     "kind": "year",
+     "start": "1938-01-01",
+     "end": "1938-12-31",
+     "explicit": false
+    },
+    "stem": "Carlos Ibáñez del Campo (1877-1960)",
+    "title": "Carlos Ibáñez del Campo (1877-1960)",
+    "part": "presentacion",
+    "unit": 19,
+    "char_start": 3542,
+    "char_end": 3796,
+    "sentence": "Aunque Ibáñez acabó por apoyar a Pedro Aguirre Cerda, el candidato del Frente Popular, en la siguiente elección presidencial de 1942 se presentó apoyado por la derecha contra la coalición de centroizquierda, que venció con su candidato Juan Antonio Ríos.",
+    "level": 2
+   }
+  },
+  {
+   "n": 30,
+   "query": 0,
+   "level": 2,
+   "own": false,
+   "ids": [
+    "s_6426089fc629"
+   ],
+   "notation": "asumir el gobierno {sujeto: Pedro Aguirre Cerda}, 1938",
+   "sources": [
+    "El Ministerio de Educación y el Estado docente (1927-2006)"
+   ],
+   "sentences": [
+    "1938\nAsume el gobierno del radical Pedro Aguirre Cerda, quien tiene como lema \"Gobernar es educar\""
+   ],
+   "statement": {
+    "id": "s_6426089fc629",
+    "tier": "periodo",
+    "predicate": "asumir el gobierno",
+    "predicate_text": "Asume el gobierno",
+    "canonical": "p_98a475ec8444",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     }
+    ],
+    "time": {
+     "value": "1938",
+     "kind": "year",
+     "start": "1938-01-01",
+     "end": "1938-12-31",
+     "explicit": true
+    },
+    "stem": "El Ministerio de Educación y el Estado docente (1927-2006)",
+    "title": "El Ministerio de Educación y el Estado docente (1927-2006)",
+    "part": "cronologia",
+    "unit": 22,
+    "char_start": 94,
+    "char_end": 192,
+    "sentence": "1938\nAsume el gobierno del radical Pedro Aguirre Cerda, quien tiene como lema \"Gobernar es educar\"",
+    "level": 2
+   }
+  },
+  {
+   "n": 31,
+   "query": 0,
+   "level": 2,
+   "own": false,
+   "ids": [
+    "s_b9900c0c5c0b"
+   ],
+   "notation": "tener como lema {sujeto: Pedro Aguirre Cerda, objeto: «Gobernar es educar»}, 1938",
+   "sources": [
+    "El Ministerio de Educación y el Estado docente (1927-2006)"
+   ],
+   "sentences": [
+    "1938\nAsume el gobierno del radical Pedro Aguirre Cerda, quien tiene como lema \"Gobernar es educar\""
+   ],
+   "statement": {
+    "id": "s_b9900c0c5c0b",
+    "tier": "periodo",
+    "predicate": "tener como lema",
+    "predicate_text": "tiene como lema",
+    "canonical": "p_cc71677fb765",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     },
+     {
+      "role": "objeto",
+      "literal": "Gobernar es educar"
+     }
+    ],
+    "time": {
+     "value": "1938",
+     "kind": "year",
+     "start": "1938-01-01",
+     "end": "1938-12-31",
+     "explicit": true
+    },
+    "stem": "El Ministerio de Educación y el Estado docente (1927-2006)",
+    "title": "El Ministerio de Educación y el Estado docente (1927-2006)",
+    "part": "cronologia",
+    "unit": 22,
+    "char_start": 94,
+    "char_end": 192,
+    "sentence": "1938\nAsume el gobierno del radical Pedro Aguirre Cerda, quien tiene como lema \"Gobernar es educar\"",
+    "level": 2
+   }
+  },
+  {
+   "n": 32,
+   "query": 0,
+   "level": 2,
+   "own": false,
+   "ids": [
+    "s_432abed9df68",
+    "s_eddec987101c",
+    "s_4e88451651c3",
+    "s_8add97fb8015"
+   ],
+   "notation": "ser candidato de {sujeto: Pedro Aguirre Cerda, objeto: Frente Popular}, 1938",
+   "sources": [
+    "El Partido Radical (1858-1938)",
+    "Elecciones, sufragio y democracia en Chile (1810-2012)",
+    "Juventud chilena y participación política durante el siglo XX",
+    "Nacionalismo, fascismo y corporativismo en Chile (1932-1945)"
+   ],
+   "sentences": [
+    "1938\nEs electo presidente Pedro Aguirre Cerda, candidato del Partido Radical y del Frente Popular.",
+    "1938\nEl candidato del Frente Popular, Pedro Aguirre Cerda, gana las elecciones presidenciales",
+    "1938\nEl Congreso Pleno declara definitivamente electo al candidato del Frente Popular Pedro Aguirre Cerda, quien para su programa de gobierno propuso \"Los doce puntos para la juventud\".",
+    "En 1938, apoyaron a Carlos Ibáñez como candidato a la presidencia, pero tras un fracasado intento de golpe de Estado que derivó en la matanza del Seguro Obrero, entregaron su apoyo al candidato del Frente Popular, Pedro Aguirre Cerda."
+   ],
+   "statement": {
+    "id": "s_432abed9df68",
+    "tier": "periodo",
+    "predicate": "ser candidato de",
+    "predicate_text": "candidato",
+    "canonical": "p_726697278cbb",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_fefa0102d749",
+      "as": "Frente Popular"
+     }
+    ],
+    "time": {
+     "value": "1938",
+     "kind": "year",
+     "start": "1938-01-01",
+     "end": "1938-12-31",
+     "explicit": true
+    },
+    "stem": "El Partido Radical (1858-1938)",
+    "title": "El Partido Radical (1858-1938)",
+    "part": "cronologia",
+    "unit": 38,
+    "char_start": 2482,
+    "char_end": 2580,
+    "sentence": "1938\nEs electo presidente Pedro Aguirre Cerda, candidato del Partido Radical y del Frente Popular.",
+    "level": 2
+   }
+  },
+  {
+   "n": 33,
+   "query": 0,
+   "level": 2,
+   "own": false,
+   "ids": [
+    "s_da2833368bcf",
+    "s_580a507819e5"
+   ],
+   "notation": "ser electo presidente de {sujeto: Pedro Aguirre Cerda, objeto: Chile}, 1938",
+   "sources": [
+    "El Partido Radical (1858-1938)",
+    "El Partido Socialista de Chile (1932-2010)"
+   ],
+   "sentences": [
+    "1938\nEs electo presidente Pedro Aguirre Cerda, candidato del Partido Radical y del Frente Popular.",
+    "1938\nPedro Aguirre Cerda es electo presidente de Chile con el apoyo del Frente Popular."
+   ],
+   "statement": {
+    "id": "s_da2833368bcf",
+    "tier": "periodo",
+    "predicate": "ser electo presidente de",
+    "predicate_text": "Es electo presidente",
+    "canonical": "p_bac6a8072dbe",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_65051a2c090a",
+      "as": "Chile"
+     }
+    ],
+    "time": {
+     "value": "1938",
+     "kind": "year",
+     "start": "1938-01-01",
+     "end": "1938-12-31",
+     "explicit": true
+    },
+    "stem": "El Partido Radical (1858-1938)",
+    "title": "El Partido Radical (1858-1938)",
+    "part": "cronologia",
+    "unit": 38,
+    "char_start": 2482,
+    "char_end": 2580,
+    "sentence": "1938\nEs electo presidente Pedro Aguirre Cerda, candidato del Partido Radical y del Frente Popular.",
+    "level": 2
+   }
+  },
+  {
+   "n": 34,
+   "query": 0,
+   "level": 2,
+   "own": false,
+   "ids": [
+    "s_3107c63a9e38"
+   ],
+   "notation": "ser dirigido por {sujeto: Frente Popular, objeto: Pedro Aguirre Cerda}, 1938",
+   "sources": [
+    "Generación Literaria de 1938"
+   ],
+   "sentences": [
+    "1938\nEl Frente Popular asume el Gobierno, bajo la dirección de Pedro Aguirre Cerda"
+   ],
+   "statement": {
+    "id": "s_3107c63a9e38",
+    "tier": "periodo",
+    "predicate": "ser dirigido por",
+    "predicate_text": "bajo la dirección de",
+    "canonical": "p_1c57677df755",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_fefa0102d749",
+      "as": "Frente Popular"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     }
+    ],
+    "time": {
+     "value": "1938",
+     "kind": "year",
+     "start": "1938-01-01",
+     "end": "1938-12-31",
+     "explicit": true
+    },
+    "stem": "Generación Literaria de 1938",
+    "title": "Generación Literaria de 1938",
+    "part": "cronologia",
+    "unit": 15,
+    "char_start": 177,
+    "char_end": 259,
+    "sentence": "1938\nEl Frente Popular asume el Gobierno, bajo la dirección de Pedro Aguirre Cerda",
+    "level": 2
+   }
+  },
+  {
+   "n": 35,
+   "query": 0,
+   "level": 2,
+   "own": false,
+   "ids": [
+    "s_61084ac501f8"
+   ],
+   "notation": "ser derrotado por {sujeto: Juan Antonio Ríos, objeto: Pedro Aguirre Cerda}, 1938",
+   "sources": [
+    "Juan Antonio Ríos (1888-1946)"
+   ],
+   "sentences": [
+    "1938\nYa reincorporado al Partido Radical, pierde en las elecciones internas para designar el candidato radical a la Presidencia de la República, siendo derrotado por Pedro Aguirre Cerda"
+   ],
+   "statement": {
+    "id": "s_61084ac501f8",
+    "tier": "periodo",
+    "predicate": "ser derrotado por",
+    "predicate_text": "siendo derrotado por Pedro Aguirre Cerda",
+    "canonical": "p_e4d200573a62",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_ba239fd2943f",
+      "as": "Juan Antonio Ríos"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     }
+    ],
+    "time": {
+     "value": "1938",
+     "kind": "year",
+     "start": "1938-01-01",
+     "end": "1938-12-31",
+     "explicit": true
+    },
+    "stem": "Juan Antonio Ríos (1888-1946)",
+    "title": "Juan Antonio Ríos (1888-1946)",
+    "part": "cronologia",
+    "unit": 33,
+    "char_start": 910,
+    "char_end": 1095,
+    "sentence": "1938\nYa reincorporado al Partido Radical, pierde en las elecciones internas para designar el candidato radical a la Presidencia de la República, siendo derrotado por Pedro Aguirre Cerda",
+    "level": 2
+   }
+  },
+  {
+   "n": 36,
+   "query": 0,
+   "level": 2,
+   "own": false,
+   "ids": [
+    "s_ad53db3bb265"
+   ],
+   "notation": "declarar electo {sujeto: Congreso Nacional, objeto: Pedro Aguirre Cerda}, 1938",
+   "sources": [
+    "Juventud chilena y participación política durante el siglo XX"
+   ],
+   "sentences": [
+    "1938\nEl Congreso Pleno declara definitivamente electo al candidato del Frente Popular Pedro Aguirre Cerda, quien para su programa de gobierno propuso \"Los doce puntos para la juventud\"."
+   ],
+   "statement": {
+    "id": "s_ad53db3bb265",
+    "tier": "periodo",
+    "predicate": "declarar electo",
+    "predicate_text": "declara definitivamente electo",
+    "canonical": "p_4e6915c5fca9",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_8dbe30fe6339",
+      "as": "Congreso Pleno"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     }
+    ],
+    "time": {
+     "value": "1938",
+     "kind": "year",
+     "start": "1938-01-01",
+     "end": "1938-12-31",
+     "explicit": true
+    },
+    "stem": "Juventud chilena y participación política durante el siglo XX",
+    "title": "Juventud chilena y participación política durante el siglo XX",
+    "part": "cronologia",
+    "unit": 27,
+    "char_start": 608,
+    "char_end": 793,
+    "sentence": "1938\nEl Congreso Pleno declara definitivamente electo al candidato del Frente Popular Pedro Aguirre Cerda, quien para su programa de gobierno propuso \"Los doce puntos para la juventud\".",
+    "level": 2
+   }
+  },
+  {
+   "n": 37,
+   "query": 0,
+   "level": 2,
+   "own": false,
+   "ids": [
+    "s_72a948a2f92d"
+   ],
+   "notation": "ser encabezado por {sujeto: gobierno del Frente Popular, objeto: Pedro Aguirre Cerda}, 1938–1941",
+   "sources": [
+    "Estadio (1941-1982)"
+   ],
+   "sentences": [
+    "Editada por la empresa Zig-Zag y dirigida por Alejandro Jaramillo -quien se mantuvo a la cabeza de la publicación por 28 años-, Estadio acercó el deporte a todos los estratos de la sociedad, asumiendo como propios los preceptos de la visión social del deporte del gobierno del Frente Popular encabezado por Pedro Aguirre Cerda."
+   ],
+   "statement": {
+    "id": "s_72a948a2f92d",
+    "tier": "periodo",
+    "predicate": "ser encabezado por",
+    "predicate_text": "encabezado por",
+    "canonical": "p_1c57677df755",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_dfd13dc6f785",
+      "as": "gobierno del Frente Popular"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     }
+    ],
+    "time": {
+     "value": "1938/1941",
+     "kind": "period",
+     "start": "1938-01-01",
+     "end": "1941-12-31",
+     "explicit": false
+    },
+    "stem": "Estadio (1941-1982)",
+    "title": "Estadio (1941-1982)",
+    "part": "presentacion",
+    "unit": 5,
+    "char_start": 743,
+    "char_end": 1070,
+    "sentence": "Editada por la empresa Zig-Zag y dirigida por Alejandro Jaramillo -quien se mantuvo a la cabeza de la publicación por 28 años-, Estadio acercó el deporte a todos los estratos de la sociedad, asumiendo como propios los preceptos de la visión social del deporte del gobierno del Frente Popular encabezado por Pedro Aguirre Cerda.",
+    "level": 2
+   }
+  },
+  {
+   "n": 38,
+   "query": 0,
+   "level": 2,
+   "own": false,
+   "ids": [
+    "s_f4973382d107"
+   ],
+   "notation": "apoyar {sujeto: Pedro Aguirre Cerda, objeto: «nuevos proyectos de ley»}, 1938–1952",
+   "sources": [
+    "El sufragio de las mujeres en Chile (1865-1952)"
+   ],
+   "sentences": [
+    "De esa forma y con el apoyo de los gobiernos de Pedro Aguirre Cerda (1879-1941), Juan Antonio Ríos (1888-1946) y Gabriel González Videla (1898-1980), se presentaron nuevos proyectos de ley, redactados por las propias organizaciones feministas, dando como resultado la promulgación de la Ley N° 9.292 del 8 de enero de 1949, que reformó las leyes electorales chilenas y entregó el derecho a sufragio universal a las mujeres del país, quienes participaron por primera vez en las elecciones presidenciales de 1952."
+   ],
+   "statement": {
+    "id": "s_f4973382d107",
+    "tier": "periodo",
+    "predicate": "apoyar",
+    "predicate_text": "con el apoyo de los gobiernos de",
+    "canonical": "p_14d09807de7e",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     },
+     {
+      "role": "objeto",
+      "literal": "nuevos proyectos de ley"
+     }
+    ],
+    "time": {
+     "value": "1938/1952",
+     "kind": "period",
+     "start": "1938-01-01",
+     "end": "1952-12-31",
+     "explicit": false
+    },
+    "stem": "El sufragio de las mujeres en Chile (1865-1952)",
+    "title": "El sufragio de las mujeres en Chile (1865-1952)",
+    "part": "presentacion",
+    "unit": 14,
+    "char_start": 4694,
+    "char_end": 5205,
+    "sentence": "De esa forma y con el apoyo de los gobiernos de Pedro Aguirre Cerda (1879-1941), Juan Antonio Ríos (1888-1946) y Gabriel González Videla (1898-1980), se presentaron nuevos proyectos de ley, redactados por las propias organizaciones feministas, dando como resultado la promulgación de la Ley N° 9.292 del 8 de enero de 1949, que reformó las leyes electorales chilenas y entregó el derecho a sufragio universal a las mujeres del país, quienes participaron por primera vez en las elecciones presidenciales de 1952.",
+    "level": 2
+   }
+  },
+  {
+   "n": 39,
+   "query": 0,
+   "level": 2,
+   "own": false,
+   "ids": [
+    "s_9ec49e79c3c2"
+   ],
+   "notation": "visitar {sujeto: Pedro Aguirre Cerda, objeto: Chillán}, 20 ago 1939",
+   "sources": [
+    "Chillán (1580-1939)"
+   ],
+   "sentences": [
+    "1939\n20 de agosto. Con el fin de inaugurar algunas obras, visitar otras en construcción y colocar la primera piedra de terceras, visita Chillán por segunda oportunidad el Presidente Pedro Aguirre Cerda. Se establecen, además, las especificaciones de la ordenanza municipal que decreta nueve zonas de edificación en el nuevo Chillán"
+   ],
+   "statement": {
+    "id": "s_9ec49e79c3c2",
+    "tier": "periodo",
+    "predicate": "visitar",
+    "predicate_text": "visita",
+    "canonical": "p_3e0b9f965850",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_20a31cab44ca",
+      "as": "Chillán"
+     }
+    ],
+    "time": {
+     "value": "1939-08-20",
+     "kind": "date",
+     "start": "1939-08-20",
+     "end": "1939-08-20",
+     "explicit": true
+    },
+    "stem": "Chillán (1580-1939)",
+    "title": "Chillán (1580-1939)",
+    "part": "cronologia",
+    "unit": 35,
+    "char_start": 2587,
+    "char_end": 2918,
+    "sentence": "1939\n20 de agosto. Con el fin de inaugurar algunas obras, visitar otras en construcción y colocar la primera piedra de terceras, visita Chillán por segunda oportunidad el Presidente Pedro Aguirre Cerda. Se establecen, además, las especificaciones de la ordenanza municipal que decreta nueve zonas de edificación en el nuevo Chillán",
+    "level": 2
+   }
+  },
+  {
+   "n": 40,
+   "query": 0,
+   "level": 2,
+   "own": false,
+   "ids": [
+    "s_83c461fde72b"
+   ],
+   "notation": "ser defensor de {sujeto: Pedro Aguirre Cerda, objeto: Premio Nacional de Literatura}, 1940",
+   "sources": [
+    "Premio Nacional de Literatura"
+   ],
+   "sentences": [
+    "Éste llegó a manos del presidente Pedro Aguirre Cerda, quien fue su más comprometido defensor, ordenando redactar la ley que instituyera dicha distinción."
+   ],
+   "statement": {
+    "id": "s_83c461fde72b",
+    "tier": "periodo",
+    "predicate": "ser defensor de",
+    "predicate_text": "fue su más comprometido defensor",
+    "canonical": "p_2f2b24e585bf",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_76e093bd7d00",
+      "as": "Premio Nacional de Literatura"
+     }
+    ],
+    "time": {
+     "value": "1940",
+     "kind": "year",
+     "start": "1940-01-01",
+     "end": "1940-12-31",
+     "explicit": false
+    },
+    "stem": "Premio Nacional de Literatura",
+    "title": "Premio Nacional de Literatura",
+    "part": "presentacion",
+    "unit": 3,
+    "char_start": 711,
+    "char_end": 865,
+    "sentence": "Éste llegó a manos del presidente Pedro Aguirre Cerda, quien fue su más comprometido defensor, ordenando redactar la ley que instituyera dicha distinción.",
+    "level": 2
+   }
+  },
+  {
+   "n": 41,
+   "query": 0,
+   "level": 2,
+   "own": false,
+   "ids": [
+    "s_c97c99141883"
+   ],
+   "notation": "ordenar redactar {sujeto: Pedro Aguirre Cerda, objeto: ley número 7368}, 1940",
+   "sources": [
+    "Premio Nacional de Literatura"
+   ],
+   "sentences": [
+    "Éste llegó a manos del presidente Pedro Aguirre Cerda, quien fue su más comprometido defensor, ordenando redactar la ley que instituyera dicha distinción."
+   ],
+   "statement": {
+    "id": "s_c97c99141883",
+    "tier": "periodo",
+    "predicate": "ordenar redactar",
+    "predicate_text": "ordenando redactar la ley que instituyera dicha distinción",
+    "canonical": "p_a37834d36c31",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_2b7e1a1c7a26",
+      "as": "Ley Nº 7368"
+     }
+    ],
+    "time": {
+     "value": "1940",
+     "kind": "year",
+     "start": "1940-01-01",
+     "end": "1940-12-31",
+     "explicit": false
+    },
+    "stem": "Premio Nacional de Literatura",
+    "title": "Premio Nacional de Literatura",
+    "part": "presentacion",
+    "unit": 3,
+    "char_start": 711,
+    "char_end": 865,
+    "sentence": "Éste llegó a manos del presidente Pedro Aguirre Cerda, quien fue su más comprometido defensor, ordenando redactar la ley que instituyera dicha distinción.",
+    "level": 2
+   }
+  },
+  {
+   "n": 42,
+   "query": 0,
+   "level": 2,
+   "own": false,
+   "ids": [
+    "s_f5dd12f28fa5"
+   ],
+   "notation": "llegar a manos de {sujeto: «el pre-proyecto de ley», objeto: Pedro Aguirre Cerda}, 1940",
+   "sources": [
+    "Premio Nacional de Literatura"
+   ],
+   "sentences": [
+    "Éste llegó a manos del presidente Pedro Aguirre Cerda, quien fue su más comprometido defensor, ordenando redactar la ley que instituyera dicha distinción."
+   ],
+   "statement": {
+    "id": "s_f5dd12f28fa5",
+    "tier": "periodo",
+    "predicate": "llegar a manos de",
+    "predicate_text": "llegó a manos del presidente Pedro Aguirre Cerda",
+    "canonical": "p_7e4c98039b6a",
+    "args": [
+     {
+      "role": "sujeto",
+      "literal": "el pre-proyecto de ley"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     }
+    ],
+    "time": {
+     "value": "1940",
+     "kind": "year",
+     "start": "1940-01-01",
+     "end": "1940-12-31",
+     "explicit": false
+    },
+    "stem": "Premio Nacional de Literatura",
+    "title": "Premio Nacional de Literatura",
+    "part": "presentacion",
+    "unit": 3,
+    "char_start": 711,
+    "char_end": 865,
+    "sentence": "Éste llegó a manos del presidente Pedro Aguirre Cerda, quien fue su más comprometido defensor, ordenando redactar la ley que instituyera dicha distinción.",
+    "level": 2
+   }
+  },
+  {
+   "n": 43,
+   "query": 0,
+   "level": 2,
+   "own": false,
+   "ids": [
+    "s_6d59f2d00dbb"
+   ],
+   "notation": "solicitar la inauguración de {sujeto: Pedro Aguirre Cerda, objeto: El vuelo del genio}, 1941",
+   "sources": [
+    "Tótila Albert Schneider (1892-1967)"
+   ],
+   "sentences": [
+    "1941\nA petición del presidente Pedro Aguirre Cerda, inaugura en el edificio de la Defensa de la raza el relieve El vuelo del genio."
+   ],
+   "statement": {
+    "id": "s_6d59f2d00dbb",
+    "tier": "periodo",
+    "predicate": "solicitar la inauguración de",
+    "predicate_text": "A petición del presidente Pedro Aguirre Cerda",
+    "canonical": "p_37cf6760b7b9",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_dabea9847aca",
+      "as": "El vuelo del genio"
+     }
+    ],
+    "time": {
+     "value": "1941",
+     "kind": "year",
+     "start": "1941-01-01",
+     "end": "1941-12-31",
+     "explicit": true
+    },
+    "stem": "Tótila Albert Schneider (1892-1967)",
+    "title": "Tótila Albert Schneider (1892-1967)",
+    "part": "cronologia",
+    "unit": 33,
+    "char_start": 1706,
+    "char_end": 1837,
+    "sentence": "1941\nA petición del presidente Pedro Aguirre Cerda, inaugura en el edificio de la Defensa de la raza el relieve El vuelo del genio.",
+    "level": 2
+   }
+  }
+ ],
+ "seconds": 4.54,
+ "cost": 0.0005265668,
+ "id": "rol-2",
+ "kind": "hecho por rol"
+}

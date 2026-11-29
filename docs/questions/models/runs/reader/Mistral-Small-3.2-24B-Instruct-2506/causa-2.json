@@ -1,0 +1,15 @@
+{
+ "id": "causa-2",
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "terremoto de Chillán"
+  ],
+  "desde": 1939,
+  "hasta": 1939,
+  "tipo": "hecho"
+ },
+ "seconds": 2.0,
+ "cost": 6.5225e-05,
+ "calls": 1
+}

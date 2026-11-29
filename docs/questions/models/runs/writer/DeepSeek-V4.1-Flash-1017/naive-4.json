@@ -1,0 +1,67 @@
+{
+ "id": "naive-4",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "La Corporación de Fomento de la Producción (CORFO) fue creada por la ley Nº6.334 el 29 de abril de 1939 [4], en el gobierno de Pedro Aguirre Cerda [16][18], con el objetivo del fomento de la economía nacional [12]. Estuvo encargada de elaborar y realizar un vasto plan de fomento productivo [8] y de implementar los Planes de Acción Inmediata en 1939 [9][10]. Lideró una industrialización por sustitución de importaciones desde 1930 [2] y logró el surgimiento de empresas estatales básicas para la industrialización entre 1938 y 1952 [3]. En 1942 creó Chile Films [27] y en 1945 descubrió petróleo en Magallanes [31].",
+ "sentences": [
+  {
+   "text": "La Corporación de Fomento de la Producción (CORFO) fue creada por la ley Nº6.334 el 29 de abril de 1939 [4], en el gobierno de Pedro Aguirre Cerda [16][18], con el objetivo del fomento de la economía nacional [12].",
+   "cites": [
+    4,
+    16,
+    18,
+    12
+   ],
+   "queries": [],
+   "flags": [
+    "nombre CORFO"
+   ]
+  },
+  {
+   "text": "Estuvo encargada de elaborar y realizar un vasto plan de fomento productivo [8] y de implementar los Planes de Acción Inmediata en 1939 [9][10].",
+   "cites": [
+    8,
+    9,
+    10
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Lideró una industrialización por sustitución de importaciones desde 1930 [2] y logró el surgimiento de empresas estatales básicas para la industrialización entre 1938 y 1952 [3].",
+   "cites": [
+    2,
+    3
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1942 creó Chile Films [27] y en 1945 descubrió petróleo en Magallanes [31].",
+   "cites": [
+    27,
+    31
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 40,
+  "cited": 11,
+  "dropped": 0,
+  "flagged": 1
+ },
+ "unknown": [],
+ "rewritten": {
+  "first": "La Corporación de Fomento de la Producción (CORFO) fue creada por la ley Nº6.334 el 29 de abril de 1939 [4], en el gobierno de Pedro Aguirre Cerda [16][18], con el objetivo del fomento de la economía nacional [12]. Estuvo encargada de elaborar y realizar un vasto plan de fomento productivo [8] y de implementar los Planes de Acción Inmediata en 1939 [9][10]. Lideró una industrialización por sustitución de importaciones desde 1930 [2] y logró el surgimiento de empresas estatales básicas para la industrialización entre 1938 y 1952 [3]. En 1942 creó Chile Films [27] y en 1945 descubrió petróleo en Magallanes [31].",
+  "unknown": []
+ },
+ "failed": null,
+ "seconds": 3.16,
+ "cost": 0.00037941288,
+ "calls": 2,
+ "tokens_in": 6860,
+ "tokens_out": 411,
+ "reasoning": 0
+}

@@ -1,0 +1,104 @@
+{
+ "id": "per-1",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "En 1891 ocurrió la Guerra Civil de 1891 [90][92][94]. El conflicto inició el 7 de enero con la sublevación de la Armada contra José Manuel Balmaceda [6][8][10]. El 1 de enero, el Congreso Nacional declaró la destitución del Presidente de la República [2], mientras que el 11 de febrero, José Manuel Balmaceda clausuró el Congreso Nacional [17][18]. Durante la guerra ocurrieron la Batalla de Pozo Almonte el 7 de marzo [20], la Batalla de Concón el 22 de agosto [42] y la Batalla de Placilla el 28 de agosto [43].\n\nTras perder en la Batalla de Placilla, José Manuel Balmaceda reconoció su derrota el 29 de agosto [49][51], dimitió de su cargo y entregó el mando del país a Manuel Baquedano [46][48][50][52], asilándose en la embajada de Argentina [44][47], donde se suicidó el 19 de septiembre [62][63][64].\n\nEn agosto, la Junta de Gobierno nombró a Jorge Montt en la Presidencia provisoria de la nación [58][59], quien asumió como Presidente de la República el 26 de septiembre [65]. Además, se dictó la Ley de Comuna Autónoma [76][77][89][96].",
+ "sentences": [
+  {
+   "text": "En 1891 ocurrió la Guerra Civil de 1891 [90][92][94].",
+   "cites": [
+    90,
+    92,
+    94
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "El conflicto inició el 7 de enero con la sublevación de la Armada contra José Manuel Balmaceda [6][8][10].",
+   "cites": [
+    6,
+    8,
+    10
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "El 1 de enero, el Congreso Nacional declaró la destitución del Presidente de la República [2], mientras que el 11 de febrero, José Manuel Balmaceda clausuró el Congreso Nacional [17][18].",
+   "cites": [
+    2,
+    17,
+    18
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Durante la guerra ocurrieron la Batalla de Pozo Almonte el 7 de marzo [20], la Batalla de Concón el 22 de agosto [42] y la Batalla de Placilla el 28 de agosto [43].",
+   "cites": [
+    20,
+    42,
+    43
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Tras perder en la Batalla de Placilla, José Manuel Balmaceda reconoció su derrota el 29 de agosto [49][51], dimitió de su cargo y entregó el mando del país a Manuel Baquedano [46][48][50][52], asilándose en la embajada de Argentina [44][47], donde se suicidó el 19 de septiembre [62][63][64].",
+   "cites": [
+    49,
+    51,
+    46,
+    48,
+    50,
+    52,
+    44,
+    47,
+    62,
+    63,
+    64
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En agosto, la Junta de Gobierno nombró a Jorge Montt en la Presidencia provisoria de la nación [58][59], quien asumió como Presidente de la República el 26 de septiembre [65].",
+   "cites": [
+    58,
+    59,
+    65
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Además, se dictó la Ley de Comuna Autónoma [76][77][89][96].",
+   "cites": [
+    76,
+    77,
+    89,
+    96
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 120,
+  "cited": 30,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [
+  "asilandose"
+ ],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 5.15,
+ "cost": 0.0007531000003967999,
+ "calls": 1,
+ "tokens_in": 7460,
+ "tokens_out": 357,
+ "reasoning": 0
+}

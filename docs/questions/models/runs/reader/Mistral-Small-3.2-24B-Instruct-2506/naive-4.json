@@ -1,0 +1,15 @@
+{
+ "id": "naive-4",
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "CORFO"
+  ],
+  "desde": null,
+  "hasta": null,
+  "tipo": "vida"
+ },
+ "seconds": 1.76,
+ "cost": 6.1875e-05,
+ "calls": 1
+}

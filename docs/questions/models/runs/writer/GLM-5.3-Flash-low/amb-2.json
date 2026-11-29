@@ -1,0 +1,68 @@
+{
+ "id": "amb-2",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "Salvador Allende fue elegido presidente de Chile en 1970 [6][7][8][9][10]. El 4 de septiembre de 1970 obtuvo la primera mayoría relativa en la elección presidencial, con un 36,3 por ciento [33][34], y la Unidad Popular lo erigió presidente ese mismo día [1][2]. El 24 de octubre de 1970 el Congreso Nacional lo eligió Presidente de la República con 153 votos contra 35, frente a Jorge Alessandri Rodríguez [3], y el Congreso lo ratificó el 26 de octubre [4]. Fue investido el 3 de noviembre [5] y asumió como presidente de la República el 4 de noviembre de 1970 [35][36][38].",
+ "sentences": [
+  {
+   "text": "Salvador Allende fue elegido presidente de Chile en 1970 [6][7][8][9][10].",
+   "cites": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "El 4 de septiembre de 1970 obtuvo la primera mayoría relativa en la elección presidencial, con un 36,3 por ciento [33][34], y la Unidad Popular lo erigió presidente ese mismo día [1][2].",
+   "cites": [
+    33,
+    34,
+    1,
+    2
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "El 24 de octubre de 1970 el Congreso Nacional lo eligió Presidente de la República con 153 votos contra 35, frente a Jorge Alessandri Rodríguez [3], y el Congreso lo ratificó el 26 de octubre [4].",
+   "cites": [
+    3,
+    4
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Fue investido el 3 de noviembre [5] y asumió como presidente de la República el 4 de noviembre de 1970 [35][36][38].",
+   "cites": [
+    5,
+    35,
+    36,
+    38
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 40,
+  "cited": 15,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [
+  "investido"
+ ],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 1.31,
+ "cost": 0.000133416,
+ "calls": 1,
+ "tokens_in": 3320,
+ "tokens_out": 186,
+ "reasoning": 0
+}

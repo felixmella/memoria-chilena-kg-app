@@ -1,0 +1,88 @@
+{
+ "id": "vida-1",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "Entre 1938 y 1941, Pedro Aguirre Cerda fue candidato del Frente Popular [36], ganó la elección presidencial el 25 de octubre de 1938 [5] y asumió como Presidente de la República el 24/25 de diciembre de 1938 [7][10]. Llevó a cabo un gobierno que promovió la industrialización y la educación al servicio de los intereses populares [48], con el lema «Gobernar es educar» [18]. Impulsó un fuerte proceso de industrialización [50] y fundó la Corporación de Fomento de la Producción en 1939 [65]. En 1939 gestionó el traslado de numerosos refugiados españoles a Chile [67], designando a Pablo Neruda como cónsul delegado para la inmigración española [63]. También autorizó la creación de 100 nuevos sindicatos campesinos [70], estableció la Escuela de Ingenieros Industriales en Santiago en 1940 [75] y ordenó redactar la ley número 7368 del Premio Nacional de Literatura [76]. Enfrentó el terremoto de Chillán y el Ariostazo [45], incluido un intento de golpe de Estado de Ariosto Herrera el 25 de agosto de 1939 [57]. Falleció de tuberculosis el 25 de noviembre de 1941 [78].",
+ "sentences": [
+  {
+   "text": "Entre 1938 y 1941, Pedro Aguirre Cerda fue candidato del Frente Popular [36], ganó la elección presidencial el 25 de octubre de 1938 [5] y asumió como Presidente de la República el 24/25 de diciembre de 1938 [7][10].",
+   "cites": [
+    36,
+    5,
+    7,
+    10
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Llevó a cabo un gobierno que promovió la industrialización y la educación al servicio de los intereses populares [48], con el lema «Gobernar es educar» [18].",
+   "cites": [
+    48,
+    18
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Impulsó un fuerte proceso de industrialización [50] y fundó la Corporación de Fomento de la Producción en 1939 [65].",
+   "cites": [
+    50,
+    65
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1939 gestionó el traslado de numerosos refugiados españoles a Chile [67], designando a Pablo Neruda como cónsul delegado para la inmigración española [63].",
+   "cites": [
+    67,
+    63
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "También autorizó la creación de 100 nuevos sindicatos campesinos [70], estableció la Escuela de Ingenieros Industriales en Santiago en 1940 [75] y ordenó redactar la ley número 7368 del Premio Nacional de Literatura [76].",
+   "cites": [
+    70,
+    75,
+    76
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Enfrentó el terremoto de Chillán y el Ariostazo [45], incluido un intento de golpe de Estado de Ariosto Herrera el 25 de agosto de 1939 [57].",
+   "cites": [
+    45,
+    57
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Falleció de tuberculosis el 25 de noviembre de 1941 [78].",
+   "cites": [
+    78
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 86,
+  "cited": 16,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 2.47,
+ "cost": 0.00060903,
+ "calls": 1,
+ "tokens_in": 5667,
+ "tokens_out": 330,
+ "reasoning": 0
+}

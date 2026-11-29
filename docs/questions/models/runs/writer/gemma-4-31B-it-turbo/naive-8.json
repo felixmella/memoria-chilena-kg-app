@@ -1,0 +1,77 @@
+{
+ "id": "naive-8",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "Valparaíso fue fundado en 1536 por Juan de Saavedra en la bahía de Quintil, lugar que también bautizó con ese nombre [3][4]. En 1544, Pedro de Valdivia lo declaró puerto de Santiago y puerto natural abastecedor de dicha ciudad [7][9]. Durante el siglo XVI y XIX, exportó e importó productos de Europa y del Virreinato del Perú [2], y entre 1541 y 1810 articuló el comercio exterior de Chile [5].\n\nEn el siglo XIX se transformó en puerto estratégico de las comunicaciones ultramarinas entre Asia, el Océano Pacífico y Gran Bretaña [35], convirtiéndose en 1830 en el emporio comercial del Océano Pacífico [48] y en 1850 en la capital comercial, industrial y financiera del país [56]. Fue el centro del mayor movimiento de capitales y domicilio legal de la mayoría de las nuevas compañías comerciales entre 1830 y 1900 [50][51]. En 2003 fue declarado Patrimonio Cultural de la Humanidad [115].",
+ "sentences": [
+  {
+   "text": "Valparaíso fue fundado en 1536 por Juan de Saavedra en la bahía de Quintil, lugar que también bautizó con ese nombre [3][4].",
+   "cites": [
+    3,
+    4
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1544, Pedro de Valdivia lo declaró puerto de Santiago y puerto natural abastecedor de dicha ciudad [7][9].",
+   "cites": [
+    7,
+    9
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Durante el siglo XVI y XIX, exportó e importó productos de Europa y del Virreinato del Perú [2], y entre 1541 y 1810 articuló el comercio exterior de Chile [5].",
+   "cites": [
+    2,
+    5
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En el siglo XIX se transformó en puerto estratégico de las comunicaciones ultramarinas entre Asia, el Océano Pacífico y Gran Bretaña [35], convirtiéndose en 1830 en el emporio comercial del Océano Pacífico [48] y en 1850 en la capital comercial, industrial y financiera del país [56].",
+   "cites": [
+    35,
+    48,
+    56
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Fue el centro del mayor movimiento de capitales y domicilio legal de la mayoría de las nuevas compañías comerciales entre 1830 y 1900 [50][51].",
+   "cites": [
+    50,
+    51
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 2003 fue declarado Patrimonio Cultural de la Humanidad [115].",
+   "cites": [
+    115
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 120,
+  "cited": 12,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 6.3,
+ "cost": 0.0007552300003968001,
+ "calls": 1,
+ "tokens_in": 7801,
+ "tokens_out": 273,
+ "reasoning": 0
+}

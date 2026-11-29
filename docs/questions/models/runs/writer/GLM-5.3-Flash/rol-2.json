@@ -1,0 +1,58 @@
+{
+ "id": "rol-2",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "El grafo registra que Pedro Aguirre Cerda nombró o designó a varias personas en cargos entre 1918 y 1940 [C1]. En 1918 nombró a Gabriela Mistral profesora de Castellano [1] y la nombró directora del Liceo de Niñas de Punta Arenas [2]. En 1939 la designó Enviado Extraordinario y Ministro Plenipotenciario ante América Central, en San José de Costa Rica [3]; ese mismo año designó a Pablo Neruda cónsul delegado para la inmigración española [4] y nombró a Marta Brunet Cónsul Honoraria en La Plata [5]. En 1940 nombró a Elena Caffarena «representante de gobierno» en el Consejo de Defensa del Niño [6].",
+ "sentences": [
+  {
+   "text": "El grafo registra que Pedro Aguirre Cerda nombró o designó a varias personas en cargos entre 1918 y 1940 [C1].",
+   "cites": [],
+   "queries": [
+    "C1"
+   ],
+   "flags": []
+  },
+  {
+   "text": "En 1918 nombró a Gabriela Mistral profesora de Castellano [1] y la nombró directora del Liceo de Niñas de Punta Arenas [2].",
+   "cites": [
+    1,
+    2
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1939 la designó Enviado Extraordinario y Ministro Plenipotenciario ante América Central, en San José de Costa Rica [3]; ese mismo año designó a Pablo Neruda cónsul delegado para la inmigración española [4] y nombró a Marta Brunet Cónsul Honoraria en La Plata [5].",
+   "cites": [
+    3,
+    4,
+    5
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1940 nombró a Elena Caffarena «representante de gobierno» en el Consejo de Defensa del Niño [6].",
+   "cites": [
+    6
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 36,
+  "cited": 6,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 1.47,
+ "cost": 0.00036776999999999996,
+ "calls": 1,
+ "tokens_in": 3393,
+ "tokens_out": 208,
+ "reasoning": 0
+}

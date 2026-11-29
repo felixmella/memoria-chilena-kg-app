@@ -1,0 +1,35 @@
+{
+ "question": "¿Cuántos minisitios tiene este grafo?",
+ "graph": "corpus-final",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "writer": "zai-org/GLM-5.3-Flash",
+ "calls": [
+  {
+   "step": "leer",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "prompt_tokens": 688,
+   "completion_tokens": 35,
+   "cached": 640,
+   "cost": 1.68756e-05,
+   "seconds": 0.76,
+   "user": "¿Cuántos minisitios tiene este grafo?",
+   "raw": "{\"ambito\": \"fuera\", \"menciones\": [], \"desde\": null, \"hasta\": null, \"tipo\": \"cuenta\"}"
+  }
+ ],
+ "steps": [],
+ "read": {
+  "ambito": "fuera",
+  "menciones": [],
+  "desde": null,
+  "hasta": null,
+  "tipo": "cuenta"
+ },
+ "answer": "Esta vista responde preguntas sobre lo que el grafo contiene: personas, instituciones, obras, lugares, hechos y períodos de la historia y la cultura de Chile.",
+ "in_graph": false,
+ "check": null,
+ "rows": [],
+ "seconds": 0.77,
+ "cost": 1.68756e-05,
+ "id": "fuera-3",
+ "kind": "sobre la aplicación"
+}

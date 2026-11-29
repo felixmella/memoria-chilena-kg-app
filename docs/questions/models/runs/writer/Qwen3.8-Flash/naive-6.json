@@ -1,0 +1,83 @@
+{
+ "id": "naive-6",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "El 11 de septiembre de 1973 ocurrió el golpe de Estado que derrocó al gobierno de Salvador Allende y puso fin a la Unidad Popular [51][70][72]. Augusto Pinochet encabezó la acción y presidió la Junta Militar, que asumió el poder e inició la dictadura militar [52][53][55][82]. Salvador Allende murió ese día [91]. La Junta cerró Editora Nacional Quimantú y La Quinta Rueda, suspendió la Reforma Universitaria y clausuró medios de comunicación [58][76][84][98]. El golpe truncó la Nueva Canción Chilena y provocó detenciones en el Estadio Nacional [80][95]. Además, Eduardo Frei Montalva fue elegido senador en marzo y Pablo Neruda falleció en septiembre [7][106].",
+ "sentences": [
+  {
+   "text": "El 11 de septiembre de 1973 ocurrió el golpe de Estado que derrocó al gobierno de Salvador Allende y puso fin a la Unidad Popular [51][70][72].",
+   "cites": [
+    51,
+    70,
+    72
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Augusto Pinochet encabezó la acción y presidió la Junta Militar, que asumió el poder e inició la dictadura militar [52][53][55][82].",
+   "cites": [
+    52,
+    53,
+    55,
+    82
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Salvador Allende murió ese día [91].",
+   "cites": [
+    91
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "La Junta cerró Editora Nacional Quimantú y La Quinta Rueda, suspendió la Reforma Universitaria y clausuró medios de comunicación [58][76][84][98].",
+   "cites": [
+    58,
+    76,
+    84,
+    98
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "El golpe truncó la Nueva Canción Chilena y provocó detenciones en el Estadio Nacional [80][95].",
+   "cites": [
+    80,
+    95
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Además, Eduardo Frei Montalva fue elegido senador en marzo y Pablo Neruda falleció en septiembre [7][106].",
+   "cites": [
+    7,
+    106
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 120,
+  "cited": 16,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [
+  "detenciones"
+ ],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 2.86,
+ "cost": 0.0009151943998771201,
+ "calls": 1,
+ "tokens_in": 8282,
+ "tokens_out": 211,
+ "reasoning": 0
+}

@@ -1,0 +1,86 @@
+{
+ "id": "naive-10",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "El pueblo mapuche fue una de las etnias más poderosas y celosamente independientes de Sudamérica [46]. En el siglo XVI fue sometido mediante el sistema de encomienda y la cristianización forzada [1][2], pero presentó una encarnizada resistencia a la dominación española [4]: destruyó La Serena [9] y las primeras ciudades del sur [10][11], incluida Concepción en varias ocasiones [15][19][42], y en 1598 expulsó a los castellanos de su territorio [25], quedando el Bío-Bío reconocido como límite norte en 1640 [39][40]. En el siglo XIX resistió la presión de Chile y Argentina [51]; tras la ocupación de la Araucanía y remates de sus tierras [61][70][74], sufrió usurpaciones y estafas [87][88]. En el siglo XX hubo estudios de campo [89][91], la ley indígena de 1927 planteó su división [98][99], y desde 1968 comenzaron tomas de terreno [109] y conflictos con empresas forestales [113]. El grafo registra 213 afirmaciones de 38 minisitios [C1].",
+ "sentences": [
+  {
+   "text": "El pueblo mapuche fue una de las etnias más poderosas y celosamente independientes de Sudamérica [46].",
+   "cites": [
+    46
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En el siglo XVI fue sometido mediante el sistema de encomienda y la cristianización forzada [1][2], pero presentó una encarnizada resistencia a la dominación española [4]: destruyó La Serena [9] y las primeras ciudades del sur [10][11], incluida Concepción en varias ocasiones [15][19][42], y en 1598 expulsó a los castellanos de su territorio [25], quedando el Bío-Bío reconocido como límite norte en 1640 [39][40].",
+   "cites": [
+    1,
+    2,
+    4,
+    9,
+    10,
+    11,
+    15,
+    19,
+    42,
+    25,
+    39,
+    40
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En el siglo XIX resistió la presión de Chile y Argentina [51]; tras la ocupación de la Araucanía y remates de sus tierras [61][70][74], sufrió usurpaciones y estafas [87][88].",
+   "cites": [
+    51,
+    61,
+    70,
+    74,
+    87,
+    88
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En el siglo XX hubo estudios de campo [89][91], la ley indígena de 1927 planteó su división [98][99], y desde 1968 comenzaron tomas de terreno [109] y conflictos con empresas forestales [113].",
+   "cites": [
+    89,
+    91,
+    98,
+    99,
+    109,
+    113
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "El grafo registra 213 afirmaciones de 38 minisitios [C1].",
+   "cites": [],
+   "queries": [
+    "C1"
+   ],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 120,
+  "cited": 25,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [
+  "usurpaciones"
+ ],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 2.2,
+ "cost": 0.0007310400000000001,
+ "calls": 1,
+ "tokens_in": 7166,
+ "tokens_out": 287,
+ "reasoning": 0
+}

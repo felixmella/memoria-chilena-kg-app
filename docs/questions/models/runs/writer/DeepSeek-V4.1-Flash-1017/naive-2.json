@@ -1,0 +1,82 @@
+{
+ "id": "naive-2",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "Pablo Neruda nació en Parral el 12 de julio de 1904, hijo de Rosa Basoalto de Reyes y José del Carmen Reyes Morales [5][6], y fue uno de los poetas más fecundos de la literatura chilena, latinoamericana y mundial del siglo XX [8]. Ingresó al liceo de hombres de Temuco en 1910 y realizó allí todos sus estudios [9][12]; en 1917 publicó en el diario La Mañana de Temuco «Entusiasmo y perseverancia» [17] y en octubre de 1920 adoptó el seudónimo Pablo Neruda [22][23]. Publicó Crepusculario en 1923 [31], se casó con María Antonia Hagenaar Vogelzanz en 1930 [35], fue cónsul en Batavia y Java [38] y en 1935 se trasladó como cónsul de Chile a Madrid [43]. Ingresó al Partido Comunista en 1945 [58], el gobierno de Gabriel González Videla lo exilió en 1949 [60] y regresó a Chile en 1952 [61]. Murió en Santiago, en la Clínica Santa María, el 23 de septiembre de 1973 [97]. El grafo registra 610 afirmaciones de 91 minisitios sobre él [C1].",
+ "sentences": [
+  {
+   "text": "Pablo Neruda nació en Parral el 12 de julio de 1904, hijo de Rosa Basoalto de Reyes y José del Carmen Reyes Morales [5][6], y fue uno de los poetas más fecundos de la literatura chilena, latinoamericana y mundial del siglo XX [8].",
+   "cites": [
+    5,
+    6,
+    8
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Ingresó al liceo de hombres de Temuco en 1910 y realizó allí todos sus estudios [9][12]; en 1917 publicó en el diario La Mañana de Temuco «Entusiasmo y perseverancia» [17] y en octubre de 1920 adoptó el seudónimo Pablo Neruda [22][23].",
+   "cites": [
+    9,
+    12,
+    17,
+    22,
+    23
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Publicó Crepusculario en 1923 [31], se casó con María Antonia Hagenaar Vogelzanz en 1930 [35], fue cónsul en Batavia y Java [38] y en 1935 se trasladó como cónsul de Chile a Madrid [43].",
+   "cites": [
+    31,
+    35,
+    38,
+    43
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Ingresó al Partido Comunista en 1945 [58], el gobierno de Gabriel González Videla lo exilió en 1949 [60] y regresó a Chile en 1952 [61].",
+   "cites": [
+    58,
+    60,
+    61
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Murió en Santiago, en la Clínica Santa María, el 23 de septiembre de 1973 [97].",
+   "cites": [
+    97
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "El grafo registra 610 afirmaciones de 91 minisitios sobre él [C1].",
+   "cites": [],
+   "queries": [
+    "C1"
+   ],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 120,
+  "cited": 16,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 2.7,
+ "cost": 0.0006894025599999999,
+ "calls": 1,
+ "tokens_in": 7071,
+ "tokens_out": 319,
+ "reasoning": 0
+}

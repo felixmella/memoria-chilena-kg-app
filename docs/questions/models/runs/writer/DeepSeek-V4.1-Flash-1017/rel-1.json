@@ -1,0 +1,66 @@
+{
+ "id": "rel-1",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "Pedro Aguirre Cerda fue quien nombró a Gabriela Mistral profesora de Castellano en 1918 [1] y directora del Liceo de Niñas de Punta Arenas ese mismo año [2]. En 1919, Luis Orrego Luco la nombró directora en Los Andes a pedido de Pedro Aguirre Cerda [3]. Mistral le escribió en diciembre de 1926 [4], y entre 1930 y 1939 Aguirre Cerda promovió, junto a Adelaida Velasco Galdós, la traducción de su obra [5]. En 1939 la designó Enviado Extraordinario y Ministro Plenipotenciario ante América Central, en San José de Costa Rica [6], y promovió el otorgamiento del Premio Nobel de Literatura a su favor [7]. Entre 1939 y 1941 los unió una estrecha amistad [8].",
+ "sentences": [
+  {
+   "text": "Pedro Aguirre Cerda fue quien nombró a Gabriela Mistral profesora de Castellano en 1918 [1] y directora del Liceo de Niñas de Punta Arenas ese mismo año [2].",
+   "cites": [
+    1,
+    2
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1919, Luis Orrego Luco la nombró directora en Los Andes a pedido de Pedro Aguirre Cerda [3].",
+   "cites": [
+    3
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Mistral le escribió en diciembre de 1926 [4], y entre 1930 y 1939 Aguirre Cerda promovió, junto a Adelaida Velasco Galdós, la traducción de su obra [5].",
+   "cites": [
+    4,
+    5
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1939 la designó Enviado Extraordinario y Ministro Plenipotenciario ante América Central, en San José de Costa Rica [6], y promovió el otorgamiento del Premio Nobel de Literatura a su favor [7].",
+   "cites": [
+    6,
+    7
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Entre 1939 y 1941 los unió una estrecha amistad [8].",
+   "cites": [
+    8
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 8,
+  "cited": 8,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 1.68,
+ "cost": 0.00012600056,
+ "calls": 1,
+ "tokens_in": 1607,
+ "tokens_out": 224,
+ "reasoning": 0
+}

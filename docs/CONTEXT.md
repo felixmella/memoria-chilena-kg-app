@@ -162,7 +162,7 @@ no version control. It is in the umemoria class (FCFM). Chapters: 1 introducció
 arte, 3 diseño (the author's, they hold), 4 extracción, 5 construcción (the frozen process; its
 development in annexes B and C), 6 consultas y visualización (this app: drafted on 2026-11-29
 in four pages, with annex E for the detail; its section on the questions in natural language
-waits for view 3), 7 evaluación and 8 conclusión (drafted with the results of every run, the
+is still to be written, from view 3 as built), 7 evaluación and 8 conclusión (drafted with the results of every run, the
 two corpus graphs included; the labelling, the competency questions and the discrepancies
 still to do). From the introduction to the conclusion it may not pass 60 pages, and stands at
 56. The calendar the author proposed: evaluation and chapters 6–7 from 2 to 8 December 2026,
@@ -185,11 +185,19 @@ the two corpus graphs, named as the report names them: "grafo final" (corpus-fin
   statement show on pointing at it; a click gives its detail and the way to the sentence in
   its stored text; every view is a URL, and a statement has a permanent link;
 - Fuentes: the 991 stored minisites, and a reader that highlights a statement's sentence;
-- downloads of both graphs and the texts, under CC BY-SA 3.0.
+- downloads of both graphs and the texts, under CC BY-SA 3.0;
+- Preguntar (view 3, designed on 2026-11-29 and built on 2026-11-30, `docs/QUESTIONS.md`): a
+  question in Spanish, answered from the graph. A model turns it into queries of the explorer,
+  choosing among the entities, roles and predicates the graph has; another writes the answer
+  from the numbered statements they select, never from the sentences or from memory; the
+  application checks every citation and shows the answer beside the cited statements, drawn as
+  in the explorer, each a click from its sentence. The same question on the two graphs is the
+  thesis's comparison: the final graph answers who appointed whom to what from one statement,
+  and the triple graph cannot.
 
-Next: view 3, questions in natural language answered with checked citations, designed in its
-own session before it is built, if the author decides to build it. Then deployment, if
-decided; with either, the two notes left pending in the report's chapter 6.
+Next: the report's section on the questions (chapter 6) and the competency questions asked
+through the view, when the author asks; then deployment, if decided, and with it the app's
+public address in chapter 6.
 
 ## Glossary (the report's terms)
 

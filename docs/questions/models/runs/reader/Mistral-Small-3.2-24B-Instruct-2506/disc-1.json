@@ -1,0 +1,15 @@
+{
+ "id": "disc-1",
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "Pedro Lemebel"
+  ],
+  "desde": null,
+  "hasta": null,
+  "tipo": "hecho"
+ },
+ "seconds": 1.66,
+ "cost": 6.222500000000001e-05,
+ "calls": 1
+}

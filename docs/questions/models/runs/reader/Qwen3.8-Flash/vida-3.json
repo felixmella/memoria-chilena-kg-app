@@ -1,0 +1,15 @@
+{
+ "id": "vida-3",
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "Pablo Neruda"
+  ],
+  "desde": null,
+  "hasta": null,
+  "tipo": "lista"
+ },
+ "seconds": 1.42,
+ "cost": 0.000122694,
+ "calls": 1
+}

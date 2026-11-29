@@ -1,0 +1,15 @@
+{
+ "id": "amb-1",
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "Junta de Gobierno"
+  ],
+  "desde": 1932,
+  "hasta": 1932,
+  "tipo": "hecho"
+ },
+ "seconds": 2.18,
+ "cost": 5.8570000268799993e-05,
+ "calls": 1
+}

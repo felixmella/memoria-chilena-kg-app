@@ -1,0 +1,15 @@
+{
+ "id": "vida-1",
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "Pedro Aguirre Cerda"
+  ],
+  "desde": 1938,
+  "hasta": 1941,
+  "tipo": "vida"
+ },
+ "seconds": 0.62,
+ "cost": 4.422599999999999e-05,
+ "calls": 1
+}

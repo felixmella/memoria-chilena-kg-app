@@ -1,0 +1,63 @@
+{
+ "id": "causa-1",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "Según el grafo, la Guerra Civil de 1891 fue causada por el conflicto entre los poderes ejecutivo y legislativo [3]: una pugna constante entre ambos poderes desembocó en ella [4], y también decantaron en la guerra los mecanismos de intervención electoral y la obstrucción de proyectos de ley [19]. Otra versión señala que la desencadenó la defensa de las prerrogativas presidenciales, junto a otros factores políticos y económicos [9]. Estalló durante el gobierno de José Manuel Balmaceda [5], tras la sublevación de la Armada [7], que dio comienzo a la guerra el 7 de enero de 1891 [14]; también se menciona un acta de deposición como desencadenante [1]. La guerra enfrentó a Balmaceda con el Congreso Nacional [32] y terminó con el triunfo del Congreso [25].",
+ "sentences": [
+  {
+   "text": "Según el grafo, la Guerra Civil de 1891 fue causada por el conflicto entre los poderes ejecutivo y legislativo [3]: una pugna constante entre ambos poderes desembocó en ella [4], y también decantaron en la guerra los mecanismos de intervención electoral y la obstrucción de proyectos de ley [19].",
+   "cites": [
+    3,
+    4,
+    19
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Otra versión señala que la desencadenó la defensa de las prerrogativas presidenciales, junto a otros factores políticos y económicos [9].",
+   "cites": [
+    9
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Estalló durante el gobierno de José Manuel Balmaceda [5], tras la sublevación de la Armada [7], que dio comienzo a la guerra el 7 de enero de 1891 [14]; también se menciona un acta de deposición como desencadenante [1].",
+   "cites": [
+    5,
+    7,
+    14,
+    1
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "La guerra enfrentó a Balmaceda con el Congreso Nacional [32] y terminó con el triunfo del Congreso [25].",
+   "cites": [
+    32,
+    25
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 41,
+  "cited": 10,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [
+  "desencadenante"
+ ],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 1.7,
+ "cost": 0.00035234999999999997,
+ "calls": 1,
+ "tokens_in": 3185,
+ "tokens_out": 219,
+ "reasoning": 0
+}

@@ -1,0 +1,16 @@
+{
+ "id": "hecho-6",
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "Mistral",
+   "Premio Nacional de Literatura"
+  ],
+  "desde": null,
+  "hasta": null,
+  "tipo": "lista"
+ },
+ "seconds": 0.64,
+ "cost": 4.2726e-05,
+ "calls": 1
+}

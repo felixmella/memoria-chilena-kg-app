@@ -1,0 +1,146 @@
+{
+ "id": "agr-2",
+ "kind": "modelo",
+ "plans": [
+  {
+   "consultas": [
+    {
+     "entidades": [
+      {
+       "id": "E1",
+       "rol": "objeto"
+      }
+     ],
+     "modo": "todas",
+     "predicados": [
+      "recibir",
+      "otorgar",
+      "galardonar",
+      "reconocer",
+      "distinguir"
+     ],
+     "desde": 1950,
+     "hasta": 1959,
+     "palabras": "",
+     "tipo_participante": "PERSON"
+    }
+   ],
+   "ver_antes": false
+  }
+ ],
+ "failed": null,
+ "queries": [
+  {
+   "label": "C1",
+   "ownLevel": 0,
+   "read": 22,
+   "ownRows": 12,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Premio Nacional de Literatura (objeto) · «recibir» o «otorgar» o «reconocer» o «galardonar» o «distinguir» o «recibir una nominación» … · con persona · 1950–1959",
+     "url": "e=e_76e093bd7d00~objeto&desde=1950&hasta=1959&p=p_d13ac57f4b47&p=p_10a906fe81e5&p=p_72bca990e9f9&p=p_e61cc93c729e&p=p_a1611eb790b2&p=p_5760f54a3000&p=p_75cf764a25d2&tipo=PERSON",
+     "total": 20,
+     "minisites": 11
+    },
+    {
+     "name": "sin fijar los roles",
+     "title": "Premio Nacional de Literatura · «recibir» o «otorgar» o «reconocer» o «galardonar» o «distinguir» o «recibir una nominación» … · con persona · 1950–1959",
+     "url": "e=e_76e093bd7d00&desde=1950&hasta=1959&p=p_d13ac57f4b47&p=p_10a906fe81e5&p=p_72bca990e9f9&p=p_e61cc93c729e&p=p_a1611eb790b2&p=p_5760f54a3000&p=p_75cf764a25d2&tipo=PERSON",
+     "total": 25,
+     "minisites": 13
+    },
+    {
+     "name": "todo lo de estas entidades",
+     "title": "Premio Nacional de Literatura · 1950–1959",
+     "url": "e=e_76e093bd7d00&desde=1950&hasta=1959",
+     "total": 32,
+     "minisites": 18
+    }
+   ]
+  }
+ ],
+ "read": [
+  [
+   "s_1084c30465ee",
+   "s_4bfbae943e72"
+  ],
+  [
+   "s_62d5848a280b",
+   "s_be0cfb41a912"
+  ],
+  [
+   "s_59ad1cc44f17"
+  ],
+  [
+   "s_d578b14fa01b",
+   "s_699b8d770d37"
+  ],
+  [
+   "s_7a7ac33599b6",
+   "s_250c9e85c4d0"
+  ],
+  [
+   "s_b2d6f38acf25",
+   "s_5711928edcd8",
+   "s_a3f333f4b162"
+  ],
+  [
+   "s_6ecf5daf6b75",
+   "s_78a96760e2e6"
+  ],
+  [
+   "s_e4d22a5a3b05"
+  ],
+  [
+   "s_9ed500954ad7"
+  ],
+  [
+   "s_49f3e08610ea",
+   "s_07c4b87f73a2"
+  ],
+  [
+   "s_750b4b3b21a2"
+  ],
+  [
+   "s_20aac65aec2c"
+  ],
+  [
+   "s_ce44881e3cc9"
+  ],
+  [
+   "s_977552ce2afa",
+   "s_d7c348bff009"
+  ],
+  [
+   "s_6432c0a3b02b",
+   "s_418070bc9ef7"
+  ],
+  [
+   "s_a0088fe74687"
+  ],
+  [
+   "s_f36c1a0f6ba2"
+  ],
+  [
+   "s_1a22acf2b868"
+  ],
+  [
+   "s_6d9f363640d5"
+  ],
+  [
+   "s_8912ba756de1"
+  ],
+  [
+   "s_fcd18bf5c41e"
+  ],
+  [
+   "s_f2ab7f6c31fc"
+  ]
+ ],
+ "own": 12,
+ "seconds": 2.07,
+ "cost": 0.0001413100004096,
+ "calls": 1,
+ "tokens_out": 98
+}

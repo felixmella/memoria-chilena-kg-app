@@ -1,0 +1,15 @@
+{
+ "id": "naive-10",
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "mapuches"
+  ],
+  "desde": null,
+  "hasta": null,
+  "tipo": "vida"
+ },
+ "seconds": 0.51,
+ "cost": 3.4344e-05,
+ "calls": 1
+}

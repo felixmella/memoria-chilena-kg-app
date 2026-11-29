@@ -1,0 +1,73 @@
+{
+ "id": "no-1",
+ "kind": "aplicacion",
+ "plans": [
+  {
+   "consultas": [
+    {
+     "entidades": [
+      {
+       "id": "E1",
+       "rol": "objeto"
+      },
+      {
+       "id": "E2",
+       "rol": "objeto"
+      },
+      {
+       "id": "E3",
+       "rol": "objeto"
+      }
+     ],
+     "modo": "cualquiera",
+     "predicados": [
+      "obtener el primer premio"
+     ],
+     "desde": 2010,
+     "hasta": 2010,
+     "palabras": "",
+     "tipo_participante": null
+    }
+   ],
+   "ver_antes": false
+  }
+ ],
+ "failed": null,
+ "queries": [
+  {
+   "label": "C1",
+   "ownLevel": null,
+   "read": 0,
+   "ownRows": 0,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Campeonato Mundial de Fútbol de 1962 (objeto) o mundial de fútbol de España (objeto) o Campeonato Mundial de Fútbol (objeto) · «obtener el primer premio» · 2010",
+     "url": "e=e_ffbd06c877b0~objeto&e=e_620639bea358~objeto&e=e_cdd3149febeb~objeto&modo=cualquiera&desde=2010&hasta=2010&p=p_2cd1dbb69b22",
+     "total": 0,
+     "minisites": 0
+    },
+    {
+     "name": "sin fijar los roles",
+     "title": "Campeonato Mundial de Fútbol de 1962 o mundial de fútbol de España o Campeonato Mundial de Fútbol · «obtener el primer premio» · 2010",
+     "url": "e=e_ffbd06c877b0&e=e_620639bea358&e=e_cdd3149febeb&modo=cualquiera&desde=2010&hasta=2010&p=p_2cd1dbb69b22",
+     "total": 0,
+     "minisites": 0
+    },
+    {
+     "name": "todo lo de estas entidades",
+     "title": "Campeonato Mundial de Fútbol de 1962 o mundial de fútbol de España o Campeonato Mundial de Fútbol · 2010",
+     "url": "e=e_ffbd06c877b0&e=e_620639bea358&e=e_cdd3149febeb&modo=cualquiera&desde=2010&hasta=2010",
+     "total": 0,
+     "minisites": 0
+    }
+   ]
+  }
+ ],
+ "read": [],
+ "own": 0,
+ "seconds": 3.08,
+ "cost": 0.000153325,
+ "calls": 1,
+ "tokens_out": 137
+}

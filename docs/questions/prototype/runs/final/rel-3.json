@@ -1,0 +1,235 @@
+{
+ "question": "¿Qué relación hubo entre Diego Portales y Víctor Jara?",
+ "graph": "corpus-final",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "writer": "zai-org/GLM-5.3-Flash",
+ "calls": [
+  {
+   "step": "leer",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "prompt_tokens": 690,
+   "completion_tokens": 47,
+   "cached": 640,
+   "cost": 2.05996e-05,
+   "seconds": 0.69,
+   "user": "¿Qué relación hubo entre Diego Portales y Víctor Jara?",
+   "raw": "{\"ambito\": \"grafo\", \"menciones\": [\"Diego Portales\", \"Víctor Jara\"], \"desde\": null, \"hasta\": null, \"tipo\": \"relacion\"}"
+  },
+  {
+   "step": "consultar",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "prompt_tokens": 2424,
+   "completion_tokens": 86,
+   "cached": 2304,
+   "cost": 4.381776e-05,
+   "seconds": 0.73,
+   "user": "Pregunta: «¿Qué relación hubo entre Diego Portales y Víctor Jara?»\nLeído de la pregunta: tipo «relacion»; período: no dice.\n\nEntidades del grafo para «Diego Portales»:\n[E1] Diego Portales · persona · 99 afirmaciones en 32 minisitios · 1793–2005 · «Ministro y estadista chileno, impulsor de los primeros cuerpos policiales estables en la década de 1830.»\n     perfil: sujeto (57): fundar 6, encabezar 4, asumir 3, impulsar 2, morir 2, organizar 2, adquirir, apoyar, casarse, dar de baja, deber dejar caer, definir, dejar, derrotar, disponer la creación, encargar, enfrentar, enviar, estar a cargo, formar parte, idear, impulsar la creación, iniciar, iniciar un plan de rearme, iniciarse, instalar, nacer, no asumir, otorgar, participar, pasar revista, producir, propugnar, realizar, retirarse, secundar, sentar las bases, ser, ser el principal referente, ser hijo, ser ministro de Hacienda, tomar medidas, trabajar, vincularse; objeto (21): designar 5, nombrar 4, asesinar 2, revalorizar 2, apresar, detener, fusilar, invitar a formar parte, nombrar miembro, proclamar, reconocer, secuestrar; de (12): hacer una reinterpretación 2, caracterizar la obra, componer, dejar espacio la hijuela, exponer temas íntimos, iniciar la publicación, iniciar una campaña para desmitificar la imagen, y 4 más; a (2): escribir, publicar un poema; a pedido de (2): formar nuevas bandas, fundar; con (2): publicar, relacionarse; como (1): caracterizarse; sobre (1): escribir libros; bajo (1): iniciar la publicación\n     aparece con: José Joaquín Prieto 7, Ministro del Interior, Relaciones Exteriores, de Guerra y Marina 5, José Zapiola 4, Santiago 3, regimiento Maipú 3, Quillota 3, presidio ambulante 3, Ministro de Guerra y Marina 3\n[E2] Editorial Universidad Diego Portales · organización · 7 afirmaciones en 5 minisitios · 2003–2011 · «Editorial universitaria chilena que inició su colección de poesía en 2003.»\n     perfil: sujeto (6): publicar 3, editar, iniciar, reeditar; bajo (1): publicar\n     aparece con: Los Archivos del Cardenal: Casos Reales 2, Canciones oficiales 1, Poemas del otro 1, Lobos y ovejas 1, La otra casa: ensayos sobre escritores chilenos 1\n[E3] Canto Fúnebre a la muerte de Diego Portales · obra · 2 afirmaciones en 2 minisitios · 1837–1837 · «Elegía de Mercedes Marín publicada de forma anónima en 1837 tras el asesinato de Diego Portales.»\n[E4] Centro Nacional de Patrimonio Fotográfico de la Universidad Diego Portales · organización · 2 afirmaciones en 2 minisitios · «Centro de la Universidad Diego Portales que colaboró en el desarrollo del minisitio.»\n\nEntidades del grafo para «Víctor Jara»:\n[E5] Víctor Jara · persona · 96 afirmaciones en 12 minisitios · 1932–2007 · «Cantante, compositor y director teatral chileno (1932-1973), referente de la Nueva Canción Chilena.»\n     perfil: sujeto (78): dirigir 15, recibir 7, ingresar 6, participar 6, colaborar 3, estudiar 3, ser director 3, viajar 3, convertirse 2, morir 2, realizar 2, ser 2, ser ayudante 2, ser hijo 2, trabajar 2, asumir un compromiso político, consolidarse, cumplir, debutar, dejar, desempeñarse, estar a cargo, iniciar, interpretar, llegar, nacer, participar en el primer disco, retirarse, ser número estable, ser último trabajo, tener, trabajar en la campaña presidencial, visitar; objeto (6): asesinar 2, invitar, tomar, torturar, traducir; a (3): conocer 2, publicar una entrevista; con (3): entablar 2, colaborar; de (3): estar próximo a estrenar, llevar el nombre, traducir la obra; bajo la dirección de (1): estrenar; por (1): fundar; sobre (1): publicar\n     aparece con: Cuncumén 6, Quilapayún 5, Estadio Chile 5, Alejandro Sieveking 5, Instituto de Teatro de la Universidad de Chile 4, Parecido a la felicidad 4, Escuela de Teatro de la Universidad de Chile 3, Plegaria a un labrador 3",
+   "raw": "{\"consultas\": [{\"entidades\": [{\"id\": \"E1\", \"rol\": null}, {\"id\": \"E5\", \"rol\": null}], \"modo\": \"todas\", \"predicados\": [], \"desde\": null, \"hasta\": null, \"palabras\": \"\", \"tipo_participante\": null}], \"ver_antes\": false}"
+  }
+ ],
+ "steps": [
+  {
+   "round": 1,
+   "plan": {
+    "consultas": [
+     {
+      "entidades": [
+       {
+        "id": "E1",
+        "rol": null
+       },
+       {
+        "id": "E5",
+        "rol": null
+       }
+      ],
+      "modo": "todas",
+      "predicados": [],
+      "desde": null,
+      "hasta": null,
+      "palabras": "",
+      "tipo_participante": null
+     }
+    ],
+    "ver_antes": false
+   },
+   "queries": [
+    {
+     "levels": [
+      {
+       "name": "como se planteó",
+       "title": "Diego Portales y Víctor Jara",
+       "url": "/explorar?e=e_12be5ef24594&e=e_f9a33f8a517c",
+       "total": 0,
+       "minisites": 0,
+       "years": null,
+       "top_entities": [],
+       "distinct": {},
+       "bridges": [
+        {
+         "key": "e_6e4a5777d55e",
+         "name": "Santiago",
+         "type": "PLACE",
+         "a": 3,
+         "b": 1
+        },
+        {
+         "key": "e_671b6e45dc7a",
+         "name": "Perú",
+         "type": "PLACE",
+         "a": 2,
+         "b": 1
+        }
+       ]
+      }
+     ],
+     "unresolved": [],
+     "found": 0
+    }
+   ]
+  }
+ ],
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "Diego Portales",
+   "Víctor Jara"
+  ],
+  "desde": null,
+  "hasta": null,
+  "tipo": "relacion"
+ },
+ "linked": [
+  {
+   "mention": "Diego Portales",
+   "how": "nombre",
+   "candidates": [
+    {
+     "handle": "E1",
+     "key": "e_12be5ef24594",
+     "name": "Diego Portales",
+     "type": "PERSON",
+     "statements": 99,
+     "minisites": 32,
+     "years": [
+      1793,
+      2005
+     ],
+     "description": "Ministro y estadista chileno, impulsor de los primeros cuerpos policiales estables en la década de 1830."
+    },
+    {
+     "handle": "E2",
+     "key": "e_54d20febd1e4",
+     "name": "Editorial Universidad Diego Portales",
+     "type": "ORG",
+     "statements": 7,
+     "minisites": 5,
+     "years": [
+      2003,
+      2011
+     ],
+     "description": "Editorial universitaria chilena que inició su colección de poesía en 2003."
+    },
+    {
+     "handle": "E3",
+     "key": "e_80bc80b76cc4",
+     "name": "Canto Fúnebre a la muerte de Diego Portales",
+     "type": "WORK",
+     "statements": 2,
+     "minisites": 2,
+     "years": [
+      1837,
+      1837
+     ],
+     "description": "Elegía de Mercedes Marín publicada de forma anónima en 1837 tras el asesinato de Diego Portales."
+    },
+    {
+     "handle": "E4",
+     "key": "e_85cb361c640c",
+     "name": "Centro Nacional de Patrimonio Fotográfico de la Universidad Diego Portales",
+     "type": "ORG",
+     "statements": 2,
+     "minisites": 2,
+     "years": null,
+     "description": "Centro de la Universidad Diego Portales que colaboró en el desarrollo del minisitio."
+    }
+   ]
+  },
+  {
+   "mention": "Víctor Jara",
+   "how": "nombre",
+   "candidates": [
+    {
+     "handle": "E5",
+     "key": "e_f9a33f8a517c",
+     "name": "Víctor Jara",
+     "type": "PERSON",
+     "statements": 96,
+     "minisites": 12,
+     "years": [
+      1932,
+      2007
+     ],
+     "description": "Cantante, compositor y director teatral chileno (1932-1973), referente de la Nueva Canción Chilena."
+    }
+   ]
+  }
+ ],
+ "missing": [],
+ "handles": {
+  "E1": "e_12be5ef24594",
+  "E2": "e_54d20febd1e4",
+  "E3": "e_80bc80b76cc4",
+  "E4": "e_85cb361c640c",
+  "E5": "e_f9a33f8a517c"
+ },
+ "read_rows": 0,
+ "queries": [
+  {
+   "label": "C1",
+   "own_level": null,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Diego Portales y Víctor Jara",
+     "url": "/explorar?e=e_12be5ef24594&e=e_f9a33f8a517c",
+     "total": 0,
+     "minisites": 0,
+     "years": null,
+     "top_entities": [],
+     "distinct": {},
+     "bridges": [
+      {
+       "key": "e_6e4a5777d55e",
+       "name": "Santiago",
+       "type": "PLACE",
+       "a": 3,
+       "b": 1
+      },
+      {
+       "key": "e_671b6e45dc7a",
+       "name": "Perú",
+       "type": "PLACE",
+       "a": 2,
+       "b": 1
+      }
+     ]
+    }
+   ],
+   "read": 0,
+   "own_rows": 0,
+   "entities": [
+    "e_12be5ef24594",
+    "e_f9a33f8a517c"
+   ]
+  }
+ ],
+ "answer": "El grafo no tiene ninguna afirmación en que participen a la vez Diego Portales y Víctor Jara. Las conectan otras entidades: Santiago, Perú.",
+ "in_graph": false,
+ "check": null,
+ "rows": [],
+ "seconds": 1.52,
+ "cost": 6.441736e-05,
+ "id": "rel-3",
+ "kind": "dos entidades sin afirmación común"
+}

@@ -1,0 +1,32 @@
+{
+ "id": "disc-1",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "Existen dos versiones sobre el año de nacimiento de Pedro Lemebel: nació el 21 de noviembre de 1952 en Zanjón de la Aguada, según el minisitio «Pedro Lemebel (1952-2015)» [1], o nació en 1955, según el minisitio «Cronistas del siglo XX» [2].",
+ "sentences": [
+  {
+   "text": "Existen dos versiones sobre el año de nacimiento de Pedro Lemebel: nació el 21 de noviembre de 1952 en Zanjón de la Aguada, según el minisitio «Pedro Lemebel (1952-2015)» [1], o nació en 1955, según el minisitio «Cronistas del siglo XX» [2].",
+   "cites": [
+    1,
+    2
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 32,
+  "cited": 2,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 2.56,
+ "cost": 0.00023577000039680003,
+ "calls": 1,
+ "tokens_in": 2679,
+ "tokens_out": 101,
+ "reasoning": 0
+}

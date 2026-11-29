@@ -1,0 +1,16 @@
+{
+ "id": "no-2",
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "Vicente Huidobro",
+   "Premio Nobel de Literatura"
+  ],
+  "desde": null,
+  "hasta": null,
+  "tipo": "hecho"
+ },
+ "seconds": 0.62,
+ "cost": 4.5036e-05,
+ "calls": 1
+}

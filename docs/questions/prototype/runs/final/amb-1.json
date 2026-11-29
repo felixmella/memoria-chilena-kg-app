@@ -1,0 +1,778 @@
+{
+ "question": "¿Qué hizo la Junta de Gobierno en 1932?",
+ "graph": "corpus-final",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "writer": "zai-org/GLM-5.3-Flash",
+ "calls": [
+  {
+   "step": "leer",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "prompt_tokens": 688,
+   "completion_tokens": 44,
+   "cached": 640,
+   "cost": 1.95216e-05,
+   "seconds": 0.6,
+   "user": "¿Qué hizo la Junta de Gobierno en 1932?",
+   "raw": "{\"ambito\": \"grafo\", \"menciones\": [\"Junta de Gobierno\"], \"desde\": 1932, \"hasta\": 1932, \"tipo\": \"hecho\"}"
+  },
+  {
+   "step": "consultar",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "prompt_tokens": 1762,
+   "completion_tokens": 78,
+   "cached": 1664,
+   "cost": 3.742816e-05,
+   "seconds": 0.88,
+   "user": "Pregunta: «¿Qué hizo la Junta de Gobierno en 1932?»\nLeído de la pregunta: tipo «hecho»; período: 1932–1932.\n\nEntidades del grafo para «Junta de Gobierno»:\n[E1] Junta de Gobierno · organización · 17 afirmaciones en 8 minisitios · 1811–1812 · «Junta de gobierno de 1811 formada por Gaspar Marín, Bernardo O'Higgins y José Miguel Carrera.»\n     perfil: sujeto (9): designar 2, encargar 2, adquirir, contratar, dictar, establecer, gobernar; objeto (3): encabezar 2, establecer; en (2): participar 2; con (1): enemistarse; a (1): presentar; de (1): volverse adversario\n     aparece con: Manuel Rodríguez 4, José Miguel Carrera 4, Camilo Henríquez 3, Manuel de Salas 1, Bernardo O'Higgins 1, Samuel B. Johnston 1, Juan Egaña 1, Joaquín Larraín y Salas 1\n[E2] Junta de Gobierno · organización · 8 afirmaciones en 3 minisitios · 1932–1932 · «Junta que proclamó la República Socialista de Chile el 4 de junio de 1932.»\n     perfil: sujeto (5): ingresar, nombrar, ordenar, proclamar, tomar; objeto (3): conformar, encabezar, revocar\n     aparece con: Carlos Dávila 3, La Moneda 1, Ministro del Interior 1, República Socialista 1, Caja de Crédito Prendario 1, Juan Antonio Ríos 1, Eugenio Matte Hurtado 1, Antonio Puga 1\n[E3] Junta de Gobierno · organización · 6 afirmaciones en 3 minisitios · 1891–1891 · «Junta de gobierno provisional de 1891 de la que formó parte Montt junto a Barros Luco y Waldo Silva.»\n[E4] Primera Junta de Gobierno · organización · 44 afirmaciones en 17 minisitios · 1809–1813 · «Junta de gobierno instalada en Santiago el 18 de septiembre de 1810, inicio del proceso de independencia de Chile.»",
+   "raw": "{\"consultas\": [{\"entidades\": [{\"id\": \"E2\", \"rol\": null}], \"modo\": \"todas\", \"predicados\": [], \"desde\": 1932, \"hasta\": 1932, \"palabras\": \"\", \"tipo_participante\": null}], \"ver_antes\": false}"
+  },
+  {
+   "step": "responder",
+   "model": "zai-org/GLM-5.3-Flash",
+   "prompt_tokens": 1396,
+   "completion_tokens": 153,
+   "cached": 0,
+   "cost": 0.00017154,
+   "seconds": 1.27,
+   "user": "Pregunta: «¿Qué hizo la Junta de Gobierno en 1932?»\n\nConsulta 1: Junta de Gobierno · 1932.\n[1] proclamar {sujeto: Junta de Gobierno, objeto: República Socialista}, 4 jun 1932 — «La República Socialista en Chile (1932)»\n[2] ingresar {sujeto: Junta de Gobierno, a: La Moneda}, 4 jun 1932 — «La República Socialista en Chile (1932)»\n[3] ordenar {sujeto: Junta de Gobierno, a: Caja de Crédito Prendario, objeto: «devolver las prendas empeñadas»}, 7 jun 1932 — «La República Socialista en Chile (1932)»\n[4] nombrar {sujeto: Junta de Gobierno, objeto: Juan Antonio Ríos, atributo: Ministro del Interior}, 16 jun 1932 — «Juan Antonio Ríos (1888-1946)»\n[5] presidir {sujeto: Carlos Dávila, objeto: Junta de Gobierno}, 16 jun 1932 — «Juan Antonio Ríos (1888-1946)»\n[6] tomar {sujeto: Junta de Gobierno, objeto: «el poder»}, 1932 — «Carlos Dávila Espinoza (1887-1955)»\n[7] conformar {sujeto: Carlos Dávila, sujeto: Antonio Puga, sujeto: Eugenio Matte Hurtado, objeto: Junta de Gobierno}, 1932 — «Carlos Dávila Espinoza (1887-1955)»\n[8] revocar {sujeto: Carlos Dávila, objeto: Junta de Gobierno}, 1932 — «Carlos Dávila Espinoza (1887-1955)»",
+   "raw": "{\"respuesta\": \"En 1932 la Junta de Gobierno tomó el poder [6] y, el 4 de junio, proclamó la República Socialista e ingresó a La Moneda [1][2]. El 7 de junio ordenó a la Caja de Crédito Prendario «devolver las prendas empeñadas» [3], y el 16 de junio nombró ministro del Interior a Juan Antonio Ríos [4]. La Junta estaba conformada por Carlos Dávila, Antonio Puga y Eugenio Matte Hurtado [7], y Dávila la presidió [5] antes de revocarla [8].\", \"en_grafo\": true}"
+  }
+ ],
+ "steps": [
+  {
+   "round": 1,
+   "plan": {
+    "consultas": [
+     {
+      "entidades": [
+       {
+        "id": "E2",
+        "rol": null
+       }
+      ],
+      "modo": "todas",
+      "predicados": [],
+      "desde": 1932,
+      "hasta": 1932,
+      "palabras": "",
+      "tipo_participante": null
+     }
+    ],
+    "ver_antes": false
+   },
+   "queries": [
+    {
+     "levels": [
+      {
+       "name": "como se planteó",
+       "title": "Junta de Gobierno · 1932",
+       "url": "/explorar?e=e_3b5f9fbb99e4&desde=1932&hasta=1932",
+       "total": 8,
+       "minisites": 3,
+       "years": [
+        1932,
+        1932
+       ],
+       "top_entities": [
+        {
+         "key": "e_f416d0627144",
+         "name": "Carlos Dávila",
+         "type": "PERSON",
+         "n": 3
+        },
+        {
+         "key": "e_0bcbbcda5aba",
+         "name": "La Moneda",
+         "type": "PLACE",
+         "n": 1
+        },
+        {
+         "key": "e_2e1400214302",
+         "name": "Ministro del Interior",
+         "type": "ROLE",
+         "n": 1
+        },
+        {
+         "key": "e_72af9661697b",
+         "name": "República Socialista",
+         "type": "EVENT",
+         "n": 1
+        },
+        {
+         "key": "e_aa9b85a5bb5d",
+         "name": "Caja de Crédito Prendario",
+         "type": "ORG",
+         "n": 1
+        },
+        {
+         "key": "e_ba239fd2943f",
+         "name": "Juan Antonio Ríos",
+         "type": "PERSON",
+         "n": 1
+        },
+        {
+         "key": "e_bc443b51635a",
+         "name": "Eugenio Matte Hurtado",
+         "type": "PERSON",
+         "n": 1
+        },
+        {
+         "key": "e_e6893187b8bf",
+         "name": "Antonio Puga",
+         "type": "PERSON",
+         "n": 1
+        }
+       ],
+       "distinct": {
+        "PERSON": 4,
+        "ROLE": 1,
+        "ORG": 1,
+        "PLACE": 1,
+        "EVENT": 1
+       },
+       "bridges": null
+      }
+     ],
+     "unresolved": [],
+     "found": 8
+    }
+   ]
+  }
+ ],
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "Junta de Gobierno"
+  ],
+  "desde": 1932,
+  "hasta": 1932,
+  "tipo": "hecho"
+ },
+ "linked": [
+  {
+   "mention": "Junta de Gobierno",
+   "how": "nombre",
+   "candidates": [
+    {
+     "handle": "E1",
+     "key": "e_84c41ba8b902",
+     "name": "Junta de Gobierno",
+     "type": "ORG",
+     "statements": 17,
+     "minisites": 8,
+     "years": [
+      1811,
+      1812
+     ],
+     "description": "Junta de gobierno de 1811 formada por Gaspar Marín, Bernardo O'Higgins y José Miguel Carrera."
+    },
+    {
+     "handle": "E2",
+     "key": "e_3b5f9fbb99e4",
+     "name": "Junta de Gobierno",
+     "type": "ORG",
+     "statements": 8,
+     "minisites": 3,
+     "years": [
+      1932,
+      1932
+     ],
+     "description": "Junta que proclamó la República Socialista de Chile el 4 de junio de 1932."
+    },
+    {
+     "handle": "E3",
+     "key": "e_ca8d9c9f371a",
+     "name": "Junta de Gobierno",
+     "type": "ORG",
+     "statements": 6,
+     "minisites": 3,
+     "years": [
+      1891,
+      1891
+     ],
+     "description": "Junta de gobierno provisional de 1891 de la que formó parte Montt junto a Barros Luco y Waldo Silva."
+    },
+    {
+     "handle": "E4",
+     "key": "e_89ff6830318e",
+     "name": "Primera Junta de Gobierno",
+     "type": "ORG",
+     "statements": 44,
+     "minisites": 17,
+     "years": [
+      1809,
+      1813
+     ],
+     "description": "Junta de gobierno instalada en Santiago el 18 de septiembre de 1810, inicio del proceso de independencia de Chile."
+    }
+   ]
+  }
+ ],
+ "missing": [],
+ "handles": {
+  "E1": "e_84c41ba8b902",
+  "E2": "e_3b5f9fbb99e4",
+  "E3": "e_ca8d9c9f371a",
+  "E4": "e_89ff6830318e"
+ },
+ "read_rows": 8,
+ "queries": [
+  {
+   "label": "C1",
+   "own_level": 0,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Junta de Gobierno · 1932",
+     "url": "/explorar?e=e_3b5f9fbb99e4&desde=1932&hasta=1932",
+     "total": 8,
+     "minisites": 3,
+     "years": [
+      1932,
+      1932
+     ],
+     "top_entities": [
+      {
+       "key": "e_f416d0627144",
+       "name": "Carlos Dávila",
+       "type": "PERSON",
+       "n": 3
+      },
+      {
+       "key": "e_0bcbbcda5aba",
+       "name": "La Moneda",
+       "type": "PLACE",
+       "n": 1
+      },
+      {
+       "key": "e_2e1400214302",
+       "name": "Ministro del Interior",
+       "type": "ROLE",
+       "n": 1
+      },
+      {
+       "key": "e_72af9661697b",
+       "name": "República Socialista",
+       "type": "EVENT",
+       "n": 1
+      },
+      {
+       "key": "e_aa9b85a5bb5d",
+       "name": "Caja de Crédito Prendario",
+       "type": "ORG",
+       "n": 1
+      },
+      {
+       "key": "e_ba239fd2943f",
+       "name": "Juan Antonio Ríos",
+       "type": "PERSON",
+       "n": 1
+      },
+      {
+       "key": "e_bc443b51635a",
+       "name": "Eugenio Matte Hurtado",
+       "type": "PERSON",
+       "n": 1
+      },
+      {
+       "key": "e_e6893187b8bf",
+       "name": "Antonio Puga",
+       "type": "PERSON",
+       "n": 1
+      }
+     ],
+     "distinct": {
+      "PERSON": 4,
+      "ROLE": 1,
+      "ORG": 1,
+      "PLACE": 1,
+      "EVENT": 1
+     },
+     "bridges": null
+    }
+   ],
+   "read": 8,
+   "own_rows": 8,
+   "entities": [
+    "e_3b5f9fbb99e4"
+   ]
+  }
+ ],
+ "context": "Pregunta: «¿Qué hizo la Junta de Gobierno en 1932?»\n\nConsulta 1: Junta de Gobierno · 1932.\n[1] proclamar {sujeto: Junta de Gobierno, objeto: República Socialista}, 4 jun 1932 — «La República Socialista en Chile (1932)»\n[2] ingresar {sujeto: Junta de Gobierno, a: La Moneda}, 4 jun 1932 — «La República Socialista en Chile (1932)»\n[3] ordenar {sujeto: Junta de Gobierno, a: Caja de Crédito Prendario, objeto: «devolver las prendas empeñadas»}, 7 jun 1932 — «La República Socialista en Chile (1932)»\n[4] nombrar {sujeto: Junta de Gobierno, objeto: Juan Antonio Ríos, atributo: Ministro del Interior}, 16 jun 1932 — «Juan Antonio Ríos (1888-1946)»\n[5] presidir {sujeto: Carlos Dávila, objeto: Junta de Gobierno}, 16 jun 1932 — «Juan Antonio Ríos (1888-1946)»\n[6] tomar {sujeto: Junta de Gobierno, objeto: «el poder»}, 1932 — «Carlos Dávila Espinoza (1887-1955)»\n[7] conformar {sujeto: Carlos Dávila, sujeto: Antonio Puga, sujeto: Eugenio Matte Hurtado, objeto: Junta de Gobierno}, 1932 — «Carlos Dávila Espinoza (1887-1955)»\n[8] revocar {sujeto: Carlos Dávila, objeto: Junta de Gobierno}, 1932 — «Carlos Dávila Espinoza (1887-1955)»",
+ "answer": "En 1932 la Junta de Gobierno tomó el poder [6] y, el 4 de junio, proclamó la República Socialista e ingresó a La Moneda [1][2]. El 7 de junio ordenó a la Caja de Crédito Prendario «devolver las prendas empeñadas» [3], y el 16 de junio nombró ministro del Interior a Juan Antonio Ríos [4]. La Junta estaba conformada por Carlos Dávila, Antonio Puga y Eugenio Matte Hurtado [7], y Dávila la presidió [5] antes de revocarla [8].",
+ "in_graph": true,
+ "check": {
+  "text": "En 1932 la Junta de Gobierno tomó el poder [6] y, el 4 de junio, proclamó la República Socialista e ingresó a La Moneda [1][2]. El 7 de junio ordenó a la Caja de Crédito Prendario «devolver las prendas empeñadas» [3], y el 16 de junio nombró ministro del Interior a Juan Antonio Ríos [4]. La Junta estaba conformada por Carlos Dávila, Antonio Puga y Eugenio Matte Hurtado [7], y Dávila la presidió [5] antes de revocarla [8].",
+  "sentences": [
+   {
+    "text": "En 1932 la Junta de Gobierno tomó el poder [6] y, el 4 de junio, proclamó la República Socialista e ingresó a La Moneda [1][2].",
+    "cites": [
+     6,
+     1,
+     2
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "El 7 de junio ordenó a la Caja de Crédito Prendario «devolver las prendas empeñadas» [3], y el 16 de junio nombró ministro del Interior a Juan Antonio Ríos [4].",
+    "cites": [
+     3,
+     4
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "La Junta estaba conformada por Carlos Dávila, Antonio Puga y Eugenio Matte Hurtado [7], y Dávila la presidió [5] antes de revocarla [8].",
+    "cites": [
+     7,
+     5,
+     8
+    ],
+    "queries": [],
+    "flags": []
+   }
+  ],
+  "cited": [
+   6,
+   1,
+   2,
+   3,
+   4,
+   7,
+   5,
+   8
+  ],
+  "queries_cited": [],
+  "dropped": [],
+  "unsupported": 0,
+  "unknown_words": [
+   "revocarla"
+  ]
+ },
+ "rows": [
+  {
+   "n": 1,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_7c1a99bf1a93"
+   ],
+   "notation": "proclamar {sujeto: Junta de Gobierno, objeto: República Socialista}, 4 jun 1932",
+   "sources": [
+    "La República Socialista en Chile (1932)"
+   ],
+   "sentences": [
+    "Al caer la noche, una Junta de Gobierno formada por el general Arturo Puga, Eugenio Matte Hurtado y Carlos Dávila ingresó a La Moneda y proclamó la \"República Socialista de Chile\"."
+   ],
+   "statement": {
+    "id": "s_7c1a99bf1a93",
+    "tier": "periodo",
+    "predicate": "proclamar",
+    "predicate_text": "proclamó",
+    "canonical": "p_7a3c16de85a0",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_3b5f9fbb99e4",
+      "as": "Junta de Gobierno"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_72af9661697b",
+      "as": "República Socialista de Chile"
+     }
+    ],
+    "time": {
+     "value": "1932-06-04",
+     "kind": "date",
+     "start": "1932-06-04",
+     "end": "1932-06-04",
+     "explicit": true
+    },
+    "stem": "La República Socialista en Chile (1932)",
+    "title": "La República Socialista en Chile (1932)",
+    "part": "presentacion",
+    "unit": 3,
+    "char_start": 791,
+    "char_end": 971,
+    "sentence": "Al caer la noche, una Junta de Gobierno formada por el general Arturo Puga, Eugenio Matte Hurtado y Carlos Dávila ingresó a La Moneda y proclamó la \"República Socialista de Chile\".",
+    "level": 0
+   }
+  },
+  {
+   "n": 2,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_f3552c2883a9"
+   ],
+   "notation": "ingresar {sujeto: Junta de Gobierno, a: La Moneda}, 4 jun 1932",
+   "sources": [
+    "La República Socialista en Chile (1932)"
+   ],
+   "sentences": [
+    "Al caer la noche, una Junta de Gobierno formada por el general Arturo Puga, Eugenio Matte Hurtado y Carlos Dávila ingresó a La Moneda y proclamó la \"República Socialista de Chile\"."
+   ],
+   "statement": {
+    "id": "s_f3552c2883a9",
+    "tier": "periodo",
+    "predicate": "ingresar",
+    "predicate_text": "ingresó",
+    "canonical": "p_44105d11d77e",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_3b5f9fbb99e4",
+      "as": "Junta de Gobierno"
+     },
+     {
+      "role": "a",
+      "entity": "e_0bcbbcda5aba",
+      "as": "La Moneda"
+     }
+    ],
+    "time": {
+     "value": "1932-06-04",
+     "kind": "date",
+     "start": "1932-06-04",
+     "end": "1932-06-04",
+     "explicit": true
+    },
+    "stem": "La República Socialista en Chile (1932)",
+    "title": "La República Socialista en Chile (1932)",
+    "part": "presentacion",
+    "unit": 3,
+    "char_start": 791,
+    "char_end": 971,
+    "sentence": "Al caer la noche, una Junta de Gobierno formada por el general Arturo Puga, Eugenio Matte Hurtado y Carlos Dávila ingresó a La Moneda y proclamó la \"República Socialista de Chile\".",
+    "level": 0
+   }
+  },
+  {
+   "n": 3,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_3077c71332b6"
+   ],
+   "notation": "ordenar {sujeto: Junta de Gobierno, a: Caja de Crédito Prendario, objeto: «devolver las prendas empeñadas»}, 7 jun 1932",
+   "sources": [
+    "La República Socialista en Chile (1932)"
+   ],
+   "sentences": [
+    "1932\n7 de junio. La Junta de Gobierno de la \"República Socialista\" ordena a la Caja de Crédito prendario devolver las prendas empeñadas"
+   ],
+   "statement": {
+    "id": "s_3077c71332b6",
+    "tier": "periodo",
+    "predicate": "ordenar",
+    "predicate_text": "ordena",
+    "canonical": "p_d43e09a46f53",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_3b5f9fbb99e4",
+      "as": "Junta de Gobierno"
+     },
+     {
+      "role": "a",
+      "entity": "e_aa9b85a5bb5d",
+      "as": "Caja de Crédito Prendario"
+     },
+     {
+      "role": "objeto",
+      "literal": "devolver las prendas empeñadas"
+     }
+    ],
+    "time": {
+     "value": "1932-06-07",
+     "kind": "date",
+     "start": "1932-06-07",
+     "end": "1932-06-07",
+     "explicit": true
+    },
+    "stem": "La República Socialista en Chile (1932)",
+    "title": "La República Socialista en Chile (1932)",
+    "part": "cronologia",
+    "unit": 21,
+    "char_start": 545,
+    "char_end": 680,
+    "sentence": "1932\n7 de junio. La Junta de Gobierno de la \"República Socialista\" ordena a la Caja de Crédito prendario devolver las prendas empeñadas",
+    "level": 0
+   }
+  },
+  {
+   "n": 4,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_4b967963e00f"
+   ],
+   "notation": "nombrar {sujeto: Junta de Gobierno, objeto: Juan Antonio Ríos, atributo: Ministro del Interior}, 16 jun 1932",
+   "sources": [
+    "Juan Antonio Ríos (1888-1946)"
+   ],
+   "sentences": [
+    "1932\n16 de junio. Es nombrado ministro del Interior por la nueva Junta de Gobierno presidida por Carlos Dávila"
+   ],
+   "statement": {
+    "id": "s_4b967963e00f",
+    "tier": "periodo",
+    "predicate": "nombrar",
+    "predicate_text": "Es nombrado",
+    "canonical": "p_aba1c00c537a",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_3b5f9fbb99e4",
+      "as": "Junta de Gobierno"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_ba239fd2943f",
+      "as": "Juan Antonio Ríos"
+     },
+     {
+      "role": "atributo",
+      "entity": "e_2e1400214302",
+      "as": "ministro del Interior"
+     }
+    ],
+    "time": {
+     "value": "1932-06-16",
+     "kind": "date",
+     "start": "1932-06-16",
+     "end": "1932-06-16",
+     "explicit": true
+    },
+    "stem": "Juan Antonio Ríos (1888-1946)",
+    "title": "Juan Antonio Ríos (1888-1946)",
+    "part": "cronologia",
+    "unit": 31,
+    "char_start": 716,
+    "char_end": 826,
+    "sentence": "1932\n16 de junio. Es nombrado ministro del Interior por la nueva Junta de Gobierno presidida por Carlos Dávila",
+    "level": 0
+   }
+  },
+  {
+   "n": 5,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_9c7a3be76a6c"
+   ],
+   "notation": "presidir {sujeto: Carlos Dávila, objeto: Junta de Gobierno}, 16 jun 1932",
+   "sources": [
+    "Juan Antonio Ríos (1888-1946)"
+   ],
+   "sentences": [
+    "1932\n16 de junio. Es nombrado ministro del Interior por la nueva Junta de Gobierno presidida por Carlos Dávila"
+   ],
+   "statement": {
+    "id": "s_9c7a3be76a6c",
+    "tier": "periodo",
+    "predicate": "presidir",
+    "predicate_text": "presidida",
+    "canonical": "p_2eee95e84a79",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_f416d0627144",
+      "as": "Carlos Dávila"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_3b5f9fbb99e4",
+      "as": "Junta de Gobierno"
+     }
+    ],
+    "time": {
+     "value": "1932-06-16",
+     "kind": "date",
+     "start": "1932-06-16",
+     "end": "1932-06-16",
+     "explicit": true
+    },
+    "stem": "Juan Antonio Ríos (1888-1946)",
+    "title": "Juan Antonio Ríos (1888-1946)",
+    "part": "cronologia",
+    "unit": 31,
+    "char_start": 716,
+    "char_end": 826,
+    "sentence": "1932\n16 de junio. Es nombrado ministro del Interior por la nueva Junta de Gobierno presidida por Carlos Dávila",
+    "level": 0
+   }
+  },
+  {
+   "n": 6,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_534537799d2b"
+   ],
+   "notation": "tomar {sujeto: Junta de Gobierno, objeto: «el poder»}, 1932",
+   "sources": [
+    "Carlos Dávila Espinoza (1887-1955)"
+   ],
+   "sentences": [
+    "Dávila, Puga y Matte conformaron la Primera Junta que tomó el poder."
+   ],
+   "statement": {
+    "id": "s_534537799d2b",
+    "tier": "periodo",
+    "predicate": "tomar",
+    "predicate_text": "tomó",
+    "canonical": "p_026a02225735",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_3b5f9fbb99e4",
+      "as": "Primera Junta"
+     },
+     {
+      "role": "objeto",
+      "literal": "el poder"
+     }
+    ],
+    "time": {
+     "value": "1932",
+     "kind": "year",
+     "start": "1932-01-01",
+     "end": "1932-12-31",
+     "explicit": false
+    },
+    "stem": "Carlos Dávila Espinoza (1887-1955)",
+    "title": "Carlos Dávila Espinoza (1887-1955)",
+    "part": "presentacion",
+    "unit": 10,
+    "char_start": 1416,
+    "char_end": 1484,
+    "sentence": "Dávila, Puga y Matte conformaron la Primera Junta que tomó el poder.",
+    "level": 0
+   }
+  },
+  {
+   "n": 7,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_5daab2f43835"
+   ],
+   "notation": "conformar {sujeto: Carlos Dávila, sujeto: Antonio Puga, sujeto: Eugenio Matte Hurtado, objeto: Junta de Gobierno}, 1932",
+   "sources": [
+    "Carlos Dávila Espinoza (1887-1955)"
+   ],
+   "sentences": [
+    "Dávila, Puga y Matte conformaron la Primera Junta que tomó el poder."
+   ],
+   "statement": {
+    "id": "s_5daab2f43835",
+    "tier": "periodo",
+    "predicate": "conformar",
+    "predicate_text": "conformaron",
+    "canonical": "p_259395ded2b9",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_f416d0627144",
+      "as": "Carlos Dávila"
+     },
+     {
+      "role": "sujeto",
+      "entity": "e_e6893187b8bf",
+      "as": "Antonio Puga"
+     },
+     {
+      "role": "sujeto",
+      "entity": "e_bc443b51635a",
+      "as": "Eugenio Matte Hurtado"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_3b5f9fbb99e4",
+      "as": "Primera Junta"
+     }
+    ],
+    "time": {
+     "value": "1932",
+     "kind": "year",
+     "start": "1932-01-01",
+     "end": "1932-12-31",
+     "explicit": false
+    },
+    "stem": "Carlos Dávila Espinoza (1887-1955)",
+    "title": "Carlos Dávila Espinoza (1887-1955)",
+    "part": "presentacion",
+    "unit": 10,
+    "char_start": 1416,
+    "char_end": 1484,
+    "sentence": "Dávila, Puga y Matte conformaron la Primera Junta que tomó el poder.",
+    "level": 0
+   }
+  },
+  {
+   "n": 8,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_183958bb4be9"
+   ],
+   "notation": "revocar {sujeto: Carlos Dávila, objeto: Junta de Gobierno}, 1932",
+   "sources": [
+    "Carlos Dávila Espinoza (1887-1955)"
+   ],
+   "sentences": [
+    "No obstante, debido a disputas internas provocadas por la radicalización del movimiento socialista, Dávila, apoyado por partidarios de Carlos Ibáñez del Campo, revocó la Junta expulsando a Isla de Pascua a Eugenio Matte y a Marmaduke Grove, que hasta entonces ocupaba el cargo de Ministro de Defensa."
+   ],
+   "statement": {
+    "id": "s_183958bb4be9",
+    "tier": "periodo",
+    "predicate": "revocar",
+    "predicate_text": "revocó",
+    "canonical": "p_781f93930d8b",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_f416d0627144",
+      "as": "Carlos Dávila"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_3b5f9fbb99e4",
+      "as": "Primera Junta"
+     }
+    ],
+    "time": {
+     "value": "1932",
+     "kind": "year",
+     "start": "1932-01-01",
+     "end": "1932-12-31",
+     "explicit": false
+    },
+    "stem": "Carlos Dávila Espinoza (1887-1955)",
+    "title": "Carlos Dávila Espinoza (1887-1955)",
+    "part": "presentacion",
+    "unit": 11,
+    "char_start": 1485,
+    "char_end": 1785,
+    "sentence": "No obstante, debido a disputas internas provocadas por la radicalización del movimiento socialista, Dávila, apoyado por partidarios de Carlos Ibáñez del Campo, revocó la Junta expulsando a Isla de Pascua a Eugenio Matte y a Marmaduke Grove, que hasta entonces ocupaba el cargo de Ministro de Defensa.",
+    "level": 0
+   }
+  }
+ ],
+ "seconds": 2.82,
+ "cost": 0.00022848976,
+ "id": "amb-1",
+ "kind": "nombre ambiguo"
+}

@@ -1,0 +1,92 @@
+{
+ "id": "causa-2",
+ "kind": "modelo",
+ "plans": [
+  {
+   "consultas": [
+    {
+     "entidades": [
+      {
+       "id": "E1",
+       "rol": null
+      }
+     ],
+     "modo": "cualquiera",
+     "predicados": [],
+     "desde": null,
+     "hasta": null,
+     "palabras": "",
+     "tipo_participante": null
+    }
+   ],
+   "ver_antes": false
+  }
+ ],
+ "failed": null,
+ "queries": [
+  {
+   "label": "C1",
+   "ownLevel": 0,
+   "read": 14,
+   "ownRows": 14,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "terremoto de Chillán",
+     "url": "e=e_011c242cb707",
+     "total": 14,
+     "minisites": 8
+    }
+   ]
+  }
+ ],
+ "read": [
+  [
+   "s_cd966c822ec5"
+  ],
+  [
+   "s_1b7f65354a42"
+  ],
+  [
+   "s_283c46a90ea0"
+  ],
+  [
+   "s_092c982bcb0d"
+  ],
+  [
+   "s_743a192d02ba"
+  ],
+  [
+   "s_484ba0bcb3ab"
+  ],
+  [
+   "s_5b6335cc5c50"
+  ],
+  [
+   "s_9d8c4479bb15"
+  ],
+  [
+   "s_d51247fc57b1"
+  ],
+  [
+   "s_e63647179113"
+  ],
+  [
+   "s_3ec00a985339"
+  ],
+  [
+   "s_9c05cba3539b"
+  ],
+  [
+   "s_df8a28bdf1ad"
+  ],
+  [
+   "s_cfdd73c901a0"
+  ]
+ ],
+ "own": 14,
+ "seconds": 0.76,
+ "cost": 7.423199999999999e-05,
+ "calls": 1,
+ "tokens_out": 57
+}

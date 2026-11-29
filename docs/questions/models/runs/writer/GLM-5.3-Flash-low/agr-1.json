@@ -1,0 +1,55 @@
+{
+ "id": "agr-1",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "El grafo registra 145 afirmaciones de 67 minisitios sobre el Premio Nacional de Literatura, en las que participan 62 personas distintas, entre 1940 y 2026 [C1]. Entre los galardonados que aparecen están Augusto D'Halmar (1942) [3], Joaquín Edwards Bello (1943) [6], Mariano Latorre (1944) [8], Pablo Neruda (1945) [9], Gabriela Mistral (1951) [19], Francisco Coloane (1964) [39], Nicanor Parra (1969) [47], José Donoso (1990) [71], Isabel Allende (2010) [89], Óscar Hahn (2012) [94] y Diamela Eltit (2018) [101], entre otros. No todas las 62 personas que participan en las afirmaciones son necesariamente receptores del premio, por lo que el grafo no entrega un conteo exacto de cuántas personas lo recibieron.",
+ "sentences": [
+  {
+   "text": "El grafo registra 145 afirmaciones de 67 minisitios sobre el Premio Nacional de Literatura, en las que participan 62 personas distintas, entre 1940 y 2026 [C1].",
+   "cites": [],
+   "queries": [
+    "C1"
+   ],
+   "flags": []
+  },
+  {
+   "text": "Entre los galardonados que aparecen están Augusto D'Halmar (1942) [3], Joaquín Edwards Bello (1943) [6], Mariano Latorre (1944) [8], Pablo Neruda (1945) [9], Gabriela Mistral (1951) [19], Francisco Coloane (1964) [39], Nicanor Parra (1969) [47], José Donoso (1990) [71], Isabel Allende (2010) [89], Óscar Hahn (2012) [94] y Diamela Eltit (2018) [101], entre otros.",
+   "cites": [
+    3,
+    6,
+    8,
+    9,
+    19,
+    39,
+    47,
+    71,
+    89,
+    94,
+    101
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "No todas las 62 personas que participan en las afirmaciones son necesariamente receptores del premio, por lo que el grafo no entrega un conteo exacto de cuántas personas lo recibieron.",
+   "cites": [],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 120,
+  "cited": 11,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 2.2,
+ "cost": 0.00023617200000000001,
+ "calls": 1,
+ "tokens_in": 6968,
+ "tokens_out": 325,
+ "reasoning": 84
+}

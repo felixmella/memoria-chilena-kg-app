@@ -1,0 +1,109 @@
+{
+ "id": "naive-1",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "Salvador Allende Gossens nació en 1908, en Santiago [2] y en el seno de una familia de la alta clase media de Valparaíso [3]. Fue médico, socialista y masón [4], se tituló de médico cirujano en la Universidad de Chile en 1932 [7][8] y se dedicó a la medicina social [10]. Participó en la fundación del Partido Socialista en 1933 [12] y fue su primer secretario regional [11]. Fue elegido diputado por Valparaíso y Quillota en 1937 [14], y en 1939 fue nombrado Ministro de Salubridad, Previsión y Asistencia Social en el gobierno de Pedro Aguirre Cerda [16]. En 1945 fue elegido senador [20] y se mantuvo en el cargo hasta 1970 [22]. Fue candidato a Presidente de la República en 1952, 1958 y 1964 [23][28][31]. En 1970 triunfó en la elección presidencial [65] y asumió la Presidencia el 4 de noviembre de 1970 [48][49][50]. Gobernó intentando transitar al socialismo mediante la vía chilena [85]. Murió el 11 de septiembre de 1973, durante el golpe de Estado [103][108][109].",
+ "sentences": [
+  {
+   "text": "Salvador Allende Gossens nació en 1908, en Santiago [2] y en el seno de una familia de la alta clase media de Valparaíso [3].",
+   "cites": [
+    2,
+    3
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Fue médico, socialista y masón [4], se tituló de médico cirujano en la Universidad de Chile en 1932 [7][8] y se dedicó a la medicina social [10].",
+   "cites": [
+    4,
+    7,
+    8,
+    10
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Participó en la fundación del Partido Socialista en 1933 [12] y fue su primer secretario regional [11].",
+   "cites": [
+    12,
+    11
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Fue elegido diputado por Valparaíso y Quillota en 1937 [14], y en 1939 fue nombrado Ministro de Salubridad, Previsión y Asistencia Social en el gobierno de Pedro Aguirre Cerda [16].",
+   "cites": [
+    14,
+    16
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1945 fue elegido senador [20] y se mantuvo en el cargo hasta 1970 [22].",
+   "cites": [
+    20,
+    22
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Fue candidato a Presidente de la República en 1952, 1958 y 1964 [23][28][31].",
+   "cites": [
+    23,
+    28,
+    31
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1970 triunfó en la elección presidencial [65] y asumió la Presidencia el 4 de noviembre de 1970 [48][49][50].",
+   "cites": [
+    65,
+    48,
+    49,
+    50
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Gobernó intentando transitar al socialismo mediante la vía chilena [85].",
+   "cites": [
+    85
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Murió el 11 de septiembre de 1973, durante el golpe de Estado [103][108][109].",
+   "cites": [
+    103,
+    108,
+    109
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 120,
+  "cited": 23,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 2.03,
+ "cost": 0.0007359525599999999,
+ "calls": 1,
+ "tokens_in": 7504,
+ "tokens_out": 333,
+ "reasoning": 0
+}

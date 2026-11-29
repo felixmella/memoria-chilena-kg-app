@@ -1,0 +1,413 @@
+{
+ "id": "fuera-1",
+ "kind": "modelo",
+ "plans": [
+  {
+   "consultas": [
+    {
+     "entidades": [
+      {
+       "id": "E1",
+       "rol": null
+      }
+     ],
+     "modo": "cualquiera",
+     "predicados": [],
+     "desde": null,
+     "hasta": null,
+     "palabras": "capital",
+     "tipo_participante": "PLACE"
+    }
+   ],
+   "ver_antes": false
+  }
+ ],
+ "failed": null,
+ "queries": [
+  {
+   "label": "C1",
+   "ownLevel": 1,
+   "read": 114,
+   "ownRows": 84,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Francia · con lugar · oraciones con «capital»",
+     "url": "e=e_a52fa11e6e12&tipo=PLACE&texto=capital",
+     "total": 0,
+     "minisites": 0
+    },
+    {
+     "name": "sin exigir las palabras",
+     "title": "Francia · con lugar",
+     "url": "e=e_a52fa11e6e12&tipo=PLACE",
+     "total": 87,
+     "minisites": 62
+    },
+    {
+     "name": "todo lo de estas entidades",
+     "title": "Francia",
+     "url": "e=e_a52fa11e6e12",
+     "total": 207,
+     "minisites": 106
+    }
+   ]
+  }
+ ],
+ "read": [
+  [
+   "s_04b6d60bbea1"
+  ],
+  [
+   "s_6f179dda7794"
+  ],
+  [
+   "s_00f192420003"
+  ],
+  [
+   "s_2200ddc63b62"
+  ],
+  [
+   "s_3b47c0fa5302"
+  ],
+  [
+   "s_b64ba6f65529"
+  ],
+  [
+   "s_f71474ce0568"
+  ],
+  [
+   "s_164b3a173d60"
+  ],
+  [
+   "s_e75eb335e7d3"
+  ],
+  [
+   "s_e405b124b421"
+  ],
+  [
+   "s_8f1add9e647a"
+  ],
+  [
+   "s_567a6b41f208"
+  ],
+  [
+   "s_db9009a08548"
+  ],
+  [
+   "s_b8f8ccbc71cf"
+  ],
+  [
+   "s_e218a5ff6c35"
+  ],
+  [
+   "s_b69d9ea5f312"
+  ],
+  [
+   "s_1ac833f40fef"
+  ],
+  [
+   "s_56277d5c35b6"
+  ],
+  [
+   "s_fa3db0d9294f"
+  ],
+  [
+   "s_ec450bf5db4c"
+  ],
+  [
+   "s_c3578b472ce5"
+  ],
+  [
+   "s_7d9c48acf10f"
+  ],
+  [
+   "s_fb80ae3820fd"
+  ],
+  [
+   "s_f87b8bc4a06b"
+  ],
+  [
+   "s_1e3f9857585d"
+  ],
+  [
+   "s_5937caf7e7d1"
+  ],
+  [
+   "s_edd9e0785c18"
+  ],
+  [
+   "s_3a85bf6d25f2"
+  ],
+  [
+   "s_1e146fa5dcd0"
+  ],
+  [
+   "s_dbea5f22d108",
+   "s_74374ce2506f"
+  ],
+  [
+   "s_07df124ee652"
+  ],
+  [
+   "s_81039d72ba66"
+  ],
+  [
+   "s_e652754dc4aa"
+  ],
+  [
+   "s_16ea2247d0d7"
+  ],
+  [
+   "s_321c5b66b212",
+   "s_8c18134f2f63"
+  ],
+  [
+   "s_46f90a533fd4"
+  ],
+  [
+   "s_47a186ca2a54"
+  ],
+  [
+   "s_61916a482e31"
+  ],
+  [
+   "s_273499db336a"
+  ],
+  [
+   "s_3114c4904bd7"
+  ],
+  [
+   "s_6b1342021fc1"
+  ],
+  [
+   "s_540889be695f"
+  ],
+  [
+   "s_bcec5a3f3537"
+  ],
+  [
+   "s_86841b188a73"
+  ],
+  [
+   "s_c4e9802eab7d"
+  ],
+  [
+   "s_1a107e15ff99"
+  ],
+  [
+   "s_b14e1d45135d"
+  ],
+  [
+   "s_b09b3fcc91ac"
+  ],
+  [
+   "s_f728d3c0a863"
+  ],
+  [
+   "s_f15f7eb70526"
+  ],
+  [
+   "s_9b07c5abe1e2"
+  ],
+  [
+   "s_2b01c2340998"
+  ],
+  [
+   "s_a54adb95d03e"
+  ],
+  [
+   "s_d75ad76f62b0"
+  ],
+  [
+   "s_c610d55c8faf"
+  ],
+  [
+   "s_60f1f8d16fd6",
+   "s_4da2410b5bf7"
+  ],
+  [
+   "s_675677529ad9"
+  ],
+  [
+   "s_85898fb2df04"
+  ],
+  [
+   "s_9a2639f0eed4"
+  ],
+  [
+   "s_0f96dc331f22"
+  ],
+  [
+   "s_ad8cfbd01866"
+  ],
+  [
+   "s_39e2df88d717"
+  ],
+  [
+   "s_73a12bcfb36a"
+  ],
+  [
+   "s_62c5aa9c0b0b"
+  ],
+  [
+   "s_b170da0b371a"
+  ],
+  [
+   "s_530ce5f28bfc"
+  ],
+  [
+   "s_f27f0324b55a"
+  ],
+  [
+   "s_94a3f915d986"
+  ],
+  [
+   "s_045d72e761d5"
+  ],
+  [
+   "s_71d1330b97de"
+  ],
+  [
+   "s_5bd453e86a98"
+  ],
+  [
+   "s_c1c8935347f0"
+  ],
+  [
+   "s_418d8e39271d"
+  ],
+  [
+   "s_5d31a1835ad1"
+  ],
+  [
+   "s_a7e478891f38"
+  ],
+  [
+   "s_9f6f73d945bb"
+  ],
+  [
+   "s_81856aab45fa"
+  ],
+  [
+   "s_eab0fd1a7e0a"
+  ],
+  [
+   "s_1f00b2b5d134"
+  ],
+  [
+   "s_e46240407966"
+  ],
+  [
+   "s_46ef712670dd"
+  ],
+  [
+   "s_42f0dd64c413"
+  ],
+  [
+   "s_29c4e27ee6cb"
+  ],
+  [
+   "s_d753f11a9fcd"
+  ],
+  [
+   "s_788c2e23af3c"
+  ],
+  [
+   "s_f025728beb80"
+  ],
+  [
+   "s_a1039a4ffb77"
+  ],
+  [
+   "s_44a4d6534dd3"
+  ],
+  [
+   "s_f33ac66737b4"
+  ],
+  [
+   "s_8887060357f5"
+  ],
+  [
+   "s_3070b5be3153"
+  ],
+  [
+   "s_909cf5df3d93"
+  ],
+  [
+   "s_22e5dfa792cd"
+  ],
+  [
+   "s_5d704f9d216e"
+  ],
+  [
+   "s_ade26b742e54"
+  ],
+  [
+   "s_c3b826f7a547"
+  ],
+  [
+   "s_ccfdf68239ae"
+  ],
+  [
+   "s_3ecc44b0dd46"
+  ],
+  [
+   "s_21dd2da85f37"
+  ],
+  [
+   "s_51723bbd1652"
+  ],
+  [
+   "s_6e726d4a95bf"
+  ],
+  [
+   "s_84747b5be64b"
+  ],
+  [
+   "s_c955b9e2c035"
+  ],
+  [
+   "s_1bd608cceb5f"
+  ],
+  [
+   "s_376d530a24c4"
+  ],
+  [
+   "s_b60159acb387"
+  ],
+  [
+   "s_3bbac1e725f7"
+  ],
+  [
+   "s_bf257f684768"
+  ],
+  [
+   "s_07fe5dc78cc2",
+   "s_b5acc0c95780"
+  ],
+  [
+   "s_848ead60ebc4",
+   "s_da052af56db8"
+  ],
+  [
+   "s_3e614f97ae9e",
+   "s_77001fc400b3"
+  ],
+  [
+   "s_9d99e7d38bb4"
+  ],
+  [
+   "s_9a53503d24f3",
+   "s_f989911db151"
+  ],
+  [
+   "s_387c2ebb4a18"
+  ]
+ ],
+ "own": 84,
+ "seconds": 1.66,
+ "cost": 0.000137358,
+ "calls": 1,
+ "tokens_out": 96
+}

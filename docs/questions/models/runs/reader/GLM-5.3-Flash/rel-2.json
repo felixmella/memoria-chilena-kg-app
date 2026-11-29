@@ -1,0 +1,16 @@
+{
+ "id": "rel-2",
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "Pablo Neruda",
+   "Winnipeg"
+  ],
+  "desde": null,
+  "hasta": null,
+  "tipo": "relacion"
+ },
+ "seconds": 0.66,
+ "cost": 4.2606e-05,
+ "calls": 1
+}

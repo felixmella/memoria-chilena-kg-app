@@ -1,0 +1,84 @@
+{
+ "id": "naive-8",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "Valparaíso fue fundado por Juan de Saavedra en 1536 en la bahía de Quintil [3][4]. Pedro de Valdivia lo declaró puerto de Santiago en 1544 [7][9]. Durante los siglos XVI al XIX exportó e importó productos del Virreinato del Perú y Europa [2]. Sufrió ataques de corsarios como Francis Drake en 1578 [11][12] y Richard Hawkins en 1594 [13]. En el siglo XIX se transformó en el principal acceso de ideas progresistas [38] y en el emporio comercial del Pacífico [48]. Fue bombardeado por la Escuadra Española en 1866 [63]. En 2003 fue declarado Patrimonio Cultural de la Humanidad [115].",
+ "sentences": [
+  {
+   "text": "Valparaíso fue fundado por Juan de Saavedra en 1536 en la bahía de Quintil [3][4].",
+   "cites": [
+    3,
+    4
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Pedro de Valdivia lo declaró puerto de Santiago en 1544 [7][9].",
+   "cites": [
+    7,
+    9
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Durante los siglos XVI al XIX exportó e importó productos del Virreinato del Perú y Europa [2].",
+   "cites": [
+    2
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Sufrió ataques de corsarios como Francis Drake en 1578 [11][12] y Richard Hawkins en 1594 [13].",
+   "cites": [
+    11,
+    12,
+    13
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En el siglo XIX se transformó en el principal acceso de ideas progresistas [38] y en el emporio comercial del Pacífico [48].",
+   "cites": [
+    38,
+    48
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Fue bombardeado por la Escuadra Española en 1866 [63].",
+   "cites": [
+    63
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 2003 fue declarado Patrimonio Cultural de la Humanidad [115].",
+   "cites": [
+    115
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 120,
+  "cited": 12,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 2.11,
+ "cost": 0.0007276499999999999,
+ "calls": 1,
+ "tokens_in": 7701,
+ "tokens_out": 192,
+ "reasoning": 0
+}

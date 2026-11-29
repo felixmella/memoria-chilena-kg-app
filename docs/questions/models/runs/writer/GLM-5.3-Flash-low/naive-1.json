@@ -1,0 +1,98 @@
+{
+ "id": "naive-1",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "Salvador Allende Gossens fue un médico, socialista y masón, nacido en 1908 en Santiago, en el seno de una familia de la alta clase media de Valparaíso [2][3][4]. Se tituló de médico cirujano en la Universidad de Chile en 1932 y se dedicó a la medicina social [7][8][10]. Participó en la fundación del Partido Socialista en 1933, fue elegido diputado por Valparaíso y Quillota en 1937, ministro de Salubridad en el gobierno de Pedro Aguirre Cerda en 1939 y senador desde 1945 [11][12][14][16][20]. Fue candidato presidencial en 1952, 1958, 1964 y 1970 [23][28][31][26]. En 1970 obtuvo la primera mayoría relativa (36,3%) y fue elegido Presidente de la República por el Congreso Nacional, convirtiéndose en el primer mandatario socialista del mundo elegido democráticamente [43][45][64]. Gobernó entre 1970 y 1973 intentando la vía chilena al socialismo y la nacionalización del cobre [85][92]. El 11 de septiembre de 1973 un golpe militar derribó su gobierno y murió en La Moneda, donde se suicidó durante el golpe de Estado [104][106][108][109].",
+ "sentences": [
+  {
+   "text": "Salvador Allende Gossens fue un médico, socialista y masón, nacido en 1908 en Santiago, en el seno de una familia de la alta clase media de Valparaíso [2][3][4].",
+   "cites": [
+    2,
+    3,
+    4
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Se tituló de médico cirujano en la Universidad de Chile en 1932 y se dedicó a la medicina social [7][8][10].",
+   "cites": [
+    7,
+    8,
+    10
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Participó en la fundación del Partido Socialista en 1933, fue elegido diputado por Valparaíso y Quillota en 1937, ministro de Salubridad en el gobierno de Pedro Aguirre Cerda en 1939 y senador desde 1945 [11][12][14][16][20].",
+   "cites": [
+    11,
+    12,
+    14,
+    16,
+    20
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Fue candidato presidencial en 1952, 1958, 1964 y 1970 [23][28][31][26].",
+   "cites": [
+    23,
+    28,
+    31,
+    26
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1970 obtuvo la primera mayoría relativa (36,3%) y fue elegido Presidente de la República por el Congreso Nacional, convirtiéndose en el primer mandatario socialista del mundo elegido democráticamente [43][45][64].",
+   "cites": [
+    43,
+    45,
+    64
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Gobernó entre 1970 y 1973 intentando la vía chilena al socialismo y la nacionalización del cobre [85][92].",
+   "cites": [
+    85,
+    92
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "El 11 de septiembre de 1973 un golpe militar derribó su gobierno y murió en La Moneda, donde se suicidó durante el golpe de Estado [104][106][108][109].",
+   "cites": [
+    104,
+    106,
+    108,
+    109
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 120,
+  "cited": 24,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [
+  "derribo"
+ ],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 2.19,
+ "cost": 0.000257286,
+ "calls": 1,
+ "tokens_in": 7747,
+ "tokens_out": 346,
+ "reasoning": 0
+}

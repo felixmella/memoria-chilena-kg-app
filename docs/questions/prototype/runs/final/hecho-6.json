@@ -1,0 +1,3028 @@
+{
+ "question": "¿Qué premios recibió la Mistral?",
+ "graph": "corpus-final",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "writer": "zai-org/GLM-5.3-Flash",
+ "calls": [
+  {
+   "step": "leer",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "prompt_tokens": 685,
+   "completion_tokens": 38,
+   "cached": 640,
+   "cost": 1.7463600000000003e-05,
+   "seconds": 0.6,
+   "user": "¿Qué premios recibió la Mistral?",
+   "raw": "{\"ambito\": \"grafo\", \"menciones\": [\"Mistral\"], \"desde\": null, \"hasta\": null, \"tipo\": \"lista\"}"
+  },
+  {
+   "step": "consultar",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "prompt_tokens": 2193,
+   "completion_tokens": 107,
+   "cached": 2176,
+   "cost": 3.952144e-05,
+   "seconds": 1.0,
+   "user": "Pregunta: «¿Qué premios recibió la Mistral?»\nLeído de la pregunta: tipo «lista»; período: no dice.\n\nEntidades del grafo para «Mistral»:\n[E1] Gabriela Mistral · persona · 249 afirmaciones en 52 minisitios · 1881–2007 · «Poeta chilena, incluida entre los grandes poetas de Selva Lírica, donde aún firmaba como Lucila Godoy.»\n     perfil: sujeto (142): viajar 15, recibir 9, publicar 7, desempeñarse 4, escribir 4, instalarse 4, participar 4, visitar 4, colaborar 3, conocer 3, iniciar 3, no ejercer 3, pronunciar 3, regresar 3, residir 3, vivir 3, aparecer 2, asumir 2, componer 2, dictar 2, establecer lazos de amistad 2, firmar 2, fundar 2, ganar 2, morir 2, nacer 2, pedir el indulto presidencial 2, adherir, adquirir, alcanzar, aprobar, asistir a la lectura, asumir como cónsul, celebrar, comenzar a colaborar, compenetrarse, confesar, criticar, cuidar, dar, desfilar, destacar, ejercer obligaciones diplomáticas, embarcar, enviar, escoger, estar a cargo, estrechar, intentar ingresar, llevar, mantener, pasar, permanecer, publicar un artículo, y 18 más; objeto (40): nombrar 7, designar 4, declarar 3, enviar 3, nombrar director 3, aclamar 2, bautizar 2, nombrar miembro 2, y 14 más; de (25): publicar 4, ser padre 3, imprimir 2, aparecer, conmemorar el cincuentenario, y 14 más; a (21): otorgar 8, conocer 4, aparecer el interés, apoyar, y 7 más; con (11): entrar en contacto 2, reunirse 2, consolidar, y 6 más; sobre (5): escribir, escribir textos, hablar, y 2 más; como (2): firmar, tener; inspiradas en (1): estrenar; a través de (1): producir; entre (1): trabajar como reportero del encuentro; junto a (1): vivir\n     aparece con: Pablo Neruda 16, Chile 11, Premio Nobel de Literatura 9, Nueva York 8, Pedro Aguirre Cerda 8, Manuel Magallanes Moure 7, Vicente Huidobro 5, Los sonetos de la muerte 5\n[E2] Concurso Gabriela Mistral · acontecimiento · 12 afirmaciones en 6 minisitios · 1958–1967 · «Concurso literario de la Municipalidad de Santiago en el que Teófilo Cid obtuvo el primer premio de teatro en 1961.»\n     perfil: en (5): recibir 2, ganar, obtener el primer premio, otorgar el primer premio; con (3): galardonar 3; objeto (2): auspiciar, recibir; de (2): ganar, obtener el primer premio\n     aparece con: Municipalidad de Santiago 5, Jorge Teillier 3, Carlos de Rokha 2, Pavana del gallo y el arlequín 2, Teófilo Cid 2, Memorial y llaves 2, Alicia ya no sueña 2, Los conjuros 2\n[E3] Editora Nacional Gabriela Mistral · organización · 9 afirmaciones en 3 minisitios · 1973–1974 · «Editorial estatal chilena creada por CORFO a partir de Quimantú, hoy desaparecida.»\n[E4] Orden al Mérito Docente y Cultural Gabriela Mistral · otro · 6 afirmaciones en 4 minisitios · 1985–2002 · «Condecoración chilena en el grado de Gran Oficial, otorgada a Teitelboim en 1996.»",
+   "raw": "{\"consultas\": [{\"entidades\": [{\"id\": \"E1\", \"rol\": null}], \"modo\": \"cualquiera\", \"predicados\": [\"recibir\", \"ganar\", \"otorgar\", \"galardonar\", \"conceder\", \"distinguir\"], \"desde\": null, \"hasta\": null, \"palabras\": \"premio\", \"tipo_participante\": null}], \"ver_antes\": false}"
+  },
+  {
+   "step": "responder",
+   "model": "zai-org/GLM-5.3-Flash",
+   "prompt_tokens": 3325,
+   "completion_tokens": 168,
+   "cached": 0,
+   "cost": 0.00034965,
+   "seconds": 1.26,
+   "user": "Pregunta: «¿Qué premios recibió la Mistral?»\n\n[C1] Consulta 1: Gabriela Mistral · «recibir» o «otorgar» o «ganar» o «recibir el premio» o «recibir la invitación» o «recibir la noticia» … · oraciones con «premio». La base de datos cuenta 12 afirmaciones de 5 minisitios, entre 1914 y 1951.\nEn ellas participan, en cualquier rol y además de lo consultado, estas entidades distintas: 5 otras, 1 lugares, 1 personas, 1 organizaciones, 1 acontecimientos (no todas son lo que se pregunta). Las más frecuentes, con su número de afirmaciones: Premio Nobel de Literatura (6), Premio Nacional de Literatura (3), Chile (2), Juegos Florales (1), Medalla Enrique José Varona (1), La Flor Natural (1), Premio Serra de las Américas (1), Gustavo V de Suecia (1), Asociación Bibliográfica y Cultural de Cuba (1).\n[1] obtener {sujeto: Gabriela Mistral, objeto: La Flor Natural, en: Juegos Florales}, 1914 — «Fernando Santiván (1886-1973)»\n[2] recibir la noticia {sujeto: Gabriela Mistral, de: Premio Nobel de Literatura}, 15 nov 1945 — «Gabriela Mistral (1889-1957)»\n[3] recibir el galardón {sujeto: Gabriela Mistral, objeto: Premio Nobel de Literatura, de: Gustavo V de Suecia}, 10 dic 1945 — «Gabriela Mistral (1889-1957)»\n[4] recibir {sujeto: Gabriela Mistral, objeto: Premio Nobel de Literatura}, 1945 — «Escritores del Norte»\n[5] obtener {sujeto: Gabriela Mistral, objeto: Premio Nobel de Literatura}, 1945 ×2 — «Gabriela Mistral (1889-1957)» · «Pedro Aguirre Cerda (1879-1941)»\n[6] otorgar {objeto: Premio Nobel de Literatura, a: Gabriela Mistral}, 1945 — «Gabriela Mistral (1889-1957)»\n[7] otorgar {sujeto: Asociación Bibliográfica y Cultural de Cuba, objeto: Medalla Enrique José Varona, a: Gabriela Mistral}, 1945 — «Gabriela Mistral (1889-1957)»\n[8] obtener {sujeto: Gabriela Mistral, objeto: Premio Serra de las Américas}, 1950 — «Gabriela Mistral (1889-1957)»\n[9] otorgar {objeto: Premio Nacional de Literatura, a: Gabriela Mistral, en: Chile}, 1951 ×2 — «Gabriela Mistral (1889-1957)»\n[10] entregar {objeto: Premio Nacional de Literatura, a: Gabriela Mistral}, 1951 — «Marcela Paz (1902-1985)»\nOtras afirmaciones de las mismas entidades, como contexto (30 de 249):\n[11] obtener {sujeto: Gabriela Mistral, objeto: «la más alta distinción», en: Juegos Florales}, sep 1914 — «Gabriela Mistral (1889-1957)»\n[12] obtener {sujeto: Gabriela Mistral, objeto: «la más alta distinción», en: Juegos Florales, con: Los sonetos de la muerte}, 22 dic 1914 — «Gabriela Mistral (1889-1957)»\n[13] ganar {sujeto: Gabriela Mistral, objeto: La Flor Natural, con: Los sonetos de la muerte}, 1914 — «Selva Lírica (1917)»\n[14] otorgar {sujeto: Consejo de Instrucción Primaria, objeto: «el título de profesora de Castellano», a: Gabriela Mistral, a propuesta de: Gregorio Amunátegui}, 1923 — «Gabriela Mistral (1889-1957)»\n[15] recibir una invitación {sujeto: Gabriela Mistral, de: Julien Luchaire}, 13 oct 1925 — «Gabriela Mistral (1889-1957)»\n[16] recibir {objeto: Gabriela Mistral, en: Brasil, en: Uruguay, en: Argentina}, 1925 — «Gabriela Mistral (1889-1957)»\n[17] recibir {sujeto: Gabriela Mistral, objeto: «el grado de \"Doctor Honoris Causa\"», de: Universidad de Florencia}, 1946 — «Gabriela Mistral (1889-1957)»\n[18] otorgar {objeto: Orden de la Legión de Honor, a: Gabriela Mistral, en: París}, 1946 — «Gabriela Mistral (1889-1957)»\n[19] recibir {sujeto: Gabriela Mistral, objeto: «el título de \"Doctor Honoris Causa\"», de: Mills College}, 1947 — «Gabriela Mistral (1889-1957)»\n[20] recibir {sujeto: Gabriela Mistral, objeto: «los honores correspondientes»}, sep 1954 — «Gabriela Mistral (1889-1957)»\n[21] otorgar {sujeto: Gobierno de Chile, objeto: «una pensión especial», a: Gabriela Mistral}, nov 1956 — «Gabriela Mistral (1889-1957)»\n[22] recibir el legado {sujeto: Biblioteca Nacional, de: Gabriela Mistral}, 2007 — «Revista Patrimonio Cultural (1995-2009)»\n[23] componer {sujeto: Gabriela Mistral, objeto: Los sonetos de la muerte, en: Coquimbito, en: Los Andes}, 1913–1914 — «Gabriela Mistral (1889-1957)»\n[24] remitir {sujeto: Gabriela Mistral, objeto: «un centenar de misivas», desde: Antofagasta, desde: Coquimbo, desde: Los Andes, desde: Talcahuano, desde: Concepción}, 1913–1922 — «Manuel Magallanes Moure (1878-1924)»\n[25] confesar {sujeto: Gabriela Mistral, objeto: «su amor», a: Manuel Magallanes Moure}, 1913–1922 — «Manuel Magallanes Moure (1878-1924)»\n[26] alcanzar {sujeto: Gabriela Mistral, objeto: «el primer premio», por: Los sonetos de la muerte}, 1914 — «Manuel Magallanes Moure (1878-1924)»\n[27] promover {sujeto: «círculos literarios de distintos países», objeto: Gabriela Mistral, para: Premio Nobel de Literatura}, 1930–1939 — «Gabriela Mistral (1889-1957)»\n[28] asumir como cónsul {sujeto: Gabriela Mistral, de: Chile, en: Niza, en: Francia}, 1939 — «Gabriela Mistral (1889-1957)»\n[29] surgir el interés de presentar {a: Gabriela Mistral, como: «candidata», a: Premio Nobel de Literatura}, 1939 — «Gabriela Mistral (1889-1957)»\n[30] promover el otorgamiento {sujeto: Pedro Aguirre Cerda, de: Premio Nobel de Literatura, a: Gabriela Mistral}, 1939 — «Pedro Aguirre Cerda (1879-1941)»\n[31] unir {sujeto: «una estrecha amistad», objeto: Pedro Aguirre Cerda, con: Gabriela Mistral}, 1939–1941 — «Pedro Aguirre Cerda (1879-1941)»\n[32] trabajar como reportero del encuentro {sujeto: Marcos Chamudes, entre: Presidente Truman, entre: Gabriela Mistral}, oct 1945 — «Marcos Chamudes Reitich (1907-1989)»\n[33] embarcarse {sujeto: Gabriela Mistral, en: vapor Ecuador, a: Estocolmo}, 18 nov 1945 — «Gabriela Mistral (1889-1957)»\n[34] ser huésped oficial {sujeto: Gabriela Mistral, de: Francia, de: Italia, de: Gran Bretaña}, 1946 — «Gabriela Mistral (1889-1957)»\n[35] ser promotora {sujeto: Gabriela Mistral, de: Tótila Albert, junto a: Claudio Arrau, en: Nueva York}, 1947–1949 — «Tótila Albert Schneider (1892-1967)»\n[36] residir {sujeto: Gabriela Mistral, en: Rapallo}, 1951 — «Gabriela Mistral (1889-1957)»\n[37] visitar {sujeto: Gabriela Mistral, objeto: Chile, atributo: «invitada oficial», de: segundo gobierno de Ibáñez}, sep 1954 — «Gabriela Mistral (1889-1957)»\n[38] aclamar {sujeto: «el pueblo», objeto: Gabriela Mistral}, sep 1954 — «Gabriela Mistral (1889-1957)»\n[39] alzar una petición de indulto {sujeto: Gabriela Mistral, de: María Carolina Geel, desde: Nueva York}, 14 sep 1956 — «María Carolina Geel (1913-1996)»\n[40] pedir el indulto presidencial {sujeto: Gabriela Mistral, para: María Carolina Geel, desde: Nueva York}, 1956 — «María Carolina Geel (1913-1996)»",
+   "raw": "{\"respuesta\": \"Gabriela Mistral recibió el Premio Nobel de Literatura en 1945, galardón que le fue entregado por Gustavo V de Suecia el 10 de diciembre de ese año [2][3][4][5][6]. En 1945 la Asociación Bibliográfica y Cultural de Cuba le otorgó la Medalla Enrique José Varona [7]; en 1950 obtuvo el Premio Serra de las Américas [8]; y en 1951 recibió el Premio Nacional de Literatura en Chile [9][10]. Antes, en 1914, había obtenido La Flor Natural en los Juegos Florales por Los sonetos de la muerte [1][13].\", \"en_grafo\": true}"
+  }
+ ],
+ "steps": [
+  {
+   "round": 1,
+   "plan": {
+    "consultas": [
+     {
+      "entidades": [
+       {
+        "id": "E1",
+        "rol": null
+       }
+      ],
+      "modo": "cualquiera",
+      "predicados": [
+       "recibir",
+       "ganar",
+       "otorgar",
+       "galardonar",
+       "conceder",
+       "distinguir"
+      ],
+      "desde": null,
+      "hasta": null,
+      "palabras": "premio",
+      "tipo_participante": null
+     }
+    ],
+    "ver_antes": false
+   },
+   "queries": [
+    {
+     "levels": [
+      {
+       "name": "como se planteó",
+       "title": "Gabriela Mistral · «recibir» o «otorgar» o «ganar» o «recibir el premio» o «recibir la invitación» o «recibir la noticia» … · oraciones con «premio»",
+       "url": "/explorar?e=e_0aaf67b5ace7&p=p_d13ac57f4b47&p=p_10a906fe81e5&p=p_4863fcc050b4&p=p_d01d3adef3c7&p=p_81df04aa453d&p=p_3cf8cecbbde6&p=p_cbec76efeb34&texto=premio",
+       "total": 12,
+       "minisites": 5,
+       "years": [
+        1914,
+        1951
+       ],
+       "top_entities": [
+        {
+         "key": "e_caccfca4715c",
+         "name": "Premio Nobel de Literatura",
+         "type": "OTHER",
+         "n": 6
+        },
+        {
+         "key": "e_76e093bd7d00",
+         "name": "Premio Nacional de Literatura",
+         "type": "OTHER",
+         "n": 3
+        },
+        {
+         "key": "e_65051a2c090a",
+         "name": "Chile",
+         "type": "PLACE",
+         "n": 2
+        },
+        {
+         "key": "e_1bb28cbafb24",
+         "name": "Juegos Florales",
+         "type": "EVENT",
+         "n": 1
+        },
+        {
+         "key": "e_2803b26cadc3",
+         "name": "Medalla Enrique José Varona",
+         "type": "OTHER",
+         "n": 1
+        },
+        {
+         "key": "e_3408ff95ad57",
+         "name": "La Flor Natural",
+         "type": "OTHER",
+         "n": 1
+        },
+        {
+         "key": "e_374072151868",
+         "name": "Premio Serra de las Américas",
+         "type": "OTHER",
+         "n": 1
+        },
+        {
+         "key": "e_53bc8f2e0434",
+         "name": "Gustavo V de Suecia",
+         "type": "PERSON",
+         "n": 1
+        },
+        {
+         "key": "e_54b9368bc68e",
+         "name": "Asociación Bibliográfica y Cultural de Cuba",
+         "type": "ORG",
+         "n": 1
+        }
+       ],
+       "distinct": {
+        "OTHER": 5,
+        "PLACE": 1,
+        "PERSON": 1,
+        "ORG": 1,
+        "EVENT": 1
+       },
+       "bridges": null
+      },
+      {
+       "name": "sin exigir las palabras",
+       "title": "Gabriela Mistral · «recibir» o «otorgar» o «ganar» o «recibir el premio» o «recibir la invitación» o «recibir la noticia» …",
+       "url": "/explorar?e=e_0aaf67b5ace7&p=p_d13ac57f4b47&p=p_10a906fe81e5&p=p_4863fcc050b4&p=p_d01d3adef3c7&p=p_81df04aa453d&p=p_3cf8cecbbde6&p=p_cbec76efeb34",
+       "total": 24,
+       "minisites": 7,
+       "years": [
+        1914,
+        2007
+       ],
+       "top_entities": [
+        {
+         "key": "e_caccfca4715c",
+         "name": "Premio Nobel de Literatura",
+         "type": "OTHER",
+         "n": 6
+        },
+        {
+         "key": "e_1bb28cbafb24",
+         "name": "Juegos Florales",
+         "type": "EVENT",
+         "n": 3
+        },
+        {
+         "key": "e_76e093bd7d00",
+         "name": "Premio Nacional de Literatura",
+         "type": "OTHER",
+         "n": 3
+        },
+        {
+         "key": "e_3408ff95ad57",
+         "name": "La Flor Natural",
+         "type": "OTHER",
+         "n": 2
+        },
+        {
+         "key": "e_65051a2c090a",
+         "name": "Chile",
+         "type": "PLACE",
+         "n": 2
+        },
+        {
+         "key": "e_72452a14edcb",
+         "name": "Los sonetos de la muerte",
+         "type": "WORK",
+         "n": 2
+        },
+        {
+         "key": "e_05621e536d5a",
+         "name": "Argentina",
+         "type": "PLACE",
+         "n": 1
+        },
+        {
+         "key": "e_1507f09a9e49",
+         "name": "Universidad de Florencia",
+         "type": "ORG",
+         "n": 1
+        },
+        {
+         "key": "e_24388ebd2034",
+         "name": "Orden de la Legión de Honor",
+         "type": "OTHER",
+         "n": 1
+        },
+        {
+         "key": "e_2803b26cadc3",
+         "name": "Medalla Enrique José Varona",
+         "type": "OTHER",
+         "n": 1
+        },
+        {
+         "key": "e_2ea73a2d257a",
+         "name": "Consejo de Instrucción Primaria",
+         "type": "ORG",
+         "n": 1
+        },
+        {
+         "key": "e_374072151868",
+         "name": "Premio Serra de las Américas",
+         "type": "OTHER",
+         "n": 1
+        },
+        {
+         "key": "e_53bc8f2e0434",
+         "name": "Gustavo V de Suecia",
+         "type": "PERSON",
+         "n": 1
+        },
+        {
+         "key": "e_54b9368bc68e",
+         "name": "Asociación Bibliográfica y Cultural de Cuba",
+         "type": "ORG",
+         "n": 1
+        },
+        {
+         "key": "e_810f89429cde",
+         "name": "Julien Luchaire",
+         "type": "PERSON",
+         "n": 1
+        }
+       ],
+       "distinct": {
+        "OTHER": 6,
+        "ORG": 6,
+        "PLACE": 5,
+        "PERSON": 3,
+        "WORK": 1,
+        "EVENT": 1
+       },
+       "bridges": null
+      },
+      {
+       "name": "todo lo de estas entidades",
+       "title": "Gabriela Mistral",
+       "url": "/explorar?e=e_0aaf67b5ace7",
+       "total": 249,
+       "minisites": 52,
+       "years": [
+        1881,
+        2007
+       ],
+       "top_entities": [
+        {
+         "key": "e_c6f79bb3d074",
+         "name": "Pablo Neruda",
+         "type": "PERSON",
+         "n": 16
+        },
+        {
+         "key": "e_65051a2c090a",
+         "name": "Chile",
+         "type": "PLACE",
+         "n": 11
+        },
+        {
+         "key": "e_caccfca4715c",
+         "name": "Premio Nobel de Literatura",
+         "type": "OTHER",
+         "n": 9
+        },
+        {
+         "key": "e_6da0b455f128",
+         "name": "Nueva York",
+         "type": "PLACE",
+         "n": 8
+        },
+        {
+         "key": "e_e76a6a4ae998",
+         "name": "Pedro Aguirre Cerda",
+         "type": "PERSON",
+         "n": 8
+        },
+        {
+         "key": "e_f2e1dd0f9d9e",
+         "name": "Manuel Magallanes Moure",
+         "type": "PERSON",
+         "n": 7
+        },
+        {
+         "key": "e_0be5bd68dce0",
+         "name": "Vicente Huidobro",
+         "type": "PERSON",
+         "n": 5
+        },
+        {
+         "key": "e_72452a14edcb",
+         "name": "Los sonetos de la muerte",
+         "type": "WORK",
+         "n": 5
+        },
+        {
+         "key": "e_a612cef95ff5",
+         "name": "Estados Unidos",
+         "type": "PLACE",
+         "n": 5
+        },
+        {
+         "key": "e_08298a8a5ecd",
+         "name": "Desolación",
+         "type": "WORK",
+         "n": 4
+        },
+        {
+         "key": "e_2981930df236",
+         "name": "Liceo de Niñas de Punta Arenas",
+         "type": "ORG",
+         "n": 4
+        },
+        {
+         "key": "e_389048fb9014",
+         "name": "Vicuña",
+         "type": "PLACE",
+         "n": 4
+        },
+        {
+         "key": "e_43eef4c3d64e",
+         "name": "Jaime Quezada",
+         "type": "PERSON",
+         "n": 4
+        },
+        {
+         "key": "e_561dc3257d3e",
+         "name": "Alone",
+         "type": "PERSON",
+         "n": 4
+        },
+        {
+         "key": "e_704e5392da21",
+         "name": "Juan Jerónimo Godoy Villanueva",
+         "type": "PERSON",
+         "n": 4
+        }
+       ],
+       "distinct": {
+        "PERSON": 102,
+        "PLACE": 63,
+        "ORG": 33,
+        "WORK": 29,
+        "OTHER": 8,
+        "EVENT": 4,
+        "ROLE": 3
+       },
+       "bridges": null
+      }
+     ],
+     "unresolved": [],
+     "found": 249
+    }
+   ]
+  }
+ ],
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "Mistral"
+  ],
+  "desde": null,
+  "hasta": null,
+  "tipo": "lista"
+ },
+ "linked": [
+  {
+   "mention": "Mistral",
+   "how": "nombre",
+   "candidates": [
+    {
+     "handle": "E1",
+     "key": "e_0aaf67b5ace7",
+     "name": "Gabriela Mistral",
+     "type": "PERSON",
+     "statements": 249,
+     "minisites": 52,
+     "years": [
+      1881,
+      2007
+     ],
+     "description": "Poeta chilena, incluida entre los grandes poetas de Selva Lírica, donde aún firmaba como Lucila Godoy."
+    },
+    {
+     "handle": "E2",
+     "key": "e_bb14367337e4",
+     "name": "Concurso Gabriela Mistral",
+     "type": "EVENT",
+     "statements": 12,
+     "minisites": 6,
+     "years": [
+      1958,
+      1967
+     ],
+     "description": "Concurso literario de la Municipalidad de Santiago en el que Teófilo Cid obtuvo el primer premio de teatro en 1961."
+    },
+    {
+     "handle": "E3",
+     "key": "e_4b82fcd9b956",
+     "name": "Editora Nacional Gabriela Mistral",
+     "type": "ORG",
+     "statements": 9,
+     "minisites": 3,
+     "years": [
+      1973,
+      1974
+     ],
+     "description": "Editorial estatal chilena creada por CORFO a partir de Quimantú, hoy desaparecida."
+    },
+    {
+     "handle": "E4",
+     "key": "e_c47fc3e10a4c",
+     "name": "Orden al Mérito Docente y Cultural Gabriela Mistral",
+     "type": "OTHER",
+     "statements": 6,
+     "minisites": 4,
+     "years": [
+      1985,
+      2002
+     ],
+     "description": "Condecoración chilena en el grado de Gran Oficial, otorgada a Teitelboim en 1996."
+    }
+   ]
+  }
+ ],
+ "missing": [],
+ "handles": {
+  "E1": "e_0aaf67b5ace7",
+  "E2": "e_bb14367337e4",
+  "E3": "e_4b82fcd9b956",
+  "E4": "e_c47fc3e10a4c"
+ },
+ "read_rows": 40,
+ "queries": [
+  {
+   "label": "C1",
+   "own_level": 0,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Gabriela Mistral · «recibir» o «otorgar» o «ganar» o «recibir el premio» o «recibir la invitación» o «recibir la noticia» … · oraciones con «premio»",
+     "url": "/explorar?e=e_0aaf67b5ace7&p=p_d13ac57f4b47&p=p_10a906fe81e5&p=p_4863fcc050b4&p=p_d01d3adef3c7&p=p_81df04aa453d&p=p_3cf8cecbbde6&p=p_cbec76efeb34&texto=premio",
+     "total": 12,
+     "minisites": 5,
+     "years": [
+      1914,
+      1951
+     ],
+     "top_entities": [
+      {
+       "key": "e_caccfca4715c",
+       "name": "Premio Nobel de Literatura",
+       "type": "OTHER",
+       "n": 6
+      },
+      {
+       "key": "e_76e093bd7d00",
+       "name": "Premio Nacional de Literatura",
+       "type": "OTHER",
+       "n": 3
+      },
+      {
+       "key": "e_65051a2c090a",
+       "name": "Chile",
+       "type": "PLACE",
+       "n": 2
+      },
+      {
+       "key": "e_1bb28cbafb24",
+       "name": "Juegos Florales",
+       "type": "EVENT",
+       "n": 1
+      },
+      {
+       "key": "e_2803b26cadc3",
+       "name": "Medalla Enrique José Varona",
+       "type": "OTHER",
+       "n": 1
+      },
+      {
+       "key": "e_3408ff95ad57",
+       "name": "La Flor Natural",
+       "type": "OTHER",
+       "n": 1
+      },
+      {
+       "key": "e_374072151868",
+       "name": "Premio Serra de las Américas",
+       "type": "OTHER",
+       "n": 1
+      },
+      {
+       "key": "e_53bc8f2e0434",
+       "name": "Gustavo V de Suecia",
+       "type": "PERSON",
+       "n": 1
+      },
+      {
+       "key": "e_54b9368bc68e",
+       "name": "Asociación Bibliográfica y Cultural de Cuba",
+       "type": "ORG",
+       "n": 1
+      }
+     ],
+     "distinct": {
+      "OTHER": 5,
+      "PLACE": 1,
+      "PERSON": 1,
+      "ORG": 1,
+      "EVENT": 1
+     },
+     "bridges": null
+    },
+    {
+     "name": "sin exigir las palabras",
+     "title": "Gabriela Mistral · «recibir» o «otorgar» o «ganar» o «recibir el premio» o «recibir la invitación» o «recibir la noticia» …",
+     "url": "/explorar?e=e_0aaf67b5ace7&p=p_d13ac57f4b47&p=p_10a906fe81e5&p=p_4863fcc050b4&p=p_d01d3adef3c7&p=p_81df04aa453d&p=p_3cf8cecbbde6&p=p_cbec76efeb34",
+     "total": 24,
+     "minisites": 7,
+     "years": [
+      1914,
+      2007
+     ],
+     "top_entities": [
+      {
+       "key": "e_caccfca4715c",
+       "name": "Premio Nobel de Literatura",
+       "type": "OTHER",
+       "n": 6
+      },
+      {
+       "key": "e_1bb28cbafb24",
+       "name": "Juegos Florales",
+       "type": "EVENT",
+       "n": 3
+      },
+      {
+       "key": "e_76e093bd7d00",
+       "name": "Premio Nacional de Literatura",
+       "type": "OTHER",
+       "n": 3
+      },
+      {
+       "key": "e_3408ff95ad57",
+       "name": "La Flor Natural",
+       "type": "OTHER",
+       "n": 2
+      },
+      {
+       "key": "e_65051a2c090a",
+       "name": "Chile",
+       "type": "PLACE",
+       "n": 2
+      },
+      {
+       "key": "e_72452a14edcb",
+       "name": "Los sonetos de la muerte",
+       "type": "WORK",
+       "n": 2
+      },
+      {
+       "key": "e_05621e536d5a",
+       "name": "Argentina",
+       "type": "PLACE",
+       "n": 1
+      },
+      {
+       "key": "e_1507f09a9e49",
+       "name": "Universidad de Florencia",
+       "type": "ORG",
+       "n": 1
+      },
+      {
+       "key": "e_24388ebd2034",
+       "name": "Orden de la Legión de Honor",
+       "type": "OTHER",
+       "n": 1
+      },
+      {
+       "key": "e_2803b26cadc3",
+       "name": "Medalla Enrique José Varona",
+       "type": "OTHER",
+       "n": 1
+      },
+      {
+       "key": "e_2ea73a2d257a",
+       "name": "Consejo de Instrucción Primaria",
+       "type": "ORG",
+       "n": 1
+      },
+      {
+       "key": "e_374072151868",
+       "name": "Premio Serra de las Américas",
+       "type": "OTHER",
+       "n": 1
+      },
+      {
+       "key": "e_53bc8f2e0434",
+       "name": "Gustavo V de Suecia",
+       "type": "PERSON",
+       "n": 1
+      },
+      {
+       "key": "e_54b9368bc68e",
+       "name": "Asociación Bibliográfica y Cultural de Cuba",
+       "type": "ORG",
+       "n": 1
+      },
+      {
+       "key": "e_810f89429cde",
+       "name": "Julien Luchaire",
+       "type": "PERSON",
+       "n": 1
+      }
+     ],
+     "distinct": {
+      "OTHER": 6,
+      "ORG": 6,
+      "PLACE": 5,
+      "PERSON": 3,
+      "WORK": 1,
+      "EVENT": 1
+     },
+     "bridges": null
+    },
+    {
+     "name": "todo lo de estas entidades",
+     "title": "Gabriela Mistral",
+     "url": "/explorar?e=e_0aaf67b5ace7",
+     "total": 249,
+     "minisites": 52,
+     "years": [
+      1881,
+      2007
+     ],
+     "top_entities": [
+      {
+       "key": "e_c6f79bb3d074",
+       "name": "Pablo Neruda",
+       "type": "PERSON",
+       "n": 16
+      },
+      {
+       "key": "e_65051a2c090a",
+       "name": "Chile",
+       "type": "PLACE",
+       "n": 11
+      },
+      {
+       "key": "e_caccfca4715c",
+       "name": "Premio Nobel de Literatura",
+       "type": "OTHER",
+       "n": 9
+      },
+      {
+       "key": "e_6da0b455f128",
+       "name": "Nueva York",
+       "type": "PLACE",
+       "n": 8
+      },
+      {
+       "key": "e_e76a6a4ae998",
+       "name": "Pedro Aguirre Cerda",
+       "type": "PERSON",
+       "n": 8
+      },
+      {
+       "key": "e_f2e1dd0f9d9e",
+       "name": "Manuel Magallanes Moure",
+       "type": "PERSON",
+       "n": 7
+      },
+      {
+       "key": "e_0be5bd68dce0",
+       "name": "Vicente Huidobro",
+       "type": "PERSON",
+       "n": 5
+      },
+      {
+       "key": "e_72452a14edcb",
+       "name": "Los sonetos de la muerte",
+       "type": "WORK",
+       "n": 5
+      },
+      {
+       "key": "e_a612cef95ff5",
+       "name": "Estados Unidos",
+       "type": "PLACE",
+       "n": 5
+      },
+      {
+       "key": "e_08298a8a5ecd",
+       "name": "Desolación",
+       "type": "WORK",
+       "n": 4
+      },
+      {
+       "key": "e_2981930df236",
+       "name": "Liceo de Niñas de Punta Arenas",
+       "type": "ORG",
+       "n": 4
+      },
+      {
+       "key": "e_389048fb9014",
+       "name": "Vicuña",
+       "type": "PLACE",
+       "n": 4
+      },
+      {
+       "key": "e_43eef4c3d64e",
+       "name": "Jaime Quezada",
+       "type": "PERSON",
+       "n": 4
+      },
+      {
+       "key": "e_561dc3257d3e",
+       "name": "Alone",
+       "type": "PERSON",
+       "n": 4
+      },
+      {
+       "key": "e_704e5392da21",
+       "name": "Juan Jerónimo Godoy Villanueva",
+       "type": "PERSON",
+       "n": 4
+      }
+     ],
+     "distinct": {
+      "PERSON": 102,
+      "PLACE": 63,
+      "ORG": 33,
+      "WORK": 29,
+      "OTHER": 8,
+      "EVENT": 4,
+      "ROLE": 3
+     },
+     "bridges": null
+    }
+   ],
+   "read": 40,
+   "own_rows": 10,
+   "entities": [
+    "e_0aaf67b5ace7"
+   ]
+  }
+ ],
+ "context": "Pregunta: «¿Qué premios recibió la Mistral?»\n\n[C1] Consulta 1: Gabriela Mistral · «recibir» o «otorgar» o «ganar» o «recibir el premio» o «recibir la invitación» o «recibir la noticia» … · oraciones con «premio». La base de datos cuenta 12 afirmaciones de 5 minisitios, entre 1914 y 1951.\nEn ellas participan, en cualquier rol y además de lo consultado, estas entidades distintas: 5 otras, 1 lugares, 1 personas, 1 organizaciones, 1 acontecimientos (no todas son lo que se pregunta). Las más frecuentes, con su número de afirmaciones: Premio Nobel de Literatura (6), Premio Nacional de Literatura (3), Chile (2), Juegos Florales (1), Medalla Enrique José Varona (1), La Flor Natural (1), Premio Serra de las Américas (1), Gustavo V de Suecia (1), Asociación Bibliográfica y Cultural de Cuba (1).\n[1] obtener {sujeto: Gabriela Mistral, objeto: La Flor Natural, en: Juegos Florales}, 1914 — «Fernando Santiván (1886-1973)»\n[2] recibir la noticia {sujeto: Gabriela Mistral, de: Premio Nobel de Literatura}, 15 nov 1945 — «Gabriela Mistral (1889-1957)»\n[3] recibir el galardón {sujeto: Gabriela Mistral, objeto: Premio Nobel de Literatura, de: Gustavo V de Suecia}, 10 dic 1945 — «Gabriela Mistral (1889-1957)»\n[4] recibir {sujeto: Gabriela Mistral, objeto: Premio Nobel de Literatura}, 1945 — «Escritores del Norte»\n[5] obtener {sujeto: Gabriela Mistral, objeto: Premio Nobel de Literatura}, 1945 ×2 — «Gabriela Mistral (1889-1957)» · «Pedro Aguirre Cerda (1879-1941)»\n[6] otorgar {objeto: Premio Nobel de Literatura, a: Gabriela Mistral}, 1945 — «Gabriela Mistral (1889-1957)»\n[7] otorgar {sujeto: Asociación Bibliográfica y Cultural de Cuba, objeto: Medalla Enrique José Varona, a: Gabriela Mistral}, 1945 — «Gabriela Mistral (1889-1957)»\n[8] obtener {sujeto: Gabriela Mistral, objeto: Premio Serra de las Américas}, 1950 — «Gabriela Mistral (1889-1957)»\n[9] otorgar {objeto: Premio Nacional de Literatura, a: Gabriela Mistral, en: Chile}, 1951 ×2 — «Gabriela Mistral (1889-1957)»\n[10] entregar {objeto: Premio Nacional de Literatura, a: Gabriela Mistral}, 1951 — «Marcela Paz (1902-1985)»\nOtras afirmaciones de las mismas entidades, como contexto (30 de 249):\n[11] obtener {sujeto: Gabriela Mistral, objeto: «la más alta distinción», en: Juegos Florales}, sep 1914 — «Gabriela Mistral (1889-1957)»\n[12] obtener {sujeto: Gabriela Mistral, objeto: «la más alta distinción», en: Juegos Florales, con: Los sonetos de la muerte}, 22 dic 1914 — «Gabriela Mistral (1889-1957)»\n[13] ganar {sujeto: Gabriela Mistral, objeto: La Flor Natural, con: Los sonetos de la muerte}, 1914 — «Selva Lírica (1917)»\n[14] otorgar {sujeto: Consejo de Instrucción Primaria, objeto: «el título de profesora de Castellano», a: Gabriela Mistral, a propuesta de: Gregorio Amunátegui}, 1923 — «Gabriela Mistral (1889-1957)»\n[15] recibir una invitación {sujeto: Gabriela Mistral, de: Julien Luchaire}, 13 oct 1925 — «Gabriela Mistral (1889-1957)»\n[16] recibir {objeto: Gabriela Mistral, en: Brasil, en: Uruguay, en: Argentina}, 1925 — «Gabriela Mistral (1889-1957)»\n[17] recibir {sujeto: Gabriela Mistral, objeto: «el grado de \"Doctor Honoris Causa\"», de: Universidad de Florencia}, 1946 — «Gabriela Mistral (1889-1957)»\n[18] otorgar {objeto: Orden de la Legión de Honor, a: Gabriela Mistral, en: París}, 1946 — «Gabriela Mistral (1889-1957)»\n[19] recibir {sujeto: Gabriela Mistral, objeto: «el título de \"Doctor Honoris Causa\"», de: Mills College}, 1947 — «Gabriela Mistral (1889-1957)»\n[20] recibir {sujeto: Gabriela Mistral, objeto: «los honores correspondientes»}, sep 1954 — «Gabriela Mistral (1889-1957)»\n[21] otorgar {sujeto: Gobierno de Chile, objeto: «una pensión especial», a: Gabriela Mistral}, nov 1956 — «Gabriela Mistral (1889-1957)»\n[22] recibir el legado {sujeto: Biblioteca Nacional, de: Gabriela Mistral}, 2007 — «Revista Patrimonio Cultural (1995-2009)»\n[23] componer {sujeto: Gabriela Mistral, objeto: Los sonetos de la muerte, en: Coquimbito, en: Los Andes}, 1913–1914 — «Gabriela Mistral (1889-1957)»\n[24] remitir {sujeto: Gabriela Mistral, objeto: «un centenar de misivas», desde: Antofagasta, desde: Coquimbo, desde: Los Andes, desde: Talcahuano, desde: Concepción}, 1913–1922 — «Manuel Magallanes Moure (1878-1924)»\n[25] confesar {sujeto: Gabriela Mistral, objeto: «su amor», a: Manuel Magallanes Moure}, 1913–1922 — «Manuel Magallanes Moure (1878-1924)»\n[26] alcanzar {sujeto: Gabriela Mistral, objeto: «el primer premio», por: Los sonetos de la muerte}, 1914 — «Manuel Magallanes Moure (1878-1924)»\n[27] promover {sujeto: «círculos literarios de distintos países», objeto: Gabriela Mistral, para: Premio Nobel de Literatura}, 1930–1939 — «Gabriela Mistral (1889-1957)»\n[28] asumir como cónsul {sujeto: Gabriela Mistral, de: Chile, en: Niza, en: Francia}, 1939 — «Gabriela Mistral (1889-1957)»\n[29] surgir el interés de presentar {a: Gabriela Mistral, como: «candidata», a: Premio Nobel de Literatura}, 1939 — «Gabriela Mistral (1889-1957)»\n[30] promover el otorgamiento {sujeto: Pedro Aguirre Cerda, de: Premio Nobel de Literatura, a: Gabriela Mistral}, 1939 — «Pedro Aguirre Cerda (1879-1941)»\n[31] unir {sujeto: «una estrecha amistad», objeto: Pedro Aguirre Cerda, con: Gabriela Mistral}, 1939–1941 — «Pedro Aguirre Cerda (1879-1941)»\n[32] trabajar como reportero del encuentro {sujeto: Marcos Chamudes, entre: Presidente Truman, entre: Gabriela Mistral}, oct 1945 — «Marcos Chamudes Reitich (1907-1989)»\n[33] embarcarse {sujeto: Gabriela Mistral, en: vapor Ecuador, a: Estocolmo}, 18 nov 1945 — «Gabriela Mistral (1889-1957)»\n[34] ser huésped oficial {sujeto: Gabriela Mistral, de: Francia, de: Italia, de: Gran Bretaña}, 1946 — «Gabriela Mistral (1889-1957)»\n[35] ser promotora {sujeto: Gabriela Mistral, de: Tótila Albert, junto a: Claudio Arrau, en: Nueva York}, 1947–1949 — «Tótila Albert Schneider (1892-1967)»\n[36] residir {sujeto: Gabriela Mistral, en: Rapallo}, 1951 — «Gabriela Mistral (1889-1957)»\n[37] visitar {sujeto: Gabriela Mistral, objeto: Chile, atributo: «invitada oficial», de: segundo gobierno de Ibáñez}, sep 1954 — «Gabriela Mistral (1889-1957)»\n[38] aclamar {sujeto: «el pueblo», objeto: Gabriela Mistral}, sep 1954 — «Gabriela Mistral (1889-1957)»\n[39] alzar una petición de indulto {sujeto: Gabriela Mistral, de: María Carolina Geel, desde: Nueva York}, 14 sep 1956 — «María Carolina Geel (1913-1996)»\n[40] pedir el indulto presidencial {sujeto: Gabriela Mistral, para: María Carolina Geel, desde: Nueva York}, 1956 — «María Carolina Geel (1913-1996)»",
+ "answer": "Gabriela Mistral recibió el Premio Nobel de Literatura en 1945, galardón que le fue entregado por Gustavo V de Suecia el 10 de diciembre de ese año [2][3][4][5][6]. En 1945 la Asociación Bibliográfica y Cultural de Cuba le otorgó la Medalla Enrique José Varona [7]; en 1950 obtuvo el Premio Serra de las Américas [8]; y en 1951 recibió el Premio Nacional de Literatura en Chile [9][10]. Antes, en 1914, había obtenido La Flor Natural en los Juegos Florales por Los sonetos de la muerte [1][13].",
+ "in_graph": true,
+ "check": {
+  "text": "Gabriela Mistral recibió el Premio Nobel de Literatura en 1945, galardón que le fue entregado por Gustavo V de Suecia el 10 de diciembre de ese año [2][3][4][5][6]. En 1945 la Asociación Bibliográfica y Cultural de Cuba le otorgó la Medalla Enrique José Varona [7]; en 1950 obtuvo el Premio Serra de las Américas [8]; y en 1951 recibió el Premio Nacional de Literatura en Chile [9][10]. Antes, en 1914, había obtenido La Flor Natural en los Juegos Florales por Los sonetos de la muerte [1][13].",
+  "sentences": [
+   {
+    "text": "Gabriela Mistral recibió el Premio Nobel de Literatura en 1945, galardón que le fue entregado por Gustavo V de Suecia el 10 de diciembre de ese año [2][3][4][5][6].",
+    "cites": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "En 1945 la Asociación Bibliográfica y Cultural de Cuba le otorgó la Medalla Enrique José Varona [7]; en 1950 obtuvo el Premio Serra de las Américas [8]; y en 1951 recibió el Premio Nacional de Literatura en Chile [9][10].",
+    "cites": [
+     7,
+     8,
+     9,
+     10
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "Antes, en 1914, había obtenido La Flor Natural en los Juegos Florales por Los sonetos de la muerte [1][13].",
+    "cites": [
+     1,
+     13
+    ],
+    "queries": [],
+    "flags": []
+   }
+  ],
+  "cited": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   1,
+   13
+  ],
+  "queries_cited": [],
+  "dropped": [],
+  "unsupported": 0,
+  "unknown_words": []
+ },
+ "rows": [
+  {
+   "n": 1,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_06422baeb7f1"
+   ],
+   "notation": "obtener {sujeto: Gabriela Mistral, objeto: La Flor Natural, en: Juegos Florales}, 1914",
+   "sources": [
+    "Fernando Santiván (1886-1973)"
+   ],
+   "sentences": [
+    "Dos años después, como secretario de la Sociedad de Escritores de Chile, organizó los Juegos Florales en los que obtuvo La Flor Natural, equivalente al primer premio, Gabriela Mistral con Los Sonetos de la Muerte."
+   ],
+   "statement": {
+    "id": "s_06422baeb7f1",
+    "tier": "periodo",
+    "predicate": "obtener",
+    "predicate_text": "obtuvo",
+    "canonical": "p_4863fcc050b4",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_3408ff95ad57",
+      "as": "La Flor Natural"
+     },
+     {
+      "role": "en",
+      "entity": "e_1bb28cbafb24",
+      "as": "Juegos Florales"
+     }
+    ],
+    "time": {
+     "value": "1914",
+     "kind": "year",
+     "start": "1914-01-01",
+     "end": "1914-12-31",
+     "explicit": false
+    },
+    "stem": "Fernando Santiván (1886-1973)",
+    "title": "Fernando Santiván (1886-1973)",
+    "part": "presentacion",
+    "unit": 10,
+    "char_start": 1519,
+    "char_end": 1732,
+    "sentence": "Dos años después, como secretario de la Sociedad de Escritores de Chile, organizó los Juegos Florales en los que obtuvo La Flor Natural, equivalente al primer premio, Gabriela Mistral con Los Sonetos de la Muerte.",
+    "level": 0
+   }
+  },
+  {
+   "n": 2,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_7b7e537b45de"
+   ],
+   "notation": "recibir la noticia {sujeto: Gabriela Mistral, de: Premio Nobel de Literatura}, 15 nov 1945",
+   "sources": [
+    "Gabriela Mistral (1889-1957)"
+   ],
+   "sentences": [
+    "1945\n15 de noviembre. Mistral recibe, en Petrópolis, la noticia de que le ha sido otorgado el Premio Nobel de Literatura. Tiene 56 años de edad. El día 18 de este mes se embarca para Estocolmo en el vapor sueco Ecuador."
+   ],
+   "statement": {
+    "id": "s_7b7e537b45de",
+    "tier": "periodo",
+    "predicate": "recibir la noticia",
+    "predicate_text": "recibe",
+    "canonical": "p_3cf8cecbbde6",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "de",
+      "entity": "e_caccfca4715c",
+      "as": "Premio Nobel de Literatura"
+     }
+    ],
+    "time": {
+     "value": "1945-11-15",
+     "kind": "date",
+     "start": "1945-11-15",
+     "end": "1945-11-15",
+     "explicit": true
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "cronologia",
+    "unit": 95,
+    "char_start": 9457,
+    "char_end": 9676,
+    "sentence": "1945\n15 de noviembre. Mistral recibe, en Petrópolis, la noticia de que le ha sido otorgado el Premio Nobel de Literatura. Tiene 56 años de edad. El día 18 de este mes se embarca para Estocolmo en el vapor sueco Ecuador.",
+    "level": 0
+   }
+  },
+  {
+   "n": 3,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_164ab3c253d9"
+   ],
+   "notation": "recibir el galardón {sujeto: Gabriela Mistral, objeto: Premio Nobel de Literatura, de: Gustavo V de Suecia}, 10 dic 1945",
+   "sources": [
+    "Gabriela Mistral (1889-1957)"
+   ],
+   "sentences": [
+    "El 10 de diciembre de 1945, recibió el galardón por el Premio Nobel de Literatura de manos del Rey Gustavo V de Suecia."
+   ],
+   "statement": {
+    "id": "s_164ab3c253d9",
+    "tier": "periodo",
+    "predicate": "recibir el galardón",
+    "predicate_text": "recibió el galardón",
+    "canonical": "p_d01d3adef3c7",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_caccfca4715c",
+      "as": "Premio Nobel de Literatura"
+     },
+     {
+      "role": "de",
+      "entity": "e_53bc8f2e0434",
+      "as": "Gustavo V de Suecia"
+     }
+    ],
+    "time": {
+     "value": "1945-12-10",
+     "kind": "date",
+     "start": "1945-12-10",
+     "end": "1945-12-10",
+     "explicit": true
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "presentacion",
+    "unit": 32,
+    "char_start": 6823,
+    "char_end": 6942,
+    "sentence": "El 10 de diciembre de 1945, recibió el galardón por el Premio Nobel de Literatura de manos del Rey Gustavo V de Suecia.",
+    "level": 0
+   }
+  },
+  {
+   "n": 4,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_559be6fbd728"
+   ],
+   "notation": "recibir {sujeto: Gabriela Mistral, objeto: Premio Nobel de Literatura}, 1945",
+   "sources": [
+    "Escritores del Norte"
+   ],
+   "sentences": [
+    "1945\nGabriela Mistral recibe el Premio Nóbel de Literatura"
+   ],
+   "statement": {
+    "id": "s_559be6fbd728",
+    "tier": "periodo",
+    "predicate": "recibir",
+    "predicate_text": "recibe",
+    "canonical": "p_d13ac57f4b47",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_caccfca4715c",
+      "as": "Premio Nóbel de Literatura"
+     }
+    ],
+    "time": {
+     "value": "1945",
+     "kind": "year",
+     "start": "1945-01-01",
+     "end": "1945-12-31",
+     "explicit": true
+    },
+    "stem": "Escritores del Norte",
+    "title": "Escritores del Norte",
+    "part": "cronologia",
+    "unit": 14,
+    "char_start": 295,
+    "char_end": 353,
+    "sentence": "1945\nGabriela Mistral recibe el Premio Nóbel de Literatura",
+    "level": 0
+   }
+  },
+  {
+   "n": 5,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_61c2f785b4ed",
+    "s_3a77514ba167"
+   ],
+   "notation": "obtener {sujeto: Gabriela Mistral, objeto: Premio Nobel de Literatura}, 1945",
+   "sources": [
+    "Gabriela Mistral (1889-1957)",
+    "Pedro Aguirre Cerda (1879-1941)"
+   ],
+   "sentences": [
+    "La poeta Gabriela Mistral es considerada uno de los principales referentes de la literatura chilena e hispanoamericana del siglo XX; por su obra, obtuvo en 1945 el Premio Nobel de Literatura, que constituye el primer reconocimiento de la Academia Sueca a las letras latinoamericanas.",
+    "En 1939 promovió el otorgamiento del Premio Nobel de Literatura a Gabriela Mistral, con quien lo unía una estrecha amistad, aunque ésta recién lo obtuvo en 1945."
+   ],
+   "statement": {
+    "id": "s_61c2f785b4ed",
+    "tier": "periodo",
+    "predicate": "obtener",
+    "predicate_text": "obtuvo",
+    "canonical": "p_d13ac57f4b47",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_caccfca4715c",
+      "as": "Premio Nobel de Literatura"
+     }
+    ],
+    "time": {
+     "value": "1945",
+     "kind": "year",
+     "start": "1945-01-01",
+     "end": "1945-12-31",
+     "explicit": true
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "presentacion",
+    "unit": 0,
+    "char_start": 0,
+    "char_end": 283,
+    "sentence": "La poeta Gabriela Mistral es considerada uno de los principales referentes de la literatura chilena e hispanoamericana del siglo XX; por su obra, obtuvo en 1945 el Premio Nobel de Literatura, que constituye el primer reconocimiento de la Academia Sueca a las letras latinoamericanas.",
+    "level": 0
+   }
+  },
+  {
+   "n": 6,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_625f88c69aff"
+   ],
+   "notation": "otorgar {objeto: Premio Nobel de Literatura, a: Gabriela Mistral}, 1945",
+   "sources": [
+    "Gabriela Mistral (1889-1957)"
+   ],
+   "sentences": [
+    "1945\n15 de noviembre. Mistral recibe, en Petrópolis, la noticia de que le ha sido otorgado el Premio Nobel de Literatura. Tiene 56 años de edad. El día 18 de este mes se embarca para Estocolmo en el vapor sueco Ecuador."
+   ],
+   "statement": {
+    "id": "s_625f88c69aff",
+    "tier": "periodo",
+    "predicate": "otorgar",
+    "predicate_text": "le ha sido otorgado",
+    "canonical": "p_10a906fe81e5",
+    "args": [
+     {
+      "role": "objeto",
+      "entity": "e_caccfca4715c",
+      "as": "Premio Nobel de Literatura"
+     },
+     {
+      "role": "a",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     }
+    ],
+    "time": {
+     "value": "1945",
+     "kind": "year",
+     "start": "1945-01-01",
+     "end": "1945-12-31",
+     "explicit": true
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "cronologia",
+    "unit": 95,
+    "char_start": 9457,
+    "char_end": 9676,
+    "sentence": "1945\n15 de noviembre. Mistral recibe, en Petrópolis, la noticia de que le ha sido otorgado el Premio Nobel de Literatura. Tiene 56 años de edad. El día 18 de este mes se embarca para Estocolmo en el vapor sueco Ecuador.",
+    "level": 0
+   }
+  },
+  {
+   "n": 7,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_e3ed7a88329a"
+   ],
+   "notation": "otorgar {sujeto: Asociación Bibliográfica y Cultural de Cuba, objeto: Medalla Enrique José Varona, a: Gabriela Mistral}, 1945",
+   "sources": [
+    "Gabriela Mistral (1889-1957)"
+   ],
+   "sentences": [
+    "1945\nLa Asociación Bibliográfica y Cultural de Cuba le otorga la \"Medalla Enrique José Varona\". Es la primera vez que esta Asociación confiere este premio a un ciudadano extranjero."
+   ],
+   "statement": {
+    "id": "s_e3ed7a88329a",
+    "tier": "periodo",
+    "predicate": "otorgar",
+    "predicate_text": "le otorga",
+    "canonical": "p_10a906fe81e5",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_54b9368bc68e",
+      "as": "Asociación Bibliográfica y Cultural de Cuba"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_2803b26cadc3",
+      "as": "Medalla Enrique José Varona"
+     },
+     {
+      "role": "a",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     }
+    ],
+    "time": {
+     "value": "1945",
+     "kind": "year",
+     "start": "1945-01-01",
+     "end": "1945-12-31",
+     "explicit": true
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "cronologia",
+    "unit": 96,
+    "char_start": 9678,
+    "char_end": 9859,
+    "sentence": "1945\nLa Asociación Bibliográfica y Cultural de Cuba le otorga la \"Medalla Enrique José Varona\". Es la primera vez que esta Asociación confiere este premio a un ciudadano extranjero.",
+    "level": 0
+   }
+  },
+  {
+   "n": 8,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_e8562afe7d65"
+   ],
+   "notation": "obtener {sujeto: Gabriela Mistral, objeto: Premio Serra de las Américas}, 1950",
+   "sources": [
+    "Gabriela Mistral (1889-1957)"
+   ],
+   "sentences": [
+    "1950\nMistral obtiene el \"Premio Serra de las Américas\", conferido en Washington por \"The Academy of America Franciscan History\"."
+   ],
+   "statement": {
+    "id": "s_e8562afe7d65",
+    "tier": "periodo",
+    "predicate": "obtener",
+    "predicate_text": "obtiene",
+    "canonical": "p_d13ac57f4b47",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_374072151868",
+      "as": "Premio Serra de las Américas"
+     }
+    ],
+    "time": {
+     "value": "1950",
+     "kind": "year",
+     "start": "1950-01-01",
+     "end": "1950-12-31",
+     "explicit": true
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "cronologia",
+    "unit": 102,
+    "char_start": 10629,
+    "char_end": 10757,
+    "sentence": "1950\nMistral obtiene el \"Premio Serra de las Américas\", conferido en Washington por \"The Academy of America Franciscan History\".",
+    "level": 0
+   }
+  },
+  {
+   "n": 9,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_62d5848a280b",
+    "s_be0cfb41a912"
+   ],
+   "notation": "otorgar {objeto: Premio Nacional de Literatura, a: Gabriela Mistral, en: Chile}, 1951",
+   "sources": [
+    "Gabriela Mistral (1889-1957)"
+   ],
+   "sentences": [
+    "Años después de este reconocimiento de carácter mundial, en 1951, se le otorgó en Chile el Premio Nacional de Literatura.",
+    "1951\nEn Chile, se le otorga el Premio Nacional de Literatura a Gabriela Mistral, quien reside en Rapallo, Italia."
+   ],
+   "statement": {
+    "id": "s_62d5848a280b",
+    "tier": "periodo",
+    "predicate": "otorgar",
+    "predicate_text": "se le otorgó",
+    "canonical": "p_10a906fe81e5",
+    "args": [
+     {
+      "role": "objeto",
+      "entity": "e_76e093bd7d00",
+      "as": "Premio Nacional de Literatura"
+     },
+     {
+      "role": "a",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "en",
+      "entity": "e_65051a2c090a",
+      "as": "Chile"
+     }
+    ],
+    "time": {
+     "value": "1951",
+     "kind": "year",
+     "start": "1951-01-01",
+     "end": "1951-12-31",
+     "explicit": true
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "presentacion",
+    "unit": 33,
+    "char_start": 6943,
+    "char_end": 7064,
+    "sentence": "Años después de este reconocimiento de carácter mundial, en 1951, se le otorgó en Chile el Premio Nacional de Literatura.",
+    "level": 0
+   }
+  },
+  {
+   "n": 10,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_59ad1cc44f17"
+   ],
+   "notation": "entregar {objeto: Premio Nacional de Literatura, a: Gabriela Mistral}, 1951",
+   "sources": [
+    "Marcela Paz (1902-1985)"
+   ],
+   "sentences": [
+    "El Premio Nacional de Literatura le fue otorgado el 11 de agosto 1982, transformándose así en la tercera mujer en recibir este galardón, antes entregado a Gabriela Mistral en 1951 y Marta Brunet en 1961."
+   ],
+   "statement": {
+    "id": "s_59ad1cc44f17",
+    "tier": "periodo",
+    "predicate": "entregar",
+    "predicate_text": "entregado",
+    "canonical": "p_10a906fe81e5",
+    "args": [
+     {
+      "role": "objeto",
+      "entity": "e_76e093bd7d00",
+      "as": "Premio Nacional de Literatura"
+     },
+     {
+      "role": "a",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     }
+    ],
+    "time": {
+     "value": "1951",
+     "kind": "year",
+     "start": "1951-01-01",
+     "end": "1951-12-31",
+     "explicit": true
+    },
+    "stem": "Marcela Paz (1902-1985)",
+    "title": "Marcela Paz (1902-1985)",
+    "part": "presentacion",
+    "unit": 15,
+    "char_start": 2519,
+    "char_end": 2722,
+    "sentence": "El Premio Nacional de Literatura le fue otorgado el 11 de agosto 1982, transformándose así en la tercera mujer en recibir este galardón, antes entregado a Gabriela Mistral en 1951 y Marta Brunet en 1961.",
+    "level": 0
+   }
+  },
+  {
+   "n": 11,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_63c656c56f40"
+   ],
+   "notation": "obtener {sujeto: Gabriela Mistral, objeto: «la más alta distinción», en: Juegos Florales}, sep 1914",
+   "sources": [
+    "Gabriela Mistral (1889-1957)"
+   ],
+   "sentences": [
+    "Durante su residencia en Coquimbito, Los Andes, compuso los famosos \"Sonetos de la Muerte\", conjunto por el que obtuvo en septiembre de 1914 la más alta distinción en los Juegos Florales de ese año (Decap, Carlos. \"La poesía temprana de Mistral\". En Mistral, Gabriela. Obra reunida. Tomo IV. Poesía. Santiago de Chile: Ediciones Biblioteca Nacional, 2020, p. 22-23)."
+   ],
+   "statement": {
+    "id": "s_63c656c56f40",
+    "tier": "periodo",
+    "predicate": "obtener",
+    "predicate_text": "obtuvo",
+    "canonical": "p_d13ac57f4b47",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "objeto",
+      "literal": "la más alta distinción"
+     },
+     {
+      "role": "en",
+      "entity": "e_1bb28cbafb24",
+      "as": "Juegos Florales"
+     }
+    ],
+    "time": {
+     "value": "1914-09",
+     "kind": "date",
+     "start": "1914-09-01",
+     "end": "1914-09-30",
+     "explicit": true
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "presentacion",
+    "unit": 14,
+    "char_start": 3258,
+    "char_end": 3624,
+    "sentence": "Durante su residencia en Coquimbito, Los Andes, compuso los famosos \"Sonetos de la Muerte\", conjunto por el que obtuvo en septiembre de 1914 la más alta distinción en los Juegos Florales de ese año (Decap, Carlos. \"La poesía temprana de Mistral\". En Mistral, Gabriela. Obra reunida. Tomo IV. Poesía. Santiago de Chile: Ediciones Biblioteca Nacional, 2020, p. 22-23).",
+    "level": 1
+   }
+  },
+  {
+   "n": 12,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_c45583aeea16"
+   ],
+   "notation": "obtener {sujeto: Gabriela Mistral, objeto: «la más alta distinción», en: Juegos Florales, con: Los sonetos de la muerte}, 22 dic 1914",
+   "sources": [
+    "Gabriela Mistral (1889-1957)"
+   ],
+   "sentences": [
+    "1917\nFebrero. La revista Los Diez publica el poema \"El maestro rural\" de Gabriela Mistral."
+   ],
+   "statement": {
+    "id": "s_c45583aeea16",
+    "tier": "periodo",
+    "predicate": "obtener",
+    "predicate_text": "obtiene",
+    "canonical": "p_d13ac57f4b47",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "objeto",
+      "literal": "la más alta distinción"
+     },
+     {
+      "role": "en",
+      "entity": "e_1bb28cbafb24",
+      "as": "Juegos Florales"
+     },
+     {
+      "role": "con",
+      "entity": "e_72452a14edcb",
+      "as": "Sonetos de la Muerte"
+     }
+    ],
+    "time": {
+     "value": "1914-12-22",
+     "kind": "date",
+     "start": "1914-12-22",
+     "end": "1914-12-22",
+     "explicit": true
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "cronologia",
+    "unit": 56,
+    "char_start": 2581,
+    "char_end": 2671,
+    "sentence": "1917\nFebrero. La revista Los Diez publica el poema \"El maestro rural\" de Gabriela Mistral.",
+    "level": 1
+   }
+  },
+  {
+   "n": 13,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_707e10d4c689"
+   ],
+   "notation": "ganar {sujeto: Gabriela Mistral, objeto: La Flor Natural, con: Los sonetos de la muerte}, 1914",
+   "sources": [
+    "Selva Lírica (1917)"
+   ],
+   "sentences": [
+    "1914\nGabriela Mistral gana la Flor Natural consistente en la más alta distinción de los Juegos Florales con Los Sonetos de la Muerte"
+   ],
+   "statement": {
+    "id": "s_707e10d4c689",
+    "tier": "periodo",
+    "predicate": "ganar",
+    "predicate_text": "gana",
+    "canonical": "p_4863fcc050b4",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_3408ff95ad57",
+      "as": "Flor Natural"
+     },
+     {
+      "role": "con",
+      "entity": "e_72452a14edcb",
+      "as": "Los Sonetos de la Muerte"
+     }
+    ],
+    "time": {
+     "value": "1914",
+     "kind": "year",
+     "start": "1914-01-01",
+     "end": "1914-12-31",
+     "explicit": true
+    },
+    "stem": "Selva Lírica (1917)",
+    "title": "Selva Lírica (1917)",
+    "part": "cronologia",
+    "unit": 19,
+    "char_start": 346,
+    "char_end": 478,
+    "sentence": "1914\nGabriela Mistral gana la Flor Natural consistente en la más alta distinción de los Juegos Florales con Los Sonetos de la Muerte",
+    "level": 1
+   }
+  },
+  {
+   "n": 14,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_25075ff706b7"
+   ],
+   "notation": "otorgar {sujeto: Consejo de Instrucción Primaria, objeto: «el título de profesora de Castellano», a: Gabriela Mistral, a propuesta de: Gregorio Amunátegui}, 1923",
+   "sources": [
+    "Gabriela Mistral (1889-1957)"
+   ],
+   "sentences": [
+    "1923\nEl Consejo de Instrucción Primaria, a propuesta del rector de la Universidad de Chile, Gregorio Amunátegui, le otorga a Gabriela Mistral el título de profesora de Castellano."
+   ],
+   "statement": {
+    "id": "s_25075ff706b7",
+    "tier": "periodo",
+    "predicate": "otorgar",
+    "predicate_text": "otorga",
+    "canonical": "p_10a906fe81e5",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_2ea73a2d257a",
+      "as": "Consejo de Instrucción Primaria"
+     },
+     {
+      "role": "objeto",
+      "literal": "el título de profesora de Castellano"
+     },
+     {
+      "role": "a",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "a propuesta de",
+      "entity": "e_d7097d53fcdb",
+      "as": "Gregorio Amunátegui"
+     }
+    ],
+    "time": {
+     "value": "1923",
+     "kind": "year",
+     "start": "1923-01-01",
+     "end": "1923-12-31",
+     "explicit": true
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "cronologia",
+    "unit": 63,
+    "char_start": 3460,
+    "char_end": 3639,
+    "sentence": "1923\nEl Consejo de Instrucción Primaria, a propuesta del rector de la Universidad de Chile, Gregorio Amunátegui, le otorga a Gabriela Mistral el título de profesora de Castellano.",
+    "level": 1
+   }
+  },
+  {
+   "n": 15,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_6406c1dd8492"
+   ],
+   "notation": "recibir una invitación {sujeto: Gabriela Mistral, de: Julien Luchaire}, 13 oct 1925",
+   "sources": [
+    "Gabriela Mistral (1889-1957)"
+   ],
+   "sentences": [
+    "1925\n13 de octubre. Gabriela Mistral recibe una invitación del Director del Instituto Internacional de Cooperación Intelectual de la Sociedad de las Naciones, Julien Luchaire, para sumarse como Jefa de la Sección de Relaciones Literarias."
+   ],
+   "statement": {
+    "id": "s_6406c1dd8492",
+    "tier": "periodo",
+    "predicate": "recibir una invitación",
+    "predicate_text": "recibe una invitación",
+    "canonical": "p_81df04aa453d",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "de",
+      "entity": "e_810f89429cde",
+      "as": "Julien Luchaire"
+     }
+    ],
+    "time": {
+     "value": "1925-10-13",
+     "kind": "date",
+     "start": "1925-10-13",
+     "end": "1925-10-13",
+     "explicit": true
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "cronologia",
+    "unit": 70,
+    "char_start": 4457,
+    "char_end": 4695,
+    "sentence": "1925\n13 de octubre. Gabriela Mistral recibe una invitación del Director del Instituto Internacional de Cooperación Intelectual de la Sociedad de las Naciones, Julien Luchaire, para sumarse como Jefa de la Sección de Relaciones Literarias.",
+    "level": 1
+   }
+  },
+  {
+   "n": 16,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_f7cadd5b65e3"
+   ],
+   "notation": "recibir {objeto: Gabriela Mistral, en: Brasil, en: Uruguay, en: Argentina}, 1925",
+   "sources": [
+    "Gabriela Mistral (1889-1957)"
+   ],
+   "sentences": [
+    "1925\nRegresa a Latinoamérica. Es recibida en Brasil, Uruguay y Argentina. Se radica por algunos meses en Chile. Se le reconoce una pensión, jubilándola como maestra."
+   ],
+   "statement": {
+    "id": "s_f7cadd5b65e3",
+    "tier": "periodo",
+    "predicate": "recibir",
+    "predicate_text": "Es recibida",
+    "canonical": "p_d13ac57f4b47",
+    "args": [
+     {
+      "role": "objeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "en",
+      "entity": "e_ad956b22c93c",
+      "as": "Brasil"
+     },
+     {
+      "role": "en",
+      "entity": "e_dc574a63286d",
+      "as": "Uruguay"
+     },
+     {
+      "role": "en",
+      "entity": "e_05621e536d5a",
+      "as": "Argentina"
+     }
+    ],
+    "time": {
+     "value": "1925",
+     "kind": "year",
+     "start": "1925-01-01",
+     "end": "1925-12-31",
+     "explicit": true
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "cronologia",
+    "unit": 68,
+    "char_start": 4163,
+    "char_end": 4328,
+    "sentence": "1925\nRegresa a Latinoamérica. Es recibida en Brasil, Uruguay y Argentina. Se radica por algunos meses en Chile. Se le reconoce una pensión, jubilándola como maestra.",
+    "level": 1
+   }
+  },
+  {
+   "n": 17,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_41253b2bed84"
+   ],
+   "notation": "recibir {sujeto: Gabriela Mistral, objeto: «el grado de \"Doctor Honoris Causa\"», de: Universidad de Florencia}, 1946",
+   "sources": [
+    "Gabriela Mistral (1889-1957)"
+   ],
+   "sentences": [
+    "1946\nHuésped oficial de Francia, Italia y Gran Bretaña. En París se le otorga el grado correspondiente de la \"Legion d'honneur\". En Italia recibe el grado de \"Doctor Honoris Causa\" de la Universidad de Florencia."
+   ],
+   "statement": {
+    "id": "s_41253b2bed84",
+    "tier": "periodo",
+    "predicate": "recibir",
+    "predicate_text": "recibe",
+    "canonical": "p_d13ac57f4b47",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "objeto",
+      "literal": "el grado de \"Doctor Honoris Causa\""
+     },
+     {
+      "role": "de",
+      "entity": "e_1507f09a9e49",
+      "as": "Universidad de Florencia"
+     }
+    ],
+    "time": {
+     "value": "1946",
+     "kind": "year",
+     "start": "1946-01-01",
+     "end": "1946-12-31",
+     "explicit": true
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "cronologia",
+    "unit": 97,
+    "char_start": 9861,
+    "char_end": 10073,
+    "sentence": "1946\nHuésped oficial de Francia, Italia y Gran Bretaña. En París se le otorga el grado correspondiente de la \"Legion d'honneur\". En Italia recibe el grado de \"Doctor Honoris Causa\" de la Universidad de Florencia.",
+    "level": 1
+   }
+  },
+  {
+   "n": 18,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_b3dd6033a2e1"
+   ],
+   "notation": "otorgar {objeto: Orden de la Legión de Honor, a: Gabriela Mistral, en: París}, 1946",
+   "sources": [
+    "Gabriela Mistral (1889-1957)"
+   ],
+   "sentences": [
+    "1946\nHuésped oficial de Francia, Italia y Gran Bretaña. En París se le otorga el grado correspondiente de la \"Legion d'honneur\". En Italia recibe el grado de \"Doctor Honoris Causa\" de la Universidad de Florencia."
+   ],
+   "statement": {
+    "id": "s_b3dd6033a2e1",
+    "tier": "periodo",
+    "predicate": "otorgar",
+    "predicate_text": "se le otorga",
+    "canonical": "p_10a906fe81e5",
+    "args": [
+     {
+      "role": "objeto",
+      "entity": "e_24388ebd2034",
+      "as": "Legion d'honneur"
+     },
+     {
+      "role": "a",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "en",
+      "entity": "e_ee5a5d36602d",
+      "as": "París"
+     }
+    ],
+    "time": {
+     "value": "1946",
+     "kind": "year",
+     "start": "1946-01-01",
+     "end": "1946-12-31",
+     "explicit": true
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "cronologia",
+    "unit": 97,
+    "char_start": 9861,
+    "char_end": 10073,
+    "sentence": "1946\nHuésped oficial de Francia, Italia y Gran Bretaña. En París se le otorga el grado correspondiente de la \"Legion d'honneur\". En Italia recibe el grado de \"Doctor Honoris Causa\" de la Universidad de Florencia.",
+    "level": 1
+   }
+  },
+  {
+   "n": 19,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_a236f311daa8"
+   ],
+   "notation": "recibir {sujeto: Gabriela Mistral, objeto: «el título de \"Doctor Honoris Causa\"», de: Mills College}, 1947",
+   "sources": [
+    "Gabriela Mistral (1889-1957)"
+   ],
+   "sentences": [
+    "1947\nRecibe el título de \"Doctor Honoris Causa\" del Mills College, Oakland, California. En New Orleans se la declara \"Hija de la Ciudad\"."
+   ],
+   "statement": {
+    "id": "s_a236f311daa8",
+    "tier": "periodo",
+    "predicate": "recibir",
+    "predicate_text": "Recibe",
+    "canonical": "p_d13ac57f4b47",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "objeto",
+      "literal": "el título de \"Doctor Honoris Causa\""
+     },
+     {
+      "role": "de",
+      "entity": "e_bc37387c3974",
+      "as": "Mills College"
+     }
+    ],
+    "time": {
+     "value": "1947",
+     "kind": "year",
+     "start": "1947-01-01",
+     "end": "1947-12-31",
+     "explicit": true
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "cronologia",
+    "unit": 99,
+    "char_start": 10244,
+    "char_end": 10381,
+    "sentence": "1947\nRecibe el título de \"Doctor Honoris Causa\" del Mills College, Oakland, California. En New Orleans se la declara \"Hija de la Ciudad\".",
+    "level": 1
+   }
+  },
+  {
+   "n": 20,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_ebacfa41994b"
+   ],
+   "notation": "recibir {sujeto: Gabriela Mistral, objeto: «los honores correspondientes»}, sep 1954",
+   "sources": [
+    "Gabriela Mistral (1889-1957)"
+   ],
+   "sentences": [
+    "1954\nSeptiembre. Mistral visita Chile con rango de invitada oficial del Gobierno de Carlos Ibáñez del Campo. Recibe los honores correspondientes, mientras el pueblo la aclama con entusiasmo."
+   ],
+   "statement": {
+    "id": "s_ebacfa41994b",
+    "tier": "periodo",
+    "predicate": "recibir",
+    "predicate_text": "Recibe",
+    "canonical": "p_d13ac57f4b47",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "objeto",
+      "literal": "los honores correspondientes"
+     }
+    ],
+    "time": {
+     "value": "1954-09",
+     "kind": "date",
+     "start": "1954-09-01",
+     "end": "1954-09-30",
+     "explicit": true
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "cronologia",
+    "unit": 108,
+    "char_start": 11697,
+    "char_end": 11887,
+    "sentence": "1954\nSeptiembre. Mistral visita Chile con rango de invitada oficial del Gobierno de Carlos Ibáñez del Campo. Recibe los honores correspondientes, mientras el pueblo la aclama con entusiasmo.",
+    "level": 1
+   }
+  },
+  {
+   "n": 21,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_3a566ed15813"
+   ],
+   "notation": "otorgar {sujeto: Gobierno de Chile, objeto: «una pensión especial», a: Gabriela Mistral}, nov 1956",
+   "sources": [
+    "Gabriela Mistral (1889-1957)"
+   ],
+   "sentences": [
+    "1956\nNoviembre. El Gobierno de Chile le otorga a Gabriela Mistral una pensión especial."
+   ],
+   "statement": {
+    "id": "s_3a566ed15813",
+    "tier": "periodo",
+    "predicate": "otorgar",
+    "predicate_text": "otorga",
+    "canonical": "p_10a906fe81e5",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e9601b223565",
+      "as": "Gobierno de Chile"
+     },
+     {
+      "role": "objeto",
+      "literal": "una pensión especial"
+     },
+     {
+      "role": "a",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     }
+    ],
+    "time": {
+     "value": "1956-11",
+     "kind": "date",
+     "start": "1956-11-01",
+     "end": "1956-11-30",
+     "explicit": true
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "cronologia",
+    "unit": 110,
+    "char_start": 12047,
+    "char_end": 12134,
+    "sentence": "1956\nNoviembre. El Gobierno de Chile le otorga a Gabriela Mistral una pensión especial.",
+    "level": 1
+   }
+  },
+  {
+   "n": 22,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_ec8ce150f405"
+   ],
+   "notation": "recibir el legado {sujeto: Biblioteca Nacional, de: Gabriela Mistral}, 2007",
+   "sources": [
+    "Revista Patrimonio Cultural (1995-2009)"
+   ],
+   "sentences": [
+    "2007\nLa Biblioteca Nacional recibe oficialmente el legado de Gabriela Mistral"
+   ],
+   "statement": {
+    "id": "s_ec8ce150f405",
+    "tier": "periodo",
+    "predicate": "recibir el legado",
+    "predicate_text": "recibe oficialmente el legado",
+    "canonical": "p_cbec76efeb34",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_9430b4d41b00",
+      "as": "Biblioteca Nacional"
+     },
+     {
+      "role": "de",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     }
+    ],
+    "time": {
+     "value": "2007",
+     "kind": "year",
+     "start": "2007-01-01",
+     "end": "2007-12-31",
+     "explicit": true
+    },
+    "stem": "Revista Patrimonio Cultural (1995-2009)",
+    "title": "Revista Patrimonio Cultural (1995-2009)",
+    "part": "cronologia",
+    "unit": 24,
+    "char_start": 770,
+    "char_end": 847,
+    "sentence": "2007\nLa Biblioteca Nacional recibe oficialmente el legado de Gabriela Mistral",
+    "level": 1
+   }
+  },
+  {
+   "n": 23,
+   "query": 0,
+   "level": 2,
+   "own": false,
+   "ids": [
+    "s_f8d5ec9d78c2"
+   ],
+   "notation": "componer {sujeto: Gabriela Mistral, objeto: Los sonetos de la muerte, en: Coquimbito, en: Los Andes}, 1913–1914",
+   "sources": [
+    "Gabriela Mistral (1889-1957)"
+   ],
+   "sentences": [
+    "Durante su residencia en Coquimbito, Los Andes, compuso los famosos \"Sonetos de la Muerte\", conjunto por el que obtuvo en septiembre de 1914 la más alta distinción en los Juegos Florales de ese año (Decap, Carlos. \"La poesía temprana de Mistral\". En Mistral, Gabriela. Obra reunida. Tomo IV. Poesía. Santiago de Chile: Ediciones Biblioteca Nacional, 2020, p. 22-23)."
+   ],
+   "statement": {
+    "id": "s_f8d5ec9d78c2",
+    "tier": "periodo",
+    "predicate": "componer",
+    "predicate_text": "compuso",
+    "canonical": "p_aab8b9a5945c",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_72452a14edcb",
+      "as": "Sonetos de la Muerte"
+     },
+     {
+      "role": "en",
+      "entity": "e_893677936e2b",
+      "as": "Coquimbito"
+     },
+     {
+      "role": "en",
+      "entity": "e_c6ec6ed2512b",
+      "as": "Los Andes"
+     }
+    ],
+    "time": {
+     "value": "1913/1914",
+     "kind": "period",
+     "start": "1913-01-01",
+     "end": "1914-12-31",
+     "explicit": false
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "presentacion",
+    "unit": 14,
+    "char_start": 3258,
+    "char_end": 3624,
+    "sentence": "Durante su residencia en Coquimbito, Los Andes, compuso los famosos \"Sonetos de la Muerte\", conjunto por el que obtuvo en septiembre de 1914 la más alta distinción en los Juegos Florales de ese año (Decap, Carlos. \"La poesía temprana de Mistral\". En Mistral, Gabriela. Obra reunida. Tomo IV. Poesía. Santiago de Chile: Ediciones Biblioteca Nacional, 2020, p. 22-23).",
+    "level": 2
+   }
+  },
+  {
+   "n": 24,
+   "query": 0,
+   "level": 2,
+   "own": false,
+   "ids": [
+    "s_3b2dec6b96f8"
+   ],
+   "notation": "remitir {sujeto: Gabriela Mistral, objeto: «un centenar de misivas», desde: Antofagasta, desde: Coquimbo, desde: Los Andes, desde: Talcahuano, desde: Concepción}, 1913–1922",
+   "sources": [
+    "Manuel Magallanes Moure (1878-1924)"
+   ],
+   "sentences": [
+    "En total, fueron un centenar de misivas, remitidas desde Antofagasta, Coquimbo, Los Andes, Talcahuano y Concepción y en las que Gabriela Mistral le confesó abiertamente su amor."
+   ],
+   "statement": {
+    "id": "s_3b2dec6b96f8",
+    "tier": "periodo",
+    "predicate": "remitir",
+    "predicate_text": "remitidas",
+    "canonical": "p_cb1982d30639",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "objeto",
+      "literal": "un centenar de misivas"
+     },
+     {
+      "role": "desde",
+      "entity": "e_c80e8496d266",
+      "as": "Antofagasta"
+     },
+     {
+      "role": "desde",
+      "entity": "e_fdf71a15e531",
+      "as": "Coquimbo"
+     },
+     {
+      "role": "desde",
+      "entity": "e_c6ec6ed2512b",
+      "as": "Los Andes"
+     },
+     {
+      "role": "desde",
+      "entity": "e_fee40b0fc102",
+      "as": "Talcahuano"
+     },
+     {
+      "role": "desde",
+      "entity": "e_b5bc408b341c",
+      "as": "Concepción"
+     }
+    ],
+    "time": {
+     "value": "1913/1922",
+     "kind": "period",
+     "start": "1913-01-01",
+     "end": "1922-12-31",
+     "explicit": false
+    },
+    "stem": "Manuel Magallanes Moure (1878-1924)",
+    "title": "Manuel Magallanes Moure (1878-1924)",
+    "part": "presentacion",
+    "unit": 9,
+    "char_start": 1612,
+    "char_end": 1789,
+    "sentence": "En total, fueron un centenar de misivas, remitidas desde Antofagasta, Coquimbo, Los Andes, Talcahuano y Concepción y en las que Gabriela Mistral le confesó abiertamente su amor.",
+    "level": 2
+   }
+  },
+  {
+   "n": 25,
+   "query": 0,
+   "level": 2,
+   "own": false,
+   "ids": [
+    "s_909ce26c11ec"
+   ],
+   "notation": "confesar {sujeto: Gabriela Mistral, objeto: «su amor», a: Manuel Magallanes Moure}, 1913–1922",
+   "sources": [
+    "Manuel Magallanes Moure (1878-1924)"
+   ],
+   "sentences": [
+    "En total, fueron un centenar de misivas, remitidas desde Antofagasta, Coquimbo, Los Andes, Talcahuano y Concepción y en las que Gabriela Mistral le confesó abiertamente su amor."
+   ],
+   "statement": {
+    "id": "s_909ce26c11ec",
+    "tier": "periodo",
+    "predicate": "confesar",
+    "predicate_text": "confesó",
+    "canonical": "p_9bea91b2c00f",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "objeto",
+      "literal": "su amor"
+     },
+     {
+      "role": "a",
+      "entity": "e_f2e1dd0f9d9e",
+      "as": "Manuel Magallanes Moure"
+     }
+    ],
+    "time": {
+     "value": "1913/1922",
+     "kind": "period",
+     "start": "1913-01-01",
+     "end": "1922-12-31",
+     "explicit": false
+    },
+    "stem": "Manuel Magallanes Moure (1878-1924)",
+    "title": "Manuel Magallanes Moure (1878-1924)",
+    "part": "presentacion",
+    "unit": 9,
+    "char_start": 1612,
+    "char_end": 1789,
+    "sentence": "En total, fueron un centenar de misivas, remitidas desde Antofagasta, Coquimbo, Los Andes, Talcahuano y Concepción y en las que Gabriela Mistral le confesó abiertamente su amor.",
+    "level": 2
+   }
+  },
+  {
+   "n": 26,
+   "query": 0,
+   "level": 2,
+   "own": false,
+   "ids": [
+    "s_888f5d2f900f"
+   ],
+   "notation": "alcanzar {sujeto: Gabriela Mistral, objeto: «el primer premio», por: Los sonetos de la muerte}, 1914",
+   "sources": [
+    "Manuel Magallanes Moure (1878-1924)"
+   ],
+   "sentences": [
+    "Fue invitado a formar parte del proyecto Selva Lírica, una antología que reunió a los mejores poetas del periodo, y en 1914, fue convocado como jurado para el certamen Los Juegos Florales, donde Gabriela Mistral alcanzó el primer premio por \"Los sonetos de la muerte\"."
+   ],
+   "statement": {
+    "id": "s_888f5d2f900f",
+    "tier": "periodo",
+    "predicate": "alcanzar",
+    "predicate_text": "alcanzó",
+    "canonical": "p_200c777a2613",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "objeto",
+      "literal": "el primer premio"
+     },
+     {
+      "role": "por",
+      "entity": "e_72452a14edcb",
+      "as": "Los sonetos de la muerte"
+     }
+    ],
+    "time": {
+     "value": "1914",
+     "kind": "year",
+     "start": "1914-01-01",
+     "end": "1914-12-31",
+     "explicit": true
+    },
+    "stem": "Manuel Magallanes Moure (1878-1924)",
+    "title": "Manuel Magallanes Moure (1878-1924)",
+    "part": "presentacion",
+    "unit": 7,
+    "char_start": 1217,
+    "char_end": 1485,
+    "sentence": "Fue invitado a formar parte del proyecto Selva Lírica, una antología que reunió a los mejores poetas del periodo, y en 1914, fue convocado como jurado para el certamen Los Juegos Florales, donde Gabriela Mistral alcanzó el primer premio por \"Los sonetos de la muerte\".",
+    "level": 2
+   }
+  },
+  {
+   "n": 27,
+   "query": 0,
+   "level": 2,
+   "own": false,
+   "ids": [
+    "s_0395c49255f6"
+   ],
+   "notation": "promover {sujeto: «círculos literarios de distintos países», objeto: Gabriela Mistral, para: Premio Nobel de Literatura}, 1930–1939",
+   "sources": [
+    "Gabriela Mistral (1889-1957)"
+   ],
+   "sentences": [
+    "A finales de la década de 1930, círculos literarios de distintos países comenzaron a promover a Gabriela Mistral para el Premio Nobel de Literatura."
+   ],
+   "statement": {
+    "id": "s_0395c49255f6",
+    "tier": "periodo",
+    "predicate": "promover",
+    "predicate_text": "comenzaron a promover a Gabriela Mistral para el Premio Nobel de Literatura",
+    "canonical": "p_39bc8cf7fa2d",
+    "args": [
+     {
+      "role": "sujeto",
+      "literal": "círculos literarios de distintos países"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "para",
+      "entity": "e_caccfca4715c",
+      "as": "Premio Nobel de Literatura"
+     }
+    ],
+    "time": {
+     "value": "1930/1939",
+     "kind": "period",
+     "start": "1930-01-01",
+     "end": "1939-12-31",
+     "explicit": false
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "presentacion",
+    "unit": 26,
+    "char_start": 5607,
+    "char_end": 5755,
+    "sentence": "A finales de la década de 1930, círculos literarios de distintos países comenzaron a promover a Gabriela Mistral para el Premio Nobel de Literatura.",
+    "level": 2
+   }
+  },
+  {
+   "n": 28,
+   "query": 0,
+   "level": 2,
+   "own": false,
+   "ids": [
+    "s_a54adb95d03e"
+   ],
+   "notation": "asumir como cónsul {sujeto: Gabriela Mistral, de: Chile, en: Niza, en: Francia}, 1939",
+   "sources": [
+    "Gabriela Mistral (1889-1957)"
+   ],
+   "sentences": [
+    "1939\nMistral asume como cónsul de Chile en Niza, Francia. Este año surge el interés de presentar a Gabriela Mistral como candidata al Premio Nobel de Literatura. Encabeza esta iniciativa la escritora ecuatoriana Adelaida Velasco Galdós."
+   ],
+   "statement": {
+    "id": "s_a54adb95d03e",
+    "tier": "periodo",
+    "predicate": "asumir como cónsul",
+    "predicate_text": "asume como cónsul de Chile",
+    "canonical": "p_d950a9c50da3",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "de",
+      "entity": "e_65051a2c090a",
+      "as": "Chile"
+     },
+     {
+      "role": "en",
+      "entity": "e_a559aa8333f8",
+      "as": "Niza"
+     },
+     {
+      "role": "en",
+      "entity": "e_a52fa11e6e12",
+      "as": "Francia"
+     }
+    ],
+    "time": {
+     "value": "1939",
+     "kind": "year",
+     "start": "1939-01-01",
+     "end": "1939-12-31",
+     "explicit": true
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "cronologia",
+    "unit": 88,
+    "char_start": 8478,
+    "char_end": 8714,
+    "sentence": "1939\nMistral asume como cónsul de Chile en Niza, Francia. Este año surge el interés de presentar a Gabriela Mistral como candidata al Premio Nobel de Literatura. Encabeza esta iniciativa la escritora ecuatoriana Adelaida Velasco Galdós.",
+    "level": 2
+   }
+  },
+  {
+   "n": 29,
+   "query": 0,
+   "level": 2,
+   "own": false,
+   "ids": [
+    "s_b9a0e7e25807"
+   ],
+   "notation": "surgir el interés de presentar {a: Gabriela Mistral, como: «candidata», a: Premio Nobel de Literatura}, 1939",
+   "sources": [
+    "Gabriela Mistral (1889-1957)"
+   ],
+   "sentences": [
+    "1939\nMistral asume como cónsul de Chile en Niza, Francia. Este año surge el interés de presentar a Gabriela Mistral como candidata al Premio Nobel de Literatura. Encabeza esta iniciativa la escritora ecuatoriana Adelaida Velasco Galdós."
+   ],
+   "statement": {
+    "id": "s_b9a0e7e25807",
+    "tier": "periodo",
+    "predicate": "surgir el interés de presentar",
+    "predicate_text": "surge el interés de presentar a Gabriela Mistral como candidata al Premio Nobel de Literatura",
+    "canonical": "p_a61df78e6197",
+    "args": [
+     {
+      "role": "a",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "como",
+      "literal": "candidata"
+     },
+     {
+      "role": "a",
+      "entity": "e_caccfca4715c",
+      "as": "Premio Nobel de Literatura"
+     }
+    ],
+    "time": {
+     "value": "1939",
+     "kind": "year",
+     "start": "1939-01-01",
+     "end": "1939-12-31",
+     "explicit": true
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "cronologia",
+    "unit": 88,
+    "char_start": 8478,
+    "char_end": 8714,
+    "sentence": "1939\nMistral asume como cónsul de Chile en Niza, Francia. Este año surge el interés de presentar a Gabriela Mistral como candidata al Premio Nobel de Literatura. Encabeza esta iniciativa la escritora ecuatoriana Adelaida Velasco Galdós.",
+    "level": 2
+   }
+  },
+  {
+   "n": 30,
+   "query": 0,
+   "level": 2,
+   "own": false,
+   "ids": [
+    "s_13064986c6f0"
+   ],
+   "notation": "promover el otorgamiento {sujeto: Pedro Aguirre Cerda, de: Premio Nobel de Literatura, a: Gabriela Mistral}, 1939",
+   "sources": [
+    "Pedro Aguirre Cerda (1879-1941)"
+   ],
+   "sentences": [
+    "En 1939 promovió el otorgamiento del Premio Nobel de Literatura a Gabriela Mistral, con quien lo unía una estrecha amistad, aunque ésta recién lo obtuvo en 1945."
+   ],
+   "statement": {
+    "id": "s_13064986c6f0",
+    "tier": "periodo",
+    "predicate": "promover el otorgamiento",
+    "predicate_text": "promovió el otorgamiento",
+    "canonical": "p_33e4f14dfdcc",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     },
+     {
+      "role": "de",
+      "entity": "e_caccfca4715c",
+      "as": "Premio Nobel de Literatura"
+     },
+     {
+      "role": "a",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     }
+    ],
+    "time": {
+     "value": "1939",
+     "kind": "year",
+     "start": "1939-01-01",
+     "end": "1939-12-31",
+     "explicit": true
+    },
+    "stem": "Pedro Aguirre Cerda (1879-1941)",
+    "title": "Pedro Aguirre Cerda (1879-1941)",
+    "part": "presentacion",
+    "unit": 15,
+    "char_start": 3488,
+    "char_end": 3649,
+    "sentence": "En 1939 promovió el otorgamiento del Premio Nobel de Literatura a Gabriela Mistral, con quien lo unía una estrecha amistad, aunque ésta recién lo obtuvo en 1945.",
+    "level": 2
+   }
+  },
+  {
+   "n": 31,
+   "query": 0,
+   "level": 2,
+   "own": false,
+   "ids": [
+    "s_7862946fc266"
+   ],
+   "notation": "unir {sujeto: «una estrecha amistad», objeto: Pedro Aguirre Cerda, con: Gabriela Mistral}, 1939–1941",
+   "sources": [
+    "Pedro Aguirre Cerda (1879-1941)"
+   ],
+   "sentences": [
+    "En 1939 promovió el otorgamiento del Premio Nobel de Literatura a Gabriela Mistral, con quien lo unía una estrecha amistad, aunque ésta recién lo obtuvo en 1945."
+   ],
+   "statement": {
+    "id": "s_7862946fc266",
+    "tier": "periodo",
+    "predicate": "unir",
+    "predicate_text": "lo unía una estrecha amistad",
+    "canonical": "p_700a8971de44",
+    "args": [
+     {
+      "role": "sujeto",
+      "literal": "una estrecha amistad"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     },
+     {
+      "role": "con",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     }
+    ],
+    "time": {
+     "value": "1939/1941",
+     "kind": "period",
+     "start": "1939-01-01",
+     "end": "1941-12-31",
+     "explicit": false
+    },
+    "stem": "Pedro Aguirre Cerda (1879-1941)",
+    "title": "Pedro Aguirre Cerda (1879-1941)",
+    "part": "presentacion",
+    "unit": 15,
+    "char_start": 3488,
+    "char_end": 3649,
+    "sentence": "En 1939 promovió el otorgamiento del Premio Nobel de Literatura a Gabriela Mistral, con quien lo unía una estrecha amistad, aunque ésta recién lo obtuvo en 1945.",
+    "level": 2
+   }
+  },
+  {
+   "n": 32,
+   "query": 0,
+   "level": 2,
+   "own": false,
+   "ids": [
+    "s_3ba1c1d63868"
+   ],
+   "notation": "trabajar como reportero del encuentro {sujeto: Marcos Chamudes, entre: Presidente Truman, entre: Gabriela Mistral}, oct 1945",
+   "sources": [
+    "Marcos Chamudes Reitich (1907-1989)"
+   ],
+   "sentences": [
+    "1945\nOctubre. Se traslada a Washington. Trabaja como reportero del encuentro entre el Presidente Truman y la premio Nobel de Literatura, Gabriela Mistral"
+   ],
+   "statement": {
+    "id": "s_3ba1c1d63868",
+    "tier": "periodo",
+    "predicate": "trabajar como reportero del encuentro",
+    "predicate_text": "Trabaja como reportero del encuentro",
+    "canonical": "p_1fe8ad009268",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_c41b1ee76bb7",
+      "as": "Marcos Chamudes Reitich"
+     },
+     {
+      "role": "entre",
+      "entity": "e_9d51fda52eff",
+      "as": "Presidente Truman"
+     },
+     {
+      "role": "entre",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     }
+    ],
+    "time": {
+     "value": "1945-10",
+     "kind": "date",
+     "start": "1945-10-01",
+     "end": "1945-10-31",
+     "explicit": true
+    },
+    "stem": "Marcos Chamudes Reitich (1907-1989)",
+    "title": "Marcos Chamudes Reitich (1907-1989)",
+    "part": "cronologia",
+    "unit": 26,
+    "char_start": 706,
+    "char_end": 859,
+    "sentence": "1945\nOctubre. Se traslada a Washington. Trabaja como reportero del encuentro entre el Presidente Truman y la premio Nobel de Literatura, Gabriela Mistral",
+    "level": 2
+   }
+  },
+  {
+   "n": 33,
+   "query": 0,
+   "level": 2,
+   "own": false,
+   "ids": [
+    "s_2f54bf9dbe33"
+   ],
+   "notation": "embarcarse {sujeto: Gabriela Mistral, en: vapor Ecuador, a: Estocolmo}, 18 nov 1945",
+   "sources": [
+    "Gabriela Mistral (1889-1957)"
+   ],
+   "sentences": [
+    "1945\n15 de noviembre. Mistral recibe, en Petrópolis, la noticia de que le ha sido otorgado el Premio Nobel de Literatura. Tiene 56 años de edad. El día 18 de este mes se embarca para Estocolmo en el vapor sueco Ecuador."
+   ],
+   "statement": {
+    "id": "s_2f54bf9dbe33",
+    "tier": "periodo",
+    "predicate": "embarcarse",
+    "predicate_text": "se embarca",
+    "canonical": "p_3ce867c1d2a0",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "en",
+      "entity": "e_d39948c294a4",
+      "as": "vapor Ecuador"
+     },
+     {
+      "role": "a",
+      "entity": "e_65be424244f4",
+      "as": "Estocolmo"
+     }
+    ],
+    "time": {
+     "value": "1945-11-18",
+     "kind": "date",
+     "start": "1945-11-18",
+     "end": "1945-11-18",
+     "explicit": true
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "cronologia",
+    "unit": 95,
+    "char_start": 9457,
+    "char_end": 9676,
+    "sentence": "1945\n15 de noviembre. Mistral recibe, en Petrópolis, la noticia de que le ha sido otorgado el Premio Nobel de Literatura. Tiene 56 años de edad. El día 18 de este mes se embarca para Estocolmo en el vapor sueco Ecuador.",
+    "level": 2
+   }
+  },
+  {
+   "n": 34,
+   "query": 0,
+   "level": 2,
+   "own": false,
+   "ids": [
+    "s_c610d55c8faf"
+   ],
+   "notation": "ser huésped oficial {sujeto: Gabriela Mistral, de: Francia, de: Italia, de: Gran Bretaña}, 1946",
+   "sources": [
+    "Gabriela Mistral (1889-1957)"
+   ],
+   "sentences": [
+    "1946\nHuésped oficial de Francia, Italia y Gran Bretaña. En París se le otorga el grado correspondiente de la \"Legion d'honneur\". En Italia recibe el grado de \"Doctor Honoris Causa\" de la Universidad de Florencia."
+   ],
+   "statement": {
+    "id": "s_c610d55c8faf",
+    "tier": "periodo",
+    "predicate": "ser huésped oficial",
+    "predicate_text": "",
+    "canonical": "p_22a25d050084",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "de",
+      "entity": "e_a52fa11e6e12",
+      "as": "Francia"
+     },
+     {
+      "role": "de",
+      "entity": "e_1587550325d9",
+      "as": "Italia"
+     },
+     {
+      "role": "de",
+      "entity": "e_20ec3ada1b11",
+      "as": "Gran Bretaña"
+     }
+    ],
+    "time": {
+     "value": "1946",
+     "kind": "year",
+     "start": "1946-01-01",
+     "end": "1946-12-31",
+     "explicit": true
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "cronologia",
+    "unit": 97,
+    "char_start": 9861,
+    "char_end": 10073,
+    "sentence": "1946\nHuésped oficial de Francia, Italia y Gran Bretaña. En París se le otorga el grado correspondiente de la \"Legion d'honneur\". En Italia recibe el grado de \"Doctor Honoris Causa\" de la Universidad de Florencia.",
+    "level": 2
+   }
+  },
+  {
+   "n": 35,
+   "query": 0,
+   "level": 2,
+   "own": false,
+   "ids": [
+    "s_1fe42891ccf0"
+   ],
+   "notation": "ser promotora {sujeto: Gabriela Mistral, de: Tótila Albert, junto a: Claudio Arrau, en: Nueva York}, 1947–1949",
+   "sources": [
+    "Tótila Albert Schneider (1892-1967)"
+   ],
+   "sentences": [
+    "Gabriela Mistral (1889-1957), sin conocer al artista en persona, publicó el comentario \"La escultura de Tótila Albert\" en la revista Atenea de la Universidad de Concepción y más tarde sería, junto al pianista Claudio Arrau (1903-1991), una de sus promotoras más fervientes durante su permanencia en la ciudad de Nueva York, entre 1947 y 1949."
+   ],
+   "statement": {
+    "id": "s_1fe42891ccf0",
+    "tier": "periodo",
+    "predicate": "ser promotora",
+    "predicate_text": "sería",
+    "canonical": "p_7c0255c8de15",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "de",
+      "entity": "e_9675f7d19f70",
+      "as": "Tótila Albert Schneider"
+     },
+     {
+      "role": "junto a",
+      "entity": "e_48833b28f380",
+      "as": "Claudio Arrau"
+     },
+     {
+      "role": "en",
+      "entity": "e_6da0b455f128",
+      "as": "Nueva York"
+     }
+    ],
+    "time": {
+     "value": "1947/1949",
+     "kind": "period",
+     "start": "1947-01-01",
+     "end": "1949-12-31",
+     "explicit": true
+    },
+    "stem": "Tótila Albert Schneider (1892-1967)",
+    "title": "Tótila Albert Schneider (1892-1967)",
+    "part": "presentacion",
+    "unit": 9,
+    "char_start": 1345,
+    "char_end": 1687,
+    "sentence": "Gabriela Mistral (1889-1957), sin conocer al artista en persona, publicó el comentario \"La escultura de Tótila Albert\" en la revista Atenea de la Universidad de Concepción y más tarde sería, junto al pianista Claudio Arrau (1903-1991), una de sus promotoras más fervientes durante su permanencia en la ciudad de Nueva York, entre 1947 y 1949.",
+    "level": 2
+   }
+  },
+  {
+   "n": 36,
+   "query": 0,
+   "level": 2,
+   "own": false,
+   "ids": [
+    "s_c98a58122603"
+   ],
+   "notation": "residir {sujeto: Gabriela Mistral, en: Rapallo}, 1951",
+   "sources": [
+    "Gabriela Mistral (1889-1957)"
+   ],
+   "sentences": [
+    "1951\nEn Chile, se le otorga el Premio Nacional de Literatura a Gabriela Mistral, quien reside en Rapallo, Italia."
+   ],
+   "statement": {
+    "id": "s_c98a58122603",
+    "tier": "periodo",
+    "predicate": "residir",
+    "predicate_text": "reside",
+    "canonical": "p_9cf19ded9b2f",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "en",
+      "entity": "e_d0a73e900093",
+      "as": "Rapallo"
+     }
+    ],
+    "time": {
+     "value": "1951",
+     "kind": "year",
+     "start": "1951-01-01",
+     "end": "1951-12-31",
+     "explicit": true
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "cronologia",
+    "unit": 104,
+    "char_start": 11060,
+    "char_end": 11173,
+    "sentence": "1951\nEn Chile, se le otorga el Premio Nacional de Literatura a Gabriela Mistral, quien reside en Rapallo, Italia.",
+    "level": 2
+   }
+  },
+  {
+   "n": 37,
+   "query": 0,
+   "level": 2,
+   "own": false,
+   "ids": [
+    "s_1f9b1cefa9b8"
+   ],
+   "notation": "visitar {sujeto: Gabriela Mistral, objeto: Chile, atributo: «invitada oficial», de: segundo gobierno de Ibáñez}, sep 1954",
+   "sources": [
+    "Gabriela Mistral (1889-1957)"
+   ],
+   "sentences": [
+    "1954\nSeptiembre. Mistral visita Chile con rango de invitada oficial del Gobierno de Carlos Ibáñez del Campo. Recibe los honores correspondientes, mientras el pueblo la aclama con entusiasmo."
+   ],
+   "statement": {
+    "id": "s_1f9b1cefa9b8",
+    "tier": "periodo",
+    "predicate": "visitar",
+    "predicate_text": "visita",
+    "canonical": "p_3e0b9f965850",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_65051a2c090a",
+      "as": "Chile"
+     },
+     {
+      "role": "atributo",
+      "literal": "invitada oficial"
+     },
+     {
+      "role": "de",
+      "entity": "e_04b8723a154d",
+      "as": "Gobierno de Carlos Ibáñez del Campo"
+     }
+    ],
+    "time": {
+     "value": "1954-09",
+     "kind": "date",
+     "start": "1954-09-01",
+     "end": "1954-09-30",
+     "explicit": true
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "cronologia",
+    "unit": 108,
+    "char_start": 11697,
+    "char_end": 11887,
+    "sentence": "1954\nSeptiembre. Mistral visita Chile con rango de invitada oficial del Gobierno de Carlos Ibáñez del Campo. Recibe los honores correspondientes, mientras el pueblo la aclama con entusiasmo.",
+    "level": 2
+   }
+  },
+  {
+   "n": 38,
+   "query": 0,
+   "level": 2,
+   "own": false,
+   "ids": [
+    "s_658fffd21d2c"
+   ],
+   "notation": "aclamar {sujeto: «el pueblo», objeto: Gabriela Mistral}, sep 1954",
+   "sources": [
+    "Gabriela Mistral (1889-1957)"
+   ],
+   "sentences": [
+    "1954\nSeptiembre. Mistral visita Chile con rango de invitada oficial del Gobierno de Carlos Ibáñez del Campo. Recibe los honores correspondientes, mientras el pueblo la aclama con entusiasmo."
+   ],
+   "statement": {
+    "id": "s_658fffd21d2c",
+    "tier": "periodo",
+    "predicate": "aclamar",
+    "predicate_text": "la aclama",
+    "canonical": "p_259d2ead11c7",
+    "args": [
+     {
+      "role": "sujeto",
+      "literal": "el pueblo"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     }
+    ],
+    "time": {
+     "value": "1954-09",
+     "kind": "date",
+     "start": "1954-09-01",
+     "end": "1954-09-30",
+     "explicit": true
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "cronologia",
+    "unit": 108,
+    "char_start": 11697,
+    "char_end": 11887,
+    "sentence": "1954\nSeptiembre. Mistral visita Chile con rango de invitada oficial del Gobierno de Carlos Ibáñez del Campo. Recibe los honores correspondientes, mientras el pueblo la aclama con entusiasmo.",
+    "level": 2
+   }
+  },
+  {
+   "n": 39,
+   "query": 0,
+   "level": 2,
+   "own": false,
+   "ids": [
+    "s_3e0a5911ba23"
+   ],
+   "notation": "alzar una petición de indulto {sujeto: Gabriela Mistral, de: María Carolina Geel, desde: Nueva York}, 14 sep 1956",
+   "sources": [
+    "María Carolina Geel (1913-1996)"
+   ],
+   "sentences": [
+    "1956\n14 de septiembre. Gabriela Mistral desde Nueva York alza una petición de indulto para María Carolina Geel. El Presidente Ibañez lo concede y esta escritora queda en libertad"
+   ],
+   "statement": {
+    "id": "s_3e0a5911ba23",
+    "tier": "periodo",
+    "predicate": "alzar una petición de indulto",
+    "predicate_text": "alza una petición de indulto",
+    "canonical": "p_74240e0ddfdc",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "de",
+      "entity": "e_86b198a81d80",
+      "as": "Georgina Silva Jiménez"
+     },
+     {
+      "role": "desde",
+      "entity": "e_6da0b455f128",
+      "as": "Nueva York"
+     }
+    ],
+    "time": {
+     "value": "1956-09-14",
+     "kind": "date",
+     "start": "1956-09-14",
+     "end": "1956-09-14",
+     "explicit": true
+    },
+    "stem": "María Carolina Geel (1913-1996)",
+    "title": "María Carolina Geel (1913-1996)",
+    "part": "cronologia",
+    "unit": 24,
+    "char_start": 661,
+    "char_end": 839,
+    "sentence": "1956\n14 de septiembre. Gabriela Mistral desde Nueva York alza una petición de indulto para María Carolina Geel. El Presidente Ibañez lo concede y esta escritora queda en libertad",
+    "level": 2
+   }
+  },
+  {
+   "n": 40,
+   "query": 0,
+   "level": 2,
+   "own": false,
+   "ids": [
+    "s_acd84ba99af2"
+   ],
+   "notation": "pedir el indulto presidencial {sujeto: Gabriela Mistral, para: María Carolina Geel, desde: Nueva York}, 1956",
+   "sources": [
+    "María Carolina Geel (1913-1996)"
+   ],
+   "sentences": [
+    "María Carolina Geel no cumplió la totalidad de su sentencia debido a la intervención de Gabriela Mistral, quien desde Nueva York, pidió el indulto presidencial para ella, el cual fue concedido por Carlos Ibáñez del Campo."
+   ],
+   "statement": {
+    "id": "s_acd84ba99af2",
+    "tier": "periodo",
+    "predicate": "pedir el indulto presidencial",
+    "predicate_text": "pidió",
+    "canonical": "p_74240e0ddfdc",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "para",
+      "entity": "e_86b198a81d80",
+      "as": "Georgina Silva Jiménez"
+     },
+     {
+      "role": "desde",
+      "entity": "e_6da0b455f128",
+      "as": "Nueva York"
+     }
+    ],
+    "time": {
+     "value": "1956",
+     "kind": "year",
+     "start": "1956-01-01",
+     "end": "1956-12-31",
+     "explicit": false
+    },
+    "stem": "María Carolina Geel (1913-1996)",
+    "title": "María Carolina Geel (1913-1996)",
+    "part": "presentacion",
+    "unit": 16,
+    "char_start": 2624,
+    "char_end": 2845,
+    "sentence": "María Carolina Geel no cumplió la totalidad de su sentencia debido a la intervención de Gabriela Mistral, quien desde Nueva York, pidió el indulto presidencial para ella, el cual fue concedido por Carlos Ibáñez del Campo.",
+    "level": 2
+   }
+  }
+ ],
+ "seconds": 2.99,
+ "cost": 0.00040663504000000003,
+ "id": "hecho-6",
+ "kind": "hecho, forma coloquial"
+}

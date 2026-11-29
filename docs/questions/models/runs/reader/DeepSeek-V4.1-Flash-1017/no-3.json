@@ -1,0 +1,15 @@
+{
+ "id": "no-3",
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "Bernardo O'Higgins"
+  ],
+  "desde": null,
+  "hasta": null,
+  "tipo": "hecho"
+ },
+ "seconds": 0.85,
+ "cost": 2.3833599999999998e-05,
+ "calls": 1
+}

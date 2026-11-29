@@ -1,0 +1,199 @@
+{
+ "id": "amb-2",
+ "kind": "modelo",
+ "plans": [
+  {
+   "consultas": [
+    {
+     "entidades": [
+      {
+       "id": "E1",
+       "rol": "objeto"
+      }
+     ],
+     "modo": "cualquiera",
+     "predicados": [
+      "elegir"
+     ],
+     "desde": null,
+     "hasta": null,
+     "palabras": "",
+     "tipo_participante": null
+    }
+   ],
+   "ver_antes": false
+  }
+ ],
+ "failed": null,
+ "queries": [
+  {
+   "label": "C1",
+   "ownLevel": 0,
+   "read": 42,
+   "ownRows": 12,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Salvador Allende (objeto) · «elegir»",
+     "url": "e=e_b9ea386d3944~objeto&p=p_06e58c40c3f4",
+     "total": 18,
+     "minisites": 11
+    },
+    {
+     "name": "sin fijar los roles",
+     "title": "Salvador Allende · «elegir»",
+     "url": "e=e_b9ea386d3944&p=p_06e58c40c3f4",
+     "total": 18,
+     "minisites": 11
+    },
+    {
+     "name": "todo lo de estas entidades",
+     "title": "Salvador Allende",
+     "url": "e=e_b9ea386d3944",
+     "total": 151,
+     "minisites": 53
+    }
+   ]
+  }
+ ],
+ "read": [
+  [
+   "s_f0bc099cb15d",
+   "s_4f0b9502d9ee"
+  ],
+  [
+   "s_8bd43def711f"
+  ],
+  [
+   "s_cf016fb32e5c"
+  ],
+  [
+   "s_87af39416491"
+  ],
+  [
+   "s_496bf5f4f69a"
+  ],
+  [
+   "s_ccfbd2753579"
+  ],
+  [
+   "s_eb2be0afd79d"
+  ],
+  [
+   "s_0163749edcb4"
+  ],
+  [
+   "s_630daa330519",
+   "s_e9fa284bf010"
+  ],
+  [
+   "s_88a78dbe1307"
+  ],
+  [
+   "s_60b36133df73",
+   "s_ff5253ec0558",
+   "s_07e142d0697a",
+   "s_e950e1818cde",
+   "s_8afc57a83b53"
+  ],
+  [
+   "s_ef4bf37cf342"
+  ],
+  [
+   "s_e35c6bdf5cc7"
+  ],
+  [
+   "s_a060048d909b"
+  ],
+  [
+   "s_e0b16334437d"
+  ],
+  [
+   "s_d8476d5a50b5"
+  ],
+  [
+   "s_2ba9a9c2c6f7"
+  ],
+  [
+   "s_ae9f7f8859bf"
+  ],
+  [
+   "s_69db895b3d45"
+  ],
+  [
+   "s_fabaccd72714"
+  ],
+  [
+   "s_45ad7f6dbff8"
+  ],
+  [
+   "s_19b81aa5da1a"
+  ],
+  [
+   "s_92587f568d98",
+   "s_4b9dd687875c"
+  ],
+  [
+   "s_92867058ac02"
+  ],
+  [
+   "s_cce9c71f5a3a"
+  ],
+  [
+   "s_9b904a17b8c1"
+  ],
+  [
+   "s_129f755fd104"
+  ],
+  [
+   "s_a6301a4fd527"
+  ],
+  [
+   "s_559cfc655a91"
+  ],
+  [
+   "s_e24889af61b1"
+  ],
+  [
+   "s_c8b1dcf23e12"
+  ],
+  [
+   "s_068922b7c0dc"
+  ],
+  [
+   "s_df73dda11e17"
+  ],
+  [
+   "s_dcec5ecb2bda"
+  ],
+  [
+   "s_d3d9d2142175"
+  ],
+  [
+   "s_dd23fbe97c20"
+  ],
+  [
+   "s_6c1a00680835"
+  ],
+  [
+   "s_32a9de131dd1"
+  ],
+  [
+   "s_0ec3733e8a91"
+  ],
+  [
+   "s_1f662d13f269"
+  ],
+  [
+   "s_2406768d25f0"
+  ],
+  [
+   "s_6a4eeb1830e4"
+  ]
+ ],
+ "own": 12,
+ "seconds": 0.83,
+ "cost": 0.00015781199999999999,
+ "calls": 1,
+ "tokens_out": 74
+}

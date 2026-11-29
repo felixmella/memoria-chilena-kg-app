@@ -1,0 +1,196 @@
+{
+ "id": "causa-1",
+ "kind": "modelo",
+ "plans": [
+  {
+   "consultas": [
+    {
+     "entidades": [
+      {
+       "id": "E1",
+       "rol": null
+      }
+     ],
+     "modo": "todas",
+     "predicados": [
+      "estallar",
+      "desatarse",
+      "desencadenar",
+      "provocar",
+      "generar",
+      "producir",
+      "derivar",
+      "desembocar",
+      "deberse a",
+      "originar"
+     ],
+     "desde": null,
+     "hasta": null,
+     "palabras": "",
+     "tipo_participante": null
+    }
+   ],
+   "ver_antes": false
+  }
+ ],
+ "failed": null,
+ "queries": [
+  {
+   "label": "C1",
+   "ownLevel": 0,
+   "read": 41,
+   "ownRows": 11,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Guerra Civil de 1891 · «producir» o «provocar» o «estallar» o «generar» o «derivar» o «desencadenar» …",
+     "url": "e=e_e334c8960e7a&p=p_be08bcede508&p=p_0ff9c1b950df&p=p_01777eb771f2&p=p_d458b7543e5d&p=p_d81af6fe9f4c&p=p_787bbaea75c2&p=p_1beeb95c9c84&p=p_eb7a22fb3353",
+     "total": 15,
+     "minisites": 15
+    },
+    {
+     "name": "todo lo de estas entidades",
+     "title": "Guerra Civil de 1891",
+     "url": "e=e_e334c8960e7a",
+     "total": 67,
+     "minisites": 37
+    }
+   ]
+  }
+ ],
+ "read": [
+  [
+   "s_7943ee0852a5"
+  ],
+  [
+   "s_ae0a6cd3902e",
+   "s_d2b1df3242d6",
+   "s_7eb81e979054",
+   "s_bae1eeb08954"
+  ],
+  [
+   "s_2d6fd11679f8"
+  ],
+  [
+   "s_c6a414c7f130"
+  ],
+  [
+   "s_f07bd60cbc08"
+  ],
+  [
+   "s_455120105ab6",
+   "s_edebcd962d01"
+  ],
+  [
+   "s_b085278316a6"
+  ],
+  [
+   "s_602c7018ba07"
+  ],
+  [
+   "s_08a7c36b3846"
+  ],
+  [
+   "s_bc9a2ad26058"
+  ],
+  [
+   "s_d99c3908af29"
+  ],
+  [
+   "s_a6f611317b87"
+  ],
+  [
+   "s_0d8475dc34b1"
+  ],
+  [
+   "s_1e7d595590da"
+  ],
+  [
+   "s_b1ad8d8ca01c"
+  ],
+  [
+   "s_59c9a2cb155d"
+  ],
+  [
+   "s_d2559e79b252"
+  ],
+  [
+   "s_de7d5339d635"
+  ],
+  [
+   "s_164c5291f5a9"
+  ],
+  [
+   "s_69a09944dd42"
+  ],
+  [
+   "s_978499dca226"
+  ],
+  [
+   "s_d6edc8741d73"
+  ],
+  [
+   "s_ea6515d092bb"
+  ],
+  [
+   "s_4a1c0aef304b",
+   "s_1662874dc8fa"
+  ],
+  [
+   "s_b51727a0d1d9"
+  ],
+  [
+   "s_0efe5d5864c9"
+  ],
+  [
+   "s_5ece457b5589"
+  ],
+  [
+   "s_6bcf0372191e"
+  ],
+  [
+   "s_68e789c9117c"
+  ],
+  [
+   "s_2f805136b7dc"
+  ],
+  [
+   "s_fa74fa566671"
+  ],
+  [
+   "s_bc41b28d8701"
+  ],
+  [
+   "s_d91f3af8665e"
+  ],
+  [
+   "s_a72551b19f1c"
+  ],
+  [
+   "s_5dca838c3de9"
+  ],
+  [
+   "s_9173b276367e"
+  ],
+  [
+   "s_fe6b579e060b"
+  ],
+  [
+   "s_55a90ba048c9"
+  ],
+  [
+   "s_afa33a684f99"
+  ],
+  [
+   "s_81f9ff50089c"
+  ],
+  [
+   "s_2a6d09ea0206"
+  ]
+ ],
+ "own": 11,
+ "seconds": 1.09,
+ "cost": 0.00010197488000000002,
+ "calls": 1,
+ "tokens_out": 121
+}

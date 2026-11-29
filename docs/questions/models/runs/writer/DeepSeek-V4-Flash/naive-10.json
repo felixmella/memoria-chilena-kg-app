@@ -1,0 +1,82 @@
+{
+ "id": "naive-10",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "El pueblo mapuche habitó desde el valle de Aconcagua hasta Chiloé y las zonas cordilleranas [7][120]. En el siglo XVI fueron descritos como «amistosos» en Aconcagua [7], pero ofrecieron una «encarnizada resistencia» a la dominación española [4], destruyendo ciudades como La Serena, Concepción y Valdivia [9][15][27]. Tras el desastre de Curalaba (1598) expulsaron a los castellanos de su territorio al sur del Bío-Bío [22][25]. En el siglo XIX resistieron la presión de Chile y Argentina [51], y el Estado consideró prioritaria su ocupación [61], lo que implicó guerra directa bajo el concepto de «pacificación» [66]. En el siglo XX sufrieron usurpación de tierras y estafas [87][88], y desde 1990 se desencadenó un nuevo conflicto con empresas forestales [113].",
+ "sentences": [
+  {
+   "text": "El pueblo mapuche habitó desde el valle de Aconcagua hasta Chiloé y las zonas cordilleranas [7][120].",
+   "cites": [
+    7,
+    120
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En el siglo XVI fueron descritos como «amistosos» en Aconcagua [7], pero ofrecieron una «encarnizada resistencia» a la dominación española [4], destruyendo ciudades como La Serena, Concepción y Valdivia [9][15][27].",
+   "cites": [
+    7,
+    4,
+    9,
+    15,
+    27
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Tras el desastre de Curalaba (1598) expulsaron a los castellanos de su territorio al sur del Bío-Bío [22][25].",
+   "cites": [
+    22,
+    25
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En el siglo XIX resistieron la presión de Chile y Argentina [51], y el Estado consideró prioritaria su ocupación [61], lo que implicó guerra directa bajo el concepto de «pacificación» [66].",
+   "cites": [
+    51,
+    61,
+    66
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En el siglo XX sufrieron usurpación de tierras y estafas [87][88], y desde 1990 se desencadenó un nuevo conflicto con empresas forestales [113].",
+   "cites": [
+    87,
+    88,
+    113
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 120,
+  "cited": 14,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [
+  "expulsaron",
+  "prioritaria"
+ ],
+ "rewritten": {
+  "first": "El pueblo mapuche habitó desde el valle de Aconcagua hasta Chiloé y las zonas cordilleranas [7][120]. En el siglo XVI fueron descritos como «amistosos» en Aconcagua [7], pero ofrecieron una «encarnizada resistencia» a la dominación española [4], destruyendo ciudades como La Serena, Concepción y Valdivia [9][15][27]. Tras el desastre de Curalaba (1598) expulsaron a los castellanos de su territorio al sur del Bío-Bío [22][25]. En el siglo XIX resistieron la presión de Chile y Argentina [51], y el Estado consideró prioritaria su ocupación [61], lo que implicó guerra directa bajo el concepto de «pacificación» [66]. En el siglo XX sufrieron usurpación de tierras y estafas [87][88], y desde 1990 se desencadenó un nuevo conflicto con empresas forestales [113].",
+  "unknown": [
+   "expulsaron",
+   "prioritaria"
+  ]
+ },
+ "failed": null,
+ "seconds": 5.49,
+ "cost": 0.0008699760000000002,
+ "calls": 2,
+ "tokens_in": 14296,
+ "tokens_out": 450,
+ "reasoning": 0
+}

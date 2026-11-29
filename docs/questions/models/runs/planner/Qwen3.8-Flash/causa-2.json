@@ -1,0 +1,112 @@
+{
+ "id": "causa-2",
+ "kind": "modelo",
+ "plans": [
+  {
+   "consultas": [
+    {
+     "entidades": [
+      {
+       "id": "E1",
+       "rol": null
+      }
+     ],
+     "modo": "todas",
+     "predicados": [
+      "asolar",
+      "azotar las provincias",
+      "castigar",
+      "dejar",
+      "destruir",
+      "obligar",
+      "originarse",
+      "constituirse en el principal medio informativo",
+      "socorrer",
+      "enfrentar",
+      "sufrir",
+      "implementar"
+     ],
+     "desde": null,
+     "hasta": null,
+     "palabras": "",
+     "tipo_participante": null
+    }
+   ],
+   "ver_antes": false
+  }
+ ],
+ "failed": null,
+ "queries": [
+  {
+   "label": "C1",
+   "ownLevel": 0,
+   "read": 14,
+   "ownRows": 12,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "terremoto de Chillán · «dejar» o «destruir» o «sufrir» o «enfrentar» o «implementar» o «obligar» …",
+     "url": "e=e_011c242cb707&p=p_e05ccb484845&p=p_86e1bae9cc45&p=p_a4c5c14e266b&p=p_399ae37e928f&p=p_2bef16237f37&p=p_c78de088844a&p=p_e7eb0f6673ba&p=p_16f382e9d621&p=p_53ee47cf48cf&p=p_3c052bb3b827&p=p_ddbb35e36a73&p=p_f88022bbe593",
+     "total": 12,
+     "minisites": 8
+    },
+    {
+     "name": "todo lo de estas entidades",
+     "title": "terremoto de Chillán",
+     "url": "e=e_011c242cb707",
+     "total": 14,
+     "minisites": 8
+    }
+   ]
+  }
+ ],
+ "read": [
+  [
+   "s_cd966c822ec5"
+  ],
+  [
+   "s_1b7f65354a42"
+  ],
+  [
+   "s_092c982bcb0d"
+  ],
+  [
+   "s_743a192d02ba"
+  ],
+  [
+   "s_484ba0bcb3ab"
+  ],
+  [
+   "s_5b6335cc5c50"
+  ],
+  [
+   "s_9d8c4479bb15"
+  ],
+  [
+   "s_e63647179113"
+  ],
+  [
+   "s_3ec00a985339"
+  ],
+  [
+   "s_9c05cba3539b"
+  ],
+  [
+   "s_df8a28bdf1ad"
+  ],
+  [
+   "s_cfdd73c901a0"
+  ],
+  [
+   "s_283c46a90ea0"
+  ],
+  [
+   "s_d51247fc57b1"
+  ]
+ ],
+ "own": 12,
+ "seconds": 2.35,
+ "cost": 0.00016873339987712,
+ "calls": 1,
+ "tokens_out": 193
+}

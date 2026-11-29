@@ -1,0 +1,15 @@
+{
+ "id": "no-1",
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "Mundial de fútbol de 2010"
+  ],
+  "desde": null,
+  "hasta": null,
+  "tipo": "hecho"
+ },
+ "seconds": 0.71,
+ "cost": 3.8664e-05,
+ "calls": 1
+}

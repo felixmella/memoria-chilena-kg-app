@@ -1,0 +1,106 @@
+{
+ "id": "rol-3",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "El grafo registra 59 afirmaciones de 50 minisitios sobre personas que estudiaron en el Instituto Nacional [C1]. Entre ellas figuran Francisco Bilbao, Benjamín Vicuña Mackenna, José Victorino Lastarria y Miguel Luis Amunátegui [1]. También egresaron José Toribio Medina, José Francisco Vergara, Arturo Prat, José Manuel Balmaceda, Valentín Letelier y Pedro Aguirre Cerda [2]. Otros alumnos fueron Ramón Briseño [3], José Joaquín Vallejo [4], Zorobabel Rodríguez [6], Recaredo Santos Tornero [7], Alberto Blest Gana [8], Guillermo Matta [9], Juan Rafael Allende [10], Ismael Valdés Vergara [11], Adolfo Murillo [12][13], Federico Gana [15], Tomás Guevara [18], Luis Orrego Luco [19], Fernando Vives Solar [20], Manuel Magallanes Moure [21], Francisco Contreras [22], Carlos Dorlhiac Sabourin [23], Jorge González Bastías [24][25], Fernando Santiván [26], Pedro Prado [27], Julio Bertrand Vidal [28], Sady Zañartu [29][57], Arturo Aldunate Phillips [30], Luis Durand [31], Fernando Alegría [32], Julio Barrenechea [33], Joaquín Luco Valenzuela [34], Miguel Arteche [35], Guillermo Atías [36][37], José Miguel Varas [38][39], Manuel Silva Acevedo [40], Jorge Guzmán [41][50], Carlos Silva Vildósola [42], Eugenio Pereira Salas [43], Fanor Velasco [44], Federico Errázuriz Echaurren [45], Germán Riesco [46], Guillermo Blest Gana [47], Guillermo Feliú Cruz [48], Jorge Alessandri Rodríguez [49], Juan Luis Espejo [51], Juan Luis Sanfuentes [52], Manuel Bilbao [53], Octavio Cintolessi [54], Ramón Barros Luco [55], Raúl Silva Castro [56] y Vicente Grez [58].",
+ "sentences": [
+  {
+   "text": "El grafo registra 59 afirmaciones de 50 minisitios sobre personas que estudiaron en el Instituto Nacional [C1].",
+   "cites": [],
+   "queries": [
+    "C1"
+   ],
+   "flags": []
+  },
+  {
+   "text": "Entre ellas figuran Francisco Bilbao, Benjamín Vicuña Mackenna, José Victorino Lastarria y Miguel Luis Amunátegui [1].",
+   "cites": [
+    1
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "También egresaron José Toribio Medina, José Francisco Vergara, Arturo Prat, José Manuel Balmaceda, Valentín Letelier y Pedro Aguirre Cerda [2].",
+   "cites": [
+    2
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Otros alumnos fueron Ramón Briseño [3], José Joaquín Vallejo [4], Zorobabel Rodríguez [6], Recaredo Santos Tornero [7], Alberto Blest Gana [8], Guillermo Matta [9], Juan Rafael Allende [10], Ismael Valdés Vergara [11], Adolfo Murillo [12][13], Federico Gana [15], Tomás Guevara [18], Luis Orrego Luco [19], Fernando Vives Solar [20], Manuel Magallanes Moure [21], Francisco Contreras [22], Carlos Dorlhiac Sabourin [23], Jorge González Bastías [24][25], Fernando Santiván [26], Pedro Prado [27], Julio Bertrand Vidal [28], Sady Zañartu [29][57], Arturo Aldunate Phillips [30], Luis Durand [31], Fernando Alegría [32], Julio Barrenechea [33], Joaquín Luco Valenzuela [34], Miguel Arteche [35], Guillermo Atías [36][37], José Miguel Varas [38][39], Manuel Silva Acevedo [40], Jorge Guzmán [41][50], Carlos Silva Vildósola [42], Eugenio Pereira Salas [43], Fanor Velasco [44], Federico Errázuriz Echaurren [45], Germán Riesco [46], Guillermo Blest Gana [47], Guillermo Feliú Cruz [48], Jorge Alessandri Rodríguez [49], Juan Luis Espejo [51], Juan Luis Sanfuentes [52], Manuel Bilbao [53], Octavio Cintolessi [54], Ramón Barros Luco [55], Raúl Silva Castro [56] y Vicente Grez [58].",
+   "cites": [
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    15,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    57,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    50,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    58
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 88,
+  "cited": 54,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 5.91,
+ "cost": 0.00078525639987712,
+ "calls": 1,
+ "tokens_in": 6074,
+ "tokens_out": 524,
+ "reasoning": 0
+}

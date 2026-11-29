@@ -1,0 +1,15 @@
+{
+ "id": "naive-2",
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "Pablo Neruda"
+  ],
+  "desde": null,
+  "hasta": null,
+  "tipo": "vida"
+ },
+ "seconds": 0.58,
+ "cost": 4.0086e-05,
+ "calls": 1
+}

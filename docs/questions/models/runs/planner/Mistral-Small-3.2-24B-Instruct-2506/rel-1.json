@@ -1,0 +1,147 @@
+{
+ "id": "rel-1",
+ "kind": "modelo",
+ "plans": [
+  {
+   "consultas": [
+    {
+     "entidades": [
+      {
+       "id": "E1",
+       "rol": "sujeto"
+      },
+      {
+       "id": "E5",
+       "rol": "objeto"
+      }
+     ],
+     "modo": "todas",
+     "predicados": [
+      "nombrar",
+      "designar",
+      "nombrar director"
+     ],
+     "desde": null,
+     "hasta": null,
+     "palabras": "",
+     "tipo_participante": null
+    },
+    {
+     "entidades": [
+      {
+       "id": "E1",
+       "rol": "objeto"
+      },
+      {
+       "id": "E5",
+       "rol": "sujeto"
+      }
+     ],
+     "modo": "todas",
+     "predicados": [
+      "nombrar",
+      "designar",
+      "nombrar director"
+     ],
+     "desde": null,
+     "hasta": null,
+     "palabras": "",
+     "tipo_participante": null
+    }
+   ],
+   "ver_antes": false
+  }
+ ],
+ "failed": null,
+ "queries": [
+  {
+   "label": "C1",
+   "ownLevel": 1,
+   "read": 8,
+   "ownRows": 4,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Gabriela Mistral (sujeto) y Pedro Aguirre Cerda (objeto) · «nombrar» o «designar» o «nombrar miembro» o «nombrar director» o «nombrar ayudante»",
+     "url": "e=e_0aaf67b5ace7~sujeto&e=e_e76a6a4ae998~objeto&p=p_aba1c00c537a&p=p_8f77ae06ca75&p=p_adf54e7bd612&p=p_be1528991b78&p=p_ae55d82de076",
+     "total": 0,
+     "minisites": 0
+    },
+    {
+     "name": "sin fijar los roles",
+     "title": "Gabriela Mistral y Pedro Aguirre Cerda · «nombrar» o «designar» o «nombrar miembro» o «nombrar director» o «nombrar ayudante»",
+     "url": "e=e_0aaf67b5ace7&e=e_e76a6a4ae998&p=p_aba1c00c537a&p=p_8f77ae06ca75&p=p_adf54e7bd612&p=p_be1528991b78&p=p_ae55d82de076",
+     "total": 4,
+     "minisites": 2
+    },
+    {
+     "name": "todo lo de estas entidades",
+     "title": "Gabriela Mistral y Pedro Aguirre Cerda",
+     "url": "e=e_0aaf67b5ace7&e=e_e76a6a4ae998",
+     "total": 8,
+     "minisites": 3
+    }
+   ]
+  },
+  {
+   "label": "C2",
+   "ownLevel": null,
+   "read": 0,
+   "ownRows": 0,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Gabriela Mistral (objeto) y Pedro Aguirre Cerda (sujeto) · «nombrar» o «designar» o «nombrar miembro» o «nombrar director» o «nombrar ayudante»",
+     "url": "e=e_0aaf67b5ace7~objeto&e=e_e76a6a4ae998~sujeto&p=p_aba1c00c537a&p=p_8f77ae06ca75&p=p_adf54e7bd612&p=p_be1528991b78&p=p_ae55d82de076",
+     "total": 3,
+     "minisites": 1
+    },
+    {
+     "name": "sin fijar los roles",
+     "title": "Gabriela Mistral y Pedro Aguirre Cerda · «nombrar» o «designar» o «nombrar miembro» o «nombrar director» o «nombrar ayudante»",
+     "url": "e=e_0aaf67b5ace7&e=e_e76a6a4ae998&p=p_aba1c00c537a&p=p_8f77ae06ca75&p=p_adf54e7bd612&p=p_be1528991b78&p=p_ae55d82de076",
+     "total": 4,
+     "minisites": 2
+    },
+    {
+     "name": "todo lo de estas entidades",
+     "title": "Gabriela Mistral y Pedro Aguirre Cerda",
+     "url": "e=e_0aaf67b5ace7&e=e_e76a6a4ae998",
+     "total": 8,
+     "minisites": 3
+    }
+   ]
+  }
+ ],
+ "read": [
+  [
+   "s_03d6b4663c2b"
+  ],
+  [
+   "s_bfa80c30acfd"
+  ],
+  [
+   "s_02a9d17833fd"
+  ],
+  [
+   "s_1a2581e7c9f9"
+  ],
+  [
+   "s_97ee9682f34c"
+  ],
+  [
+   "s_f907c4de387e"
+  ],
+  [
+   "s_13064986c6f0"
+  ],
+  [
+   "s_7862946fc266"
+  ]
+ ],
+ "own": 4,
+ "seconds": 6.99,
+ "cost": 0.000266475,
+ "calls": 1,
+ "tokens_out": 234
+}

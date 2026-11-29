@@ -1,0 +1,59 @@
+{
+ "id": "amb-1",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "En 1932, la Junta de Gobierno, conformada por Carlos Dávila, Antonio Puga y Eugenio Matte Hurtado [7], tomó el poder [6] y el 4 de junio ingresó a La Moneda y proclamó la República Socialista [1][2]. El 7 de junio ordenó a la Caja de Crédito Prendario devolver las prendas empeñadas [3]. El 16 de junio nombró ministro del Interior a Juan Antonio Ríos [4], en una junta presidida por Carlos Dávila [5]. Ese mismo año, Dávila revocó la Junta de Gobierno [8].",
+ "sentences": [
+  {
+   "text": "En 1932, la Junta de Gobierno, conformada por Carlos Dávila, Antonio Puga y Eugenio Matte Hurtado [7], tomó el poder [6] y el 4 de junio ingresó a La Moneda y proclamó la República Socialista [1][2].",
+   "cites": [
+    7,
+    6,
+    1,
+    2
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "El 7 de junio ordenó a la Caja de Crédito Prendario devolver las prendas empeñadas [3].",
+   "cites": [
+    3
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "El 16 de junio nombró ministro del Interior a Juan Antonio Ríos [4], en una junta presidida por Carlos Dávila [5].",
+   "cites": [
+    4,
+    5
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Ese mismo año, Dávila revocó la Junta de Gobierno [8].",
+   "cites": [
+    8
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 8,
+  "cited": 8,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 1.4,
+ "cost": 0.00019679999999999999,
+ "calls": 1,
+ "tokens_in": 1650,
+ "tokens_out": 161,
+ "reasoning": 0
+}

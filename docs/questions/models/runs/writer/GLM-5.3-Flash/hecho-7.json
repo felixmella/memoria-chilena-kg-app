@@ -1,0 +1,36 @@
+{
+ "id": "hecho-7",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "Pedro Aguirre Cerda ganó la elección presidencial de 1938 como candidato del Frente Popular [14][19] y asumió la Presidencia de la República el 25 de diciembre de 1938 [3][4][5], aunque otra fuente señala el 24 de diciembre de 1938 como fecha de su asunción como Presidente de la República [2].",
+ "sentences": [
+  {
+   "text": "Pedro Aguirre Cerda ganó la elección presidencial de 1938 como candidato del Frente Popular [14][19] y asumió la Presidencia de la República el 25 de diciembre de 1938 [3][4][5], aunque otra fuente señala el 24 de diciembre de 1938 como fecha de su asunción como Presidente de la República [2].",
+   "cites": [
+    14,
+    19,
+    3,
+    4,
+    5,
+    2
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 38,
+  "cited": 6,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 0.97,
+ "cost": 0.00031163999999999996,
+ "calls": 1,
+ "tokens_in": 3126,
+ "tokens_out": 101,
+ "reasoning": 0
+}

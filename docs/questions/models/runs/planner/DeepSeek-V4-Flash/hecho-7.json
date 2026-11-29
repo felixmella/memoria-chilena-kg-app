@@ -1,0 +1,184 @@
+{
+ "id": "hecho-7",
+ "kind": "modelo",
+ "plans": [
+  {
+   "consultas": [
+    {
+     "entidades": [
+      {
+       "id": "E1",
+       "rol": "sujeto"
+      }
+     ],
+     "modo": "cualquiera",
+     "predicados": [
+      "asumir la presidencia",
+      "asumir",
+      "convertirse en Presidente"
+     ],
+     "desde": null,
+     "hasta": null,
+     "palabras": "",
+     "tipo_participante": null
+    }
+   ],
+   "ver_antes": false
+  }
+ ],
+ "failed": null,
+ "queries": [
+  {
+   "label": "C1",
+   "ownLevel": 0,
+   "read": 38,
+   "ownRows": 8,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Pedro Aguirre Cerda (sujeto) · «asumir» o «asumir la presidencia» o «convertirse en Presidente» o «asumir el Gobierno»",
+     "url": "e=e_e76a6a4ae998~sujeto&p=p_28bb91ab209f&p=p_d7ebcd784635&p=p_67afe5f9c4b5&p=p_98a475ec8444",
+     "total": 8,
+     "minisites": 6
+    },
+    {
+     "name": "sin fijar los roles",
+     "title": "Pedro Aguirre Cerda · «asumir» o «asumir la presidencia» o «convertirse en Presidente» o «asumir el Gobierno»",
+     "url": "e=e_e76a6a4ae998&p=p_28bb91ab209f&p=p_d7ebcd784635&p=p_67afe5f9c4b5&p=p_98a475ec8444",
+     "total": 9,
+     "minisites": 7
+    },
+    {
+     "name": "todo lo de estas entidades",
+     "title": "Pedro Aguirre Cerda",
+     "url": "e=e_e76a6a4ae998",
+     "total": 125,
+     "minisites": 43
+    }
+   ]
+  }
+ ],
+ "read": [
+  [
+   "s_92b36e35bdb3"
+  ],
+  [
+   "s_eb81edee3063"
+  ],
+  [
+   "s_a832ea5a7016"
+  ],
+  [
+   "s_e4cfc9afb8c4"
+  ],
+  [
+   "s_9e0731c7df73"
+  ],
+  [
+   "s_e9722c48556d"
+  ],
+  [
+   "s_dd1b525804ef"
+  ],
+  [
+   "s_6c9506213d52"
+  ],
+  [
+   "s_52aa91d84e66"
+  ],
+  [
+   "s_58c4486f6d09"
+  ],
+  [
+   "s_17b8150c564b"
+  ],
+  [
+   "s_61321948ebde"
+  ],
+  [
+   "s_a673c01f529c"
+  ],
+  [
+   "s_fd5c89254383"
+  ],
+  [
+   "s_279c14a5db84",
+   "s_c31015445f61"
+  ],
+  [
+   "s_88e2bafec00a",
+   "s_886102c53e20"
+  ],
+  [
+   "s_1d12586aab4e"
+  ],
+  [
+   "s_8629b0b0ae9d"
+  ],
+  [
+   "s_91f48a6b4159"
+  ],
+  [
+   "s_0a47ef56c586"
+  ],
+  [
+   "s_b56b7135588e"
+  ],
+  [
+   "s_b5973157c97b"
+  ],
+  [
+   "s_e4aac39f8b32"
+  ],
+  [
+   "s_8a053d65df47"
+  ],
+  [
+   "s_8b9b94d156ae"
+  ],
+  [
+   "s_1a2581e7c9f9"
+  ],
+  [
+   "s_10a259d95995"
+  ],
+  [
+   "s_0012087b3f97"
+  ],
+  [
+   "s_6aae6f61f9a0"
+  ],
+  [
+   "s_bfcf5086fb78"
+  ],
+  [
+   "s_fcb1651e21ca"
+  ],
+  [
+   "s_28c6f7f00905"
+  ],
+  [
+   "s_39401c53b4f5"
+  ],
+  [
+   "s_4889021c301a"
+  ],
+  [
+   "s_6953fcf65ae6"
+  ],
+  [
+   "s_9bd5efbb19d1"
+  ],
+  [
+   "s_c97c99141883"
+  ],
+  [
+   "s_dd586857b810"
+  ]
+ ],
+ "own": 8,
+ "seconds": 2.5,
+ "cost": 0.0002511,
+ "calls": 1,
+ "tokens_out": 115
+}

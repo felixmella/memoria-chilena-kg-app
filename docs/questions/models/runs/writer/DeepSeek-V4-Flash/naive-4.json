@@ -1,0 +1,62 @@
+{
+ "id": "naive-4",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "La Corporación de Fomento de la Producción (CORFO) fue creada por la ley Nº6.334 el 29 de abril de 1939 [4][5][6][7], durante el gobierno de Pedro Aguirre Cerda [16][18] y por iniciativa del Frente Popular [11]. Su objetivo era elaborar y realizar un vasto plan de fomento productivo [8] y fomentar la economía nacional [12]. Impulsó la industrialización mediante la electricidad, el acero y el petróleo [20], lideró una industrialización por sustitución de importaciones [2] y permitió el surgimiento de empresas estatales básicas para la industrialización [3] y un plan de electrificación nacional [14].",
+ "sentences": [
+  {
+   "text": "La Corporación de Fomento de la Producción (CORFO) fue creada por la ley Nº6.334 el 29 de abril de 1939 [4][5][6][7], durante el gobierno de Pedro Aguirre Cerda [16][18] y por iniciativa del Frente Popular [11].",
+   "cites": [
+    4,
+    5,
+    6,
+    7,
+    16,
+    18,
+    11
+   ],
+   "queries": [],
+   "flags": [
+    "nombre CORFO"
+   ]
+  },
+  {
+   "text": "Su objetivo era elaborar y realizar un vasto plan de fomento productivo [8] y fomentar la economía nacional [12].",
+   "cites": [
+    8,
+    12
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Impulsó la industrialización mediante la electricidad, el acero y el petróleo [20], lideró una industrialización por sustitución de importaciones [2] y permitió el surgimiento de empresas estatales básicas para la industrialización [3] y un plan de electrificación nacional [14].",
+   "cites": [
+    20,
+    2,
+    3,
+    14
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 40,
+  "cited": 13,
+  "dropped": 0,
+  "flagged": 1
+ },
+ "unknown": [],
+ "rewritten": {
+  "first": "La Corporación de Fomento de la Producción (CORFO) fue creada por la ley Nº6.334 el 29 de abril de 1939 [4][5][6][7], durante el gobierno de Pedro Aguirre Cerda [16][18] y por iniciativa del Frente Popular [11]. Su objetivo era elaborar y realizar un vasto plan de fomento productivo [8] y fomentar la economía nacional [12]. Impulsó la industrialización mediante la electricidad, el acero y el petróleo [20], lideró una industrialización por sustitución de importaciones [2] y permitió el surgimiento de empresas estatales básicas para la industrialización [3] y un plan de electrificación nacional [14].",
+  "unknown": []
+ },
+ "failed": null,
+ "seconds": 5.1899999999999995,
+ "cost": 0.000458784,
+ "calls": 2,
+ "tokens_in": 7038,
+ "tokens_out": 361,
+ "reasoning": 0
+}

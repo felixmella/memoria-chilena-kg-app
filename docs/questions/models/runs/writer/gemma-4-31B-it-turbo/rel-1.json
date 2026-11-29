@@ -1,0 +1,65 @@
+{
+ "id": "rel-1",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "Pedro Aguirre Cerda y Gabriela Mistral mantuvieron una estrecha amistad entre 1939 y 1941 [8]. En 1918, Pedro Aguirre Cerda la nombró profesora de Castellano [1] y directora del Liceo de Niñas de Punta Arenas [2]. En 1919, Luis Orrego Luco la nombró directora de Los Andes a pedido de Pedro Aguirre Cerda [3]. Posteriormente, entre 1930 y 1939, Pedro Aguirre Cerda y Adelaida Velasco Galdós promovieron la traducción de Gabriela Mistral [5]. Finalmente, en 1939, Pedro Aguirre Cerda la designó como Enviado Extraordinario y Ministro Plenipotenciario ante América Central en San José de Costa Rica [6] y promovió que se le otorgara el Premio Nobel de Literatura [7].",
+ "sentences": [
+  {
+   "text": "Pedro Aguirre Cerda y Gabriela Mistral mantuvieron una estrecha amistad entre 1939 y 1941 [8].",
+   "cites": [
+    8
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1918, Pedro Aguirre Cerda la nombró profesora de Castellano [1] y directora del Liceo de Niñas de Punta Arenas [2].",
+   "cites": [
+    1,
+    2
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1919, Luis Orrego Luco la nombró directora de Los Andes a pedido de Pedro Aguirre Cerda [3].",
+   "cites": [
+    3
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Posteriormente, entre 1930 y 1939, Pedro Aguirre Cerda y Adelaida Velasco Galdós promovieron la traducción de Gabriela Mistral [5].",
+   "cites": [
+    5
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Finalmente, en 1939, Pedro Aguirre Cerda la designó como Enviado Extraordinario y Ministro Plenipotenciario ante América Central en San José de Costa Rica [6] y promovió que se le otorgara el Premio Nobel de Literatura [7].",
+   "cites": [
+    6,
+    7
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 8,
+  "cited": 7,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 3.34,
+ "cost": 0.0001673900003968,
+ "calls": 1,
+ "tokens_in": 1515,
+ "tokens_out": 208,
+ "reasoning": 0
+}

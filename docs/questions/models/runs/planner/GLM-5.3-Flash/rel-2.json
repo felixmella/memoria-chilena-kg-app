@@ -1,0 +1,148 @@
+{
+ "id": "rel-2",
+ "kind": "modelo",
+ "plans": [
+  {
+   "consultas": [
+    {
+     "entidades": [
+      {
+       "id": "E1",
+       "rol": null
+      },
+      {
+       "id": "E5",
+       "rol": null
+      }
+     ],
+     "modo": "todas",
+     "predicados": [],
+     "desde": null,
+     "hasta": null,
+     "palabras": "",
+     "tipo_participante": null
+    },
+    {
+     "entidades": [
+      {
+       "id": "E5",
+       "rol": null
+      }
+     ],
+     "modo": "cualquiera",
+     "predicados": [],
+     "desde": null,
+     "hasta": null,
+     "palabras": "Neruda",
+     "tipo_participante": null
+    }
+   ],
+   "ver_antes": false
+  }
+ ],
+ "failed": null,
+ "queries": [
+  {
+   "label": "C1",
+   "ownLevel": 0,
+   "read": 3,
+   "ownRows": 3,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Pablo Neruda y Winnipeg",
+     "url": "e=e_c6f79bb3d074&e=e_405a55357e1e",
+     "total": 3,
+     "minisites": 3
+    }
+   ]
+  },
+  {
+   "label": "C2",
+   "ownLevel": 0,
+   "read": 16,
+   "ownRows": 3,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Winnipeg · oraciones con «neruda»",
+     "url": "e=e_405a55357e1e&texto=neruda",
+     "total": 5,
+     "minisites": 4
+    },
+    {
+     "name": "sin exigir las palabras",
+     "title": "Winnipeg",
+     "url": "e=e_405a55357e1e",
+     "total": 20,
+     "minisites": 11
+    }
+   ]
+  }
+ ],
+ "read": [
+  [
+   "s_9a1e2f87f8f8"
+  ],
+  [
+   "s_7715cf7f4bd1"
+  ],
+  [
+   "s_5ed8041de566"
+  ],
+  [
+   "s_f927b4ef3d76"
+  ],
+  [
+   "s_291d8ebab428",
+   "s_5011f2a4ef2b"
+  ],
+  [
+   "s_26d311ee1597"
+  ],
+  [
+   "s_1f076e3dac70"
+  ],
+  [
+   "s_2f217f2183cc"
+  ],
+  [
+   "s_08288bbfe6a7"
+  ],
+  [
+   "s_7856be168e94"
+  ],
+  [
+   "s_e68a20fdd4f4"
+  ],
+  [
+   "s_f78a6605c2c0"
+  ],
+  [
+   "s_a9d1d29a1e3d"
+  ],
+  [
+   "s_9bb31ecc3363"
+  ],
+  [
+   "s_d5dcff5aeed7"
+  ],
+  [
+   "s_4e55115977b5"
+  ],
+  [
+   "s_170365e13992"
+  ],
+  [
+   "s_c80830c98b88"
+  ],
+  [
+   "s_c3a269b4580c"
+  ]
+ ],
+ "own": 6,
+ "seconds": 0.99,
+ "cost": 0.00025233000000000005,
+ "calls": 1,
+ "tokens_out": 113
+}

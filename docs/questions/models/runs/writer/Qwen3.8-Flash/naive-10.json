@@ -1,0 +1,89 @@
+{
+ "id": "naive-10",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "El pueblo mapuche resistió la dominación española desde el siglo XVI, enfrentándose en batallas como Reinogüelén (1536) y destruyendo ciudades como Concepción y Valdivia [8][15][27]. En 1598, tras el desastre de Curalaba, expulsaron a los castellanos de su territorio al sur del Bío-Bío [22][25]. Durante la Guerra de Arauco, desarrollaron tácticas propias y se consolidaron como una etnia independiente [13][46]. En el siglo XIX, enfrentaron la ocupación chilena, participando en revoluciones y siendo quebrantados por el Ejército en 1880 [59][74]. La ley indígena de 1927 permitió la subdivisión de sus tierras, generando conflictos y tomas de terreno desde 1968 [99][109]. Culturalmente, destacaron en la artesanía con madera y en la poesía contemporánea [117][106].",
+ "sentences": [
+  {
+   "text": "El pueblo mapuche resistió la dominación española desde el siglo XVI, enfrentándose en batallas como Reinogüelén (1536) y destruyendo ciudades como Concepción y Valdivia [8][15][27].",
+   "cites": [
+    8,
+    15,
+    27
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1598, tras el desastre de Curalaba, expulsaron a los castellanos de su territorio al sur del Bío-Bío [22][25].",
+   "cites": [
+    22,
+    25
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Durante la Guerra de Arauco, desarrollaron tácticas propias y se consolidaron como una etnia independiente [13][46].",
+   "cites": [
+    13,
+    46
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En el siglo XIX, enfrentaron la ocupación chilena, participando en revoluciones y siendo quebrantados por el Ejército en 1880 [59][74].",
+   "cites": [
+    59,
+    74
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "La ley indígena de 1927 permitió la subdivisión de sus tierras, generando conflictos y tomas de terreno desde 1968 [99][109].",
+   "cites": [
+    99,
+    109
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Culturalmente, destacaron en la artesanía con madera y en la poesía contemporánea [117][106].",
+   "cites": [
+    117,
+    106
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 120,
+  "cited": 13,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [
+  "enfrentandose",
+  "expulsaron",
+  "quebrantados"
+ ],
+ "rewritten": {
+  "first": "El pueblo mapuche resistió la dominación española desde el siglo XVI, enfrentándose en batallas como Reinogüelén (1536) y destruyendo ciudades como Concepción y Valdivia [8][15][27]. En 1598, tras el desastre de Curalaba, expulsaron a los castellanos de su territorio al sur del Bío-Bío [22][25]. Durante la Guerra de Arauco, desarrollaron tácticas propias y se consolidaron como una etnia independiente [13][46]. En el siglo XIX, enfrentaron la ocupación chilena, participando en revoluciones y siendo quebrantados por el Ejército en 1880 [59][74]. La ley indígena de 1927 permitió la subdivisión de sus tierras, generando conflictos y tomas de terreno desde 1968 [99][109]. Culturalmente, destacaron en la artesanía con madera y en la poesía contemporánea [117][106].",
+  "unknown": [
+   "enfrentandose",
+   "expulsaron",
+   "quebrantados"
+  ]
+ },
+ "failed": null,
+ "seconds": 8.08,
+ "cost": 0.00109570119901696,
+ "calls": 2,
+ "tokens_in": 15318,
+ "tokens_out": 458,
+ "reasoning": 0
+}

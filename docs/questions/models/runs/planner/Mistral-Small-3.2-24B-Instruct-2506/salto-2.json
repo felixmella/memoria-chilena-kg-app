@@ -1,0 +1,97 @@
+{
+ "id": "salto-2",
+ "kind": "modelo",
+ "plans": [
+  {
+   "consultas": [
+    {
+     "entidades": [
+      {
+       "id": "E1",
+       "rol": "sujeto"
+      }
+     ],
+     "modo": "cualquiera",
+     "predicados": [
+      "fundar"
+     ],
+     "desde": null,
+     "hasta": null,
+     "palabras": "",
+     "tipo_participante": null
+    }
+   ],
+   "ver_antes": false
+  }
+ ],
+ "failed": null,
+ "queries": [
+  {
+   "label": "C1",
+   "ownLevel": 0,
+   "read": 10,
+   "ownRows": 3,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Sociedad de Fomento Fabril (sujeto) · «fundar»",
+     "url": "e=e_048f46aca338~sujeto&p=p_8aec4aa679d2",
+     "total": 3,
+     "minisites": 3
+    },
+    {
+     "name": "sin fijar los roles",
+     "title": "Sociedad de Fomento Fabril · «fundar»",
+     "url": "e=e_048f46aca338&p=p_8aec4aa679d2",
+     "total": 6,
+     "minisites": 6
+    },
+    {
+     "name": "todo lo de estas entidades",
+     "title": "Sociedad de Fomento Fabril",
+     "url": "e=e_048f46aca338",
+     "total": 11,
+     "minisites": 9
+    }
+   ]
+  }
+ ],
+ "read": [
+  [
+   "s_fad0c868e1af"
+  ],
+  [
+   "s_f4f16544555b"
+  ],
+  [
+   "s_e0b0eb019967"
+  ],
+  [
+   "s_c0bc05aaf608"
+  ],
+  [
+   "s_0ef72e00e633",
+   "s_9b7e61970d5c"
+  ],
+  [
+   "s_d1833a7d239e"
+  ],
+  [
+   "s_19477adf73f3"
+  ],
+  [
+   "s_ec9f2747dded"
+  ],
+  [
+   "s_a00405d0f673"
+  ],
+  [
+   "s_349bfe5661a1"
+  ]
+ ],
+ "own": 3,
+ "seconds": 3.53,
+ "cost": 0.000130575,
+ "calls": 1,
+ "tokens_out": 96
+}

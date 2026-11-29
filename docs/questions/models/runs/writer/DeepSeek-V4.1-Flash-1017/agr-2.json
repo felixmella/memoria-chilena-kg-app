@@ -1,0 +1,53 @@
+{
+ "id": "agr-2",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "En la década de 1950 recibieron el Premio Nacional de Literatura José Santos González Vera en 1950 [1][2], Gabriela Mistral en 1951 [3][4], Fernando Santiván en 1952 [5], Daniel de la Vega en 1953 [6], Víctor Domingo Silva en 1954 [7], Francisco Antonio Encina en 1955 [8][9], Max Jara en 1956 [10][11], Manuel Rojas en 1957 [12], Diego Dublé Urrutia en 1958 [13][14] y Alone en 1959 [15]. El grafo registra 25 afirmaciones de 13 minisitios sobre estos galardones entre 1950 y 1959 [C1].",
+ "sentences": [
+  {
+   "text": "En la década de 1950 recibieron el Premio Nacional de Literatura José Santos González Vera en 1950 [1][2], Gabriela Mistral en 1951 [3][4], Fernando Santiván en 1952 [5], Daniel de la Vega en 1953 [6], Víctor Domingo Silva en 1954 [7], Francisco Antonio Encina en 1955 [8][9], Max Jara en 1956 [10][11], Manuel Rojas en 1957 [12], Diego Dublé Urrutia en 1958 [13][14] y Alone en 1959 [15].",
+   "cites": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "El grafo registra 25 afirmaciones de 13 minisitios sobre estos galardones entre 1950 y 1959 [C1].",
+   "cites": [],
+   "queries": [
+    "C1"
+   ],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 22,
+  "cited": 15,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 1.25,
+ "cost": 0.00018646656,
+ "calls": 1,
+ "tokens_in": 2350,
+ "tokens_out": 182,
+ "reasoning": 0
+}

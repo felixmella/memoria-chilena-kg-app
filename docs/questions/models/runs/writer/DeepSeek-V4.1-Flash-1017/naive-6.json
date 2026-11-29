@@ -1,0 +1,84 @@
+{
+ "id": "naive-6",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "En 1973 ocurrió el golpe de Estado del 11 de septiembre, que derrocó al gobierno de Salvador Allende [51][70][93] y puso fin a la Unidad Popular [72][74]. Augusto Pinochet encabezó el golpe como Comandante en Jefe del Ejército [52][54] y presidió la Junta Militar que asumió el poder [53][55][89]. Ese día también se cerró la Editora Nacional Quimantú [58][59][60] y se interrumpió la Reforma Universitaria [84][85]. El golpe truncó la Nueva Canción Chilena [80] y llevó a la clandestinidad al Movimiento de Izquierda Revolucionaria [65]. Salvador Allende murió el 11 de septiembre [91]. El grafo registra 811 afirmaciones de 202 minisitios sobre 1973 [C1].",
+ "sentences": [
+  {
+   "text": "En 1973 ocurrió el golpe de Estado del 11 de septiembre, que derrocó al gobierno de Salvador Allende [51][70][93] y puso fin a la Unidad Popular [72][74].",
+   "cites": [
+    51,
+    70,
+    93,
+    72,
+    74
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Augusto Pinochet encabezó el golpe como Comandante en Jefe del Ejército [52][54] y presidió la Junta Militar que asumió el poder [53][55][89].",
+   "cites": [
+    52,
+    54,
+    53,
+    55,
+    89
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Ese día también se cerró la Editora Nacional Quimantú [58][59][60] y se interrumpió la Reforma Universitaria [84][85].",
+   "cites": [
+    58,
+    59,
+    60,
+    84,
+    85
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "El golpe truncó la Nueva Canción Chilena [80] y llevó a la clandestinidad al Movimiento de Izquierda Revolucionaria [65].",
+   "cites": [
+    80,
+    65
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Salvador Allende murió el 11 de septiembre [91].",
+   "cites": [
+    91
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "El grafo registra 811 afirmaciones de 202 minisitios sobre 1973 [C1].",
+   "cites": [],
+   "queries": [
+    "C1"
+   ],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 120,
+  "cited": 18,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 1.89,
+ "cost": 0.0006993005599999999,
+ "calls": 1,
+ "tokens_in": 7445,
+ "tokens_out": 228,
+ "reasoning": 0
+}

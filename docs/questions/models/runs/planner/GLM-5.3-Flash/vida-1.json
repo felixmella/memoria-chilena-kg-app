@@ -1,0 +1,298 @@
+{
+ "id": "vida-1",
+ "kind": "modelo",
+ "plans": [
+  {
+   "consultas": [
+    {
+     "entidades": [
+      {
+       "id": "E2",
+       "rol": null
+      }
+     ],
+     "modo": "cualquiera",
+     "predicados": [],
+     "desde": 1938,
+     "hasta": 1941,
+     "palabras": "",
+     "tipo_participante": null
+    },
+    {
+     "entidades": [
+      {
+       "id": "E1",
+       "rol": "sujeto"
+      }
+     ],
+     "modo": "cualquiera",
+     "predicados": [
+      "asumir",
+      "asumir la presidencia",
+      "promulgar",
+      "impulsar",
+      "fundar",
+      "crear espacios de participación",
+      "ordenar redactar",
+      "ordenar elaborar un proyecto de ley",
+      "visitar",
+      "morir"
+     ],
+     "desde": 1938,
+     "hasta": 1941,
+     "palabras": "",
+     "tipo_participante": null
+    }
+   ],
+   "ver_antes": false
+  }
+ ],
+ "failed": null,
+ "queries": [
+  {
+   "label": "C1",
+   "ownLevel": 0,
+   "read": 17,
+   "ownRows": 17,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "gobierno de Pedro Aguirre Cerda · 1938–1941",
+     "url": "e=e_37f619265c71&desde=1938&hasta=1941",
+     "total": 18,
+     "minisites": 10
+    }
+   ]
+  },
+  {
+   "label": "C2",
+   "ownLevel": 0,
+   "read": 47,
+   "ownRows": 17,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Pedro Aguirre Cerda (sujeto) · «fundar» o «morir» o «promulgar» o «asumir» o «impulsar» o «visitar» … · 1938–1941",
+     "url": "e=e_e76a6a4ae998~sujeto&desde=1938&hasta=1941&p=p_8aec4aa679d2&p=p_0bcfdca8d41f&p=p_32d889ee6a60&p=p_28bb91ab209f&p=p_39bc8cf7fa2d&p=p_3e0b9f965850&p=p_d7ebcd784635&p=p_c8cad9e521d4&p=p_98a475ec8444&p=p_d2a9c7e254b9&p=p_dc19cf94dd71",
+     "total": 18,
+     "minisites": 10
+    },
+    {
+     "name": "sin fijar los roles",
+     "title": "Pedro Aguirre Cerda · «fundar» o «morir» o «promulgar» o «asumir» o «impulsar» o «visitar» … · 1938–1941",
+     "url": "e=e_e76a6a4ae998&desde=1938&hasta=1941&p=p_8aec4aa679d2&p=p_0bcfdca8d41f&p=p_32d889ee6a60&p=p_28bb91ab209f&p=p_39bc8cf7fa2d&p=p_3e0b9f965850&p=p_d7ebcd784635&p=p_c8cad9e521d4&p=p_98a475ec8444&p=p_d2a9c7e254b9&p=p_dc19cf94dd71",
+     "total": 19,
+     "minisites": 11
+    },
+    {
+     "name": "todo lo de estas entidades",
+     "title": "Pedro Aguirre Cerda · 1938–1941",
+     "url": "e=e_e76a6a4ae998&desde=1938&hasta=1941",
+     "total": 88,
+     "minisites": 35
+    }
+   ]
+  }
+ ],
+ "read": [
+  [
+   "s_a832ea5a7016"
+  ],
+  [
+   "s_68e3497c707f"
+  ],
+  [
+   "s_221c7c193775"
+  ],
+  [
+   "s_bb1723886a48"
+  ],
+  [
+   "s_04ae0a5e8259"
+  ],
+  [
+   "s_bfbb7b4166e9"
+  ],
+  [
+   "s_9069bd92860d"
+  ],
+  [
+   "s_7ff019fc652b"
+  ],
+  [
+   "s_5b6335cc5c50"
+  ],
+  [
+   "s_e935e410801f"
+  ],
+  [
+   "s_c142f89e3219"
+  ],
+  [
+   "s_8398e188095c"
+  ],
+  [
+   "s_d76afb595650",
+   "s_b1d9ee985b8f"
+  ],
+  [
+   "s_d58869f2e8a8"
+  ],
+  [
+   "s_de50c7149dbf"
+  ],
+  [
+   "s_4c287ee59bf0"
+  ],
+  [
+   "s_6eaf40bb3b82"
+  ],
+  [
+   "s_eb81edee3063"
+  ],
+  [
+   "s_e4cfc9afb8c4"
+  ],
+  [
+   "s_9e0731c7df73"
+  ],
+  [
+   "s_e9722c48556d"
+  ],
+  [
+   "s_dd1b525804ef"
+  ],
+  [
+   "s_91f48a6b4159"
+  ],
+  [
+   "s_6c84c91200e1"
+  ],
+  [
+   "s_8ceb00321ae5"
+  ],
+  [
+   "s_7867a3890fc4"
+  ],
+  [
+   "s_8b9b94d156ae"
+  ],
+  [
+   "s_10a259d95995"
+  ],
+  [
+   "s_449edb17faab"
+  ],
+  [
+   "s_9bd5efbb19d1"
+  ],
+  [
+   "s_c97c99141883"
+  ],
+  [
+   "s_8b559ed41a21"
+  ],
+  [
+   "s_dd586857b810"
+  ],
+  [
+   "s_dbc5a8be3daa"
+  ],
+  [
+   "s_52aa91d84e66"
+  ],
+  [
+   "s_0e4e42102f86"
+  ],
+  [
+   "s_b637039ec836"
+  ],
+  [
+   "s_cf09b474d608"
+  ],
+  [
+   "s_92b36e35bdb3"
+  ],
+  [
+   "s_fd5c89254383"
+  ],
+  [
+   "s_7f403b45c590"
+  ],
+  [
+   "s_279c14a5db84",
+   "s_c31015445f61"
+  ],
+  [
+   "s_d402db89f033"
+  ],
+  [
+   "s_2fa98734bed7"
+  ],
+  [
+   "s_1d12586aab4e"
+  ],
+  [
+   "s_300b5edfbc59"
+  ],
+  [
+   "s_b2b18fcb0089"
+  ],
+  [
+   "s_8629b0b0ae9d"
+  ],
+  [
+   "s_91c2bb43fd9c"
+  ],
+  [
+   "s_d8820ef34fba"
+  ],
+  [
+   "s_0a47ef56c586"
+  ],
+  [
+   "s_b56b7135588e"
+  ],
+  [
+   "s_b5ba34d79c86"
+  ],
+  [
+   "s_b5973157c97b"
+  ],
+  [
+   "s_e4aac39f8b32"
+  ],
+  [
+   "s_8a053d65df47"
+  ],
+  [
+   "s_6c9506213d52"
+  ],
+  [
+   "s_fd160c924514"
+  ],
+  [
+   "s_d65c8bc2dca1"
+  ],
+  [
+   "s_e4f654a53d8f"
+  ],
+  [
+   "s_28c6f7f00905"
+  ],
+  [
+   "s_39401c53b4f5"
+  ],
+  [
+   "s_4889021c301a"
+  ],
+  [
+   "s_45b35b576d9e"
+  ]
+ ],
+ "own": 34,
+ "seconds": 1.37,
+ "cost": 0.00025095,
+ "calls": 1,
+ "tokens_out": 196
+}

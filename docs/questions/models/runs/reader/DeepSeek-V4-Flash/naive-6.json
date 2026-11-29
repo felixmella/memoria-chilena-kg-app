@@ -1,0 +1,13 @@
+{
+ "id": "naive-6",
+ "read": {
+  "ambito": "grafo",
+  "menciones": [],
+  "desde": 1973,
+  "hasta": 1973,
+  "tipo": "periodo"
+ },
+ "seconds": 0.93,
+ "cost": 3.6594e-05,
+ "calls": 1
+}

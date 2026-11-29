@@ -1,0 +1,16 @@
+{
+ "id": "amb-2",
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "Allende",
+   "presidente"
+  ],
+  "desde": null,
+  "hasta": null,
+  "tipo": "hecho"
+ },
+ "seconds": 0.96,
+ "cost": 4.91900002688e-05,
+ "calls": 1
+}

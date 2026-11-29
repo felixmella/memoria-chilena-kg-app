@@ -1,0 +1,80 @@
+{
+ "id": "salto-1",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "El autor de Martín Rivas es Alberto Blest Gana [1][5]. Entre sus otras obras se encuentran las novelas La Venganza, Mariluán [2] y Un drama en el campo [4][24], publicadas en La Voz de Chile [2][4] y La Semana [24]. También escribió poemas en 1853 [15] y publicó Engaños y desengaños y Los desposados en 1855 [16][17][18], El primer amor y La Fascinación en 1858 [19][20][22], Juan de Aria en El Aguinaldo en 1858 [21], De los trabajos literarios en Chile en 1859 [25], El ideal de un calavera en 1863 [26], La Flor de la Higuera en 1864 [27], De Nueva York al Niágara en 1867 [28], Durante la Reconquista en 1897 [29][34], Los transplantados en 1904 [30][31], El loco Estero en 1909 [32] y Gladys Fairfield en 1912 [33]. Además, se registra que escribió novelas entre 1850 y 1859 [14] y que Una escena social fue su primera novela [51][61].",
+ "sentences": [
+  {
+   "text": "El autor de Martín Rivas es Alberto Blest Gana [1][5].",
+   "cites": [
+    1,
+    5
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Entre sus otras obras se encuentran las novelas La Venganza, Mariluán [2] y Un drama en el campo [4][24], publicadas en La Voz de Chile [2][4] y La Semana [24].",
+   "cites": [
+    2,
+    4,
+    24,
+    2,
+    4,
+    24
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "También escribió poemas en 1853 [15] y publicó Engaños y desengaños y Los desposados en 1855 [16][17][18], El primer amor y La Fascinación en 1858 [19][20][22], Juan de Aria en El Aguinaldo en 1858 [21], De los trabajos literarios en Chile en 1859 [25], El ideal de un calavera en 1863 [26], La Flor de la Higuera en 1864 [27], De Nueva York al Niágara en 1867 [28], Durante la Reconquista en 1897 [29][34], Los transplantados en 1904 [30][31], El loco Estero en 1909 [32] y Gladys Fairfield en 1912 [33].",
+   "cites": [
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    22,
+    21,
+    25,
+    26,
+    27,
+    28,
+    29,
+    34,
+    30,
+    31,
+    32,
+    33
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Además, se registra que escribió novelas entre 1850 y 1859 [14] y que Una escena social fue su primera novela [51][61].",
+   "cites": [
+    14,
+    51,
+    61
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 64,
+  "cited": 26,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 6.66,
+ "cost": 0.0005284800003968,
+ "calls": 1,
+ "tokens_in": 5036,
+ "tokens_out": 338,
+ "reasoning": 0
+}

@@ -1,0 +1,300 @@
+{
+ "id": "rol-3",
+ "kind": "modelo",
+ "plans": [
+  {
+   "consultas": [
+    {
+     "entidades": [
+      {
+       "id": "E1",
+       "rol": "en"
+      }
+     ],
+     "modo": "todas",
+     "predicados": [
+      "estudiar",
+      "formarse",
+      "educarse",
+      "ser alumno",
+      "ingresar",
+      "iniciar sus estudios",
+      "egresar",
+      "recibirse"
+     ],
+     "desde": null,
+     "hasta": null,
+     "palabras": "",
+     "tipo_participante": "PERSON"
+    }
+   ],
+   "ver_antes": false
+  }
+ ],
+ "failed": null,
+ "queries": [
+  {
+   "label": "C1",
+   "ownLevel": 0,
+   "read": 75,
+   "ownRows": 45,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Instituto Nacional (en) · «ingresar» o «estudiar» o «recibirse» o «egresar» o «formarse» o «ser alumno» … · con persona",
+     "url": "e=e_e49fbc1d0dc7~en&p=p_44105d11d77e&p=p_1d4d6c819a82&p=p_160f77154ea0&p=p_2a543d55c081&p=p_553efa70caa7&p=p_416069634e6b&p=p_7daada202ff0&p=p_ea9671cbbbd2&p=p_2aaadf357a42&p=p_d20434cd6de2&tipo=PERSON",
+     "total": 46,
+     "minisites": 43
+    },
+    {
+     "name": "sin fijar los roles",
+     "title": "Instituto Nacional · «ingresar» o «estudiar» o «recibirse» o «egresar» o «formarse» o «ser alumno» … · con persona",
+     "url": "e=e_e49fbc1d0dc7&p=p_44105d11d77e&p=p_1d4d6c819a82&p=p_160f77154ea0&p=p_2a543d55c081&p=p_553efa70caa7&p=p_416069634e6b&p=p_7daada202ff0&p=p_ea9671cbbbd2&p=p_2aaadf357a42&p=p_d20434cd6de2&tipo=PERSON",
+     "total": 75,
+     "minisites": 59
+    },
+    {
+     "name": "todo lo de estas entidades",
+     "title": "Instituto Nacional",
+     "url": "e=e_e49fbc1d0dc7",
+     "total": 196,
+     "minisites": 109
+    }
+   ]
+  }
+ ],
+ "read": [
+  [
+   "s_c29e658f5491"
+  ],
+  [
+   "s_24de35b94290"
+  ],
+  [
+   "s_e63d1bd5e58b"
+  ],
+  [
+   "s_b71f7b5c93ea"
+  ],
+  [
+   "s_b441f247f149"
+  ],
+  [
+   "s_8e8074506a79"
+  ],
+  [
+   "s_0dc98a0d0e4f"
+  ],
+  [
+   "s_fff567cf8b77"
+  ],
+  [
+   "s_ed12e0f66a78"
+  ],
+  [
+   "s_704de5a7b3ec"
+  ],
+  [
+   "s_b060e761fa44"
+  ],
+  [
+   "s_2205a7ad92d0"
+  ],
+  [
+   "s_2e2bc85dda23"
+  ],
+  [
+   "s_9ffc2c649500"
+  ],
+  [
+   "s_cea0aa42e135",
+   "s_c9b95e687851"
+  ],
+  [
+   "s_abdd9894b946"
+  ],
+  [
+   "s_acfccf484fd3"
+  ],
+  [
+   "s_4072f366d8d9"
+  ],
+  [
+   "s_28def8cb0121"
+  ],
+  [
+   "s_1f9e53d8479f"
+  ],
+  [
+   "s_651d14c81a7a"
+  ],
+  [
+   "s_bae1037c6fb3"
+  ],
+  [
+   "s_bbb281525dd1"
+  ],
+  [
+   "s_e09ee5da9dce"
+  ],
+  [
+   "s_3d85310c42a9"
+  ],
+  [
+   "s_7528ad4dea32"
+  ],
+  [
+   "s_c5e07eb434c4"
+  ],
+  [
+   "s_6b1e44fb5659"
+  ],
+  [
+   "s_f6856303e02f"
+  ],
+  [
+   "s_299545a1761c"
+  ],
+  [
+   "s_be2425df83b8"
+  ],
+  [
+   "s_7cf863b7aaa8"
+  ],
+  [
+   "s_6184e8a88195"
+  ],
+  [
+   "s_53e9ac78eaf8"
+  ],
+  [
+   "s_9d226d6640c5"
+  ],
+  [
+   "s_feddb0005ec6"
+  ],
+  [
+   "s_47c9efe7d452"
+  ],
+  [
+   "s_82c052b8309c"
+  ],
+  [
+   "s_78c2b7a0632c"
+  ],
+  [
+   "s_a43278ca1eb6"
+  ],
+  [
+   "s_962a63ba7ac9"
+  ],
+  [
+   "s_f917c5285727"
+  ],
+  [
+   "s_1e663fd42447"
+  ],
+  [
+   "s_0235d424fe01"
+  ],
+  [
+   "s_2af9fd20f1c6"
+  ],
+  [
+   "s_9fc6c6f66dff"
+  ],
+  [
+   "s_9deef760c446"
+  ],
+  [
+   "s_621addc422f9"
+  ],
+  [
+   "s_a430b8ef6877"
+  ],
+  [
+   "s_c29d041ec101"
+  ],
+  [
+   "s_c15f9d09176c"
+  ],
+  [
+   "s_778508954a56"
+  ],
+  [
+   "s_e35eac2a145b"
+  ],
+  [
+   "s_8250da4dadc4"
+  ],
+  [
+   "s_7cd0ecd62279",
+   "s_833bbb77d523"
+  ],
+  [
+   "s_d75014db8ac1"
+  ],
+  [
+   "s_cbfda65893b6"
+  ],
+  [
+   "s_1f432a97a7c3"
+  ],
+  [
+   "s_61431d49a294"
+  ],
+  [
+   "s_78f8b5bb4822"
+  ],
+  [
+   "s_2e42867dba9c"
+  ],
+  [
+   "s_b0a273f86fa7"
+  ],
+  [
+   "s_39c34220e728"
+  ],
+  [
+   "s_7e0c03462909"
+  ],
+  [
+   "s_d93df357edd0"
+  ],
+  [
+   "s_adc49ac2e3c7"
+  ],
+  [
+   "s_8f5772ab91f1"
+  ],
+  [
+   "s_f0c630e3e6f0"
+  ],
+  [
+   "s_f4b3a2d1a622"
+  ],
+  [
+   "s_a78b7caf2166"
+  ],
+  [
+   "s_212543e047e4"
+  ],
+  [
+   "s_837e2813d529"
+  ],
+  [
+   "s_f641662bf94c"
+  ],
+  [
+   "s_836126f464fb"
+  ],
+  [
+   "s_e596823d408a"
+  ]
+ ],
+ "own": 45,
+ "seconds": 2.32,
+ "cost": 0.00020997439987712003,
+ "calls": 1,
+ "tokens_out": 164
+}

@@ -1,0 +1,69 @@
+{
+ "id": "naive-4",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "La Corporación de Fomento de la Producción (CORFO) fue creada por la ley Nº6.334 el 29 de abril de 1939, durante el gobierno de Pedro Aguirre Cerda y el Frente Popular [4][5][11][16][18]. Su objetivo era el fomento de la economía nacional y estuvo encargada de elaborar y realizar un vasto plan de fomento productivo [8][12]. Desde 1939 impulsó la industrialización del país por medio de la electricidad, el acero y el petróleo [20], lideró una industrialización por sustitución de importaciones [2][17] y logró el surgimiento de empresas estatales básicas para la industrialización entre 1938 y 1952 [3]. También aprobó el Plan de Electrificación del país en 1943 [30] y descubrió petróleo en Magallanes en 1945 [31].",
+ "sentences": [
+  {
+   "text": "La Corporación de Fomento de la Producción (CORFO) fue creada por la ley Nº6.334 el 29 de abril de 1939, durante el gobierno de Pedro Aguirre Cerda y el Frente Popular [4][5][11][16][18].",
+   "cites": [
+    4,
+    5,
+    11,
+    16,
+    18
+   ],
+   "queries": [],
+   "flags": [
+    "nombre CORFO"
+   ]
+  },
+  {
+   "text": "Su objetivo era el fomento de la economía nacional y estuvo encargada de elaborar y realizar un vasto plan de fomento productivo [8][12].",
+   "cites": [
+    8,
+    12
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Desde 1939 impulsó la industrialización del país por medio de la electricidad, el acero y el petróleo [20], lideró una industrialización por sustitución de importaciones [2][17] y logró el surgimiento de empresas estatales básicas para la industrialización entre 1938 y 1952 [3].",
+   "cites": [
+    20,
+    2,
+    17,
+    3
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "También aprobó el Plan de Electrificación del país en 1943 [30] y descubrió petróleo en Magallanes en 1945 [31].",
+   "cites": [
+    30,
+    31
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 40,
+  "cited": 13,
+  "dropped": 0,
+  "flagged": 1
+ },
+ "unknown": [],
+ "rewritten": {
+  "first": "La Corporación de Fomento de la Producción (CORFO) fue creada por la ley Nº6.334 el 29 de abril de 1939, durante el gobierno de Pedro Aguirre Cerda y el Frente Popular [4][5][11][16][18]. Su objetivo era el fomento de la economía nacional y estuvo encargada de elaborar y realizar un vasto plan de fomento productivo [8][12]. Desde 1939 impulsó la industrialización del país por medio de la electricidad, el acero y el petróleo [20], lideró una industrialización por sustitución de importaciones [2][17] y logró el surgimiento de empresas estatales básicas para la industrialización entre 1938 y 1952 [3]. También aprobó el Plan de Electrificación del país en 1943 [30] y descubrió petróleo en Magallanes en 1945 [31].",
+  "unknown": []
+ },
+ "failed": null,
+ "seconds": 7.5600000000000005,
+ "cost": 0.0027094050082799997,
+ "calls": 2,
+ "tokens_in": 7010,
+ "tokens_out": 437,
+ "reasoning": 0
+}

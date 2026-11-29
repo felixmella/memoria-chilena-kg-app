@@ -1,0 +1,99 @@
+{
+ "id": "naive-8",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "Valparaíso fue fundado en 1536 por Juan de Saavedra en la bahía de Quintil, que bautizó con ese nombre [3][4]. En 1544 Pedro de Valdivia lo declaró puerto de Santiago [7][9]. Durante la Colonia articuló el comercio exterior de Chile [5] y fue declarado puerto natural abastecedor de Santiago [7]. En 1712-1713 estaba compuesto por «un centenar de pobres casas mal dispuestas y de diferentes niveles» [20]. En el siglo XIX se transformó en el puerto estratégico de las comunicaciones ultramarinas [35] y en 1830 se convirtió en «el emporio comercial del Océano Pacífico» [48]. En 1850 era «la capital comercial, industrial y financiera del país» [56]. En 1866 fue bombardeado por la Escuadra Española [63]. En 2003 fue declarado Patrimonio Cultural de la Humanidad [115]. El grafo registra 580 afirmaciones de 230 minisitios sobre Valparaíso [C1].",
+ "sentences": [
+  {
+   "text": "Valparaíso fue fundado en 1536 por Juan de Saavedra en la bahía de Quintil, que bautizó con ese nombre [3][4].",
+   "cites": [
+    3,
+    4
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1544 Pedro de Valdivia lo declaró puerto de Santiago [7][9].",
+   "cites": [
+    7,
+    9
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Durante la Colonia articuló el comercio exterior de Chile [5] y fue declarado puerto natural abastecedor de Santiago [7].",
+   "cites": [
+    5,
+    7
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1712-1713 estaba compuesto por «un centenar de pobres casas mal dispuestas y de diferentes niveles» [20].",
+   "cites": [
+    20
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En el siglo XIX se transformó en el puerto estratégico de las comunicaciones ultramarinas [35] y en 1830 se convirtió en «el emporio comercial del Océano Pacífico» [48].",
+   "cites": [
+    35,
+    48
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1850 era «la capital comercial, industrial y financiera del país» [56].",
+   "cites": [
+    56
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1866 fue bombardeado por la Escuadra Española [63].",
+   "cites": [
+    63
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 2003 fue declarado Patrimonio Cultural de la Humanidad [115].",
+   "cites": [
+    115
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "El grafo registra 580 afirmaciones de 230 minisitios sobre Valparaíso [C1].",
+   "cites": [],
+   "queries": [
+    "C1"
+   ],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 120,
+  "cited": 11,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 2.11,
+ "cost": 0.0007291905600000002,
+ "calls": 1,
+ "tokens_in": 7612,
+ "tokens_out": 274,
+ "reasoning": 0
+}

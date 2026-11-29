@@ -1,0 +1,183 @@
+{
+ "id": "no-3",
+ "kind": "modelo",
+ "plans": [
+  {
+   "consultas": [
+    {
+     "entidades": [
+      {
+       "id": "E1",
+       "rol": null
+      }
+     ],
+     "modo": "cualquiera",
+     "predicados": [],
+     "desde": null,
+     "hasta": null,
+     "palabras": "medía",
+     "tipo_participante": null
+    }
+   ],
+   "ver_antes": false
+  }
+ ],
+ "failed": null,
+ "queries": [
+  {
+   "label": "C1",
+   "ownLevel": 1,
+   "read": 40,
+   "ownRows": 172,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Bernardo O'Higgins · oraciones con «media»",
+     "url": "e=e_27e8ee0dc7ef&texto=media",
+     "total": 0,
+     "minisites": 0
+    },
+    {
+     "name": "sin exigir las palabras",
+     "title": "Bernardo O'Higgins",
+     "url": "e=e_27e8ee0dc7ef",
+     "total": 178,
+     "minisites": 43
+    }
+   ]
+  }
+ ],
+ "read": [
+  [
+   "s_6ebfdda90d97",
+   "s_d7bd7b3721fd"
+  ],
+  [
+   "s_e983b66f186b"
+  ],
+  [
+   "s_71aa7b5a1e16"
+  ],
+  [
+   "s_9364c576779e"
+  ],
+  [
+   "s_04b363a175fa"
+  ],
+  [
+   "s_0fd7365b3b10",
+   "s_cd296d6e2075"
+  ],
+  [
+   "s_44a3e01c15f2",
+   "s_99e89d0ee12e"
+  ],
+  [
+   "s_e5699f703e38"
+  ],
+  [
+   "s_83cdaab1d30a"
+  ],
+  [
+   "s_55236d28bf3b"
+  ],
+  [
+   "s_d17284f043e7"
+  ],
+  [
+   "s_83e87ab3d81f"
+  ],
+  [
+   "s_402dfcf6e29c",
+   "s_c1a53640fad8"
+  ],
+  [
+   "s_fda8b1f68b14"
+  ],
+  [
+   "s_200b7b1c8f9a"
+  ],
+  [
+   "s_022378adc56a"
+  ],
+  [
+   "s_844ed661a782"
+  ],
+  [
+   "s_c3ec2ae6538a"
+  ],
+  [
+   "s_c5317fc3da07"
+  ],
+  [
+   "s_17c17141a5e5"
+  ],
+  [
+   "s_92f1dff6ef5e"
+  ],
+  [
+   "s_fd099f86d19d"
+  ],
+  [
+   "s_9e3cd149e163"
+  ],
+  [
+   "s_e953c482bb13"
+  ],
+  [
+   "s_02ee25642d11"
+  ],
+  [
+   "s_a4b7700c43fb"
+  ],
+  [
+   "s_b08432ca4328"
+  ],
+  [
+   "s_eaafd96fa86f"
+  ],
+  [
+   "s_3bc7eab679b1"
+  ],
+  [
+   "s_4278d7809aad"
+  ],
+  [
+   "s_94f7c79f67b0"
+  ],
+  [
+   "s_44c4837a5b09"
+  ],
+  [
+   "s_c3f70df7aa02"
+  ],
+  [
+   "s_3d7e40ed6a01"
+  ],
+  [
+   "s_8ff4413ef79a"
+  ],
+  [
+   "s_bda7188e0a6f"
+  ],
+  [
+   "s_3a282e9203b0"
+  ],
+  [
+   "s_090527256f31",
+   "s_89ede47476eb"
+  ],
+  [
+   "s_db3926e8c5c7",
+   "s_dac60b05420e"
+  ],
+  [
+   "s_a6c90f9d481f"
+  ]
+ ],
+ "own": 40,
+ "seconds": 0.83,
+ "cost": 0.00011488199999999999,
+ "calls": 1,
+ "tokens_out": 71
+}

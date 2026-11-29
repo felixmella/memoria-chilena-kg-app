@@ -1,0 +1,16 @@
+{
+ "id": "rol-1",
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "Pedro Aguirre Cerda",
+   "ministro del Interior"
+  ],
+  "desde": null,
+  "hasta": null,
+  "tipo": "hecho"
+ },
+ "seconds": 1.13,
+ "cost": 2.6773599999999997e-05,
+ "calls": 1
+}

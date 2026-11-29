@@ -1,0 +1,106 @@
+{
+ "id": "naive-2",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "Pablo Neruda fue uno de los poetas más fecundos de la literatura chilena, latinoamericana y mundial del siglo XX [8]. Nació el 12 de julio de 1904 en Parral [5], hijo de Rosa Basoalto de Reyes y José del Carmen Reyes Morales [6]. Realizó sus estudios en el liceo de hombres de Temuco [12], donde comenzó su actividad como poeta entre 1910 y 1917 [10]. Adoptó su seudónimo en octubre de 1920 [22][23].\n\nEn su trayectoria, publicó obras como Crepusculario (1923) [31], Los versos del capitán (1952) [65] y Canto General [55][64][119]. Fue cónsul en Java en 1930 [38] y en Madrid en 1935 [43], y dirigió la Alianza de Intelectuales de Chile en 1937 [45]. Ingresó al Partido Comunista el 8 de julio de 1945 [58], siendo exiliado por el gobierno de Gabriel González Videla en 1949 [60]. En 1970, fue precandidato presidencial por el Partido Comunista y generalísimo de Salvador Allende [87][88]. Murió el 23 de septiembre de 1973 en la Clínica Santa María de Santiago [97].",
+ "sentences": [
+  {
+   "text": "Pablo Neruda fue uno de los poetas más fecundos de la literatura chilena, latinoamericana y mundial del siglo XX [8].",
+   "cites": [
+    8
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Nació el 12 de julio de 1904 en Parral [5], hijo de Rosa Basoalto de Reyes y José del Carmen Reyes Morales [6].",
+   "cites": [
+    5,
+    6
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Realizó sus estudios en el liceo de hombres de Temuco [12], donde comenzó su actividad como poeta entre 1910 y 1917 [10].",
+   "cites": [
+    12,
+    10
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Adoptó su seudónimo en octubre de 1920 [22][23].",
+   "cites": [
+    22,
+    23
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En su trayectoria, publicó obras como Crepusculario (1923) [31], Los versos del capitán (1952) [65] y Canto General [55][64][119].",
+   "cites": [
+    31,
+    65,
+    55,
+    64,
+    119
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Fue cónsul en Java en 1930 [38] y en Madrid en 1935 [43], y dirigió la Alianza de Intelectuales de Chile en 1937 [45].",
+   "cites": [
+    38,
+    43,
+    45
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Ingresó al Partido Comunista el 8 de julio de 1945 [58], siendo exiliado por el gobierno de Gabriel González Videla en 1949 [60].",
+   "cites": [
+    58,
+    60
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1970, fue precandidato presidencial por el Partido Comunista y generalísimo de Salvador Allende [87][88].",
+   "cites": [
+    87,
+    88
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Murió el 23 de septiembre de 1973 en la Clínica Santa María de Santiago [97].",
+   "cites": [
+    97
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 120,
+  "cited": 20,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 5.91,
+ "cost": 0.0007518400003967999,
+ "calls": 1,
+ "tokens_in": 7480,
+ "tokens_out": 348,
+ "reasoning": 0
+}

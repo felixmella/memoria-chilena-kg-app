@@ -1,0 +1,53 @@
+{
+ "id": "no-1",
+ "kind": "aplicacion",
+ "plans": [
+  {
+   "consultas": [
+    {
+     "entidades": [],
+     "modo": "cualquiera",
+     "predicados": [
+      "ganar"
+     ],
+     "desde": 2010,
+     "hasta": 2010,
+     "palabras": "mundial fútbol",
+     "tipo_participante": "PERSON"
+    }
+   ],
+   "ver_antes": false
+  }
+ ],
+ "failed": null,
+ "queries": [
+  {
+   "label": "C1",
+   "ownLevel": null,
+   "read": 0,
+   "ownRows": 0,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "«recibir» o «ganar» o «derrotar» o «ganar el concurso» o «ganar el reconocimiento» o «ganar vigencia» … · con persona · oraciones con «mundial futbol» · 2010",
+     "url": "desde=2010&hasta=2010&amplios=no&p=p_d13ac57f4b47&p=p_4863fcc050b4&p=p_13cfd60b91e8&p=p_8e9727f63151&p=p_06c13d1c0239&p=p_30ad7bc75d7e&p=p_56ec734b1228&p=p_e48ee853f4a4&tipo=PERSON&texto=mundial+futbol",
+     "total": 0,
+     "minisites": 0
+    },
+    {
+     "name": "sin exigir el tipo",
+     "title": "«recibir» o «ganar» o «derrotar» o «ganar el concurso» o «ganar el reconocimiento» o «ganar vigencia» … · oraciones con «mundial futbol» · 2010",
+     "url": "desde=2010&hasta=2010&amplios=no&p=p_d13ac57f4b47&p=p_4863fcc050b4&p=p_13cfd60b91e8&p=p_8e9727f63151&p=p_06c13d1c0239&p=p_30ad7bc75d7e&p=p_56ec734b1228&p=p_e48ee853f4a4&texto=mundial+futbol",
+     "total": 0,
+     "minisites": 0
+    }
+   ]
+  }
+ ],
+ "read": [],
+ "own": 0,
+ "seconds": 1.38,
+ "cost": 9.7488e-05,
+ "calls": 1,
+ "tokens_out": 94
+}

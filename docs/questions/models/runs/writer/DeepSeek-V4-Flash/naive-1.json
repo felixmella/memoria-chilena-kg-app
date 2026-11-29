@@ -1,0 +1,115 @@
+{
+ "id": "naive-1",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "Salvador Allende Gossens nació en Santiago el 26 de junio de 1908, en el seno de una familia de la alta clase media de Valparaíso [2][3]. Fue médico cirujano, socialista y masón [4][7][8]. Participó en la fundación del Partido Socialista en 1933 [12] y fue su primer secretario regional [11]. Fue diputado por Valparaíso y Quillota en 1937 [14], y senador desde 1945 [20][21]. Fue candidato a la Presidencia de la República en 1952, 1958 y 1964 [23][28][31]. En 1970 obtuvo la primera mayoría relativa (36,3 %) [40][43] y fue elegido Presidente de la República por el Congreso Nacional el 24 de octubre de 1970 [45][46]. Asumió el 4 de noviembre de 1970 [48][49][50], convirtiéndose en el primer mandatario socialista elegido democráticamente en el mundo [64]. Gobernó bajo la doctrina de la \"vía democrática al socialismo\" [84] y fue derrocado por el golpe de Estado de 1973 [110]. Murió el 11 de septiembre de 1973 [103], suicidándose durante el golpe [108][109].",
+ "sentences": [
+  {
+   "text": "Salvador Allende Gossens nació en Santiago el 26 de junio de 1908, en el seno de una familia de la alta clase media de Valparaíso [2][3].",
+   "cites": [
+    2,
+    3
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Fue médico cirujano, socialista y masón [4][7][8].",
+   "cites": [
+    4,
+    7,
+    8
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Participó en la fundación del Partido Socialista en 1933 [12] y fue su primer secretario regional [11].",
+   "cites": [
+    12,
+    11
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Fue diputado por Valparaíso y Quillota en 1937 [14], y senador desde 1945 [20][21].",
+   "cites": [
+    14,
+    20,
+    21
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Fue candidato a la Presidencia de la República en 1952, 1958 y 1964 [23][28][31].",
+   "cites": [
+    23,
+    28,
+    31
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1970 obtuvo la primera mayoría relativa (36,3 %) [40][43] y fue elegido Presidente de la República por el Congreso Nacional el 24 de octubre de 1970 [45][46].",
+   "cites": [
+    40,
+    43,
+    45,
+    46
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Asumió el 4 de noviembre de 1970 [48][49][50], convirtiéndose en el primer mandatario socialista elegido democráticamente en el mundo [64].",
+   "cites": [
+    48,
+    49,
+    50,
+    64
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Gobernó bajo la doctrina de la \"vía democrática al socialismo\" [84] y fue derrocado por el golpe de Estado de 1973 [110].",
+   "cites": [
+    84,
+    110
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Murió el 11 de septiembre de 1973 [103], suicidándose durante el golpe [108][109].",
+   "cites": [
+    103,
+    108,
+    109
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 120,
+  "cited": 26,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": {
+  "first": "Salvador Allende Gossens nació en Santiago el 26 de junio de 1908, en el seno de una familia de la alta clase media de Valparaíso [2][3]. Fue médico cirujano, socialista y masón, perteneciente a la Gran Logia de Chile [4][5][7][8]. Participó en la fundación del Partido Socialista en 1933 y fue su primer secretario regional [11][12]. Fue diputado por Valparaíso y Quillota en 1937, y senador desde 1945 [14][20][22]. Fue ministro de Salubridad en el gobierno de Pedro Aguirre Cerda [16]. Fue candidato a la presidencia en 1952, 1958 y 1964, y finalmente resultó electo Presidente de la República en 1970, obteniendo la primera mayoría relativa [23][28][31][40][45]. Gobernó entre 1970 y 1973, intentando transitar al socialismo por la vía democrática [85][87]. Murió el 11 de septiembre de 1973, durante el golpe de Estado, suicidándose en La Moneda [103][108][109].",
+  "unknown": []
+ },
+ "failed": null,
+ "seconds": 4.359999999999999,
+ "cost": 0.000944892,
+ "calls": 2,
+ "tokens_in": 15186,
+ "tokens_out": 626,
+ "reasoning": 0
+}

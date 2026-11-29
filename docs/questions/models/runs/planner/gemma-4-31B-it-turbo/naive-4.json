@@ -1,0 +1,189 @@
+{
+ "id": "naive-4",
+ "kind": "modelo",
+ "plans": [
+  {
+   "consultas": [
+    {
+     "entidades": [
+      {
+       "id": "E1",
+       "rol": null
+      },
+      {
+       "id": "E2",
+       "rol": null
+      }
+     ],
+     "modo": "cualquiera",
+     "predicados": [],
+     "desde": null,
+     "hasta": null,
+     "palabras": "",
+     "tipo_participante": null
+    }
+   ],
+   "ver_antes": false
+  }
+ ],
+ "failed": null,
+ "queries": [
+  {
+   "label": "C1",
+   "ownLevel": 0,
+   "read": 43,
+   "ownRows": 43,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "CORFO o Corporación de Fomento de la Producción",
+     "url": "e=e_61207faf0e90&e=e_06882b115c73&modo=cualquiera",
+     "total": 49,
+     "minisites": 23
+    }
+   ]
+  }
+ ],
+ "read": [
+  [
+   "s_7d14f50cac2e"
+  ],
+  [
+   "s_9f5106c39790"
+  ],
+  [
+   "s_fe504eff23fa"
+  ],
+  [
+   "s_e3542260c66e"
+  ],
+  [
+   "s_298c404384c6"
+  ],
+  [
+   "s_c220cae25f59"
+  ],
+  [
+   "s_65505cdf492b"
+  ],
+  [
+   "s_1afbbf6ecc6f",
+   "s_625613a7cdfe"
+  ],
+  [
+   "s_268209628b7b"
+  ],
+  [
+   "s_36b1ea99da06"
+  ],
+  [
+   "s_25040ae89816"
+  ],
+  [
+   "s_a44c82f4a6c8"
+  ],
+  [
+   "s_e684731893a7"
+  ],
+  [
+   "s_b802f96ecf6e"
+  ],
+  [
+   "s_82912b461afd"
+  ],
+  [
+   "s_763567b13823"
+  ],
+  [
+   "s_c142f89e3219"
+  ],
+  [
+   "s_f0d712e9616e"
+  ],
+  [
+   "s_449edb17faab"
+  ],
+  [
+   "s_a2b34b97f99b"
+  ],
+  [
+   "s_f6938b395e7b"
+  ],
+  [
+   "s_2acfd1927416"
+  ],
+  [
+   "s_adb9df45a21a"
+  ],
+  [
+   "s_15b28b5b0b9a"
+  ],
+  [
+   "s_7f4402a38f97"
+  ],
+  [
+   "s_09fd770e21d0"
+  ],
+  [
+   "s_243477e4d9b1"
+  ],
+  [
+   "s_a38f7d1d5176",
+   "s_9acac1c6930f",
+   "s_89a06159c797",
+   "s_7aeb9cb63c9f"
+  ],
+  [
+   "s_557d99444238"
+  ],
+  [
+   "s_472f07825d34"
+  ],
+  [
+   "s_4b9d931f5aa2"
+  ],
+  [
+   "s_3e9a5723d8dc"
+  ],
+  [
+   "s_197b038158e2"
+  ],
+  [
+   "s_a31b7cb84d75"
+  ],
+  [
+   "s_1f6e87bddb07"
+  ],
+  [
+   "s_5e6644bb9f3d"
+  ],
+  [
+   "s_6e8f136ef0de"
+  ],
+  [
+   "s_0223c4321903",
+   "s_28a99b36a567"
+  ],
+  [
+   "s_65585154a547",
+   "s_a2296cc5fe6a"
+  ],
+  [
+   "s_c0442f078635"
+  ],
+  [
+   "s_0b14b58e6d21"
+  ],
+  [
+   "s_aa210a67aa69"
+  ],
+  [
+   "s_b17faaa16510"
+  ]
+ ],
+ "own": 43,
+ "seconds": 5.75,
+ "cost": 0.0001503600004096,
+ "calls": 1,
+ "tokens_out": 127
+}

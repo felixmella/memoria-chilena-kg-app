@@ -1,0 +1,276 @@
+{
+ "id": "per-2",
+ "kind": "modelo",
+ "plans": [
+  {
+   "consultas": [
+    {
+     "entidades": [],
+     "modo": "cualquiera",
+     "predicados": [
+      "fundar",
+      "crear",
+      "publicar"
+     ],
+     "desde": 1920,
+     "hasta": 1929,
+     "palabras": "revista",
+     "tipo_participante": "WORK"
+    }
+   ],
+   "ver_antes": false
+  }
+ ],
+ "failed": null,
+ "queries": [
+  {
+   "label": "C1",
+   "ownLevel": 0,
+   "read": 72,
+   "ownRows": 70,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "«publicar» o «fundar» o «crear» o «publicar la segunda edición» o «publicar la traducción» o «publicar el segundo tomo» … · con obra · oraciones con «revista» · 1920–1929",
+     "url": "desde=1920&hasta=1929&amplios=no&p=p_6dcdad719fe7&p=p_8aec4aa679d2&p=p_b8bf7a39635c&p=p_57e4e227aa95&p=p_83c8200afa96&p=p_f1f837d9489a&p=p_99264e305f67&p=p_861b6eba31ae&p=p_43ee5a52bfda&p=p_7a610a4a29bb&p=p_68fb1298206a&p=p_423b29ef0119&p=p_361193a2215f&p=p_46aeee7164a3&p=p_562d9041f0f8&p=p_57f9543bd042&p=p_60438ca612f3&p=p_8e8ffd16dd05&p=p_9283016b4350&p=p_c27de4e99432&tipo=WORK&texto=revista",
+     "total": 74,
+     "minisites": 36
+    },
+    {
+     "name": "sin exigir el tipo",
+     "title": "«publicar» o «fundar» o «crear» o «publicar la segunda edición» o «publicar la traducción» o «publicar el segundo tomo» … · oraciones con «revista» · 1920–1929",
+     "url": "desde=1920&hasta=1929&amplios=no&p=p_6dcdad719fe7&p=p_8aec4aa679d2&p=p_b8bf7a39635c&p=p_57e4e227aa95&p=p_83c8200afa96&p=p_f1f837d9489a&p=p_99264e305f67&p=p_861b6eba31ae&p=p_43ee5a52bfda&p=p_7a610a4a29bb&p=p_68fb1298206a&p=p_423b29ef0119&p=p_361193a2215f&p=p_46aeee7164a3&p=p_562d9041f0f8&p=p_57f9543bd042&p=p_60438ca612f3&p=p_8e8ffd16dd05&p=p_9283016b4350&p=p_c27de4e99432&texto=revista",
+     "total": 76,
+     "minisites": 38
+    }
+   ]
+  }
+ ],
+ "read": [
+  [
+   "s_9f2650331cc2"
+  ],
+  [
+   "s_dc01ca50a560"
+  ],
+  [
+   "s_cbf3fdf465f5"
+  ],
+  [
+   "s_91cbe569d968",
+   "s_3d27065b1307"
+  ],
+  [
+   "s_7b1cbd546898"
+  ],
+  [
+   "s_a9c0995bb09c"
+  ],
+  [
+   "s_c28c0bcf03f7"
+  ],
+  [
+   "s_18da0009d899"
+  ],
+  [
+   "s_ca794eef603f"
+  ],
+  [
+   "s_61b507281d7f"
+  ],
+  [
+   "s_10c66783c76f"
+  ],
+  [
+   "s_c1d4f2ee8cde"
+  ],
+  [
+   "s_f0b22aa75f5d"
+  ],
+  [
+   "s_3d4c4cdc52da"
+  ],
+  [
+   "s_3c6b6e0f4d14"
+  ],
+  [
+   "s_4561be3dc87b"
+  ],
+  [
+   "s_eff5160d666c"
+  ],
+  [
+   "s_12963a6d4cff"
+  ],
+  [
+   "s_10d86f2e6c0b"
+  ],
+  [
+   "s_4b5912ea4e58"
+  ],
+  [
+   "s_9902254fe57e"
+  ],
+  [
+   "s_ac498c17da6e"
+  ],
+  [
+   "s_af6bbbc2abd1"
+  ],
+  [
+   "s_10a69b2f3fe0"
+  ],
+  [
+   "s_71ac7b2000b5"
+  ],
+  [
+   "s_b7a09bd593aa"
+  ],
+  [
+   "s_5f06626f6104"
+  ],
+  [
+   "s_47df13cd8856",
+   "s_46a13bb4aabf"
+  ],
+  [
+   "s_c6623ed4ad18",
+   "s_8be21106672d"
+  ],
+  [
+   "s_fafff35a3a72"
+  ],
+  [
+   "s_681b2c14e006"
+  ],
+  [
+   "s_d526b1ff80c2"
+  ],
+  [
+   "s_7ff5a68a5591"
+  ],
+  [
+   "s_969a14e57f1e"
+  ],
+  [
+   "s_849379070ca8"
+  ],
+  [
+   "s_745b3b153394"
+  ],
+  [
+   "s_1ea5a818c2a9"
+  ],
+  [
+   "s_9bd4d6158f65"
+  ],
+  [
+   "s_f1b533825e88"
+  ],
+  [
+   "s_9cc5184e6bd5"
+  ],
+  [
+   "s_183579d1c007"
+  ],
+  [
+   "s_62128fdffc15"
+  ],
+  [
+   "s_695d676015ff"
+  ],
+  [
+   "s_7496220aaf45"
+  ],
+  [
+   "s_649a6cd1b978"
+  ],
+  [
+   "s_c1bfbd4b0fda"
+  ],
+  [
+   "s_a2d3e36a101b"
+  ],
+  [
+   "s_a9fca56e36c6"
+  ],
+  [
+   "s_0d1419ce54b9"
+  ],
+  [
+   "s_07a08e4b65cf"
+  ],
+  [
+   "s_743e9b3c230f"
+  ],
+  [
+   "s_636fc69158a2"
+  ],
+  [
+   "s_8c0f945e3513"
+  ],
+  [
+   "s_263f6fb1fb1f"
+  ],
+  [
+   "s_ffab85c9f2ed"
+  ],
+  [
+   "s_a64e0af78170"
+  ],
+  [
+   "s_aa9e747d2afd",
+   "s_89642947c03a"
+  ],
+  [
+   "s_f72251356e61"
+  ],
+  [
+   "s_ad2f8fbf4a53"
+  ],
+  [
+   "s_416afc9be203"
+  ],
+  [
+   "s_ce8757d3dad8"
+  ],
+  [
+   "s_9f3a32c48a8c"
+  ],
+  [
+   "s_7990b75723e0"
+  ],
+  [
+   "s_3c7a60b7bd9d"
+  ],
+  [
+   "s_2545d66bfad0"
+  ],
+  [
+   "s_a8f20bf55093"
+  ],
+  [
+   "s_051069212fb6"
+  ],
+  [
+   "s_2fe2b1c91885"
+  ],
+  [
+   "s_9644083f8817"
+  ],
+  [
+   "s_a1cde2c6bf53"
+  ],
+  [
+   "s_42fd5ccac466"
+  ],
+  [
+   "s_644dc23ae5cf"
+  ]
+ ],
+ "own": 70,
+ "seconds": 1.8,
+ "cost": 5.4108000000000004e-05,
+ "calls": 1,
+ "tokens_out": 98
+}

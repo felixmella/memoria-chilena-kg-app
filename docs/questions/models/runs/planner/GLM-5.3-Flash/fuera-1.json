@@ -1,0 +1,184 @@
+{
+ "id": "fuera-1",
+ "kind": "modelo",
+ "plans": [
+  {
+   "consultas": [
+    {
+     "entidades": [
+      {
+       "id": "E1",
+       "rol": null
+      }
+     ],
+     "modo": "cualquiera",
+     "predicados": [],
+     "desde": null,
+     "hasta": null,
+     "palabras": "capital",
+     "tipo_participante": null
+    }
+   ],
+   "ver_antes": false
+  }
+ ],
+ "failed": null,
+ "queries": [
+  {
+   "label": "C1",
+   "ownLevel": 1,
+   "read": 40,
+   "ownRows": 200,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Francia · oraciones con «capital»",
+     "url": "e=e_a52fa11e6e12&texto=capital",
+     "total": 0,
+     "minisites": 0
+    },
+    {
+     "name": "sin exigir las palabras",
+     "title": "Francia",
+     "url": "e=e_a52fa11e6e12",
+     "total": 207,
+     "minisites": 106
+    }
+   ]
+  }
+ ],
+ "read": [
+  [
+   "s_788c2e23af3c"
+  ],
+  [
+   "s_04b6d60bbea1"
+  ],
+  [
+   "s_6f179dda7794"
+  ],
+  [
+   "s_00f192420003"
+  ],
+  [
+   "s_f025728beb80"
+  ],
+  [
+   "s_2200ddc63b62"
+  ],
+  [
+   "s_a1039a4ffb77"
+  ],
+  [
+   "s_44a4d6534dd3"
+  ],
+  [
+   "s_3b47c0fa5302"
+  ],
+  [
+   "s_f33ac66737b4"
+  ],
+  [
+   "s_b64ba6f65529"
+  ],
+  [
+   "s_f71474ce0568"
+  ],
+  [
+   "s_8887060357f5"
+  ],
+  [
+   "s_3070b5be3153"
+  ],
+  [
+   "s_164b3a173d60"
+  ],
+  [
+   "s_909cf5df3d93"
+  ],
+  [
+   "s_e75eb335e7d3"
+  ],
+  [
+   "s_e405b124b421"
+  ],
+  [
+   "s_22e5dfa792cd"
+  ],
+  [
+   "s_5d704f9d216e"
+  ],
+  [
+   "s_ade26b742e54"
+  ],
+  [
+   "s_c3b826f7a547"
+  ],
+  [
+   "s_ccfdf68239ae"
+  ],
+  [
+   "s_3ecc44b0dd46"
+  ],
+  [
+   "s_8f1add9e647a"
+  ],
+  [
+   "s_7d9c48acf10f"
+  ],
+  [
+   "s_fb80ae3820fd"
+  ],
+  [
+   "s_5937caf7e7d1"
+  ],
+  [
+   "s_dbea5f22d108",
+   "s_74374ce2506f"
+  ],
+  [
+   "s_81039d72ba66"
+  ],
+  [
+   "s_321c5b66b212",
+   "s_8c18134f2f63"
+  ],
+  [
+   "s_07fe5dc78cc2",
+   "s_b5acc0c95780"
+  ],
+  [
+   "s_60f1f8d16fd6",
+   "s_4da2410b5bf7"
+  ],
+  [
+   "s_9a2639f0eed4"
+  ],
+  [
+   "s_848ead60ebc4",
+   "s_da052af56db8"
+  ],
+  [
+   "s_3e614f97ae9e",
+   "s_77001fc400b3"
+  ],
+  [
+   "s_9d99e7d38bb4"
+  ],
+  [
+   "s_9a53503d24f3",
+   "s_f989911db151"
+  ],
+  [
+   "s_387c2ebb4a18"
+  ],
+  [
+   "s_42f0dd64c413"
+  ]
+ ],
+ "own": 40,
+ "seconds": 0.81,
+ "cost": 0.00013978199999999997,
+ "calls": 1,
+ "tokens_out": 70
+}

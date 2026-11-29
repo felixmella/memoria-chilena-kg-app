@@ -1,0 +1,109 @@
+{
+ "id": "per-2",
+ "kind": "modelo",
+ "plans": [
+  {
+   "consultas": [
+    {
+     "entidades": [],
+     "modo": "cualquiera",
+     "predicados": [
+      "fundar"
+     ],
+     "desde": 1920,
+     "hasta": 1929,
+     "palabras": "revista",
+     "tipo_participante": "WORK"
+    }
+   ],
+   "ver_antes": false
+  }
+ ],
+ "failed": null,
+ "queries": [
+  {
+   "label": "C1",
+   "ownLevel": 0,
+   "read": 18,
+   "ownRows": 18,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "«fundar» o «fundar la cátedra» o «fundar un grupo» o «fundar el comité encargado de organizar» o «fundar sus ideas en las tentativas de reforma» o «fundar una ciudad» … · con obra · oraciones con «revista» · 1920–1929",
+     "url": "desde=1920&hasta=1929&amplios=no&p=p_8aec4aa679d2&p=p_c27de4e99432&p=p_cf79cee05a94&p=p_22ec949b66bc&p=p_288c4119885d&p=p_44afca93e0a3&p=p_70140d5479ed&p=p_7af42c2b48a9&tipo=WORK&texto=revista",
+     "total": 19,
+     "minisites": 15
+    },
+    {
+     "name": "sin exigir el tipo",
+     "title": "«fundar» o «fundar la cátedra» o «fundar un grupo» o «fundar el comité encargado de organizar» o «fundar sus ideas en las tentativas de reforma» o «fundar una ciudad» … · oraciones con «revista» · 1920–1929",
+     "url": "desde=1920&hasta=1929&amplios=no&p=p_8aec4aa679d2&p=p_c27de4e99432&p=p_cf79cee05a94&p=p_22ec949b66bc&p=p_288c4119885d&p=p_44afca93e0a3&p=p_70140d5479ed&p=p_7af42c2b48a9&texto=revista",
+     "total": 19,
+     "minisites": 15
+    }
+   ]
+  }
+ ],
+ "read": [
+  [
+   "s_cbf3fdf465f5"
+  ],
+  [
+   "s_ca794eef603f"
+  ],
+  [
+   "s_c1d4f2ee8cde"
+  ],
+  [
+   "s_3d4c4cdc52da"
+  ],
+  [
+   "s_af6bbbc2abd1"
+  ],
+  [
+   "s_9bd4d6158f65"
+  ],
+  [
+   "s_f1b533825e88"
+  ],
+  [
+   "s_649a6cd1b978"
+  ],
+  [
+   "s_c1bfbd4b0fda"
+  ],
+  [
+   "s_aa9e747d2afd",
+   "s_89642947c03a"
+  ],
+  [
+   "s_f72251356e61"
+  ],
+  [
+   "s_416afc9be203"
+  ],
+  [
+   "s_ce8757d3dad8"
+  ],
+  [
+   "s_9f3a32c48a8c"
+  ],
+  [
+   "s_2545d66bfad0"
+  ],
+  [
+   "s_051069212fb6"
+  ],
+  [
+   "s_9644083f8817"
+  ],
+  [
+   "s_a1cde2c6bf53"
+  ]
+ ],
+ "own": 18,
+ "seconds": 0.71,
+ "cost": 5.911199999999999e-05,
+ "calls": 1,
+ "tokens_out": 69
+}

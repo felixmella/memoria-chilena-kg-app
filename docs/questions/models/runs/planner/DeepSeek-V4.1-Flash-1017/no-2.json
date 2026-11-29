@@ -1,0 +1,65 @@
+{
+ "id": "no-2",
+ "kind": "aplicacion",
+ "plans": [
+  {
+   "consultas": [
+    {
+     "entidades": [
+      {
+       "id": "E1",
+       "rol": null
+      },
+      {
+       "id": "E4",
+       "rol": null
+      }
+     ],
+     "modo": "todas",
+     "predicados": [
+      "recibir",
+      "recibir el premio",
+      "otorgar",
+      "galardonar"
+     ],
+     "desde": null,
+     "hasta": null,
+     "palabras": "",
+     "tipo_participante": null
+    }
+   ],
+   "ver_antes": false
+  }
+ ],
+ "failed": null,
+ "queries": [
+  {
+   "label": "C1",
+   "ownLevel": null,
+   "read": 0,
+   "ownRows": 0,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Vicente Huidobro y Premio Nobel de Literatura · «recibir» o «otorgar» o «galardonar» o «recibir el premio» o «recibir la noticia»",
+     "url": "e=e_0be5bd68dce0&e=e_caccfca4715c&p=p_d13ac57f4b47&p=p_10a906fe81e5&p=p_e61cc93c729e&p=p_d01d3adef3c7&p=p_3cf8cecbbde6",
+     "total": 0,
+     "minisites": 0
+    },
+    {
+     "name": "todo lo de estas entidades",
+     "title": "Vicente Huidobro y Premio Nobel de Literatura",
+     "url": "e=e_0be5bd68dce0&e=e_caccfca4715c",
+     "total": 0,
+     "minisites": 0
+    }
+   ]
+  }
+ ],
+ "read": [],
+ "own": 0,
+ "seconds": 0.81,
+ "cost": 0.00013941088,
+ "calls": 1,
+ "tokens_out": 106
+}

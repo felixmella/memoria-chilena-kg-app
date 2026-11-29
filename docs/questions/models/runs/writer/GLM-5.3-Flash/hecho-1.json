@@ -1,0 +1,32 @@
+{
+ "id": "hecho-1",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "Gabriela Mistral nació el 7 de abril de 1889 en Vicuña, en la calle Maipú [1][2].",
+ "sentences": [
+  {
+   "text": "Gabriela Mistral nació el 7 de abril de 1889 en Vicuña, en la calle Maipú [1][2].",
+   "cites": [
+    1,
+    2
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 32,
+  "cited": 2,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 0.79,
+ "cost": 0.00025566,
+ "calls": 1,
+ "tokens_in": 2684,
+ "tokens_out": 47,
+ "reasoning": 0
+}

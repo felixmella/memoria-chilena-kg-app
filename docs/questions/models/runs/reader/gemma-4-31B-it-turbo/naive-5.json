@@ -1,0 +1,15 @@
+{
+ "id": "naive-5",
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "Guerra del Pacífico"
+  ],
+  "desde": null,
+  "hasta": null,
+  "tipo": "vida"
+ },
+ "seconds": 1.32,
+ "cost": 5.49700002688e-05,
+ "calls": 1
+}

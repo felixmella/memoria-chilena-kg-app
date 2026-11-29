@@ -1,0 +1,59 @@
+{
+ "id": "rel-1",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "Pedro Aguirre Cerda nombró a Gabriela Mistral profesora de Castellano y directora del Liceo de Niñas de Punta Arenas en 1918 [1][2], y en 1919 Luis Orrego Luco la nombró directora en Los Andes a pedido de Aguirre Cerda [3]. En diciembre de 1926 Mistral le escribió [4], y entre 1930 y 1939 Aguirre Cerda, junto con Adelaida Velasco Galdós, promovió su traducción [5]. Ya como presidente, en 1939 la designó Enviado Extraordinario y Ministro Plenipotenciario ante América Central en San José de Costa Rica [6] y promovió el otorgamiento del Premio Nobel de Literatura a Mistral [7]. Una estrecha amistad unió a Aguirre Cerda con Gabriela Mistral entre 1939 y 1941 [8].",
+ "sentences": [
+  {
+   "text": "Pedro Aguirre Cerda nombró a Gabriela Mistral profesora de Castellano y directora del Liceo de Niñas de Punta Arenas en 1918 [1][2], y en 1919 Luis Orrego Luco la nombró directora en Los Andes a pedido de Aguirre Cerda [3].",
+   "cites": [
+    1,
+    2,
+    3
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En diciembre de 1926 Mistral le escribió [4], y entre 1930 y 1939 Aguirre Cerda, junto con Adelaida Velasco Galdós, promovió su traducción [5].",
+   "cites": [
+    4,
+    5
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Ya como presidente, en 1939 la designó Enviado Extraordinario y Ministro Plenipotenciario ante América Central en San José de Costa Rica [6] y promovió el otorgamiento del Premio Nobel de Literatura a Mistral [7].",
+   "cites": [
+    6,
+    7
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Una estrecha amistad unió a Aguirre Cerda con Gabriela Mistral entre 1939 y 1941 [8].",
+   "cites": [
+    8
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 8,
+  "cited": 8,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 1.51,
+ "cost": 0.00021354,
+ "calls": 1,
+ "tokens_in": 1596,
+ "tokens_out": 233,
+ "reasoning": 0
+}

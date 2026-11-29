@@ -1,0 +1,105 @@
+{
+ "id": "vida-1",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "Entre 1938 y 1941, Pedro Aguirre Cerda fue candidato presidencial por el Partido Radical y el Frente Popular [20], derrotando a Juan Antonio Ríos [31] y triunfando sobre Gustavo Ross Santa María [17]. Fue elegido presidente de Chile [22][42] y asumió la Presidencia de la República el 24 o 25 de diciembre de 1938 [7][9][10]. Su gobierno, bajo el lema «Gobernar es educar» [18], promovió la educación y la industrialización [48][50].\n\nDurante su mandato, fundó la Corporación de Fomento de la Producción en 1939 [65], estableció la Escuela de Ingenieros Industriales en Santiago en 1940 [75] y ordenó elaborar la ley para crear el Premio Nacional de Literatura [51][76]. Gestionó el traslado y financió la llegada de refugiados españoles a Chile en 1939 [60][62][67], y recibió refugiados judíos procedentes de Alemania entre 1939 y 1941 [72].\n\nEn el ámbito diplomático y administrativo, designó a Gabriela Mistral como Enviado Extraordinario y Ministro Plenipotenciario ante América Central [58], a Pablo Neruda como cónsul delegado para la inmigración española [63], a Marta Brunet como Cónsul Honoraria en La Plata [64] y a Elena Caffarena como representante de gobierno en el Consejo de Defensa del Niño [73]. Enfrentó el terremoto de Chillán y el Ariostazo [45]. Falleció de tuberculosis el 23 o 25 de noviembre de 1941 [77][78].",
+ "sentences": [
+  {
+   "text": "Entre 1938 y 1941, Pedro Aguirre Cerda fue candidato presidencial por el Partido Radical y el Frente Popular [20], derrotando a Juan Antonio Ríos [31] y triunfando sobre Gustavo Ross Santa María [17].",
+   "cites": [
+    20,
+    31,
+    17
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Fue elegido presidente de Chile [22][42] y asumió la Presidencia de la República el 24 o 25 de diciembre de 1938 [7][9][10].",
+   "cites": [
+    22,
+    42,
+    7,
+    9,
+    10
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Su gobierno, bajo el lema «Gobernar es educar» [18], promovió la educación y la industrialización [48][50].",
+   "cites": [
+    18,
+    48,
+    50
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Durante su mandato, fundó la Corporación de Fomento de la Producción en 1939 [65], estableció la Escuela de Ingenieros Industriales en Santiago en 1940 [75] y ordenó elaborar la ley para crear el Premio Nacional de Literatura [51][76].",
+   "cites": [
+    65,
+    75,
+    51,
+    76
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Gestionó el traslado y financió la llegada de refugiados españoles a Chile en 1939 [60][62][67], y recibió refugiados judíos procedentes de Alemania entre 1939 y 1941 [72].",
+   "cites": [
+    60,
+    62,
+    67,
+    72
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En el ámbito diplomático y administrativo, designó a Gabriela Mistral como Enviado Extraordinario y Ministro Plenipotenciario ante América Central [58], a Pablo Neruda como cónsul delegado para la inmigración española [63], a Marta Brunet como Cónsul Honoraria en La Plata [64] y a Elena Caffarena como representante de gobierno en el Consejo de Defensa del Niño [73].",
+   "cites": [
+    58,
+    63,
+    64,
+    73
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Enfrentó el terremoto de Chillán y el Ariostazo [45].",
+   "cites": [
+    45
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Falleció de tuberculosis el 23 o 25 de noviembre de 1941 [77][78].",
+   "cites": [
+    77,
+    78
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 86,
+  "cited": 26,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 7.07,
+ "cost": 0.0005984900003968,
+ "calls": 1,
+ "tokens_in": 5523,
+ "tokens_out": 415,
+ "reasoning": 0
+}

@@ -1,0 +1,53 @@
+{
+ "id": "amb-2",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "Salvador Allende fue elegido Presidente de la República en 1970 [2][6][7][8][9][10]. Específicamente, fue elegido el 4 de septiembre de 1970 [2] y el 24 de octubre de 1970 en el Congreso Nacional, donde obtuvo 153 votos contra 35, por Jorge Alessandri Rodríguez [3]. Posteriormente, el Congreso Nacional lo ratificó como Presidente de la República el 26 de octubre de 1970 [4].",
+ "sentences": [
+  {
+   "text": "Salvador Allende fue elegido Presidente de la República en 1970 [2][6][7][8][9][10].",
+   "cites": [
+    2,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Específicamente, fue elegido el 4 de septiembre de 1970 [2] y el 24 de octubre de 1970 en el Congreso Nacional, donde obtuvo 153 votos contra 35, por Jorge Alessandri Rodríguez [3].",
+   "cites": [
+    2,
+    3
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Posteriormente, el Congreso Nacional lo ratificó como Presidente de la República el 26 de octubre de 1970 [4].",
+   "cites": [
+    4
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 40,
+  "cited": 8,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 2.18,
+ "cost": 0.0003374,
+ "calls": 1,
+ "tokens_in": 3254,
+ "tokens_out": 131,
+ "reasoning": 0
+}

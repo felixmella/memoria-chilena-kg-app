@@ -1,0 +1,57 @@
+{
+ "id": "hecho-7",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "El grafo registra fechas distintas para la asunción de Pedro Aguirre Cerda. Una afirmación indica que se convirtió en Presidente de Chile el 25 de octubre de 1938 [1]. Otras fuentes señalan que asumió como Presidente de la República el 24 de diciembre de 1938 [2], mientras que varios minisitios indican que asumió el gobierno o la Presidencia el 25 de diciembre de 1938 [3][4][5]. Además, se menciona que llegó a la presidencia en 1938 [7][8].",
+ "sentences": [
+  {
+   "text": "El grafo registra fechas distintas para la asunción de Pedro Aguirre Cerda.",
+   "cites": [],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Una afirmación indica que se convirtió en Presidente de Chile el 25 de octubre de 1938 [1].",
+   "cites": [
+    1
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Otras fuentes señalan que asumió como Presidente de la República el 24 de diciembre de 1938 [2], mientras que varios minisitios indican que asumió el gobierno o la Presidencia el 25 de diciembre de 1938 [3][4][5].",
+   "cites": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Además, se menciona que llegó a la presidencia en 1938 [7][8].",
+   "cites": [
+    7,
+    8
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 38,
+  "cited": 7,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 2.34,
+ "cost": 0.00032827539987711997,
+ "calls": 1,
+ "tokens_in": 3301,
+ "tokens_out": 148,
+ "reasoning": 0
+}

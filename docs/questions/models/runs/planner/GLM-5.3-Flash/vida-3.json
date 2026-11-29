@@ -1,0 +1,220 @@
+{
+ "id": "vida-3",
+ "kind": "modelo",
+ "plans": [
+  {
+   "consultas": [
+    {
+     "entidades": [
+      {
+       "id": "E1",
+       "rol": "objeto"
+      }
+     ],
+     "modo": "cualquiera",
+     "predicados": [
+      "nombrar",
+      "designar",
+      "asumir como cónsul",
+      "asumir",
+      "enviar",
+      "destituir",
+      "ser representante",
+      "estar a cargo",
+      "retirarse"
+     ],
+     "desde": null,
+     "hasta": null,
+     "palabras": "cónsul",
+     "tipo_participante": null
+    }
+   ],
+   "ver_antes": false
+  }
+ ],
+ "failed": null,
+ "queries": [
+  {
+   "label": "C1",
+   "ownLevel": 0,
+   "read": 46,
+   "ownRows": 16,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Pablo Neruda (objeto) · «nombrar» o «estar a cargo» o «asumir» o «designar» o «enviar» o «retirarse» … · oraciones con «consul»",
+     "url": "e=e_c6f79bb3d074~objeto&p=p_aba1c00c537a&p=p_b81ac7ac1db4&p=p_28bb91ab209f&p=p_8f77ae06ca75&p=p_cb1982d30639&p=p_1a593bde3742&p=p_1f3e70f3a814&p=p_adf54e7bd612&p=p_eec67cfdd193&p=p_d950a9c50da3&p=p_8e7dc970b37f&texto=consul",
+     "total": 17,
+     "minisites": 6
+    },
+    {
+     "name": "sin fijar los roles",
+     "title": "Pablo Neruda · «nombrar» o «estar a cargo» o «asumir» o «designar» o «enviar» o «retirarse» … · oraciones con «consul»",
+     "url": "e=e_c6f79bb3d074&p=p_aba1c00c537a&p=p_b81ac7ac1db4&p=p_28bb91ab209f&p=p_8f77ae06ca75&p=p_cb1982d30639&p=p_1a593bde3742&p=p_1f3e70f3a814&p=p_adf54e7bd612&p=p_eec67cfdd193&p=p_d950a9c50da3&p=p_8e7dc970b37f&texto=consul",
+     "total": 27,
+     "minisites": 6
+    },
+    {
+     "name": "sin exigir las palabras",
+     "title": "Pablo Neruda · «nombrar» o «estar a cargo» o «asumir» o «designar» o «enviar» o «retirarse» …",
+     "url": "e=e_c6f79bb3d074&p=p_aba1c00c537a&p=p_b81ac7ac1db4&p=p_28bb91ab209f&p=p_8f77ae06ca75&p=p_cb1982d30639&p=p_1a593bde3742&p=p_1f3e70f3a814&p=p_adf54e7bd612&p=p_eec67cfdd193&p=p_d950a9c50da3&p=p_8e7dc970b37f",
+     "total": 53,
+     "minisites": 8
+    },
+    {
+     "name": "todo lo de estas entidades",
+     "title": "Pablo Neruda",
+     "url": "e=e_c6f79bb3d074",
+     "total": 610,
+     "minisites": 91
+    }
+   ]
+  }
+ ],
+ "read": [
+  [
+   "s_8a850a1497cd"
+  ],
+  [
+   "s_ab11c31f51cf"
+  ],
+  [
+   "s_b1ca3582189c"
+  ],
+  [
+   "s_3f51fc36c0d4"
+  ],
+  [
+   "s_ef0cb47d4b82"
+  ],
+  [
+   "s_16fec1eaed88",
+   "s_7aaf5b4632d6"
+  ],
+  [
+   "s_dee9fc2cbc32"
+  ],
+  [
+   "s_8524f6a2ef45"
+  ],
+  [
+   "s_baafebcc75c2"
+  ],
+  [
+   "s_e1f457e501f0"
+  ],
+  [
+   "s_c8ce25a5be45"
+  ],
+  [
+   "s_6c59cbe5d144"
+  ],
+  [
+   "s_aa749d5c9230"
+  ],
+  [
+   "s_688bd90f9e70"
+  ],
+  [
+   "s_3df1a0f6f059"
+  ],
+  [
+   "s_0aa74de1d04a"
+  ],
+  [
+   "s_fa31d27af9fc"
+  ],
+  [
+   "s_b3aa6150480b"
+  ],
+  [
+   "s_972dba97e665"
+  ],
+  [
+   "s_ddb8145b4f7f"
+  ],
+  [
+   "s_1e74843d516e"
+  ],
+  [
+   "s_d3be22caa5cd"
+  ],
+  [
+   "s_2537a56d718c"
+  ],
+  [
+   "s_9a1e2f87f8f8"
+  ],
+  [
+   "s_d543528a66d2"
+  ],
+  [
+   "s_0dafb26b0dcd"
+  ],
+  [
+   "s_c36f0f929431"
+  ],
+  [
+   "s_f36407f21d88"
+  ],
+  [
+   "s_de4dbe3c6127"
+  ],
+  [
+   "s_1bd167ea4b9d"
+  ],
+  [
+   "s_95b1cb8db3f8"
+  ],
+  [
+   "s_aae736536042"
+  ],
+  [
+   "s_2d47fde7d16f"
+  ],
+  [
+   "s_54e877330e1d"
+  ],
+  [
+   "s_39bce6def8af"
+  ],
+  [
+   "s_af2bbe1dc2a0"
+  ],
+  [
+   "s_227552630e91"
+  ],
+  [
+   "s_0e6cd4877222"
+  ],
+  [
+   "s_838fb7675499"
+  ],
+  [
+   "s_dbc309892376"
+  ],
+  [
+   "s_69a599ebfacd"
+  ],
+  [
+   "s_777586b286fa"
+  ],
+  [
+   "s_9b719ab1542c"
+  ],
+  [
+   "s_ac08c7ed6042"
+  ],
+  [
+   "s_4ca10ef4067c"
+  ],
+  [
+   "s_c5f07d4bb19f"
+  ]
+ ],
+ "own": 16,
+ "seconds": 1.22,
+ "cost": 0.00023811000000000004,
+ "calls": 1,
+ "tokens_out": 122
+}

@@ -1,0 +1,2648 @@
+{
+ "question": "¿Cuánto medía Bernardo O'Higgins?",
+ "graph": "corpus-final",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "writer": "zai-org/GLM-5.3-Flash",
+ "calls": [
+  {
+   "step": "leer",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "prompt_tokens": 687,
+   "completion_tokens": 41,
+   "cached": 640,
+   "cost": 1.8541600000000002e-05,
+   "seconds": 0.57,
+   "user": "¿Cuánto medía Bernardo O'Higgins?",
+   "raw": "{\"ambito\": \"grafo\", \"menciones\": [\"Bernardo O'Higgins\"], \"desde\": null, \"hasta\": null, \"tipo\": \"hecho\"}"
+  },
+  {
+   "step": "consultar",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "prompt_tokens": 1916,
+   "completion_tokens": 79,
+   "cached": 1792,
+   "cost": 4.064648e-05,
+   "seconds": 0.81,
+   "user": "Pregunta: «¿Cuánto medía Bernardo O'Higgins?»\nLeído de la pregunta: tipo «hecho»; período: no dice.\n\nEntidades del grafo para «Bernardo O'Higgins»:\n[E1] Bernardo O'Higgins · persona · 178 afirmaciones en 43 minisitios · 1778–2006 · «Director Supremo de Chile (1778-1842) que nombró a Manuel de Salas consejero y primer director de la Biblioteca Nacional.»\n     perfil: sujeto (128): retirarse 9, morir 5, nombrar 5, suprimir 5, enfrentarse 4, firmar 4, estudiar 3, fundar 3, inaugurar 3, otorgar 3, realizar 3, asumir 2, comandar 2, conocer 2, decretar la reapertura 2, dirigir 2, encargar 2, enviar 2, escribir 2, exiliarse 2, interesarse 2, nacer 2, permitir 2, proclamar 2, reemplazar 2, regresar 2, tomar posesión 2, abdicar, alentar las actividades revolucionarias, apresar, concretar, considerar, construir escuelas primarias, contratar, decretar la abolición, desempeñarse, despojarse, destacar, desterrar, dirigirse, elegir, encabezar, entrar, entrar en contacto, establecer, exhortar a no registrar, firmar la proclamación, hacer causa común, hacer negocios, impedir el arribo, impulsar, iniciar las gestiones, instalar, instituir, intentar abolir, invitar, jurar, mandar apresar, mandar realizar, participar en la muerte, pertenecer, planificar, presentarse, promulgar, proponer, ratificar, reconciliarse, y 9 más; objeto (19): nombrar 4, elegir 3, derrotar 2, iniciar 2, denigrar, y 7 más; de (15): participar 2, defenderse de las acusaciones, derrotar, encargar, y 10 más; con (4): acercarse, conversar, enfrentarse, y 1 más; entre (3): propiciar desacuerdos, separarse, separarse las visiones políticas; a (2): enfocar sus estudios a la independencia, entrevistar; formado por (2): establecer, establecer un triunvirato; por (1): abolir las iniciativas republicanas; liderado por (1): disponer la creación; en honor a (1): ordenar la fundación; bajo (1): permitir la formación; bajo el liderazgo de (1)\n     aparece con: José Miguel Carrera 21, José de San Martín 12, Director Supremo 10, Santiago 6, Juan Martínez de Rozas 6, Proclamación de la Independencia de Chile 6, Manuel de Salas 5, Lima 5",
+   "raw": "{\"consultas\": [{\"entidades\": [{\"id\": \"E1\", \"rol\": null}], \"modo\": \"cualquiera\", \"predicados\": [], \"desde\": null, \"hasta\": null, \"palabras\": \"medir\", \"tipo_participante\": null}], \"ver_antes\": false}"
+  },
+  {
+   "step": "responder",
+   "model": "zai-org/GLM-5.3-Flash",
+   "prompt_tokens": 3509,
+   "completion_tokens": 42,
+   "cached": 0,
+   "cost": 0.00032840999999999995,
+   "seconds": 0.74,
+   "user": "Pregunta: «¿Cuánto medía Bernardo O'Higgins?»\n\nConsulta 1 (Bernardo O'Higgins · oraciones con «medir»): ninguna afirmación la cumple. Como referencia, lo más cercano a la pregunta entre todo lo que el grafo dice de estas entidades:\nSe muestran 40 de 172 filas, las más cercanas a la pregunta:\n[1] realizar sus estudios {sujeto: Bernardo O'Higgins, en: Lima, en: Inglaterra}, 1778–1801 — «Bernardo O'Higgins Riquelme (1778-1842)»\n[2] conocer {sujeto: Bernardo O'Higgins, a: Francisco de Miranda}, 1778–1801 — «Bernardo O'Higgins Riquelme (1778-1842)»\n[3] iniciar {sujeto: Francisco de Miranda, objeto: Bernardo O'Higgins, en: «las ideas independentistas de América»}, 1778–1801 — «Bernardo O'Higgins Riquelme (1778-1842)»\n[4] sobresalir {sujeto: Bernardo O'Higgins, durante: «el período independentista»}, 1800–1826 — «Británicos en Chile»\n[5] concretar {sujeto: Bernardo O'Higgins, objeto: «esta difícil tarea»}, 1810–1818 — «La Armada de Chile en el siglo XIX»\n[6] remontarse {sujeto: Ejército, a: guerra de Independencia, bajo el liderazgo de: José Miguel Carrera, bajo el liderazgo de: Bernardo O'Higgins}, 1810–1823 — «Formación y desarrollo del Ejército de Chile (1810-1890)»\n[7] impulsar {objeto: guerra de Independencia, sujeto: Juan Martínez de Rozas, sujeto: Ignacio de la Carrera, sujeto: Gaspar Marín, sujeto: Bernardo O'Higgins, sujeto: Camilo Henríquez, sujeto: Juan Egaña, sujeto: José Miguel Infante, sujeto: Manuel de Salas, sujeto: José Miguel Carrera, sujeto: Javiera Carrera, sujeto: Juan José Carrera, sujeto: Luis Carrera}, 1810–1823 — «Revolución y Guerra de Independencia en Chile (1808-1826)»\n[8] encargar {sujeto: José de San Martín, sujeto: Bernardo O'Higgins, a: «ingenieros militares», objeto: «la elaboración de mapas y planos»}, 1810–1826 — «Representaciones cartográficas de Chile (1768-1929)»\n[9] mostrar interés {sujeto: Lord Cochrane, sujeto: Bernardo O'Higgins, por: «la soberanía sobre las tierras australes»}, 1810–1843 — «La Antártica chilena»\n[10] establecer {sujeto: José Miguel Carrera, objeto: Junta de Gobierno, formado por: Gaspar Marín, formado por: Bernardo O'Higgins, formado por: José Miguel Carrera}, 15 nov 1811 — «El Congreso Nacional de Chile (1811-1925)»\n[11] participar {sujeto: Juan Martínez de Rozas, como: «suplente», de: Bernardo O'Higgins}, 15 nov 1811 ×2 — «El Congreso Nacional de Chile (1811-1925)» · «Revolución y Guerra de Independencia en Chile (1808-1826)»\n[12] participar como suplente {sujeto: Juan Martínez de Rozas, de: Bernardo O'Higgins}, 15 nov 1811 — «José Miguel Carrera Verdugo (1785-1821)»\n[13] establecer un triunvirato {sujeto: José Miguel Carrera, formado por: Gaspar Marín, formado por: Bernardo O'Higgins, formado por: José Miguel Carrera}, 15 nov 1811 — «José Miguel Carrera Verdugo (1785-1821)»\n[14] establecer un triunvirato {sujeto: José Miguel Carrera, de: Gaspar Marín, de: Bernardo O'Higgins, de: José Miguel Carrera}, 15 nov 1811 — «Revolución y Guerra de Independencia en Chile (1808-1826)»\n[15] separarse las visiones políticas {entre: José Miguel Carrera, entre: Bernardo O'Higgins, entre: Juan Martínez de Rozas}, 15 nov 1811 — «Revolución y Guerra de Independencia en Chile (1808-1826)»\n[16] separarse {sujeto: «las visiones políticas», entre: José Miguel Carrera, entre: Bernardo O'Higgins, entre: Juan Martínez de Rozas}, nov 1811 — «José Miguel Carrera Verdugo (1785-1821)»\n[17] nombrar {sujeto: Junta de Concepción, objeto: Bernardo O'Higgins, atributo: «teniente coronel»}, 1811 — «Formación y desarrollo del Ejército de Chile (1810-1890)»\n[18] encargar {sujeto: Bernardo O'Higgins, a: Domingo Eyzaguirre, a: Joaquín Gandarillas, objeto: «que lideren los trabajos de canalización del río Maipo»}, 1811 — «San Bernardo (1821-1979)»\n[19] reemplazar {sujeto: Bernardo O'Higgins, objeto: José Miguel Carrera}, 1813 — «José Miguel Carrera Verdugo (1785-1821)»\n[20] iniciar gestiones {sujeto: Bernardo O'Higgins, para: Museo Nacional de Historia Natural}, 1813 — «Los museos en Chile (1929-1988)»\n[21] reemplazar {sujeto: Bernardo O'Higgins, objeto: José Miguel Carrera, en: El Membrillar}, 1 feb 1814 — «Revolución y Guerra de Independencia en Chile (1808-1826)»\n[22] derrotar {sujeto: Mariano Osorio, objeto: ejército patriota, de: Bernardo O'Higgins}, 1 oct 1814–2 oct 1814 — «La reconquista española (1814-1817)»\n[23] abolir las iniciativas republicanas {por: José Miguel Carrera, por: Bernardo O'Higgins}, 1814 — «La reconquista española (1814-1817)»\n[24] derrotar {sujeto: «los españoles», objeto: Bernardo O'Higgins, objeto: José Miguel Carrera}, 1814 — «Rancagua y los valles de Cachapoal y Colchagua (1500-2007)»\n[25] comandar {sujeto: Bernardo O'Higgins, sujeto: José Miguel Carrera, objeto: «las tropas chilenas»}, 1814 — «Rancagua y los valles de Cachapoal y Colchagua (1500-2007)»\n[26] evitar la llegada {sujeto: Bernardo O'Higgins, objeto: «de refuerzos», para: Elorreaga, en: Talca}, 1814 — «Revolución y Guerra de Independencia en Chile (1808-1826)»\n[27] enfrentarse {sujeto: Bernardo O'Higgins, con: José Miguel Carrera}, 1814 — «San Bernardo (1821-1979)»\n[28] alentar las actividades revolucionarias {sujeto: José de San Martín, sujeto: Bernardo O'Higgins, de: patriotas, desde: Mendoza}, dic 1815–feb 1817 — «La reconquista española (1814-1817)»\n[29] preparar {sujeto: José de San Martín, sujeto: Bernardo O'Higgins, objeto: «un nuevo ejército»}, dic 1815–feb 1817 — «La reconquista española (1814-1817)»\n[30] planificar {sujeto: José de San Martín, sujeto: Bernardo O'Higgins, objeto: «una acabada estrategia», para: cruce de Los Andes}, 1815–1817 — «El Ejército Libertador»\n[31] escribir {sujeto: Bernardo O'Higgins, objeto: «su diario», en: Mendoza, durante: cruce de Los Andes}, 1816 — «Relatos y representaciones de la cordillera de los Andes (1776-1920)»\n[32] asumir {sujeto: Bernardo O'Higgins, como: Director Supremo}, 16 feb 1817 — «Bernardo O'Higgins Riquelme (1778-1842)»\n[33] nombrar {sujeto: Cabildo Abierto, objeto: Bernardo O'Higgins, atributo: Director Supremo, en: Santiago}, 16 feb 1817 — «La reconquista española (1814-1817)»\n[34] instalar {sujeto: Bernardo O'Higgins, sujeto: José de San Martín, objeto: «el gobierno patriota»}, 14 feb 1817–24 feb 1817 — «Revolución y Guerra de Independencia en Chile (1808-1826)»\n[35] entrar {sujeto: Bernardo O'Higgins, sujeto: José de San Martín, a: Santiago}, 14 feb 1817–24 feb 1817 — «Revolución y Guerra de Independencia en Chile (1808-1826)»\n[36] provocar la salida {sujeto: «Los realistas», de: Bernardo O'Higgins, de: «sus tropas», hacia: «el sur»}, 14 feb 1817–24 feb 1817 — «Revolución y Guerra de Independencia en Chile (1808-1826)»\n[37] liderar {sujeto: José de San Martín, sujeto: Bernardo O'Higgins, objeto: Ejército Libertador}, ene 1817–feb 1817 — «Relatos y representaciones de la cordillera de los Andes (1776-1920)»\n[38] decretar la reapertura {sujeto: Bernardo O'Higgins, de: Biblioteca Nacional}, 5 ago 1818 ×2 — «La Biblioteca Nacional de Chile (1813-1929)» · «Manuel de Salas Corvalán (1754-1841)»\n[39] morir {sujeto: Bernardo O'Higgins, en: Lima}, 24 oct 1842 ×2 — «Bernardo O'Higgins Riquelme (1778-1842)» · «El Semanario de Santiago (1842-1843)»\n[40] propiciar desacuerdos {entre: Manuel Rodríguez, entre: Bernardo O'Higgins, de: familia Carrera} — «Manuel Rodríguez Erdoíza (1785-1818)»",
+   "raw": "{\"respuesta\": \"El grafo no contiene información sobre la estatura de Bernardo O'Higgins; ninguna afirmación menciona cuánto medía.\", \"en_grafo\": false}"
+  }
+ ],
+ "steps": [
+  {
+   "round": 1,
+   "plan": {
+    "consultas": [
+     {
+      "entidades": [
+       {
+        "id": "E1",
+        "rol": null
+       }
+      ],
+      "modo": "cualquiera",
+      "predicados": [],
+      "desde": null,
+      "hasta": null,
+      "palabras": "medir",
+      "tipo_participante": null
+     }
+    ],
+    "ver_antes": false
+   },
+   "queries": [
+    {
+     "levels": [
+      {
+       "name": "como se planteó",
+       "title": "Bernardo O'Higgins · oraciones con «medir»",
+       "url": "/explorar?e=e_27e8ee0dc7ef&texto=medir",
+       "total": 0,
+       "minisites": 0,
+       "years": null,
+       "top_entities": [],
+       "distinct": {},
+       "bridges": null
+      },
+      {
+       "name": "sin exigir las palabras",
+       "title": "Bernardo O'Higgins",
+       "url": "/explorar?e=e_27e8ee0dc7ef",
+       "total": 178,
+       "minisites": 43,
+       "years": [
+        1778,
+        2006
+       ],
+       "top_entities": [
+        {
+         "key": "e_ea652f093640",
+         "name": "José Miguel Carrera",
+         "type": "PERSON",
+         "n": 21
+        },
+        {
+         "key": "e_0568721ec41d",
+         "name": "José de San Martín",
+         "type": "PERSON",
+         "n": 12
+        },
+        {
+         "key": "e_5c7bca35e1eb",
+         "name": "Director Supremo",
+         "type": "ROLE",
+         "n": 10
+        },
+        {
+         "key": "e_6e4a5777d55e",
+         "name": "Santiago",
+         "type": "PLACE",
+         "n": 6
+        },
+        {
+         "key": "e_98634ee3a5bc",
+         "name": "Juan Martínez de Rozas",
+         "type": "PERSON",
+         "n": 6
+        },
+        {
+         "key": "e_cfa8ba479775",
+         "name": "Proclamación de la Independencia de Chile",
+         "type": "WORK",
+         "n": 6
+        },
+        {
+         "key": "e_143f1101ef93",
+         "name": "Manuel de Salas",
+         "type": "PERSON",
+         "n": 5
+        },
+        {
+         "key": "e_4fd8f28359cb",
+         "name": "Lima",
+         "type": "PLACE",
+         "n": 5
+        },
+        {
+         "key": "e_671b6e45dc7a",
+         "name": "Perú",
+         "type": "PLACE",
+         "n": 5
+        },
+        {
+         "key": "e_aea5c7c88598",
+         "name": "Talca",
+         "type": "PLACE",
+         "n": 5
+        },
+        {
+         "key": "e_65051a2c090a",
+         "name": "Chile",
+         "type": "PLACE",
+         "n": 4
+        },
+        {
+         "key": "e_89a1487aef7b",
+         "name": "guerra de Independencia",
+         "type": "EVENT",
+         "n": 4
+        },
+        {
+         "key": "e_9430b4d41b00",
+         "name": "Biblioteca Nacional",
+         "type": "ORG",
+         "n": 4
+        },
+        {
+         "key": "e_a2f6dd7339b7",
+         "name": "Francisco de Miranda",
+         "type": "PERSON",
+         "n": 4
+        },
+        {
+         "key": "e_c4038bcb143b",
+         "name": "Gaspar Marín",
+         "type": "PERSON",
+         "n": 4
+        }
+       ],
+       "distinct": {
+        "PERSON": 36,
+        "PLACE": 25,
+        "ORG": 20,
+        "EVENT": 8,
+        "WORK": 5,
+        "ROLE": 2,
+        "OTHER": 2
+       },
+       "bridges": null
+      }
+     ],
+     "unresolved": [],
+     "found": 178
+    }
+   ]
+  }
+ ],
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "Bernardo O'Higgins"
+  ],
+  "desde": null,
+  "hasta": null,
+  "tipo": "hecho"
+ },
+ "linked": [
+  {
+   "mention": "Bernardo O'Higgins",
+   "how": "nombre",
+   "candidates": [
+    {
+     "handle": "E1",
+     "key": "e_27e8ee0dc7ef",
+     "name": "Bernardo O'Higgins",
+     "type": "PERSON",
+     "statements": 178,
+     "minisites": 43,
+     "years": [
+      1778,
+      2006
+     ],
+     "description": "Director Supremo de Chile (1778-1842) que nombró a Manuel de Salas consejero y primer director de la Biblioteca Nacional."
+    }
+   ]
+  }
+ ],
+ "missing": [],
+ "handles": {
+  "E1": "e_27e8ee0dc7ef"
+ },
+ "read_rows": 40,
+ "queries": [
+  {
+   "label": "C1",
+   "own_level": 1,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Bernardo O'Higgins · oraciones con «medir»",
+     "url": "/explorar?e=e_27e8ee0dc7ef&texto=medir",
+     "total": 0,
+     "minisites": 0,
+     "years": null,
+     "top_entities": [],
+     "distinct": {},
+     "bridges": null
+    },
+    {
+     "name": "sin exigir las palabras",
+     "title": "Bernardo O'Higgins",
+     "url": "/explorar?e=e_27e8ee0dc7ef",
+     "total": 178,
+     "minisites": 43,
+     "years": [
+      1778,
+      2006
+     ],
+     "top_entities": [
+      {
+       "key": "e_ea652f093640",
+       "name": "José Miguel Carrera",
+       "type": "PERSON",
+       "n": 21
+      },
+      {
+       "key": "e_0568721ec41d",
+       "name": "José de San Martín",
+       "type": "PERSON",
+       "n": 12
+      },
+      {
+       "key": "e_5c7bca35e1eb",
+       "name": "Director Supremo",
+       "type": "ROLE",
+       "n": 10
+      },
+      {
+       "key": "e_6e4a5777d55e",
+       "name": "Santiago",
+       "type": "PLACE",
+       "n": 6
+      },
+      {
+       "key": "e_98634ee3a5bc",
+       "name": "Juan Martínez de Rozas",
+       "type": "PERSON",
+       "n": 6
+      },
+      {
+       "key": "e_cfa8ba479775",
+       "name": "Proclamación de la Independencia de Chile",
+       "type": "WORK",
+       "n": 6
+      },
+      {
+       "key": "e_143f1101ef93",
+       "name": "Manuel de Salas",
+       "type": "PERSON",
+       "n": 5
+      },
+      {
+       "key": "e_4fd8f28359cb",
+       "name": "Lima",
+       "type": "PLACE",
+       "n": 5
+      },
+      {
+       "key": "e_671b6e45dc7a",
+       "name": "Perú",
+       "type": "PLACE",
+       "n": 5
+      },
+      {
+       "key": "e_aea5c7c88598",
+       "name": "Talca",
+       "type": "PLACE",
+       "n": 5
+      },
+      {
+       "key": "e_65051a2c090a",
+       "name": "Chile",
+       "type": "PLACE",
+       "n": 4
+      },
+      {
+       "key": "e_89a1487aef7b",
+       "name": "guerra de Independencia",
+       "type": "EVENT",
+       "n": 4
+      },
+      {
+       "key": "e_9430b4d41b00",
+       "name": "Biblioteca Nacional",
+       "type": "ORG",
+       "n": 4
+      },
+      {
+       "key": "e_a2f6dd7339b7",
+       "name": "Francisco de Miranda",
+       "type": "PERSON",
+       "n": 4
+      },
+      {
+       "key": "e_c4038bcb143b",
+       "name": "Gaspar Marín",
+       "type": "PERSON",
+       "n": 4
+      }
+     ],
+     "distinct": {
+      "PERSON": 36,
+      "PLACE": 25,
+      "ORG": 20,
+      "EVENT": 8,
+      "WORK": 5,
+      "ROLE": 2,
+      "OTHER": 2
+     },
+     "bridges": null
+    }
+   ],
+   "read": 40,
+   "own_rows": 172,
+   "entities": [
+    "e_27e8ee0dc7ef"
+   ]
+  }
+ ],
+ "context": "Pregunta: «¿Cuánto medía Bernardo O'Higgins?»\n\nConsulta 1 (Bernardo O'Higgins · oraciones con «medir»): ninguna afirmación la cumple. Como referencia, lo más cercano a la pregunta entre todo lo que el grafo dice de estas entidades:\nSe muestran 40 de 172 filas, las más cercanas a la pregunta:\n[1] realizar sus estudios {sujeto: Bernardo O'Higgins, en: Lima, en: Inglaterra}, 1778–1801 — «Bernardo O'Higgins Riquelme (1778-1842)»\n[2] conocer {sujeto: Bernardo O'Higgins, a: Francisco de Miranda}, 1778–1801 — «Bernardo O'Higgins Riquelme (1778-1842)»\n[3] iniciar {sujeto: Francisco de Miranda, objeto: Bernardo O'Higgins, en: «las ideas independentistas de América»}, 1778–1801 — «Bernardo O'Higgins Riquelme (1778-1842)»\n[4] sobresalir {sujeto: Bernardo O'Higgins, durante: «el período independentista»}, 1800–1826 — «Británicos en Chile»\n[5] concretar {sujeto: Bernardo O'Higgins, objeto: «esta difícil tarea»}, 1810–1818 — «La Armada de Chile en el siglo XIX»\n[6] remontarse {sujeto: Ejército, a: guerra de Independencia, bajo el liderazgo de: José Miguel Carrera, bajo el liderazgo de: Bernardo O'Higgins}, 1810–1823 — «Formación y desarrollo del Ejército de Chile (1810-1890)»\n[7] impulsar {objeto: guerra de Independencia, sujeto: Juan Martínez de Rozas, sujeto: Ignacio de la Carrera, sujeto: Gaspar Marín, sujeto: Bernardo O'Higgins, sujeto: Camilo Henríquez, sujeto: Juan Egaña, sujeto: José Miguel Infante, sujeto: Manuel de Salas, sujeto: José Miguel Carrera, sujeto: Javiera Carrera, sujeto: Juan José Carrera, sujeto: Luis Carrera}, 1810–1823 — «Revolución y Guerra de Independencia en Chile (1808-1826)»\n[8] encargar {sujeto: José de San Martín, sujeto: Bernardo O'Higgins, a: «ingenieros militares», objeto: «la elaboración de mapas y planos»}, 1810–1826 — «Representaciones cartográficas de Chile (1768-1929)»\n[9] mostrar interés {sujeto: Lord Cochrane, sujeto: Bernardo O'Higgins, por: «la soberanía sobre las tierras australes»}, 1810–1843 — «La Antártica chilena»\n[10] establecer {sujeto: José Miguel Carrera, objeto: Junta de Gobierno, formado por: Gaspar Marín, formado por: Bernardo O'Higgins, formado por: José Miguel Carrera}, 15 nov 1811 — «El Congreso Nacional de Chile (1811-1925)»\n[11] participar {sujeto: Juan Martínez de Rozas, como: «suplente», de: Bernardo O'Higgins}, 15 nov 1811 ×2 — «El Congreso Nacional de Chile (1811-1925)» · «Revolución y Guerra de Independencia en Chile (1808-1826)»\n[12] participar como suplente {sujeto: Juan Martínez de Rozas, de: Bernardo O'Higgins}, 15 nov 1811 — «José Miguel Carrera Verdugo (1785-1821)»\n[13] establecer un triunvirato {sujeto: José Miguel Carrera, formado por: Gaspar Marín, formado por: Bernardo O'Higgins, formado por: José Miguel Carrera}, 15 nov 1811 — «José Miguel Carrera Verdugo (1785-1821)»\n[14] establecer un triunvirato {sujeto: José Miguel Carrera, de: Gaspar Marín, de: Bernardo O'Higgins, de: José Miguel Carrera}, 15 nov 1811 — «Revolución y Guerra de Independencia en Chile (1808-1826)»\n[15] separarse las visiones políticas {entre: José Miguel Carrera, entre: Bernardo O'Higgins, entre: Juan Martínez de Rozas}, 15 nov 1811 — «Revolución y Guerra de Independencia en Chile (1808-1826)»\n[16] separarse {sujeto: «las visiones políticas», entre: José Miguel Carrera, entre: Bernardo O'Higgins, entre: Juan Martínez de Rozas}, nov 1811 — «José Miguel Carrera Verdugo (1785-1821)»\n[17] nombrar {sujeto: Junta de Concepción, objeto: Bernardo O'Higgins, atributo: «teniente coronel»}, 1811 — «Formación y desarrollo del Ejército de Chile (1810-1890)»\n[18] encargar {sujeto: Bernardo O'Higgins, a: Domingo Eyzaguirre, a: Joaquín Gandarillas, objeto: «que lideren los trabajos de canalización del río Maipo»}, 1811 — «San Bernardo (1821-1979)»\n[19] reemplazar {sujeto: Bernardo O'Higgins, objeto: José Miguel Carrera}, 1813 — «José Miguel Carrera Verdugo (1785-1821)»\n[20] iniciar gestiones {sujeto: Bernardo O'Higgins, para: Museo Nacional de Historia Natural}, 1813 — «Los museos en Chile (1929-1988)»\n[21] reemplazar {sujeto: Bernardo O'Higgins, objeto: José Miguel Carrera, en: El Membrillar}, 1 feb 1814 — «Revolución y Guerra de Independencia en Chile (1808-1826)»\n[22] derrotar {sujeto: Mariano Osorio, objeto: ejército patriota, de: Bernardo O'Higgins}, 1 oct 1814–2 oct 1814 — «La reconquista española (1814-1817)»\n[23] abolir las iniciativas republicanas {por: José Miguel Carrera, por: Bernardo O'Higgins}, 1814 — «La reconquista española (1814-1817)»\n[24] derrotar {sujeto: «los españoles», objeto: Bernardo O'Higgins, objeto: José Miguel Carrera}, 1814 — «Rancagua y los valles de Cachapoal y Colchagua (1500-2007)»\n[25] comandar {sujeto: Bernardo O'Higgins, sujeto: José Miguel Carrera, objeto: «las tropas chilenas»}, 1814 — «Rancagua y los valles de Cachapoal y Colchagua (1500-2007)»\n[26] evitar la llegada {sujeto: Bernardo O'Higgins, objeto: «de refuerzos», para: Elorreaga, en: Talca}, 1814 — «Revolución y Guerra de Independencia en Chile (1808-1826)»\n[27] enfrentarse {sujeto: Bernardo O'Higgins, con: José Miguel Carrera}, 1814 — «San Bernardo (1821-1979)»\n[28] alentar las actividades revolucionarias {sujeto: José de San Martín, sujeto: Bernardo O'Higgins, de: patriotas, desde: Mendoza}, dic 1815–feb 1817 — «La reconquista española (1814-1817)»\n[29] preparar {sujeto: José de San Martín, sujeto: Bernardo O'Higgins, objeto: «un nuevo ejército»}, dic 1815–feb 1817 — «La reconquista española (1814-1817)»\n[30] planificar {sujeto: José de San Martín, sujeto: Bernardo O'Higgins, objeto: «una acabada estrategia», para: cruce de Los Andes}, 1815–1817 — «El Ejército Libertador»\n[31] escribir {sujeto: Bernardo O'Higgins, objeto: «su diario», en: Mendoza, durante: cruce de Los Andes}, 1816 — «Relatos y representaciones de la cordillera de los Andes (1776-1920)»\n[32] asumir {sujeto: Bernardo O'Higgins, como: Director Supremo}, 16 feb 1817 — «Bernardo O'Higgins Riquelme (1778-1842)»\n[33] nombrar {sujeto: Cabildo Abierto, objeto: Bernardo O'Higgins, atributo: Director Supremo, en: Santiago}, 16 feb 1817 — «La reconquista española (1814-1817)»\n[34] instalar {sujeto: Bernardo O'Higgins, sujeto: José de San Martín, objeto: «el gobierno patriota»}, 14 feb 1817–24 feb 1817 — «Revolución y Guerra de Independencia en Chile (1808-1826)»\n[35] entrar {sujeto: Bernardo O'Higgins, sujeto: José de San Martín, a: Santiago}, 14 feb 1817–24 feb 1817 — «Revolución y Guerra de Independencia en Chile (1808-1826)»\n[36] provocar la salida {sujeto: «Los realistas», de: Bernardo O'Higgins, de: «sus tropas», hacia: «el sur»}, 14 feb 1817–24 feb 1817 — «Revolución y Guerra de Independencia en Chile (1808-1826)»\n[37] liderar {sujeto: José de San Martín, sujeto: Bernardo O'Higgins, objeto: Ejército Libertador}, ene 1817–feb 1817 — «Relatos y representaciones de la cordillera de los Andes (1776-1920)»\n[38] decretar la reapertura {sujeto: Bernardo O'Higgins, de: Biblioteca Nacional}, 5 ago 1818 ×2 — «La Biblioteca Nacional de Chile (1813-1929)» · «Manuel de Salas Corvalán (1754-1841)»\n[39] morir {sujeto: Bernardo O'Higgins, en: Lima}, 24 oct 1842 ×2 — «Bernardo O'Higgins Riquelme (1778-1842)» · «El Semanario de Santiago (1842-1843)»\n[40] propiciar desacuerdos {entre: Manuel Rodríguez, entre: Bernardo O'Higgins, de: familia Carrera} — «Manuel Rodríguez Erdoíza (1785-1818)»",
+ "answer": "El grafo no contiene información sobre la estatura de Bernardo O'Higgins; ninguna afirmación menciona cuánto medía.",
+ "in_graph": false,
+ "check": {
+  "text": "El grafo no contiene información sobre la estatura de Bernardo O'Higgins; ninguna afirmación menciona cuánto medía.",
+  "sentences": [
+   {
+    "text": "El grafo no contiene información sobre la estatura de Bernardo O'Higgins; ninguna afirmación menciona cuánto medía.",
+    "cites": [],
+    "queries": [],
+    "flags": []
+   }
+  ],
+  "cited": [],
+  "queries_cited": [],
+  "dropped": [],
+  "unsupported": 0,
+  "unknown_words": []
+ },
+ "rows": [
+  {
+   "n": 1,
+   "query": 0,
+   "level": 1,
+   "own": true,
+   "ids": [
+    "s_71aa7b5a1e16"
+   ],
+   "notation": "realizar sus estudios {sujeto: Bernardo O'Higgins, en: Lima, en: Inglaterra}, 1778–1801",
+   "sources": [
+    "Bernardo O'Higgins Riquelme (1778-1842)"
+   ],
+   "sentences": [
+    "1778\n20 de agosto. Bernardo O'Higgins Riquelme nace en Chillán Viejo. Posteriormente realiza sus estudios en Lima y luego en Inglaterra, donde conoce a Francisco Miranda, quien lo inicia en las ideas independentistas de América"
+   ],
+   "statement": {
+    "id": "s_71aa7b5a1e16",
+    "tier": "periodo",
+    "predicate": "realizar sus estudios",
+    "predicate_text": "realiza sus estudios",
+    "canonical": "p_1d4d6c819a82",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_27e8ee0dc7ef",
+      "as": "Bernardo O'Higgins Riquelme"
+     },
+     {
+      "role": "en",
+      "entity": "e_4fd8f28359cb",
+      "as": "Lima"
+     },
+     {
+      "role": "en",
+      "entity": "e_6df50c2863da",
+      "as": "Inglaterra"
+     }
+    ],
+    "time": {
+     "value": "1778/1801",
+     "kind": "period",
+     "start": "1778-01-01",
+     "end": "1801-12-31",
+     "explicit": false
+    },
+    "stem": "Bernardo O'Higgins Riquelme (1778-1842)",
+    "title": "Bernardo O'Higgins Riquelme (1778-1842)",
+    "part": "cronologia",
+    "unit": 19,
+    "char_start": 0,
+    "char_end": 227,
+    "sentence": "1778\n20 de agosto. Bernardo O'Higgins Riquelme nace en Chillán Viejo. Posteriormente realiza sus estudios en Lima y luego en Inglaterra, donde conoce a Francisco Miranda, quien lo inicia en las ideas independentistas de América",
+    "level": 1
+   }
+  },
+  {
+   "n": 2,
+   "query": 0,
+   "level": 1,
+   "own": true,
+   "ids": [
+    "s_9364c576779e"
+   ],
+   "notation": "conocer {sujeto: Bernardo O'Higgins, a: Francisco de Miranda}, 1778–1801",
+   "sources": [
+    "Bernardo O'Higgins Riquelme (1778-1842)"
+   ],
+   "sentences": [
+    "1778\n20 de agosto. Bernardo O'Higgins Riquelme nace en Chillán Viejo. Posteriormente realiza sus estudios en Lima y luego en Inglaterra, donde conoce a Francisco Miranda, quien lo inicia en las ideas independentistas de América"
+   ],
+   "statement": {
+    "id": "s_9364c576779e",
+    "tier": "periodo",
+    "predicate": "conocer",
+    "predicate_text": "conoce",
+    "canonical": "p_b61e0db66a0a",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_27e8ee0dc7ef",
+      "as": "Bernardo O'Higgins Riquelme"
+     },
+     {
+      "role": "a",
+      "entity": "e_a2f6dd7339b7",
+      "as": "Francisco Miranda"
+     }
+    ],
+    "time": {
+     "value": "1778/1801",
+     "kind": "period",
+     "start": "1778-01-01",
+     "end": "1801-12-31",
+     "explicit": false
+    },
+    "stem": "Bernardo O'Higgins Riquelme (1778-1842)",
+    "title": "Bernardo O'Higgins Riquelme (1778-1842)",
+    "part": "cronologia",
+    "unit": 19,
+    "char_start": 0,
+    "char_end": 227,
+    "sentence": "1778\n20 de agosto. Bernardo O'Higgins Riquelme nace en Chillán Viejo. Posteriormente realiza sus estudios en Lima y luego en Inglaterra, donde conoce a Francisco Miranda, quien lo inicia en las ideas independentistas de América",
+    "level": 1
+   }
+  },
+  {
+   "n": 3,
+   "query": 0,
+   "level": 1,
+   "own": true,
+   "ids": [
+    "s_e4a7a9c4f2c9"
+   ],
+   "notation": "iniciar {sujeto: Francisco de Miranda, objeto: Bernardo O'Higgins, en: «las ideas independentistas de América»}, 1778–1801",
+   "sources": [
+    "Bernardo O'Higgins Riquelme (1778-1842)"
+   ],
+   "sentences": [
+    "1778\n20 de agosto. Bernardo O'Higgins Riquelme nace en Chillán Viejo. Posteriormente realiza sus estudios en Lima y luego en Inglaterra, donde conoce a Francisco Miranda, quien lo inicia en las ideas independentistas de América"
+   ],
+   "statement": {
+    "id": "s_e4a7a9c4f2c9",
+    "tier": "periodo",
+    "predicate": "iniciar",
+    "predicate_text": "lo inicia",
+    "canonical": "p_931e78502f18",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_a2f6dd7339b7",
+      "as": "Francisco Miranda"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_27e8ee0dc7ef",
+      "as": "Bernardo O'Higgins Riquelme"
+     },
+     {
+      "role": "en",
+      "literal": "las ideas independentistas de América"
+     }
+    ],
+    "time": {
+     "value": "1778/1801",
+     "kind": "period",
+     "start": "1778-01-01",
+     "end": "1801-12-31",
+     "explicit": false
+    },
+    "stem": "Bernardo O'Higgins Riquelme (1778-1842)",
+    "title": "Bernardo O'Higgins Riquelme (1778-1842)",
+    "part": "cronologia",
+    "unit": 19,
+    "char_start": 0,
+    "char_end": 227,
+    "sentence": "1778\n20 de agosto. Bernardo O'Higgins Riquelme nace en Chillán Viejo. Posteriormente realiza sus estudios en Lima y luego en Inglaterra, donde conoce a Francisco Miranda, quien lo inicia en las ideas independentistas de América",
+    "level": 1
+   }
+  },
+  {
+   "n": 4,
+   "query": 0,
+   "level": 1,
+   "own": true,
+   "ids": [
+    "s_04b363a175fa"
+   ],
+   "notation": "sobresalir {sujeto: Bernardo O'Higgins, durante: «el período independentista»}, 1800–1826",
+   "sources": [
+    "Británicos en Chile"
+   ],
+   "sentences": [
+    "Durante el período independentista sobresalió la figura de su hijo Bernardo O'Higgins, educado en Inglaterra, quien fue pro-británico durante toda su vida."
+   ],
+   "statement": {
+    "id": "s_04b363a175fa",
+    "tier": "periodo",
+    "predicate": "sobresalir",
+    "predicate_text": "sobresalió",
+    "canonical": "p_fd2d43a23376",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_27e8ee0dc7ef",
+      "as": "Bernardo O'Higgins"
+     },
+     {
+      "role": "durante",
+      "literal": "el período independentista"
+     }
+    ],
+    "time": {
+     "value": "1800/1826",
+     "kind": "period",
+     "start": "1800-01-01",
+     "end": "1826-12-31",
+     "explicit": false
+    },
+    "stem": "Británicos en Chile",
+    "title": "Británicos en Chile",
+    "part": "presentacion",
+    "unit": 4,
+    "char_start": 687,
+    "char_end": 842,
+    "sentence": "Durante el período independentista sobresalió la figura de su hijo Bernardo O'Higgins, educado en Inglaterra, quien fue pro-británico durante toda su vida.",
+    "level": 1
+   }
+  },
+  {
+   "n": 5,
+   "query": 0,
+   "level": 1,
+   "own": true,
+   "ids": [
+    "s_e5699f703e38"
+   ],
+   "notation": "concretar {sujeto: Bernardo O'Higgins, objeto: «esta difícil tarea»}, 1810–1818",
+   "sources": [
+    "La Armada de Chile en el siglo XIX"
+   ],
+   "sentences": [
+    "Bernardo O'Higgins concretó esta difícil tarea, pero la falta de recursos le impuso finalmente su disolución, aún cuando su papel fue esencial para el triunfo patriota."
+   ],
+   "statement": {
+    "id": "s_e5699f703e38",
+    "tier": "periodo",
+    "predicate": "concretar",
+    "predicate_text": "concretó",
+    "canonical": "p_ee41224641da",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_27e8ee0dc7ef",
+      "as": "Bernardo O'Higgins"
+     },
+     {
+      "role": "objeto",
+      "literal": "esta difícil tarea"
+     }
+    ],
+    "time": {
+     "value": "1810/1818",
+     "kind": "period",
+     "start": "1810-01-01",
+     "end": "1818-12-31",
+     "explicit": false
+    },
+    "stem": "La Armada de Chile en el siglo XIX",
+    "title": "La Armada de Chile en el siglo XIX",
+    "part": "presentacion",
+    "unit": 8,
+    "char_start": 1096,
+    "char_end": 1264,
+    "sentence": "Bernardo O'Higgins concretó esta difícil tarea, pero la falta de recursos le impuso finalmente su disolución, aún cuando su papel fue esencial para el triunfo patriota.",
+    "level": 1
+   }
+  },
+  {
+   "n": 6,
+   "query": 0,
+   "level": 1,
+   "own": true,
+   "ids": [
+    "s_9cd180165ce9"
+   ],
+   "notation": "remontarse {sujeto: Ejército, a: guerra de Independencia, bajo el liderazgo de: José Miguel Carrera, bajo el liderazgo de: Bernardo O'Higgins}, 1810–1823",
+   "sources": [
+    "Formación y desarrollo del Ejército de Chile (1810-1890)"
+   ],
+   "sentences": [
+    "Los orígenes del Ejército de Chile se remontan a la guerra de Independencia, bajo el liderazgo de José Miguel Carrera y Bernardo O'Higgins."
+   ],
+   "statement": {
+    "id": "s_9cd180165ce9",
+    "tier": "periodo",
+    "predicate": "remontarse",
+    "predicate_text": "se remontan",
+    "canonical": "p_e1335e7c281a",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_77ba0a945357",
+      "as": "Ejército de Chile"
+     },
+     {
+      "role": "a",
+      "entity": "e_89a1487aef7b",
+      "as": "guerra de Independencia"
+     },
+     {
+      "role": "bajo el liderazgo de",
+      "entity": "e_ea652f093640",
+      "as": "José Miguel Carrera"
+     },
+     {
+      "role": "bajo el liderazgo de",
+      "entity": "e_27e8ee0dc7ef",
+      "as": "Bernardo O'Higgins"
+     }
+    ],
+    "time": {
+     "value": "1810/1823",
+     "kind": "period",
+     "start": "1810-01-01",
+     "end": "1823-12-31",
+     "explicit": false
+    },
+    "stem": "Formación y desarrollo del Ejército de Chile (1810-1890)",
+    "title": "Formación y desarrollo del Ejército de Chile (1810-1890)",
+    "part": "presentacion",
+    "unit": 0,
+    "char_start": 0,
+    "char_end": 139,
+    "sentence": "Los orígenes del Ejército de Chile se remontan a la guerra de Independencia, bajo el liderazgo de José Miguel Carrera y Bernardo O'Higgins.",
+    "level": 1
+   }
+  },
+  {
+   "n": 7,
+   "query": 0,
+   "level": 1,
+   "own": true,
+   "ids": [
+    "s_55236d28bf3b"
+   ],
+   "notation": "impulsar {objeto: guerra de Independencia, sujeto: Juan Martínez de Rozas, sujeto: Ignacio de la Carrera, sujeto: Gaspar Marín, sujeto: Bernardo O'Higgins, sujeto: Camilo Henríquez, sujeto: Juan Egaña, sujeto: José Miguel Infante, sujeto: Manuel de Salas, sujeto: José Miguel Carrera, sujeto: Javiera Carrera, sujeto: Juan José Carrera, sujeto: Luis Carrera}, 1810–1823",
+   "sources": [
+    "Revolución y Guerra de Independencia en Chile (1808-1826)"
+   ],
+   "sentences": [
+    "Estas fueron las primeras etapas de un proceso revolucionario impulsado por criollos chilenos como Juan Martínez de Rozas (1759-1813) -antiguo colaborador del gobernador depuesto, Francisco García Carrasco (1742-1813)-, Ignacio de la Carrera (1747-1819), Gaspar Marín (1772-1839), Bernardo O´Higgins Riquelme (1778-1842), fray Camilo Henríquez (1769-1825), Juan Egaña (1768-1836), José Miguel Infante (1778-1844), Manuel de Salas Corbalán (1754-1841), José Miguel Carrera (1785-1821) y sus hermanos Javiera Carrera Verdugo (1781-1862), Juan José y Luis Carrera Verdugo, entre otros."
+   ],
+   "statement": {
+    "id": "s_55236d28bf3b",
+    "tier": "periodo",
+    "predicate": "impulsar",
+    "predicate_text": "impulsado",
+    "canonical": "p_39bc8cf7fa2d",
+    "args": [
+     {
+      "role": "objeto",
+      "entity": "e_89a1487aef7b",
+      "as": "Revolución y Guerra de Independencia en Chile"
+     },
+     {
+      "role": "sujeto",
+      "entity": "e_98634ee3a5bc",
+      "as": "Juan Martínez de Rozas"
+     },
+     {
+      "role": "sujeto",
+      "entity": "e_a88efc132dc4",
+      "as": "Ignacio de la Carrera"
+     },
+     {
+      "role": "sujeto",
+      "entity": "e_c4038bcb143b",
+      "as": "Gaspar Marín"
+     },
+     {
+      "role": "sujeto",
+      "entity": "e_27e8ee0dc7ef",
+      "as": "Bernardo O´Higgins Riquelme"
+     },
+     {
+      "role": "sujeto",
+      "entity": "e_005aa08b6f84",
+      "as": "Camilo Henríquez"
+     },
+     {
+      "role": "sujeto",
+      "entity": "e_577623a9fc82",
+      "as": "Juan Egaña"
+     },
+     {
+      "role": "sujeto",
+      "entity": "e_e8806d03fafb",
+      "as": "José Miguel Infante"
+     },
+     {
+      "role": "sujeto",
+      "entity": "e_143f1101ef93",
+      "as": "Manuel de Salas Corbalán"
+     },
+     {
+      "role": "sujeto",
+      "entity": "e_ea652f093640",
+      "as": "José Miguel Carrera"
+     },
+     {
+      "role": "sujeto",
+      "entity": "e_a32598deb16f",
+      "as": "Javiera Carrera Verdugo"
+     },
+     {
+      "role": "sujeto",
+      "entity": "e_106f613f0299",
+      "as": "Juan José Carrera Verdugo"
+     },
+     {
+      "role": "sujeto",
+      "entity": "e_e26e020f7568",
+      "as": "Luis Carrera Verdugo"
+     }
+    ],
+    "time": {
+     "value": "1810/1823",
+     "kind": "period",
+     "start": "1810-01-01",
+     "end": "1823-12-31",
+     "explicit": false
+    },
+    "stem": "Revolución y Guerra de Independencia en Chile (1808-1826)",
+    "title": "Revolución y Guerra de Independencia en Chile (1808-1826)",
+    "part": "presentacion",
+    "unit": 5,
+    "char_start": 2049,
+    "char_end": 2631,
+    "sentence": "Estas fueron las primeras etapas de un proceso revolucionario impulsado por criollos chilenos como Juan Martínez de Rozas (1759-1813) -antiguo colaborador del gobernador depuesto, Francisco García Carrasco (1742-1813)-, Ignacio de la Carrera (1747-1819), Gaspar Marín (1772-1839), Bernardo O´Higgins Riquelme (1778-1842), fray Camilo Henríquez (1769-1825), Juan Egaña (1768-1836), José Miguel Infante (1778-1844), Manuel de Salas Corbalán (1754-1841), José Miguel Carrera (1785-1821) y sus hermanos Javiera Carrera Verdugo (1781-1862), Juan José y Luis Carrera Verdugo, entre otros.",
+    "level": 1
+   }
+  },
+  {
+   "n": 8,
+   "query": 0,
+   "level": 1,
+   "own": true,
+   "ids": [
+    "s_d17284f043e7"
+   ],
+   "notation": "encargar {sujeto: José de San Martín, sujeto: Bernardo O'Higgins, a: «ingenieros militares», objeto: «la elaboración de mapas y planos»}, 1810–1826",
+   "sources": [
+    "Representaciones cartográficas de Chile (1768-1929)"
+   ],
+   "sentences": [
+    "Durante la Guerra de la Independencia, los generales José de San Martín (1778-1850) y Bernardo O'higgins (1778-1842) encargaron a ingenieros militares la elaboración de mapas y planos que permitieran conocer las características geográficas de los territorios donde realizarían sus movimientos, tales como la Cordillera de los Andes y Talcahuano."
+   ],
+   "statement": {
+    "id": "s_d17284f043e7",
+    "tier": "periodo",
+    "predicate": "encargar",
+    "predicate_text": "encargaron",
+    "canonical": "p_7dbcaa3c0ddb",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_0568721ec41d",
+      "as": "José de San Martín"
+     },
+     {
+      "role": "sujeto",
+      "entity": "e_27e8ee0dc7ef",
+      "as": "Bernardo O'Higgins"
+     },
+     {
+      "role": "a",
+      "literal": "ingenieros militares"
+     },
+     {
+      "role": "objeto",
+      "literal": "la elaboración de mapas y planos"
+     }
+    ],
+    "time": {
+     "value": "1810/1826",
+     "kind": "period",
+     "start": "1810-01-01",
+     "end": "1826-12-31",
+     "explicit": false
+    },
+    "stem": "Representaciones cartográficas de Chile (1768-1929)",
+    "title": "Representaciones cartográficas de Chile (1768-1929)",
+    "part": "presentacion",
+    "unit": 9,
+    "char_start": 2088,
+    "char_end": 2433,
+    "sentence": "Durante la Guerra de la Independencia, los generales José de San Martín (1778-1850) y Bernardo O'higgins (1778-1842) encargaron a ingenieros militares la elaboración de mapas y planos que permitieran conocer las características geográficas de los territorios donde realizarían sus movimientos, tales como la Cordillera de los Andes y Talcahuano.",
+    "level": 1
+   }
+  },
+  {
+   "n": 9,
+   "query": 0,
+   "level": 1,
+   "own": true,
+   "ids": [
+    "s_83e87ab3d81f"
+   ],
+   "notation": "mostrar interés {sujeto: Lord Cochrane, sujeto: Bernardo O'Higgins, por: «la soberanía sobre las tierras australes»}, 1810–1843",
+   "sources": [
+    "La Antártica chilena"
+   ],
+   "sentences": [
+    "Durante los primeros años de la República, autoridades como Thomas Cochrane y Bernardo O'higgins mostraron interés por la soberanía sobre las tierras australes, principalmente por la posición estratégica del Estrecho de Magallanes y el Cabo de Hornos, las que se concretaron con la fundación del Fuerte Bulnes y la toma del Estrecho de Magallanes en 1843, así como también, con el establecimiento de una delimitación territorial, con el fin de evitar conflictos con otras naciones."
+   ],
+   "statement": {
+    "id": "s_83e87ab3d81f",
+    "tier": "periodo",
+    "predicate": "mostrar interés",
+    "predicate_text": "mostraron interés",
+    "canonical": "p_9280bf61c914",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_247f20440166",
+      "as": "Thomas Cochrane"
+     },
+     {
+      "role": "sujeto",
+      "entity": "e_27e8ee0dc7ef",
+      "as": "Bernardo O'Higgins"
+     },
+     {
+      "role": "por",
+      "literal": "la soberanía sobre las tierras australes"
+     }
+    ],
+    "time": {
+     "value": "1810/1843",
+     "kind": "period",
+     "start": "1810-01-01",
+     "end": "1843-12-31",
+     "explicit": false
+    },
+    "stem": "La Antártica chilena",
+    "title": "La Antártica chilena",
+    "part": "presentacion",
+    "unit": 6,
+    "char_start": 1568,
+    "char_end": 2049,
+    "sentence": "Durante los primeros años de la República, autoridades como Thomas Cochrane y Bernardo O'higgins mostraron interés por la soberanía sobre las tierras australes, principalmente por la posición estratégica del Estrecho de Magallanes y el Cabo de Hornos, las que se concretaron con la fundación del Fuerte Bulnes y la toma del Estrecho de Magallanes en 1843, así como también, con el establecimiento de una delimitación territorial, con el fin de evitar conflictos con otras naciones.",
+    "level": 1
+   }
+  },
+  {
+   "n": 10,
+   "query": 0,
+   "level": 1,
+   "own": true,
+   "ids": [
+    "s_15faba123f0a"
+   ],
+   "notation": "establecer {sujeto: José Miguel Carrera, objeto: Junta de Gobierno, formado por: Gaspar Marín, formado por: Bernardo O'Higgins, formado por: José Miguel Carrera}, 15 nov 1811",
+   "sources": [
+    "El Congreso Nacional de Chile (1811-1925)"
+   ],
+   "sentences": [
+    "1811\n15 de noviembre. José Miguel Carrera da un segundo golpe de Estado y establece un triunvitaro formado por Gaspar Marín, Bernardo O´Higgins y él mismo. Juan Martínez de Rozas participa como suplente de O´Higgins. El nuevo gobierno de Santiago entra en conflicto con las provincias, principalmente Concepción. Se separan las visiones políticas entre Carrrera y la alianza O´Higgins-Rozas."
+   ],
+   "statement": {
+    "id": "s_15faba123f0a",
+    "tier": "periodo",
+    "predicate": "establecer",
+    "predicate_text": "establece",
+    "canonical": "p_59f223c50d34",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_ea652f093640",
+      "as": "José Miguel Carrera"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_84c41ba8b902",
+      "as": "triunvirato de 1811"
+     },
+     {
+      "role": "formado por",
+      "entity": "e_c4038bcb143b",
+      "as": "Gaspar Marín"
+     },
+     {
+      "role": "formado por",
+      "entity": "e_27e8ee0dc7ef",
+      "as": "Bernardo O'Higgins"
+     },
+     {
+      "role": "formado por",
+      "entity": "e_ea652f093640",
+      "as": "José Miguel Carrera"
+     }
+    ],
+    "time": {
+     "value": "1811-11-15",
+     "kind": "date",
+     "start": "1811-11-15",
+     "end": "1811-11-15",
+     "explicit": true
+    },
+    "stem": "El Congreso Nacional de Chile (1811-1925)",
+    "title": "El Congreso Nacional de Chile (1811-1925)",
+    "part": "cronologia",
+    "unit": 24,
+    "char_start": 1036,
+    "char_end": 1427,
+    "sentence": "1811\n15 de noviembre. José Miguel Carrera da un segundo golpe de Estado y establece un triunvitaro formado por Gaspar Marín, Bernardo O´Higgins y él mismo. Juan Martínez de Rozas participa como suplente de O´Higgins. El nuevo gobierno de Santiago entra en conflicto con las provincias, principalmente Concepción. Se separan las visiones políticas entre Carrrera y la alianza O´Higgins-Rozas.",
+    "level": 1
+   }
+  },
+  {
+   "n": 11,
+   "query": 0,
+   "level": 1,
+   "own": true,
+   "ids": [
+    "s_402dfcf6e29c",
+    "s_c1a53640fad8"
+   ],
+   "notation": "participar {sujeto: Juan Martínez de Rozas, como: «suplente», de: Bernardo O'Higgins}, 15 nov 1811",
+   "sources": [
+    "El Congreso Nacional de Chile (1811-1925)",
+    "Revolución y Guerra de Independencia en Chile (1808-1826)"
+   ],
+   "sentences": [
+    "1811\n15 de noviembre. José Miguel Carrera da un segundo golpe de Estado y establece un triunvitaro formado por Gaspar Marín, Bernardo O´Higgins y él mismo. Juan Martínez de Rozas participa como suplente de O´Higgins. El nuevo gobierno de Santiago entra en conflicto con las provincias, principalmente Concepción. Se separan las visiones políticas entre Carrrera y la alianza O´Higgins-Rozas.",
+    "1811\n15 de noviembre. José Miguel Carrera da un segundo golpe de Estado y establece un triunvitaro formado por Gaspar Marín, Bernardo O´Higgins y él mismo. Juan Martínez de Rozas participa como suplente de O´Higgins. El nuevo gobierno de Santiago entra en conflicto con las provincias, principalmente Concepción. Se separan las visiones políticas entre Carrrera y la alianza O´Higgins-Rozas."
+   ],
+   "statement": {
+    "id": "s_402dfcf6e29c",
+    "tier": "periodo",
+    "predicate": "participar",
+    "predicate_text": "participa",
+    "canonical": "p_0317c965acb6",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_98634ee3a5bc",
+      "as": "Juan Martínez de Rozas"
+     },
+     {
+      "role": "como",
+      "literal": "suplente"
+     },
+     {
+      "role": "de",
+      "entity": "e_27e8ee0dc7ef",
+      "as": "Bernardo O'Higgins"
+     }
+    ],
+    "time": {
+     "value": "1811-11-15",
+     "kind": "date",
+     "start": "1811-11-15",
+     "end": "1811-11-15",
+     "explicit": true
+    },
+    "stem": "El Congreso Nacional de Chile (1811-1925)",
+    "title": "El Congreso Nacional de Chile (1811-1925)",
+    "part": "cronologia",
+    "unit": 24,
+    "char_start": 1036,
+    "char_end": 1427,
+    "sentence": "1811\n15 de noviembre. José Miguel Carrera da un segundo golpe de Estado y establece un triunvitaro formado por Gaspar Marín, Bernardo O´Higgins y él mismo. Juan Martínez de Rozas participa como suplente de O´Higgins. El nuevo gobierno de Santiago entra en conflicto con las provincias, principalmente Concepción. Se separan las visiones políticas entre Carrrera y la alianza O´Higgins-Rozas.",
+    "level": 1
+   }
+  },
+  {
+   "n": 12,
+   "query": 0,
+   "level": 1,
+   "own": true,
+   "ids": [
+    "s_2b72f9cb3d22"
+   ],
+   "notation": "participar como suplente {sujeto: Juan Martínez de Rozas, de: Bernardo O'Higgins}, 15 nov 1811",
+   "sources": [
+    "José Miguel Carrera Verdugo (1785-1821)"
+   ],
+   "sentences": [
+    "1811\n15 de noviembre. José Miguel Carrera da un segundo golpe de Estado y establece un triunvitaro formado por Gaspar Marín, Bernardo O´Higgins y él mismo. Juan Martínez de Rozas participa como suplente de O´Higgins. El nuevo gobierno de Santiago entra en conflicto con las provincias, principalmente Concepción. Se separan las visiones políticas entre Carrrera y la alianza O´Higgins-Rozas."
+   ],
+   "statement": {
+    "id": "s_2b72f9cb3d22",
+    "tier": "periodo",
+    "predicate": "participar como suplente",
+    "predicate_text": "participa",
+    "canonical": "p_cbd0b0e606d2",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_98634ee3a5bc",
+      "as": "Juan Martínez de Rozas"
+     },
+     {
+      "role": "de",
+      "entity": "e_27e8ee0dc7ef",
+      "as": "O'Higgins"
+     }
+    ],
+    "time": {
+     "value": "1811-11-15",
+     "kind": "date",
+     "start": "1811-11-15",
+     "end": "1811-11-15",
+     "explicit": true
+    },
+    "stem": "José Miguel Carrera Verdugo (1785-1821)",
+    "title": "José Miguel Carrera Verdugo (1785-1821)",
+    "part": "cronologia",
+    "unit": 20,
+    "char_start": 986,
+    "char_end": 1377,
+    "sentence": "1811\n15 de noviembre. José Miguel Carrera da un segundo golpe de Estado y establece un triunvitaro formado por Gaspar Marín, Bernardo O´Higgins y él mismo. Juan Martínez de Rozas participa como suplente de O´Higgins. El nuevo gobierno de Santiago entra en conflicto con las provincias, principalmente Concepción. Se separan las visiones políticas entre Carrrera y la alianza O´Higgins-Rozas.",
+    "level": 1
+   }
+  },
+  {
+   "n": 13,
+   "query": 0,
+   "level": 1,
+   "own": true,
+   "ids": [
+    "s_d5cfb82beef4"
+   ],
+   "notation": "establecer un triunvirato {sujeto: José Miguel Carrera, formado por: Gaspar Marín, formado por: Bernardo O'Higgins, formado por: José Miguel Carrera}, 15 nov 1811",
+   "sources": [
+    "José Miguel Carrera Verdugo (1785-1821)"
+   ],
+   "sentences": [
+    "1811\n15 de noviembre. José Miguel Carrera da un segundo golpe de Estado y establece un triunvitaro formado por Gaspar Marín, Bernardo O´Higgins y él mismo. Juan Martínez de Rozas participa como suplente de O´Higgins. El nuevo gobierno de Santiago entra en conflicto con las provincias, principalmente Concepción. Se separan las visiones políticas entre Carrrera y la alianza O´Higgins-Rozas."
+   ],
+   "statement": {
+    "id": "s_d5cfb82beef4",
+    "tier": "periodo",
+    "predicate": "establecer un triunvirato",
+    "predicate_text": "establece un triunvitaro",
+    "canonical": "p_5728f48af027",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_ea652f093640",
+      "as": "José Miguel Carrera"
+     },
+     {
+      "role": "formado por",
+      "entity": "e_c4038bcb143b",
+      "as": "Gaspar Marín"
+     },
+     {
+      "role": "formado por",
+      "entity": "e_27e8ee0dc7ef",
+      "as": "O'Higgins"
+     },
+     {
+      "role": "formado por",
+      "entity": "e_ea652f093640",
+      "as": "José Miguel Carrera"
+     }
+    ],
+    "time": {
+     "value": "1811-11-15",
+     "kind": "date",
+     "start": "1811-11-15",
+     "end": "1811-11-15",
+     "explicit": true
+    },
+    "stem": "José Miguel Carrera Verdugo (1785-1821)",
+    "title": "José Miguel Carrera Verdugo (1785-1821)",
+    "part": "cronologia",
+    "unit": 20,
+    "char_start": 986,
+    "char_end": 1377,
+    "sentence": "1811\n15 de noviembre. José Miguel Carrera da un segundo golpe de Estado y establece un triunvitaro formado por Gaspar Marín, Bernardo O´Higgins y él mismo. Juan Martínez de Rozas participa como suplente de O´Higgins. El nuevo gobierno de Santiago entra en conflicto con las provincias, principalmente Concepción. Se separan las visiones políticas entre Carrrera y la alianza O´Higgins-Rozas.",
+    "level": 1
+   }
+  },
+  {
+   "n": 14,
+   "query": 0,
+   "level": 1,
+   "own": true,
+   "ids": [
+    "s_d3abba287564"
+   ],
+   "notation": "establecer un triunvirato {sujeto: José Miguel Carrera, de: Gaspar Marín, de: Bernardo O'Higgins, de: José Miguel Carrera}, 15 nov 1811",
+   "sources": [
+    "Revolución y Guerra de Independencia en Chile (1808-1826)"
+   ],
+   "sentences": [
+    "1811\n15 de noviembre. José Miguel Carrera da un segundo golpe de Estado y establece un triunvitaro formado por Gaspar Marín, Bernardo O´Higgins y él mismo. Juan Martínez de Rozas participa como suplente de O´Higgins. El nuevo gobierno de Santiago entra en conflicto con las provincias, principalmente Concepción. Se separan las visiones políticas entre Carrrera y la alianza O´Higgins-Rozas."
+   ],
+   "statement": {
+    "id": "s_d3abba287564",
+    "tier": "periodo",
+    "predicate": "establecer un triunvirato",
+    "predicate_text": "establece un triunvitaro",
+    "canonical": "p_5728f48af027",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_ea652f093640",
+      "as": "José Miguel Carrera"
+     },
+     {
+      "role": "de",
+      "entity": "e_c4038bcb143b",
+      "as": "Gaspar Marín"
+     },
+     {
+      "role": "de",
+      "entity": "e_27e8ee0dc7ef",
+      "as": "Bernardo O´Higgins Riquelme"
+     },
+     {
+      "role": "de",
+      "entity": "e_ea652f093640",
+      "as": "José Miguel Carrera"
+     }
+    ],
+    "time": {
+     "value": "1811-11-15",
+     "kind": "date",
+     "start": "1811-11-15",
+     "end": "1811-11-15",
+     "explicit": true
+    },
+    "stem": "Revolución y Guerra de Independencia en Chile (1808-1826)",
+    "title": "Revolución y Guerra de Independencia en Chile (1808-1826)",
+    "part": "cronologia",
+    "unit": 39,
+    "char_start": 2932,
+    "char_end": 3323,
+    "sentence": "1811\n15 de noviembre. José Miguel Carrera da un segundo golpe de Estado y establece un triunvitaro formado por Gaspar Marín, Bernardo O´Higgins y él mismo. Juan Martínez de Rozas participa como suplente de O´Higgins. El nuevo gobierno de Santiago entra en conflicto con las provincias, principalmente Concepción. Se separan las visiones políticas entre Carrrera y la alianza O´Higgins-Rozas.",
+    "level": 1
+   }
+  },
+  {
+   "n": 15,
+   "query": 0,
+   "level": 1,
+   "own": true,
+   "ids": [
+    "s_f1916b44df6f"
+   ],
+   "notation": "separarse las visiones políticas {entre: José Miguel Carrera, entre: Bernardo O'Higgins, entre: Juan Martínez de Rozas}, 15 nov 1811",
+   "sources": [
+    "Revolución y Guerra de Independencia en Chile (1808-1826)"
+   ],
+   "sentences": [
+    "1811\n15 de noviembre. José Miguel Carrera da un segundo golpe de Estado y establece un triunvitaro formado por Gaspar Marín, Bernardo O´Higgins y él mismo. Juan Martínez de Rozas participa como suplente de O´Higgins. El nuevo gobierno de Santiago entra en conflicto con las provincias, principalmente Concepción. Se separan las visiones políticas entre Carrrera y la alianza O´Higgins-Rozas."
+   ],
+   "statement": {
+    "id": "s_f1916b44df6f",
+    "tier": "periodo",
+    "predicate": "separarse las visiones políticas",
+    "predicate_text": "Se separan las visiones políticas",
+    "canonical": "p_f1eb4af77405",
+    "args": [
+     {
+      "role": "entre",
+      "entity": "e_ea652f093640",
+      "as": "José Miguel Carrera"
+     },
+     {
+      "role": "entre",
+      "entity": "e_27e8ee0dc7ef",
+      "as": "Bernardo O´Higgins Riquelme"
+     },
+     {
+      "role": "entre",
+      "entity": "e_98634ee3a5bc",
+      "as": "Juan Martínez de Rozas"
+     }
+    ],
+    "time": {
+     "value": "1811-11-15",
+     "kind": "date",
+     "start": "1811-11-15",
+     "end": "1811-11-15",
+     "explicit": true
+    },
+    "stem": "Revolución y Guerra de Independencia en Chile (1808-1826)",
+    "title": "Revolución y Guerra de Independencia en Chile (1808-1826)",
+    "part": "cronologia",
+    "unit": 39,
+    "char_start": 2932,
+    "char_end": 3323,
+    "sentence": "1811\n15 de noviembre. José Miguel Carrera da un segundo golpe de Estado y establece un triunvitaro formado por Gaspar Marín, Bernardo O´Higgins y él mismo. Juan Martínez de Rozas participa como suplente de O´Higgins. El nuevo gobierno de Santiago entra en conflicto con las provincias, principalmente Concepción. Se separan las visiones políticas entre Carrrera y la alianza O´Higgins-Rozas.",
+    "level": 1
+   }
+  },
+  {
+   "n": 16,
+   "query": 0,
+   "level": 1,
+   "own": true,
+   "ids": [
+    "s_b77769a1d1ce"
+   ],
+   "notation": "separarse {sujeto: «las visiones políticas», entre: José Miguel Carrera, entre: Bernardo O'Higgins, entre: Juan Martínez de Rozas}, nov 1811",
+   "sources": [
+    "José Miguel Carrera Verdugo (1785-1821)"
+   ],
+   "sentences": [
+    "1811\n15 de noviembre. José Miguel Carrera da un segundo golpe de Estado y establece un triunvitaro formado por Gaspar Marín, Bernardo O´Higgins y él mismo. Juan Martínez de Rozas participa como suplente de O´Higgins. El nuevo gobierno de Santiago entra en conflicto con las provincias, principalmente Concepción. Se separan las visiones políticas entre Carrrera y la alianza O´Higgins-Rozas."
+   ],
+   "statement": {
+    "id": "s_b77769a1d1ce",
+    "tier": "periodo",
+    "predicate": "separarse",
+    "predicate_text": "Se separan",
+    "canonical": "p_a2d60267ce62",
+    "args": [
+     {
+      "role": "sujeto",
+      "literal": "las visiones políticas"
+     },
+     {
+      "role": "entre",
+      "entity": "e_ea652f093640",
+      "as": "José Miguel Carrera"
+     },
+     {
+      "role": "entre",
+      "entity": "e_27e8ee0dc7ef",
+      "as": "O'Higgins"
+     },
+     {
+      "role": "entre",
+      "entity": "e_98634ee3a5bc",
+      "as": "Juan Martínez de Rozas"
+     }
+    ],
+    "time": {
+     "value": "1811-11",
+     "kind": "date",
+     "start": "1811-11-01",
+     "end": "1811-11-30",
+     "explicit": false
+    },
+    "stem": "José Miguel Carrera Verdugo (1785-1821)",
+    "title": "José Miguel Carrera Verdugo (1785-1821)",
+    "part": "cronologia",
+    "unit": 20,
+    "char_start": 986,
+    "char_end": 1377,
+    "sentence": "1811\n15 de noviembre. José Miguel Carrera da un segundo golpe de Estado y establece un triunvitaro formado por Gaspar Marín, Bernardo O´Higgins y él mismo. Juan Martínez de Rozas participa como suplente de O´Higgins. El nuevo gobierno de Santiago entra en conflicto con las provincias, principalmente Concepción. Se separan las visiones políticas entre Carrrera y la alianza O´Higgins-Rozas.",
+    "level": 1
+   }
+  },
+  {
+   "n": 17,
+   "query": 0,
+   "level": 1,
+   "own": true,
+   "ids": [
+    "s_c7b4cdb317d6"
+   ],
+   "notation": "nombrar {sujeto: Junta de Concepción, objeto: Bernardo O'Higgins, atributo: «teniente coronel»}, 1811",
+   "sources": [
+    "Formación y desarrollo del Ejército de Chile (1810-1890)"
+   ],
+   "sentences": [
+    "1811\nBernardo O´Higgins es nombrado teniente coronel por la Junta de Concepción."
+   ],
+   "statement": {
+    "id": "s_c7b4cdb317d6",
+    "tier": "periodo",
+    "predicate": "nombrar",
+    "predicate_text": "es nombrado teniente coronel",
+    "canonical": "p_aba1c00c537a",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_53f127acd40a",
+      "as": "Junta de Concepción"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_27e8ee0dc7ef",
+      "as": "Bernardo O'Higgins"
+     },
+     {
+      "role": "atributo",
+      "literal": "teniente coronel"
+     }
+    ],
+    "time": {
+     "value": "1811",
+     "kind": "year",
+     "start": "1811-01-01",
+     "end": "1811-12-31",
+     "explicit": true
+    },
+    "stem": "Formación y desarrollo del Ejército de Chile (1810-1890)",
+    "title": "Formación y desarrollo del Ejército de Chile (1810-1890)",
+    "part": "cronologia",
+    "unit": 14,
+    "char_start": 0,
+    "char_end": 80,
+    "sentence": "1811\nBernardo O´Higgins es nombrado teniente coronel por la Junta de Concepción.",
+    "level": 1
+   }
+  },
+  {
+   "n": 18,
+   "query": 0,
+   "level": 1,
+   "own": true,
+   "ids": [
+    "s_fda8b1f68b14"
+   ],
+   "notation": "encargar {sujeto: Bernardo O'Higgins, a: Domingo Eyzaguirre, a: Joaquín Gandarillas, objeto: «que lideren los trabajos de canalización del río Maipo»}, 1811",
+   "sources": [
+    "San Bernardo (1821-1979)"
+   ],
+   "sentences": [
+    "1811\nBernardo O'higgins encarga a Domingo Eyzaguirre y Joaquín Gandarillas que lideren los trabajos de canalización del río Maipo"
+   ],
+   "statement": {
+    "id": "s_fda8b1f68b14",
+    "tier": "periodo",
+    "predicate": "encargar",
+    "predicate_text": "encarga",
+    "canonical": "p_7dbcaa3c0ddb",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_27e8ee0dc7ef",
+      "as": "Bernardo O'Higgins"
+     },
+     {
+      "role": "a",
+      "entity": "e_823356f1a0b6",
+      "as": "Domingo Eyzaguirre"
+     },
+     {
+      "role": "a",
+      "entity": "e_a4041c2a178c",
+      "as": "Joaquín Gandarillas"
+     },
+     {
+      "role": "objeto",
+      "literal": "que lideren los trabajos de canalización del río Maipo"
+     }
+    ],
+    "time": {
+     "value": "1811",
+     "kind": "year",
+     "start": "1811-01-01",
+     "end": "1811-12-31",
+     "explicit": true
+    },
+    "stem": "San Bernardo (1821-1979)",
+    "title": "San Bernardo (1821-1979)",
+    "part": "cronologia",
+    "unit": 16,
+    "char_start": 0,
+    "char_end": 129,
+    "sentence": "1811\nBernardo O'higgins encarga a Domingo Eyzaguirre y Joaquín Gandarillas que lideren los trabajos de canalización del río Maipo",
+    "level": 1
+   }
+  },
+  {
+   "n": 19,
+   "query": 0,
+   "level": 1,
+   "own": true,
+   "ids": [
+    "s_844ed661a782"
+   ],
+   "notation": "reemplazar {sujeto: Bernardo O'Higgins, objeto: José Miguel Carrera}, 1813",
+   "sources": [
+    "José Miguel Carrera Verdugo (1785-1821)"
+   ],
+   "sentences": [
+    "1813\nJosé Miguel Carrera es removido del poder y reemplazado por Bernardo O'Higgins"
+   ],
+   "statement": {
+    "id": "s_844ed661a782",
+    "tier": "periodo",
+    "predicate": "reemplazar",
+    "predicate_text": "reemplazado",
+    "canonical": "p_c02fa64c7d82",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_27e8ee0dc7ef",
+      "as": "O'Higgins"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_ea652f093640",
+      "as": "José Miguel Carrera"
+     }
+    ],
+    "time": {
+     "value": "1813",
+     "kind": "year",
+     "start": "1813-01-01",
+     "end": "1813-12-31",
+     "explicit": true
+    },
+    "stem": "José Miguel Carrera Verdugo (1785-1821)",
+    "title": "José Miguel Carrera Verdugo (1785-1821)",
+    "part": "cronologia",
+    "unit": 22,
+    "char_start": 1772,
+    "char_end": 1855,
+    "sentence": "1813\nJosé Miguel Carrera es removido del poder y reemplazado por Bernardo O'Higgins",
+    "level": 1
+   }
+  },
+  {
+   "n": 20,
+   "query": 0,
+   "level": 1,
+   "own": true,
+   "ids": [
+    "s_c3ec2ae6538a"
+   ],
+   "notation": "iniciar gestiones {sujeto: Bernardo O'Higgins, para: Museo Nacional de Historia Natural}, 1813",
+   "sources": [
+    "Los museos en Chile (1929-1988)"
+   ],
+   "sentences": [
+    "En Chile, a tres años de la Primera Junta de Gobierno, Bernardo O'Higgins (1778-1842) inició las gestiones para la instalación del que posteriormente se convirtió en el Museo Nacional de Historia Natural (MNHN), fundado el 14 de septiembre de 1830."
+   ],
+   "statement": {
+    "id": "s_c3ec2ae6538a",
+    "tier": "periodo",
+    "predicate": "iniciar gestiones",
+    "predicate_text": "inició las gestiones",
+    "canonical": "p_9c086c227857",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_27e8ee0dc7ef",
+      "as": "Bernardo O'Higgins"
+     },
+     {
+      "role": "para",
+      "entity": "e_ebc97e54e64d",
+      "as": "Museo Nacional de Historia Natural"
+     }
+    ],
+    "time": {
+     "value": "1813",
+     "kind": "year",
+     "start": "1813-01-01",
+     "end": "1813-12-31",
+     "explicit": false
+    },
+    "stem": "Los museos en Chile (1929-1988)",
+    "title": "Los museos en Chile (1929-1988)",
+    "part": "presentacion",
+    "unit": 1,
+    "char_start": 350,
+    "char_end": 598,
+    "sentence": "En Chile, a tres años de la Primera Junta de Gobierno, Bernardo O'Higgins (1778-1842) inició las gestiones para la instalación del que posteriormente se convirtió en el Museo Nacional de Historia Natural (MNHN), fundado el 14 de septiembre de 1830.",
+    "level": 1
+   }
+  },
+  {
+   "n": 21,
+   "query": 0,
+   "level": 1,
+   "own": true,
+   "ids": [
+    "s_c5317fc3da07"
+   ],
+   "notation": "reemplazar {sujeto: Bernardo O'Higgins, objeto: José Miguel Carrera, en: El Membrillar}, 1 feb 1814",
+   "sources": [
+    "Revolución y Guerra de Independencia en Chile (1808-1826)"
+   ],
+   "sentences": [
+    "1814\n1 de febrero. Bernardo O'Higgins reemplaza a José Miguel Carrera en el comando del ejército patriota en El Membrillar, evitando la llegada de refuerzos para Elorreaga en Talca."
+   ],
+   "statement": {
+    "id": "s_c5317fc3da07",
+    "tier": "periodo",
+    "predicate": "reemplazar",
+    "predicate_text": "reemplaza",
+    "canonical": "p_c02fa64c7d82",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_27e8ee0dc7ef",
+      "as": "Bernardo O´Higgins Riquelme"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_ea652f093640",
+      "as": "José Miguel Carrera"
+     },
+     {
+      "role": "en",
+      "entity": "e_62f797d4adae",
+      "as": "El Membrillar"
+     }
+    ],
+    "time": {
+     "value": "1814-02-01",
+     "kind": "date",
+     "start": "1814-02-01",
+     "end": "1814-02-01",
+     "explicit": true
+    },
+    "stem": "Revolución y Guerra de Independencia en Chile (1808-1826)",
+    "title": "Revolución y Guerra de Independencia en Chile (1808-1826)",
+    "part": "cronologia",
+    "unit": 49,
+    "char_start": 5685,
+    "char_end": 5866,
+    "sentence": "1814\n1 de febrero. Bernardo O'Higgins reemplaza a José Miguel Carrera en el comando del ejército patriota en El Membrillar, evitando la llegada de refuerzos para Elorreaga en Talca.",
+    "level": 1
+   }
+  },
+  {
+   "n": 22,
+   "query": 0,
+   "level": 1,
+   "own": true,
+   "ids": [
+    "s_eaf5d89c6cd0"
+   ],
+   "notation": "derrotar {sujeto: Mariano Osorio, objeto: ejército patriota, de: Bernardo O'Higgins}, 1 oct 1814–2 oct 1814",
+   "sources": [
+    "La reconquista española (1814-1817)"
+   ],
+   "sentences": [
+    "1814\n1 y 2 octubre. Batalla de Rancagua, las tropas realistas de Mariano Osorio derrotan a la tropas patriotas de Bernardo O'Higgins"
+   ],
+   "statement": {
+    "id": "s_eaf5d89c6cd0",
+    "tier": "periodo",
+    "predicate": "derrotar",
+    "predicate_text": "derrotan",
+    "canonical": "p_13cfd60b91e8",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_1c12cf9c718a",
+      "as": "Mariano Osorio"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_bbce00b28fb7",
+      "as": "ejército patriota"
+     },
+     {
+      "role": "de",
+      "entity": "e_27e8ee0dc7ef",
+      "as": "Bernardo O'Higgins"
+     }
+    ],
+    "time": {
+     "value": "1814-10-01/1814-10-02",
+     "kind": "period",
+     "start": "1814-10-01",
+     "end": "1814-10-02",
+     "explicit": true
+    },
+    "stem": "La reconquista española (1814-1817)",
+    "title": "La reconquista española (1814-1817)",
+    "part": "cronologia",
+    "unit": 13,
+    "char_start": 0,
+    "char_end": 132,
+    "sentence": "1814\n1 y 2 octubre. Batalla de Rancagua, las tropas realistas de Mariano Osorio derrotan a la tropas patriotas de Bernardo O'Higgins",
+    "level": 1
+   }
+  },
+  {
+   "n": 23,
+   "query": 0,
+   "level": 1,
+   "own": true,
+   "ids": [
+    "s_3557745eafac"
+   ],
+   "notation": "abolir las iniciativas republicanas {por: José Miguel Carrera, por: Bernardo O'Higgins}, 1814",
+   "sources": [
+    "La reconquista española (1814-1817)"
+   ],
+   "sentences": [
+    "De inmediato se abolieron todas las iniciativas republicanas decretadas por José Miguel Carrera y Bernardo O'Higgins y se restauraron las instituciones de gobierno, administrativas y judiciales de la Colonia."
+   ],
+   "statement": {
+    "id": "s_3557745eafac",
+    "tier": "periodo",
+    "predicate": "abolir las iniciativas republicanas",
+    "predicate_text": "se abolieron",
+    "canonical": "p_18d5e4403a1b",
+    "args": [
+     {
+      "role": "por",
+      "entity": "e_ea652f093640",
+      "as": "José Miguel Carrera"
+     },
+     {
+      "role": "por",
+      "entity": "e_27e8ee0dc7ef",
+      "as": "Bernardo O'Higgins"
+     }
+    ],
+    "time": {
+     "value": "1814",
+     "kind": "year",
+     "start": "1814-01-01",
+     "end": "1814-12-31",
+     "explicit": false
+    },
+    "stem": "La reconquista española (1814-1817)",
+    "title": "La reconquista española (1814-1817)",
+    "part": "presentacion",
+    "unit": 3,
+    "char_start": 704,
+    "char_end": 912,
+    "sentence": "De inmediato se abolieron todas las iniciativas republicanas decretadas por José Miguel Carrera y Bernardo O'Higgins y se restauraron las instituciones de gobierno, administrativas y judiciales de la Colonia.",
+    "level": 1
+   }
+  },
+  {
+   "n": 24,
+   "query": 0,
+   "level": 1,
+   "own": true,
+   "ids": [
+    "s_9c8d15a0b7b2"
+   ],
+   "notation": "derrotar {sujeto: «los españoles», objeto: Bernardo O'Higgins, objeto: José Miguel Carrera}, 1814",
+   "sources": [
+    "Rancagua y los valles de Cachapoal y Colchagua (1500-2007)"
+   ],
+   "sentences": [
+    "1814\nSe produce el \"Desastre de Rancagua\": las tropas chilenas comandadas por Bernardo O'Higgins y José Miguel Carrera son derrotadas por los españoles."
+   ],
+   "statement": {
+    "id": "s_9c8d15a0b7b2",
+    "tier": "periodo",
+    "predicate": "derrotar",
+    "predicate_text": "son derrotadas",
+    "canonical": "p_13cfd60b91e8",
+    "args": [
+     {
+      "role": "sujeto",
+      "literal": "los españoles"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_27e8ee0dc7ef",
+      "as": "Bernardo O'Higgins"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_ea652f093640",
+      "as": "José Miguel Carrera"
+     }
+    ],
+    "time": {
+     "value": "1814",
+     "kind": "year",
+     "start": "1814-01-01",
+     "end": "1814-12-31",
+     "explicit": true
+    },
+    "stem": "Rancagua y los valles de Cachapoal y Colchagua (1500-2007)",
+    "title": "Rancagua y los valles de Cachapoal y Colchagua (1500-2007)",
+    "part": "cronologia",
+    "unit": 20,
+    "char_start": 534,
+    "char_end": 686,
+    "sentence": "1814\nSe produce el \"Desastre de Rancagua\": las tropas chilenas comandadas por Bernardo O'Higgins y José Miguel Carrera son derrotadas por los españoles.",
+    "level": 1
+   }
+  },
+  {
+   "n": 25,
+   "query": 0,
+   "level": 1,
+   "own": true,
+   "ids": [
+    "s_b08432ca4328"
+   ],
+   "notation": "comandar {sujeto: Bernardo O'Higgins, sujeto: José Miguel Carrera, objeto: «las tropas chilenas»}, 1814",
+   "sources": [
+    "Rancagua y los valles de Cachapoal y Colchagua (1500-2007)"
+   ],
+   "sentences": [
+    "1814\nSe produce el \"Desastre de Rancagua\": las tropas chilenas comandadas por Bernardo O'Higgins y José Miguel Carrera son derrotadas por los españoles."
+   ],
+   "statement": {
+    "id": "s_b08432ca4328",
+    "tier": "periodo",
+    "predicate": "comandar",
+    "predicate_text": "comandadas",
+    "canonical": "p_e06de19a1d3d",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_27e8ee0dc7ef",
+      "as": "Bernardo O'Higgins"
+     },
+     {
+      "role": "sujeto",
+      "entity": "e_ea652f093640",
+      "as": "José Miguel Carrera"
+     },
+     {
+      "role": "objeto",
+      "literal": "las tropas chilenas"
+     }
+    ],
+    "time": {
+     "value": "1814",
+     "kind": "year",
+     "start": "1814-01-01",
+     "end": "1814-12-31",
+     "explicit": true
+    },
+    "stem": "Rancagua y los valles de Cachapoal y Colchagua (1500-2007)",
+    "title": "Rancagua y los valles de Cachapoal y Colchagua (1500-2007)",
+    "part": "cronologia",
+    "unit": 20,
+    "char_start": 534,
+    "char_end": 686,
+    "sentence": "1814\nSe produce el \"Desastre de Rancagua\": las tropas chilenas comandadas por Bernardo O'Higgins y José Miguel Carrera son derrotadas por los españoles.",
+    "level": 1
+   }
+  },
+  {
+   "n": 26,
+   "query": 0,
+   "level": 1,
+   "own": true,
+   "ids": [
+    "s_eaafd96fa86f"
+   ],
+   "notation": "evitar la llegada {sujeto: Bernardo O'Higgins, objeto: «de refuerzos», para: Elorreaga, en: Talca}, 1814",
+   "sources": [
+    "Revolución y Guerra de Independencia en Chile (1808-1826)"
+   ],
+   "sentences": [
+    "1814\n1 de febrero. Bernardo O'Higgins reemplaza a José Miguel Carrera en el comando del ejército patriota en El Membrillar, evitando la llegada de refuerzos para Elorreaga en Talca."
+   ],
+   "statement": {
+    "id": "s_eaafd96fa86f",
+    "tier": "periodo",
+    "predicate": "evitar la llegada",
+    "predicate_text": "evitando la llegada de refuerzos",
+    "canonical": "p_3053d31fcc33",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_27e8ee0dc7ef",
+      "as": "Bernardo O´Higgins Riquelme"
+     },
+     {
+      "role": "objeto",
+      "literal": "de refuerzos"
+     },
+     {
+      "role": "para",
+      "entity": "e_04743e078842",
+      "as": "Elorreaga"
+     },
+     {
+      "role": "en",
+      "entity": "e_aea5c7c88598",
+      "as": "Talca"
+     }
+    ],
+    "time": {
+     "value": "1814",
+     "kind": "year",
+     "start": "1814-01-01",
+     "end": "1814-12-31",
+     "explicit": false
+    },
+    "stem": "Revolución y Guerra de Independencia en Chile (1808-1826)",
+    "title": "Revolución y Guerra de Independencia en Chile (1808-1826)",
+    "part": "cronologia",
+    "unit": 49,
+    "char_start": 5685,
+    "char_end": 5866,
+    "sentence": "1814\n1 de febrero. Bernardo O'Higgins reemplaza a José Miguel Carrera en el comando del ejército patriota en El Membrillar, evitando la llegada de refuerzos para Elorreaga en Talca.",
+    "level": 1
+   }
+  },
+  {
+   "n": 27,
+   "query": 0,
+   "level": 1,
+   "own": true,
+   "ids": [
+    "s_3bc7eab679b1"
+   ],
+   "notation": "enfrentarse {sujeto: Bernardo O'Higgins, con: José Miguel Carrera}, 1814",
+   "sources": [
+    "San Bernardo (1821-1979)"
+   ],
+   "sentences": [
+    "Durante La Colonia, estas tierras fueron entregadas a españoles y, en 1814, durante la Guerra de la Independencia, tuvo lugar allí la batalla de las Tres Acequias, en la que se enfrentaron las tropas de Bernardo O'Higgins (1778-1842) con las de José Miguel Carrera (1785-1821)."
+   ],
+   "statement": {
+    "id": "s_3bc7eab679b1",
+    "tier": "periodo",
+    "predicate": "enfrentarse",
+    "predicate_text": "se enfrentaron",
+    "canonical": "p_24e4513b54ed",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_27e8ee0dc7ef",
+      "as": "Bernardo O'Higgins"
+     },
+     {
+      "role": "con",
+      "entity": "e_ea652f093640",
+      "as": "José Miguel Carrera"
+     }
+    ],
+    "time": {
+     "value": "1814",
+     "kind": "year",
+     "start": "1814-01-01",
+     "end": "1814-12-31",
+     "explicit": false
+    },
+    "stem": "San Bernardo (1821-1979)",
+    "title": "San Bernardo (1821-1979)",
+    "part": "presentacion",
+    "unit": 2,
+    "char_start": 406,
+    "char_end": 683,
+    "sentence": "Durante La Colonia, estas tierras fueron entregadas a españoles y, en 1814, durante la Guerra de la Independencia, tuvo lugar allí la batalla de las Tres Acequias, en la que se enfrentaron las tropas de Bernardo O'Higgins (1778-1842) con las de José Miguel Carrera (1785-1821).",
+    "level": 1
+   }
+  },
+  {
+   "n": 28,
+   "query": 0,
+   "level": 1,
+   "own": true,
+   "ids": [
+    "s_44c4837a5b09"
+   ],
+   "notation": "alentar las actividades revolucionarias {sujeto: José de San Martín, sujeto: Bernardo O'Higgins, de: patriotas, desde: Mendoza}, dic 1815–feb 1817",
+   "sources": [
+    "La reconquista española (1814-1817)"
+   ],
+   "sentences": [
+    "Su gobierno, debió enfrentar el resurgimiento de las actividades revolucionarias de los patriotas, alentadas desde Mendoza por José de San Martín y Bernando O'Higgins mientras preparaban un nuevo ejército."
+   ],
+   "statement": {
+    "id": "s_44c4837a5b09",
+    "tier": "periodo",
+    "predicate": "alentar las actividades revolucionarias",
+    "predicate_text": "alentadas",
+    "canonical": "p_2f48f2d43686",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_0568721ec41d",
+      "as": "José de San Martín"
+     },
+     {
+      "role": "sujeto",
+      "entity": "e_27e8ee0dc7ef",
+      "as": "Bernardo O'Higgins"
+     },
+     {
+      "role": "de",
+      "entity": "e_1f8ad08c1821",
+      "as": "patriotas"
+     },
+     {
+      "role": "desde",
+      "entity": "e_29567f99f2b5",
+      "as": "Mendoza"
+     }
+    ],
+    "time": {
+     "value": "1815-12/1817-02",
+     "kind": "period",
+     "start": "1815-12-01",
+     "end": "1817-02-28",
+     "explicit": false
+    },
+    "stem": "La reconquista española (1814-1817)",
+    "title": "La reconquista española (1814-1817)",
+    "part": "presentacion",
+    "unit": 8,
+    "char_start": 1429,
+    "char_end": 1634,
+    "sentence": "Su gobierno, debió enfrentar el resurgimiento de las actividades revolucionarias de los patriotas, alentadas desde Mendoza por José de San Martín y Bernando O'Higgins mientras preparaban un nuevo ejército.",
+    "level": 1
+   }
+  },
+  {
+   "n": 29,
+   "query": 0,
+   "level": 1,
+   "own": true,
+   "ids": [
+    "s_c3f70df7aa02"
+   ],
+   "notation": "preparar {sujeto: José de San Martín, sujeto: Bernardo O'Higgins, objeto: «un nuevo ejército»}, dic 1815–feb 1817",
+   "sources": [
+    "La reconquista española (1814-1817)"
+   ],
+   "sentences": [
+    "Su gobierno, debió enfrentar el resurgimiento de las actividades revolucionarias de los patriotas, alentadas desde Mendoza por José de San Martín y Bernando O'Higgins mientras preparaban un nuevo ejército."
+   ],
+   "statement": {
+    "id": "s_c3f70df7aa02",
+    "tier": "periodo",
+    "predicate": "preparar",
+    "predicate_text": "preparaban",
+    "canonical": "p_42d652e4f94c",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_0568721ec41d",
+      "as": "José de San Martín"
+     },
+     {
+      "role": "sujeto",
+      "entity": "e_27e8ee0dc7ef",
+      "as": "Bernardo O'Higgins"
+     },
+     {
+      "role": "objeto",
+      "literal": "un nuevo ejército"
+     }
+    ],
+    "time": {
+     "value": "1815-12/1817-02",
+     "kind": "period",
+     "start": "1815-12-01",
+     "end": "1817-02-28",
+     "explicit": false
+    },
+    "stem": "La reconquista española (1814-1817)",
+    "title": "La reconquista española (1814-1817)",
+    "part": "presentacion",
+    "unit": 8,
+    "char_start": 1429,
+    "char_end": 1634,
+    "sentence": "Su gobierno, debió enfrentar el resurgimiento de las actividades revolucionarias de los patriotas, alentadas desde Mendoza por José de San Martín y Bernando O'Higgins mientras preparaban un nuevo ejército.",
+    "level": 1
+   }
+  },
+  {
+   "n": 30,
+   "query": 0,
+   "level": 1,
+   "own": true,
+   "ids": [
+    "s_3d7e40ed6a01"
+   ],
+   "notation": "planificar {sujeto: José de San Martín, sujeto: Bernardo O'Higgins, objeto: «una acabada estrategia», para: cruce de Los Andes}, 1815–1817",
+   "sources": [
+    "El Ejército Libertador"
+   ],
+   "sentences": [
+    "San Martín y sus colaboradores, entre ellos Bernardo O'Higgins, planificaron una acabada estrategia para el cruce de Los Andes."
+   ],
+   "statement": {
+    "id": "s_3d7e40ed6a01",
+    "tier": "periodo",
+    "predicate": "planificar",
+    "predicate_text": "planificaron",
+    "canonical": "p_9911da9cb083",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_0568721ec41d",
+      "as": "José de San Martín"
+     },
+     {
+      "role": "sujeto",
+      "entity": "e_27e8ee0dc7ef",
+      "as": "Bernardo O'Higgins"
+     },
+     {
+      "role": "objeto",
+      "literal": "una acabada estrategia"
+     },
+     {
+      "role": "para",
+      "entity": "e_56530e5d7778",
+      "as": "cruce de Los Andes"
+     }
+    ],
+    "time": {
+     "value": "1815/1817",
+     "kind": "period",
+     "start": "1815-01-01",
+     "end": "1817-12-31",
+     "explicit": false
+    },
+    "stem": "El Ejército Libertador",
+    "title": "El Ejército Libertador",
+    "part": "presentacion",
+    "unit": 8,
+    "char_start": 1176,
+    "char_end": 1303,
+    "sentence": "San Martín y sus colaboradores, entre ellos Bernardo O'Higgins, planificaron una acabada estrategia para el cruce de Los Andes.",
+    "level": 1
+   }
+  },
+  {
+   "n": 31,
+   "query": 0,
+   "level": 1,
+   "own": true,
+   "ids": [
+    "s_8ff4413ef79a"
+   ],
+   "notation": "escribir {sujeto: Bernardo O'Higgins, objeto: «su diario», en: Mendoza, durante: cruce de Los Andes}, 1816",
+   "sources": [
+    "Relatos y representaciones de la cordillera de los Andes (1776-1920)"
+   ],
+   "sentences": [
+    "1816\nBernardo O´Higgins comienza a escribir su diario en Mendoza, durante los preparativos del cruce de los Andes por el Ejército Libertador."
+   ],
+   "statement": {
+    "id": "s_8ff4413ef79a",
+    "tier": "periodo",
+    "predicate": "escribir",
+    "predicate_text": "comienza a escribir",
+    "canonical": "p_6aaf02f17df8",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_27e8ee0dc7ef",
+      "as": "Bernardo O'Higgins"
+     },
+     {
+      "role": "objeto",
+      "literal": "su diario"
+     },
+     {
+      "role": "en",
+      "entity": "e_29567f99f2b5",
+      "as": "Mendoza"
+     },
+     {
+      "role": "durante",
+      "entity": "e_56530e5d7778",
+      "as": "cruce de los Andes por el Ejército Libertador"
+     }
+    ],
+    "time": {
+     "value": "1816",
+     "kind": "year",
+     "start": "1816-01-01",
+     "end": "1816-12-31",
+     "explicit": true
+    },
+    "stem": "Relatos y representaciones de la cordillera de los Andes (1776-1920)",
+    "title": "Relatos y representaciones de la cordillera de los Andes (1776-1920)",
+    "part": "cronologia",
+    "unit": 24,
+    "char_start": 895,
+    "char_end": 1036,
+    "sentence": "1816\nBernardo O´Higgins comienza a escribir su diario en Mendoza, durante los preparativos del cruce de los Andes por el Ejército Libertador.",
+    "level": 1
+   }
+  },
+  {
+   "n": 32,
+   "query": 0,
+   "level": 1,
+   "own": true,
+   "ids": [
+    "s_bda7188e0a6f"
+   ],
+   "notation": "asumir {sujeto: Bernardo O'Higgins, como: Director Supremo}, 16 feb 1817",
+   "sources": [
+    "Bernardo O'Higgins Riquelme (1778-1842)"
+   ],
+   "sentences": [
+    "1817\n16 de febrero. Bernardo O'Higgins asume como Director Supremo de Chile"
+   ],
+   "statement": {
+    "id": "s_bda7188e0a6f",
+    "tier": "periodo",
+    "predicate": "asumir",
+    "predicate_text": "asume",
+    "canonical": "p_28bb91ab209f",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_27e8ee0dc7ef",
+      "as": "Bernardo O'Higgins Riquelme"
+     },
+     {
+      "role": "como",
+      "entity": "e_5c7bca35e1eb",
+      "as": "Director Supremo de la nueva nación"
+     }
+    ],
+    "time": {
+     "value": "1817-02-16",
+     "kind": "date",
+     "start": "1817-02-16",
+     "end": "1817-02-16",
+     "explicit": true
+    },
+    "stem": "Bernardo O'Higgins Riquelme (1778-1842)",
+    "title": "Bernardo O'Higgins Riquelme (1778-1842)",
+    "part": "cronologia",
+    "unit": 28,
+    "char_start": 883,
+    "char_end": 958,
+    "sentence": "1817\n16 de febrero. Bernardo O'Higgins asume como Director Supremo de Chile",
+    "level": 1
+   }
+  },
+  {
+   "n": 33,
+   "query": 0,
+   "level": 1,
+   "own": true,
+   "ids": [
+    "s_332e11f56d1f"
+   ],
+   "notation": "nombrar {sujeto: Cabildo Abierto, objeto: Bernardo O'Higgins, atributo: Director Supremo, en: Santiago}, 16 feb 1817",
+   "sources": [
+    "La reconquista española (1814-1817)"
+   ],
+   "sentences": [
+    "1817\n16 de febrero. Un Cabildo Abierto en Santiago nombra a Bernardo O'Higgins Director Supremo de Chile"
+   ],
+   "statement": {
+    "id": "s_332e11f56d1f",
+    "tier": "periodo",
+    "predicate": "nombrar",
+    "predicate_text": "nombra",
+    "canonical": "p_aba1c00c537a",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_148b853d6574",
+      "as": "Cabildo Abierto"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_27e8ee0dc7ef",
+      "as": "Bernardo O'Higgins"
+     },
+     {
+      "role": "atributo",
+      "entity": "e_5c7bca35e1eb",
+      "as": "Director Supremo de Chile"
+     },
+     {
+      "role": "en",
+      "entity": "e_6e4a5777d55e",
+      "as": "Santiago"
+     }
+    ],
+    "time": {
+     "value": "1817-02-16",
+     "kind": "date",
+     "start": "1817-02-16",
+     "end": "1817-02-16",
+     "explicit": true
+    },
+    "stem": "La reconquista española (1814-1817)",
+    "title": "La reconquista española (1814-1817)",
+    "part": "cronologia",
+    "unit": 22,
+    "char_start": 1175,
+    "char_end": 1279,
+    "sentence": "1817\n16 de febrero. Un Cabildo Abierto en Santiago nombra a Bernardo O'Higgins Director Supremo de Chile",
+    "level": 1
+   }
+  },
+  {
+   "n": 34,
+   "query": 0,
+   "level": 1,
+   "own": true,
+   "ids": [
+    "s_3a282e9203b0"
+   ],
+   "notation": "instalar {sujeto: Bernardo O'Higgins, sujeto: José de San Martín, objeto: «el gobierno patriota»}, 14 feb 1817–24 feb 1817",
+   "sources": [
+    "Revolución y Guerra de Independencia en Chile (1808-1826)"
+   ],
+   "sentences": [
+    "1817\n14 al 24 de febrero. Bernardo O´Higgins y José de San Martín entran victoriosos a Santiago e instalan el gobierno patriota. Los realistas toman Linares, lo que provoca la salida de O´Higgins y sus tropas hacia el sur."
+   ],
+   "statement": {
+    "id": "s_3a282e9203b0",
+    "tier": "periodo",
+    "predicate": "instalar",
+    "predicate_text": "instalan",
+    "canonical": "p_f930579f5e6e",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_27e8ee0dc7ef",
+      "as": "Bernardo O´Higgins Riquelme"
+     },
+     {
+      "role": "sujeto",
+      "entity": "e_0568721ec41d",
+      "as": "José de San Martín"
+     },
+     {
+      "role": "objeto",
+      "literal": "el gobierno patriota"
+     }
+    ],
+    "time": {
+     "value": "1817-02-14/1817-02-24",
+     "kind": "period",
+     "start": "1817-02-14",
+     "end": "1817-02-24",
+     "explicit": true
+    },
+    "stem": "Revolución y Guerra de Independencia en Chile (1808-1826)",
+    "title": "Revolución y Guerra de Independencia en Chile (1808-1826)",
+    "part": "cronologia",
+    "unit": 59,
+    "char_start": 8322,
+    "char_end": 8544,
+    "sentence": "1817\n14 al 24 de febrero. Bernardo O´Higgins y José de San Martín entran victoriosos a Santiago e instalan el gobierno patriota. Los realistas toman Linares, lo que provoca la salida de O´Higgins y sus tropas hacia el sur.",
+    "level": 1
+   }
+  },
+  {
+   "n": 35,
+   "query": 0,
+   "level": 1,
+   "own": true,
+   "ids": [
+    "s_6a68f238a778"
+   ],
+   "notation": "entrar {sujeto: Bernardo O'Higgins, sujeto: José de San Martín, a: Santiago}, 14 feb 1817–24 feb 1817",
+   "sources": [
+    "Revolución y Guerra de Independencia en Chile (1808-1826)"
+   ],
+   "sentences": [
+    "1817\n14 al 24 de febrero. Bernardo O´Higgins y José de San Martín entran victoriosos a Santiago e instalan el gobierno patriota. Los realistas toman Linares, lo que provoca la salida de O´Higgins y sus tropas hacia el sur."
+   ],
+   "statement": {
+    "id": "s_6a68f238a778",
+    "tier": "periodo",
+    "predicate": "entrar",
+    "predicate_text": "entran victoriosos",
+    "canonical": "p_2b5eed7c96c2",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_27e8ee0dc7ef",
+      "as": "Bernardo O´Higgins Riquelme"
+     },
+     {
+      "role": "sujeto",
+      "entity": "e_0568721ec41d",
+      "as": "José de San Martín"
+     },
+     {
+      "role": "a",
+      "entity": "e_6e4a5777d55e",
+      "as": "Santiago"
+     }
+    ],
+    "time": {
+     "value": "1817-02-14/1817-02-24",
+     "kind": "period",
+     "start": "1817-02-14",
+     "end": "1817-02-24",
+     "explicit": true
+    },
+    "stem": "Revolución y Guerra de Independencia en Chile (1808-1826)",
+    "title": "Revolución y Guerra de Independencia en Chile (1808-1826)",
+    "part": "cronologia",
+    "unit": 59,
+    "char_start": 8322,
+    "char_end": 8544,
+    "sentence": "1817\n14 al 24 de febrero. Bernardo O´Higgins y José de San Martín entran victoriosos a Santiago e instalan el gobierno patriota. Los realistas toman Linares, lo que provoca la salida de O´Higgins y sus tropas hacia el sur.",
+    "level": 1
+   }
+  },
+  {
+   "n": 36,
+   "query": 0,
+   "level": 1,
+   "own": true,
+   "ids": [
+    "s_d8247227e583"
+   ],
+   "notation": "provocar la salida {sujeto: «Los realistas», de: Bernardo O'Higgins, de: «sus tropas», hacia: «el sur»}, 14 feb 1817–24 feb 1817",
+   "sources": [
+    "Revolución y Guerra de Independencia en Chile (1808-1826)"
+   ],
+   "sentences": [
+    "1817\n14 al 24 de febrero. Bernardo O´Higgins y José de San Martín entran victoriosos a Santiago e instalan el gobierno patriota. Los realistas toman Linares, lo que provoca la salida de O´Higgins y sus tropas hacia el sur."
+   ],
+   "statement": {
+    "id": "s_d8247227e583",
+    "tier": "periodo",
+    "predicate": "provocar la salida",
+    "predicate_text": "provoca la salida",
+    "canonical": "p_3523731425c8",
+    "args": [
+     {
+      "role": "sujeto",
+      "literal": "Los realistas"
+     },
+     {
+      "role": "de",
+      "entity": "e_27e8ee0dc7ef",
+      "as": "Bernardo O´Higgins Riquelme"
+     },
+     {
+      "role": "de",
+      "literal": "sus tropas"
+     },
+     {
+      "role": "hacia",
+      "literal": "el sur"
+     }
+    ],
+    "time": {
+     "value": "1817-02-14/1817-02-24",
+     "kind": "period",
+     "start": "1817-02-14",
+     "end": "1817-02-24",
+     "explicit": true
+    },
+    "stem": "Revolución y Guerra de Independencia en Chile (1808-1826)",
+    "title": "Revolución y Guerra de Independencia en Chile (1808-1826)",
+    "part": "cronologia",
+    "unit": 59,
+    "char_start": 8322,
+    "char_end": 8544,
+    "sentence": "1817\n14 al 24 de febrero. Bernardo O´Higgins y José de San Martín entran victoriosos a Santiago e instalan el gobierno patriota. Los realistas toman Linares, lo que provoca la salida de O´Higgins y sus tropas hacia el sur.",
+    "level": 1
+   }
+  },
+  {
+   "n": 37,
+   "query": 0,
+   "level": 1,
+   "own": true,
+   "ids": [
+    "s_f7f34faae845"
+   ],
+   "notation": "liderar {sujeto: José de San Martín, sujeto: Bernardo O'Higgins, objeto: Ejército Libertador}, ene 1817–feb 1817",
+   "sources": [
+    "Relatos y representaciones de la cordillera de los Andes (1776-1920)"
+   ],
+   "sentences": [
+    "Desde el ámbito histórico, uno de los sucesos más importantes acontecidos en la cordillera fue el cruce de los Andes por el Ejército Libertador, liderado por José de San Martín (1778-1850) y Bernardo O'Higgins (1778-1842), entre enero y febrero de 1817."
+   ],
+   "statement": {
+    "id": "s_f7f34faae845",
+    "tier": "periodo",
+    "predicate": "liderar",
+    "predicate_text": "liderado por",
+    "canonical": "p_2eee95e84a79",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_0568721ec41d",
+      "as": "José de San Martín"
+     },
+     {
+      "role": "sujeto",
+      "entity": "e_27e8ee0dc7ef",
+      "as": "Bernardo O'Higgins"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_5c39684d53d2",
+      "as": "Ejército Libertador"
+     }
+    ],
+    "time": {
+     "value": "1817-01/1817-02",
+     "kind": "period",
+     "start": "1817-01-01",
+     "end": "1817-02-28",
+     "explicit": true
+    },
+    "stem": "Relatos y representaciones de la cordillera de los Andes (1776-1920)",
+    "title": "Relatos y representaciones de la cordillera de los Andes (1776-1920)",
+    "part": "presentacion",
+    "unit": 10,
+    "char_start": 2840,
+    "char_end": 3093,
+    "sentence": "Desde el ámbito histórico, uno de los sucesos más importantes acontecidos en la cordillera fue el cruce de los Andes por el Ejército Libertador, liderado por José de San Martín (1778-1850) y Bernardo O'Higgins (1778-1842), entre enero y febrero de 1817.",
+    "level": 1
+   }
+  },
+  {
+   "n": 38,
+   "query": 0,
+   "level": 1,
+   "own": true,
+   "ids": [
+    "s_090527256f31",
+    "s_89ede47476eb"
+   ],
+   "notation": "decretar la reapertura {sujeto: Bernardo O'Higgins, de: Biblioteca Nacional}, 5 ago 1818",
+   "sources": [
+    "La Biblioteca Nacional de Chile (1813-1929)",
+    "Manuel de Salas Corvalán (1754-1841)"
+   ],
+   "sentences": [
+    "1818\n5 de agosto. El Director Supremo Bernardo O'Higgins decreta la reapertura de la Biblioteca Nacional y nombra a Manuel de Salas Corvalán como su primer director.",
+    "1818\n5 de agosto. El Director Supremo Bernardo O´Higgins decreta la reapertura de la Biblioteca Nacional y nombra a Manuel de Salas Corvalán como su reorganizador y primer director."
+   ],
+   "statement": {
+    "id": "s_090527256f31",
+    "tier": "periodo",
+    "predicate": "decretar la reapertura",
+    "predicate_text": "decreta",
+    "canonical": "p_19523ca8fc76",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_27e8ee0dc7ef",
+      "as": "Bernardo O'Higgins Riquelme"
+     },
+     {
+      "role": "de",
+      "entity": "e_9430b4d41b00",
+      "as": "Biblioteca Nacional"
+     }
+    ],
+    "time": {
+     "value": "1818-08-05",
+     "kind": "date",
+     "start": "1818-08-05",
+     "end": "1818-08-05",
+     "explicit": true
+    },
+    "stem": "La Biblioteca Nacional de Chile (1813-1929)",
+    "title": "La Biblioteca Nacional de Chile (1813-1929)",
+    "part": "cronologia",
+    "unit": 26,
+    "char_start": 611,
+    "char_end": 776,
+    "sentence": "1818\n5 de agosto. El Director Supremo Bernardo O'Higgins decreta la reapertura de la Biblioteca Nacional y nombra a Manuel de Salas Corvalán como su primer director.",
+    "level": 1
+   }
+  },
+  {
+   "n": 39,
+   "query": 0,
+   "level": 1,
+   "own": true,
+   "ids": [
+    "s_db3926e8c5c7",
+    "s_dac60b05420e"
+   ],
+   "notation": "morir {sujeto: Bernardo O'Higgins, en: Lima}, 24 oct 1842",
+   "sources": [
+    "Bernardo O'Higgins Riquelme (1778-1842)",
+    "El Semanario de Santiago (1842-1843)"
+   ],
+   "sentences": [
+    "1842\n24 de octubre. Muere Bernardo O'Higgins en Lima.",
+    "1842\n24 de octubre. Muere Bernardo O'Higgins en Lima."
+   ],
+   "statement": {
+    "id": "s_db3926e8c5c7",
+    "tier": "periodo",
+    "predicate": "morir",
+    "predicate_text": "Muere",
+    "canonical": "p_0bcfdca8d41f",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_27e8ee0dc7ef",
+      "as": "Bernardo O'Higgins Riquelme"
+     },
+     {
+      "role": "en",
+      "entity": "e_4fd8f28359cb",
+      "as": "Lima"
+     }
+    ],
+    "time": {
+     "value": "1842-10-24",
+     "kind": "date",
+     "start": "1842-10-24",
+     "end": "1842-10-24",
+     "explicit": true
+    },
+    "stem": "Bernardo O'Higgins Riquelme (1778-1842)",
+    "title": "Bernardo O'Higgins Riquelme (1778-1842)",
+    "part": "cronologia",
+    "unit": 34,
+    "char_start": 1532,
+    "char_end": 1585,
+    "sentence": "1842\n24 de octubre. Muere Bernardo O'Higgins en Lima.",
+    "level": 1
+   }
+  },
+  {
+   "n": 40,
+   "query": 0,
+   "level": 1,
+   "own": true,
+   "ids": [
+    "s_a6c90f9d481f"
+   ],
+   "notation": "propiciar desacuerdos {entre: Manuel Rodríguez, entre: Bernardo O'Higgins, de: familia Carrera}",
+   "sources": [
+    "Manuel Rodríguez Erdoíza (1785-1818)"
+   ],
+   "sentences": [
+    "Con Bernardo O'Higgins, su relación personal fue aún más compleja, debido a sus posturas políticas disímiles en cuanto al ejerció del poder y sus prácticas, además de que los propios vínculos entre Rodríguez y la familia Carrera propiciaron desacuerdos entre ambos."
+   ],
+   "statement": {
+    "id": "s_a6c90f9d481f",
+    "tier": "sinfecha",
+    "predicate": "propiciar desacuerdos",
+    "predicate_text": "propiciaron desacuerdos",
+    "canonical": "p_3d1945f9b0a4",
+    "args": [
+     {
+      "role": "entre",
+      "entity": "e_c9e1727052f0",
+      "as": "Manuel Xavier Rodríguez y Erdoíza"
+     },
+     {
+      "role": "entre",
+      "entity": "e_27e8ee0dc7ef",
+      "as": "Bernardo O'Higgins"
+     },
+     {
+      "role": "de",
+      "entity": "e_4ad422096146",
+      "as": "familia Carrera"
+     }
+    ],
+    "time": {
+     "value": null,
+     "kind": "unknown",
+     "start": null,
+     "end": null,
+     "explicit": false
+    },
+    "stem": "Manuel Rodríguez Erdoíza (1785-1818)",
+    "title": "Manuel Rodríguez Erdoíza (1785-1818)",
+    "part": "presentacion",
+    "unit": 9,
+    "char_start": 1436,
+    "char_end": 1701,
+    "sentence": "Con Bernardo O'Higgins, su relación personal fue aún más compleja, debido a sus posturas políticas disímiles en cuanto al ejerció del poder y sus prácticas, además de que los propios vínculos entre Rodríguez y la familia Carrera propiciaron desacuerdos entre ambos.",
+    "level": 1
+   }
+  }
+ ],
+ "seconds": 2.24,
+ "cost": 0.00038759807999999996,
+ "id": "no-3",
+ "kind": "dato que el grafo no tiene"
+}

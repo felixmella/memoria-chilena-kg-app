@@ -1,0 +1,1868 @@
+{
+ "id": "naive-9",
+ "espera": "libre",
+ "answer": {
+  "id": "a_8978834a0e7b",
+  "graph": "corpus-final",
+  "question": "¿Quién fue el primer presidente de Chile?",
+  "asked_at": "2026-11-29T23:05:58+00:00",
+  "kind": "modelo",
+  "inGraph": true,
+  "text": "El primer presidente de Chile fue Manuel Blanco Encalada, elegido Presidente de la República por el Congreso Nacional en 1826 [1]. Ese mismo año Agustín Eyzaguirre fue nombrado Presidente de la República [2].",
+  "sentences": [
+   {
+    "text": "El primer presidente de Chile fue Manuel Blanco Encalada, elegido Presidente de la República por el Congreso Nacional en 1826 [1].",
+    "cites": [
+     1
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "Ese mismo año Agustín Eyzaguirre fue nombrado Presidente de la República [2].",
+    "cites": [
+     2
+    ],
+    "queries": [],
+    "flags": []
+   }
+  ],
+  "rows": [
+   {
+    "n": 1,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_cb2c149d5dae",
+      "tier": "periodo",
+      "predicate": "elegir",
+      "predicate_text": "es elegido",
+      "canonical": "p_06e58c40c3f4",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_c955e3ec4093",
+        "as": "Manuel Blanco Encalada"
+       },
+       {
+        "role": "atributo",
+        "entity": "e_7bf30d359d51",
+        "as": "Presidente de la República"
+       },
+       {
+        "role": "por",
+        "entity": "e_8dbe30fe6339",
+        "as": "Congreso Nacional"
+       }
+      ],
+      "time": {
+       "value": "1826",
+       "kind": "year",
+       "start": "1826-01-01",
+       "end": "1826-12-31",
+       "explicit": true
+      },
+      "stem": "Presidentes de Chile (1810-2010)",
+      "title": "Presidentes de Chile (1810-2010)",
+      "part": "cronologia",
+      "unit": 17,
+      "char_start": 66,
+      "char_end": 156,
+      "sentence": "1826\nManuel Blanco Encalada es elegido primer Presidente de Chile por el Congreso Nacional"
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "own": false,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_1086b44cf57f",
+      "tier": "periodo",
+      "predicate": "nombrar",
+      "predicate_text": "es nombrado",
+      "canonical": "p_aba1c00c537a",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_682fcb8bf9a9",
+        "as": "Agustín Eyzaguirre"
+       },
+       {
+        "role": "atributo",
+        "entity": "e_7bf30d359d51",
+        "as": "Presidente de la República"
+       }
+      ],
+      "time": {
+       "value": "1826",
+       "kind": "year",
+       "start": "1826-01-01",
+       "end": "1826-12-31",
+       "explicit": true
+      },
+      "stem": "Presidentes de Chile (1810-2010)",
+      "title": "Presidentes de Chile (1810-2010)",
+      "part": "cronologia",
+      "unit": 16,
+      "char_start": 0,
+      "char_end": 64,
+      "sentence": "1826\nAgustín Eyzaguirre es nombrado Presidente interino de Chile"
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_21a61c314078",
+      "tier": "periodo",
+      "predicate": "designar",
+      "predicate_text": "es designado",
+      "canonical": "p_8f77ae06ca75",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_ead406c25e3b",
+        "as": "Francisco Antonio Pinto Díaz"
+       },
+       {
+        "role": "atributo",
+        "entity": "e_7bf30d359d51",
+        "as": "Presidente de la República"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_8dbe30fe6339",
+        "as": "Congreso Nacional"
+       }
+      ],
+      "time": {
+       "value": "1827",
+       "kind": "year",
+       "start": "1827-01-01",
+       "end": "1827-12-31",
+       "explicit": true
+      },
+      "stem": "Presidentes de Chile (1810-2010)",
+      "title": "Presidentes de Chile (1810-2010)",
+      "part": "cronologia",
+      "unit": 18,
+      "char_start": 158,
+      "char_end": 274,
+      "sentence": "1827\nFrancisco Antonio Pinto Díaz es designado Presidente de Chile por el Congreso, tras la renuncia de Ramón Freire"
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_45fdee4b02ab",
+      "tier": "periodo",
+      "predicate": "asumir",
+      "predicate_text": "asume",
+      "canonical": "p_28bb91ab209f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_4769986fcb4d",
+        "as": "Ramón Freire"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_7bf30d359d51",
+        "as": "Presidente de la República"
+       }
+      ],
+      "time": {
+       "value": "1827",
+       "kind": "year",
+       "start": "1827-01-01",
+       "end": "1827-12-31",
+       "explicit": true
+      },
+      "stem": "Presidentes de Chile (1810-2010)",
+      "title": "Presidentes de Chile (1810-2010)",
+      "part": "cronologia",
+      "unit": 19,
+      "char_start": 276,
+      "char_end": 333,
+      "sentence": "1827\nRamón Freire y Serrano asume la presidencia de Chile"
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_f9226503fb9e",
+      "tier": "periodo",
+      "predicate": "nombrar",
+      "predicate_text": "es nombrado",
+      "canonical": "p_aba1c00c537a",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_e0c77ea636ba",
+        "as": "José Tomás Ovalle"
+       },
+       {
+        "role": "atributo",
+        "entity": "e_7bf30d359d51",
+        "as": "Presidente de la República"
+       }
+      ],
+      "time": {
+       "value": "1830",
+       "kind": "year",
+       "start": "1830-01-01",
+       "end": "1830-12-31",
+       "explicit": true
+      },
+      "stem": "Presidentes de Chile (1810-2010)",
+      "title": "Presidentes de Chile (1810-2010)",
+      "part": "cronologia",
+      "unit": 20,
+      "char_start": 335,
+      "char_end": 401,
+      "sentence": "1830\nJosé Tomás Ovalle es nombrado Presidente provisional de Chile"
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_606a89f23a4c",
+      "tier": "periodo",
+      "predicate": "asumir",
+      "predicate_text": "asume",
+      "canonical": "p_28bb91ab209f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_2ecf47081a90",
+        "as": "José Joaquín Prieto Vial"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_7bf30d359d51",
+        "as": "Presidente de la República"
+       }
+      ],
+      "time": {
+       "value": "1831",
+       "kind": "year",
+       "start": "1831-01-01",
+       "end": "1831-12-31",
+       "explicit": true
+      },
+      "stem": "Presidentes de Chile (1810-2010)",
+      "title": "Presidentes de Chile (1810-2010)",
+      "part": "cronologia",
+      "unit": 21,
+      "char_start": 403,
+      "char_end": 488,
+      "sentence": "1831\nJosé Joaquín Prieto Vial asume la presidencia de Chile, siendo reelegido en 1836"
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_143011a9854f",
+      "tier": "periodo",
+      "predicate": "asumir",
+      "predicate_text": "asume",
+      "canonical": "p_28bb91ab209f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_b89ebb6265ec",
+        "as": "Manuel Bulnes Prieto"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_7bf30d359d51",
+        "as": "Presidente de la República"
+       }
+      ],
+      "time": {
+       "value": "1841",
+       "kind": "year",
+       "start": "1841-01-01",
+       "end": "1841-12-31",
+       "explicit": true
+      },
+      "stem": "Presidentes de Chile (1810-2010)",
+      "title": "Presidentes de Chile (1810-2010)",
+      "part": "cronologia",
+      "unit": 22,
+      "char_start": 490,
+      "char_end": 571,
+      "sentence": "1841\nManuel Bulnes Prieto asume la presidencia de Chile, siendo reelegido en 1846"
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_a28974ec8587",
+      "tier": "periodo",
+      "predicate": "asumir",
+      "predicate_text": "asume",
+      "canonical": "p_28bb91ab209f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_bb498edda8e5",
+        "as": "Manuel Montt Torres"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_7bf30d359d51",
+        "as": "Presidente de la República"
+       }
+      ],
+      "time": {
+       "value": "1851-09-18",
+       "kind": "date",
+       "start": "1851-09-18",
+       "end": "1851-09-18",
+       "explicit": true
+      },
+      "stem": "Presidentes de Chile (1810-2010)",
+      "title": "Presidentes de Chile (1810-2010)",
+      "part": "cronologia",
+      "unit": 23,
+      "char_start": 573,
+      "char_end": 655,
+      "sentence": "1851\n18 de septiembre. Manuel Montt asume la presidencia de la República de Chile."
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_46f29204efc7",
+      "tier": "periodo",
+      "predicate": "asumir",
+      "predicate_text": "asumió como Presidente de Chile",
+      "canonical": "p_28bb91ab209f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_726a99c3a95f",
+        "as": "José Joaquín Pérez Mascayano"
+       },
+       {
+        "role": "como",
+        "entity": "e_7bf30d359d51",
+        "as": "Presidente de Chile"
+       }
+      ],
+      "time": {
+       "value": "1861-09-18",
+       "kind": "date",
+       "start": "1861-09-18",
+       "end": "1861-09-18",
+       "explicit": true
+      },
+      "stem": "José Joaquín Pérez Mascayano (1800-1889)",
+      "title": "José Joaquín Pérez Mascayano (1800-1889)",
+      "part": "presentacion",
+      "unit": 11,
+      "char_start": 1276,
+      "char_end": 1343,
+      "sentence": "El 18 de septiembre de 1861, Pérez asumió como Presidente de Chile."
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_8f59e3aa680c",
+      "tier": "periodo",
+      "predicate": "asumir",
+      "predicate_text": "asume el poder",
+      "canonical": "p_28bb91ab209f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_726a99c3a95f",
+        "as": "José Joaquín Pérez Mascayano"
+       },
+       {
+        "role": "atributo",
+        "entity": "e_7bf30d359d51",
+        "as": "Presidente de Chile"
+       }
+      ],
+      "time": {
+       "value": "1861-09-18",
+       "kind": "date",
+       "start": "1861-09-18",
+       "end": "1861-09-18",
+       "explicit": true
+      },
+      "stem": "José Joaquín Pérez Mascayano (1800-1889)",
+      "title": "José Joaquín Pérez Mascayano (1800-1889)",
+      "part": "cronologia",
+      "unit": 35,
+      "char_start": 269,
+      "char_end": 388,
+      "sentence": "1861\nJosé Joaquin Pérez es elegido presidente de Chile por unanimidad de electores, asume el poder el 18 de septiembre."
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_6281e660ff11",
+      "tier": "periodo",
+      "predicate": "elegir",
+      "predicate_text": "es elegido presidente de Chile",
+      "canonical": "p_06e58c40c3f4",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_726a99c3a95f",
+        "as": "José Joaquín Pérez Mascayano"
+       },
+       {
+        "role": "atributo",
+        "entity": "e_7bf30d359d51",
+        "as": "Presidente de Chile"
+       },
+       {
+        "role": "por",
+        "literal": "unanimidad de electores"
+       }
+      ],
+      "time": {
+       "value": "1861",
+       "kind": "year",
+       "start": "1861-01-01",
+       "end": "1861-12-31",
+       "explicit": true
+      },
+      "stem": "José Joaquín Pérez Mascayano (1800-1889)",
+      "title": "José Joaquín Pérez Mascayano (1800-1889)",
+      "part": "cronologia",
+      "unit": 35,
+      "char_start": 269,
+      "char_end": 388,
+      "sentence": "1861\nJosé Joaquin Pérez es elegido presidente de Chile por unanimidad de electores, asume el poder el 18 de septiembre."
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_777ba3a51823",
+      "tier": "periodo",
+      "predicate": "asumir",
+      "predicate_text": "asume",
+      "canonical": "p_28bb91ab209f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_726a99c3a95f",
+        "as": "José Joaquín Pérez Mascayano"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_7bf30d359d51",
+        "as": "Presidente de la República"
+       }
+      ],
+      "time": {
+       "value": "1861",
+       "kind": "year",
+       "start": "1861-01-01",
+       "end": "1861-12-31",
+       "explicit": true
+      },
+      "stem": "Presidentes de Chile (1810-2010)",
+      "title": "Presidentes de Chile (1810-2010)",
+      "part": "cronologia",
+      "unit": 24,
+      "char_start": 657,
+      "char_end": 746,
+      "sentence": "1861\nJosé Joaquín Pérez Mascayano asume la presidencia de Chile, siendo reelegido en 1866"
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_58c37303831e",
+      "tier": "periodo",
+      "predicate": "asumir",
+      "predicate_text": "asume",
+      "canonical": "p_28bb91ab209f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_f69e05740d94",
+        "as": "Federico Errázuriz Zañartu"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_7bf30d359d51",
+        "as": "Presidente de la República"
+       }
+      ],
+      "time": {
+       "value": "1871",
+       "kind": "year",
+       "start": "1871-01-01",
+       "end": "1871-12-31",
+       "explicit": true
+      },
+      "stem": "Presidentes de Chile (1810-2010)",
+      "title": "Presidentes de Chile (1810-2010)",
+      "part": "cronologia",
+      "unit": 26,
+      "char_start": 820,
+      "char_end": 881,
+      "sentence": "1871\nFederico Errázuriz Zañartu asume la presidencia de Chile"
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_c42684b55d92",
+      "tier": "periodo",
+      "predicate": "asumir",
+      "predicate_text": "Asume",
+      "canonical": "p_28bb91ab209f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_f7477c8d6e09",
+        "as": "Domingo Santa María"
+       },
+       {
+        "role": "atributo",
+        "entity": "e_7bf30d359d51",
+        "as": "Presidencia de la República"
+       }
+      ],
+      "time": {
+       "value": "1876",
+       "kind": "year",
+       "start": "1876-01-01",
+       "end": "1876-12-31",
+       "explicit": true
+      },
+      "stem": "La prensa católica en Chile (1843-1891)",
+      "title": "La prensa católica en Chile (1843-1891)",
+      "part": "cronologia",
+      "unit": 19,
+      "char_start": 653,
+      "char_end": 802,
+      "sentence": "1876\nAsume la Presidencia de la República Domingo Santa María, quien aprueba durante su mandato las leyes de cementerio, matrimonio y registro civil."
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_a9f14c4fa831",
+      "tier": "periodo",
+      "predicate": "asumir",
+      "predicate_text": "asume",
+      "canonical": "p_28bb91ab209f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_fa08983a993b",
+        "as": "Aníbal Pinto Garmendia"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_7bf30d359d51",
+        "as": "Presidente de la República"
+       }
+      ],
+      "time": {
+       "value": "1876",
+       "kind": "year",
+       "start": "1876-01-01",
+       "end": "1876-12-31",
+       "explicit": true
+      },
+      "stem": "Presidentes de Chile (1810-2010)",
+      "title": "Presidentes de Chile (1810-2010)",
+      "part": "cronologia",
+      "unit": 27,
+      "char_start": 883,
+      "char_end": 940,
+      "sentence": "1876\nAníbal Pinto Garmendia asume la presidencia de Chile"
+     }
+    ]
+   },
+   {
+    "n": 16,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_991ea8f3e0bd",
+      "tier": "periodo",
+      "predicate": "asumir",
+      "predicate_text": "asume",
+      "canonical": "p_28bb91ab209f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_f7477c8d6e09",
+        "as": "Domingo Santa María González"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_7bf30d359d51",
+        "as": "Presidente de la República"
+       }
+      ],
+      "time": {
+       "value": "1881",
+       "kind": "year",
+       "start": "1881-01-01",
+       "end": "1881-12-31",
+       "explicit": true
+      },
+      "stem": "Presidentes de Chile (1810-2010)",
+      "title": "Presidentes de Chile (1810-2010)",
+      "part": "cronologia",
+      "unit": 28,
+      "char_start": 942,
+      "char_end": 996,
+      "sentence": "1881\nDomingo Santa María asume la presidencia de Chile"
+     }
+    ]
+   },
+   {
+    "n": 17,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_0a34810c7eef",
+      "tier": "periodo",
+      "predicate": "asumir",
+      "predicate_text": "asume",
+      "canonical": "p_28bb91ab209f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_cfb65a64d272",
+        "as": "José Manuel Balmaceda"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_7bf30d359d51",
+        "as": "presidencia de la República de Chile"
+       }
+      ],
+      "time": {
+       "value": "1886-09-18",
+       "kind": "date",
+       "start": "1886-09-18",
+       "end": "1886-09-18",
+       "explicit": true
+      },
+      "stem": "José Manuel Balmaceda (1840-1891)",
+      "title": "José Manuel Balmaceda (1840-1891)",
+      "part": "presentacion",
+      "unit": 10,
+      "char_start": 1657,
+      "char_end": 1824,
+      "sentence": "El 18 de septiembre de 1886, asume finalmente la presidencia de la República de Chile encabezando la Coalición Liberal, con un ambicioso programa político de gobierno."
+     }
+    ]
+   },
+   {
+    "n": 18,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_1c15c16821fb",
+      "tier": "periodo",
+      "predicate": "asumir",
+      "predicate_text": "Asume",
+      "canonical": "p_28bb91ab209f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_73222855eee8",
+        "as": "Jorge Montt"
+       },
+       {
+        "role": "atributo",
+        "entity": "e_7bf30d359d51",
+        "as": "Presidente de Chile"
+       }
+      ],
+      "time": {
+       "value": "1891-09-26",
+       "kind": "date",
+       "start": "1891-09-26",
+       "end": "1891-09-26",
+       "explicit": true
+      },
+      "stem": "La Guerra Civil de 1891",
+      "title": "La Guerra Civil de 1891",
+      "part": "cronologia",
+      "unit": 36,
+      "char_start": 1605,
+      "char_end": 1684,
+      "sentence": "1891\n26 de septiembre. Asume el Almirante Jorge Montt como Presidente de Chile."
+     }
+    ]
+   },
+   {
+    "n": 19,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_9fceac790937",
+      "tier": "periodo",
+      "predicate": "asumir",
+      "predicate_text": "asume",
+      "canonical": "p_28bb91ab209f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_73222855eee8",
+        "as": "Jorge Montt Álvarez"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_7bf30d359d51",
+        "as": "Presidente de la República"
+       }
+      ],
+      "time": {
+       "value": "1891",
+       "kind": "year",
+       "start": "1891-01-01",
+       "end": "1891-12-31",
+       "explicit": true
+      },
+      "stem": "Presidentes de Chile (1810-2010)",
+      "title": "Presidentes de Chile (1810-2010)",
+      "part": "cronologia",
+      "unit": 30,
+      "char_start": 1064,
+      "char_end": 1118,
+      "sentence": "1891\nJorge Montt Álvarez asume la presidencia de Chile"
+     }
+    ]
+   },
+   {
+    "n": 20,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_3977cb4d8553",
+      "tier": "periodo",
+      "predicate": "asumir",
+      "predicate_text": "asume",
+      "canonical": "p_28bb91ab209f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_67a4c8e35fa7",
+        "as": "Federico Errázuriz Echaurren"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_7bf30d359d51",
+        "as": "Presidente de la República"
+       }
+      ],
+      "time": {
+       "value": "1896",
+       "kind": "year",
+       "start": "1896-01-01",
+       "end": "1896-12-31",
+       "explicit": true
+      },
+      "stem": "Presidentes de Chile (1810-2010)",
+      "title": "Presidentes de Chile (1810-2010)",
+      "part": "cronologia",
+      "unit": 32,
+      "char_start": 1169,
+      "char_end": 1232,
+      "sentence": "1896\nFederico Errázuriz Echaurren asume la presidencia de Chile"
+     }
+    ]
+   },
+   {
+    "n": 21,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_c42ff6dec831",
+      "tier": "periodo",
+      "predicate": "elegir",
+      "predicate_text": "es elegido",
+      "canonical": "p_06e58c40c3f4",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_d123419d908d",
+        "as": "Germán Riesco Errázuriz"
+       },
+       {
+        "role": "atributo",
+        "entity": "e_7bf30d359d51",
+        "as": "Presidente de la República"
+       }
+      ],
+      "time": {
+       "value": "1901",
+       "kind": "year",
+       "start": "1901-01-01",
+       "end": "1901-12-31",
+       "explicit": true
+      },
+      "stem": "Presidentes de Chile (1810-2010)",
+      "title": "Presidentes de Chile (1810-2010)",
+      "part": "cronologia",
+      "unit": 33,
+      "char_start": 1234,
+      "char_end": 1293,
+      "sentence": "1901\nGermán Riesco Errázuriz es elegido Presidente de Chile"
+     }
+    ]
+   },
+   {
+    "n": 22,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_a27fa5c29b35",
+      "tier": "periodo",
+      "predicate": "elegir",
+      "predicate_text": "es elegido",
+      "canonical": "p_06e58c40c3f4",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_3bf3b278275e",
+        "as": "Pedro Montt Montt"
+       },
+       {
+        "role": "atributo",
+        "entity": "e_7bf30d359d51",
+        "as": "Presidente de la República"
+       }
+      ],
+      "time": {
+       "value": "1906",
+       "kind": "year",
+       "start": "1906-01-01",
+       "end": "1906-12-31",
+       "explicit": true
+      },
+      "stem": "Presidentes de Chile (1810-2010)",
+      "title": "Presidentes de Chile (1810-2010)",
+      "part": "cronologia",
+      "unit": 34,
+      "char_start": 1295,
+      "char_end": 1348,
+      "sentence": "1906\nPedro Montt Montt es elegido Presidente de Chile"
+     }
+    ]
+   },
+   {
+    "n": 23,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_6f4f5977b33b",
+      "tier": "periodo",
+      "predicate": "asumir",
+      "predicate_text": "asume",
+      "canonical": "p_28bb91ab209f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_f7154b165920",
+        "as": "Ramón Barros Luco"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_7bf30d359d51",
+        "as": "Presidente de la República"
+       }
+      ],
+      "time": {
+       "value": "1910",
+       "kind": "year",
+       "start": "1910-01-01",
+       "end": "1910-12-31",
+       "explicit": true
+      },
+      "stem": "Presidentes de Chile (1810-2010)",
+      "title": "Presidentes de Chile (1810-2010)",
+      "part": "cronologia",
+      "unit": 35,
+      "char_start": 1350,
+      "char_end": 1402,
+      "sentence": "1910\nRamón Barros Luco asume la presidencia de Chile"
+     }
+    ]
+   },
+   {
+    "n": 24,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_2eb58fd7975a",
+      "tier": "periodo",
+      "predicate": "asumir",
+      "predicate_text": "asume",
+      "canonical": "p_28bb91ab209f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_e2a0a0aef8d0",
+        "as": "Juan Luis Sanfuentes"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_7bf30d359d51",
+        "as": "Presidente de la República"
+       }
+      ],
+      "time": {
+       "value": "1915",
+       "kind": "year",
+       "start": "1915-01-01",
+       "end": "1915-12-31",
+       "explicit": true
+      },
+      "stem": "Presidentes de Chile (1810-2010)",
+      "title": "Presidentes de Chile (1810-2010)",
+      "part": "cronologia",
+      "unit": 36,
+      "char_start": 1404,
+      "char_end": 1459,
+      "sentence": "1915\nJuan Luis Sanfuentes asume la presidencia de Chile"
+     }
+    ]
+   },
+   {
+    "n": 25,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_367ac6a61b5b",
+      "tier": "periodo",
+      "predicate": "asumir",
+      "predicate_text": "asume",
+      "canonical": "p_28bb91ab209f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_1d6efc515d2c",
+        "as": "Arturo Alessandri Palma"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_7bf30d359d51",
+        "as": "Presidente de la República"
+       }
+      ],
+      "time": {
+       "value": "1920",
+       "kind": "year",
+       "start": "1920-01-01",
+       "end": "1920-12-31",
+       "explicit": true
+      },
+      "stem": "Presidentes de Chile (1810-2010)",
+      "title": "Presidentes de Chile (1810-2010)",
+      "part": "cronologia",
+      "unit": 37,
+      "char_start": 1461,
+      "char_end": 1519,
+      "sentence": "1920\nArturo Alessandri Palma asume la presidencia de Chile"
+     },
+     {
+      "id": "s_ebee42167a7d",
+      "tier": "periodo",
+      "predicate": "asumir",
+      "predicate_text": "asume",
+      "canonical": "p_28bb91ab209f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_1d6efc515d2c",
+        "as": "Arturo Alessandri"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_7bf30d359d51",
+        "as": "Presidencia de la República de Chile"
+       }
+      ],
+      "time": {
+       "value": "1920",
+       "kind": "year",
+       "start": "1920-01-01",
+       "end": "1920-12-31",
+       "explicit": true
+      },
+      "stem": "Primeros movimientos sociales chilenos (1890-1920)",
+      "title": "Primeros movimientos sociales chilenos (1890-1920)",
+      "part": "cronologia",
+      "unit": 39,
+      "char_start": 1593,
+      "char_end": 1662,
+      "sentence": "1920\nArturo Alessandri, asume la Presidencia de la República de Chile"
+     }
+    ]
+   },
+   {
+    "n": 26,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_c4faa99600a6",
+      "tier": "periodo",
+      "predicate": "asumir",
+      "predicate_text": "asume",
+      "canonical": "p_28bb91ab209f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_10e2fe394047",
+        "as": "Carlos Ibáñez del Campo"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_7bf30d359d51",
+        "as": "presidencia de Chile"
+       }
+      ],
+      "time": {
+       "value": "1927",
+       "kind": "year",
+       "start": "1927-01-01",
+       "end": "1927-12-31",
+       "explicit": true
+      },
+      "stem": "Para todos (1927-1931)",
+      "title": "Para todos (1927-1931)",
+      "part": "cronologia",
+      "unit": 28,
+      "char_start": 0,
+      "char_end": 59,
+      "sentence": "1927\nCarlos Ibáñez del Campo asume la presidencia de Chile."
+     },
+     {
+      "id": "s_df035278c3d1",
+      "tier": "periodo",
+      "predicate": "asumir",
+      "predicate_text": "asume",
+      "canonical": "p_28bb91ab209f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_10e2fe394047",
+        "as": "Carlos Ibáñez del Campo"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_7bf30d359d51",
+        "as": "Presidente de la República"
+       }
+      ],
+      "time": {
+       "value": "1927",
+       "kind": "year",
+       "start": "1927-01-01",
+       "end": "1927-12-31",
+       "explicit": true
+      },
+      "stem": "Presidentes de Chile (1810-2010)",
+      "title": "Presidentes de Chile (1810-2010)",
+      "part": "cronologia",
+      "unit": 41,
+      "char_start": 1773,
+      "char_end": 1832,
+      "sentence": "1927\nCarlos Ibáñez del Campo asume la presidencia de Chile."
+     }
+    ]
+   },
+   {
+    "n": 27,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_181b06bc08a0",
+      "tier": "periodo",
+      "predicate": "asumir",
+      "predicate_text": "asume",
+      "canonical": "p_28bb91ab209f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_9216b77562fc",
+        "as": "Esteban Montero"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_7bf30d359d51",
+        "as": "presidencia de Chile"
+       }
+      ],
+      "time": {
+       "value": "1931",
+       "kind": "year",
+       "start": "1931-01-01",
+       "end": "1931-12-31",
+       "explicit": true
+      },
+      "stem": "Para todos (1927-1931)",
+      "title": "Para todos (1927-1931)",
+      "part": "cronologia",
+      "unit": 34,
+      "char_start": 607,
+      "char_end": 663,
+      "sentence": "1931\nJuan Esteban Montero asume la presidencia de Chile."
+     },
+     {
+      "id": "s_43c7de344699",
+      "tier": "periodo",
+      "predicate": "asumir",
+      "predicate_text": "asume",
+      "canonical": "p_28bb91ab209f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_9216b77562fc",
+        "as": "Juan Esteban Montero"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_7bf30d359d51",
+        "as": "Presidente de la República"
+       }
+      ],
+      "time": {
+       "value": "1931",
+       "kind": "year",
+       "start": "1931-01-01",
+       "end": "1931-12-31",
+       "explicit": true
+      },
+      "stem": "Presidentes de Chile (1810-2010)",
+      "title": "Presidentes de Chile (1810-2010)",
+      "part": "cronologia",
+      "unit": 42,
+      "char_start": 1834,
+      "char_end": 1890,
+      "sentence": "1931\nJuan Esteban Montero asume la presidencia de Chile."
+     }
+    ]
+   },
+   {
+    "n": 28,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_f630e6171c39",
+      "tier": "periodo",
+      "predicate": "asumir",
+      "predicate_text": "asumió como Presidente de Chile",
+      "canonical": "p_28bb91ab209f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_9e2cb8e17e8b",
+        "as": "Patricio Aylwin Azócar"
+       },
+       {
+        "role": "atributo",
+        "entity": "e_7bf30d359d51",
+        "as": "Presidente de la República"
+       }
+      ],
+      "time": {
+       "value": "1990-03-11",
+       "kind": "date",
+       "start": "1990-03-11",
+       "end": "1990-03-11",
+       "explicit": true
+      },
+      "stem": "Patricio Aylwin Azócar (1918-2016)",
+      "title": "Patricio Aylwin Azócar (1918-2016)",
+      "part": "presentacion",
+      "unit": 20,
+      "char_start": 4136,
+      "char_end": 4254,
+      "sentence": "El 11 de marzo de 1990, asumió como Presidente de Chile al recibir de parte de Augusto Pinochet la banda presidencial."
+     },
+     {
+      "id": "s_74884c163cbd",
+      "tier": "periodo",
+      "predicate": "asumir",
+      "predicate_text": "Asume",
+      "canonical": "p_28bb91ab209f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_9e2cb8e17e8b",
+        "as": "Patricio Aylwin"
+       },
+       {
+        "role": "atributo",
+        "entity": "e_7bf30d359d51",
+        "as": "Presidente de la República"
+       }
+      ],
+      "time": {
+       "value": "1990-03-11",
+       "kind": "date",
+       "start": "1990-03-11",
+       "end": "1990-03-11",
+       "explicit": true
+      },
+      "stem": "Revista de crítica cultural (1990-2007)",
+      "title": "Revista de crítica cultural (1990-2007)",
+      "part": "cronologia",
+      "unit": 26,
+      "char_start": 187,
+      "char_end": 266,
+      "sentence": "1990\n11 de marzo. Asume Patricio Aylwin Azócar como Presidente de la República."
+     }
+    ]
+   },
+   {
+    "n": 29,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_36dc8d6e3ceb",
+      "tier": "periodo",
+      "predicate": "elegir",
+      "predicate_text": "es elegido Presidente de Chile",
+      "canonical": "p_06e58c40c3f4",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_5796a2afa120",
+        "as": "Eduardo Frei Ruiz-Tagle"
+       },
+       {
+        "role": "atributo",
+        "entity": "e_7bf30d359d51",
+        "as": "Presidente de la República"
+       }
+      ],
+      "time": {
+       "value": "1994",
+       "kind": "year",
+       "start": "1994-01-01",
+       "end": "1994-12-31",
+       "explicit": true
+      },
+      "stem": "Presidentes de Chile (1810-2010)",
+      "title": "Presidentes de Chile (1810-2010)",
+      "part": "cronologia",
+      "unit": 55,
+      "char_start": 2828,
+      "char_end": 2887,
+      "sentence": "1994\nEduardo Frei Ruiz-Tagle es elegido Presidente de Chile"
+     },
+     {
+      "id": "s_be6a21c68203",
+      "tier": "periodo",
+      "predicate": "elegir",
+      "predicate_text": "es elegido",
+      "canonical": "p_06e58c40c3f4",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_5796a2afa120",
+        "as": "Eduardo Frei Ruiz-Tagle"
+       },
+       {
+        "role": "atributo",
+        "entity": "e_7bf30d359d51",
+        "as": "Presidente de Chile"
+       }
+      ],
+      "time": {
+       "value": "1994",
+       "kind": "year",
+       "start": "1994-01-01",
+       "end": "1994-12-31",
+       "explicit": true
+      },
+      "stem": "Revista de crítica cultural (1990-2007)",
+      "title": "Revista de crítica cultural (1990-2007)",
+      "part": "cronologia",
+      "unit": 31,
+      "char_start": 877,
+      "char_end": 936,
+      "sentence": "1994\nEduardo Frei Ruiz-Tagle es elegido Presidente de Chile"
+     }
+    ]
+   },
+   {
+    "n": 30,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_b2a1f0b9c4b8",
+      "tier": "periodo",
+      "predicate": "elegir",
+      "predicate_text": "es elegido Presidente de Chile",
+      "canonical": "p_06e58c40c3f4",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_41089d8c6be5",
+        "as": "Ricardo Lagos Escobar"
+       },
+       {
+        "role": "atributo",
+        "entity": "e_7bf30d359d51",
+        "as": "Presidente de la República"
+       }
+      ],
+      "time": {
+       "value": "2000",
+       "kind": "year",
+       "start": "2000-01-01",
+       "end": "2000-12-31",
+       "explicit": true
+      },
+      "stem": "Presidentes de Chile (1810-2010)",
+      "title": "Presidentes de Chile (1810-2010)",
+      "part": "cronologia",
+      "unit": 56,
+      "char_start": 2889,
+      "char_end": 2946,
+      "sentence": "2000\nRicardo Lagos Escobar es elegido Presidente de Chile"
+     },
+     {
+      "id": "s_30a8357859fc",
+      "tier": "periodo",
+      "predicate": "elegir",
+      "predicate_text": "es elegido",
+      "canonical": "p_06e58c40c3f4",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_41089d8c6be5",
+        "as": "Ricardo Lagos Escobar"
+       },
+       {
+        "role": "atributo",
+        "entity": "e_7bf30d359d51",
+        "as": "Presidente de Chile"
+       }
+      ],
+      "time": {
+       "value": "2000",
+       "kind": "year",
+       "start": "2000-01-01",
+       "end": "2000-12-31",
+       "explicit": true
+      },
+      "stem": "Revista de crítica cultural (1990-2007)",
+      "title": "Revista de crítica cultural (1990-2007)",
+      "part": "cronologia",
+      "unit": 38,
+      "char_start": 1780,
+      "char_end": 1837,
+      "sentence": "2000\nRicardo Lagos Escobar es elegido Presidente de Chile"
+     }
+    ]
+   },
+   {
+    "n": 31,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_ea0f502ea81d",
+      "tier": "periodo",
+      "predicate": "elegir",
+      "predicate_text": "es elegida presidenta de Chile",
+      "canonical": "p_06e58c40c3f4",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_920e74f07f80",
+        "as": "Michelle Bachelet Jeria"
+       },
+       {
+        "role": "atributo",
+        "entity": "e_7bf30d359d51",
+        "as": "Presidente de la República"
+       }
+      ],
+      "time": {
+       "value": "2006",
+       "kind": "year",
+       "start": "2006-01-01",
+       "end": "2006-12-31",
+       "explicit": true
+      },
+      "stem": "Presidentes de Chile (1810-2010)",
+      "title": "Presidentes de Chile (1810-2010)",
+      "part": "cronologia",
+      "unit": 57,
+      "char_start": 2948,
+      "char_end": 3008,
+      "sentence": "2006\nMichelle Bachelet Jeria es elegida presidenta de Chile."
+     },
+     {
+      "id": "s_beb4d2365f6d",
+      "tier": "periodo",
+      "predicate": "elegir",
+      "predicate_text": "es elegida presidenta de Chile",
+      "canonical": "p_06e58c40c3f4",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_920e74f07f80",
+        "as": "Michelle Bachelet Jeria"
+       },
+       {
+        "role": "atributo",
+        "entity": "e_7bf30d359d51",
+        "as": "Presidente de Chile"
+       }
+      ],
+      "time": {
+       "value": "2006",
+       "kind": "year",
+       "start": "2006-01-01",
+       "end": "2006-12-31",
+       "explicit": true
+      },
+      "stem": "Revista de crítica cultural (1990-2007)",
+      "title": "Revista de crítica cultural (1990-2007)",
+      "part": "cronologia",
+      "unit": 41,
+      "char_start": 2113,
+      "char_end": 2173,
+      "sentence": "2006\nMichelle Bachelet Jeria es elegida presidenta de Chile."
+     }
+    ]
+   }
+  ],
+  "entities": {
+   "e_c955e3ec4093": {
+    "name": "Manuel Blanco Encalada",
+    "type": "PERSON"
+   },
+   "e_7bf30d359d51": {
+    "name": "Presidente de la República",
+    "type": "ROLE"
+   },
+   "e_8dbe30fe6339": {
+    "name": "Congreso Nacional",
+    "type": "ORG"
+   },
+   "e_682fcb8bf9a9": {
+    "name": "Agustín Eyzaguirre",
+    "type": "PERSON"
+   },
+   "e_ead406c25e3b": {
+    "name": "Francisco Antonio Pinto",
+    "type": "PERSON"
+   },
+   "e_4769986fcb4d": {
+    "name": "Ramón Freire",
+    "type": "PERSON"
+   },
+   "e_e0c77ea636ba": {
+    "name": "José Tomás Ovalle",
+    "type": "PERSON"
+   },
+   "e_2ecf47081a90": {
+    "name": "José Joaquín Prieto",
+    "type": "PERSON"
+   },
+   "e_b89ebb6265ec": {
+    "name": "Manuel Bulnes",
+    "type": "PERSON"
+   },
+   "e_bb498edda8e5": {
+    "name": "Manuel Montt",
+    "type": "PERSON"
+   },
+   "e_726a99c3a95f": {
+    "name": "José Joaquín Pérez",
+    "type": "PERSON"
+   },
+   "e_f69e05740d94": {
+    "name": "Federico Errázuriz Zañartu",
+    "type": "PERSON"
+   },
+   "e_f7477c8d6e09": {
+    "name": "Domingo Santa María",
+    "type": "PERSON"
+   },
+   "e_fa08983a993b": {
+    "name": "Aníbal Pinto",
+    "type": "PERSON"
+   },
+   "e_cfb65a64d272": {
+    "name": "José Manuel Balmaceda",
+    "type": "PERSON"
+   },
+   "e_73222855eee8": {
+    "name": "Jorge Montt",
+    "type": "PERSON"
+   },
+   "e_67a4c8e35fa7": {
+    "name": "Federico Errázuriz Echaurren",
+    "type": "PERSON"
+   },
+   "e_d123419d908d": {
+    "name": "Germán Riesco",
+    "type": "PERSON"
+   },
+   "e_3bf3b278275e": {
+    "name": "Pedro Montt",
+    "type": "PERSON"
+   },
+   "e_f7154b165920": {
+    "name": "Ramón Barros Luco",
+    "type": "PERSON"
+   },
+   "e_e2a0a0aef8d0": {
+    "name": "Juan Luis Sanfuentes",
+    "type": "PERSON"
+   },
+   "e_1d6efc515d2c": {
+    "name": "Arturo Alessandri Palma",
+    "type": "PERSON"
+   },
+   "e_10e2fe394047": {
+    "name": "Carlos Ibáñez del Campo",
+    "type": "PERSON"
+   },
+   "e_9216b77562fc": {
+    "name": "Juan Esteban Montero",
+    "type": "PERSON"
+   },
+   "e_9e2cb8e17e8b": {
+    "name": "Patricio Aylwin",
+    "type": "PERSON"
+   },
+   "e_5796a2afa120": {
+    "name": "Eduardo Frei Ruiz-Tagle",
+    "type": "PERSON"
+   },
+   "e_41089d8c6be5": {
+    "name": "Ricardo Lagos Escobar",
+    "type": "PERSON"
+   },
+   "e_920e74f07f80": {
+    "name": "Michelle Bachelet Jeria",
+    "type": "PERSON"
+   }
+  },
+  "focal": [
+   "e_7bf30d359d51"
+  ],
+  "queries": [
+   {
+    "label": "C1",
+    "ownLevel": 0,
+    "read": 31,
+    "ownRows": 1,
+    "levels": [
+     {
+      "name": "como se planteó",
+      "title": "Presidente de la República · «nombrar» o «elegir» o «asumir» o «designar» o «ser presidente» o «asumir la presidencia» … · oraciones con «primer»",
+      "url": "e=e_7bf30d359d51&p=p_aba1c00c537a&p=p_06e58c40c3f4&p=p_28bb91ab209f&p=p_8f77ae06ca75&p=p_aa9174127190&p=p_d7ebcd784635&p=p_7a3c16de85a0&p=p_17f57adbf504&texto=primer",
+      "total": 1,
+      "minisites": 1
+     },
+     {
+      "name": "sin exigir las palabras",
+      "title": "Presidente de la República · «nombrar» o «elegir» o «asumir» o «designar» o «ser presidente» o «asumir la presidencia» …",
+      "url": "e=e_7bf30d359d51&p=p_aba1c00c537a&p=p_06e58c40c3f4&p=p_28bb91ab209f&p=p_8f77ae06ca75&p=p_aa9174127190&p=p_d7ebcd784635&p=p_7a3c16de85a0&p=p_17f57adbf504",
+      "total": 85,
+      "minisites": 21
+     },
+     {
+      "name": "todo lo de estas entidades",
+      "title": "Presidente de la República",
+      "url": "e=e_7bf30d359d51",
+      "total": 114,
+      "minisites": 27
+     }
+    ]
+   }
+  ],
+  "bridges": [],
+  "linked": [
+   {
+    "mention": "presidente de Chile",
+    "how": "nombre",
+    "candidates": [
+     {
+      "key": "e_7bf30d359d51",
+      "name": "Presidente de la República",
+      "type": "ROLE",
+      "statements": 114,
+      "minisites": 28,
+      "years": [
+       1810,
+       2010
+      ],
+      "description": "Cargo de jefe de Estado de Chile; el Instituto Nacional cuenta con el mayor número de presidentes entre sus exalumnos.",
+      "chosen": true
+     },
+     {
+      "key": "e_be86211ab7a4",
+      "name": "Presidencia de la Sociedad de Escritores de Chile",
+      "type": "ROLE",
+      "statements": 5,
+      "minisites": 2,
+      "years": [
+       1943,
+       1987
+      ],
+      "description": "Cargo que Cerda asumió en 1984 y renunció en 1987.",
+      "chosen": false
+     },
+     {
+      "key": "e_cdc3f1891d9e",
+      "name": "Presidente del Instituto de Chile",
+      "type": "ROLE",
+      "statements": 2,
+      "minisites": 1,
+      "years": [
+       1985,
+       1985
+      ],
+      "description": "Cargo que Campos Harriet ocupó entre 1985 y 1988.",
+      "chosen": false
+     },
+     {
+      "key": "e_226dfe2ba59e",
+      "name": "Presidente de la Academia de Ciencias del Instituto de Chile",
+      "type": "ROLE",
+      "statements": 1,
+      "minisites": 1,
+      "years": [
+       1974,
+       1974
+      ],
+      "description": "Cargo que Cori asumió en 1974 hasta 1976.",
+      "chosen": false
+     }
+    ]
+   }
+  ],
+  "missing": [],
+  "read": {
+   "ambito": "grafo",
+   "menciones": [
+    "presidente de Chile"
+   ],
+   "desde": null,
+   "hasta": null,
+   "tipo": "hecho"
+  },
+  "stats": {
+   "seconds": 2.27,
+   "cost": 0.000382,
+   "readRows": 31,
+   "cited": 2,
+   "dropped": 0,
+   "flagged": 0,
+   "calls": [
+    {
+     "step": "leer",
+     "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+     "prompt_tokens": 739,
+     "completion_tokens": 40,
+     "cached_tokens": 640,
+     "reasoning_tokens": 0,
+     "cost": 2.33436e-05,
+     "seconds": 0.54,
+     "finish": "stop"
+    },
+    {
+     "step": "consultar",
+     "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+     "prompt_tokens": 1818,
+     "completion_tokens": 116,
+     "cached_tokens": 1152,
+     "reasoning_tokens": 0,
+     "cost": 0.00010275887999999999,
+     "seconds": 0.84,
+     "finish": "stop"
+    },
+    {
+     "step": "responder",
+     "model": "zai-org/GLM-5.3-Flash",
+     "prompt_tokens": 2623,
+     "completion_tokens": 67,
+     "cached_tokens": 0,
+     "reasoning_tokens": 0,
+     "cost": 0.00025616999999999995,
+     "seconds": 0.81,
+     "finish": "stop"
+    }
+   ]
+  }
+ },
+ "trace": {
+  "steps": [
+   {
+    "round": 1,
+    "plan": {
+     "consultas": [
+      {
+       "entidades": [
+        {
+         "id": "E1",
+         "rol": null
+        }
+       ],
+       "modo": "todas",
+       "predicados": [
+        "elegir",
+        "asumir",
+        "nombrar",
+        "designar",
+        "proclamar",
+        "investir",
+        "ser presidente",
+        "asumir la presidencia"
+       ],
+       "desde": null,
+       "hasta": null,
+       "palabras": "primer",
+       "tipo_participante": null
+      }
+     ],
+     "ver_antes": false
+    }
+   }
+  ],
+  "unknown_words": [],
+  "calls": [
+   {
+    "step": "leer",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "sent": "¿Quién fue el primer presidente de Chile?",
+    "got": "{\"ambito\": \"grafo\", \"menciones\": [\"presidente de Chile\"], \"desde\": null, \"hasta\": null, \"tipo\": \"hecho\"}"
+   },
+   {
+    "step": "consultar",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "sent": "Pregunta: «¿Quién fue el primer presidente de Chile?»\nLeído de la pregunta: tipo «hecho»; período: no dice.\n\nEntidades del grafo para «presidente de Chile»:\n[E1] Presidente de la República · cargo · 114 afirmaciones en 28 minisitios · 1810–2010 · «Cargo de jefe de Estado de Chile; el Instituto Nacional cuenta con el mayor número de presidentes entre sus exalumnos.»\n     perfil: atributo (57): elegir 34, asumir 9, nombrar 3, reelegir 3, ser 2, advertir, designar, investir, proclamar, ratificar, ser presidente; objeto (32): asumir 24, convertir, dejar, desempeñarse, elegir, entregar, facultar, poder ser reelecto, tener entre sus exalumnos al mayor número; a (9): ser candidato 5, presentarse 2, otorgar, transferir el poder; como (7): asumir 5, acelerar la elección, no recibir; de (7): asumir la presidencia 5, extender, reducir; sujeto (2): encabezar, iniciar\n     aparece con: Salvador Allende 15, Patricio Aylwin 8, Manuel Bulnes 8, José Joaquín Pérez 6, José Manuel Balmaceda 6, Carlos Ibáñez del Campo 5, Augusto Pinochet 5, Congreso Nacional 4\n[E2] Presidencia de la Sociedad de Escritores de Chile · cargo · 5 afirmaciones en 2 minisitios · 1943–1987 · «Cargo que Cerda asumió en 1984 y renunció en 1987.»\n     perfil: a (2): retirarse 2; objeto (2): asumir, asumir la presidencia; como (1): desempeñarse\n     aparece con: Martín Cerda 4, Pedro Prado 1\n[E3] Presidente del Instituto de Chile · cargo · 2 afirmaciones en 1 minisitios · 1985–1985 · «Cargo que Campos Harriet ocupó entre 1985 y 1988.»\n[E4] Presidente de la Academia de Ciencias del Instituto de Chile · cargo · 1 afirmaciones en 1 minisitios · 1974–1974 · «Cargo que Cori asumió en 1974 hasta 1976.»",
+    "got": "{\"consultas\": [{\"entidades\": [{\"id\": \"E1\", \"rol\": null}], \"modo\": \"todas\", \"predicados\": [\"elegir\", \"asumir\", \"nombrar\", \"designar\", \"proclamar\", \"investir\", \"ser presidente\", \"asumir la presidencia\"], \"desde\": null, \"hasta\": null, \"palabras\": \"primer\", \"tipo_participante\": null}], \"ver_antes\": false}"
+   },
+   {
+    "step": "responder",
+    "model": "zai-org/GLM-5.3-Flash",
+    "sent": "Pregunta: «¿Quién fue el primer presidente de Chile?»\n\nConsulta 1: Presidente de la República · «nombrar» o «elegir» o «asumir» o «designar» o «ser presidente» o «asumir la presidencia» … · oraciones con «primer».\n[1] elegir {objeto: Manuel Blanco Encalada, atributo: Presidente de la República, por: Congreso Nacional}, 1826 — «Presidentes de Chile (1810-2010)»\nOtras afirmaciones de las mismas entidades, como contexto (30 de 114):\n[2] nombrar {objeto: Agustín Eyzaguirre, atributo: Presidente de la República}, 1826 — «Presidentes de Chile (1810-2010)»\n[3] designar {objeto: Francisco Antonio Pinto, atributo: Presidente de la República, sujeto: Congreso Nacional}, 1827 — «Presidentes de Chile (1810-2010)»\n[4] asumir {sujeto: Ramón Freire, objeto: Presidente de la República}, 1827 — «Presidentes de Chile (1810-2010)»\n[5] nombrar {objeto: José Tomás Ovalle, atributo: Presidente de la República}, 1830 — «Presidentes de Chile (1810-2010)»\n[6] asumir {sujeto: José Joaquín Prieto, objeto: Presidente de la República}, 1831 — «Presidentes de Chile (1810-2010)»\n[7] asumir {sujeto: Manuel Bulnes, objeto: Presidente de la República}, 1841 — «Presidentes de Chile (1810-2010)»\n[8] asumir {sujeto: Manuel Montt, objeto: Presidente de la República}, 18 sep 1851 — «Presidentes de Chile (1810-2010)»\n[9] asumir {sujeto: José Joaquín Pérez, como: Presidente de la República}, 18 sep 1861 — «José Joaquín Pérez Mascayano (1800-1889)»\n[10] asumir {sujeto: José Joaquín Pérez, atributo: Presidente de la República}, 18 sep 1861 — «José Joaquín Pérez Mascayano (1800-1889)»\n[11] elegir {objeto: José Joaquín Pérez, atributo: Presidente de la República, por: «unanimidad de electores»}, 1861 — «José Joaquín Pérez Mascayano (1800-1889)»\n[12] asumir {sujeto: José Joaquín Pérez, objeto: Presidente de la República}, 1861 — «Presidentes de Chile (1810-2010)»\n[13] asumir {sujeto: Federico Errázuriz Zañartu, objeto: Presidente de la República}, 1871 — «Presidentes de Chile (1810-2010)»\n[14] asumir {sujeto: Domingo Santa María, atributo: Presidente de la República}, 1876 — «La prensa católica en Chile (1843-1891)»\n[15] asumir {sujeto: Aníbal Pinto, objeto: Presidente de la República}, 1876 — «Presidentes de Chile (1810-2010)»\n[16] asumir {sujeto: Domingo Santa María, objeto: Presidente de la República}, 1881 — «Presidentes de Chile (1810-2010)»\n[17] asumir {sujeto: José Manuel Balmaceda, objeto: Presidente de la República}, 18 sep 1886 — «José Manuel Balmaceda (1840-1891)»\n[18] asumir {sujeto: Jorge Montt, atributo: Presidente de la República}, 26 sep 1891 — «La Guerra Civil de 1891»\n[19] asumir {sujeto: Jorge Montt, objeto: Presidente de la República}, 1891 — «Presidentes de Chile (1810-2010)»\n[20] asumir {sujeto: Federico Errázuriz Echaurren, objeto: Presidente de la República}, 1896 — «Presidentes de Chile (1810-2010)»\n[21] elegir {objeto: Germán Riesco, atributo: Presidente de la República}, 1901 — «Presidentes de Chile (1810-2010)»\n[22] elegir {objeto: Pedro Montt, atributo: Presidente de la República}, 1906 — «Presidentes de Chile (1810-2010)»\n[23] asumir {sujeto: Ramón Barros Luco, objeto: Presidente de la República}, 1910 — «Presidentes de Chile (1810-2010)»\n[24] asumir {sujeto: Juan Luis Sanfuentes, objeto: Presidente de la República}, 1915 — «Presidentes de Chile (1810-2010)»\n[25] asumir {sujeto: Arturo Alessandri Palma, objeto: Presidente de la República}, 1920 ×2 — «Presidentes de Chile (1810-2010)» · «Primeros movimientos sociales chilenos (1890-1920)»\n[26] asumir {sujeto: Carlos Ibáñez del Campo, objeto: Presidente de la República}, 1927 ×2 — «Para todos (1927-1931)» · «Presidentes de Chile (1810-2010)»\n[27] asumir {sujeto: Juan Esteban Montero, objeto: Presidente de la República}, 1931 ×2 — «Para todos (1927-1931)» · «Presidentes de Chile (1810-2010)»\n[28] asumir {sujeto: Patricio Aylwin, atributo: Presidente de la República}, 11 mar 1990 ×2 — «Patricio Aylwin Azócar (1918-2016)» · «Revista de crítica cultural (1990-2007)»\n[29] elegir {objeto: Eduardo Frei Ruiz-Tagle, atributo: Presidente de la República}, 1994 ×2 — «Presidentes de Chile (1810-2010)» · «Revista de crítica cultural (1990-2007)»\n[30] elegir {objeto: Ricardo Lagos Escobar, atributo: Presidente de la República}, 2000 ×2 — «Presidentes de Chile (1810-2010)» · «Revista de crítica cultural (1990-2007)»\n[31] elegir {objeto: Michelle Bachelet Jeria, atributo: Presidente de la República}, 2006 ×2 — «Presidentes de Chile (1810-2010)» · «Revista de crítica cultural (1990-2007)»",
+    "got": "{\"respuesta\": \"El primer presidente de Chile fue Manuel Blanco Encalada, elegido Presidente de la República por el Congreso Nacional en 1826 [1]. Ese mismo año Agustín Eyzaguirre fue nombrado Presidente de la República [2].\", \"en_grafo\": true}"
+   }
+  ],
+  "setup": "2026-11-30|deepseek-ai/DeepSeek-V4.1-Flash-1017|deepseek-ai/DeepSeek-V4.1-Flash-1017|zai-org/GLM-5.3-Flash"
+ }
+}

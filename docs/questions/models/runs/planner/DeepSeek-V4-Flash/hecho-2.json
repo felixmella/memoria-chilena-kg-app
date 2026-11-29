@@ -1,0 +1,272 @@
+{
+ "id": "hecho-2",
+ "kind": "modelo",
+ "plans": [
+  {
+   "consultas": [
+    {
+     "entidades": [
+      {
+       "id": "E1",
+       "rol": null
+      }
+     ],
+     "modo": "cualquiera",
+     "predicados": [
+      "fundar"
+     ],
+     "desde": null,
+     "hasta": null,
+     "palabras": "",
+     "tipo_participante": null
+    }
+   ],
+   "ver_antes": false
+  }
+ ],
+ "failed": null,
+ "queries": [
+  {
+   "label": "C1",
+   "ownLevel": 0,
+   "read": 64,
+   "ownRows": 34,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Universidad de Chile · «fundar»",
+     "url": "e=e_68261cf8ecf9&p=p_8aec4aa679d2",
+     "total": 48,
+     "minisites": 40
+    },
+    {
+     "name": "todo lo de estas entidades",
+     "title": "Universidad de Chile",
+     "url": "e=e_68261cf8ecf9",
+     "total": 514,
+     "minisites": 235
+    }
+   ]
+  }
+ ],
+ "read": [
+  [
+   "s_ecaaf7ee4d81"
+  ],
+  [
+   "s_8908447e17fb"
+  ],
+  [
+   "s_09412d4e1aa8"
+  ],
+  [
+   "s_6809b179e06e"
+  ],
+  [
+   "s_df032cc5b438",
+   "s_742ebc699984",
+   "s_cce7207d4079",
+   "s_5bdec496062d",
+   "s_3bb0d5a6257c",
+   "s_fd3781c1bbc0"
+  ],
+  [
+   "s_d7bbbbc26235"
+  ],
+  [
+   "s_3b7a3bdccc75",
+   "s_18f37e077957",
+   "s_dd08ba2fb960"
+  ],
+  [
+   "s_0294cdd140d3",
+   "s_c46d9071f3c1",
+   "s_36a30fc6afb2",
+   "s_5a5496bf6c86",
+   "s_c2826d5cf00b"
+  ],
+  [
+   "s_489d1e40a8e2"
+  ],
+  [
+   "s_be023ab19ae1"
+  ],
+  [
+   "s_f24d8cebe28b"
+  ],
+  [
+   "s_d693bf0002a5"
+  ],
+  [
+   "s_c6738445f6cb"
+  ],
+  [
+   "s_c8365ada824e"
+  ],
+  [
+   "s_8fcf7b891245"
+  ],
+  [
+   "s_8672de36b662"
+  ],
+  [
+   "s_5a4799120244"
+  ],
+  [
+   "s_76a69052631e"
+  ],
+  [
+   "s_a4a58880de68"
+  ],
+  [
+   "s_0604d243669d"
+  ],
+  [
+   "s_b2412685f827"
+  ],
+  [
+   "s_14c38e717695"
+  ],
+  [
+   "s_c6a93632f8eb"
+  ],
+  [
+   "s_5956ce0f3330"
+  ],
+  [
+   "s_aa9aca32f3d3"
+  ],
+  [
+   "s_0bbd15fa7f5d",
+   "s_ed0051dd8d04"
+  ],
+  [
+   "s_5c3220891845"
+  ],
+  [
+   "s_13bbcca1fc25",
+   "s_03523e36e36d"
+  ],
+  [
+   "s_81bcffafea51"
+  ],
+  [
+   "s_cef7941bbc82"
+  ],
+  [
+   "s_bb6b2680ceaa"
+  ],
+  [
+   "s_9ccafef3e1aa"
+  ],
+  [
+   "s_f0849c1478e9",
+   "s_6b8103f61610"
+  ],
+  [
+   "s_6aca288d9cc0"
+  ],
+  [
+   "s_86f4a37ad15e"
+  ],
+  [
+   "s_b130be6296b6"
+  ],
+  [
+   "s_63a48ecba730"
+  ],
+  [
+   "s_ec0ee1ce88c1"
+  ],
+  [
+   "s_6ba6ea7cd705"
+  ],
+  [
+   "s_27a8f05154a4",
+   "s_edd2e05ed8b3",
+   "s_20408b7b5062",
+   "s_0479535c01d6"
+  ],
+  [
+   "s_98818bb91a3b"
+  ],
+  [
+   "s_30d9d07b9796"
+  ],
+  [
+   "s_07c57c59fe63",
+   "s_df5cd4eca2f0"
+  ],
+  [
+   "s_1b8ae1498db3"
+  ],
+  [
+   "s_0eb43b4eea21"
+  ],
+  [
+   "s_6e3d7ae858bc"
+  ],
+  [
+   "s_648eba747d86"
+  ],
+  [
+   "s_85ba045af696"
+  ],
+  [
+   "s_730db1954294"
+  ],
+  [
+   "s_d7fdc3b0fa73",
+   "s_234bcb956c8c"
+  ],
+  [
+   "s_1a045697f7fd"
+  ],
+  [
+   "s_f88b4abab329"
+  ],
+  [
+   "s_62b083e8c73a"
+  ],
+  [
+   "s_8272764cbbd6"
+  ],
+  [
+   "s_9f19bda44eec"
+  ],
+  [
+   "s_e042568b30ec"
+  ],
+  [
+   "s_565f0e2da071",
+   "s_cc7948e12cae"
+  ],
+  [
+   "s_11baf1fa9c3f",
+   "s_4427a7d197ae"
+  ],
+  [
+   "s_e9781117475c"
+  ],
+  [
+   "s_b2d96d6a40f5"
+  ],
+  [
+   "s_d51d27c29646"
+  ],
+  [
+   "s_f7ce975376ca"
+  ],
+  [
+   "s_24bd54cfb5a2"
+  ],
+  [
+   "s_4af9779a329c"
+  ]
+ ],
+ "own": 34,
+ "seconds": 2.16,
+ "cost": 0.00029421000000000004,
+ "calls": 1,
+ "tokens_out": 97
+}

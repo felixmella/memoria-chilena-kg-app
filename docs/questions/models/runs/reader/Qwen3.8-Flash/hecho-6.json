@@ -1,0 +1,15 @@
+{
+ "id": "hecho-6",
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "Mistral"
+  ],
+  "desde": null,
+  "hasta": null,
+  "tipo": "lista"
+ },
+ "seconds": 1.33,
+ "cost": 0.000122086,
+ "calls": 1
+}

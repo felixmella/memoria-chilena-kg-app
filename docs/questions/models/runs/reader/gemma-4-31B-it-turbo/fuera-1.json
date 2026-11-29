@@ -1,0 +1,15 @@
+{
+ "id": "fuera-1",
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "Francia"
+  ],
+  "desde": null,
+  "hasta": null,
+  "tipo": "hecho"
+ },
+ "seconds": 1.48,
+ "cost": 5.46300002688e-05,
+ "calls": 1
+}

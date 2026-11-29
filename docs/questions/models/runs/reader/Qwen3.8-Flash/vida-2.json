@@ -1,0 +1,15 @@
+{
+ "id": "vida-2",
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "Elena Caffarena"
+  ],
+  "desde": null,
+  "hasta": null,
+  "tipo": "vida"
+ },
+ "seconds": 1.33,
+ "cost": 0.000122355,
+ "calls": 1
+}

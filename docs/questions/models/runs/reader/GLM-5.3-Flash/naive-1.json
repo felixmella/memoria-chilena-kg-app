@@ -1,0 +1,15 @@
+{
+ "id": "naive-1",
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "Allende"
+  ],
+  "desde": null,
+  "hasta": null,
+  "tipo": "vida"
+ },
+ "seconds": 0.6,
+ "cost": 3.9576e-05,
+ "calls": 1
+}

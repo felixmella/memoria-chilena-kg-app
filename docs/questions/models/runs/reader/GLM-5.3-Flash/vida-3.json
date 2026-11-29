@@ -1,0 +1,16 @@
+{
+ "id": "vida-3",
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "Pablo Neruda",
+   "cargos diplomáticos"
+  ],
+  "desde": null,
+  "hasta": null,
+  "tipo": "lista"
+ },
+ "seconds": 0.63,
+ "cost": 4.2816e-05,
+ "calls": 1
+}

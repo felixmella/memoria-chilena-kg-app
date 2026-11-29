@@ -1,0 +1,82 @@
+{
+ "id": "no-1",
+ "kind": "modelo",
+ "plans": [
+  {
+   "consultas": [
+    {
+     "entidades": [],
+     "modo": "cualquiera",
+     "predicados": [
+      "ganar",
+      "ganarse",
+      "obtener",
+      "campeonar",
+      "coronarse"
+     ],
+     "desde": 2010,
+     "hasta": 2010,
+     "palabras": "2010",
+     "tipo_participante": null
+    }
+   ],
+   "ver_antes": false
+  }
+ ],
+ "failed": null,
+ "queries": [
+  {
+   "label": "C1",
+   "ownLevel": 0,
+   "read": 10,
+   "ownRows": 10,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "«recibir» o «ganar» o «derrotar» o «obtener el primer premio» o «obtener una beca» o «obtener el cargo» … · oraciones con «2010» · 2010",
+     "url": "desde=2010&hasta=2010&amplios=no&p=p_d13ac57f4b47&p=p_4863fcc050b4&p=p_13cfd60b91e8&p=p_2cd1dbb69b22&p=p_cc3c78744b5e&p=p_f797cf181f25&p=p_1171765413f4&p=p_8e9727f63151&p=p_24de90121c9b&p=p_69f825223cdb&p=p_0b51cf09b07a&p=p_4a9fdf17ebf9&p=p_6e350bbf31ac&p=p_8e39105406af&p=p_06c13d1c0239&p=p_10f21666e1ce&p=p_30ad7bc75d7e&p=p_32119f1ff6f5&p=p_3687314f4079&p=p_56ec734b1228&texto=2010",
+     "total": 11,
+     "minisites": 9
+    }
+   ]
+  }
+ ],
+ "read": [
+  [
+   "s_15ecd94bbaa0"
+  ],
+  [
+   "s_29ebdf402ebb"
+  ],
+  [
+   "s_3b3fb80c83d4"
+  ],
+  [
+   "s_48612af67d3c"
+  ],
+  [
+   "s_f0d3a701732d"
+  ],
+  [
+   "s_8662f71e3a81"
+  ],
+  [
+   "s_4243ddc35378"
+  ],
+  [
+   "s_f4c653c1c156"
+  ],
+  [
+   "s_55bc40932b29"
+  ],
+  [
+   "s_537793f70e33",
+   "s_c52cb8178d9a"
+  ]
+ ],
+ "own": 10,
+ "seconds": 1.17,
+ "cost": 0.00012079200000000002,
+ "calls": 1,
+ "tokens_out": 133
+}

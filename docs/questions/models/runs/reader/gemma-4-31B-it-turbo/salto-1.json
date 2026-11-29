@@ -1,0 +1,15 @@
+{
+ "id": "salto-1",
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "Martín Rivas"
+  ],
+  "desde": null,
+  "hasta": null,
+  "tipo": "lista"
+ },
+ "seconds": 1.24,
+ "cost": 5.53300002688e-05,
+ "calls": 1
+}

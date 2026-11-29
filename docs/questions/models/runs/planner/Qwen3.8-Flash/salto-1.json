@@ -1,0 +1,309 @@
+{
+ "id": "salto-1",
+ "kind": "modelo",
+ "plans": [
+  {
+   "consultas": [
+    {
+     "entidades": [
+      {
+       "id": "E1",
+       "rol": "objeto"
+      }
+     ],
+     "modo": "todas",
+     "predicados": [
+      "escribir"
+     ],
+     "desde": null,
+     "hasta": null,
+     "palabras": "",
+     "tipo_participante": null
+    }
+   ],
+   "ver_antes": true
+  },
+  {
+   "consultas": [
+    {
+     "entidades": [
+      {
+       "id": "E4",
+       "rol": "sujeto"
+      }
+     ],
+     "modo": "todas",
+     "predicados": [
+      "escribir",
+      "publicar",
+      "crear",
+      "componer"
+     ],
+     "desde": null,
+     "hasta": null,
+     "palabras": "",
+     "tipo_participante": "WORK"
+    }
+   ],
+   "ver_antes": false
+  }
+ ],
+ "failed": null,
+ "queries": [
+  {
+   "label": "C1",
+   "ownLevel": 0,
+   "read": 12,
+   "ownRows": 1,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Martín Rivas (objeto) · «escribir»",
+     "url": "e=e_91b1381b7705~objeto&p=p_6aaf02f17df8",
+     "total": 1,
+     "minisites": 1
+    },
+    {
+     "name": "sin fijar los roles",
+     "title": "Martín Rivas · «escribir»",
+     "url": "e=e_91b1381b7705&p=p_6aaf02f17df8",
+     "total": 1,
+     "minisites": 1
+    },
+    {
+     "name": "todo lo de estas entidades",
+     "title": "Martín Rivas",
+     "url": "e=e_91b1381b7705",
+     "total": 13,
+     "minisites": 8
+    }
+   ]
+  },
+  {
+   "label": "C2",
+   "ownLevel": 0,
+   "read": 49,
+   "ownRows": 19,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Alberto Blest Gana (sujeto) · «publicar» o «escribir» o «escribir textos» · con obra",
+     "url": "e=e_a4b2be75f45f~sujeto&p=p_6dcdad719fe7&p=p_6aaf02f17df8&p=p_1030bf936d7b&tipo=WORK",
+     "total": 29,
+     "minisites": 11
+    },
+    {
+     "name": "sin fijar los roles",
+     "title": "Alberto Blest Gana · «publicar» o «escribir» o «escribir textos» · con obra",
+     "url": "e=e_a4b2be75f45f&p=p_6dcdad719fe7&p=p_6aaf02f17df8&p=p_1030bf936d7b&tipo=WORK",
+     "total": 34,
+     "minisites": 12
+    },
+    {
+     "name": "todo lo de estas entidades",
+     "title": "Alberto Blest Gana",
+     "url": "e=e_a4b2be75f45f",
+     "total": 109,
+     "minisites": 21
+    }
+   ]
+  }
+ ],
+ "read": [
+  [
+   "s_bda64cd4abbd"
+  ],
+  [
+   "s_4838b97de0fb"
+  ],
+  [
+   "s_a0fd3f623700"
+  ],
+  [
+   "s_04d02e2b67af"
+  ],
+  [
+   "s_8e32a3fab4e5",
+   "s_50362408239c"
+  ],
+  [
+   "s_31a5cf6499e7"
+  ],
+  [
+   "s_87835ab3379f"
+  ],
+  [
+   "s_421e832cc9d3"
+  ],
+  [
+   "s_252098d06549"
+  ],
+  [
+   "s_a690f03748d0"
+  ],
+  [
+   "s_6910ee5e1096"
+  ],
+  [
+   "s_01cd84fb36da"
+  ],
+  [
+   "s_963a8e0b9960"
+  ],
+  [
+   "s_fc326e07ac03"
+  ],
+  [
+   "s_f2baab1b921b"
+  ],
+  [
+   "s_22b303b6b1d6"
+  ],
+  [
+   "s_26e6e200f45c"
+  ],
+  [
+   "s_4377271faa07",
+   "s_2cacbf780e68"
+  ],
+  [
+   "s_1dc1d1699294"
+  ],
+  [
+   "s_13d9c19500ac"
+  ],
+  [
+   "s_59d83cb96b5a"
+  ],
+  [
+   "s_5fef1eceaecf"
+  ],
+  [
+   "s_d28724b3a035"
+  ],
+  [
+   "s_c18a57e2706f",
+   "s_f034465caf18"
+  ],
+  [
+   "s_6bcd58c22b4b"
+  ],
+  [
+   "s_547a4f1852c1",
+   "s_557060938bb1",
+   "s_7c824fe233d1"
+  ],
+  [
+   "s_ec7d8aed608d"
+  ],
+  [
+   "s_034b8bb536ce"
+  ],
+  [
+   "s_19072ea4b7c1"
+  ],
+  [
+   "s_28c18dcf9ce5"
+  ],
+  [
+   "s_793466c467da"
+  ],
+  [
+   "s_e1f1cad29221"
+  ],
+  [
+   "s_90fb46383b9b"
+  ],
+  [
+   "s_ec4f9b95a898"
+  ],
+  [
+   "s_e6af9b254e61"
+  ],
+  [
+   "s_af5f420a8f64"
+  ],
+  [
+   "s_8a1a0126b2da"
+  ],
+  [
+   "s_bafff8f9757f"
+  ],
+  [
+   "s_5e49a0eb20b2"
+  ],
+  [
+   "s_b05fffa7359e",
+   "s_2d85be2e90c3"
+  ],
+  [
+   "s_7ee1d8f17bdb"
+  ],
+  [
+   "s_5f637e1ca29f"
+  ],
+  [
+   "s_e63d1bd5e58b"
+  ],
+  [
+   "s_5a3e34271484"
+  ],
+  [
+   "s_2ac16ab9b908"
+  ],
+  [
+   "s_2a88c9d4a357"
+  ],
+  [
+   "s_e2237cf52582"
+  ],
+  [
+   "s_a1458f27b17d"
+  ],
+  [
+   "s_0d90e6ace7ea",
+   "s_68e7ff1d1ca6"
+  ],
+  [
+   "s_92905b32cda0"
+  ],
+  [
+   "s_cc3a09844f2c"
+  ],
+  [
+   "s_cdf45b7024c7"
+  ],
+  [
+   "s_472a6590043f"
+  ],
+  [
+   "s_fa3db0d9294f"
+  ],
+  [
+   "s_3fdfe6ecddbf"
+  ],
+  [
+   "s_9f5860a18c58"
+  ],
+  [
+   "s_88c659419cf1"
+  ],
+  [
+   "s_ef0f96cebf73"
+  ],
+  [
+   "s_729bd6221c42"
+  ],
+  [
+   "s_0a863f56a5ea"
+  ],
+  [
+   "s_e1af368c98ff"
+  ]
+ ],
+ "own": 20,
+ "seconds": 3.5999999999999996,
+ "cost": 0.00032595779975424003,
+ "calls": 2,
+ "tokens_out": 255
+}

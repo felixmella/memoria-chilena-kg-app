@@ -1,0 +1,118 @@
+{
+ "question": "¿Quién ganó el Mundial de fútbol de 2010?",
+ "graph": "corpus-final",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "writer": "zai-org/GLM-5.3-Flash",
+ "calls": [
+  {
+   "step": "leer",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "prompt_tokens": 691,
+   "completion_tokens": 47,
+   "cached": 640,
+   "cost": 2.06976e-05,
+   "seconds": 0.62,
+   "user": "¿Quién ganó el Mundial de fútbol de 2010?",
+   "raw": "{\"ambito\": \"grafo\", \"menciones\": [\"Mundial de fútbol de 2010\"], \"desde\": null, \"hasta\": null, \"tipo\": \"hecho\"}"
+  },
+  {
+   "step": "consultar",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "prompt_tokens": 1301,
+   "completion_tokens": 84,
+   "cached": 1280,
+   "cost": 3.0517200000000003e-05,
+   "seconds": 0.75,
+   "user": "Pregunta: «¿Quién ganó el Mundial de fútbol de 2010?»\nLeído de la pregunta: tipo «hecho»; período: no dice.\n\nLa pregunta no menciona ninguna entidad que el grafo tenga.\n\nSin entidad en el grafo: «Mundial de fútbol de 2010».",
+   "raw": "{\"consultas\": [{\"entidades\": [], \"modo\": \"todas\", \"predicados\": [\"ganar\", \"vencer\", \"campeón\", \"título\"], \"desde\": 2010, \"hasta\": 2010, \"palabras\": \"mundial\", \"tipo_participante\": null}], \"ver_antes\": false}"
+  }
+ ],
+ "steps": [
+  {
+   "round": 1,
+   "plan": {
+    "consultas": [
+     {
+      "entidades": [],
+      "modo": "todas",
+      "predicados": [
+       "ganar",
+       "vencer",
+       "campeón",
+       "título"
+      ],
+      "desde": 2010,
+      "hasta": 2010,
+      "palabras": "mundial",
+      "tipo_participante": null
+     }
+    ],
+    "ver_antes": false
+   },
+   "queries": [
+    {
+     "levels": [
+      {
+       "name": "como se planteó",
+       "title": "«recibir» o «ganar» o «derrotar» o «ganar el concurso» o «ganar vigencia» o «ganar el reconocimiento» … · oraciones con «mundial» · 2010",
+       "url": "/explorar?desde=2010&hasta=2010&amplios=no&p=p_d13ac57f4b47&p=p_4863fcc050b4&p=p_13cfd60b91e8&p=p_8e9727f63151&p=p_30ad7bc75d7e&p=p_56ec734b1228&p=p_06c13d1c0239&p=p_e48ee853f4a4&texto=mundial",
+       "total": 0,
+       "minisites": 0,
+       "years": null,
+       "top_entities": [],
+       "distinct": {},
+       "bridges": null
+      }
+     ],
+     "unresolved": [],
+     "found": 0
+    }
+   ]
+  }
+ ],
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "Mundial de fútbol de 2010"
+  ],
+  "desde": null,
+  "hasta": null,
+  "tipo": "hecho"
+ },
+ "linked": [],
+ "missing": [
+  "Mundial de fútbol de 2010"
+ ],
+ "handles": {},
+ "read_rows": 0,
+ "queries": [
+  {
+   "label": "C1",
+   "own_level": null,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "«recibir» o «ganar» o «derrotar» o «ganar el concurso» o «ganar vigencia» o «ganar el reconocimiento» … · oraciones con «mundial» · 2010",
+     "url": "/explorar?desde=2010&hasta=2010&amplios=no&p=p_d13ac57f4b47&p=p_4863fcc050b4&p=p_13cfd60b91e8&p=p_8e9727f63151&p=p_30ad7bc75d7e&p=p_56ec734b1228&p=p_06c13d1c0239&p=p_e48ee853f4a4&texto=mundial",
+     "total": 0,
+     "minisites": 0,
+     "years": null,
+     "top_entities": [],
+     "distinct": {},
+     "bridges": null
+    }
+   ],
+   "read": 0,
+   "own_rows": 0,
+   "entities": []
+  }
+ ],
+ "answer": "El grafo no tiene ninguna entidad con el nombre «Mundial de fútbol de 2010».",
+ "in_graph": false,
+ "check": null,
+ "rows": [],
+ "seconds": 1.57,
+ "cost": 5.12148e-05,
+ "id": "no-1",
+ "kind": "no está en el grafo"
+}

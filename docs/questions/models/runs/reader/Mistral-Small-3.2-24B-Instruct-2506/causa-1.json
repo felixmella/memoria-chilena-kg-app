@@ -1,0 +1,15 @@
+{
+ "id": "causa-1",
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "Guerra Civil de 1891"
+  ],
+  "desde": 1891,
+  "hasta": 1891,
+  "tipo": "hecho"
+ },
+ "seconds": 2.17,
+ "cost": 6.5475e-05,
+ "calls": 1
+}

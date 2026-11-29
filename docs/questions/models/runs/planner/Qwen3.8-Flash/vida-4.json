@@ -1,0 +1,187 @@
+{
+ "id": "vida-4",
+ "kind": "modelo",
+ "plans": [
+  {
+   "consultas": [
+    {
+     "entidades": [
+      {
+       "id": "E1",
+       "rol": null
+      }
+     ],
+     "modo": "todas",
+     "predicados": [
+      "ser",
+      "ser ministro de Hacienda",
+      "nombrar",
+      "designar",
+      "asumir"
+     ],
+     "desde": null,
+     "hasta": null,
+     "palabras": "Ministro",
+     "tipo_participante": null
+    }
+   ],
+   "ver_antes": false
+  }
+ ],
+ "failed": null,
+ "queries": [
+  {
+   "label": "C1",
+   "ownLevel": 0,
+   "read": 38,
+   "ownRows": 8,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Diego Portales · «ser» o «nombrar» o «asumir» o «designar» o «ser hijo» o «nombrar miembro» … · oraciones con «ministro»",
+     "url": "e=e_12be5ef24594&p=p_605d3374e661&p=p_aba1c00c537a&p=p_28bb91ab209f&p=p_8f77ae06ca75&p=p_112145af82c2&p=p_adf54e7bd612&p=p_fb2c54ec8814&p=p_7eaa20782c14&texto=ministro",
+     "total": 9,
+     "minisites": 4
+    },
+    {
+     "name": "sin exigir las palabras",
+     "title": "Diego Portales · «ser» o «nombrar» o «asumir» o «designar» o «ser hijo» o «nombrar miembro» …",
+     "url": "e=e_12be5ef24594&p=p_605d3374e661&p=p_aba1c00c537a&p=p_28bb91ab209f&p=p_8f77ae06ca75&p=p_112145af82c2&p=p_adf54e7bd612&p=p_fb2c54ec8814&p=p_7eaa20782c14",
+     "total": 17,
+     "minisites": 4
+    },
+    {
+     "name": "todo lo de estas entidades",
+     "title": "Diego Portales",
+     "url": "e=e_12be5ef24594",
+     "total": 99,
+     "minisites": 32
+    }
+   ]
+  }
+ ],
+ "read": [
+  [
+   "s_86f7efedc7dc"
+  ],
+  [
+   "s_c8dfc9c11526"
+  ],
+  [
+   "s_f63b9230a3b6",
+   "s_15c413bdf52e"
+  ],
+  [
+   "s_fdd2403c15a2"
+  ],
+  [
+   "s_0f36d16fa006"
+  ],
+  [
+   "s_34f90ce85c71"
+  ],
+  [
+   "s_6df1bccee5e7"
+  ],
+  [
+   "s_b29b29723756"
+  ],
+  [
+   "s_64550e570c8f"
+  ],
+  [
+   "s_a7c1eff93427"
+  ],
+  [
+   "s_001c016e9812"
+  ],
+  [
+   "s_924d91e9d098"
+  ],
+  [
+   "s_1bcf7e3642c1"
+  ],
+  [
+   "s_43e15eebd512"
+  ],
+  [
+   "s_553c68bd31e7"
+  ],
+  [
+   "s_fbb30d27dd7b"
+  ],
+  [
+   "s_35832453fb58"
+  ],
+  [
+   "s_35c94217c5f6"
+  ],
+  [
+   "s_ebfe8e09d4f4"
+  ],
+  [
+   "s_ca1da8107827"
+  ],
+  [
+   "s_b28f941f8d21"
+  ],
+  [
+   "s_3f6769166546"
+  ],
+  [
+   "s_a902e4b98e77"
+  ],
+  [
+   "s_28c169513fea"
+  ],
+  [
+   "s_3f4784f9b7e5"
+  ],
+  [
+   "s_55b42fff4f4e"
+  ],
+  [
+   "s_968e6221a620"
+  ],
+  [
+   "s_bcc503168635"
+  ],
+  [
+   "s_a7147fe1b8d2"
+  ],
+  [
+   "s_87f42af37695"
+  ],
+  [
+   "s_8235865cfaa5"
+  ],
+  [
+   "s_8fddba80003d"
+  ],
+  [
+   "s_b8fa9e871659",
+   "s_ec058bfa921f",
+   "s_6ed50136828d"
+  ],
+  [
+   "s_1da9e4291b04"
+  ],
+  [
+   "s_304c03e2f0b4"
+  ],
+  [
+   "s_d1db8743e199"
+  ],
+  [
+   "s_37492fa3af56"
+  ],
+  [
+   "s_746a7a640e5e"
+  ]
+ ],
+ "own": 8,
+ "seconds": 2.13,
+ "cost": 0.00020583739987712002,
+ "calls": 1,
+ "tokens_out": 144
+}

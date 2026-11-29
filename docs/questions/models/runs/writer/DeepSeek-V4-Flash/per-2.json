@@ -1,0 +1,108 @@
+{
+ "id": "per-2",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "En la década de 1920 se fundaron varias revistas. En 1920 se fundó Claridad [3]. En 1921 se fundaron Babel en Buenos Aires [9], Chile Magazine [12] y Nuevos Rumbos [14]. En 1923 se fundó Los Sports [23]. En 1925 se fundó Ariel [38]. En 1925–1929 se fundó Match [39]. En 1926 se fundó Germinal [45]. En 1928 se fundó Match [57] y se crearon Letras [58] y Revista de Educación [60]. En 1928–1929 se fundó Acronal en Antofagasta [62]. En 1929 se fundaron Gong en Valparaíso [65][67] y Revista Musical [69], y se creó Revista de Educación [70].",
+ "sentences": [
+  {
+   "text": "En la década de 1920 se fundaron varias revistas.",
+   "cites": [],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1920 se fundó Claridad [3].",
+   "cites": [
+    3
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1921 se fundaron Babel en Buenos Aires [9], Chile Magazine [12] y Nuevos Rumbos [14].",
+   "cites": [
+    9,
+    12,
+    14
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1923 se fundó Los Sports [23].",
+   "cites": [
+    23
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1925 se fundó Ariel [38].",
+   "cites": [
+    38
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1925–1929 se fundó Match [39].",
+   "cites": [
+    39
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1926 se fundó Germinal [45].",
+   "cites": [
+    45
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1928 se fundó Match [57] y se crearon Letras [58] y Revista de Educación [60].",
+   "cites": [
+    57,
+    58,
+    60
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1928–1929 se fundó Acronal en Antofagasta [62].",
+   "cites": [
+    62
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1929 se fundaron Gong en Valparaíso [65][67] y Revista Musical [69], y se creó Revista de Educación [70].",
+   "cites": [
+    65,
+    67,
+    69,
+    70
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 72,
+  "cited": 16,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 2.38,
+ "cost": 0.00047592,
+ "calls": 1,
+ "tokens_in": 4878,
+ "tokens_out": 205,
+ "reasoning": 0
+}

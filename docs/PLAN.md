@@ -7,8 +7,7 @@ found, what is built, the author's decisions, and what comes next.
 
 ## What was checked
 
-**The three views are feasible.** Views 1 and 2 are built; view 3 has what it needs in the
-graphs and the indexes (below), and is to be designed before it is built.
+**The three views are feasible**, and the three are built (view 3 on 2026-11-30).
 
 **View 1, Neo4j's own interface, works as asked, with five obstacles solved:**
 
@@ -96,7 +95,20 @@ browser ──► app server (FastAPI, kgapp/) ──► neo4j-corpus-final     
   a statement's permanent link. It runs on both graphs, and the graph switch keeps the query.
   The server side is `kgapp/explorer.py` (read-only Cypher with one fixed `WHERE`), the
   drawing is the app's own SVG (`web/src/explorer/`): no graph library.
-- **Preguntar**: what it will do, marked "en desarrollo".
+- **Preguntar** (view 3, built 2026-11-30; `docs/QUESTIONS.md` is its design and the account of
+  how it is built): a question in Spanish, answered from the graph. A model reads what the
+  question names; the server links the names to entities and shows a second call how each
+  takes part (roles, predicates, company); that call writes the question as queries of the
+  explorer; the server runs them, widening one that finds nothing; another model writes the
+  answer from the numbered statements, in the report's notation, citing them; and the server
+  checks every citation, year, name and count. The page is the explorer's with the answer in
+  the place of the filters: the cited statements drawn in the centre, each with the number of
+  its citation, the detail of one on the right; each query the model made is in sight and
+  opens in the explorer. When nothing is found no model writes. Each answer is kept, with a
+  permanent link (`/preguntar/<id>`); eleven example answers are in the repository, so the
+  view works without a key. Limits per visitor and for everyone protect a demonstration key;
+  there is no budget in the app. The server side is `kgapp/ask.py`, `kgapp/llm.py` and
+  `kgapp/asklog.py`; the page, `web/src/pages/Ask.tsx` and `web/src/ask/`.
 - **Acerca**: where the explanations live, with an index, in the report's words and in the
   style of its figures (a statement as a grey box, entities as rounded boxes, roles on the
   edges): what the graph is and is not (it records what the source says); how a statement
@@ -138,8 +150,9 @@ The author approved these on 2026-11-28. Items 2, 3 and 4 are built (2026-11-29)
    (WebSocket, and `bolt+s`/`wss` under HTTPS, so Neo4j needs a certificate or a TLS proxy);
    a public Cypher console is the part most exposed to abuse. The author wants Cypher easily
    accessible, so it stays open as it is; whether a public deployment needs more (a password,
-   tighter limits) is an open question for when deployment is decided. Questions need a daily
-   budget. The downloads (21 and 22 MB for the graphs, 3 MB for the texts) cost bandwidth,
+   tighter limits) is an open question for when deployment is decided. The questions run on
+   a key with a small limit of its own (the author's decision, 2026-11-30), and the app keeps
+   one visitor from spending it. The downloads (21 and 22 MB for the graphs, 3 MB for the texts) cost bandwidth,
    not computation: the server streams the snapshots from disk and builds the zip once, in
    memory. On a small server a reverse proxy in front (Caddy or nginx, which HTTPS needs
    anyway) can cache and rate-limit them; or the files can be published on Zenodo, which
@@ -147,23 +160,19 @@ The author approved these on 2026-11-28. Items 2, 3 and 4 are built (2026-11-29)
 
 ## Next
 
-Views 2 and 3 are each designed in a dedicated session, from the author's brief, before any
-of it is built (the author's decision, 2026-11-29). View 2 had its session that day and was
-built in it, after the author read the design; what follows for view 3 is what its design
-must at least answer.
+Views 2 and 3 were each designed in a dedicated session, from the author's brief, and built
+once the author had read the design (view 2 on 2026-11-29, view 3 on 2026-11-30). What is
+left:
 
-1. **Questions (view 3): design first.** Retrieval from the graph (entity linking through
-   the full-text index, the entities' statements and neighbourhood, time filters), the
-   prompt with numbered statements, the citation check, the log, the budget; tests with a
-   fake client. A paid call only with the author's go-ahead. The answer's cited statements
-   are drawn with view 2's components (`web/src/explorer/`: the layout and the drawing take
-   any list of statements), and the explorer's search already ranks the entities a question
-   names (`kgapp/explorer.py`, `search`).
+1. **Chapter 6 of the report: the questions.** View 3 is built; its section of chapter 6 and
+   its part of annex E are to be written from it when the author asks (the figures by
+   `docs/questions/shoot.py --out informe/imagenes --scale 2`; the same question on the two
+   graphs is the one to show). And the competency questions, asked through the view on each
+   graph: `python -m kgapp.asklog --export` gives the record.
 2. **Deployment**, if decided: where, and which views are public.
-3. **Chapter 6 of the report**: drafted on 2026-11-29 from the app as built, in four pages,
+3. **The rest of chapter 6**: drafted on 2026-11-29 from the app as it then was, in four pages,
    with annex E for the detail (`informe/consultas.tex`, `informe/anexoE.tex`; the figures by
-   `docs/explorer/shoot.py --set informe`). Two notes stay pending in it: the section on the
-   questions in natural language, and the app's public address.
+   `docs/explorer/shoot.py --set informe`). Its other pending note is the app's public address.
 4. **View 2, if wanted** (`docs/EXPLORER.md`, "Later"): the same sentence in the other graph;
    the result as a table to copy or download; the Cypher behind a view.
 
@@ -185,5 +194,12 @@ must at least answer.
   inventory's description as a hint, the app's own SVG). Choices made while building, the
   author's to change, are listed at the end of that document: the order inside a year, roles
   and names shown whole, the search's ranking, and a link that names a graph selecting it.
+- **View 3** (2026-11-30, `docs/QUESTIONS.md`): the author read the design, found it simple and
+  perhaps what works best here, and answered its ten choices: statements and not sentences
+  for the writer; the models to be chosen by trying the open ones (done: DeepSeek V4.1 Flash
+  reads and plans, GLM-5.3-Flash writes, thinking off); the layout left to the design; one
+  question at a time; counts from the database; the application speaks when nothing is found;
+  example answers kept; no daily budget (a deployment gets a key limited to a dollar), only
+  limits against one visitor or a script spending it; the questions are kept.
 - **Open: deployment**: whether and where; the Cypher console stays open unless deployment
-  shows it cannot be; whether the questions are public, and with what budget.
+  shows it cannot be. The questions, if public, run on a key of their own with a small limit.

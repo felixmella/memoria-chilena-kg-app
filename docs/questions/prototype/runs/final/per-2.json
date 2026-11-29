@@ -1,0 +1,4342 @@
+{
+ "question": "¿Qué revistas se fundaron en la década de 1920?",
+ "graph": "corpus-final",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "writer": "zai-org/GLM-5.3-Flash",
+ "calls": [
+  {
+   "step": "leer",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "prompt_tokens": 690,
+   "completion_tokens": 38,
+   "cached": 640,
+   "cost": 1.79536e-05,
+   "seconds": 0.69,
+   "user": "¿Qué revistas se fundaron en la década de 1920?",
+   "raw": "{\"ambito\": \"grafo\", \"menciones\": [], \"desde\": 1920, \"hasta\": 1929, \"tipo\": \"lista\"}"
+  },
+  {
+   "step": "consultar",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "prompt_tokens": 1282,
+   "completion_tokens": 85,
+   "cached": 1280,
+   "cost": 2.8949200000000004e-05,
+   "seconds": 1.2,
+   "user": "Pregunta: «¿Qué revistas se fundaron en la década de 1920?»\nLeído de la pregunta: tipo «lista»; período: 1920–1929.\n\nLa pregunta no menciona ninguna entidad que el grafo tenga.",
+   "raw": "{\"consultas\": [{\"entidades\": [], \"modo\": \"todas\", \"predicados\": [\"fundar\", \"crear\", \"fundar revista\", \"publicar\"], \"desde\": 1920, \"hasta\": 1929, \"palabras\": \"revista\", \"tipo_participante\": \"WORK\"}], \"ver_antes\": false}"
+  },
+  {
+   "step": "responder",
+   "model": "zai-org/GLM-5.3-Flash",
+   "prompt_tokens": 4778,
+   "completion_tokens": 339,
+   "cached": 0,
+   "cost": 0.0005317200000000001,
+   "seconds": 2.18,
+   "user": "Pregunta: «¿Qué revistas se fundaron en la década de 1920?»\n\n[C1] Consulta 1: «publicar» o «fundar» o «crear» o «publicar la segunda edición» o «publicar la traducción» o «publicar el segundo tomo» … · con obra · oraciones con «revista» · 1920–1929. La base de datos cuenta 74 afirmaciones de 36 minisitios, entre 1920 y 1929.\nEn ellas participan, en cualquier rol y además de lo consultado, estas entidades distintas: 64 obras, 37 personas, 9 lugares, 6 organizaciones, 4 otras (no todas son lo que se pregunta). Las más frecuentes, con su número de afirmaciones: revista Claridad (8), Dínamo (5), Valparaíso (4), Santiago (4), Match (4), Ariel (4), revista Zig-Zag (4), revista Gong (3), editorial Nascimento (3), Enrique Bunster Tagle (3), Oreste Plath (3), Concepción (3), Pablo Neruda (3), Sucesos (2), Nuevos Rumbos (2).\n[1] publicar {sujeto: Revista Chilena, objeto: Una encuesta sobre el sufragio femenino}, may 1920 — «El sufragio de las mujeres en Chile (1865-1952)»\n[2] publicar {sujeto: Revista Chilena, objeto: Una encuesta sobre el sufragio femenino}, may 1920 — «Revista Chilena (1917-1930)»\n[3] fundar {sujeto: Alberto Rojas Jiménez, sujeto: Raúl Silva Castro, sujeto: Rafael Yépez, objeto: revista Claridad}, oct 1920 — «Claridad (1920-1932)»\n[4] publicar {objeto: revista Claridad}, 13 nov 1920 ×2 — «Claridad (1920-1932)» · «Revistas y publicaciones de las vanguardias chilenas (1920-1938)»\n[5] publicar {sujeto: Juan Guzmán Cruchaga, objeto: \"La voz de seda\", objeto: Canción}, 1920 — «Juan Guzmán Cruchaga (1895-1979)»\n[6] publicar {sujeto: Pablo de Rokha, objeto: El folletín del Diablo, en: revista Claridad}, 1920 — «Pablo de Rokha (1894-1968)»\n[7] publicar {objeto: Deportes y Deportistas, en: Santiago, de: El Mercurio}, 1920 — «Primeras revistas deportivas en Chile (1889-1948)»\n[8] publicar {sujeto: Luis Orrego Luco, objeto: Rubén Darío en Chile, en: Pacífico Magazine}, ene 1921 — «Rubén Darío en Chile (1886-1889)»\n[9] fundar {objeto: revista Babel, en: Buenos Aires}, abr 1921 — «Babel (1921-1951)»\n[10] publicar el tomo III {sujeto: Sociedad Chilena de Historia y Geografía, en: Sociedad Chilena de Historia y Geografía, de: Bibliografía Chilena, de: Luis Montt Montt}, 1921 — «Luis Montt Montt (1848-1909)»\n[11] publicar {objeto: Canción de la fiesta, en: revista Juventud}, 1921 — «Pablo Neruda (1904-1973)»\n[12] fundar {objeto: Chile Magazine}, 1921 — «Revista Zig-Zag (1905-1964)»\n[13] publicar {sujeto: Alberto Rojas Jiménez, sujeto: Martín Bunster, objeto: poema \"Primer manifiesto Agú\", en: revista Claridad}, 1921 — «Vanguardias chilenas»\n[14] fundar {sujeto: Carlos Sepúlveda Leyton, objeto: Nuevos Rumbos}, desde 1921 — «Carlos Sepúlveda Leyton (1895-1941)»\n[15] publicar {sujeto: revista Los Tiempos, objeto: «un número dedicado a la poesía joven», en: Montevideo}, oct 1922 — «Pablo Neruda (1904-1973)»\n[16] publicar {sujeto: Armando Donoso, objeto: Don Enrique Matta Vial, en: Revista Chilena}, 1922 — «Armando Donoso Novoa (1886-1946)»\n[17] publicar {objeto: Deporte Serenense, en: La Serena}, 1922 — «Primeras revistas deportivas en Chile (1889-1948)»\n[18] publicar {objeto: El Sol: revista ilustrada de actualidades, hípica y sportiva, en: Punta Arenas}, 1922 — «Primeras revistas deportivas en Chile (1889-1948)»\n[19] publicar {sujeto: Hernán del Solar, objeto: \"El hombre gris\", en: revista Zig-Zag}, 26 may 1923 — «Hernán del Solar Aspillaga (1901-1985)»\n[20] publicar {sujeto: Ediciones Claridad, objeto: Crepusculario}, ago 1923 — «Pablo Neruda (1904-1973)»\n[21] publicar {sujeto: revista Dyonisos, objeto: Pablo Neruda}, ago 1923 — «Pablo Neruda (1904-1973)»\n[22] publicar {sujeto: Sucesos, objeto: Consultorio espiritista}, 1923 — «El espiritismo en Chile (1862-1925)»\n[23] fundar {objeto: Los Sports}, 1923 — «El periodismo moderno en Chile (1900-1920)»\n[24] publicar {sujeto: María Monvel, objeto: Los viejos errores sobre la mujer, en: revista Rodó}, 1923 — «María Monvel (1899-1936)»\n[25] publicar {sujeto: Pablo Neruda, en: revista Claridad, objeto: Tristeza a la orilla de la noche}, 1923 — «Pablo Neruda (1904-1973)»\n[26] publicar {objeto: Los Sports, en: Santiago}, 1923 — «Primeras revistas deportivas en Chile (1889-1948)»\n[27] publicar {sujeto: Neftalí Agrella, sujeto: Pablo Garrido, objeto: revista Nguillatun, en: Valparaíso}, 6 dic 1924 — «Revistas y publicaciones de las vanguardias chilenas (1920-1938)»\n[28] publicar {objeto: Dínamo, en: Concepción}, 1 ene 1925 ×2 — «Pablo de Rokha (1894-1968)» · «Revistas y publicaciones de las vanguardias chilenas (1920-1938)»\n[29] publicar {objeto: Dínamo}, 2 feb 1925 ×2 — «Pablo de Rokha (1894-1968)» · «Revistas y publicaciones de las vanguardias chilenas (1920-1938)»\n[30] publicar {sujeto: grupo Ariel, objeto: Ariel}, jun 1925 — «Revistas y publicaciones de las vanguardias chilenas (1920-1938)»\n[31] publicar {sujeto: grupo Ariel, objeto: Ariel, en: Santiago}, jun 1925 — «Revistas y publicaciones de las vanguardias chilenas (1920-1938)»\n[32] publicar {objeto: Alí Baba}, jul 1925 — «Revistas y publicaciones de las vanguardias chilenas (1920-1938)»\n[33] publicar {sujeto: revista Claridad, objeto: Galope muerto}, 1925 — «Pablo Neruda (1904-1973)»\n[34] publicar {sujeto: editorial Nascimento, objeto: Tentativa del hombre infinito}, 1925 — «Pablo Neruda (1904-1973)»\n[35] publicar {objeto: Dínamo, en: Concepción}, 1925 — «Revistas y publicaciones de las vanguardias chilenas (1920-1938)»\n[36] publicar {objeto: Andamios, de: Nuevos Rumbos, al alero de: Asociación General de Profesores de Chile}, 1925 — «Revistas y publicaciones de las vanguardias chilenas (1920-1938)»\n[37] publicar {sujeto: Rosamel del Valle, objeto: «textos», con: Iván Petrov, en: Ariel}, 1925 — «Rosamel del Valle (1901-1965)»\n[38] fundar {sujeto: Rosamel del Valle, sujeto: Juan Florit, sujeto: Gerardo Moraga Bustamante, sujeto: Homero Arce, objeto: Ariel}, 1925 — «Rosamel del Valle (1901-1965)»\n[39] fundar {sujeto: Enrique Bunster Tagle, objeto: Match}, 1925–1929 — «Literatura chilena y deportes»\n[40] publicar {sujeto: revista Zig-Zag, objeto: El palacio de los libros}, 25 sep 1926 — «Carlos Silva Cruz (1872-1945)»\n[41] publicar {sujeto: revista Atenea, objeto: Dolencia, objeto: Tormentas}, 1926 — «Pablo Neruda (1904-1973)»\n[42] publicar una traducción {sujeto: revista Claridad, de: Pablo Neruda, sobre: Los cuadernos de Malte Laurids Brigge, de: R. M. Rilke}, 1926 — «Pablo Neruda (1904-1973)»\n[43] publicar {sujeto: editorial Nascimento, objeto: Crepusculario}, 1926 — «Pablo Neruda (1904-1973)»\n[44] publicar {sujeto: editorial Nascimento, objeto: Anillos, objeto: El habitante y su esperanza}, 1926 — «Pablo Neruda (1904-1973)»\n[45] fundar {sujeto: Roque Esteban Scarpa, objeto: revista Germinal}, 1926 — «Roque Esteban Scarpa (1914-1995)»\n[46] crear {sujeto: Roque Esteban Scarpa, objeto: El sol de medianoche, objeto: El imparcial}, 1926 — «Roque Esteban Scarpa (1914-1995)»\n[47] publicar {objeto: Andarivel}, may 1927 — «Revistas y publicaciones de las vanguardias chilenas (1920-1938)»\n[48] publicar {sujeto: Sucesos, objeto: Un grupo de degenerados sorprendidos en Valparaíso}, 1927 — «Discursos sobre la homosexualidad en Chile (1875-1999)»\n[49] publicar {sujeto: Carlos Hermosilla Álvarez, objeto: «sus grabados», en: revista literaria Litoral, en: Valparaíso}, 1927 — «Grabado Chileno Contemporáneo»\n[50] publicar {sujeto: Luis Durand, en: revista Zig-Zag}, 1927 — «Luis Durand (1895-1954)»\n[51] publicar {objeto: Amor que nunca engaña, en: revista Zig-Zag}, 1927 — «Luis Durand (1895-1954)»\n[52] publicar {sujeto: Manuel Rojas, objeto: Tonada del transeúnte}, 1927 — «Manuel Rojas (1896-1973)»\n[53] publicar {objeto: Andarivel}, 1927 — «Revistas y publicaciones de las vanguardias chilenas (1920-1938)»\n[54] publicar {objeto: El castellano de nuestros deportistas (football-balompié), en: Revista Studium}, 1927 — «Rodolfo Oroz Scheibe (1895-1997)»\n[55] publicar {sujeto: Pedro Plonka, sujeto: Salvador Reyes, sujeto: Julio Walton Hesse, en: revista literaria Litoral}, 1927–1928 — «Revistas y publicaciones de las vanguardias chilenas (1920-1938)»\n[56] publicar la traducción {sujeto: María Monvel, de: \"Soneto\", de: Félix Arvers}, 1927–1931 — «Para todos (1927-1931)»\n[57] fundar {sujeto: Enrique Bunster Tagle, objeto: Match}, 1928 ×2 — «Enrique Bunster Tagle (1912-1976)»\n[58] crear {sujeto: «el comité editorial», objeto: revista Letras}, 1928 — «Manuel Eduardo Hübner Richardson (1905-1988)»\n[59] publicar {objeto: Match, en: Santiago}, 1928 — «Primeras revistas deportivas en Chile (1889-1948)»\n[60] crear {sujeto: Tomás Lago, objeto: Revista de Educación}, 1928 — «Tomás Lago Pinto (1903-1975)»\n[61] crear {sujeto: Imaginismo, objeto: revista Letras, junto a: criollismo}, 1928–1929 — «Imaginismo»\n[62] fundar {sujeto: Pablo Garrido, sujeto: Atilio Macchiavello Varas, objeto: Acronal, en: Antofagasta}, 1928–1929 — «Revistas y publicaciones de las vanguardias chilenas (1920-1938)»\n[63] publicar {sujeto: César Vallejo, sujeto: José María Eguren, sujeto: Martín Adán, sujeto: Emilio Adolfo Westphalen, en: revista Gong}, 1928–1929 — «Revistas y publicaciones de las vanguardias chilenas (1920-1938)»\n[64] publicar {objeto: revista El Chuncho, en: Puente Alto}, desde 1928 — «Puente Alto (1892-1960)»\n[65] fundar {sujeto: Oreste Plath, objeto: revista Gong, en: Valparaíso}, ago 1929 — «Oreste Plath (1907-1996)»\n[66] publicar {objeto: Acronal, en: Antofagasta}, nov 1929 — «Revistas y publicaciones de las vanguardias chilenas (1920-1938)»\n[67] fundar {sujeto: Oreste Plath, con: Jacobo Danke, objeto: revista Gong, en: Valparaíso}, 1929 — «Oreste Plath (1907-1996)»\n[68] publicar {sujeto: Oreste Plath, objeto: Poemario}, 1929 — «Oreste Plath (1907-1996)»\n[69] crear {sujeto: Centros de Alumnos del Conservatorio Nacional de Música, objeto: Revista Musical}, 1929 — «Publicaciones periódicas sobre música en Chile (1852-2000)»\n[70] fundar {sujeto: Tomás Lago, objeto: Revista de Educación}, 1929 — «Tomás Lago Pinto (1903-1975)»\nOtras afirmaciones de las mismas entidades, como contexto (1 de 75):\n[71] publicar {objeto: «un homenaje», a: José Domingo Gómez Rojas}, nov 1920 — «Juventud (1911-1951)»",
+   "raw": "{\"respuesta\": \"En la década de 1920 se fundaron, entre otras, las siguientes revistas: Claridad, fundada en octubre de 1920 por Alberto Rojas Jiménez, Raúl Silva Castro y Rafael Yépez [3]; Babel, en Buenos Aires, en abril de 1921 [9]; Chile Magazine, en 1921 [12]; Nuevos Rumbos, por Carlos Sepúlveda Leyton desde 1921 [14]; Los Sports, en 1923 [23]; Ariel, en 1925, por Rosamel del Valle, Juan Florit, Gerardo Moraga Bustamante y Homero Arce [38]; Match, por Enrique Bunster Tagle en 1925–1929 y también en 1928 [39][57]; revista Germinal, por Roque Esteban Scarpa en 1926 [45]; revista Letras, creada en 1928 por «el comité editorial» [58][61]; Acronal, en Antofagasta, por Pablo Garrido y Atilio Macchiavello Varas en 1928–1929 [62]; Revista de Educación, por Tomás Lago en 1929 [70]; y revista Gong, en Valparaíso, por Oreste Plath con Jacobo Danke en 1929 [65][67]. El grafo registra 74 afirmaciones de 36 minisitios sobre publicaciones de revistas en ese período [C1].\", \"en_grafo\": true}"
+  }
+ ],
+ "steps": [
+  {
+   "round": 1,
+   "plan": {
+    "consultas": [
+     {
+      "entidades": [],
+      "modo": "todas",
+      "predicados": [
+       "fundar",
+       "crear",
+       "fundar revista",
+       "publicar"
+      ],
+      "desde": 1920,
+      "hasta": 1929,
+      "palabras": "revista",
+      "tipo_participante": "WORK"
+     }
+    ],
+    "ver_antes": false
+   },
+   "queries": [
+    {
+     "levels": [
+      {
+       "name": "como se planteó",
+       "title": "«publicar» o «fundar» o «crear» o «publicar la segunda edición» o «publicar la traducción» o «publicar el segundo tomo» … · con obra · oraciones con «revista» · 1920–1929",
+       "url": "/explorar?desde=1920&hasta=1929&amplios=no&p=p_6dcdad719fe7&p=p_8aec4aa679d2&p=p_b8bf7a39635c&p=p_57e4e227aa95&p=p_83c8200afa96&p=p_f1f837d9489a&p=p_99264e305f67&p=p_861b6eba31ae&p=p_43ee5a52bfda&p=p_7a610a4a29bb&p=p_68fb1298206a&p=p_423b29ef0119&p=p_cf79cee05a94&p=p_c27de4e99432&p=p_c8cad9e521d4&p=p_361193a2215f&p=p_562d9041f0f8&p=p_8e8ffd16dd05&p=p_df6054f65898&p=p_60438ca612f3&tipo=WORK&texto=revista",
+       "total": 74,
+       "minisites": 36,
+       "years": [
+        1920,
+        1929
+       ],
+       "top_entities": [
+        {
+         "key": "e_aa6b8e761269",
+         "name": "revista Claridad",
+         "type": "WORK",
+         "n": 8
+        },
+        {
+         "key": "e_55bfcbbffe99",
+         "name": "Dínamo",
+         "type": "WORK",
+         "n": 5
+        },
+        {
+         "key": "e_336654875ce5",
+         "name": "Valparaíso",
+         "type": "PLACE",
+         "n": 4
+        },
+        {
+         "key": "e_6e4a5777d55e",
+         "name": "Santiago",
+         "type": "PLACE",
+         "n": 4
+        },
+        {
+         "key": "e_802e1ef9e3fe",
+         "name": "Match",
+         "type": "WORK",
+         "n": 4
+        },
+        {
+         "key": "e_a795e8bd5da8",
+         "name": "Ariel",
+         "type": "WORK",
+         "n": 4
+        },
+        {
+         "key": "e_e9370598e263",
+         "name": "revista Zig-Zag",
+         "type": "WORK",
+         "n": 4
+        },
+        {
+         "key": "e_45b0c0c21786",
+         "name": "revista Gong",
+         "type": "WORK",
+         "n": 3
+        },
+        {
+         "key": "e_5ae8e49d03b8",
+         "name": "editorial Nascimento",
+         "type": "ORG",
+         "n": 3
+        },
+        {
+         "key": "e_5c8a0fb08aa3",
+         "name": "Enrique Bunster Tagle",
+         "type": "PERSON",
+         "n": 3
+        },
+        {
+         "key": "e_80d9b983de61",
+         "name": "Oreste Plath",
+         "type": "PERSON",
+         "n": 3
+        },
+        {
+         "key": "e_b5bc408b341c",
+         "name": "Concepción",
+         "type": "PLACE",
+         "n": 3
+        },
+        {
+         "key": "e_c6f79bb3d074",
+         "name": "Pablo Neruda",
+         "type": "PERSON",
+         "n": 3
+        },
+        {
+         "key": "e_09159f1ce86a",
+         "name": "Sucesos",
+         "type": "WORK",
+         "n": 2
+        },
+        {
+         "key": "e_15a4287b2779",
+         "name": "Nuevos Rumbos",
+         "type": "WORK",
+         "n": 2
+        }
+       ],
+       "distinct": {
+        "WORK": 64,
+        "PERSON": 37,
+        "PLACE": 9,
+        "ORG": 6,
+        "OTHER": 4
+       },
+       "bridges": null
+      },
+      {
+       "name": "sin exigir el tipo",
+       "title": "«publicar» o «fundar» o «crear» o «publicar la segunda edición» o «publicar la traducción» o «publicar el segundo tomo» … · oraciones con «revista» · 1920–1929",
+       "url": "/explorar?desde=1920&hasta=1929&amplios=no&p=p_6dcdad719fe7&p=p_8aec4aa679d2&p=p_b8bf7a39635c&p=p_57e4e227aa95&p=p_83c8200afa96&p=p_f1f837d9489a&p=p_99264e305f67&p=p_861b6eba31ae&p=p_43ee5a52bfda&p=p_7a610a4a29bb&p=p_68fb1298206a&p=p_423b29ef0119&p=p_cf79cee05a94&p=p_c27de4e99432&p=p_c8cad9e521d4&p=p_361193a2215f&p=p_562d9041f0f8&p=p_8e8ffd16dd05&p=p_df6054f65898&p=p_60438ca612f3&texto=revista",
+       "total": 75,
+       "minisites": 37,
+       "years": [
+        1920,
+        1929
+       ],
+       "top_entities": [
+        {
+         "key": "e_aa6b8e761269",
+         "name": "revista Claridad",
+         "type": "WORK",
+         "n": 8
+        },
+        {
+         "key": "e_55bfcbbffe99",
+         "name": "Dínamo",
+         "type": "WORK",
+         "n": 5
+        },
+        {
+         "key": "e_336654875ce5",
+         "name": "Valparaíso",
+         "type": "PLACE",
+         "n": 4
+        },
+        {
+         "key": "e_6e4a5777d55e",
+         "name": "Santiago",
+         "type": "PLACE",
+         "n": 4
+        },
+        {
+         "key": "e_802e1ef9e3fe",
+         "name": "Match",
+         "type": "WORK",
+         "n": 4
+        },
+        {
+         "key": "e_a795e8bd5da8",
+         "name": "Ariel",
+         "type": "WORK",
+         "n": 4
+        },
+        {
+         "key": "e_e9370598e263",
+         "name": "revista Zig-Zag",
+         "type": "WORK",
+         "n": 4
+        },
+        {
+         "key": "e_45b0c0c21786",
+         "name": "revista Gong",
+         "type": "WORK",
+         "n": 3
+        },
+        {
+         "key": "e_5ae8e49d03b8",
+         "name": "editorial Nascimento",
+         "type": "ORG",
+         "n": 3
+        },
+        {
+         "key": "e_5c8a0fb08aa3",
+         "name": "Enrique Bunster Tagle",
+         "type": "PERSON",
+         "n": 3
+        },
+        {
+         "key": "e_80d9b983de61",
+         "name": "Oreste Plath",
+         "type": "PERSON",
+         "n": 3
+        },
+        {
+         "key": "e_b5bc408b341c",
+         "name": "Concepción",
+         "type": "PLACE",
+         "n": 3
+        },
+        {
+         "key": "e_c6f79bb3d074",
+         "name": "Pablo Neruda",
+         "type": "PERSON",
+         "n": 3
+        },
+        {
+         "key": "e_09159f1ce86a",
+         "name": "Sucesos",
+         "type": "WORK",
+         "n": 2
+        },
+        {
+         "key": "e_15a4287b2779",
+         "name": "Nuevos Rumbos",
+         "type": "WORK",
+         "n": 2
+        }
+       ],
+       "distinct": {
+        "WORK": 64,
+        "PERSON": 38,
+        "PLACE": 9,
+        "ORG": 6,
+        "OTHER": 4
+       },
+       "bridges": null
+      }
+     ],
+     "unresolved": [],
+     "found": 75
+    }
+   ]
+  }
+ ],
+ "read": {
+  "ambito": "grafo",
+  "menciones": [],
+  "desde": 1920,
+  "hasta": 1929,
+  "tipo": "lista"
+ },
+ "linked": [],
+ "missing": [],
+ "handles": {},
+ "read_rows": 71,
+ "queries": [
+  {
+   "label": "C1",
+   "own_level": 0,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "«publicar» o «fundar» o «crear» o «publicar la segunda edición» o «publicar la traducción» o «publicar el segundo tomo» … · con obra · oraciones con «revista» · 1920–1929",
+     "url": "/explorar?desde=1920&hasta=1929&amplios=no&p=p_6dcdad719fe7&p=p_8aec4aa679d2&p=p_b8bf7a39635c&p=p_57e4e227aa95&p=p_83c8200afa96&p=p_f1f837d9489a&p=p_99264e305f67&p=p_861b6eba31ae&p=p_43ee5a52bfda&p=p_7a610a4a29bb&p=p_68fb1298206a&p=p_423b29ef0119&p=p_cf79cee05a94&p=p_c27de4e99432&p=p_c8cad9e521d4&p=p_361193a2215f&p=p_562d9041f0f8&p=p_8e8ffd16dd05&p=p_df6054f65898&p=p_60438ca612f3&tipo=WORK&texto=revista",
+     "total": 74,
+     "minisites": 36,
+     "years": [
+      1920,
+      1929
+     ],
+     "top_entities": [
+      {
+       "key": "e_aa6b8e761269",
+       "name": "revista Claridad",
+       "type": "WORK",
+       "n": 8
+      },
+      {
+       "key": "e_55bfcbbffe99",
+       "name": "Dínamo",
+       "type": "WORK",
+       "n": 5
+      },
+      {
+       "key": "e_336654875ce5",
+       "name": "Valparaíso",
+       "type": "PLACE",
+       "n": 4
+      },
+      {
+       "key": "e_6e4a5777d55e",
+       "name": "Santiago",
+       "type": "PLACE",
+       "n": 4
+      },
+      {
+       "key": "e_802e1ef9e3fe",
+       "name": "Match",
+       "type": "WORK",
+       "n": 4
+      },
+      {
+       "key": "e_a795e8bd5da8",
+       "name": "Ariel",
+       "type": "WORK",
+       "n": 4
+      },
+      {
+       "key": "e_e9370598e263",
+       "name": "revista Zig-Zag",
+       "type": "WORK",
+       "n": 4
+      },
+      {
+       "key": "e_45b0c0c21786",
+       "name": "revista Gong",
+       "type": "WORK",
+       "n": 3
+      },
+      {
+       "key": "e_5ae8e49d03b8",
+       "name": "editorial Nascimento",
+       "type": "ORG",
+       "n": 3
+      },
+      {
+       "key": "e_5c8a0fb08aa3",
+       "name": "Enrique Bunster Tagle",
+       "type": "PERSON",
+       "n": 3
+      },
+      {
+       "key": "e_80d9b983de61",
+       "name": "Oreste Plath",
+       "type": "PERSON",
+       "n": 3
+      },
+      {
+       "key": "e_b5bc408b341c",
+       "name": "Concepción",
+       "type": "PLACE",
+       "n": 3
+      },
+      {
+       "key": "e_c6f79bb3d074",
+       "name": "Pablo Neruda",
+       "type": "PERSON",
+       "n": 3
+      },
+      {
+       "key": "e_09159f1ce86a",
+       "name": "Sucesos",
+       "type": "WORK",
+       "n": 2
+      },
+      {
+       "key": "e_15a4287b2779",
+       "name": "Nuevos Rumbos",
+       "type": "WORK",
+       "n": 2
+      }
+     ],
+     "distinct": {
+      "WORK": 64,
+      "PERSON": 37,
+      "PLACE": 9,
+      "ORG": 6,
+      "OTHER": 4
+     },
+     "bridges": null
+    },
+    {
+     "name": "sin exigir el tipo",
+     "title": "«publicar» o «fundar» o «crear» o «publicar la segunda edición» o «publicar la traducción» o «publicar el segundo tomo» … · oraciones con «revista» · 1920–1929",
+     "url": "/explorar?desde=1920&hasta=1929&amplios=no&p=p_6dcdad719fe7&p=p_8aec4aa679d2&p=p_b8bf7a39635c&p=p_57e4e227aa95&p=p_83c8200afa96&p=p_f1f837d9489a&p=p_99264e305f67&p=p_861b6eba31ae&p=p_43ee5a52bfda&p=p_7a610a4a29bb&p=p_68fb1298206a&p=p_423b29ef0119&p=p_cf79cee05a94&p=p_c27de4e99432&p=p_c8cad9e521d4&p=p_361193a2215f&p=p_562d9041f0f8&p=p_8e8ffd16dd05&p=p_df6054f65898&p=p_60438ca612f3&texto=revista",
+     "total": 75,
+     "minisites": 37,
+     "years": [
+      1920,
+      1929
+     ],
+     "top_entities": [
+      {
+       "key": "e_aa6b8e761269",
+       "name": "revista Claridad",
+       "type": "WORK",
+       "n": 8
+      },
+      {
+       "key": "e_55bfcbbffe99",
+       "name": "Dínamo",
+       "type": "WORK",
+       "n": 5
+      },
+      {
+       "key": "e_336654875ce5",
+       "name": "Valparaíso",
+       "type": "PLACE",
+       "n": 4
+      },
+      {
+       "key": "e_6e4a5777d55e",
+       "name": "Santiago",
+       "type": "PLACE",
+       "n": 4
+      },
+      {
+       "key": "e_802e1ef9e3fe",
+       "name": "Match",
+       "type": "WORK",
+       "n": 4
+      },
+      {
+       "key": "e_a795e8bd5da8",
+       "name": "Ariel",
+       "type": "WORK",
+       "n": 4
+      },
+      {
+       "key": "e_e9370598e263",
+       "name": "revista Zig-Zag",
+       "type": "WORK",
+       "n": 4
+      },
+      {
+       "key": "e_45b0c0c21786",
+       "name": "revista Gong",
+       "type": "WORK",
+       "n": 3
+      },
+      {
+       "key": "e_5ae8e49d03b8",
+       "name": "editorial Nascimento",
+       "type": "ORG",
+       "n": 3
+      },
+      {
+       "key": "e_5c8a0fb08aa3",
+       "name": "Enrique Bunster Tagle",
+       "type": "PERSON",
+       "n": 3
+      },
+      {
+       "key": "e_80d9b983de61",
+       "name": "Oreste Plath",
+       "type": "PERSON",
+       "n": 3
+      },
+      {
+       "key": "e_b5bc408b341c",
+       "name": "Concepción",
+       "type": "PLACE",
+       "n": 3
+      },
+      {
+       "key": "e_c6f79bb3d074",
+       "name": "Pablo Neruda",
+       "type": "PERSON",
+       "n": 3
+      },
+      {
+       "key": "e_09159f1ce86a",
+       "name": "Sucesos",
+       "type": "WORK",
+       "n": 2
+      },
+      {
+       "key": "e_15a4287b2779",
+       "name": "Nuevos Rumbos",
+       "type": "WORK",
+       "n": 2
+      }
+     ],
+     "distinct": {
+      "WORK": 64,
+      "PERSON": 38,
+      "PLACE": 9,
+      "ORG": 6,
+      "OTHER": 4
+     },
+     "bridges": null
+    }
+   ],
+   "read": 71,
+   "own_rows": 70,
+   "entities": []
+  }
+ ],
+ "context": "Pregunta: «¿Qué revistas se fundaron en la década de 1920?»\n\n[C1] Consulta 1: «publicar» o «fundar» o «crear» o «publicar la segunda edición» o «publicar la traducción» o «publicar el segundo tomo» … · con obra · oraciones con «revista» · 1920–1929. La base de datos cuenta 74 afirmaciones de 36 minisitios, entre 1920 y 1929.\nEn ellas participan, en cualquier rol y además de lo consultado, estas entidades distintas: 64 obras, 37 personas, 9 lugares, 6 organizaciones, 4 otras (no todas son lo que se pregunta). Las más frecuentes, con su número de afirmaciones: revista Claridad (8), Dínamo (5), Valparaíso (4), Santiago (4), Match (4), Ariel (4), revista Zig-Zag (4), revista Gong (3), editorial Nascimento (3), Enrique Bunster Tagle (3), Oreste Plath (3), Concepción (3), Pablo Neruda (3), Sucesos (2), Nuevos Rumbos (2).\n[1] publicar {sujeto: Revista Chilena, objeto: Una encuesta sobre el sufragio femenino}, may 1920 — «El sufragio de las mujeres en Chile (1865-1952)»\n[2] publicar {sujeto: Revista Chilena, objeto: Una encuesta sobre el sufragio femenino}, may 1920 — «Revista Chilena (1917-1930)»\n[3] fundar {sujeto: Alberto Rojas Jiménez, sujeto: Raúl Silva Castro, sujeto: Rafael Yépez, objeto: revista Claridad}, oct 1920 — «Claridad (1920-1932)»\n[4] publicar {objeto: revista Claridad}, 13 nov 1920 ×2 — «Claridad (1920-1932)» · «Revistas y publicaciones de las vanguardias chilenas (1920-1938)»\n[5] publicar {sujeto: Juan Guzmán Cruchaga, objeto: \"La voz de seda\", objeto: Canción}, 1920 — «Juan Guzmán Cruchaga (1895-1979)»\n[6] publicar {sujeto: Pablo de Rokha, objeto: El folletín del Diablo, en: revista Claridad}, 1920 — «Pablo de Rokha (1894-1968)»\n[7] publicar {objeto: Deportes y Deportistas, en: Santiago, de: El Mercurio}, 1920 — «Primeras revistas deportivas en Chile (1889-1948)»\n[8] publicar {sujeto: Luis Orrego Luco, objeto: Rubén Darío en Chile, en: Pacífico Magazine}, ene 1921 — «Rubén Darío en Chile (1886-1889)»\n[9] fundar {objeto: revista Babel, en: Buenos Aires}, abr 1921 — «Babel (1921-1951)»\n[10] publicar el tomo III {sujeto: Sociedad Chilena de Historia y Geografía, en: Sociedad Chilena de Historia y Geografía, de: Bibliografía Chilena, de: Luis Montt Montt}, 1921 — «Luis Montt Montt (1848-1909)»\n[11] publicar {objeto: Canción de la fiesta, en: revista Juventud}, 1921 — «Pablo Neruda (1904-1973)»\n[12] fundar {objeto: Chile Magazine}, 1921 — «Revista Zig-Zag (1905-1964)»\n[13] publicar {sujeto: Alberto Rojas Jiménez, sujeto: Martín Bunster, objeto: poema \"Primer manifiesto Agú\", en: revista Claridad}, 1921 — «Vanguardias chilenas»\n[14] fundar {sujeto: Carlos Sepúlveda Leyton, objeto: Nuevos Rumbos}, desde 1921 — «Carlos Sepúlveda Leyton (1895-1941)»\n[15] publicar {sujeto: revista Los Tiempos, objeto: «un número dedicado a la poesía joven», en: Montevideo}, oct 1922 — «Pablo Neruda (1904-1973)»\n[16] publicar {sujeto: Armando Donoso, objeto: Don Enrique Matta Vial, en: Revista Chilena}, 1922 — «Armando Donoso Novoa (1886-1946)»\n[17] publicar {objeto: Deporte Serenense, en: La Serena}, 1922 — «Primeras revistas deportivas en Chile (1889-1948)»\n[18] publicar {objeto: El Sol: revista ilustrada de actualidades, hípica y sportiva, en: Punta Arenas}, 1922 — «Primeras revistas deportivas en Chile (1889-1948)»\n[19] publicar {sujeto: Hernán del Solar, objeto: \"El hombre gris\", en: revista Zig-Zag}, 26 may 1923 — «Hernán del Solar Aspillaga (1901-1985)»\n[20] publicar {sujeto: Ediciones Claridad, objeto: Crepusculario}, ago 1923 — «Pablo Neruda (1904-1973)»\n[21] publicar {sujeto: revista Dyonisos, objeto: Pablo Neruda}, ago 1923 — «Pablo Neruda (1904-1973)»\n[22] publicar {sujeto: Sucesos, objeto: Consultorio espiritista}, 1923 — «El espiritismo en Chile (1862-1925)»\n[23] fundar {objeto: Los Sports}, 1923 — «El periodismo moderno en Chile (1900-1920)»\n[24] publicar {sujeto: María Monvel, objeto: Los viejos errores sobre la mujer, en: revista Rodó}, 1923 — «María Monvel (1899-1936)»\n[25] publicar {sujeto: Pablo Neruda, en: revista Claridad, objeto: Tristeza a la orilla de la noche}, 1923 — «Pablo Neruda (1904-1973)»\n[26] publicar {objeto: Los Sports, en: Santiago}, 1923 — «Primeras revistas deportivas en Chile (1889-1948)»\n[27] publicar {sujeto: Neftalí Agrella, sujeto: Pablo Garrido, objeto: revista Nguillatun, en: Valparaíso}, 6 dic 1924 — «Revistas y publicaciones de las vanguardias chilenas (1920-1938)»\n[28] publicar {objeto: Dínamo, en: Concepción}, 1 ene 1925 ×2 — «Pablo de Rokha (1894-1968)» · «Revistas y publicaciones de las vanguardias chilenas (1920-1938)»\n[29] publicar {objeto: Dínamo}, 2 feb 1925 ×2 — «Pablo de Rokha (1894-1968)» · «Revistas y publicaciones de las vanguardias chilenas (1920-1938)»\n[30] publicar {sujeto: grupo Ariel, objeto: Ariel}, jun 1925 — «Revistas y publicaciones de las vanguardias chilenas (1920-1938)»\n[31] publicar {sujeto: grupo Ariel, objeto: Ariel, en: Santiago}, jun 1925 — «Revistas y publicaciones de las vanguardias chilenas (1920-1938)»\n[32] publicar {objeto: Alí Baba}, jul 1925 — «Revistas y publicaciones de las vanguardias chilenas (1920-1938)»\n[33] publicar {sujeto: revista Claridad, objeto: Galope muerto}, 1925 — «Pablo Neruda (1904-1973)»\n[34] publicar {sujeto: editorial Nascimento, objeto: Tentativa del hombre infinito}, 1925 — «Pablo Neruda (1904-1973)»\n[35] publicar {objeto: Dínamo, en: Concepción}, 1925 — «Revistas y publicaciones de las vanguardias chilenas (1920-1938)»\n[36] publicar {objeto: Andamios, de: Nuevos Rumbos, al alero de: Asociación General de Profesores de Chile}, 1925 — «Revistas y publicaciones de las vanguardias chilenas (1920-1938)»\n[37] publicar {sujeto: Rosamel del Valle, objeto: «textos», con: Iván Petrov, en: Ariel}, 1925 — «Rosamel del Valle (1901-1965)»\n[38] fundar {sujeto: Rosamel del Valle, sujeto: Juan Florit, sujeto: Gerardo Moraga Bustamante, sujeto: Homero Arce, objeto: Ariel}, 1925 — «Rosamel del Valle (1901-1965)»\n[39] fundar {sujeto: Enrique Bunster Tagle, objeto: Match}, 1925–1929 — «Literatura chilena y deportes»\n[40] publicar {sujeto: revista Zig-Zag, objeto: El palacio de los libros}, 25 sep 1926 — «Carlos Silva Cruz (1872-1945)»\n[41] publicar {sujeto: revista Atenea, objeto: Dolencia, objeto: Tormentas}, 1926 — «Pablo Neruda (1904-1973)»\n[42] publicar una traducción {sujeto: revista Claridad, de: Pablo Neruda, sobre: Los cuadernos de Malte Laurids Brigge, de: R. M. Rilke}, 1926 — «Pablo Neruda (1904-1973)»\n[43] publicar {sujeto: editorial Nascimento, objeto: Crepusculario}, 1926 — «Pablo Neruda (1904-1973)»\n[44] publicar {sujeto: editorial Nascimento, objeto: Anillos, objeto: El habitante y su esperanza}, 1926 — «Pablo Neruda (1904-1973)»\n[45] fundar {sujeto: Roque Esteban Scarpa, objeto: revista Germinal}, 1926 — «Roque Esteban Scarpa (1914-1995)»\n[46] crear {sujeto: Roque Esteban Scarpa, objeto: El sol de medianoche, objeto: El imparcial}, 1926 — «Roque Esteban Scarpa (1914-1995)»\n[47] publicar {objeto: Andarivel}, may 1927 — «Revistas y publicaciones de las vanguardias chilenas (1920-1938)»\n[48] publicar {sujeto: Sucesos, objeto: Un grupo de degenerados sorprendidos en Valparaíso}, 1927 — «Discursos sobre la homosexualidad en Chile (1875-1999)»\n[49] publicar {sujeto: Carlos Hermosilla Álvarez, objeto: «sus grabados», en: revista literaria Litoral, en: Valparaíso}, 1927 — «Grabado Chileno Contemporáneo»\n[50] publicar {sujeto: Luis Durand, en: revista Zig-Zag}, 1927 — «Luis Durand (1895-1954)»\n[51] publicar {objeto: Amor que nunca engaña, en: revista Zig-Zag}, 1927 — «Luis Durand (1895-1954)»\n[52] publicar {sujeto: Manuel Rojas, objeto: Tonada del transeúnte}, 1927 — «Manuel Rojas (1896-1973)»\n[53] publicar {objeto: Andarivel}, 1927 — «Revistas y publicaciones de las vanguardias chilenas (1920-1938)»\n[54] publicar {objeto: El castellano de nuestros deportistas (football-balompié), en: Revista Studium}, 1927 — «Rodolfo Oroz Scheibe (1895-1997)»\n[55] publicar {sujeto: Pedro Plonka, sujeto: Salvador Reyes, sujeto: Julio Walton Hesse, en: revista literaria Litoral}, 1927–1928 — «Revistas y publicaciones de las vanguardias chilenas (1920-1938)»\n[56] publicar la traducción {sujeto: María Monvel, de: \"Soneto\", de: Félix Arvers}, 1927–1931 — «Para todos (1927-1931)»\n[57] fundar {sujeto: Enrique Bunster Tagle, objeto: Match}, 1928 ×2 — «Enrique Bunster Tagle (1912-1976)»\n[58] crear {sujeto: «el comité editorial», objeto: revista Letras}, 1928 — «Manuel Eduardo Hübner Richardson (1905-1988)»\n[59] publicar {objeto: Match, en: Santiago}, 1928 — «Primeras revistas deportivas en Chile (1889-1948)»\n[60] crear {sujeto: Tomás Lago, objeto: Revista de Educación}, 1928 — «Tomás Lago Pinto (1903-1975)»\n[61] crear {sujeto: Imaginismo, objeto: revista Letras, junto a: criollismo}, 1928–1929 — «Imaginismo»\n[62] fundar {sujeto: Pablo Garrido, sujeto: Atilio Macchiavello Varas, objeto: Acronal, en: Antofagasta}, 1928–1929 — «Revistas y publicaciones de las vanguardias chilenas (1920-1938)»\n[63] publicar {sujeto: César Vallejo, sujeto: José María Eguren, sujeto: Martín Adán, sujeto: Emilio Adolfo Westphalen, en: revista Gong}, 1928–1929 — «Revistas y publicaciones de las vanguardias chilenas (1920-1938)»\n[64] publicar {objeto: revista El Chuncho, en: Puente Alto}, desde 1928 — «Puente Alto (1892-1960)»\n[65] fundar {sujeto: Oreste Plath, objeto: revista Gong, en: Valparaíso}, ago 1929 — «Oreste Plath (1907-1996)»\n[66] publicar {objeto: Acronal, en: Antofagasta}, nov 1929 — «Revistas y publicaciones de las vanguardias chilenas (1920-1938)»\n[67] fundar {sujeto: Oreste Plath, con: Jacobo Danke, objeto: revista Gong, en: Valparaíso}, 1929 — «Oreste Plath (1907-1996)»\n[68] publicar {sujeto: Oreste Plath, objeto: Poemario}, 1929 — «Oreste Plath (1907-1996)»\n[69] crear {sujeto: Centros de Alumnos del Conservatorio Nacional de Música, objeto: Revista Musical}, 1929 — «Publicaciones periódicas sobre música en Chile (1852-2000)»\n[70] fundar {sujeto: Tomás Lago, objeto: Revista de Educación}, 1929 — «Tomás Lago Pinto (1903-1975)»\nOtras afirmaciones de las mismas entidades, como contexto (1 de 75):\n[71] publicar {objeto: «un homenaje», a: José Domingo Gómez Rojas}, nov 1920 — «Juventud (1911-1951)»",
+ "answer": "En la década de 1920 se fundaron, entre otras, las siguientes revistas: Claridad, fundada en octubre de 1920 por Alberto Rojas Jiménez, Raúl Silva Castro y Rafael Yépez [3]; Babel, en Buenos Aires, en abril de 1921 [9]; Chile Magazine, en 1921 [12]; Nuevos Rumbos, por Carlos Sepúlveda Leyton desde 1921 [14]; Los Sports, en 1923 [23]; Ariel, en 1925, por Rosamel del Valle, Juan Florit, Gerardo Moraga Bustamante y Homero Arce [38]; Match, por Enrique Bunster Tagle en 1925–1929 y también en 1928 [39][57]; revista Germinal, por Roque Esteban Scarpa en 1926 [45]; revista Letras, creada en 1928 por «el comité editorial» [58][61]; Acronal, en Antofagasta, por Pablo Garrido y Atilio Macchiavello Varas en 1928–1929 [62]; Revista de Educación, por Tomás Lago en 1929 [70]; y revista Gong, en Valparaíso, por Oreste Plath con Jacobo Danke en 1929 [65][67]. El grafo registra 74 afirmaciones de 36 minisitios sobre publicaciones de revistas en ese período [C1].",
+ "in_graph": true,
+ "check": {
+  "text": "En la década de 1920 se fundaron, entre otras, las siguientes revistas: Claridad, fundada en octubre de 1920 por Alberto Rojas Jiménez, Raúl Silva Castro y Rafael Yépez [3]; Babel, en Buenos Aires, en abril de 1921 [9]; Chile Magazine, en 1921 [12]; Nuevos Rumbos, por Carlos Sepúlveda Leyton desde 1921 [14]; Los Sports, en 1923 [23]; Ariel, en 1925, por Rosamel del Valle, Juan Florit, Gerardo Moraga Bustamante y Homero Arce [38]; Match, por Enrique Bunster Tagle en 1925–1929 y también en 1928 [39][57]; revista Germinal, por Roque Esteban Scarpa en 1926 [45]; revista Letras, creada en 1928 por «el comité editorial» [58][61]; Acronal, en Antofagasta, por Pablo Garrido y Atilio Macchiavello Varas en 1928–1929 [62]; Revista de Educación, por Tomás Lago en 1929 [70]; y revista Gong, en Valparaíso, por Oreste Plath con Jacobo Danke en 1929 [65][67]. El grafo registra 74 afirmaciones de 36 minisitios sobre publicaciones de revistas en ese período [C1].",
+  "sentences": [
+   {
+    "text": "En la década de 1920 se fundaron, entre otras, las siguientes revistas: Claridad, fundada en octubre de 1920 por Alberto Rojas Jiménez, Raúl Silva Castro y Rafael Yépez [3]; Babel, en Buenos Aires, en abril de 1921 [9]; Chile Magazine, en 1921 [12]; Nuevos Rumbos, por Carlos Sepúlveda Leyton desde 1921 [14]; Los Sports, en 1923 [23]; Ariel, en 1925, por Rosamel del Valle, Juan Florit, Gerardo Moraga Bustamante y Homero Arce [38]; Match, por Enrique Bunster Tagle en 1925–1929 y también en 1928 [39][57]; revista Germinal, por Roque Esteban Scarpa en 1926 [45]; revista Letras, creada en 1928 por «el comité editorial» [58][61]; Acronal, en Antofagasta, por Pablo Garrido y Atilio Macchiavello Varas en 1928–1929 [62]; Revista de Educación, por Tomás Lago en 1929 [70]; y revista Gong, en Valparaíso, por Oreste Plath con Jacobo Danke en 1929 [65][67].",
+    "cites": [
+     3,
+     9,
+     12,
+     14,
+     23,
+     38,
+     39,
+     57,
+     45,
+     58,
+     61,
+     62,
+     70,
+     65,
+     67
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "El grafo registra 74 afirmaciones de 36 minisitios sobre publicaciones de revistas en ese período [C1].",
+    "cites": [],
+    "queries": [
+     "C1"
+    ],
+    "flags": []
+   }
+  ],
+  "cited": [
+   3,
+   9,
+   12,
+   14,
+   23,
+   38,
+   39,
+   57,
+   45,
+   58,
+   61,
+   62,
+   70,
+   65,
+   67
+  ],
+  "queries_cited": [
+   "C1"
+  ],
+  "dropped": [],
+  "unsupported": 0,
+  "unknown_words": []
+ },
+ "rows": [
+  {
+   "n": 1,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_9f2650331cc2"
+   ],
+   "notation": "publicar {sujeto: Revista Chilena, objeto: Una encuesta sobre el sufragio femenino}, may 1920",
+   "sources": [
+    "El sufragio de las mujeres en Chile (1865-1952)"
+   ],
+   "sentences": [
+    "1920\nMayo. La Revista Chilena publica \"Una encuesta sobre el sufragio femenino\"."
+   ],
+   "statement": {
+    "id": "s_9f2650331cc2",
+    "tier": "periodo",
+    "predicate": "publicar",
+    "predicate_text": "publica",
+    "canonical": "p_6dcdad719fe7",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_ef19420fb916",
+      "as": "Revista Chilena"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_a194b975dd04",
+      "as": "Una encuesta sobre el sufragio femenino"
+     }
+    ],
+    "time": {
+     "value": "1920-05",
+     "kind": "date",
+     "start": "1920-05-01",
+     "end": "1920-05-31",
+     "explicit": true
+    },
+    "stem": "El sufragio de las mujeres en Chile (1865-1952)",
+    "title": "El sufragio de las mujeres en Chile (1865-1952)",
+    "part": "cronologia",
+    "unit": 20,
+    "char_start": 624,
+    "char_end": 704,
+    "sentence": "1920\nMayo. La Revista Chilena publica \"Una encuesta sobre el sufragio femenino\".",
+    "level": 0
+   }
+  },
+  {
+   "n": 2,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_dc01ca50a560"
+   ],
+   "notation": "publicar {sujeto: Revista Chilena, objeto: Una encuesta sobre el sufragio femenino}, may 1920",
+   "sources": [
+    "Revista Chilena (1917-1930)"
+   ],
+   "sentences": [
+    "1920\nLa Revista Chilena publica \"Una encuesta sobre el sufragio femenino\" (mayo de 1920), catorce años antes de la aprobación del derecho a voto femenino para las elecciones municipales de 1934."
+   ],
+   "statement": {
+    "id": "s_dc01ca50a560",
+    "tier": "periodo",
+    "predicate": "publicar",
+    "predicate_text": "publica",
+    "canonical": "p_6dcdad719fe7",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_2c2ce97e2501",
+      "as": "Revista Chilena"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_a194b975dd04",
+      "as": "Una encuesta sobre el sufragio femenino"
+     }
+    ],
+    "time": {
+     "value": "1920-05",
+     "kind": "date",
+     "start": "1920-05-01",
+     "end": "1920-05-31",
+     "explicit": true
+    },
+    "stem": "Revista Chilena (1917-1930)",
+    "title": "Revista Chilena (1917-1930)",
+    "part": "cronologia",
+    "unit": 21,
+    "char_start": 654,
+    "char_end": 848,
+    "sentence": "1920\nLa Revista Chilena publica \"Una encuesta sobre el sufragio femenino\" (mayo de 1920), catorce años antes de la aprobación del derecho a voto femenino para las elecciones municipales de 1934.",
+    "level": 0
+   }
+  },
+  {
+   "n": 3,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_cbf3fdf465f5"
+   ],
+   "notation": "fundar {sujeto: Alberto Rojas Jiménez, sujeto: Raúl Silva Castro, sujeto: Rafael Yépez, objeto: revista Claridad}, oct 1920",
+   "sources": [
+    "Claridad (1920-1932)"
+   ],
+   "sentences": [
+    "La revista Claridad fue el órgano de la Federación de Estudiantes de Chile y el medio de la llamada \"generación del veinte\", fundada por Alberto Rojas Jiménez (1900-1934), Raúl Silva Castro (1903-1970) y el ecuatoriano Rafael Yépez, en octubre de 1920."
+   ],
+   "statement": {
+    "id": "s_cbf3fdf465f5",
+    "tier": "periodo",
+    "predicate": "fundar",
+    "predicate_text": "fundada",
+    "canonical": "p_8aec4aa679d2",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_72cb76872c53",
+      "as": "Alberto Rojas Jiménez"
+     },
+     {
+      "role": "sujeto",
+      "entity": "e_c11943a8781d",
+      "as": "Raúl Silva Castro"
+     },
+     {
+      "role": "sujeto",
+      "entity": "e_1b8be707d439",
+      "as": "Rafael Yépez"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_aa6b8e761269",
+      "as": "Claridad"
+     }
+    ],
+    "time": {
+     "value": "1920-10",
+     "kind": "date",
+     "start": "1920-10-01",
+     "end": "1920-10-31",
+     "explicit": true
+    },
+    "stem": "Claridad (1920-1932)",
+    "title": "Claridad (1920-1932)",
+    "part": "presentacion",
+    "unit": 0,
+    "char_start": 0,
+    "char_end": 252,
+    "sentence": "La revista Claridad fue el órgano de la Federación de Estudiantes de Chile y el medio de la llamada \"generación del veinte\", fundada por Alberto Rojas Jiménez (1900-1934), Raúl Silva Castro (1903-1970) y el ecuatoriano Rafael Yépez, en octubre de 1920.",
+    "level": 0
+   }
+  },
+  {
+   "n": 4,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_91cbe569d968",
+    "s_3d27065b1307"
+   ],
+   "notation": "publicar {objeto: revista Claridad}, 13 nov 1920",
+   "sources": [
+    "Claridad (1920-1932)",
+    "Revistas y publicaciones de las vanguardias chilenas (1920-1938)"
+   ],
+   "sentences": [
+    "1920\n13 de noviembre. Se publica el sexto número de la revista Claridad, en el que aparece el \"Primer manifiesto Agú\", firmado por Juan Marín y Zain Guimel, seudónimos de Martín Bunster y Alberto Rojas Jiménez, respectivamente.",
+    "1920\n13 de noviembre. Se publica el sexto número de la revista Claridad, en el que aparece el \"Primer manifiesto Agú\", firmado por Juan Marín y Zain Guimel, seudónimos de Martín Bunster y Alberto Rojas Jiménez, respectivamente."
+   ],
+   "statement": {
+    "id": "s_91cbe569d968",
+    "tier": "periodo",
+    "predicate": "publicar",
+    "predicate_text": "Se publica",
+    "canonical": "p_6dcdad719fe7",
+    "args": [
+     {
+      "role": "objeto",
+      "entity": "e_aa6b8e761269",
+      "as": "Claridad"
+     }
+    ],
+    "time": {
+     "value": "1920-11-13",
+     "kind": "date",
+     "start": "1920-11-13",
+     "end": "1920-11-13",
+     "explicit": true
+    },
+    "stem": "Claridad (1920-1932)",
+    "title": "Claridad (1920-1932)",
+    "part": "cronologia",
+    "unit": 33,
+    "char_start": 1810,
+    "char_end": 2037,
+    "sentence": "1920\n13 de noviembre. Se publica el sexto número de la revista Claridad, en el que aparece el \"Primer manifiesto Agú\", firmado por Juan Marín y Zain Guimel, seudónimos de Martín Bunster y Alberto Rojas Jiménez, respectivamente.",
+    "level": 0
+   }
+  },
+  {
+   "n": 5,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_7b1cbd546898"
+   ],
+   "notation": "publicar {sujeto: Juan Guzmán Cruchaga, objeto: \"La voz de seda\", objeto: Canción}, 1920",
+   "sources": [
+    "Juan Guzmán Cruchaga (1895-1979)"
+   ],
+   "sentences": [
+    "1919\nPublica su segundo poemario, La mirada inmóvil, y colabora periódicamente en la revista Zig-Zag publicando textos como \"La voz de seda\" y \"Canción\" en 1920"
+   ],
+   "statement": {
+    "id": "s_7b1cbd546898",
+    "tier": "periodo",
+    "predicate": "publicar",
+    "predicate_text": "publicando",
+    "canonical": "p_6dcdad719fe7",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_d5af45044b0a",
+      "as": "Juan Guzmán Cruchaga"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_52ab8fd35807",
+      "as": "\"La voz de seda\""
+     },
+     {
+      "role": "objeto",
+      "entity": "e_5aa0c6687248",
+      "as": "Canción"
+     }
+    ],
+    "time": {
+     "value": "1920",
+     "kind": "year",
+     "start": "1920-01-01",
+     "end": "1920-12-31",
+     "explicit": true
+    },
+    "stem": "Juan Guzmán Cruchaga (1895-1979)",
+    "title": "Juan Guzmán Cruchaga (1895-1979)",
+    "part": "cronologia",
+    "unit": 26,
+    "char_start": 232,
+    "char_end": 392,
+    "sentence": "1919\nPublica su segundo poemario, La mirada inmóvil, y colabora periódicamente en la revista Zig-Zag publicando textos como \"La voz de seda\" y \"Canción\" en 1920",
+    "level": 0
+   }
+  },
+  {
+   "n": 6,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_a9c0995bb09c"
+   ],
+   "notation": "publicar {sujeto: Pablo de Rokha, objeto: El folletín del Diablo, en: revista Claridad}, 1920",
+   "sources": [
+    "Pablo de Rokha (1894-1968)"
+   ],
+   "sentences": [
+    "1920\nDirige la revista Numen y publica su segundo libro, El folletín del diablo, en la revista Claridad"
+   ],
+   "statement": {
+    "id": "s_a9c0995bb09c",
+    "tier": "periodo",
+    "predicate": "publicar",
+    "predicate_text": "publica",
+    "canonical": "p_6dcdad719fe7",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_de53e1737b4e",
+      "as": "Carlos Díaz Loyola"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_083c48d7e213",
+      "as": "El folletín del Diablo"
+     },
+     {
+      "role": "en",
+      "entity": "e_aa6b8e761269",
+      "as": "Claridad"
+     }
+    ],
+    "time": {
+     "value": "1920",
+     "kind": "year",
+     "start": "1920-01-01",
+     "end": "1920-12-31",
+     "explicit": true
+    },
+    "stem": "Pablo de Rokha (1894-1968)",
+    "title": "Pablo de Rokha (1894-1968)",
+    "part": "cronologia",
+    "unit": 33,
+    "char_start": 667,
+    "char_end": 770,
+    "sentence": "1920\nDirige la revista Numen y publica su segundo libro, El folletín del diablo, en la revista Claridad",
+    "level": 0
+   }
+  },
+  {
+   "n": 7,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_c28c0bcf03f7"
+   ],
+   "notation": "publicar {objeto: Deportes y Deportistas, en: Santiago, de: El Mercurio}, 1920",
+   "sources": [
+    "Primeras revistas deportivas en Chile (1889-1948)"
+   ],
+   "sentences": [
+    "1920\nSe publica en Santiago la revista-suplemento Deportes y Deportistas de El Mercurio."
+   ],
+   "statement": {
+    "id": "s_c28c0bcf03f7",
+    "tier": "periodo",
+    "predicate": "publicar",
+    "predicate_text": "Se publica",
+    "canonical": "p_6dcdad719fe7",
+    "args": [
+     {
+      "role": "objeto",
+      "entity": "e_d17bafc65e82",
+      "as": "Deportes y Deportistas"
+     },
+     {
+      "role": "en",
+      "entity": "e_6e4a5777d55e",
+      "as": "Santiago"
+     },
+     {
+      "role": "de",
+      "entity": "e_66ba32b03267",
+      "as": "El Mercurio"
+     }
+    ],
+    "time": {
+     "value": "1920",
+     "kind": "year",
+     "start": "1920-01-01",
+     "end": "1920-12-31",
+     "explicit": true
+    },
+    "stem": "Primeras revistas deportivas en Chile (1889-1948)",
+    "title": "Primeras revistas deportivas en Chile (1889-1948)",
+    "part": "cronologia",
+    "unit": 29,
+    "char_start": 1006,
+    "char_end": 1094,
+    "sentence": "1920\nSe publica en Santiago la revista-suplemento Deportes y Deportistas de El Mercurio.",
+    "level": 0
+   }
+  },
+  {
+   "n": 8,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_18da0009d899"
+   ],
+   "notation": "publicar {sujeto: Luis Orrego Luco, objeto: Rubén Darío en Chile, en: Pacífico Magazine}, ene 1921",
+   "sources": [
+    "Rubén Darío en Chile (1886-1889)"
+   ],
+   "sentences": [
+    "1912\n30 de julio. Rubén Darío escribe una carta a Luis Orrego Luco, donde expresa su añoranza por Chile. Esta misiva aparece reproducida en el artículo \"Rubén Darío en Chile\" que Orrego Luco publicó en la revista Pacífico Magazine, en enero de 1921."
+   ],
+   "statement": {
+    "id": "s_18da0009d899",
+    "tier": "periodo",
+    "predicate": "publicar",
+    "predicate_text": "publicó",
+    "canonical": "p_6dcdad719fe7",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_d57f71d22381",
+      "as": "Luis Orrego Luco"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_b9a10d868d6c",
+      "as": "Rubén Darío en Chile"
+     },
+     {
+      "role": "en",
+      "entity": "e_ff517d68dcce",
+      "as": "Pacífico Magazine"
+     }
+    ],
+    "time": {
+     "value": "1921-01",
+     "kind": "date",
+     "start": "1921-01-01",
+     "end": "1921-01-31",
+     "explicit": true
+    },
+    "stem": "Rubén Darío en Chile (1886-1889)",
+    "title": "Rubén Darío en Chile (1886-1889)",
+    "part": "cronologia",
+    "unit": 36,
+    "char_start": 1841,
+    "char_end": 2090,
+    "sentence": "1912\n30 de julio. Rubén Darío escribe una carta a Luis Orrego Luco, donde expresa su añoranza por Chile. Esta misiva aparece reproducida en el artículo \"Rubén Darío en Chile\" que Orrego Luco publicó en la revista Pacífico Magazine, en enero de 1921.",
+    "level": 0
+   }
+  },
+  {
+   "n": 9,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_ca794eef603f"
+   ],
+   "notation": "fundar {objeto: revista Babel, en: Buenos Aires}, abr 1921",
+   "sources": [
+    "Babel (1921-1951)"
+   ],
+   "sentences": [
+    "1921\nAbril. Se funda la revista Babel en Buenos Aires"
+   ],
+   "statement": {
+    "id": "s_ca794eef603f",
+    "tier": "periodo",
+    "predicate": "fundar",
+    "predicate_text": "Se funda",
+    "canonical": "p_8aec4aa679d2",
+    "args": [
+     {
+      "role": "objeto",
+      "entity": "e_0ee4da4e7020",
+      "as": "revista Babel"
+     },
+     {
+      "role": "en",
+      "entity": "e_f15041a96e7b",
+      "as": "Buenos Aires"
+     }
+    ],
+    "time": {
+     "value": "1921-04",
+     "kind": "date",
+     "start": "1921-04-01",
+     "end": "1921-04-30",
+     "explicit": true
+    },
+    "stem": "Babel (1921-1951)",
+    "title": "Babel (1921-1951)",
+    "part": "cronologia",
+    "unit": 11,
+    "char_start": 0,
+    "char_end": 53,
+    "sentence": "1921\nAbril. Se funda la revista Babel en Buenos Aires",
+    "level": 0
+   }
+  },
+  {
+   "n": 10,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_61b507281d7f"
+   ],
+   "notation": "publicar el tomo III {sujeto: Sociedad Chilena de Historia y Geografía, en: Sociedad Chilena de Historia y Geografía, de: Bibliografía Chilena, de: Luis Montt Montt}, 1921",
+   "sources": [
+    "Luis Montt Montt (1848-1909)"
+   ],
+   "sentences": [
+    "1921\nLa Sociedad Chilena de Historia y Geografía publica en su revista el tomo III de la Bibliografía Chilena de Luis Montt."
+   ],
+   "statement": {
+    "id": "s_61b507281d7f",
+    "tier": "periodo",
+    "predicate": "publicar el tomo III",
+    "predicate_text": "publica",
+    "canonical": "p_f1f837d9489a",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_2a377275eb64",
+      "as": "Sociedad Chilena de Historia y Geografía"
+     },
+     {
+      "role": "en",
+      "entity": "e_2a377275eb64",
+      "as": "Sociedad Chilena de Historia y Geografía"
+     },
+     {
+      "role": "de",
+      "entity": "e_458d8357fe0e",
+      "as": "Bibliografía Chilena"
+     },
+     {
+      "role": "de",
+      "entity": "e_4e6180d03b04",
+      "as": "Luis Montt Montt"
+     }
+    ],
+    "time": {
+     "value": "1921",
+     "kind": "year",
+     "start": "1921-01-01",
+     "end": "1921-12-31",
+     "explicit": true
+    },
+    "stem": "Luis Montt Montt (1848-1909)",
+    "title": "Luis Montt Montt (1848-1909)",
+    "part": "cronologia",
+    "unit": 57,
+    "char_start": 4677,
+    "char_end": 4801,
+    "sentence": "1921\nLa Sociedad Chilena de Historia y Geografía publica en su revista el tomo III de la Bibliografía Chilena de Luis Montt.",
+    "level": 0
+   }
+  },
+  {
+   "n": 11,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_10c66783c76f"
+   ],
+   "notation": "publicar {objeto: Canción de la fiesta, en: revista Juventud}, 1921",
+   "sources": [
+    "Pablo Neruda (1904-1973)"
+   ],
+   "sentences": [
+    "1921\nMarzo. Se traslada a Santiago para iniciar la carrera de profesor de francés en el Instituto Pedagógico de la Universidad de Chile. Se instala en una pensión de la calle Maruri Nº 513. En este período inicia un idilio con Albertina Azócar, compañera del Instituto Pedagógico. El 14 de octubre obtiene el primer premio en el concurso de la Federación de Estudiantes de Chile con su poema \"La canción de la fiesta\", dicho poema se publica en la revista Juventud, órgano oficial de la Federación"
+   ],
+   "statement": {
+    "id": "s_10c66783c76f",
+    "tier": "periodo",
+    "predicate": "publicar",
+    "predicate_text": "se publica en la revista Juventud",
+    "canonical": "p_6dcdad719fe7",
+    "args": [
+     {
+      "role": "objeto",
+      "entity": "e_cde67f6c04f8",
+      "as": "La Canción de la Fiesta"
+     },
+     {
+      "role": "en",
+      "entity": "e_80ff9611fc00",
+      "as": "revista Juventud"
+     }
+    ],
+    "time": {
+     "value": "1921",
+     "kind": "year",
+     "start": "1921-01-01",
+     "end": "1921-12-31",
+     "explicit": true
+    },
+    "stem": "Pablo Neruda (1904-1973)",
+    "title": "Pablo Neruda (1904-1973)",
+    "part": "cronologia",
+    "unit": 42,
+    "char_start": 2484,
+    "char_end": 2981,
+    "sentence": "1921\nMarzo. Se traslada a Santiago para iniciar la carrera de profesor de francés en el Instituto Pedagógico de la Universidad de Chile. Se instala en una pensión de la calle Maruri Nº 513. En este período inicia un idilio con Albertina Azócar, compañera del Instituto Pedagógico. El 14 de octubre obtiene el primer premio en el concurso de la Federación de Estudiantes de Chile con su poema \"La canción de la fiesta\", dicho poema se publica en la revista Juventud, órgano oficial de la Federación",
+    "level": 0
+   }
+  },
+  {
+   "n": 12,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_c1d4f2ee8cde"
+   ],
+   "notation": "fundar {objeto: Chile Magazine}, 1921",
+   "sources": [
+    "Revista Zig-Zag (1905-1964)"
+   ],
+   "sentences": [
+    "1921\nSe funda la revista Chile Magazine."
+   ],
+   "statement": {
+    "id": "s_c1d4f2ee8cde",
+    "tier": "periodo",
+    "predicate": "fundar",
+    "predicate_text": "Se funda",
+    "canonical": "p_8aec4aa679d2",
+    "args": [
+     {
+      "role": "objeto",
+      "entity": "e_2a8df440a7f8",
+      "as": "revista Chile Magazine"
+     }
+    ],
+    "time": {
+     "value": "1921",
+     "kind": "year",
+     "start": "1921-01-01",
+     "end": "1921-12-31",
+     "explicit": true
+    },
+    "stem": "Revista Zig-Zag (1905-1964)",
+    "title": "Revista Zig-Zag (1905-1964)",
+    "part": "cronologia",
+    "unit": 28,
+    "char_start": 425,
+    "char_end": 465,
+    "sentence": "1921\nSe funda la revista Chile Magazine.",
+    "level": 0
+   }
+  },
+  {
+   "n": 13,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_f0b22aa75f5d"
+   ],
+   "notation": "publicar {sujeto: Alberto Rojas Jiménez, sujeto: Martín Bunster, objeto: poema \"Primer manifiesto Agú\", en: revista Claridad}, 1921",
+   "sources": [
+    "Vanguardias chilenas"
+   ],
+   "sentences": [
+    "1921\nAlberto Rojas Jiménez y Martín Bunster publican el \"Primer Manifiesto Agú\" en la revista Claridad"
+   ],
+   "statement": {
+    "id": "s_f0b22aa75f5d",
+    "tier": "periodo",
+    "predicate": "publicar",
+    "predicate_text": "publican",
+    "canonical": "p_6dcdad719fe7",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_72cb76872c53",
+      "as": "Alberto Rojas Jiménez"
+     },
+     {
+      "role": "sujeto",
+      "entity": "e_ba5cbc33cd1b",
+      "as": "Martín Bunster"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_2792830be505",
+      "as": "Primer Manifiesto Agú"
+     },
+     {
+      "role": "en",
+      "entity": "e_aa6b8e761269",
+      "as": "revista Claridad"
+     }
+    ],
+    "time": {
+     "value": "1921",
+     "kind": "year",
+     "start": "1921-01-01",
+     "end": "1921-12-31",
+     "explicit": true
+    },
+    "stem": "Vanguardias chilenas",
+    "title": "Vanguardias chilenas",
+    "part": "cronologia",
+    "unit": 20,
+    "char_start": 139,
+    "char_end": 241,
+    "sentence": "1921\nAlberto Rojas Jiménez y Martín Bunster publican el \"Primer Manifiesto Agú\" en la revista Claridad",
+    "level": 0
+   }
+  },
+  {
+   "n": 14,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_3d4c4cdc52da"
+   ],
+   "notation": "fundar {sujeto: Carlos Sepúlveda Leyton, objeto: Nuevos Rumbos}, desde 1921",
+   "sources": [
+    "Carlos Sepúlveda Leyton (1895-1941)"
+   ],
+   "sentences": [
+    "Allí fundó la revista Nuevos Rumbos, editada por los profesores de la ciudad."
+   ],
+   "statement": {
+    "id": "s_3d4c4cdc52da",
+    "tier": "periodo",
+    "predicate": "fundar",
+    "predicate_text": "fundó",
+    "canonical": "p_8aec4aa679d2",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_bfec94f1d3b7",
+      "as": "Carlos Sepúlveda Leyton"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_15a4287b2779",
+      "as": "Nuevos Rumbos"
+     }
+    ],
+    "time": {
+     "value": "1921/..",
+     "kind": "period",
+     "start": "1921-01-01",
+     "end": null,
+     "explicit": false
+    },
+    "stem": "Carlos Sepúlveda Leyton (1895-1941)",
+    "title": "Carlos Sepúlveda Leyton (1895-1941)",
+    "part": "presentacion",
+    "unit": 3,
+    "char_start": 333,
+    "char_end": 410,
+    "sentence": "Allí fundó la revista Nuevos Rumbos, editada por los profesores de la ciudad.",
+    "level": 0
+   }
+  },
+  {
+   "n": 15,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_3c6b6e0f4d14"
+   ],
+   "notation": "publicar {sujeto: revista Los Tiempos, objeto: «un número dedicado a la poesía joven», en: Montevideo}, oct 1922",
+   "sources": [
+    "Pablo Neruda (1904-1973)"
+   ],
+   "sentences": [
+    "1922\nColabora en la revista Claridad, órgano publicitario oficial de la Federación de Estudiantes. En octubre de ese año, la revista Los Tiempos, de Montevideo, publica un número dedicado a la poesía joven: entre los poetas antologados figura Pablo Neruda"
+   ],
+   "statement": {
+    "id": "s_3c6b6e0f4d14",
+    "tier": "periodo",
+    "predicate": "publicar",
+    "predicate_text": "la revista Los Tiempos, de Montevideo, publica un número dedicado a la poesía joven",
+    "canonical": "p_6dcdad719fe7",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_809de7fb62e2",
+      "as": "revista Los Tiempos"
+     },
+     {
+      "role": "objeto",
+      "literal": "un número dedicado a la poesía joven"
+     },
+     {
+      "role": "en",
+      "entity": "e_7e4320f1dd1d",
+      "as": "Montevideo"
+     }
+    ],
+    "time": {
+     "value": "1922-10",
+     "kind": "date",
+     "start": "1922-10-01",
+     "end": "1922-10-31",
+     "explicit": true
+    },
+    "stem": "Pablo Neruda (1904-1973)",
+    "title": "Pablo Neruda (1904-1973)",
+    "part": "cronologia",
+    "unit": 43,
+    "char_start": 2983,
+    "char_end": 3238,
+    "sentence": "1922\nColabora en la revista Claridad, órgano publicitario oficial de la Federación de Estudiantes. En octubre de ese año, la revista Los Tiempos, de Montevideo, publica un número dedicado a la poesía joven: entre los poetas antologados figura Pablo Neruda",
+    "level": 0
+   }
+  },
+  {
+   "n": 16,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_4561be3dc87b"
+   ],
+   "notation": "publicar {sujeto: Armando Donoso, objeto: Don Enrique Matta Vial, en: Revista Chilena}, 1922",
+   "sources": [
+    "Armando Donoso Novoa (1886-1946)"
+   ],
+   "sentences": [
+    "1922\nArmando Donoso publica el texto \"Don Enrique Matta Vial\" en la Revista Chilena."
+   ],
+   "statement": {
+    "id": "s_4561be3dc87b",
+    "tier": "periodo",
+    "predicate": "publicar",
+    "predicate_text": "publica el texto \"Don Enrique Matta Vial\"",
+    "canonical": "p_6dcdad719fe7",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_3596df6ef48e",
+      "as": "Armando Donoso Novoa"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_b3fc27cb1f40",
+      "as": "Don Enrique Matta Vial"
+     },
+     {
+      "role": "en",
+      "entity": "e_2c2ce97e2501",
+      "as": "Revista Chilena"
+     }
+    ],
+    "time": {
+     "value": "1922",
+     "kind": "year",
+     "start": "1922-01-01",
+     "end": "1922-12-31",
+     "explicit": true
+    },
+    "stem": "Armando Donoso Novoa (1886-1946)",
+    "title": "Armando Donoso Novoa (1886-1946)",
+    "part": "cronologia",
+    "unit": 53,
+    "char_start": 4070,
+    "char_end": 4154,
+    "sentence": "1922\nArmando Donoso publica el texto \"Don Enrique Matta Vial\" en la Revista Chilena.",
+    "level": 0
+   }
+  },
+  {
+   "n": 17,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_eff5160d666c"
+   ],
+   "notation": "publicar {objeto: Deporte Serenense, en: La Serena}, 1922",
+   "sources": [
+    "Primeras revistas deportivas en Chile (1889-1948)"
+   ],
+   "sentences": [
+    "1922\nSe publica en La Serena la revista Deporte Serenense."
+   ],
+   "statement": {
+    "id": "s_eff5160d666c",
+    "tier": "periodo",
+    "predicate": "publicar",
+    "predicate_text": "Se publica",
+    "canonical": "p_6dcdad719fe7",
+    "args": [
+     {
+      "role": "objeto",
+      "entity": "e_7506fc702882",
+      "as": "Deporte Serenense"
+     },
+     {
+      "role": "en",
+      "entity": "e_7a10f790e22c",
+      "as": "La Serena"
+     }
+    ],
+    "time": {
+     "value": "1922",
+     "kind": "year",
+     "start": "1922-01-01",
+     "end": "1922-12-31",
+     "explicit": true
+    },
+    "stem": "Primeras revistas deportivas en Chile (1889-1948)",
+    "title": "Primeras revistas deportivas en Chile (1889-1948)",
+    "part": "cronologia",
+    "unit": 30,
+    "char_start": 1096,
+    "char_end": 1154,
+    "sentence": "1922\nSe publica en La Serena la revista Deporte Serenense.",
+    "level": 0
+   }
+  },
+  {
+   "n": 18,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_12963a6d4cff"
+   ],
+   "notation": "publicar {objeto: El Sol: revista ilustrada de actualidades, hípica y sportiva, en: Punta Arenas}, 1922",
+   "sources": [
+    "Primeras revistas deportivas en Chile (1889-1948)"
+   ],
+   "sentences": [
+    "1922\nSe publica en Punta Arenas El Sol: revista ilustrada de actualidades, hípica y sportiva."
+   ],
+   "statement": {
+    "id": "s_12963a6d4cff",
+    "tier": "periodo",
+    "predicate": "publicar",
+    "predicate_text": "Se publica",
+    "canonical": "p_6dcdad719fe7",
+    "args": [
+     {
+      "role": "objeto",
+      "entity": "e_9283054891ac",
+      "as": "El Sol: revista ilustrada de actualidades, hípica y sportiva"
+     },
+     {
+      "role": "en",
+      "entity": "e_0b342ce5cbd2",
+      "as": "Punta Arenas"
+     }
+    ],
+    "time": {
+     "value": "1922",
+     "kind": "year",
+     "start": "1922-01-01",
+     "end": "1922-12-31",
+     "explicit": true
+    },
+    "stem": "Primeras revistas deportivas en Chile (1889-1948)",
+    "title": "Primeras revistas deportivas en Chile (1889-1948)",
+    "part": "cronologia",
+    "unit": 31,
+    "char_start": 1156,
+    "char_end": 1249,
+    "sentence": "1922\nSe publica en Punta Arenas El Sol: revista ilustrada de actualidades, hípica y sportiva.",
+    "level": 0
+   }
+  },
+  {
+   "n": 19,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_10d86f2e6c0b"
+   ],
+   "notation": "publicar {sujeto: Hernán del Solar, objeto: \"El hombre gris\", en: revista Zig-Zag}, 26 may 1923",
+   "sources": [
+    "Hernán del Solar Aspillaga (1901-1985)"
+   ],
+   "sentences": [
+    "Posteriormente, en 1923, en la misma revista publicó su primer cuento, \"El hombre gris\", el cual apareció el 26 de mayo."
+   ],
+   "statement": {
+    "id": "s_10d86f2e6c0b",
+    "tier": "periodo",
+    "predicate": "publicar",
+    "predicate_text": "publicó",
+    "canonical": "p_6dcdad719fe7",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_dd307fb90724",
+      "as": "Hernán del Solar Aspillaga"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_06cf88a35f49",
+      "as": "\"El hombre gris\""
+     },
+     {
+      "role": "en",
+      "entity": "e_e9370598e263",
+      "as": "revista Zig-Zag"
+     }
+    ],
+    "time": {
+     "value": "1923-05-26",
+     "kind": "date",
+     "start": "1923-05-26",
+     "end": "1923-05-26",
+     "explicit": true
+    },
+    "stem": "Hernán del Solar Aspillaga (1901-1985)",
+    "title": "Hernán del Solar Aspillaga (1901-1985)",
+    "part": "presentacion",
+    "unit": 6,
+    "char_start": 936,
+    "char_end": 1056,
+    "sentence": "Posteriormente, en 1923, en la misma revista publicó su primer cuento, \"El hombre gris\", el cual apareció el 26 de mayo.",
+    "level": 0
+   }
+  },
+  {
+   "n": 20,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_4b5912ea4e58"
+   ],
+   "notation": "publicar {sujeto: Ediciones Claridad, objeto: Crepusculario}, ago 1923",
+   "sources": [
+    "Pablo Neruda (1904-1973)"
+   ],
+   "sentences": [
+    "1923\nAgosto. Aparece la primera edición de Crepusculario, publicada por Ediciones Claridad. La revista Dyonisos, publica cuatro de sus poemas. Algunas de estas poesías pasarán a formar parte de El hondero entusiasta, obra que se genera en este período y que ve la luz sólo en 1933. Ese mismo año colabora con numerosos poemas y trabajos de crítica para la revista Claridad, firmando estás últimas con el seudónimo de Sachka. Parte de este poemario, se incluye más tarde en Veinte poemas de amor y una canción desesperada. En Claridad publica \"Tristeza a la orilla de la noche\", cuyo título reemplaza por poema XX"
+   ],
+   "statement": {
+    "id": "s_4b5912ea4e58",
+    "tier": "periodo",
+    "predicate": "publicar",
+    "predicate_text": "publicada por Ediciones Claridad",
+    "canonical": "p_6dcdad719fe7",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_02a2990511e4",
+      "as": "Ediciones Claridad"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_282035d74272",
+      "as": "Crepusculario"
+     }
+    ],
+    "time": {
+     "value": "1923-08",
+     "kind": "date",
+     "start": "1923-08-01",
+     "end": "1923-08-31",
+     "explicit": true
+    },
+    "stem": "Pablo Neruda (1904-1973)",
+    "title": "Pablo Neruda (1904-1973)",
+    "part": "cronologia",
+    "unit": 44,
+    "char_start": 3240,
+    "char_end": 3852,
+    "sentence": "1923\nAgosto. Aparece la primera edición de Crepusculario, publicada por Ediciones Claridad. La revista Dyonisos, publica cuatro de sus poemas. Algunas de estas poesías pasarán a formar parte de El hondero entusiasta, obra que se genera en este período y que ve la luz sólo en 1933. Ese mismo año colabora con numerosos poemas y trabajos de crítica para la revista Claridad, firmando estás últimas con el seudónimo de Sachka. Parte de este poemario, se incluye más tarde en Veinte poemas de amor y una canción desesperada. En Claridad publica \"Tristeza a la orilla de la noche\", cuyo título reemplaza por poema XX",
+    "level": 0
+   }
+  },
+  {
+   "n": 21,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_9902254fe57e"
+   ],
+   "notation": "publicar {sujeto: revista Dyonisos, objeto: Pablo Neruda}, ago 1923",
+   "sources": [
+    "Pablo Neruda (1904-1973)"
+   ],
+   "sentences": [
+    "1923\nAgosto. Aparece la primera edición de Crepusculario, publicada por Ediciones Claridad. La revista Dyonisos, publica cuatro de sus poemas. Algunas de estas poesías pasarán a formar parte de El hondero entusiasta, obra que se genera en este período y que ve la luz sólo en 1933. Ese mismo año colabora con numerosos poemas y trabajos de crítica para la revista Claridad, firmando estás últimas con el seudónimo de Sachka. Parte de este poemario, se incluye más tarde en Veinte poemas de amor y una canción desesperada. En Claridad publica \"Tristeza a la orilla de la noche\", cuyo título reemplaza por poema XX"
+   ],
+   "statement": {
+    "id": "s_9902254fe57e",
+    "tier": "periodo",
+    "predicate": "publicar",
+    "predicate_text": "publica cuatro de sus poemas",
+    "canonical": "p_6dcdad719fe7",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_5b4c6be3fa6c",
+      "as": "revista Dyonisos"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_c6f79bb3d074",
+      "as": "Pablo Neruda"
+     }
+    ],
+    "time": {
+     "value": "1923-08",
+     "kind": "date",
+     "start": "1923-08-01",
+     "end": "1923-08-31",
+     "explicit": true
+    },
+    "stem": "Pablo Neruda (1904-1973)",
+    "title": "Pablo Neruda (1904-1973)",
+    "part": "cronologia",
+    "unit": 44,
+    "char_start": 3240,
+    "char_end": 3852,
+    "sentence": "1923\nAgosto. Aparece la primera edición de Crepusculario, publicada por Ediciones Claridad. La revista Dyonisos, publica cuatro de sus poemas. Algunas de estas poesías pasarán a formar parte de El hondero entusiasta, obra que se genera en este período y que ve la luz sólo en 1933. Ese mismo año colabora con numerosos poemas y trabajos de crítica para la revista Claridad, firmando estás últimas con el seudónimo de Sachka. Parte de este poemario, se incluye más tarde en Veinte poemas de amor y una canción desesperada. En Claridad publica \"Tristeza a la orilla de la noche\", cuyo título reemplaza por poema XX",
+    "level": 0
+   }
+  },
+  {
+   "n": 22,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_ac498c17da6e"
+   ],
+   "notation": "publicar {sujeto: Sucesos, objeto: Consultorio espiritista}, 1923",
+   "sources": [
+    "El espiritismo en Chile (1862-1925)"
+   ],
+   "sentences": [
+    "1923\nLa revista Sucesos publica una sección titulada \"Consultorio espiritista\", donde los lectores pueden enviarle consultas a los espíritus"
+   ],
+   "statement": {
+    "id": "s_ac498c17da6e",
+    "tier": "periodo",
+    "predicate": "publicar",
+    "predicate_text": "publica",
+    "canonical": "p_6dcdad719fe7",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_09159f1ce86a",
+      "as": "Revista Sucesos"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_9674d3f75616",
+      "as": "Consultorio espiritista"
+     }
+    ],
+    "time": {
+     "value": "1923",
+     "kind": "year",
+     "start": "1923-01-01",
+     "end": "1923-12-31",
+     "explicit": true
+    },
+    "stem": "El espiritismo en Chile (1862-1925)",
+    "title": "El espiritismo en Chile (1862-1925)",
+    "part": "cronologia",
+    "unit": 34,
+    "char_start": 1452,
+    "char_end": 1592,
+    "sentence": "1923\nLa revista Sucesos publica una sección titulada \"Consultorio espiritista\", donde los lectores pueden enviarle consultas a los espíritus",
+    "level": 0
+   }
+  },
+  {
+   "n": 23,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_af6bbbc2abd1"
+   ],
+   "notation": "fundar {objeto: Los Sports}, 1923",
+   "sources": [
+    "El periodismo moderno en Chile (1900-1920)"
+   ],
+   "sentences": [
+    "1923\nSe funda la revista Los Sports"
+   ],
+   "statement": {
+    "id": "s_af6bbbc2abd1",
+    "tier": "periodo",
+    "predicate": "fundar",
+    "predicate_text": "Se funda",
+    "canonical": "p_8aec4aa679d2",
+    "args": [
+     {
+      "role": "objeto",
+      "entity": "e_af8d3776ad49",
+      "as": "Los Sports"
+     }
+    ],
+    "time": {
+     "value": "1923",
+     "kind": "year",
+     "start": "1923-01-01",
+     "end": "1923-12-31",
+     "explicit": true
+    },
+    "stem": "El periodismo moderno en Chile (1900-1920)",
+    "title": "El periodismo moderno en Chile (1900-1920)",
+    "part": "cronologia",
+    "unit": 26,
+    "char_start": 738,
+    "char_end": 773,
+    "sentence": "1923\nSe funda la revista Los Sports",
+    "level": 0
+   }
+  },
+  {
+   "n": 24,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_10a69b2f3fe0"
+   ],
+   "notation": "publicar {sujeto: María Monvel, objeto: Los viejos errores sobre la mujer, en: revista Rodó}, 1923",
+   "sources": [
+    "María Monvel (1899-1936)"
+   ],
+   "sentences": [
+    "En 1923, publicó en la revista Rodó el artículo \"Los viejos errores sobre la mujer\" y durante la década de 1920, aparecieron algunos de sus textos en prosa en la revista Atenea, los que correspondieron a relatos y artículos."
+   ],
+   "statement": {
+    "id": "s_10a69b2f3fe0",
+    "tier": "periodo",
+    "predicate": "publicar",
+    "predicate_text": "publicó",
+    "canonical": "p_6dcdad719fe7",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_8c91f4367a11",
+      "as": "María Monvel"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_0c2174939827",
+      "as": "Los viejos errores sobre la mujer"
+     },
+     {
+      "role": "en",
+      "entity": "e_116f40105971",
+      "as": "revista Rodó"
+     }
+    ],
+    "time": {
+     "value": "1923",
+     "kind": "year",
+     "start": "1923-01-01",
+     "end": "1923-12-31",
+     "explicit": true
+    },
+    "stem": "María Monvel (1899-1936)",
+    "title": "María Monvel (1899-1936)",
+    "part": "presentacion",
+    "unit": 10,
+    "char_start": 1642,
+    "char_end": 1866,
+    "sentence": "En 1923, publicó en la revista Rodó el artículo \"Los viejos errores sobre la mujer\" y durante la década de 1920, aparecieron algunos de sus textos en prosa en la revista Atenea, los que correspondieron a relatos y artículos.",
+    "level": 0
+   }
+  },
+  {
+   "n": 25,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_71ac7b2000b5"
+   ],
+   "notation": "publicar {sujeto: Pablo Neruda, en: revista Claridad, objeto: Tristeza a la orilla de la noche}, 1923",
+   "sources": [
+    "Pablo Neruda (1904-1973)"
+   ],
+   "sentences": [
+    "1923\nAgosto. Aparece la primera edición de Crepusculario, publicada por Ediciones Claridad. La revista Dyonisos, publica cuatro de sus poemas. Algunas de estas poesías pasarán a formar parte de El hondero entusiasta, obra que se genera en este período y que ve la luz sólo en 1933. Ese mismo año colabora con numerosos poemas y trabajos de crítica para la revista Claridad, firmando estás últimas con el seudónimo de Sachka. Parte de este poemario, se incluye más tarde en Veinte poemas de amor y una canción desesperada. En Claridad publica \"Tristeza a la orilla de la noche\", cuyo título reemplaza por poema XX"
+   ],
+   "statement": {
+    "id": "s_71ac7b2000b5",
+    "tier": "periodo",
+    "predicate": "publicar",
+    "predicate_text": "publica \"Tristeza a la orilla de la noche\"",
+    "canonical": "p_6dcdad719fe7",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_c6f79bb3d074",
+      "as": "Pablo Neruda"
+     },
+     {
+      "role": "en",
+      "entity": "e_aa6b8e761269",
+      "as": "revista Claridad"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_155ab3b7d094",
+      "as": "Tristeza a la orilla de la noche"
+     }
+    ],
+    "time": {
+     "value": "1923",
+     "kind": "year",
+     "start": "1923-01-01",
+     "end": "1923-12-31",
+     "explicit": true
+    },
+    "stem": "Pablo Neruda (1904-1973)",
+    "title": "Pablo Neruda (1904-1973)",
+    "part": "cronologia",
+    "unit": 44,
+    "char_start": 3240,
+    "char_end": 3852,
+    "sentence": "1923\nAgosto. Aparece la primera edición de Crepusculario, publicada por Ediciones Claridad. La revista Dyonisos, publica cuatro de sus poemas. Algunas de estas poesías pasarán a formar parte de El hondero entusiasta, obra que se genera en este período y que ve la luz sólo en 1933. Ese mismo año colabora con numerosos poemas y trabajos de crítica para la revista Claridad, firmando estás últimas con el seudónimo de Sachka. Parte de este poemario, se incluye más tarde en Veinte poemas de amor y una canción desesperada. En Claridad publica \"Tristeza a la orilla de la noche\", cuyo título reemplaza por poema XX",
+    "level": 0
+   }
+  },
+  {
+   "n": 26,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_b7a09bd593aa"
+   ],
+   "notation": "publicar {objeto: Los Sports, en: Santiago}, 1923",
+   "sources": [
+    "Primeras revistas deportivas en Chile (1889-1948)"
+   ],
+   "sentences": [
+    "1923\nSe publica en Santiago la revista Los Sports."
+   ],
+   "statement": {
+    "id": "s_b7a09bd593aa",
+    "tier": "periodo",
+    "predicate": "publicar",
+    "predicate_text": "Se publica",
+    "canonical": "p_6dcdad719fe7",
+    "args": [
+     {
+      "role": "objeto",
+      "entity": "e_af8d3776ad49",
+      "as": "Los Sports"
+     },
+     {
+      "role": "en",
+      "entity": "e_6e4a5777d55e",
+      "as": "Santiago"
+     }
+    ],
+    "time": {
+     "value": "1923",
+     "kind": "year",
+     "start": "1923-01-01",
+     "end": "1923-12-31",
+     "explicit": true
+    },
+    "stem": "Primeras revistas deportivas en Chile (1889-1948)",
+    "title": "Primeras revistas deportivas en Chile (1889-1948)",
+    "part": "cronologia",
+    "unit": 32,
+    "char_start": 1251,
+    "char_end": 1301,
+    "sentence": "1923\nSe publica en Santiago la revista Los Sports.",
+    "level": 0
+   }
+  },
+  {
+   "n": 27,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_5f06626f6104"
+   ],
+   "notation": "publicar {sujeto: Neftalí Agrella, sujeto: Pablo Garrido, objeto: revista Nguillatun, en: Valparaíso}, 6 dic 1924",
+   "sources": [
+    "Revistas y publicaciones de las vanguardias chilenas (1920-1938)"
+   ],
+   "sentences": [
+    "1924\n6 de diciembre. En Valparaíso, Neftalí Agrella y Pablo Garrido publican la revista Nguillatun. Periódico de Literatura y Arte Moderna."
+   ],
+   "statement": {
+    "id": "s_5f06626f6104",
+    "tier": "periodo",
+    "predicate": "publicar",
+    "predicate_text": "publican",
+    "canonical": "p_6dcdad719fe7",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_cd9b4cac54ce",
+      "as": "Neftalí Agrella de la Fuente"
+     },
+     {
+      "role": "sujeto",
+      "entity": "e_d990c0f63473",
+      "as": "Pablo Garrido"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_55fab8097c01",
+      "as": "Nguillatun. Periódico de Literatura y Arte Moderno"
+     },
+     {
+      "role": "en",
+      "entity": "e_336654875ce5",
+      "as": "Valparaíso"
+     }
+    ],
+    "time": {
+     "value": "1924-12-06",
+     "kind": "date",
+     "start": "1924-12-06",
+     "end": "1924-12-06",
+     "explicit": true
+    },
+    "stem": "Revistas y publicaciones de las vanguardias chilenas (1920-1938)",
+    "title": "Revistas y publicaciones de las vanguardias chilenas (1920-1938)",
+    "part": "cronologia",
+    "unit": 65,
+    "char_start": 3274,
+    "char_end": 3413,
+    "sentence": "1924\n6 de diciembre. En Valparaíso, Neftalí Agrella y Pablo Garrido publican la revista Nguillatun. Periódico de Literatura y Arte Moderna.",
+    "level": 0
+   }
+  },
+  {
+   "n": 28,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_47df13cd8856",
+    "s_46a13bb4aabf"
+   ],
+   "notation": "publicar {objeto: Dínamo, en: Concepción}, 1 ene 1925",
+   "sources": [
+    "Pablo de Rokha (1894-1968)",
+    "Revistas y publicaciones de las vanguardias chilenas (1920-1938)"
+   ],
+   "sentences": [
+    "1925\n1 de enero. Se publica en Concepción el primer número de la revista literaria Dínamo, dirigida por Pablo de Rokha. El 2 de febrero se publica el segundo número y final.",
+    "1925\n1 de enero. Se publica en Concepción el primer número de la revista literaria Dínamo, dirigida por Pablo de Rokha. El 2 de febrero se publica el segundo número y final."
+   ],
+   "statement": {
+    "id": "s_47df13cd8856",
+    "tier": "periodo",
+    "predicate": "publicar",
+    "predicate_text": "Se publica",
+    "canonical": "p_6dcdad719fe7",
+    "args": [
+     {
+      "role": "objeto",
+      "entity": "e_55bfcbbffe99",
+      "as": "revista literaria Dínamo"
+     },
+     {
+      "role": "en",
+      "entity": "e_b5bc408b341c",
+      "as": "Concepción"
+     }
+    ],
+    "time": {
+     "value": "1925-01-01",
+     "kind": "date",
+     "start": "1925-01-01",
+     "end": "1925-01-01",
+     "explicit": true
+    },
+    "stem": "Pablo de Rokha (1894-1968)",
+    "title": "Pablo de Rokha (1894-1968)",
+    "part": "cronologia",
+    "unit": 36,
+    "char_start": 1057,
+    "char_end": 1230,
+    "sentence": "1925\n1 de enero. Se publica en Concepción el primer número de la revista literaria Dínamo, dirigida por Pablo de Rokha. El 2 de febrero se publica el segundo número y final.",
+    "level": 0
+   }
+  },
+  {
+   "n": 29,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_c6623ed4ad18",
+    "s_8be21106672d"
+   ],
+   "notation": "publicar {objeto: Dínamo}, 2 feb 1925",
+   "sources": [
+    "Pablo de Rokha (1894-1968)",
+    "Revistas y publicaciones de las vanguardias chilenas (1920-1938)"
+   ],
+   "sentences": [
+    "1925\n1 de enero. Se publica en Concepción el primer número de la revista literaria Dínamo, dirigida por Pablo de Rokha. El 2 de febrero se publica el segundo número y final.",
+    "1925\n1 de enero. Se publica en Concepción el primer número de la revista literaria Dínamo, dirigida por Pablo de Rokha. El 2 de febrero se publica el segundo número y final."
+   ],
+   "statement": {
+    "id": "s_c6623ed4ad18",
+    "tier": "periodo",
+    "predicate": "publicar",
+    "predicate_text": "se publica",
+    "canonical": "p_6dcdad719fe7",
+    "args": [
+     {
+      "role": "objeto",
+      "entity": "e_55bfcbbffe99",
+      "as": "revista literaria Dínamo"
+     }
+    ],
+    "time": {
+     "value": "1925-02-02",
+     "kind": "date",
+     "start": "1925-02-02",
+     "end": "1925-02-02",
+     "explicit": true
+    },
+    "stem": "Pablo de Rokha (1894-1968)",
+    "title": "Pablo de Rokha (1894-1968)",
+    "part": "cronologia",
+    "unit": 36,
+    "char_start": 1057,
+    "char_end": 1230,
+    "sentence": "1925\n1 de enero. Se publica en Concepción el primer número de la revista literaria Dínamo, dirigida por Pablo de Rokha. El 2 de febrero se publica el segundo número y final.",
+    "level": 0
+   }
+  },
+  {
+   "n": 30,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_fafff35a3a72"
+   ],
+   "notation": "publicar {sujeto: grupo Ariel, objeto: Ariel}, jun 1925",
+   "sources": [
+    "Revistas y publicaciones de las vanguardias chilenas (1920-1938)"
+   ],
+   "sentences": [
+    "En junio de 1925 el grupo Ariel publicó el primer número de la revista homónima."
+   ],
+   "statement": {
+    "id": "s_fafff35a3a72",
+    "tier": "periodo",
+    "predicate": "publicar",
+    "predicate_text": "publicó",
+    "canonical": "p_6dcdad719fe7",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_9371311fc734",
+      "as": "grupo Ariel"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_a795e8bd5da8",
+      "as": "Ariel"
+     }
+    ],
+    "time": {
+     "value": "1925-06",
+     "kind": "date",
+     "start": "1925-06-01",
+     "end": "1925-06-30",
+     "explicit": true
+    },
+    "stem": "Revistas y publicaciones de las vanguardias chilenas (1920-1938)",
+    "title": "Revistas y publicaciones de las vanguardias chilenas (1920-1938)",
+    "part": "presentacion",
+    "unit": 28,
+    "char_start": 7108,
+    "char_end": 7188,
+    "sentence": "En junio de 1925 el grupo Ariel publicó el primer número de la revista homónima.",
+    "level": 0
+   }
+  },
+  {
+   "n": 31,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_681b2c14e006"
+   ],
+   "notation": "publicar {sujeto: grupo Ariel, objeto: Ariel, en: Santiago}, jun 1925",
+   "sources": [
+    "Revistas y publicaciones de las vanguardias chilenas (1920-1938)"
+   ],
+   "sentences": [
+    "1925\nJunio. El grupo Ariel publica el primer número de la revista homónima en Santiago de Chile."
+   ],
+   "statement": {
+    "id": "s_681b2c14e006",
+    "tier": "periodo",
+    "predicate": "publicar",
+    "predicate_text": "publica",
+    "canonical": "p_6dcdad719fe7",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_9371311fc734",
+      "as": "grupo Ariel"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_a795e8bd5da8",
+      "as": "Ariel"
+     },
+     {
+      "role": "en",
+      "entity": "e_6e4a5777d55e",
+      "as": "Santiago"
+     }
+    ],
+    "time": {
+     "value": "1925-06",
+     "kind": "date",
+     "start": "1925-06-01",
+     "end": "1925-06-30",
+     "explicit": true
+    },
+    "stem": "Revistas y publicaciones de las vanguardias chilenas (1920-1938)",
+    "title": "Revistas y publicaciones de las vanguardias chilenas (1920-1938)",
+    "part": "cronologia",
+    "unit": 69,
+    "char_start": 4243,
+    "char_end": 4339,
+    "sentence": "1925\nJunio. El grupo Ariel publica el primer número de la revista homónima en Santiago de Chile.",
+    "level": 0
+   }
+  },
+  {
+   "n": 32,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_d526b1ff80c2"
+   ],
+   "notation": "publicar {objeto: Alí Baba}, jul 1925",
+   "sources": [
+    "Revistas y publicaciones de las vanguardias chilenas (1920-1938)"
+   ],
+   "sentences": [
+    "1925\nJulio. Se publica Ali Baba, revista de divulgación artística, científica y literaria, bajo la dirección de Gustavo Vila y Ana Volochinsky, con colaboraciones de Pablo Neruda, Vicente Huidobro, entre otros escritores."
+   ],
+   "statement": {
+    "id": "s_d526b1ff80c2",
+    "tier": "periodo",
+    "predicate": "publicar",
+    "predicate_text": "Se publica",
+    "canonical": "p_6dcdad719fe7",
+    "args": [
+     {
+      "role": "objeto",
+      "entity": "e_270ac9054d2a",
+      "as": "Ali Baba"
+     }
+    ],
+    "time": {
+     "value": "1925-07",
+     "kind": "date",
+     "start": "1925-07-01",
+     "end": "1925-07-31",
+     "explicit": true
+    },
+    "stem": "Revistas y publicaciones de las vanguardias chilenas (1920-1938)",
+    "title": "Revistas y publicaciones de las vanguardias chilenas (1920-1938)",
+    "part": "cronologia",
+    "unit": 70,
+    "char_start": 4341,
+    "char_end": 4562,
+    "sentence": "1925\nJulio. Se publica Ali Baba, revista de divulgación artística, científica y literaria, bajo la dirección de Gustavo Vila y Ana Volochinsky, con colaboraciones de Pablo Neruda, Vicente Huidobro, entre otros escritores.",
+    "level": 0
+   }
+  },
+  {
+   "n": 33,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_7ff5a68a5591"
+   ],
+   "notation": "publicar {sujeto: revista Claridad, objeto: Galope muerto}, 1925",
+   "sources": [
+    "Pablo Neruda (1904-1973)"
+   ],
+   "sentences": [
+    "1925\nDirige la revista Caballo de Bastos. Colabora en diversas publicaciones literarias, como Andamios, Alí Baba, Dínamo, Renovación y en el diario La Nación. Publica \"Galope muerto\", en el Nº 132 de la revista Claridad. Este texto encabezará más tarde, su obra Residencia en la tierra. Nascimento publica Tentativa del hombre infinito. A mediados de este año, Neruda acepta una invitación que le hace Rubén Azócar para acompañarlo por algún tiempo en Ancud. La estada se prolonga por casi un año. Aquí escribe la que será su única novela El habitante y su esperanza"
+   ],
+   "statement": {
+    "id": "s_7ff5a68a5591",
+    "tier": "periodo",
+    "predicate": "publicar",
+    "predicate_text": "Publica \"Galope muerto\"",
+    "canonical": "p_6dcdad719fe7",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_aa6b8e761269",
+      "as": "revista Claridad"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_d76d66c291d1",
+      "as": "Galope muerto"
+     }
+    ],
+    "time": {
+     "value": "1925",
+     "kind": "year",
+     "start": "1925-01-01",
+     "end": "1925-12-31",
+     "explicit": true
+    },
+    "stem": "Pablo Neruda (1904-1973)",
+    "title": "Pablo Neruda (1904-1973)",
+    "part": "cronologia",
+    "unit": 46,
+    "char_start": 4244,
+    "char_end": 4810,
+    "sentence": "1925\nDirige la revista Caballo de Bastos. Colabora en diversas publicaciones literarias, como Andamios, Alí Baba, Dínamo, Renovación y en el diario La Nación. Publica \"Galope muerto\", en el Nº 132 de la revista Claridad. Este texto encabezará más tarde, su obra Residencia en la tierra. Nascimento publica Tentativa del hombre infinito. A mediados de este año, Neruda acepta una invitación que le hace Rubén Azócar para acompañarlo por algún tiempo en Ancud. La estada se prolonga por casi un año. Aquí escribe la que será su única novela El habitante y su esperanza",
+    "level": 0
+   }
+  },
+  {
+   "n": 34,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_969a14e57f1e"
+   ],
+   "notation": "publicar {sujeto: editorial Nascimento, objeto: Tentativa del hombre infinito}, 1925",
+   "sources": [
+    "Pablo Neruda (1904-1973)"
+   ],
+   "sentences": [
+    "1925\nDirige la revista Caballo de Bastos. Colabora en diversas publicaciones literarias, como Andamios, Alí Baba, Dínamo, Renovación y en el diario La Nación. Publica \"Galope muerto\", en el Nº 132 de la revista Claridad. Este texto encabezará más tarde, su obra Residencia en la tierra. Nascimento publica Tentativa del hombre infinito. A mediados de este año, Neruda acepta una invitación que le hace Rubén Azócar para acompañarlo por algún tiempo en Ancud. La estada se prolonga por casi un año. Aquí escribe la que será su única novela El habitante y su esperanza"
+   ],
+   "statement": {
+    "id": "s_969a14e57f1e",
+    "tier": "periodo",
+    "predicate": "publicar",
+    "predicate_text": "Nascimento publica Tentativa del hombre infinito",
+    "canonical": "p_6dcdad719fe7",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_5ae8e49d03b8",
+      "as": "Editorial Nascimento"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_6cc30a357ddb",
+      "as": "Tentativas del Hombre Infinito"
+     }
+    ],
+    "time": {
+     "value": "1925",
+     "kind": "year",
+     "start": "1925-01-01",
+     "end": "1925-12-31",
+     "explicit": true
+    },
+    "stem": "Pablo Neruda (1904-1973)",
+    "title": "Pablo Neruda (1904-1973)",
+    "part": "cronologia",
+    "unit": 46,
+    "char_start": 4244,
+    "char_end": 4810,
+    "sentence": "1925\nDirige la revista Caballo de Bastos. Colabora en diversas publicaciones literarias, como Andamios, Alí Baba, Dínamo, Renovación y en el diario La Nación. Publica \"Galope muerto\", en el Nº 132 de la revista Claridad. Este texto encabezará más tarde, su obra Residencia en la tierra. Nascimento publica Tentativa del hombre infinito. A mediados de este año, Neruda acepta una invitación que le hace Rubén Azócar para acompañarlo por algún tiempo en Ancud. La estada se prolonga por casi un año. Aquí escribe la que será su única novela El habitante y su esperanza",
+    "level": 0
+   }
+  },
+  {
+   "n": 35,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_849379070ca8"
+   ],
+   "notation": "publicar {objeto: Dínamo, en: Concepción}, 1925",
+   "sources": [
+    "Revistas y publicaciones de las vanguardias chilenas (1920-1938)"
+   ],
+   "sentences": [
+    "Mientras este conjunto de publicaciones veía la luz en el puerto, en el año 1925 se publicó en la ciudad de Concepción el primer número de la revista literaria Dínamo, dirigida por Pablo de Rokha (1894-1968), quien antes había participado en la dirección del último periodo de Numen (1918-1920) junto a Juan Egaña (1896-1928) y, posteriormente, editó la revista Multitud (1939-1944), con la colaboración de Winétt de Rokha (1892-1951) y su hijo Carlos de Rokha (1920-1962)."
+   ],
+   "statement": {
+    "id": "s_849379070ca8",
+    "tier": "periodo",
+    "predicate": "publicar",
+    "predicate_text": "se publicó",
+    "canonical": "p_6dcdad719fe7",
+    "args": [
+     {
+      "role": "objeto",
+      "entity": "e_55bfcbbffe99",
+      "as": "Dínamo"
+     },
+     {
+      "role": "en",
+      "entity": "e_b5bc408b341c",
+      "as": "Concepción"
+     }
+    ],
+    "time": {
+     "value": "1925",
+     "kind": "year",
+     "start": "1925-01-01",
+     "end": "1925-12-31",
+     "explicit": true
+    },
+    "stem": "Revistas y publicaciones de las vanguardias chilenas (1920-1938)",
+    "title": "Revistas y publicaciones de las vanguardias chilenas (1920-1938)",
+    "part": "presentacion",
+    "unit": 26,
+    "char_start": 6532,
+    "char_end": 7005,
+    "sentence": "Mientras este conjunto de publicaciones veía la luz en el puerto, en el año 1925 se publicó en la ciudad de Concepción el primer número de la revista literaria Dínamo, dirigida por Pablo de Rokha (1894-1968), quien antes había participado en la dirección del último periodo de Numen (1918-1920) junto a Juan Egaña (1896-1928) y, posteriormente, editó la revista Multitud (1939-1944), con la colaboración de Winétt de Rokha (1892-1951) y su hijo Carlos de Rokha (1920-1962).",
+    "level": 0
+   }
+  },
+  {
+   "n": 36,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_745b3b153394"
+   ],
+   "notation": "publicar {objeto: Andamios, de: Nuevos Rumbos, al alero de: Asociación General de Profesores de Chile}, 1925",
+   "sources": [
+    "Revistas y publicaciones de las vanguardias chilenas (1920-1938)"
+   ],
+   "sentences": [
+    "Durante el mismo año de 1925, al alero de la Asociación General de Profesores de Chile, se publicó el suplemento Andamios de la revista Nuevos Rumbos, que alcanzó los dos números, dirigido por S. Fuentes Vega y que, luego, reapareció para un tercer número con el nombre Caballo de Bastos, con Pablo Neruda (1904-1973) en la dirección."
+   ],
+   "statement": {
+    "id": "s_745b3b153394",
+    "tier": "periodo",
+    "predicate": "publicar",
+    "predicate_text": "se publicó el suplemento Andamios de la revista Nuevos Rumbos",
+    "canonical": "p_6dcdad719fe7",
+    "args": [
+     {
+      "role": "objeto",
+      "entity": "e_884da2a6b540",
+      "as": "Andamios"
+     },
+     {
+      "role": "de",
+      "entity": "e_15a4287b2779",
+      "as": "Nuevos Rumbos"
+     },
+     {
+      "role": "al alero de",
+      "entity": "e_fb89e3f71d41",
+      "as": "Asociación General de Profesores de Chile"
+     }
+    ],
+    "time": {
+     "value": "1925",
+     "kind": "year",
+     "start": "1925-01-01",
+     "end": "1925-12-31",
+     "explicit": true
+    },
+    "stem": "Revistas y publicaciones de las vanguardias chilenas (1920-1938)",
+    "title": "Revistas y publicaciones de las vanguardias chilenas (1920-1938)",
+    "part": "presentacion",
+    "unit": 31,
+    "char_start": 7496,
+    "char_end": 7830,
+    "sentence": "Durante el mismo año de 1925, al alero de la Asociación General de Profesores de Chile, se publicó el suplemento Andamios de la revista Nuevos Rumbos, que alcanzó los dos números, dirigido por S. Fuentes Vega y que, luego, reapareció para un tercer número con el nombre Caballo de Bastos, con Pablo Neruda (1904-1973) en la dirección.",
+    "level": 0
+   }
+  },
+  {
+   "n": 37,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_1ea5a818c2a9"
+   ],
+   "notation": "publicar {sujeto: Rosamel del Valle, objeto: «textos», con: Iván Petrov, en: Ariel}, 1925",
+   "sources": [
+    "Rosamel del Valle (1901-1965)"
+   ],
+   "sentences": [
+    "En 1925, como integrante del grupo Ariel, editó la revista homónima, en donde publicó textos con el seudónimo Iván Petrov."
+   ],
+   "statement": {
+    "id": "s_1ea5a818c2a9",
+    "tier": "periodo",
+    "predicate": "publicar",
+    "predicate_text": "publicó",
+    "canonical": "p_6dcdad719fe7",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_60cf59cde252",
+      "as": "Rosamel del Valle"
+     },
+     {
+      "role": "objeto",
+      "literal": "textos"
+     },
+     {
+      "role": "con",
+      "entity": "e_244f2a2731b1",
+      "as": "Iván Petrov"
+     },
+     {
+      "role": "en",
+      "entity": "e_a795e8bd5da8",
+      "as": "revista Ariel"
+     }
+    ],
+    "time": {
+     "value": "1925",
+     "kind": "year",
+     "start": "1925-01-01",
+     "end": "1925-12-31",
+     "explicit": true
+    },
+    "stem": "Rosamel del Valle (1901-1965)",
+    "title": "Rosamel del Valle (1901-1965)",
+    "part": "presentacion",
+    "unit": 5,
+    "char_start": 888,
+    "char_end": 1010,
+    "sentence": "En 1925, como integrante del grupo Ariel, editó la revista homónima, en donde publicó textos con el seudónimo Iván Petrov.",
+    "level": 0
+   }
+  },
+  {
+   "n": 38,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_9bd4d6158f65"
+   ],
+   "notation": "fundar {sujeto: Rosamel del Valle, sujeto: Juan Florit, sujeto: Gerardo Moraga Bustamante, sujeto: Homero Arce, objeto: Ariel}, 1925",
+   "sources": [
+    "Rosamel del Valle (1901-1965)"
+   ],
+   "sentences": [
+    "1925\nJunto a Juan Florit, J. Moraga Bustamante y Homero Arce funda la revista Ariel"
+   ],
+   "statement": {
+    "id": "s_9bd4d6158f65",
+    "tier": "periodo",
+    "predicate": "fundar",
+    "predicate_text": "funda",
+    "canonical": "p_8aec4aa679d2",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_60cf59cde252",
+      "as": "Rosamel del Valle"
+     },
+     {
+      "role": "sujeto",
+      "entity": "e_941337b01d94",
+      "as": "Juan Florit"
+     },
+     {
+      "role": "sujeto",
+      "entity": "e_3ab05dd5cddd",
+      "as": "J. Moraga Bustamante"
+     },
+     {
+      "role": "sujeto",
+      "entity": "e_51a678af990d",
+      "as": "Homero Arce"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_a795e8bd5da8",
+      "as": "revista Ariel"
+     }
+    ],
+    "time": {
+     "value": "1925",
+     "kind": "year",
+     "start": "1925-01-01",
+     "end": "1925-12-31",
+     "explicit": true
+    },
+    "stem": "Rosamel del Valle (1901-1965)",
+    "title": "Rosamel del Valle (1901-1965)",
+    "part": "cronologia",
+    "unit": 21,
+    "char_start": 320,
+    "char_end": 403,
+    "sentence": "1925\nJunto a Juan Florit, J. Moraga Bustamante y Homero Arce funda la revista Ariel",
+    "level": 0
+   }
+  },
+  {
+   "n": 39,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_f1b533825e88"
+   ],
+   "notation": "fundar {sujeto: Enrique Bunster Tagle, objeto: Match}, 1925–1929",
+   "sources": [
+    "Literatura chilena y deportes"
+   ],
+   "sentences": [
+    "A fines de esta década el cronista Enrique Bunster fundó y editó la revista deportiva Match, que contaba entre sus páginas con el relato en folletín El volador escarlata de Donald Dane."
+   ],
+   "statement": {
+    "id": "s_f1b533825e88",
+    "tier": "periodo",
+    "predicate": "fundar",
+    "predicate_text": "fundó",
+    "canonical": "p_8aec4aa679d2",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_5c8a0fb08aa3",
+      "as": "Enrique Bunster"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_802e1ef9e3fe",
+      "as": "Match"
+     }
+    ],
+    "time": {
+     "value": "1925/1929",
+     "kind": "period",
+     "start": "1925-01-01",
+     "end": "1929-12-31",
+     "explicit": false
+    },
+    "stem": "Literatura chilena y deportes",
+    "title": "Literatura chilena y deportes",
+    "part": "presentacion",
+    "unit": 12,
+    "char_start": 2052,
+    "char_end": 2237,
+    "sentence": "A fines de esta década el cronista Enrique Bunster fundó y editó la revista deportiva Match, que contaba entre sus páginas con el relato en folletín El volador escarlata de Donald Dane.",
+    "level": 0
+   }
+  },
+  {
+   "n": 40,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_9cc5184e6bd5"
+   ],
+   "notation": "publicar {sujeto: revista Zig-Zag, objeto: El palacio de los libros}, 25 sep 1926",
+   "sources": [
+    "Carlos Silva Cruz (1872-1945)"
+   ],
+   "sentences": [
+    "1926\n25 de septiembre. La revista Zig-Zag publica \"El palacio de los libros\", entrevista a Carlos Silva Cruz."
+   ],
+   "statement": {
+    "id": "s_9cc5184e6bd5",
+    "tier": "periodo",
+    "predicate": "publicar",
+    "predicate_text": "publica",
+    "canonical": "p_6dcdad719fe7",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e9370598e263",
+      "as": "revista Zig-Zag"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_c4ef8b4b3c08",
+      "as": "El palacio de los libros"
+     }
+    ],
+    "time": {
+     "value": "1926-09-25",
+     "kind": "date",
+     "start": "1926-09-25",
+     "end": "1926-09-25",
+     "explicit": true
+    },
+    "stem": "Carlos Silva Cruz (1872-1945)",
+    "title": "Carlos Silva Cruz (1872-1945)",
+    "part": "cronologia",
+    "unit": 43,
+    "char_start": 2098,
+    "char_end": 2207,
+    "sentence": "1926\n25 de septiembre. La revista Zig-Zag publica \"El palacio de los libros\", entrevista a Carlos Silva Cruz.",
+    "level": 0
+   }
+  },
+  {
+   "n": 41,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_183579d1c007"
+   ],
+   "notation": "publicar {sujeto: revista Atenea, objeto: Dolencia, objeto: Tormentas}, 1926",
+   "sources": [
+    "Pablo Neruda (1904-1973)"
+   ],
+   "sentences": [
+    "1926\nEditorial Nascimento publica Anillos y El habitante y su esperanza, y la segunda edición, en su texto definitivo de Crepusculario, dedicada a Juan Gandulfo. La revista Claridad publica una traducción de Neruda sobre fragmentos de Los cuadernos de Malte Laurids Brigge de Rainer María Rilke. La revista Atenea, en sus números 5 y 10, publica \"Dolencia\" y \"Tormentas\", textos que más tarde se incluyen en Residencia en la tierra, bajos los títulos de \"Madrigal escrito en invierno\" y \"Fantasma\""
+   ],
+   "statement": {
+    "id": "s_183579d1c007",
+    "tier": "periodo",
+    "predicate": "publicar",
+    "predicate_text": "La revista Atenea, en sus números 5 y 10, publica \"Dolencia\" y \"Tormentas\"",
+    "canonical": "p_6dcdad719fe7",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_cc3fd46d0bf2",
+      "as": "revista Atenea"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_119ba42b82ea",
+      "as": "Dolencia"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_7547e32de278",
+      "as": "Tormentas"
+     }
+    ],
+    "time": {
+     "value": "1926",
+     "kind": "year",
+     "start": "1926-01-01",
+     "end": "1926-12-31",
+     "explicit": true
+    },
+    "stem": "Pablo Neruda (1904-1973)",
+    "title": "Pablo Neruda (1904-1973)",
+    "part": "cronologia",
+    "unit": 47,
+    "char_start": 4812,
+    "char_end": 5309,
+    "sentence": "1926\nEditorial Nascimento publica Anillos y El habitante y su esperanza, y la segunda edición, en su texto definitivo de Crepusculario, dedicada a Juan Gandulfo. La revista Claridad publica una traducción de Neruda sobre fragmentos de Los cuadernos de Malte Laurids Brigge de Rainer María Rilke. La revista Atenea, en sus números 5 y 10, publica \"Dolencia\" y \"Tormentas\", textos que más tarde se incluyen en Residencia en la tierra, bajos los títulos de \"Madrigal escrito en invierno\" y \"Fantasma\"",
+    "level": 0
+   }
+  },
+  {
+   "n": 42,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_62128fdffc15"
+   ],
+   "notation": "publicar una traducción {sujeto: revista Claridad, de: Pablo Neruda, sobre: Los cuadernos de Malte Laurids Brigge, de: R. M. Rilke}, 1926",
+   "sources": [
+    "Pablo Neruda (1904-1973)"
+   ],
+   "sentences": [
+    "1926\nEditorial Nascimento publica Anillos y El habitante y su esperanza, y la segunda edición, en su texto definitivo de Crepusculario, dedicada a Juan Gandulfo. La revista Claridad publica una traducción de Neruda sobre fragmentos de Los cuadernos de Malte Laurids Brigge de Rainer María Rilke. La revista Atenea, en sus números 5 y 10, publica \"Dolencia\" y \"Tormentas\", textos que más tarde se incluyen en Residencia en la tierra, bajos los títulos de \"Madrigal escrito en invierno\" y \"Fantasma\""
+   ],
+   "statement": {
+    "id": "s_62128fdffc15",
+    "tier": "periodo",
+    "predicate": "publicar una traducción",
+    "predicate_text": "La revista Claridad publica una traducción de Neruda",
+    "canonical": "p_83c8200afa96",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_aa6b8e761269",
+      "as": "revista Claridad"
+     },
+     {
+      "role": "de",
+      "entity": "e_c6f79bb3d074",
+      "as": "Pablo Neruda"
+     },
+     {
+      "role": "sobre",
+      "entity": "e_3e160f50858c",
+      "as": "Los cuadernos de Malte Laurids Brigge"
+     },
+     {
+      "role": "de",
+      "entity": "e_d1e8d1cfc234",
+      "as": "Rainer María Rilke"
+     }
+    ],
+    "time": {
+     "value": "1926",
+     "kind": "year",
+     "start": "1926-01-01",
+     "end": "1926-12-31",
+     "explicit": true
+    },
+    "stem": "Pablo Neruda (1904-1973)",
+    "title": "Pablo Neruda (1904-1973)",
+    "part": "cronologia",
+    "unit": 47,
+    "char_start": 4812,
+    "char_end": 5309,
+    "sentence": "1926\nEditorial Nascimento publica Anillos y El habitante y su esperanza, y la segunda edición, en su texto definitivo de Crepusculario, dedicada a Juan Gandulfo. La revista Claridad publica una traducción de Neruda sobre fragmentos de Los cuadernos de Malte Laurids Brigge de Rainer María Rilke. La revista Atenea, en sus números 5 y 10, publica \"Dolencia\" y \"Tormentas\", textos que más tarde se incluyen en Residencia en la tierra, bajos los títulos de \"Madrigal escrito en invierno\" y \"Fantasma\"",
+    "level": 0
+   }
+  },
+  {
+   "n": 43,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_695d676015ff"
+   ],
+   "notation": "publicar {sujeto: editorial Nascimento, objeto: Crepusculario}, 1926",
+   "sources": [
+    "Pablo Neruda (1904-1973)"
+   ],
+   "sentences": [
+    "1926\nEditorial Nascimento publica Anillos y El habitante y su esperanza, y la segunda edición, en su texto definitivo de Crepusculario, dedicada a Juan Gandulfo. La revista Claridad publica una traducción de Neruda sobre fragmentos de Los cuadernos de Malte Laurids Brigge de Rainer María Rilke. La revista Atenea, en sus números 5 y 10, publica \"Dolencia\" y \"Tormentas\", textos que más tarde se incluyen en Residencia en la tierra, bajos los títulos de \"Madrigal escrito en invierno\" y \"Fantasma\""
+   ],
+   "statement": {
+    "id": "s_695d676015ff",
+    "tier": "periodo",
+    "predicate": "publicar",
+    "predicate_text": "la segunda edición, en su texto definitivo de Crepusculario",
+    "canonical": "p_6dcdad719fe7",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_5ae8e49d03b8",
+      "as": "Editorial Nascimento"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_282035d74272",
+      "as": "Crepusculario"
+     }
+    ],
+    "time": {
+     "value": "1926",
+     "kind": "year",
+     "start": "1926-01-01",
+     "end": "1926-12-31",
+     "explicit": true
+    },
+    "stem": "Pablo Neruda (1904-1973)",
+    "title": "Pablo Neruda (1904-1973)",
+    "part": "cronologia",
+    "unit": 47,
+    "char_start": 4812,
+    "char_end": 5309,
+    "sentence": "1926\nEditorial Nascimento publica Anillos y El habitante y su esperanza, y la segunda edición, en su texto definitivo de Crepusculario, dedicada a Juan Gandulfo. La revista Claridad publica una traducción de Neruda sobre fragmentos de Los cuadernos de Malte Laurids Brigge de Rainer María Rilke. La revista Atenea, en sus números 5 y 10, publica \"Dolencia\" y \"Tormentas\", textos que más tarde se incluyen en Residencia en la tierra, bajos los títulos de \"Madrigal escrito en invierno\" y \"Fantasma\"",
+    "level": 0
+   }
+  },
+  {
+   "n": 44,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_7496220aaf45"
+   ],
+   "notation": "publicar {sujeto: editorial Nascimento, objeto: Anillos, objeto: El habitante y su esperanza}, 1926",
+   "sources": [
+    "Pablo Neruda (1904-1973)"
+   ],
+   "sentences": [
+    "1926\nEditorial Nascimento publica Anillos y El habitante y su esperanza, y la segunda edición, en su texto definitivo de Crepusculario, dedicada a Juan Gandulfo. La revista Claridad publica una traducción de Neruda sobre fragmentos de Los cuadernos de Malte Laurids Brigge de Rainer María Rilke. La revista Atenea, en sus números 5 y 10, publica \"Dolencia\" y \"Tormentas\", textos que más tarde se incluyen en Residencia en la tierra, bajos los títulos de \"Madrigal escrito en invierno\" y \"Fantasma\""
+   ],
+   "statement": {
+    "id": "s_7496220aaf45",
+    "tier": "periodo",
+    "predicate": "publicar",
+    "predicate_text": "Editorial Nascimento publica Anillos y El habitante y su esperanza",
+    "canonical": "p_6dcdad719fe7",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_5ae8e49d03b8",
+      "as": "Editorial Nascimento"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_278fbb0e7cb8",
+      "as": "Anillos"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_b407c6b4a9e7",
+      "as": "El Habitante y su Esperanza"
+     }
+    ],
+    "time": {
+     "value": "1926",
+     "kind": "year",
+     "start": "1926-01-01",
+     "end": "1926-12-31",
+     "explicit": true
+    },
+    "stem": "Pablo Neruda (1904-1973)",
+    "title": "Pablo Neruda (1904-1973)",
+    "part": "cronologia",
+    "unit": 47,
+    "char_start": 4812,
+    "char_end": 5309,
+    "sentence": "1926\nEditorial Nascimento publica Anillos y El habitante y su esperanza, y la segunda edición, en su texto definitivo de Crepusculario, dedicada a Juan Gandulfo. La revista Claridad publica una traducción de Neruda sobre fragmentos de Los cuadernos de Malte Laurids Brigge de Rainer María Rilke. La revista Atenea, en sus números 5 y 10, publica \"Dolencia\" y \"Tormentas\", textos que más tarde se incluyen en Residencia en la tierra, bajos los títulos de \"Madrigal escrito en invierno\" y \"Fantasma\"",
+    "level": 0
+   }
+  },
+  {
+   "n": 45,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_649a6cd1b978"
+   ],
+   "notation": "fundar {sujeto: Roque Esteban Scarpa, objeto: revista Germinal}, 1926",
+   "sources": [
+    "Roque Esteban Scarpa (1914-1995)"
+   ],
+   "sentences": [
+    "1926\nDurante sus años escolares funda la revista Germinal, de donde nace una Academia Literaria. También crea los diarios El sol de medianoche y El imparcial"
+   ],
+   "statement": {
+    "id": "s_649a6cd1b978",
+    "tier": "periodo",
+    "predicate": "fundar",
+    "predicate_text": "funda",
+    "canonical": "p_8aec4aa679d2",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_b8f1fd68585e",
+      "as": "Roque Esteban Scarpa"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_1f1b23bc4267",
+      "as": "revista Germinal"
+     }
+    ],
+    "time": {
+     "value": "1926",
+     "kind": "year",
+     "start": "1926-01-01",
+     "end": "1926-12-31",
+     "explicit": true
+    },
+    "stem": "Roque Esteban Scarpa (1914-1995)",
+    "title": "Roque Esteban Scarpa (1914-1995)",
+    "part": "cronologia",
+    "unit": 27,
+    "char_start": 204,
+    "char_end": 361,
+    "sentence": "1926\nDurante sus años escolares funda la revista Germinal, de donde nace una Academia Literaria. También crea los diarios El sol de medianoche y El imparcial",
+    "level": 0
+   }
+  },
+  {
+   "n": 46,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_c1bfbd4b0fda"
+   ],
+   "notation": "crear {sujeto: Roque Esteban Scarpa, objeto: El sol de medianoche, objeto: El imparcial}, 1926",
+   "sources": [
+    "Roque Esteban Scarpa (1914-1995)"
+   ],
+   "sentences": [
+    "1926\nDurante sus años escolares funda la revista Germinal, de donde nace una Academia Literaria. También crea los diarios El sol de medianoche y El imparcial"
+   ],
+   "statement": {
+    "id": "s_c1bfbd4b0fda",
+    "tier": "periodo",
+    "predicate": "crear",
+    "predicate_text": "crea",
+    "canonical": "p_8aec4aa679d2",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_b8f1fd68585e",
+      "as": "Roque Esteban Scarpa"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_5ce2b2949e8a",
+      "as": "El sol de medianoche"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_c5a2fc3d59a9",
+      "as": "El imparcial"
+     }
+    ],
+    "time": {
+     "value": "1926",
+     "kind": "year",
+     "start": "1926-01-01",
+     "end": "1926-12-31",
+     "explicit": true
+    },
+    "stem": "Roque Esteban Scarpa (1914-1995)",
+    "title": "Roque Esteban Scarpa (1914-1995)",
+    "part": "cronologia",
+    "unit": 27,
+    "char_start": 204,
+    "char_end": 361,
+    "sentence": "1926\nDurante sus años escolares funda la revista Germinal, de donde nace una Academia Literaria. También crea los diarios El sol de medianoche y El imparcial",
+    "level": 0
+   }
+  },
+  {
+   "n": 47,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_a2d3e36a101b"
+   ],
+   "notation": "publicar {objeto: Andarivel}, may 1927",
+   "sources": [
+    "Revistas y publicaciones de las vanguardias chilenas (1920-1938)"
+   ],
+   "sentences": [
+    "1927\nMayo. Dirigida por Gerardo Moraga Bustamante y Juan Florit, se publica el único número de la revista de arte y crítica Andarivel."
+   ],
+   "statement": {
+    "id": "s_a2d3e36a101b",
+    "tier": "periodo",
+    "predicate": "publicar",
+    "predicate_text": "se publica",
+    "canonical": "p_6dcdad719fe7",
+    "args": [
+     {
+      "role": "objeto",
+      "entity": "e_cf4839cec91b",
+      "as": "Andarivel"
+     }
+    ],
+    "time": {
+     "value": "1927-05",
+     "kind": "date",
+     "start": "1927-05-01",
+     "end": "1927-05-31",
+     "explicit": true
+    },
+    "stem": "Revistas y publicaciones de las vanguardias chilenas (1920-1938)",
+    "title": "Revistas y publicaciones de las vanguardias chilenas (1920-1938)",
+    "part": "cronologia",
+    "unit": 72,
+    "char_start": 4710,
+    "char_end": 4844,
+    "sentence": "1927\nMayo. Dirigida por Gerardo Moraga Bustamante y Juan Florit, se publica el único número de la revista de arte y crítica Andarivel.",
+    "level": 0
+   }
+  },
+  {
+   "n": 48,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_a9fca56e36c6"
+   ],
+   "notation": "publicar {sujeto: Sucesos, objeto: Un grupo de degenerados sorprendidos en Valparaíso}, 1927",
+   "sources": [
+    "Discursos sobre la homosexualidad en Chile (1875-1999)"
+   ],
+   "sentences": [
+    "1927\nUn grupo de homosexuales es detenido en Valparaíso, a partir de lo cual la revista Sucesos publica un artículo titulado \"Un grupo de degenerados sorprendidos en Valparaíso\""
+   ],
+   "statement": {
+    "id": "s_a9fca56e36c6",
+    "tier": "periodo",
+    "predicate": "publicar",
+    "predicate_text": "publica",
+    "canonical": "p_6dcdad719fe7",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_09159f1ce86a",
+      "as": "Sucesos"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_6960224bee52",
+      "as": "Un grupo de degenerados sorprendidos en Valparaíso"
+     }
+    ],
+    "time": {
+     "value": "1927",
+     "kind": "year",
+     "start": "1927-01-01",
+     "end": "1927-12-31",
+     "explicit": true
+    },
+    "stem": "Discursos sobre la homosexualidad en Chile (1875-1999)",
+    "title": "Discursos sobre la homosexualidad en Chile (1875-1999)",
+    "part": "cronologia",
+    "unit": 19,
+    "char_start": 585,
+    "char_end": 762,
+    "sentence": "1927\nUn grupo de homosexuales es detenido en Valparaíso, a partir de lo cual la revista Sucesos publica un artículo titulado \"Un grupo de degenerados sorprendidos en Valparaíso\"",
+    "level": 0
+   }
+  },
+  {
+   "n": 49,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_0d1419ce54b9"
+   ],
+   "notation": "publicar {sujeto: Carlos Hermosilla Álvarez, objeto: «sus grabados», en: revista literaria Litoral, en: Valparaíso}, 1927",
+   "sources": [
+    "Grabado Chileno Contemporáneo"
+   ],
+   "sentences": [
+    "1927\nCarlos Hermosilla comienza a publicar sus grabados en la revista literaria Litoral, en Valparaíso."
+   ],
+   "statement": {
+    "id": "s_0d1419ce54b9",
+    "tier": "periodo",
+    "predicate": "publicar",
+    "predicate_text": "comienza a publicar",
+    "canonical": "p_6dcdad719fe7",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_934fe567b2e3",
+      "as": "Carlos Hermosilla Álvarez"
+     },
+     {
+      "role": "objeto",
+      "literal": "sus grabados"
+     },
+     {
+      "role": "en",
+      "entity": "e_2c7b39356bdf",
+      "as": "revista literaria Litoral"
+     },
+     {
+      "role": "en",
+      "entity": "e_336654875ce5",
+      "as": "Valparaíso"
+     }
+    ],
+    "time": {
+     "value": "1927",
+     "kind": "year",
+     "start": "1927-01-01",
+     "end": "1927-12-31",
+     "explicit": true
+    },
+    "stem": "Grabado Chileno Contemporáneo",
+    "title": "Grabado Chileno Contemporáneo",
+    "part": "cronologia",
+    "unit": 19,
+    "char_start": 225,
+    "char_end": 328,
+    "sentence": "1927\nCarlos Hermosilla comienza a publicar sus grabados en la revista literaria Litoral, en Valparaíso.",
+    "level": 0
+   }
+  },
+  {
+   "n": 50,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_07a08e4b65cf"
+   ],
+   "notation": "publicar {sujeto: Luis Durand, en: revista Zig-Zag}, 1927",
+   "sources": [
+    "Luis Durand (1895-1954)"
+   ],
+   "sentences": [
+    "A pesar del agotamiento, producto de la ardua jornada de trabajo, persistió en sus intentos literarios y publicó por primera vez en la revista Zig-Zag, en 1927."
+   ],
+   "statement": {
+    "id": "s_07a08e4b65cf",
+    "tier": "periodo",
+    "predicate": "publicar",
+    "predicate_text": "publicó por primera vez",
+    "canonical": "p_6dcdad719fe7",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_8faeedac5ea8",
+      "as": "Luis Durand"
+     },
+     {
+      "role": "en",
+      "entity": "e_e9370598e263",
+      "as": "revista Zig-Zag"
+     }
+    ],
+    "time": {
+     "value": "1927",
+     "kind": "year",
+     "start": "1927-01-01",
+     "end": "1927-12-31",
+     "explicit": true
+    },
+    "stem": "Luis Durand (1895-1954)",
+    "title": "Luis Durand (1895-1954)",
+    "part": "presentacion",
+    "unit": 14,
+    "char_start": 1766,
+    "char_end": 1926,
+    "sentence": "A pesar del agotamiento, producto de la ardua jornada de trabajo, persistió en sus intentos literarios y publicó por primera vez en la revista Zig-Zag, en 1927.",
+    "level": 0
+   }
+  },
+  {
+   "n": 51,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_743e9b3c230f"
+   ],
+   "notation": "publicar {objeto: Amor que nunca engaña, en: revista Zig-Zag}, 1927",
+   "sources": [
+    "Luis Durand (1895-1954)"
+   ],
+   "sentences": [
+    "1927\nSu cuento \"Amor que nunca engaña\" fue publicado en la revista Zig-Zag"
+   ],
+   "statement": {
+    "id": "s_743e9b3c230f",
+    "tier": "periodo",
+    "predicate": "publicar",
+    "predicate_text": "fue publicado",
+    "canonical": "p_6dcdad719fe7",
+    "args": [
+     {
+      "role": "objeto",
+      "entity": "e_4aeae4df2eb1",
+      "as": "Amor que nunca engaña"
+     },
+     {
+      "role": "en",
+      "entity": "e_e9370598e263",
+      "as": "revista Zig-Zag"
+     }
+    ],
+    "time": {
+     "value": "1927",
+     "kind": "year",
+     "start": "1927-01-01",
+     "end": "1927-12-31",
+     "explicit": true
+    },
+    "stem": "Luis Durand (1895-1954)",
+    "title": "Luis Durand (1895-1954)",
+    "part": "cronologia",
+    "unit": 28,
+    "char_start": 397,
+    "char_end": 471,
+    "sentence": "1927\nSu cuento \"Amor que nunca engaña\" fue publicado en la revista Zig-Zag",
+    "level": 0
+   }
+  },
+  {
+   "n": 52,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_636fc69158a2"
+   ],
+   "notation": "publicar {sujeto: Manuel Rojas, objeto: Tonada del transeúnte}, 1927",
+   "sources": [
+    "Manuel Rojas (1896-1973)"
+   ],
+   "sentences": [
+    "También incursionó en la poesía, tempranamente, con el soneto \"Gusano\", antologado en la revista Los Diez, los libros Tonada del transeúnte (1927) y Deshecha rosa (1954)."
+   ],
+   "statement": {
+    "id": "s_636fc69158a2",
+    "tier": "periodo",
+    "predicate": "publicar",
+    "predicate_text": "",
+    "canonical": "p_6dcdad719fe7",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_6002c1475940",
+      "as": "Manuel Rojas Sepúlveda"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_c9264076393d",
+      "as": "Tonada del transeúnte"
+     }
+    ],
+    "time": {
+     "value": "1927",
+     "kind": "year",
+     "start": "1927-01-01",
+     "end": "1927-12-31",
+     "explicit": true
+    },
+    "stem": "Manuel Rojas (1896-1973)",
+    "title": "Manuel Rojas (1896-1973)",
+    "part": "presentacion",
+    "unit": 12,
+    "char_start": 2986,
+    "char_end": 3156,
+    "sentence": "También incursionó en la poesía, tempranamente, con el soneto \"Gusano\", antologado en la revista Los Diez, los libros Tonada del transeúnte (1927) y Deshecha rosa (1954).",
+    "level": 0
+   }
+  },
+  {
+   "n": 53,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_8c0f945e3513"
+   ],
+   "notation": "publicar {objeto: Andarivel}, 1927",
+   "sources": [
+    "Revistas y publicaciones de las vanguardias chilenas (1920-1938)"
+   ],
+   "sentences": [
+    "Ambos continuaron los propósitos de Ariel en el único número de la revista Andarivel, publicado en 1927."
+   ],
+   "statement": {
+    "id": "s_8c0f945e3513",
+    "tier": "periodo",
+    "predicate": "publicar",
+    "predicate_text": "publicado",
+    "canonical": "p_6dcdad719fe7",
+    "args": [
+     {
+      "role": "objeto",
+      "entity": "e_cf4839cec91b",
+      "as": "Andarivel"
+     }
+    ],
+    "time": {
+     "value": "1927",
+     "kind": "year",
+     "start": "1927-01-01",
+     "end": "1927-12-31",
+     "explicit": true
+    },
+    "stem": "Revistas y publicaciones de las vanguardias chilenas (1920-1938)",
+    "title": "Revistas y publicaciones de las vanguardias chilenas (1920-1938)",
+    "part": "presentacion",
+    "unit": 30,
+    "char_start": 7390,
+    "char_end": 7494,
+    "sentence": "Ambos continuaron los propósitos de Ariel en el único número de la revista Andarivel, publicado en 1927.",
+    "level": 0
+   }
+  },
+  {
+   "n": 54,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_263f6fb1fb1f"
+   ],
+   "notation": "publicar {objeto: El castellano de nuestros deportistas (football-balompié), en: Revista Studium}, 1927",
+   "sources": [
+    "Rodolfo Oroz Scheibe (1895-1997)"
+   ],
+   "sentences": [
+    "Uno de sus artículos que llama la atención -por la peculiaridad del campo de estudio del que se ocupa- es: \"El castellano de nuestros deportistas (football-balompié)\" publicado en Revista Studium en 1927."
+   ],
+   "statement": {
+    "id": "s_263f6fb1fb1f",
+    "tier": "periodo",
+    "predicate": "publicar",
+    "predicate_text": "publicado",
+    "canonical": "p_6dcdad719fe7",
+    "args": [
+     {
+      "role": "objeto",
+      "entity": "e_673193af46ee",
+      "as": "El castellano de nuestros deportistas (football-balompié)"
+     },
+     {
+      "role": "en",
+      "entity": "e_2585041cac85",
+      "as": "Revista Studium"
+     }
+    ],
+    "time": {
+     "value": "1927",
+     "kind": "year",
+     "start": "1927-01-01",
+     "end": "1927-12-31",
+     "explicit": true
+    },
+    "stem": "Rodolfo Oroz Scheibe (1895-1997)",
+    "title": "Rodolfo Oroz Scheibe (1895-1997)",
+    "part": "presentacion",
+    "unit": 7,
+    "char_start": 1024,
+    "char_end": 1228,
+    "sentence": "Uno de sus artículos que llama la atención -por la peculiaridad del campo de estudio del que se ocupa- es: \"El castellano de nuestros deportistas (football-balompié)\" publicado en Revista Studium en 1927.",
+    "level": 0
+   }
+  },
+  {
+   "n": 55,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_ffab85c9f2ed"
+   ],
+   "notation": "publicar {sujeto: Pedro Plonka, sujeto: Salvador Reyes, sujeto: Julio Walton Hesse, en: revista literaria Litoral}, 1927–1928",
+   "sources": [
+    "Revistas y publicaciones de las vanguardias chilenas (1920-1938)"
+   ],
+   "sentences": [
+    "Esta revista -en la que publicaron poetas como Pedro Plonka, Salvador Reyes o Julio Walton- se caracterizó además por su producción de imágenes a manos de Carlos Hermosilla Álvarez (1905-1991), Germán Baltra o Lautaro Alvial, entre otros, quienes utilizaron las técnicas de la linografía y la xilografía en portadas, títulos e ilustraciones interiores."
+   ],
+   "statement": {
+    "id": "s_ffab85c9f2ed",
+    "tier": "periodo",
+    "predicate": "publicar",
+    "predicate_text": "publicaron",
+    "canonical": "p_6dcdad719fe7",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_108f0edb882a",
+      "as": "Pedro Plonka"
+     },
+     {
+      "role": "sujeto",
+      "entity": "e_6a8d39445344",
+      "as": "Salvador Reyes"
+     },
+     {
+      "role": "sujeto",
+      "entity": "e_a35f04585953",
+      "as": "Julio Walton Hesse"
+     },
+     {
+      "role": "en",
+      "entity": "e_2c7b39356bdf",
+      "as": "Litoral"
+     }
+    ],
+    "time": {
+     "value": "1927/1928",
+     "kind": "period",
+     "start": "1927-01-01",
+     "end": "1928-12-31",
+     "explicit": false
+    },
+    "stem": "Revistas y publicaciones de las vanguardias chilenas (1920-1938)",
+    "title": "Revistas y publicaciones de las vanguardias chilenas (1920-1938)",
+    "part": "presentacion",
+    "unit": 23,
+    "char_start": 5543,
+    "char_end": 5895,
+    "sentence": "Esta revista -en la que publicaron poetas como Pedro Plonka, Salvador Reyes o Julio Walton- se caracterizó además por su producción de imágenes a manos de Carlos Hermosilla Álvarez (1905-1991), Germán Baltra o Lautaro Alvial, entre otros, quienes utilizaron las técnicas de la linografía y la xilografía en portadas, títulos e ilustraciones interiores.",
+    "level": 0
+   }
+  },
+  {
+   "n": 56,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_a64e0af78170"
+   ],
+   "notation": "publicar la traducción {sujeto: María Monvel, de: \"Soneto\", de: Félix Arvers}, 1927–1931",
+   "sources": [
+    "Para todos (1927-1931)"
+   ],
+   "sentences": [
+    "En la revista, Monvel publicó la traducción del poema \"Soneto\" de Félix Arvers (1806-1850)."
+   ],
+   "statement": {
+    "id": "s_a64e0af78170",
+    "tier": "periodo",
+    "predicate": "publicar la traducción",
+    "predicate_text": "publicó la traducción",
+    "canonical": "p_83c8200afa96",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_8c91f4367a11",
+      "as": "María Monvel"
+     },
+     {
+      "role": "de",
+      "entity": "e_63df6c346677",
+      "as": "\"Soneto\""
+     },
+     {
+      "role": "de",
+      "entity": "e_3142d8ae9e7e",
+      "as": "Félix Arvers"
+     }
+    ],
+    "time": {
+     "value": "1927/1931",
+     "kind": "period",
+     "start": "1927-01-01",
+     "end": "1931-12-31",
+     "explicit": false
+    },
+    "stem": "Para todos (1927-1931)",
+    "title": "Para todos (1927-1931)",
+    "part": "presentacion",
+    "unit": 5,
+    "char_start": 665,
+    "char_end": 756,
+    "sentence": "En la revista, Monvel publicó la traducción del poema \"Soneto\" de Félix Arvers (1806-1850).",
+    "level": 0
+   }
+  },
+  {
+   "n": 57,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_aa9e747d2afd",
+    "s_89642947c03a"
+   ],
+   "notation": "fundar {sujeto: Enrique Bunster Tagle, objeto: Match}, 1928",
+   "sources": [
+    "Enrique Bunster Tagle (1912-1976)"
+   ],
+   "sentences": [
+    "Con esta experiencia, en 1928 fundó la revista deportiva Match, donde participó como redactor, y continuó durante toda su vida escribiendo en diarios como La Nación y El Mercurio y en las revistas Zig-Zag, Ecran y Qué Pasa.",
+    "1928\nFunda la revista deportiva Match."
+   ],
+   "statement": {
+    "id": "s_aa9e747d2afd",
+    "tier": "periodo",
+    "predicate": "fundar",
+    "predicate_text": "fundó",
+    "canonical": "p_8aec4aa679d2",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_5c8a0fb08aa3",
+      "as": "Enrique Bunster Tagle"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_802e1ef9e3fe",
+      "as": "Match"
+     }
+    ],
+    "time": {
+     "value": "1928",
+     "kind": "year",
+     "start": "1928-01-01",
+     "end": "1928-12-31",
+     "explicit": true
+    },
+    "stem": "Enrique Bunster Tagle (1912-1976)",
+    "title": "Enrique Bunster Tagle (1912-1976)",
+    "part": "presentacion",
+    "unit": 2,
+    "char_start": 415,
+    "char_end": 638,
+    "sentence": "Con esta experiencia, en 1928 fundó la revista deportiva Match, donde participó como redactor, y continuó durante toda su vida escribiendo en diarios como La Nación y El Mercurio y en las revistas Zig-Zag, Ecran y Qué Pasa.",
+    "level": 0
+   }
+  },
+  {
+   "n": 58,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_f72251356e61"
+   ],
+   "notation": "crear {sujeto: «el comité editorial», objeto: revista Letras}, 1928",
+   "sources": [
+    "Manuel Eduardo Hübner Richardson (1905-1988)"
+   ],
+   "sentences": [
+    "1928\nManuel Eduardo Hübner integra el comité editorial que crea la revista Letras"
+   ],
+   "statement": {
+    "id": "s_f72251356e61",
+    "tier": "periodo",
+    "predicate": "crear",
+    "predicate_text": "crea",
+    "canonical": "p_8aec4aa679d2",
+    "args": [
+     {
+      "role": "sujeto",
+      "literal": "el comité editorial"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_d7e167455f33",
+      "as": "revista Letras"
+     }
+    ],
+    "time": {
+     "value": "1928",
+     "kind": "year",
+     "start": "1928-01-01",
+     "end": "1928-12-31",
+     "explicit": true
+    },
+    "stem": "Manuel Eduardo Hübner Richardson (1905-1988)",
+    "title": "Manuel Eduardo Hübner Richardson (1905-1988)",
+    "part": "cronologia",
+    "unit": 25,
+    "char_start": 729,
+    "char_end": 810,
+    "sentence": "1928\nManuel Eduardo Hübner integra el comité editorial que crea la revista Letras",
+    "level": 0
+   }
+  },
+  {
+   "n": 59,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_ad2f8fbf4a53"
+   ],
+   "notation": "publicar {objeto: Match, en: Santiago}, 1928",
+   "sources": [
+    "Primeras revistas deportivas en Chile (1889-1948)"
+   ],
+   "sentences": [
+    "1928\nSe publica en Santiago el primer número de la revista Match."
+   ],
+   "statement": {
+    "id": "s_ad2f8fbf4a53",
+    "tier": "periodo",
+    "predicate": "publicar",
+    "predicate_text": "Se publica",
+    "canonical": "p_6dcdad719fe7",
+    "args": [
+     {
+      "role": "objeto",
+      "entity": "e_802e1ef9e3fe",
+      "as": "Match"
+     },
+     {
+      "role": "en",
+      "entity": "e_6e4a5777d55e",
+      "as": "Santiago"
+     }
+    ],
+    "time": {
+     "value": "1928",
+     "kind": "year",
+     "start": "1928-01-01",
+     "end": "1928-12-31",
+     "explicit": true
+    },
+    "stem": "Primeras revistas deportivas en Chile (1889-1948)",
+    "title": "Primeras revistas deportivas en Chile (1889-1948)",
+    "part": "cronologia",
+    "unit": 33,
+    "char_start": 1303,
+    "char_end": 1368,
+    "sentence": "1928\nSe publica en Santiago el primer número de la revista Match.",
+    "level": 0
+   }
+  },
+  {
+   "n": 60,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_416afc9be203"
+   ],
+   "notation": "crear {sujeto: Tomás Lago, objeto: Revista de Educación}, 1928",
+   "sources": [
+    "Tomás Lago Pinto (1903-1975)"
+   ],
+   "sentences": [
+    "Sus esfuerzos por promover la cultura nacional dieron vida a otras importantes iniciativas: creó y dirigió la Revista de Educación (1928), órgano del ministerio del ramo; fue miembro fundador de la Sociedad de Escritores de Chile (1932) y de la Alianza de Intelectuales de Chile; organizó la Primera Feria del Libro de Santiago (1938) e impulsó la instauración del Premio Nacional de Literatura, oficializado en 1942."
+   ],
+   "statement": {
+    "id": "s_416afc9be203",
+    "tier": "periodo",
+    "predicate": "crear",
+    "predicate_text": "creó",
+    "canonical": "p_8aec4aa679d2",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_1d0093991f8b",
+      "as": "Tomás Lago"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_6ccd9cfe608c",
+      "as": "Revista de Educación"
+     }
+    ],
+    "time": {
+     "value": "1928",
+     "kind": "year",
+     "start": "1928-01-01",
+     "end": "1928-12-31",
+     "explicit": true
+    },
+    "stem": "Tomás Lago Pinto (1903-1975)",
+    "title": "Tomás Lago Pinto (1903-1975)",
+    "part": "presentacion",
+    "unit": 17,
+    "char_start": 3697,
+    "char_end": 4114,
+    "sentence": "Sus esfuerzos por promover la cultura nacional dieron vida a otras importantes iniciativas: creó y dirigió la Revista de Educación (1928), órgano del ministerio del ramo; fue miembro fundador de la Sociedad de Escritores de Chile (1932) y de la Alianza de Intelectuales de Chile; organizó la Primera Feria del Libro de Santiago (1938) e impulsó la instauración del Premio Nacional de Literatura, oficializado en 1942.",
+    "level": 0
+   }
+  },
+  {
+   "n": 61,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_ce8757d3dad8"
+   ],
+   "notation": "crear {sujeto: Imaginismo, objeto: revista Letras, junto a: criollismo}, 1928–1929",
+   "sources": [
+    "Imaginismo"
+   ],
+   "sentences": [
+    "Uno de los hitos más importantes de los imaginistas fue crear, junto a destacados escritores criollistas, la Revista Letras, en vísperas de la crisis económica de 1929."
+   ],
+   "statement": {
+    "id": "s_ce8757d3dad8",
+    "tier": "periodo",
+    "predicate": "crear",
+    "predicate_text": "fue crear",
+    "canonical": "p_8aec4aa679d2",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_eccbdc682376",
+      "as": "Imaginismo"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_d7e167455f33",
+      "as": "Revista Letras"
+     },
+     {
+      "role": "junto a",
+      "entity": "e_7e70e0fe5087",
+      "as": "Criollismo"
+     }
+    ],
+    "time": {
+     "value": "1928/1929",
+     "kind": "period",
+     "start": "1928-01-01",
+     "end": "1929-12-31",
+     "explicit": true
+    },
+    "stem": "Imaginismo",
+    "title": "Imaginismo",
+    "part": "presentacion",
+    "unit": 14,
+    "char_start": 2628,
+    "char_end": 2796,
+    "sentence": "Uno de los hitos más importantes de los imaginistas fue crear, junto a destacados escritores criollistas, la Revista Letras, en vísperas de la crisis económica de 1929.",
+    "level": 0
+   }
+  },
+  {
+   "n": 62,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_9f3a32c48a8c"
+   ],
+   "notation": "fundar {sujeto: Pablo Garrido, sujeto: Atilio Macchiavello Varas, objeto: Acronal, en: Antofagasta}, 1928–1929",
+   "sources": [
+    "Revistas y publicaciones de las vanguardias chilenas (1920-1938)"
+   ],
+   "sentences": [
+    "Pablo Garrido, hacia fines de la década se embarcó en otro proyecto en la ciudad de Antofagasta, donde fundó la revista Acronal, en compañía de Atilio Macchiavello Varas."
+   ],
+   "statement": {
+    "id": "s_9f3a32c48a8c",
+    "tier": "periodo",
+    "predicate": "fundar",
+    "predicate_text": "fundó",
+    "canonical": "p_8aec4aa679d2",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_d990c0f63473",
+      "as": "Pablo Garrido"
+     },
+     {
+      "role": "sujeto",
+      "entity": "e_78c23f7e0b0c",
+      "as": "Atilio Macchiavello Varas"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_7255889f5df8",
+      "as": "Acronal"
+     },
+     {
+      "role": "en",
+      "entity": "e_c80e8496d266",
+      "as": "Antofagasta"
+     }
+    ],
+    "time": {
+     "value": "1928/1929",
+     "kind": "period",
+     "start": "1928-01-01",
+     "end": "1929-12-31",
+     "explicit": false
+    },
+    "stem": "Revistas y publicaciones de las vanguardias chilenas (1920-1938)",
+    "title": "Revistas y publicaciones de las vanguardias chilenas (1920-1938)",
+    "part": "presentacion",
+    "unit": 20,
+    "char_start": 5145,
+    "char_end": 5315,
+    "sentence": "Pablo Garrido, hacia fines de la década se embarcó en otro proyecto en la ciudad de Antofagasta, donde fundó la revista Acronal, en compañía de Atilio Macchiavello Varas.",
+    "level": 0
+   }
+  },
+  {
+   "n": 63,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_7990b75723e0"
+   ],
+   "notation": "publicar {sujeto: César Vallejo, sujeto: José María Eguren, sujeto: Martín Adán, sujeto: Emilio Adolfo Westphalen, en: revista Gong}, 1928–1929",
+   "sources": [
+    "Revistas y publicaciones de las vanguardias chilenas (1920-1938)"
+   ],
+   "sentences": [
+    "Esta revista, encabezada por Oreste Plath (1907-1996), contó con la participación de poetas chilenos como Jacobo Danke, Alejandro Galaz, Guillermo Quiñones y Plonka; además, se publicaron textos de poetas peruanos como César Vallejo (1892-1938), José María Eguren (1882-1942), Martín Adán (1908-1985) y Emilio Adolfo Westphalen (1911-2001) o dedicados a autores de Perú como Serafín Delmar (1901-1980), Magda Portal (1900-1989) y José Carlos Mariátegui (1894-1930)."
+   ],
+   "statement": {
+    "id": "s_7990b75723e0",
+    "tier": "periodo",
+    "predicate": "publicar",
+    "predicate_text": "se publicaron textos de",
+    "canonical": "p_6dcdad719fe7",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_dcec4e1a0ddc",
+      "as": "César Vallejo"
+     },
+     {
+      "role": "sujeto",
+      "entity": "e_d7c34a050863",
+      "as": "José María Eguren"
+     },
+     {
+      "role": "sujeto",
+      "entity": "e_5b9c352107d2",
+      "as": "Martín Adán"
+     },
+     {
+      "role": "sujeto",
+      "entity": "e_93a2427591c7",
+      "as": "Emilio Adolfo Westphalen"
+     },
+     {
+      "role": "en",
+      "entity": "e_45b0c0c21786",
+      "as": "Gong"
+     }
+    ],
+    "time": {
+     "value": "1928/1929",
+     "kind": "period",
+     "start": "1928-01-01",
+     "end": "1929-12-31",
+     "explicit": false
+    },
+    "stem": "Revistas y publicaciones de las vanguardias chilenas (1920-1938)",
+    "title": "Revistas y publicaciones de las vanguardias chilenas (1920-1938)",
+    "part": "presentacion",
+    "unit": 25,
+    "char_start": 6065,
+    "char_end": 6530,
+    "sentence": "Esta revista, encabezada por Oreste Plath (1907-1996), contó con la participación de poetas chilenos como Jacobo Danke, Alejandro Galaz, Guillermo Quiñones y Plonka; además, se publicaron textos de poetas peruanos como César Vallejo (1892-1938), José María Eguren (1882-1942), Martín Adán (1908-1985) y Emilio Adolfo Westphalen (1911-2001) o dedicados a autores de Perú como Serafín Delmar (1901-1980), Magda Portal (1900-1989) y José Carlos Mariátegui (1894-1930).",
+    "level": 0
+   }
+  },
+  {
+   "n": 64,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_3c7a60b7bd9d"
+   ],
+   "notation": "publicar {objeto: revista El Chuncho, en: Puente Alto}, desde 1928",
+   "sources": [
+    "Puente Alto (1892-1960)"
+   ],
+   "sentences": [
+    "Así lo destacaron varios números de la revista El Chuncho, publicada en la comuna con el objetivo de exponer sus adelantos."
+   ],
+   "statement": {
+    "id": "s_3c7a60b7bd9d",
+    "tier": "periodo",
+    "predicate": "publicar",
+    "predicate_text": "publicada",
+    "canonical": "p_6dcdad719fe7",
+    "args": [
+     {
+      "role": "objeto",
+      "entity": "e_7e8b628758bd",
+      "as": "revista El Chuncho"
+     },
+     {
+      "role": "en",
+      "entity": "e_8a308009e0a9",
+      "as": "Puente Alto"
+     }
+    ],
+    "time": {
+     "value": "1928/..",
+     "kind": "period",
+     "start": "1928-01-01",
+     "end": null,
+     "explicit": false
+    },
+    "stem": "Puente Alto (1892-1960)",
+    "title": "Puente Alto (1892-1960)",
+    "part": "presentacion",
+    "unit": 15,
+    "char_start": 2597,
+    "char_end": 2720,
+    "sentence": "Así lo destacaron varios números de la revista El Chuncho, publicada en la comuna con el objetivo de exponer sus adelantos.",
+    "level": 0
+   }
+  },
+  {
+   "n": 65,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_2545d66bfad0"
+   ],
+   "notation": "fundar {sujeto: Oreste Plath, objeto: revista Gong, en: Valparaíso}, ago 1929",
+   "sources": [
+    "Oreste Plath (1907-1996)"
+   ],
+   "sentences": [
+    "Por su parte, Oreste Plath fundó en agosto de ese mismo año la revista Gong de Valparaíso."
+   ],
+   "statement": {
+    "id": "s_2545d66bfad0",
+    "tier": "periodo",
+    "predicate": "fundar",
+    "predicate_text": "fundó",
+    "canonical": "p_8aec4aa679d2",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_80d9b983de61",
+      "as": "Oreste Plath"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_45b0c0c21786",
+      "as": "revista Gong"
+     },
+     {
+      "role": "en",
+      "entity": "e_336654875ce5",
+      "as": "Valparaíso"
+     }
+    ],
+    "time": {
+     "value": "1929-08",
+     "kind": "date",
+     "start": "1929-08-01",
+     "end": "1929-08-31",
+     "explicit": true
+    },
+    "stem": "Oreste Plath (1907-1996)",
+    "title": "Oreste Plath (1907-1996)",
+    "part": "presentacion",
+    "unit": 6,
+    "char_start": 1003,
+    "char_end": 1093,
+    "sentence": "Por su parte, Oreste Plath fundó en agosto de ese mismo año la revista Gong de Valparaíso.",
+    "level": 0
+   }
+  },
+  {
+   "n": 66,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_a8f20bf55093"
+   ],
+   "notation": "publicar {objeto: Acronal, en: Antofagasta}, nov 1929",
+   "sources": [
+    "Revistas y publicaciones de las vanguardias chilenas (1920-1938)"
+   ],
+   "sentences": [
+    "1929\nNoviembre. Se publica en Antofagasta el primer número de la revista Acronal, a cargo de Atilio Macchiavello Varas y Pablo Garrido."
+   ],
+   "statement": {
+    "id": "s_a8f20bf55093",
+    "tier": "periodo",
+    "predicate": "publicar",
+    "predicate_text": "Se publica",
+    "canonical": "p_6dcdad719fe7",
+    "args": [
+     {
+      "role": "objeto",
+      "entity": "e_7255889f5df8",
+      "as": "Acronal"
+     },
+     {
+      "role": "en",
+      "entity": "e_c80e8496d266",
+      "as": "Antofagasta"
+     }
+    ],
+    "time": {
+     "value": "1929-11",
+     "kind": "date",
+     "start": "1929-11-01",
+     "end": "1929-11-30",
+     "explicit": true
+    },
+    "stem": "Revistas y publicaciones de las vanguardias chilenas (1920-1938)",
+    "title": "Revistas y publicaciones de las vanguardias chilenas (1920-1938)",
+    "part": "cronologia",
+    "unit": 77,
+    "char_start": 5406,
+    "char_end": 5541,
+    "sentence": "1929\nNoviembre. Se publica en Antofagasta el primer número de la revista Acronal, a cargo de Atilio Macchiavello Varas y Pablo Garrido.",
+    "level": 0
+   }
+  },
+  {
+   "n": 67,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_051069212fb6"
+   ],
+   "notation": "fundar {sujeto: Oreste Plath, con: Jacobo Danke, objeto: revista Gong, en: Valparaíso}, 1929",
+   "sources": [
+    "Oreste Plath (1907-1996)"
+   ],
+   "sentences": [
+    "1929\nJunto a Jacobo Danke funda la revista Gong en Valparaíso. Publica Poemario"
+   ],
+   "statement": {
+    "id": "s_051069212fb6",
+    "tier": "periodo",
+    "predicate": "fundar",
+    "predicate_text": "funda la revista Gong",
+    "canonical": "p_8aec4aa679d2",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_80d9b983de61",
+      "as": "Oreste Plath"
+     },
+     {
+      "role": "con",
+      "entity": "e_dd13ffe4c869",
+      "as": "Juan Cabrera Pajarito"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_45b0c0c21786",
+      "as": "revista Gong"
+     },
+     {
+      "role": "en",
+      "entity": "e_336654875ce5",
+      "as": "Valparaíso"
+     }
+    ],
+    "time": {
+     "value": "1929",
+     "kind": "year",
+     "start": "1929-01-01",
+     "end": "1929-12-31",
+     "explicit": true
+    },
+    "stem": "Oreste Plath (1907-1996)",
+    "title": "Oreste Plath (1907-1996)",
+    "part": "cronologia",
+    "unit": 23,
+    "char_start": 79,
+    "char_end": 158,
+    "sentence": "1929\nJunto a Jacobo Danke funda la revista Gong en Valparaíso. Publica Poemario",
+    "level": 0
+   }
+  },
+  {
+   "n": 68,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_2fe2b1c91885"
+   ],
+   "notation": "publicar {sujeto: Oreste Plath, objeto: Poemario}, 1929",
+   "sources": [
+    "Oreste Plath (1907-1996)"
+   ],
+   "sentences": [
+    "1929\nJunto a Jacobo Danke funda la revista Gong en Valparaíso. Publica Poemario"
+   ],
+   "statement": {
+    "id": "s_2fe2b1c91885",
+    "tier": "periodo",
+    "predicate": "publicar",
+    "predicate_text": "Publica",
+    "canonical": "p_6dcdad719fe7",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_80d9b983de61",
+      "as": "Oreste Plath"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_2892734df5d3",
+      "as": "Poemario"
+     }
+    ],
+    "time": {
+     "value": "1929",
+     "kind": "year",
+     "start": "1929-01-01",
+     "end": "1929-12-31",
+     "explicit": true
+    },
+    "stem": "Oreste Plath (1907-1996)",
+    "title": "Oreste Plath (1907-1996)",
+    "part": "cronologia",
+    "unit": 23,
+    "char_start": 79,
+    "char_end": 158,
+    "sentence": "1929\nJunto a Jacobo Danke funda la revista Gong en Valparaíso. Publica Poemario",
+    "level": 0
+   }
+  },
+  {
+   "n": 69,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_9644083f8817"
+   ],
+   "notation": "crear {sujeto: Centros de Alumnos del Conservatorio Nacional de Música, objeto: Revista Musical}, 1929",
+   "sources": [
+    "Publicaciones periódicas sobre música en Chile (1852-2000)"
+   ],
+   "sentences": [
+    "1929\nLos Centros de Alumnos del Conservatorio Nacional de Música crean Revista Musical (1929), Pauta (1943-1945) y Psalterium (1947)"
+   ],
+   "statement": {
+    "id": "s_9644083f8817",
+    "tier": "periodo",
+    "predicate": "crear",
+    "predicate_text": "crean",
+    "canonical": "p_8aec4aa679d2",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_b79f9c5832e9",
+      "as": "Centros de Alumnos del Conservatorio Nacional de Música"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_8989bb814615",
+      "as": "Revista Musical"
+     }
+    ],
+    "time": {
+     "value": "1929",
+     "kind": "year",
+     "start": "1929-01-01",
+     "end": "1929-12-31",
+     "explicit": false
+    },
+    "stem": "Publicaciones periódicas sobre música en Chile (1852-2000)",
+    "title": "Publicaciones periódicas sobre música en Chile (1852-2000)",
+    "part": "cronologia",
+    "unit": 19,
+    "char_start": 550,
+    "char_end": 682,
+    "sentence": "1929\nLos Centros de Alumnos del Conservatorio Nacional de Música crean Revista Musical (1929), Pauta (1943-1945) y Psalterium (1947)",
+    "level": 0
+   }
+  },
+  {
+   "n": 70,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_a1cde2c6bf53"
+   ],
+   "notation": "fundar {sujeto: Tomás Lago, objeto: Revista de Educación}, 1929",
+   "sources": [
+    "Tomás Lago Pinto (1903-1975)"
+   ],
+   "sentences": [
+    "1929\nFunda la Revista de Educación, órgano oficial del Ministerio de Educación de Chile, cuya dirección ocupa hasta 1931."
+   ],
+   "statement": {
+    "id": "s_a1cde2c6bf53",
+    "tier": "periodo",
+    "predicate": "fundar",
+    "predicate_text": "Funda",
+    "canonical": "p_8aec4aa679d2",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_1d0093991f8b",
+      "as": "Tomás Lago"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_6ccd9cfe608c",
+      "as": "Revista de Educación"
+     }
+    ],
+    "time": {
+     "value": "1929",
+     "kind": "year",
+     "start": "1929-01-01",
+     "end": "1929-12-31",
+     "explicit": true
+    },
+    "stem": "Tomás Lago Pinto (1903-1975)",
+    "title": "Tomás Lago Pinto (1903-1975)",
+    "part": "cronologia",
+    "unit": 23,
+    "char_start": 248,
+    "char_end": 369,
+    "sentence": "1929\nFunda la Revista de Educación, órgano oficial del Ministerio de Educación de Chile, cuya dirección ocupa hasta 1931.",
+    "level": 0
+   }
+  },
+  {
+   "n": 71,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_644dc23ae5cf"
+   ],
+   "notation": "publicar {objeto: «un homenaje», a: José Domingo Gómez Rojas}, nov 1920",
+   "sources": [
+    "Juventud (1911-1951)"
+   ],
+   "sentences": [
+    "1920\nHacia noviembre. Luego de meses sin publicación a causa del asalto a la sede, aparece una nueva edición de la revista Juventud con motivo de la Fiesta de la Primavera. En este número se publica un homenaje dedicado a José Domingo Gómez Rojas."
+   ],
+   "statement": {
+    "id": "s_644dc23ae5cf",
+    "tier": "periodo",
+    "predicate": "publicar",
+    "predicate_text": "se publica",
+    "canonical": "p_6dcdad719fe7",
+    "args": [
+     {
+      "role": "objeto",
+      "literal": "un homenaje"
+     },
+     {
+      "role": "a",
+      "entity": "e_87bac437fd90",
+      "as": "José Domingo Gómez Rojas"
+     }
+    ],
+    "time": {
+     "value": "1920-11",
+     "kind": "date",
+     "start": "1920-11-01",
+     "end": "1920-11-30",
+     "explicit": true
+    },
+    "stem": "Juventud (1911-1951)",
+    "title": "Juventud (1911-1951)",
+    "part": "cronologia",
+    "unit": 30,
+    "char_start": 1292,
+    "char_end": 1539,
+    "sentence": "1920\nHacia noviembre. Luego de meses sin publicación a causa del asalto a la sede, aparece una nueva edición de la revista Juventud con motivo de la Fiesta de la Primavera. En este número se publica un homenaje dedicado a José Domingo Gómez Rojas.",
+    "level": 1
+   }
+  }
+ ],
+ "seconds": 4.27,
+ "cost": 0.0005786228,
+ "id": "per-2",
+ "kind": "clase y período, sin entidad"
+}

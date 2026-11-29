@@ -1,0 +1,106 @@
+{
+ "id": "causa-2",
+ "kind": "modelo",
+ "plans": [
+  {
+   "consultas": [
+    {
+     "entidades": [
+      {
+       "id": "E1",
+       "rol": null
+      }
+     ],
+     "modo": "cualquiera",
+     "predicados": [
+      "asolar",
+      "azotar las provincias",
+      "castigar",
+      "dejar",
+      "destruir",
+      "obligar"
+     ],
+     "desde": 1939,
+     "hasta": null,
+     "palabras": "",
+     "tipo_participante": null
+    }
+   ],
+   "ver_antes": false
+  }
+ ],
+ "failed": null,
+ "queries": [
+  {
+   "label": "C1",
+   "ownLevel": 0,
+   "read": 14,
+   "ownRows": 6,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "terremoto de Chillán · «dejar» o «destruir» o «obligar» o «asolar» o «castigar» o «azotar las provincias» · desde 1939",
+     "url": "e=e_011c242cb707&desde=1939&p=p_e05ccb484845&p=p_86e1bae9cc45&p=p_c78de088844a&p=p_16f382e9d621&p=p_53ee47cf48cf&p=p_f88022bbe593",
+     "total": 6,
+     "minisites": 4
+    },
+    {
+     "name": "todo lo de estas entidades",
+     "title": "terremoto de Chillán · desde 1939",
+     "url": "e=e_011c242cb707&desde=1939",
+     "total": 14,
+     "minisites": 8
+    }
+   ]
+  }
+ ],
+ "read": [
+  [
+   "s_092c982bcb0d"
+  ],
+  [
+   "s_743a192d02ba"
+  ],
+  [
+   "s_484ba0bcb3ab"
+  ],
+  [
+   "s_9d8c4479bb15"
+  ],
+  [
+   "s_df8a28bdf1ad"
+  ],
+  [
+   "s_cfdd73c901a0"
+  ],
+  [
+   "s_1b7f65354a42"
+  ],
+  [
+   "s_283c46a90ea0"
+  ],
+  [
+   "s_5b6335cc5c50"
+  ],
+  [
+   "s_d51247fc57b1"
+  ],
+  [
+   "s_e63647179113"
+  ],
+  [
+   "s_3ec00a985339"
+  ],
+  [
+   "s_9c05cba3539b"
+  ],
+  [
+   "s_cd966c822ec5"
+  ]
+ ],
+ "own": 6,
+ "seconds": 2.24,
+ "cost": 0.000130450000448,
+ "calls": 1,
+ "tokens_out": 152
+}

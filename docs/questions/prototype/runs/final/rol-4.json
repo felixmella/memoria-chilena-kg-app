@@ -1,0 +1,2377 @@
+{
+ "question": "¿Quiénes fueron ministros del Interior?",
+ "graph": "corpus-final",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "writer": "zai-org/GLM-5.3-Flash",
+ "calls": [
+  {
+   "step": "leer",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "prompt_tokens": 685,
+   "completion_tokens": 39,
+   "cached": 640,
+   "cost": 1.77576e-05,
+   "seconds": 0.83,
+   "finish": "stop",
+   "user": "¿Quiénes fueron ministros del Interior?",
+   "raw": "{\"ambito\": \"grafo\", \"menciones\": [\"ministro del Interior\"], \"desde\": null, \"hasta\": null, \"tipo\": \"lista\"}"
+  },
+  {
+   "step": "consultar",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "prompt_tokens": 1650,
+   "completion_tokens": 119,
+   "cached": 1536,
+   "cost": 5.0673840000000005e-05,
+   "seconds": 0.94,
+   "finish": "stop",
+   "user": "Pregunta: «¿Quiénes fueron ministros del Interior?»\nLeído de la pregunta: tipo «lista»; período: no dice.\n\nEntidades del grafo para «ministro del Interior»:\n[E1] Ministro del Interior · cargo · 29 afirmaciones en 18 minisitios · 1826–1988 · «Cargo ministerial chileno ocupado por el almirante Holger durante el gobierno de González Videla.»\n     perfil: atributo (24): nombrar 15, designar 3, ser 2, asumir, desempeñarse, encabezar, ser ministro de Hacienda; objeto (2): desempeñar, ocupar; como (1): asumir; en (1): participar; sujeto (1): seguir\n     aparece con: José Manuel Balmaceda 4, Arturo Alessandri Palma 3, Emiliano Figueroa 3, José Victorino Lastarria 3, Carlos Ibáñez del Campo 2, Ramón Briseño 2, José Joaquín Pérez 2, Carlos Cáceres 2\n[E2] Ministro del Interior, Relaciones Exteriores, de Guerra y Marina · cargo · 5 afirmaciones en 2 minisitios · 1830–1835 · «Cargo ministerial que ocupó Diego Portales bajo Ovalle y Prieto.»\n     perfil: atributo (3): nombrar 2, asumir; como (1): asumir; en (1): secundar\n     aparece con: Diego Portales 5, José Tomás Ovalle 3, José Joaquín Prieto 1\n[E3] Ministro del Interior y Relaciones Exteriores · cargo · 1 afirmaciones en 1 minisitios · 1845–1845 · «Cargo ministerial chileno que ocupó Montt en 1845.»",
+   "raw": "{\"consultas\": [{\"entidades\": [{\"id\": \"E1\", \"rol\": \"atributo\"}], \"modo\": \"todas\", \"predicados\": [\"nombrar\", \"designar\", \"ser\", \"asumir\", \"desempeñarse\", \"encabezar\", \"ocupar\", \"desempeñar\"], \"desde\": null, \"hasta\": null, \"palabras\": \"\", \"tipo_participante\": \"PERSON\"}], \"ver_antes\": false}"
+  },
+  {
+   "step": "responder",
+   "model": "zai-org/GLM-5.3-Flash",
+   "prompt_tokens": 2758,
+   "completion_tokens": 252,
+   "cached": 0,
+   "cost": 0.00032382,
+   "seconds": 1.75,
+   "finish": "stop",
+   "user": "Pregunta: «¿Quiénes fueron ministros del Interior?»\n\n[C1] Consulta 1: Ministro del Interior (atributo) · «ser» o «desempeñarse» o «nombrar» o «asumir» o «encabezar» o «designar» … · con persona. La base de datos cuenta 24 afirmaciones de 16 minisitios, entre 1826 y 1988.\nEn ellas participan, en cualquier rol y además de lo consultado, estas entidades distintas: 20 personas, 3 cargos, 1 acontecimientos, 1 organizaciones, 1 otras (no todas son lo que se pregunta). Las más frecuentes, con su número de afirmaciones: Arturo Alessandri Palma (3), Emiliano Figueroa (3), José Manuel Balmaceda (3), José Victorino Lastarria (3), Carlos Ibáñez del Campo (2), José Joaquín Pérez (2), Carlos Cáceres (2), Ministro de Relaciones Exteriores (2), Eusebio Lillo (2), Miguel Luis Amunátegui (2), Pedro Aguirre Cerda (2), Aníbal Pinto (2), Holger (1), Ministro de Defensa (1), Ramón Briseño (1).\n[1] ser {sujeto: Eusebio Lillo, atributo: Senador de la República, atributo: Ministro del Interior}, 1826–1910 — «Eusebio Lillo Robles (1826-1910)»\n[2] nombrar {objeto: Ramón Briseño, atributo: Ministro del Interior, de: gobierno de José Joaquín Pérez}, 2 ago 1854 — «Ramón Briseño (1814-1910)»\n[3] nombrar {objeto: Miguel Luis Amunátegui, atributo: Ministro del Interior, durante el gobierno de: José Joaquín Pérez}, 1868 — «Miguel Luis Amunátegui Aldunate (1828-1888)»\n[4] nombrar {objeto: Miguel Luis Amunátegui, atributo: Ministro del Interior, de: José Joaquín Pérez}, 1868 — «Miguel Luis Amunátegui Aldunate (1828-1888)»\n[5] designar {sujeto: Aníbal Pinto, objeto: José Victorino Lastarria, atributo: Ministro del Interior}, 1876 ×2 — «José Victorino Lastarria (1817-1888)»\n[6] asumir {sujeto: José Victorino Lastarria, atributo: Ministro del Interior}, 1876 — «Lastarria y la literatura chilena»\n[7] nombrar {sujeto: Domingo Santa María, objeto: José Manuel Balmaceda, atributo: Ministro de Relaciones Exteriores, atributo: Ministro de Defensa, atributo: Ministro del Interior}, 1881–1886 — «José Manuel Balmaceda (1840-1891)»\n[8] nombrar {objeto: José Manuel Balmaceda, atributo: Ministro del Interior, en: Ministro de Relaciones Exteriores}, 1882 — «José Manuel Balmaceda (1840-1891)»\n[9] nombrar {objeto: Eusebio Lillo, atributo: Ministro del Interior, de: José Manuel Balmaceda}, 1886 — «Eusebio Lillo Robles (1826-1910)»\n[10] nombrar {objeto: Pedro Montt, atributo: Ministro del Interior}, 1893 — «Pedro Montt Montt (1849-1910)»\n[11] nombrar {objeto: Augusto Orrego Luco, atributo: Ministro del Interior, de: Federico Errázuriz Echaurren}, 1897 — «Augusto Orrego Luco (1848-1930)»\n[12] ser {sujeto: Emiliano Figueroa, atributo: Ministro del Interior}, 1910 — «Emiliano Figueroa Larraín (1866-1931)»\n[13] nombrar {objeto: Emiliano Figueroa, atributo: Ministro del Interior}, 1910 — «Emiliano Figueroa Larraín (1866-1931)»\n[14] designar {sujeto: Juan Luis Sanfuentes, objeto: Arturo Alessandri Palma, atributo: Ministro del Interior}, 1918 — «Arturo Alessandri Palma (1868-1950)»\n[15] desempeñarse como ministro del Interior en el gobierno {sujeto: Pedro Aguirre Cerda, atributo: Ministro del Interior, en: Arturo Alessandri Palma}, 1920 — «Pedro Aguirre Cerda (1879-1941)»\n[16] nombrar {sujeto: Arturo Alessandri Palma, objeto: Pedro Aguirre Cerda, atributo: Ministro del Interior}, 1924 — «Pedro Aguirre Cerda (1879-1941)»\n[17] nombrar {sujeto: Emiliano Figueroa, objeto: Carlos Ibáñez del Campo, atributo: Ministro del Interior}, 1927 — «Carlos Ibáñez del Campo (1877-1960)»\n[18] nombrar {objeto: Carlos Ibáñez del Campo, atributo: Ministro del Interior, atributo: «vicepresidente de la República»}, 1927 — «Carlos Ibáñez del Campo (1877-1960)»\n[19] nombrar {sujeto: Junta de Gobierno, objeto: Juan Antonio Ríos, atributo: Ministro del Interior}, 16 jun 1932 — «Juan Antonio Ríos (1888-1946)»\n[20] ser Ministro del Interior {sujeto: Holger, atributo: Ministro del Interior}, 1946–1952 — «Gabriel González Videla (1898-1980)»\n[21] encabezar {sujeto: Carlos Prats, objeto: gabinete de paz social, atributo: Ministro del Interior}, 2 nov 1972 — «El gobierno de la Unidad Popular (1970-1973)»\n[22] nombrar {objeto: Carlos Cáceres, atributo: Ministro del Interior}, 20 oct 1988 ×2 — «El plebiscito de 1989»\nOtras afirmaciones de las mismas entidades, como contexto (5 de 29):\n[23] desempeñar {sujeto: Ramón Briseño, objeto: Ministro del Interior}, 2 ago 1854–18 ago 1854 — «Ramón Briseño (1814-1910)»\n[24] ocupar {sujeto: Ramón Barros Luco, objeto: Ministro del Interior, bajo: José Manuel Balmaceda}, 1888–1889 — «Ramón Barros Luco (1835-1919)»\n[25] asumir {sujeto: Sergio Fernández, como: Ministro del Interior}, 1977 — «Conformación de la ideología neoliberal en Chile (1955-1978)»\n[26] seguir {sujeto: Ministro del Interior, objeto: Ministro de Hacienda}, 1885 — «Ramón Barros Luco (1835-1919)»\n[27] participar {sujeto: Ramón Barros Luco, en: Ministro del Interior}, 1901–1903 — «Ramón Barros Luco (1835-1919)»",
+   "raw": "{\"respuesta\": \"El grafo registra 24 afirmaciones de 16 minisitios sobre ministros del Interior, entre 1826 y 1988 [C1]. Entre quienes aparecen figuran: Eusebio Lillo [1][9], Ramón Briseño [2][23], Miguel Luis Amunátegui [3][4], José Victorino Lastarria [5][6], José Manuel Balmaceda [7][8], Pedro Montt [10], Augusto Orrego Luco [11], Emiliano Figueroa [12][13], Arturo Alessandri Palma [14], Pedro Aguirre Cerda [15][16], Carlos Ibáñez del Campo [17][18], Juan Antonio Ríos [19], Carlos Prats [21] y Carlos Cáceres [22]. También se menciona a Ramón Barros Luco como ministro del Interior bajo José Manuel Balmaceda [24] y a Sergio Fernández, que asumió el cargo en 1977 [25]. Hay más registros que no caben en esta lista [C1].\", \"en_grafo\": true}"
+  }
+ ],
+ "steps": [
+  {
+   "round": 1,
+   "plan": {
+    "consultas": [
+     {
+      "entidades": [
+       {
+        "id": "E1",
+        "rol": "atributo"
+       }
+      ],
+      "modo": "todas",
+      "predicados": [
+       "nombrar",
+       "designar",
+       "ser",
+       "asumir",
+       "desempeñarse",
+       "encabezar",
+       "ocupar",
+       "desempeñar"
+      ],
+      "desde": null,
+      "hasta": null,
+      "palabras": "",
+      "tipo_participante": "PERSON"
+     }
+    ],
+    "ver_antes": false
+   },
+   "queries": [
+    {
+     "levels": [
+      {
+       "name": "como se planteó",
+       "title": "Ministro del Interior (atributo) · «ser» o «desempeñarse» o «nombrar» o «asumir» o «encabezar» o «designar» … · con persona",
+       "url": "/explorar?e=e_2e1400214302~atributo&p=p_605d3374e661&p=p_a8d15d3097c4&p=p_aba1c00c537a&p=p_28bb91ab209f&p=p_2eee95e84a79&p=p_8f77ae06ca75&p=p_456c21fa37f1&p=p_93ba94093c6f&p=p_fb2c54ec8814&tipo=PERSON",
+       "total": 24,
+       "minisites": 16,
+       "years": [
+        1826,
+        1988
+       ],
+       "top_entities": [
+        {
+         "key": "e_1d6efc515d2c",
+         "name": "Arturo Alessandri Palma",
+         "type": "PERSON",
+         "n": 3
+        },
+        {
+         "key": "e_7be42eacfeb7",
+         "name": "Emiliano Figueroa",
+         "type": "PERSON",
+         "n": 3
+        },
+        {
+         "key": "e_cfb65a64d272",
+         "name": "José Manuel Balmaceda",
+         "type": "PERSON",
+         "n": 3
+        },
+        {
+         "key": "e_d64758a0ab47",
+         "name": "José Victorino Lastarria",
+         "type": "PERSON",
+         "n": 3
+        },
+        {
+         "key": "e_10e2fe394047",
+         "name": "Carlos Ibáñez del Campo",
+         "type": "PERSON",
+         "n": 2
+        },
+        {
+         "key": "e_726a99c3a95f",
+         "name": "José Joaquín Pérez",
+         "type": "PERSON",
+         "n": 2
+        },
+        {
+         "key": "e_850433d50916",
+         "name": "Carlos Cáceres",
+         "type": "PERSON",
+         "n": 2
+        },
+        {
+         "key": "e_9ff4fba7c401",
+         "name": "Ministro de Relaciones Exteriores",
+         "type": "ROLE",
+         "n": 2
+        },
+        {
+         "key": "e_ada38b9e7a45",
+         "name": "Eusebio Lillo",
+         "type": "PERSON",
+         "n": 2
+        },
+        {
+         "key": "e_c4a54e213f45",
+         "name": "Miguel Luis Amunátegui",
+         "type": "PERSON",
+         "n": 2
+        },
+        {
+         "key": "e_e76a6a4ae998",
+         "name": "Pedro Aguirre Cerda",
+         "type": "PERSON",
+         "n": 2
+        },
+        {
+         "key": "e_fa08983a993b",
+         "name": "Aníbal Pinto",
+         "type": "PERSON",
+         "n": 2
+        },
+        {
+         "key": "e_2a4a6d15caf9",
+         "name": "Holger",
+         "type": "PERSON",
+         "n": 1
+        },
+        {
+         "key": "e_2ec51b1db8e7",
+         "name": "Ministro de Defensa",
+         "type": "ROLE",
+         "n": 1
+        },
+        {
+         "key": "e_3378ac567160",
+         "name": "Ramón Briseño",
+         "type": "PERSON",
+         "n": 1
+        }
+       ],
+       "distinct": {
+        "PERSON": 20,
+        "ROLE": 3,
+        "EVENT": 1,
+        "ORG": 1,
+        "OTHER": 1
+       },
+       "bridges": null
+      },
+      {
+       "name": "sin fijar los roles",
+       "title": "Ministro del Interior · «ser» o «desempeñarse» o «nombrar» o «asumir» o «encabezar» o «designar» … · con persona",
+       "url": "/explorar?e=e_2e1400214302&p=p_605d3374e661&p=p_a8d15d3097c4&p=p_aba1c00c537a&p=p_28bb91ab209f&p=p_2eee95e84a79&p=p_8f77ae06ca75&p=p_456c21fa37f1&p=p_93ba94093c6f&p=p_fb2c54ec8814&tipo=PERSON",
+       "total": 27,
+       "minisites": 18,
+       "years": [
+        1826,
+        1988
+       ],
+       "top_entities": [
+        {
+         "key": "e_cfb65a64d272",
+         "name": "José Manuel Balmaceda",
+         "type": "PERSON",
+         "n": 4
+        },
+        {
+         "key": "e_1d6efc515d2c",
+         "name": "Arturo Alessandri Palma",
+         "type": "PERSON",
+         "n": 3
+        },
+        {
+         "key": "e_7be42eacfeb7",
+         "name": "Emiliano Figueroa",
+         "type": "PERSON",
+         "n": 3
+        },
+        {
+         "key": "e_d64758a0ab47",
+         "name": "José Victorino Lastarria",
+         "type": "PERSON",
+         "n": 3
+        },
+        {
+         "key": "e_10e2fe394047",
+         "name": "Carlos Ibáñez del Campo",
+         "type": "PERSON",
+         "n": 2
+        },
+        {
+         "key": "e_3378ac567160",
+         "name": "Ramón Briseño",
+         "type": "PERSON",
+         "n": 2
+        },
+        {
+         "key": "e_726a99c3a95f",
+         "name": "José Joaquín Pérez",
+         "type": "PERSON",
+         "n": 2
+        },
+        {
+         "key": "e_850433d50916",
+         "name": "Carlos Cáceres",
+         "type": "PERSON",
+         "n": 2
+        },
+        {
+         "key": "e_9ff4fba7c401",
+         "name": "Ministro de Relaciones Exteriores",
+         "type": "ROLE",
+         "n": 2
+        },
+        {
+         "key": "e_ada38b9e7a45",
+         "name": "Eusebio Lillo",
+         "type": "PERSON",
+         "n": 2
+        },
+        {
+         "key": "e_c4a54e213f45",
+         "name": "Miguel Luis Amunátegui",
+         "type": "PERSON",
+         "n": 2
+        },
+        {
+         "key": "e_e76a6a4ae998",
+         "name": "Pedro Aguirre Cerda",
+         "type": "PERSON",
+         "n": 2
+        },
+        {
+         "key": "e_fa08983a993b",
+         "name": "Aníbal Pinto",
+         "type": "PERSON",
+         "n": 2
+        },
+        {
+         "key": "e_2a4a6d15caf9",
+         "name": "Holger",
+         "type": "PERSON",
+         "n": 1
+        },
+        {
+         "key": "e_2ec51b1db8e7",
+         "name": "Ministro de Defensa",
+         "type": "ROLE",
+         "n": 1
+        }
+       ],
+       "distinct": {
+        "PERSON": 22,
+        "ROLE": 3,
+        "EVENT": 1,
+        "ORG": 1,
+        "OTHER": 1
+       },
+       "bridges": null
+      },
+      {
+       "name": "todo lo de estas entidades",
+       "title": "Ministro del Interior",
+       "url": "/explorar?e=e_2e1400214302",
+       "total": 29,
+       "minisites": 18,
+       "years": [
+        1826,
+        1988
+       ],
+       "top_entities": [
+        {
+         "key": "e_cfb65a64d272",
+         "name": "José Manuel Balmaceda",
+         "type": "PERSON",
+         "n": 4
+        },
+        {
+         "key": "e_1d6efc515d2c",
+         "name": "Arturo Alessandri Palma",
+         "type": "PERSON",
+         "n": 3
+        },
+        {
+         "key": "e_7be42eacfeb7",
+         "name": "Emiliano Figueroa",
+         "type": "PERSON",
+         "n": 3
+        },
+        {
+         "key": "e_d64758a0ab47",
+         "name": "José Victorino Lastarria",
+         "type": "PERSON",
+         "n": 3
+        },
+        {
+         "key": "e_10e2fe394047",
+         "name": "Carlos Ibáñez del Campo",
+         "type": "PERSON",
+         "n": 2
+        },
+        {
+         "key": "e_3378ac567160",
+         "name": "Ramón Briseño",
+         "type": "PERSON",
+         "n": 2
+        },
+        {
+         "key": "e_726a99c3a95f",
+         "name": "José Joaquín Pérez",
+         "type": "PERSON",
+         "n": 2
+        },
+        {
+         "key": "e_850433d50916",
+         "name": "Carlos Cáceres",
+         "type": "PERSON",
+         "n": 2
+        },
+        {
+         "key": "e_9ff4fba7c401",
+         "name": "Ministro de Relaciones Exteriores",
+         "type": "ROLE",
+         "n": 2
+        },
+        {
+         "key": "e_ada38b9e7a45",
+         "name": "Eusebio Lillo",
+         "type": "PERSON",
+         "n": 2
+        },
+        {
+         "key": "e_c4a54e213f45",
+         "name": "Miguel Luis Amunátegui",
+         "type": "PERSON",
+         "n": 2
+        },
+        {
+         "key": "e_e76a6a4ae998",
+         "name": "Pedro Aguirre Cerda",
+         "type": "PERSON",
+         "n": 2
+        },
+        {
+         "key": "e_f7154b165920",
+         "name": "Ramón Barros Luco",
+         "type": "PERSON",
+         "n": 2
+        },
+        {
+         "key": "e_fa08983a993b",
+         "name": "Aníbal Pinto",
+         "type": "PERSON",
+         "n": 2
+        },
+        {
+         "key": "e_2a4a6d15caf9",
+         "name": "Holger",
+         "type": "PERSON",
+         "n": 1
+        }
+       ],
+       "distinct": {
+        "PERSON": 22,
+        "ROLE": 4,
+        "EVENT": 1,
+        "ORG": 1,
+        "OTHER": 1
+       },
+       "bridges": null
+      }
+     ],
+     "unresolved": [],
+     "found": 29
+    }
+   ]
+  }
+ ],
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "ministro del Interior"
+  ],
+  "desde": null,
+  "hasta": null,
+  "tipo": "lista"
+ },
+ "linked": [
+  {
+   "mention": "ministro del Interior",
+   "how": "nombre",
+   "candidates": [
+    {
+     "handle": "E1",
+     "key": "e_2e1400214302",
+     "name": "Ministro del Interior",
+     "type": "ROLE",
+     "statements": 29,
+     "minisites": 18,
+     "years": [
+      1826,
+      1988
+     ],
+     "description": "Cargo ministerial chileno ocupado por el almirante Holger durante el gobierno de González Videla."
+    },
+    {
+     "handle": "E2",
+     "key": "e_17b5c0410d38",
+     "name": "Ministro del Interior, Relaciones Exteriores, de Guerra y Marina",
+     "type": "ROLE",
+     "statements": 5,
+     "minisites": 2,
+     "years": [
+      1830,
+      1835
+     ],
+     "description": "Cargo ministerial que ocupó Diego Portales bajo Ovalle y Prieto."
+    },
+    {
+     "handle": "E3",
+     "key": "e_c740f216155b",
+     "name": "Ministro del Interior y Relaciones Exteriores",
+     "type": "ROLE",
+     "statements": 1,
+     "minisites": 1,
+     "years": [
+      1845,
+      1845
+     ],
+     "description": "Cargo ministerial chileno que ocupó Montt en 1845."
+    }
+   ]
+  }
+ ],
+ "missing": [],
+ "handles": {
+  "E1": "e_2e1400214302",
+  "E2": "e_17b5c0410d38",
+  "E3": "e_c740f216155b"
+ },
+ "read_rows": 27,
+ "queries": [
+  {
+   "label": "C1",
+   "own_level": 0,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Ministro del Interior (atributo) · «ser» o «desempeñarse» o «nombrar» o «asumir» o «encabezar» o «designar» … · con persona",
+     "url": "/explorar?e=e_2e1400214302~atributo&p=p_605d3374e661&p=p_a8d15d3097c4&p=p_aba1c00c537a&p=p_28bb91ab209f&p=p_2eee95e84a79&p=p_8f77ae06ca75&p=p_456c21fa37f1&p=p_93ba94093c6f&p=p_fb2c54ec8814&tipo=PERSON",
+     "total": 24,
+     "minisites": 16,
+     "years": [
+      1826,
+      1988
+     ],
+     "top_entities": [
+      {
+       "key": "e_1d6efc515d2c",
+       "name": "Arturo Alessandri Palma",
+       "type": "PERSON",
+       "n": 3
+      },
+      {
+       "key": "e_7be42eacfeb7",
+       "name": "Emiliano Figueroa",
+       "type": "PERSON",
+       "n": 3
+      },
+      {
+       "key": "e_cfb65a64d272",
+       "name": "José Manuel Balmaceda",
+       "type": "PERSON",
+       "n": 3
+      },
+      {
+       "key": "e_d64758a0ab47",
+       "name": "José Victorino Lastarria",
+       "type": "PERSON",
+       "n": 3
+      },
+      {
+       "key": "e_10e2fe394047",
+       "name": "Carlos Ibáñez del Campo",
+       "type": "PERSON",
+       "n": 2
+      },
+      {
+       "key": "e_726a99c3a95f",
+       "name": "José Joaquín Pérez",
+       "type": "PERSON",
+       "n": 2
+      },
+      {
+       "key": "e_850433d50916",
+       "name": "Carlos Cáceres",
+       "type": "PERSON",
+       "n": 2
+      },
+      {
+       "key": "e_9ff4fba7c401",
+       "name": "Ministro de Relaciones Exteriores",
+       "type": "ROLE",
+       "n": 2
+      },
+      {
+       "key": "e_ada38b9e7a45",
+       "name": "Eusebio Lillo",
+       "type": "PERSON",
+       "n": 2
+      },
+      {
+       "key": "e_c4a54e213f45",
+       "name": "Miguel Luis Amunátegui",
+       "type": "PERSON",
+       "n": 2
+      },
+      {
+       "key": "e_e76a6a4ae998",
+       "name": "Pedro Aguirre Cerda",
+       "type": "PERSON",
+       "n": 2
+      },
+      {
+       "key": "e_fa08983a993b",
+       "name": "Aníbal Pinto",
+       "type": "PERSON",
+       "n": 2
+      },
+      {
+       "key": "e_2a4a6d15caf9",
+       "name": "Holger",
+       "type": "PERSON",
+       "n": 1
+      },
+      {
+       "key": "e_2ec51b1db8e7",
+       "name": "Ministro de Defensa",
+       "type": "ROLE",
+       "n": 1
+      },
+      {
+       "key": "e_3378ac567160",
+       "name": "Ramón Briseño",
+       "type": "PERSON",
+       "n": 1
+      }
+     ],
+     "distinct": {
+      "PERSON": 20,
+      "ROLE": 3,
+      "EVENT": 1,
+      "ORG": 1,
+      "OTHER": 1
+     },
+     "bridges": null
+    },
+    {
+     "name": "sin fijar los roles",
+     "title": "Ministro del Interior · «ser» o «desempeñarse» o «nombrar» o «asumir» o «encabezar» o «designar» … · con persona",
+     "url": "/explorar?e=e_2e1400214302&p=p_605d3374e661&p=p_a8d15d3097c4&p=p_aba1c00c537a&p=p_28bb91ab209f&p=p_2eee95e84a79&p=p_8f77ae06ca75&p=p_456c21fa37f1&p=p_93ba94093c6f&p=p_fb2c54ec8814&tipo=PERSON",
+     "total": 27,
+     "minisites": 18,
+     "years": [
+      1826,
+      1988
+     ],
+     "top_entities": [
+      {
+       "key": "e_cfb65a64d272",
+       "name": "José Manuel Balmaceda",
+       "type": "PERSON",
+       "n": 4
+      },
+      {
+       "key": "e_1d6efc515d2c",
+       "name": "Arturo Alessandri Palma",
+       "type": "PERSON",
+       "n": 3
+      },
+      {
+       "key": "e_7be42eacfeb7",
+       "name": "Emiliano Figueroa",
+       "type": "PERSON",
+       "n": 3
+      },
+      {
+       "key": "e_d64758a0ab47",
+       "name": "José Victorino Lastarria",
+       "type": "PERSON",
+       "n": 3
+      },
+      {
+       "key": "e_10e2fe394047",
+       "name": "Carlos Ibáñez del Campo",
+       "type": "PERSON",
+       "n": 2
+      },
+      {
+       "key": "e_3378ac567160",
+       "name": "Ramón Briseño",
+       "type": "PERSON",
+       "n": 2
+      },
+      {
+       "key": "e_726a99c3a95f",
+       "name": "José Joaquín Pérez",
+       "type": "PERSON",
+       "n": 2
+      },
+      {
+       "key": "e_850433d50916",
+       "name": "Carlos Cáceres",
+       "type": "PERSON",
+       "n": 2
+      },
+      {
+       "key": "e_9ff4fba7c401",
+       "name": "Ministro de Relaciones Exteriores",
+       "type": "ROLE",
+       "n": 2
+      },
+      {
+       "key": "e_ada38b9e7a45",
+       "name": "Eusebio Lillo",
+       "type": "PERSON",
+       "n": 2
+      },
+      {
+       "key": "e_c4a54e213f45",
+       "name": "Miguel Luis Amunátegui",
+       "type": "PERSON",
+       "n": 2
+      },
+      {
+       "key": "e_e76a6a4ae998",
+       "name": "Pedro Aguirre Cerda",
+       "type": "PERSON",
+       "n": 2
+      },
+      {
+       "key": "e_fa08983a993b",
+       "name": "Aníbal Pinto",
+       "type": "PERSON",
+       "n": 2
+      },
+      {
+       "key": "e_2a4a6d15caf9",
+       "name": "Holger",
+       "type": "PERSON",
+       "n": 1
+      },
+      {
+       "key": "e_2ec51b1db8e7",
+       "name": "Ministro de Defensa",
+       "type": "ROLE",
+       "n": 1
+      }
+     ],
+     "distinct": {
+      "PERSON": 22,
+      "ROLE": 3,
+      "EVENT": 1,
+      "ORG": 1,
+      "OTHER": 1
+     },
+     "bridges": null
+    },
+    {
+     "name": "todo lo de estas entidades",
+     "title": "Ministro del Interior",
+     "url": "/explorar?e=e_2e1400214302",
+     "total": 29,
+     "minisites": 18,
+     "years": [
+      1826,
+      1988
+     ],
+     "top_entities": [
+      {
+       "key": "e_cfb65a64d272",
+       "name": "José Manuel Balmaceda",
+       "type": "PERSON",
+       "n": 4
+      },
+      {
+       "key": "e_1d6efc515d2c",
+       "name": "Arturo Alessandri Palma",
+       "type": "PERSON",
+       "n": 3
+      },
+      {
+       "key": "e_7be42eacfeb7",
+       "name": "Emiliano Figueroa",
+       "type": "PERSON",
+       "n": 3
+      },
+      {
+       "key": "e_d64758a0ab47",
+       "name": "José Victorino Lastarria",
+       "type": "PERSON",
+       "n": 3
+      },
+      {
+       "key": "e_10e2fe394047",
+       "name": "Carlos Ibáñez del Campo",
+       "type": "PERSON",
+       "n": 2
+      },
+      {
+       "key": "e_3378ac567160",
+       "name": "Ramón Briseño",
+       "type": "PERSON",
+       "n": 2
+      },
+      {
+       "key": "e_726a99c3a95f",
+       "name": "José Joaquín Pérez",
+       "type": "PERSON",
+       "n": 2
+      },
+      {
+       "key": "e_850433d50916",
+       "name": "Carlos Cáceres",
+       "type": "PERSON",
+       "n": 2
+      },
+      {
+       "key": "e_9ff4fba7c401",
+       "name": "Ministro de Relaciones Exteriores",
+       "type": "ROLE",
+       "n": 2
+      },
+      {
+       "key": "e_ada38b9e7a45",
+       "name": "Eusebio Lillo",
+       "type": "PERSON",
+       "n": 2
+      },
+      {
+       "key": "e_c4a54e213f45",
+       "name": "Miguel Luis Amunátegui",
+       "type": "PERSON",
+       "n": 2
+      },
+      {
+       "key": "e_e76a6a4ae998",
+       "name": "Pedro Aguirre Cerda",
+       "type": "PERSON",
+       "n": 2
+      },
+      {
+       "key": "e_f7154b165920",
+       "name": "Ramón Barros Luco",
+       "type": "PERSON",
+       "n": 2
+      },
+      {
+       "key": "e_fa08983a993b",
+       "name": "Aníbal Pinto",
+       "type": "PERSON",
+       "n": 2
+      },
+      {
+       "key": "e_2a4a6d15caf9",
+       "name": "Holger",
+       "type": "PERSON",
+       "n": 1
+      }
+     ],
+     "distinct": {
+      "PERSON": 22,
+      "ROLE": 4,
+      "EVENT": 1,
+      "ORG": 1,
+      "OTHER": 1
+     },
+     "bridges": null
+    }
+   ],
+   "read": 27,
+   "own_rows": 22,
+   "entities": [
+    "e_2e1400214302"
+   ]
+  }
+ ],
+ "context": "Pregunta: «¿Quiénes fueron ministros del Interior?»\n\n[C1] Consulta 1: Ministro del Interior (atributo) · «ser» o «desempeñarse» o «nombrar» o «asumir» o «encabezar» o «designar» … · con persona. La base de datos cuenta 24 afirmaciones de 16 minisitios, entre 1826 y 1988.\nEn ellas participan, en cualquier rol y además de lo consultado, estas entidades distintas: 20 personas, 3 cargos, 1 acontecimientos, 1 organizaciones, 1 otras (no todas son lo que se pregunta). Las más frecuentes, con su número de afirmaciones: Arturo Alessandri Palma (3), Emiliano Figueroa (3), José Manuel Balmaceda (3), José Victorino Lastarria (3), Carlos Ibáñez del Campo (2), José Joaquín Pérez (2), Carlos Cáceres (2), Ministro de Relaciones Exteriores (2), Eusebio Lillo (2), Miguel Luis Amunátegui (2), Pedro Aguirre Cerda (2), Aníbal Pinto (2), Holger (1), Ministro de Defensa (1), Ramón Briseño (1).\n[1] ser {sujeto: Eusebio Lillo, atributo: Senador de la República, atributo: Ministro del Interior}, 1826–1910 — «Eusebio Lillo Robles (1826-1910)»\n[2] nombrar {objeto: Ramón Briseño, atributo: Ministro del Interior, de: gobierno de José Joaquín Pérez}, 2 ago 1854 — «Ramón Briseño (1814-1910)»\n[3] nombrar {objeto: Miguel Luis Amunátegui, atributo: Ministro del Interior, durante el gobierno de: José Joaquín Pérez}, 1868 — «Miguel Luis Amunátegui Aldunate (1828-1888)»\n[4] nombrar {objeto: Miguel Luis Amunátegui, atributo: Ministro del Interior, de: José Joaquín Pérez}, 1868 — «Miguel Luis Amunátegui Aldunate (1828-1888)»\n[5] designar {sujeto: Aníbal Pinto, objeto: José Victorino Lastarria, atributo: Ministro del Interior}, 1876 ×2 — «José Victorino Lastarria (1817-1888)»\n[6] asumir {sujeto: José Victorino Lastarria, atributo: Ministro del Interior}, 1876 — «Lastarria y la literatura chilena»\n[7] nombrar {sujeto: Domingo Santa María, objeto: José Manuel Balmaceda, atributo: Ministro de Relaciones Exteriores, atributo: Ministro de Defensa, atributo: Ministro del Interior}, 1881–1886 — «José Manuel Balmaceda (1840-1891)»\n[8] nombrar {objeto: José Manuel Balmaceda, atributo: Ministro del Interior, en: Ministro de Relaciones Exteriores}, 1882 — «José Manuel Balmaceda (1840-1891)»\n[9] nombrar {objeto: Eusebio Lillo, atributo: Ministro del Interior, de: José Manuel Balmaceda}, 1886 — «Eusebio Lillo Robles (1826-1910)»\n[10] nombrar {objeto: Pedro Montt, atributo: Ministro del Interior}, 1893 — «Pedro Montt Montt (1849-1910)»\n[11] nombrar {objeto: Augusto Orrego Luco, atributo: Ministro del Interior, de: Federico Errázuriz Echaurren}, 1897 — «Augusto Orrego Luco (1848-1930)»\n[12] ser {sujeto: Emiliano Figueroa, atributo: Ministro del Interior}, 1910 — «Emiliano Figueroa Larraín (1866-1931)»\n[13] nombrar {objeto: Emiliano Figueroa, atributo: Ministro del Interior}, 1910 — «Emiliano Figueroa Larraín (1866-1931)»\n[14] designar {sujeto: Juan Luis Sanfuentes, objeto: Arturo Alessandri Palma, atributo: Ministro del Interior}, 1918 — «Arturo Alessandri Palma (1868-1950)»\n[15] desempeñarse como ministro del Interior en el gobierno {sujeto: Pedro Aguirre Cerda, atributo: Ministro del Interior, en: Arturo Alessandri Palma}, 1920 — «Pedro Aguirre Cerda (1879-1941)»\n[16] nombrar {sujeto: Arturo Alessandri Palma, objeto: Pedro Aguirre Cerda, atributo: Ministro del Interior}, 1924 — «Pedro Aguirre Cerda (1879-1941)»\n[17] nombrar {sujeto: Emiliano Figueroa, objeto: Carlos Ibáñez del Campo, atributo: Ministro del Interior}, 1927 — «Carlos Ibáñez del Campo (1877-1960)»\n[18] nombrar {objeto: Carlos Ibáñez del Campo, atributo: Ministro del Interior, atributo: «vicepresidente de la República»}, 1927 — «Carlos Ibáñez del Campo (1877-1960)»\n[19] nombrar {sujeto: Junta de Gobierno, objeto: Juan Antonio Ríos, atributo: Ministro del Interior}, 16 jun 1932 — «Juan Antonio Ríos (1888-1946)»\n[20] ser Ministro del Interior {sujeto: Holger, atributo: Ministro del Interior}, 1946–1952 — «Gabriel González Videla (1898-1980)»\n[21] encabezar {sujeto: Carlos Prats, objeto: gabinete de paz social, atributo: Ministro del Interior}, 2 nov 1972 — «El gobierno de la Unidad Popular (1970-1973)»\n[22] nombrar {objeto: Carlos Cáceres, atributo: Ministro del Interior}, 20 oct 1988 ×2 — «El plebiscito de 1989»\nOtras afirmaciones de las mismas entidades, como contexto (5 de 29):\n[23] desempeñar {sujeto: Ramón Briseño, objeto: Ministro del Interior}, 2 ago 1854–18 ago 1854 — «Ramón Briseño (1814-1910)»\n[24] ocupar {sujeto: Ramón Barros Luco, objeto: Ministro del Interior, bajo: José Manuel Balmaceda}, 1888–1889 — «Ramón Barros Luco (1835-1919)»\n[25] asumir {sujeto: Sergio Fernández, como: Ministro del Interior}, 1977 — «Conformación de la ideología neoliberal en Chile (1955-1978)»\n[26] seguir {sujeto: Ministro del Interior, objeto: Ministro de Hacienda}, 1885 — «Ramón Barros Luco (1835-1919)»\n[27] participar {sujeto: Ramón Barros Luco, en: Ministro del Interior}, 1901–1903 — «Ramón Barros Luco (1835-1919)»",
+ "answer": "El grafo registra 24 afirmaciones de 16 minisitios sobre ministros del Interior, entre 1826 y 1988 [C1]. Entre quienes aparecen figuran: Eusebio Lillo [1][9], Ramón Briseño [2][23], Miguel Luis Amunátegui [3][4], José Victorino Lastarria [5][6], José Manuel Balmaceda [7][8], Pedro Montt [10], Augusto Orrego Luco [11], Emiliano Figueroa [12][13], Arturo Alessandri Palma [14], Pedro Aguirre Cerda [15][16], Carlos Ibáñez del Campo [17][18], Juan Antonio Ríos [19], Carlos Prats [21] y Carlos Cáceres [22]. También se menciona a Ramón Barros Luco como ministro del Interior bajo José Manuel Balmaceda [24] y a Sergio Fernández, que asumió el cargo en 1977 [25]. Hay más registros que no caben en esta lista [C1].",
+ "in_graph": true,
+ "check": {
+  "text": "El grafo registra 24 afirmaciones de 16 minisitios sobre ministros del Interior, entre 1826 y 1988 [C1]. Entre quienes aparecen figuran: Eusebio Lillo [1][9], Ramón Briseño [2][23], Miguel Luis Amunátegui [3][4], José Victorino Lastarria [5][6], José Manuel Balmaceda [7][8], Pedro Montt [10], Augusto Orrego Luco [11], Emiliano Figueroa [12][13], Arturo Alessandri Palma [14], Pedro Aguirre Cerda [15][16], Carlos Ibáñez del Campo [17][18], Juan Antonio Ríos [19], Carlos Prats [21] y Carlos Cáceres [22]. También se menciona a Ramón Barros Luco como ministro del Interior bajo José Manuel Balmaceda [24] y a Sergio Fernández, que asumió el cargo en 1977 [25]. Hay más registros que no caben en esta lista [C1].",
+  "sentences": [
+   {
+    "text": "El grafo registra 24 afirmaciones de 16 minisitios sobre ministros del Interior, entre 1826 y 1988 [C1].",
+    "cites": [],
+    "queries": [
+     "C1"
+    ],
+    "flags": []
+   },
+   {
+    "text": "Entre quienes aparecen figuran: Eusebio Lillo [1][9], Ramón Briseño [2][23], Miguel Luis Amunátegui [3][4], José Victorino Lastarria [5][6], José Manuel Balmaceda [7][8], Pedro Montt [10], Augusto Orrego Luco [11], Emiliano Figueroa [12][13], Arturo Alessandri Palma [14], Pedro Aguirre Cerda [15][16], Carlos Ibáñez del Campo [17][18], Juan Antonio Ríos [19], Carlos Prats [21] y Carlos Cáceres [22].",
+    "cites": [
+     1,
+     9,
+     2,
+     23,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     21,
+     22
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "También se menciona a Ramón Barros Luco como ministro del Interior bajo José Manuel Balmaceda [24] y a Sergio Fernández, que asumió el cargo en 1977 [25].",
+    "cites": [
+     24,
+     25
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "Hay más registros que no caben en esta lista [C1].",
+    "cites": [],
+    "queries": [
+     "C1"
+    ],
+    "flags": []
+   }
+  ],
+  "cited": [
+   1,
+   9,
+   2,
+   23,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   21,
+   22,
+   24,
+   25
+  ],
+  "queries_cited": [
+   "C1"
+  ],
+  "dropped": [],
+  "unsupported": 0,
+  "unknown_words": [
+   "caben"
+  ]
+ },
+ "rows": [
+  {
+   "n": 1,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_269ad7d4b6d2"
+   ],
+   "notation": "ser {sujeto: Eusebio Lillo, atributo: Senador de la República, atributo: Ministro del Interior}, 1826–1910",
+   "sources": [
+    "Eusebio Lillo Robles (1826-1910)"
+   ],
+   "sentences": [
+    "Posteriormente, fue senador y ministro de los gobiernos sucesivos."
+   ],
+   "statement": {
+    "id": "s_269ad7d4b6d2",
+    "tier": "periodo",
+    "predicate": "ser",
+    "predicate_text": "fue senador y ministro de los gobiernos sucesivos",
+    "canonical": "p_605d3374e661",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_ada38b9e7a45",
+      "as": "Eusebio Lillo Robles"
+     },
+     {
+      "role": "atributo",
+      "entity": "e_b5a6764d7435",
+      "as": "Senador de la República"
+     },
+     {
+      "role": "atributo",
+      "entity": "e_2e1400214302",
+      "as": "Ministro de Interior"
+     }
+    ],
+    "time": {
+     "value": "1826/1910",
+     "kind": "period",
+     "start": "1826-01-01",
+     "end": "1910-12-31",
+     "explicit": false
+    },
+    "stem": "Eusebio Lillo Robles (1826-1910)",
+    "title": "Eusebio Lillo Robles (1826-1910)",
+    "part": "presentacion",
+    "unit": 12,
+    "char_start": 2080,
+    "char_end": 2146,
+    "sentence": "Posteriormente, fue senador y ministro de los gobiernos sucesivos.",
+    "level": 0
+   }
+  },
+  {
+   "n": 2,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_a81f86f1a109"
+   ],
+   "notation": "nombrar {objeto: Ramón Briseño, atributo: Ministro del Interior, de: gobierno de José Joaquín Pérez}, 2 ago 1854",
+   "sources": [
+    "Ramón Briseño (1814-1910)"
+   ],
+   "sentences": [
+    "1854\n2 de agosto. Ramón Briseño es nombrado Ministro del Interior del gobierno de José Joaquín Pérez, cargo que desempeña hasta el 18 de agosto de 1854."
+   ],
+   "statement": {
+    "id": "s_a81f86f1a109",
+    "tier": "periodo",
+    "predicate": "nombrar",
+    "predicate_text": "es nombrado Ministro del Interior",
+    "canonical": "p_aba1c00c537a",
+    "args": [
+     {
+      "role": "objeto",
+      "entity": "e_3378ac567160",
+      "as": "Ramón Briseño y Ruiz Calderón"
+     },
+     {
+      "role": "atributo",
+      "entity": "e_2e1400214302",
+      "as": "Ministro del Interior"
+     },
+     {
+      "role": "de",
+      "entity": "e_ecb7a21ddecb",
+      "as": "gobierno de José Joaquín Pérez"
+     }
+    ],
+    "time": {
+     "value": "1854-08-02",
+     "kind": "date",
+     "start": "1854-08-02",
+     "end": "1854-08-02",
+     "explicit": true
+    },
+    "stem": "Ramón Briseño (1814-1910)",
+    "title": "Ramón Briseño (1814-1910)",
+    "part": "cronologia",
+    "unit": 35,
+    "char_start": 691,
+    "char_end": 843,
+    "sentence": "1854\n2 de agosto. Ramón Briseño es nombrado Ministro del Interior del gobierno de José Joaquín Pérez, cargo que desempeña hasta el 18 de agosto de 1854.",
+    "level": 0
+   }
+  },
+  {
+   "n": 3,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_59116117bcff"
+   ],
+   "notation": "nombrar {objeto: Miguel Luis Amunátegui, atributo: Ministro del Interior, durante el gobierno de: José Joaquín Pérez}, 1868",
+   "sources": [
+    "Miguel Luis Amunátegui Aldunate (1828-1888)"
+   ],
+   "sentences": [
+    "Más tarde sería nombrado Ministro del Interior en 1868, durante el gobierno de José Joaquín Pérez."
+   ],
+   "statement": {
+    "id": "s_59116117bcff",
+    "tier": "periodo",
+    "predicate": "nombrar",
+    "predicate_text": "sería nombrado",
+    "canonical": "p_aba1c00c537a",
+    "args": [
+     {
+      "role": "objeto",
+      "entity": "e_c4a54e213f45",
+      "as": "Miguel Luis Amunátegui Aldunate"
+     },
+     {
+      "role": "atributo",
+      "entity": "e_2e1400214302",
+      "as": "Ministro del Interior"
+     },
+     {
+      "role": "durante el gobierno de",
+      "entity": "e_726a99c3a95f",
+      "as": "José Joaquín Pérez"
+     }
+    ],
+    "time": {
+     "value": "1868",
+     "kind": "year",
+     "start": "1868-01-01",
+     "end": "1868-12-31",
+     "explicit": true
+    },
+    "stem": "Miguel Luis Amunátegui Aldunate (1828-1888)",
+    "title": "Miguel Luis Amunátegui Aldunate (1828-1888)",
+    "part": "presentacion",
+    "unit": 20,
+    "char_start": 3087,
+    "char_end": 3185,
+    "sentence": "Más tarde sería nombrado Ministro del Interior en 1868, durante el gobierno de José Joaquín Pérez.",
+    "level": 0
+   }
+  },
+  {
+   "n": 4,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_3811f2b5e95d"
+   ],
+   "notation": "nombrar {objeto: Miguel Luis Amunátegui, atributo: Ministro del Interior, de: José Joaquín Pérez}, 1868",
+   "sources": [
+    "Miguel Luis Amunátegui Aldunate (1828-1888)"
+   ],
+   "sentences": [
+    "1868\nMiguel Luis Amunátegui es nombrado Ministro del Interior del gobierno de José Joaquín Pérez."
+   ],
+   "statement": {
+    "id": "s_3811f2b5e95d",
+    "tier": "periodo",
+    "predicate": "nombrar",
+    "predicate_text": "es nombrado",
+    "canonical": "p_aba1c00c537a",
+    "args": [
+     {
+      "role": "objeto",
+      "entity": "e_c4a54e213f45",
+      "as": "Miguel Luis Amunátegui Aldunate"
+     },
+     {
+      "role": "atributo",
+      "entity": "e_2e1400214302",
+      "as": "Ministro del Interior"
+     },
+     {
+      "role": "de",
+      "entity": "e_726a99c3a95f",
+      "as": "José Joaquín Pérez"
+     }
+    ],
+    "time": {
+     "value": "1868",
+     "kind": "year",
+     "start": "1868-01-01",
+     "end": "1868-12-31",
+     "explicit": true
+    },
+    "stem": "Miguel Luis Amunátegui Aldunate (1828-1888)",
+    "title": "Miguel Luis Amunátegui Aldunate (1828-1888)",
+    "part": "cronologia",
+    "unit": 38,
+    "char_start": 1264,
+    "char_end": 1361,
+    "sentence": "1868\nMiguel Luis Amunátegui es nombrado Ministro del Interior del gobierno de José Joaquín Pérez.",
+    "level": 0
+   }
+  },
+  {
+   "n": 5,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_521e29138ba5",
+    "s_cecabd5a80c8"
+   ],
+   "notation": "designar {sujeto: Aníbal Pinto, objeto: José Victorino Lastarria, atributo: Ministro del Interior}, 1876",
+   "sources": [
+    "José Victorino Lastarria (1817-1888)"
+   ],
+   "sentences": [
+    "El mismo año, el Presidente Aníbal Pinto lo designó ministro del Interior.",
+    "1876\nEs elegido Senador por Coquimbo. Este mismo año es designado Ministro del Interior por el Presidente Aníbal Pinto. Reemplaza a El Araucano por El Diario Oficial como medio de publicación de documentos estatales, tales como leyes y decretos, convirtiéndose así, en el boletín oficial de Gobierno."
+   ],
+   "statement": {
+    "id": "s_521e29138ba5",
+    "tier": "periodo",
+    "predicate": "designar",
+    "predicate_text": "lo designó",
+    "canonical": "p_8f77ae06ca75",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_fa08983a993b",
+      "as": "Aníbal Pinto"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_d64758a0ab47",
+      "as": "José Victorino Lastarria"
+     },
+     {
+      "role": "atributo",
+      "entity": "e_2e1400214302",
+      "as": "Ministro del Interior"
+     }
+    ],
+    "time": {
+     "value": "1876",
+     "kind": "year",
+     "start": "1876-01-01",
+     "end": "1876-12-31",
+     "explicit": false
+    },
+    "stem": "José Victorino Lastarria (1817-1888)",
+    "title": "José Victorino Lastarria (1817-1888)",
+    "part": "presentacion",
+    "unit": 19,
+    "char_start": 2865,
+    "char_end": 2939,
+    "sentence": "El mismo año, el Presidente Aníbal Pinto lo designó ministro del Interior.",
+    "level": 0
+   }
+  },
+  {
+   "n": 6,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_36e9315a26b4"
+   ],
+   "notation": "asumir {sujeto: José Victorino Lastarria, atributo: Ministro del Interior}, 1876",
+   "sources": [
+    "Lastarria y la literatura chilena"
+   ],
+   "sentences": [
+    "1876\nAsume como Ministro del Interior. En esta nueva aventura reemplaza el órgano oficialista El Araucano por el Diario Oficial, publicación encargada de difundir los documentos más importantes emanados por el gobierno y que también sobrevive hasta hoy"
+   ],
+   "statement": {
+    "id": "s_36e9315a26b4",
+    "tier": "periodo",
+    "predicate": "asumir",
+    "predicate_text": "Asume como Ministro del Interior",
+    "canonical": "p_28bb91ab209f",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_d64758a0ab47",
+      "as": "Lastarria"
+     },
+     {
+      "role": "atributo",
+      "entity": "e_2e1400214302",
+      "as": "Ministro del Interior"
+     }
+    ],
+    "time": {
+     "value": "1876",
+     "kind": "year",
+     "start": "1876-01-01",
+     "end": "1876-12-31",
+     "explicit": true
+    },
+    "stem": "Lastarria y la literatura chilena",
+    "title": "Lastarria y la literatura chilena",
+    "part": "cronologia",
+    "unit": 29,
+    "char_start": 2584,
+    "char_end": 2836,
+    "sentence": "1876\nAsume como Ministro del Interior. En esta nueva aventura reemplaza el órgano oficialista El Araucano por el Diario Oficial, publicación encargada de difundir los documentos más importantes emanados por el gobierno y que también sobrevive hasta hoy",
+    "level": 0
+   }
+  },
+  {
+   "n": 7,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_b7a59096acf3"
+   ],
+   "notation": "nombrar {sujeto: Domingo Santa María, objeto: José Manuel Balmaceda, atributo: Ministro de Relaciones Exteriores, atributo: Ministro de Defensa, atributo: Ministro del Interior}, 1881–1886",
+   "sources": [
+    "José Manuel Balmaceda (1840-1891)"
+   ],
+   "sentences": [
+    "Durante los años en que gobernó el Presidente Aníbal Pinto, Balmaceda ejerció sus funciones en la Cámara de Diputados, pero su figuración política comenzó durante el gobierno de Domingo Santa María, quién lo nombró sucesivamente ministro de Relaciones Exteriores, de Defensa y del Interior."
+   ],
+   "statement": {
+    "id": "s_b7a59096acf3",
+    "tier": "periodo",
+    "predicate": "nombrar",
+    "predicate_text": "nombró",
+    "canonical": "p_aba1c00c537a",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_f7477c8d6e09",
+      "as": "Domingo Santa María"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_cfb65a64d272",
+      "as": "José Manuel Balmaceda"
+     },
+     {
+      "role": "atributo",
+      "entity": "e_9ff4fba7c401",
+      "as": "ministro de Relaciones Exteriores"
+     },
+     {
+      "role": "atributo",
+      "entity": "e_2ec51b1db8e7",
+      "as": "ministro de Defensa"
+     },
+     {
+      "role": "atributo",
+      "entity": "e_2e1400214302",
+      "as": "ministro del Interior"
+     }
+    ],
+    "time": {
+     "value": "1881/1886",
+     "kind": "period",
+     "start": "1881-01-01",
+     "end": "1886-12-31",
+     "explicit": false
+    },
+    "stem": "José Manuel Balmaceda (1840-1891)",
+    "title": "José Manuel Balmaceda (1840-1891)",
+    "part": "presentacion",
+    "unit": 8,
+    "char_start": 1133,
+    "char_end": 1423,
+    "sentence": "Durante los años en que gobernó el Presidente Aníbal Pinto, Balmaceda ejerció sus funciones en la Cámara de Diputados, pero su figuración política comenzó durante el gobierno de Domingo Santa María, quién lo nombró sucesivamente ministro de Relaciones Exteriores, de Defensa y del Interior.",
+    "level": 0
+   }
+  },
+  {
+   "n": 8,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_608e99db1218"
+   ],
+   "notation": "nombrar {objeto: José Manuel Balmaceda, atributo: Ministro del Interior, en: Ministro de Relaciones Exteriores}, 1882",
+   "sources": [
+    "José Manuel Balmaceda (1840-1891)"
+   ],
+   "sentences": [
+    "1882\nEs nombrado ministro del Interior subrogante, en la cartera de Relaciones Exteriores y Colonización"
+   ],
+   "statement": {
+    "id": "s_608e99db1218",
+    "tier": "periodo",
+    "predicate": "nombrar",
+    "predicate_text": "Es nombrado ministro del Interior subrogante",
+    "canonical": "p_aba1c00c537a",
+    "args": [
+     {
+      "role": "objeto",
+      "entity": "e_cfb65a64d272",
+      "as": "José Manuel Balmaceda"
+     },
+     {
+      "role": "atributo",
+      "entity": "e_2e1400214302",
+      "as": "ministro del Interior"
+     },
+     {
+      "role": "en",
+      "entity": "e_9ff4fba7c401",
+      "as": "ministro de Relaciones Exteriores y Colonización"
+     }
+    ],
+    "time": {
+     "value": "1882",
+     "kind": "year",
+     "start": "1882-01-01",
+     "end": "1882-12-31",
+     "explicit": true
+    },
+    "stem": "José Manuel Balmaceda (1840-1891)",
+    "title": "José Manuel Balmaceda (1840-1891)",
+    "part": "cronologia",
+    "unit": 33,
+    "char_start": 856,
+    "char_end": 960,
+    "sentence": "1882\nEs nombrado ministro del Interior subrogante, en la cartera de Relaciones Exteriores y Colonización",
+    "level": 0
+   }
+  },
+  {
+   "n": 9,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_43f2f50bb2c7"
+   ],
+   "notation": "nombrar {objeto: Eusebio Lillo, atributo: Ministro del Interior, de: José Manuel Balmaceda}, 1886",
+   "sources": [
+    "Eusebio Lillo Robles (1826-1910)"
+   ],
+   "sentences": [
+    "1886\nEs nombrado Ministro de Interior del primer gabinete de José Manuel Balmaceda. Permanece en el cargo un poco más de dos meses."
+   ],
+   "statement": {
+    "id": "s_43f2f50bb2c7",
+    "tier": "periodo",
+    "predicate": "nombrar",
+    "predicate_text": "Es nombrado",
+    "canonical": "p_aba1c00c537a",
+    "args": [
+     {
+      "role": "objeto",
+      "entity": "e_ada38b9e7a45",
+      "as": "Eusebio Lillo Robles"
+     },
+     {
+      "role": "atributo",
+      "entity": "e_2e1400214302",
+      "as": "Ministro de Interior"
+     },
+     {
+      "role": "de",
+      "entity": "e_cfb65a64d272",
+      "as": "José Manuel Balmaceda"
+     }
+    ],
+    "time": {
+     "value": "1886",
+     "kind": "year",
+     "start": "1886-01-01",
+     "end": "1886-12-31",
+     "explicit": true
+    },
+    "stem": "Eusebio Lillo Robles (1826-1910)",
+    "title": "Eusebio Lillo Robles (1826-1910)",
+    "part": "cronologia",
+    "unit": 30,
+    "char_start": 2119,
+    "char_end": 2250,
+    "sentence": "1886\nEs nombrado Ministro de Interior del primer gabinete de José Manuel Balmaceda. Permanece en el cargo un poco más de dos meses.",
+    "level": 0
+   }
+  },
+  {
+   "n": 10,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_432e6e337ac8"
+   ],
+   "notation": "nombrar {objeto: Pedro Montt, atributo: Ministro del Interior}, 1893",
+   "sources": [
+    "Pedro Montt Montt (1849-1910)"
+   ],
+   "sentences": [
+    "1893\nLo nombran Ministro del Interior."
+   ],
+   "statement": {
+    "id": "s_432e6e337ac8",
+    "tier": "periodo",
+    "predicate": "nombrar",
+    "predicate_text": "Lo nombran Ministro del Interior",
+    "canonical": "p_aba1c00c537a",
+    "args": [
+     {
+      "role": "objeto",
+      "entity": "e_3bf3b278275e",
+      "as": "Pedro Montt Montt"
+     },
+     {
+      "role": "atributo",
+      "entity": "e_2e1400214302",
+      "as": "Ministro del Interior"
+     }
+    ],
+    "time": {
+     "value": "1893",
+     "kind": "year",
+     "start": "1893-01-01",
+     "end": "1893-12-31",
+     "explicit": true
+    },
+    "stem": "Pedro Montt Montt (1849-1910)",
+    "title": "Pedro Montt Montt (1849-1910)",
+    "part": "cronologia",
+    "unit": 25,
+    "char_start": 310,
+    "char_end": 348,
+    "sentence": "1893\nLo nombran Ministro del Interior.",
+    "level": 0
+   }
+  },
+  {
+   "n": 11,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_f6ef0936cedb"
+   ],
+   "notation": "nombrar {objeto: Augusto Orrego Luco, atributo: Ministro del Interior, de: Federico Errázuriz Echaurren}, 1897",
+   "sources": [
+    "Augusto Orrego Luco (1848-1930)"
+   ],
+   "sentences": [
+    "1897\nAugusto Orrego Luco es nombrado Ministro del Interior de Federico Errázuriz Echaurren."
+   ],
+   "statement": {
+    "id": "s_f6ef0936cedb",
+    "tier": "periodo",
+    "predicate": "nombrar",
+    "predicate_text": "es nombrado Ministro del Interior",
+    "canonical": "p_aba1c00c537a",
+    "args": [
+     {
+      "role": "objeto",
+      "entity": "e_d82509760569",
+      "as": "Augusto Orrego Luco"
+     },
+     {
+      "role": "atributo",
+      "entity": "e_2e1400214302",
+      "as": "Ministro del Interior"
+     },
+     {
+      "role": "de",
+      "entity": "e_67a4c8e35fa7",
+      "as": "Federico Errázuriz Echaurren"
+     }
+    ],
+    "time": {
+     "value": "1897",
+     "kind": "year",
+     "start": "1897-01-01",
+     "end": "1897-12-31",
+     "explicit": true
+    },
+    "stem": "Augusto Orrego Luco (1848-1930)",
+    "title": "Augusto Orrego Luco (1848-1930)",
+    "part": "cronologia",
+    "unit": 34,
+    "char_start": 2123,
+    "char_end": 2214,
+    "sentence": "1897\nAugusto Orrego Luco es nombrado Ministro del Interior de Federico Errázuriz Echaurren.",
+    "level": 0
+   }
+  },
+  {
+   "n": 12,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_942f46f964ad"
+   ],
+   "notation": "ser {sujeto: Emiliano Figueroa, atributo: Ministro del Interior}, 1910",
+   "sources": [
+    "Emiliano Figueroa Larraín (1866-1931)"
+   ],
+   "sentences": [
+    "Fue en dos ocasiones Ministro de Justicia e Instrucción Pública, así como ministro subrogante del Interior (1910)."
+   ],
+   "statement": {
+    "id": "s_942f46f964ad",
+    "tier": "periodo",
+    "predicate": "ser",
+    "predicate_text": "fue",
+    "canonical": "p_605d3374e661",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_7be42eacfeb7",
+      "as": "Emiliano Figueroa Larraín"
+     },
+     {
+      "role": "atributo",
+      "entity": "e_2e1400214302",
+      "as": "ministro subrogante del Interior"
+     }
+    ],
+    "time": {
+     "value": "1910",
+     "kind": "year",
+     "start": "1910-01-01",
+     "end": "1910-12-31",
+     "explicit": true
+    },
+    "stem": "Emiliano Figueroa Larraín (1866-1931)",
+    "title": "Emiliano Figueroa Larraín (1866-1931)",
+    "part": "presentacion",
+    "unit": 6,
+    "char_start": 641,
+    "char_end": 755,
+    "sentence": "Fue en dos ocasiones Ministro de Justicia e Instrucción Pública, así como ministro subrogante del Interior (1910).",
+    "level": 0
+   }
+  },
+  {
+   "n": 13,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_8486f604ae40"
+   ],
+   "notation": "nombrar {objeto: Emiliano Figueroa, atributo: Ministro del Interior}, 1910",
+   "sources": [
+    "Emiliano Figueroa Larraín (1866-1931)"
+   ],
+   "sentences": [
+    "1910\nEs nombrado ministro subrogante del Interior."
+   ],
+   "statement": {
+    "id": "s_8486f604ae40",
+    "tier": "periodo",
+    "predicate": "nombrar",
+    "predicate_text": "Es nombrado",
+    "canonical": "p_aba1c00c537a",
+    "args": [
+     {
+      "role": "objeto",
+      "entity": "e_7be42eacfeb7",
+      "as": "Emiliano Figueroa Larraín"
+     },
+     {
+      "role": "atributo",
+      "entity": "e_2e1400214302",
+      "as": "ministro subrogante del Interior"
+     }
+    ],
+    "time": {
+     "value": "1910",
+     "kind": "year",
+     "start": "1910-01-01",
+     "end": "1910-12-31",
+     "explicit": true
+    },
+    "stem": "Emiliano Figueroa Larraín (1866-1931)",
+    "title": "Emiliano Figueroa Larraín (1866-1931)",
+    "part": "cronologia",
+    "unit": 30,
+    "char_start": 570,
+    "char_end": 620,
+    "sentence": "1910\nEs nombrado ministro subrogante del Interior.",
+    "level": 0
+   }
+  },
+  {
+   "n": 14,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_7a02d041b5a0"
+   ],
+   "notation": "designar {sujeto: Juan Luis Sanfuentes, objeto: Arturo Alessandri Palma, atributo: Ministro del Interior}, 1918",
+   "sources": [
+    "Arturo Alessandri Palma (1868-1950)"
+   ],
+   "sentences": [
+    "1918\nEs designado Ministro del Interior por el presidente Juan Luis Sanfuentes"
+   ],
+   "statement": {
+    "id": "s_7a02d041b5a0",
+    "tier": "periodo",
+    "predicate": "designar",
+    "predicate_text": "Es designado Ministro del Interior",
+    "canonical": "p_8f77ae06ca75",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e2a0a0aef8d0",
+      "as": "Juan Luis Sanfuentes"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_1d6efc515d2c",
+      "as": "Arturo Alessandri Palma"
+     },
+     {
+      "role": "atributo",
+      "entity": "e_2e1400214302",
+      "as": "Ministro del Interior"
+     }
+    ],
+    "time": {
+     "value": "1918",
+     "kind": "year",
+     "start": "1918-01-01",
+     "end": "1918-12-31",
+     "explicit": true
+    },
+    "stem": "Arturo Alessandri Palma (1868-1950)",
+    "title": "Arturo Alessandri Palma (1868-1950)",
+    "part": "cronologia",
+    "unit": 28,
+    "char_start": 389,
+    "char_end": 467,
+    "sentence": "1918\nEs designado Ministro del Interior por el presidente Juan Luis Sanfuentes",
+    "level": 0
+   }
+  },
+  {
+   "n": 15,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_2564b760d9f4"
+   ],
+   "notation": "desempeñarse como ministro del Interior en el gobierno {sujeto: Pedro Aguirre Cerda, atributo: Ministro del Interior, en: Arturo Alessandri Palma}, 1920",
+   "sources": [
+    "Pedro Aguirre Cerda (1879-1941)"
+   ],
+   "sentences": [
+    "1920\nSe desempeña como ministro del Interior en el gobierno de Arturo Alessandri Palma."
+   ],
+   "statement": {
+    "id": "s_2564b760d9f4",
+    "tier": "periodo",
+    "predicate": "desempeñarse como ministro del Interior en el gobierno",
+    "predicate_text": "Se desempeña como ministro del Interior en el gobierno",
+    "canonical": "p_a8d15d3097c4",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     },
+     {
+      "role": "atributo",
+      "entity": "e_2e1400214302",
+      "as": "ministro del Interior"
+     },
+     {
+      "role": "en",
+      "entity": "e_1d6efc515d2c",
+      "as": "Arturo Alessandri Palma"
+     }
+    ],
+    "time": {
+     "value": "1920",
+     "kind": "year",
+     "start": "1920-01-01",
+     "end": "1920-12-31",
+     "explicit": true
+    },
+    "stem": "Pedro Aguirre Cerda (1879-1941)",
+    "title": "Pedro Aguirre Cerda (1879-1941)",
+    "part": "cronologia",
+    "unit": 24,
+    "char_start": 177,
+    "char_end": 264,
+    "sentence": "1920\nSe desempeña como ministro del Interior en el gobierno de Arturo Alessandri Palma.",
+    "level": 0
+   }
+  },
+  {
+   "n": 16,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_f5f78d8c7897"
+   ],
+   "notation": "nombrar {sujeto: Arturo Alessandri Palma, objeto: Pedro Aguirre Cerda, atributo: Ministro del Interior}, 1924",
+   "sources": [
+    "Pedro Aguirre Cerda (1879-1941)"
+   ],
+   "sentences": [
+    "1924\nEs nombrado ministro del Interior por el Presidente Arturo Alessandri Palma."
+   ],
+   "statement": {
+    "id": "s_f5f78d8c7897",
+    "tier": "periodo",
+    "predicate": "nombrar",
+    "predicate_text": "Es nombrado",
+    "canonical": "p_aba1c00c537a",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_1d6efc515d2c",
+      "as": "Arturo Alessandri Palma"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     },
+     {
+      "role": "atributo",
+      "entity": "e_2e1400214302",
+      "as": "ministro del Interior"
+     }
+    ],
+    "time": {
+     "value": "1924",
+     "kind": "year",
+     "start": "1924-01-01",
+     "end": "1924-12-31",
+     "explicit": true
+    },
+    "stem": "Pedro Aguirre Cerda (1879-1941)",
+    "title": "Pedro Aguirre Cerda (1879-1941)",
+    "part": "cronologia",
+    "unit": 26,
+    "char_start": 380,
+    "char_end": 461,
+    "sentence": "1924\nEs nombrado ministro del Interior por el Presidente Arturo Alessandri Palma.",
+    "level": 0
+   }
+  },
+  {
+   "n": 17,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_9d6757713727"
+   ],
+   "notation": "nombrar {sujeto: Emiliano Figueroa, objeto: Carlos Ibáñez del Campo, atributo: Ministro del Interior}, 1927",
+   "sources": [
+    "Carlos Ibáñez del Campo (1877-1960)"
+   ],
+   "sentences": [
+    "1925\nEn octubre gana las elecciones presidenciales Emiliano Figueroa, el que en un año y medio después nombra a Ibáñez -el verdadero poder tras las sombras- Ministro de Interior. Figueroa renuncia en 1927 y abre el camino para que Ibáñez se presente y gane las elecciones presidenciales"
+   ],
+   "statement": {
+    "id": "s_9d6757713727",
+    "tier": "periodo",
+    "predicate": "nombrar",
+    "predicate_text": "nombra",
+    "canonical": "p_aba1c00c537a",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_7be42eacfeb7",
+      "as": "Emiliano Figueroa"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_10e2fe394047",
+      "as": "Carlos Ibáñez del Campo"
+     },
+     {
+      "role": "atributo",
+      "entity": "e_2e1400214302",
+      "as": "Ministro de Interior"
+     }
+    ],
+    "time": {
+     "value": "1927",
+     "kind": "year",
+     "start": "1927-01-01",
+     "end": "1927-12-31",
+     "explicit": false
+    },
+    "stem": "Carlos Ibáñez del Campo (1877-1960)",
+    "title": "Carlos Ibáñez del Campo (1877-1960)",
+    "part": "cronologia",
+    "unit": 35,
+    "char_start": 683,
+    "char_end": 969,
+    "sentence": "1925\nEn octubre gana las elecciones presidenciales Emiliano Figueroa, el que en un año y medio después nombra a Ibáñez -el verdadero poder tras las sombras- Ministro de Interior. Figueroa renuncia en 1927 y abre el camino para que Ibáñez se presente y gane las elecciones presidenciales",
+    "level": 0
+   }
+  },
+  {
+   "n": 18,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_a0555e4375ab"
+   ],
+   "notation": "nombrar {objeto: Carlos Ibáñez del Campo, atributo: Ministro del Interior, atributo: «vicepresidente de la República»}, 1927",
+   "sources": [
+    "Carlos Ibáñez del Campo (1877-1960)"
+   ],
+   "sentences": [
+    "1927\nFue nombrado Ministro del Interior y vicepresidente de la República"
+   ],
+   "statement": {
+    "id": "s_a0555e4375ab",
+    "tier": "periodo",
+    "predicate": "nombrar",
+    "predicate_text": "Fue nombrado",
+    "canonical": "p_aba1c00c537a",
+    "args": [
+     {
+      "role": "objeto",
+      "entity": "e_10e2fe394047",
+      "as": "Carlos Ibáñez del Campo"
+     },
+     {
+      "role": "atributo",
+      "entity": "e_2e1400214302",
+      "as": "Ministro de Interior"
+     },
+     {
+      "role": "atributo",
+      "literal": "vicepresidente de la República"
+     }
+    ],
+    "time": {
+     "value": "1927",
+     "kind": "year",
+     "start": "1927-01-01",
+     "end": "1927-12-31",
+     "explicit": true
+    },
+    "stem": "Carlos Ibáñez del Campo (1877-1960)",
+    "title": "Carlos Ibáñez del Campo (1877-1960)",
+    "part": "cronologia",
+    "unit": 38,
+    "char_start": 1344,
+    "char_end": 1416,
+    "sentence": "1927\nFue nombrado Ministro del Interior y vicepresidente de la República",
+    "level": 0
+   }
+  },
+  {
+   "n": 19,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_4b967963e00f"
+   ],
+   "notation": "nombrar {sujeto: Junta de Gobierno, objeto: Juan Antonio Ríos, atributo: Ministro del Interior}, 16 jun 1932",
+   "sources": [
+    "Juan Antonio Ríos (1888-1946)"
+   ],
+   "sentences": [
+    "1932\n16 de junio. Es nombrado ministro del Interior por la nueva Junta de Gobierno presidida por Carlos Dávila"
+   ],
+   "statement": {
+    "id": "s_4b967963e00f",
+    "tier": "periodo",
+    "predicate": "nombrar",
+    "predicate_text": "Es nombrado",
+    "canonical": "p_aba1c00c537a",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_3b5f9fbb99e4",
+      "as": "Junta de Gobierno"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_ba239fd2943f",
+      "as": "Juan Antonio Ríos"
+     },
+     {
+      "role": "atributo",
+      "entity": "e_2e1400214302",
+      "as": "ministro del Interior"
+     }
+    ],
+    "time": {
+     "value": "1932-06-16",
+     "kind": "date",
+     "start": "1932-06-16",
+     "end": "1932-06-16",
+     "explicit": true
+    },
+    "stem": "Juan Antonio Ríos (1888-1946)",
+    "title": "Juan Antonio Ríos (1888-1946)",
+    "part": "cronologia",
+    "unit": 31,
+    "char_start": 716,
+    "char_end": 826,
+    "sentence": "1932\n16 de junio. Es nombrado ministro del Interior por la nueva Junta de Gobierno presidida por Carlos Dávila",
+    "level": 0
+   }
+  },
+  {
+   "n": 20,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_330aed97e909"
+   ],
+   "notation": "ser Ministro del Interior {sujeto: Holger, atributo: Ministro del Interior}, 1946–1952",
+   "sources": [
+    "Gabriel González Videla (1898-1980)"
+   ],
+   "sentences": [
+    "En adelante, González Videla gobernó con los más diversos sectores e incluyó a militares en varios de sus gabinetes, entre los que destacó la presencia del almirante Holger como Ministro del Interior en dos ocasiones."
+   ],
+   "statement": {
+    "id": "s_330aed97e909",
+    "tier": "periodo",
+    "predicate": "ser Ministro del Interior",
+    "predicate_text": "destacó la presencia del almirante Holger como Ministro del Interior",
+    "canonical": "p_fb2c54ec8814",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_2a4a6d15caf9",
+      "as": "Holger"
+     },
+     {
+      "role": "atributo",
+      "entity": "e_2e1400214302",
+      "as": "Ministro del Interior"
+     }
+    ],
+    "time": {
+     "value": "1946/1952",
+     "kind": "period",
+     "start": "1946-01-01",
+     "end": "1952-12-31",
+     "explicit": false
+    },
+    "stem": "Gabriel González Videla (1898-1980)",
+    "title": "Gabriel González Videla (1898-1980)",
+    "part": "presentacion",
+    "unit": 13,
+    "char_start": 2019,
+    "char_end": 2236,
+    "sentence": "En adelante, González Videla gobernó con los más diversos sectores e incluyó a militares en varios de sus gabinetes, entre los que destacó la presencia del almirante Holger como Ministro del Interior en dos ocasiones.",
+    "level": 0
+   }
+  },
+  {
+   "n": 21,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_22a1f82456fb"
+   ],
+   "notation": "encabezar {sujeto: Carlos Prats, objeto: gabinete de paz social, atributo: Ministro del Interior}, 2 nov 1972",
+   "sources": [
+    "El gobierno de la Unidad Popular (1970-1973)"
+   ],
+   "sentences": [
+    "1972\n2 de noviembre. Salvador Allende nombra un \"gabinete de paz social\", integrado por militares y representantes de la CUT y encabezado por el general Carlos Prats, comandante en jefe del Ejército, como ministro del Interior."
+   ],
+   "statement": {
+    "id": "s_22a1f82456fb",
+    "tier": "periodo",
+    "predicate": "encabezar",
+    "predicate_text": "encabezado por",
+    "canonical": "p_2eee95e84a79",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_b966a73bdc8b",
+      "as": "Carlos Prats"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_932cf77eab80",
+      "as": "gabinete de paz social"
+     },
+     {
+      "role": "atributo",
+      "entity": "e_2e1400214302",
+      "as": "Ministro del Interior"
+     }
+    ],
+    "time": {
+     "value": "1972-11-02",
+     "kind": "date",
+     "start": "1972-11-02",
+     "end": "1972-11-02",
+     "explicit": true
+    },
+    "stem": "El gobierno de la Unidad Popular (1970-1973)",
+    "title": "El gobierno de la Unidad Popular (1970-1973)",
+    "part": "cronologia",
+    "unit": 50,
+    "char_start": 3588,
+    "char_end": 3815,
+    "sentence": "1972\n2 de noviembre. Salvador Allende nombra un \"gabinete de paz social\", integrado por militares y representantes de la CUT y encabezado por el general Carlos Prats, comandante en jefe del Ejército, como ministro del Interior.",
+    "level": 0
+   }
+  },
+  {
+   "n": 22,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_009c7343da8b",
+    "s_1d583b74f354"
+   ],
+   "notation": "nombrar {objeto: Carlos Cáceres, atributo: Ministro del Interior}, 20 oct 1988",
+   "sources": [
+    "El plebiscito de 1989"
+   ],
+   "sentences": [
+    "Esta pugna fue resuelta el 20 de octubre de 1988 con el nombramiento de Carlos Cáceres como nuevo Ministro del Interior.",
+    "1988\n20 de octubre. Carlos Cáceres es nombrado ministro del interior."
+   ],
+   "statement": {
+    "id": "s_009c7343da8b",
+    "tier": "periodo",
+    "predicate": "nombrar",
+    "predicate_text": "el nombramiento de Carlos Cáceres como nuevo Ministro del Interior",
+    "canonical": "p_aba1c00c537a",
+    "args": [
+     {
+      "role": "objeto",
+      "entity": "e_850433d50916",
+      "as": "Carlos Cáceres"
+     },
+     {
+      "role": "atributo",
+      "entity": "e_2e1400214302",
+      "as": "Ministro del Interior"
+     }
+    ],
+    "time": {
+     "value": "1988-10-20",
+     "kind": "date",
+     "start": "1988-10-20",
+     "end": "1988-10-20",
+     "explicit": true
+    },
+    "stem": "El plebiscito de 1989",
+    "title": "El plebiscito de 1989",
+    "part": "presentacion",
+    "unit": 5,
+    "char_start": 1431,
+    "char_end": 1551,
+    "sentence": "Esta pugna fue resuelta el 20 de octubre de 1988 con el nombramiento de Carlos Cáceres como nuevo Ministro del Interior.",
+    "level": 0
+   }
+  },
+  {
+   "n": 23,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_c965f866db5d"
+   ],
+   "notation": "desempeñar {sujeto: Ramón Briseño, objeto: Ministro del Interior}, 2 ago 1854–18 ago 1854",
+   "sources": [
+    "Ramón Briseño (1814-1910)"
+   ],
+   "sentences": [
+    "1854\n2 de agosto. Ramón Briseño es nombrado Ministro del Interior del gobierno de José Joaquín Pérez, cargo que desempeña hasta el 18 de agosto de 1854."
+   ],
+   "statement": {
+    "id": "s_c965f866db5d",
+    "tier": "periodo",
+    "predicate": "desempeñar",
+    "predicate_text": "desempeña",
+    "canonical": "p_93ba94093c6f",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_3378ac567160",
+      "as": "Ramón Briseño y Ruiz Calderón"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_2e1400214302",
+      "as": "Ministro del Interior"
+     }
+    ],
+    "time": {
+     "value": "1854-08-02/1854-08-18",
+     "kind": "period",
+     "start": "1854-08-02",
+     "end": "1854-08-18",
+     "explicit": false
+    },
+    "stem": "Ramón Briseño (1814-1910)",
+    "title": "Ramón Briseño (1814-1910)",
+    "part": "cronologia",
+    "unit": 35,
+    "char_start": 691,
+    "char_end": 843,
+    "sentence": "1854\n2 de agosto. Ramón Briseño es nombrado Ministro del Interior del gobierno de José Joaquín Pérez, cargo que desempeña hasta el 18 de agosto de 1854.",
+    "level": 1
+   }
+  },
+  {
+   "n": 24,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_35961f6a8a76"
+   ],
+   "notation": "ocupar {sujeto: Ramón Barros Luco, objeto: Ministro del Interior, bajo: José Manuel Balmaceda}, 1888–1889",
+   "sources": [
+    "Ramón Barros Luco (1835-1919)"
+   ],
+   "sentences": [
+    "Bajo la presidencia de José Manuel Balmaceda ocupó las carteras del Interior (1888-89) e Industria y Obras Públicas (1889)."
+   ],
+   "statement": {
+    "id": "s_35961f6a8a76",
+    "tier": "periodo",
+    "predicate": "ocupar",
+    "predicate_text": "ocupó",
+    "canonical": "p_456c21fa37f1",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_f7154b165920",
+      "as": "Ramón Barros Luco"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_2e1400214302",
+      "as": "cartera de Interior"
+     },
+     {
+      "role": "bajo",
+      "entity": "e_cfb65a64d272",
+      "as": "José Manuel Balmaceda"
+     }
+    ],
+    "time": {
+     "value": "1888/1889",
+     "kind": "period",
+     "start": "1888-01-01",
+     "end": "1889-12-31",
+     "explicit": true
+    },
+    "stem": "Ramón Barros Luco (1835-1919)",
+    "title": "Ramón Barros Luco (1835-1919)",
+    "part": "presentacion",
+    "unit": 6,
+    "char_start": 707,
+    "char_end": 830,
+    "sentence": "Bajo la presidencia de José Manuel Balmaceda ocupó las carteras del Interior (1888-89) e Industria y Obras Públicas (1889).",
+    "level": 1
+   }
+  },
+  {
+   "n": 25,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_562f8dec1f35"
+   ],
+   "notation": "asumir {sujeto: Sergio Fernández, como: Ministro del Interior}, 1977",
+   "sources": [
+    "Conformación de la ideología neoliberal en Chile (1955-1978)"
+   ],
+   "sentences": [
+    "1977\nSergio Fernández asume como Ministro del Interior, y Hernán Cubillos como Ministro de Relaciones Exteriores."
+   ],
+   "statement": {
+    "id": "s_562f8dec1f35",
+    "tier": "periodo",
+    "predicate": "asumir",
+    "predicate_text": "asume",
+    "canonical": "p_28bb91ab209f",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_81fc77e5c41e",
+      "as": "Sergio Fernández"
+     },
+     {
+      "role": "como",
+      "entity": "e_2e1400214302",
+      "as": "Ministro del Interior"
+     }
+    ],
+    "time": {
+     "value": "1977",
+     "kind": "year",
+     "start": "1977-01-01",
+     "end": "1977-12-31",
+     "explicit": true
+    },
+    "stem": "Conformación de la ideología neoliberal en Chile (1955-1978)",
+    "title": "Conformación de la ideología neoliberal en Chile (1955-1978)",
+    "part": "cronologia",
+    "unit": 38,
+    "char_start": 3148,
+    "char_end": 3261,
+    "sentence": "1977\nSergio Fernández asume como Ministro del Interior, y Hernán Cubillos como Ministro de Relaciones Exteriores.",
+    "level": 1
+   }
+  },
+  {
+   "n": 26,
+   "query": 0,
+   "level": 2,
+   "own": false,
+   "ids": [
+    "s_772fb358616b"
+   ],
+   "notation": "seguir {sujeto: Ministro del Interior, objeto: Ministro de Hacienda}, 1885",
+   "sources": [
+    "Ramón Barros Luco (1835-1919)"
+   ],
+   "sentences": [
+    "Durante la administración de Domingo Santa María volvió a ejercer como ministro de Hacienda, designación que fue seguida por la cartera de Interior en 1885."
+   ],
+   "statement": {
+    "id": "s_772fb358616b",
+    "tier": "periodo",
+    "predicate": "seguir",
+    "predicate_text": "fue seguida",
+    "canonical": "p_33acf95ee22f",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_2e1400214302",
+      "as": "cartera de Interior"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_454e6c4be285",
+      "as": "ministro de Hacienda"
+     }
+    ],
+    "time": {
+     "value": "1885",
+     "kind": "year",
+     "start": "1885-01-01",
+     "end": "1885-12-31",
+     "explicit": true
+    },
+    "stem": "Ramón Barros Luco (1835-1919)",
+    "title": "Ramón Barros Luco (1835-1919)",
+    "part": "presentacion",
+    "unit": 5,
+    "char_start": 550,
+    "char_end": 706,
+    "sentence": "Durante la administración de Domingo Santa María volvió a ejercer como ministro de Hacienda, designación que fue seguida por la cartera de Interior en 1885.",
+    "level": 2
+   }
+  },
+  {
+   "n": 27,
+   "query": 0,
+   "level": 2,
+   "own": false,
+   "ids": [
+    "s_032758f4b84d"
+   ],
+   "notation": "participar {sujeto: Ramón Barros Luco, en: Ministro del Interior}, 1901–1903",
+   "sources": [
+    "Ramón Barros Luco (1835-1919)"
+   ],
+   "sentences": [
+    "Al término de la Guerra Civil de 1891 fue ministro en el gobierno de Jorge Montt (1891-1896) y en el de Germán Riesco (1900-1905), al participar en los ministerios de Guerra y Marina (1892 y 1894 a 1895) y del Interior (1901 a 1902 y 1903)."
+   ],
+   "statement": {
+    "id": "s_032758f4b84d",
+    "tier": "periodo",
+    "predicate": "participar",
+    "predicate_text": "al participar",
+    "canonical": "p_0317c965acb6",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_f7154b165920",
+      "as": "Ramón Barros Luco"
+     },
+     {
+      "role": "en",
+      "entity": "e_2e1400214302",
+      "as": "cartera de Interior"
+     }
+    ],
+    "time": {
+     "value": "1901/1903",
+     "kind": "period",
+     "start": "1901-01-01",
+     "end": "1903-12-31",
+     "explicit": true
+    },
+    "stem": "Ramón Barros Luco (1835-1919)",
+    "title": "Ramón Barros Luco (1835-1919)",
+    "part": "presentacion",
+    "unit": 8,
+    "char_start": 1030,
+    "char_end": 1270,
+    "sentence": "Al término de la Guerra Civil de 1891 fue ministro en el gobierno de Jorge Montt (1891-1896) y en el de Germán Riesco (1900-1905), al participar en los ministerios de Guerra y Marina (1892 y 1894 a 1895) y del Interior (1901 a 1902 y 1903).",
+    "level": 2
+   }
+  }
+ ],
+ "seconds": 3.64,
+ "cost": 0.00039225144,
+ "id": "rol-4",
+ "kind": "lista por rol"
+}

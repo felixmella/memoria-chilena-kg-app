@@ -1,0 +1,58 @@
+{
+ "id": "agr-1",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "El grafo registra 62 personas distintas vinculadas al Premio Nacional de Literatura en 145 afirmaciones de 67 minisitios, entre 1940 y 2026 [C1]. De ellas, al menos 59 figuran como galardonados: el primero fue Augusto D'Halmar en 1942 [3], y le siguieron, entre otros, Joaquín Edwards Bello (1943) [6], Pablo Neruda (1945) [9], Gabriela Mistral (1951) [19], Nicanor Parra (1969) [47], José Donoso (1990) [71], Isabel Allende (2010) [89] y Óscar Hahn (2012) [94], hasta los más recientes como Elvira Hernández (2024) [104], Ramón Díaz Eterovic (2025) [106] y Cinthia Rimsky (2026) [107]. El grafo no entrega un conteo exacto de galardonados: las 62 personas incluyen también a quienes solo fueron candidatos, como Isidora Aguirre [108] y Germán Marín [120].",
+ "sentences": [
+  {
+   "text": "El grafo registra 62 personas distintas vinculadas al Premio Nacional de Literatura en 145 afirmaciones de 67 minisitios, entre 1940 y 2026 [C1].",
+   "cites": [],
+   "queries": [
+    "C1"
+   ],
+   "flags": []
+  },
+  {
+   "text": "De ellas, al menos 59 figuran como galardonados: el primero fue Augusto D'Halmar en 1942 [3], y le siguieron, entre otros, Joaquín Edwards Bello (1943) [6], Pablo Neruda (1945) [9], Gabriela Mistral (1951) [19], Nicanor Parra (1969) [47], José Donoso (1990) [71], Isabel Allende (2010) [89] y Óscar Hahn (2012) [94], hasta los más recientes como Elvira Hernández (2024) [104], Ramón Díaz Eterovic (2025) [106] y Cinthia Rimsky (2026) [107].",
+   "cites": [
+    3,
+    6,
+    9,
+    19,
+    47,
+    71,
+    89,
+    94,
+    104,
+    106,
+    107
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "El grafo no entrega un conteo exacto de galardonados: las 62 personas incluyen también a quienes solo fueron candidatos, como Isidora Aguirre [108] y Germán Marín [120].",
+   "cites": [
+    108,
+    120
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 120,
+  "cited": 13,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 3.87,
+ "cost": 0.00081462,
+ "calls": 1,
+ "tokens_in": 6968,
+ "tokens_out": 625,
+ "reasoning": 361
+}

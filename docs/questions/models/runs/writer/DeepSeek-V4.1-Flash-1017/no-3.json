@@ -1,0 +1,39 @@
+{
+ "id": "no-3",
+ "kind": "modelo",
+ "in_graph": false,
+ "text": "El grafo no registra la estatura de Bernardo O'Higgins. Lo más cercano que dice de él es que nació en Chillán Viejo el 20 de agosto de 1778, hijo de Ambrosio O'Higgins [1][2], y que murió en Lima el 24 de octubre de 1842 [39].",
+ "sentences": [
+  {
+   "text": "El grafo no registra la estatura de Bernardo O'Higgins.",
+   "cites": [],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Lo más cercano que dice de él es que nació en Chillán Viejo el 20 de agosto de 1778, hijo de Ambrosio O'Higgins [1][2], y que murió en Lima el 24 de octubre de 1842 [39].",
+   "cites": [
+    1,
+    2,
+    39
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 40,
+  "cited": 3,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 0.82,
+ "cost": 0.00026535656,
+ "calls": 1,
+ "tokens_in": 3434,
+ "tokens_out": 89,
+ "reasoning": 0
+}

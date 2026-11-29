@@ -1,0 +1,1820 @@
+{
+ "id": "vida-4",
+ "espera": "si",
+ "answer": {
+  "id": "a_a971be9daf38",
+  "graph": "corpus-final",
+  "question": "¿Qué cargos ocupó Diego Portales?",
+  "asked_at": "2026-11-29T23:04:28+00:00",
+  "kind": "modelo",
+  "inGraph": true,
+  "text": "Diego Portales ocupó varios cargos: fue designado «ensayador interino» en la Casa de Moneda en 1817 [4]; en 1823 la Corte de Representantes lo designó «en comisión» [5]; en 1825 Ramón Freire lo nombró miembro del Consejo Consultivo [6]. En 1830, bajo José Tomás Ovalle, asumió como Ministro del Interior, Relaciones Exteriores y de Guerra y Marina [10][11], y quedó a cargo del Ministerio de Guerra y Marina entre 1830 y agosto de 1832 [2]. En 1831 fue designado comandante del 4° batallón de guardias cívicas de Santiago y Teniente-Coronel de infantería [12][13], y fue ministro del Interior [14]. En 1832 asumió como Gobernador de Valparaíso y comandante en comisión del batallón de guardias cívicas de esa ciudad [16][17][18]. En 1835 fue nuevamente nombrado Ministro de Guerra y Marina por José Joaquín Prieto, asumiendo como Ministro del Interior, Relaciones Exteriores y de Guerra y Marina [19][20][21].",
+  "sentences": [
+   {
+    "text": "Diego Portales ocupó varios cargos: fue designado «ensayador interino» en la Casa de Moneda en 1817 [4]; en 1823 la Corte de Representantes lo designó «en comisión» [5]; en 1825 Ramón Freire lo nombró miembro del Consejo Consultivo [6].",
+    "cites": [
+     4,
+     5,
+     6
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "En 1830, bajo José Tomás Ovalle, asumió como Ministro del Interior, Relaciones Exteriores y de Guerra y Marina [10][11], y quedó a cargo del Ministerio de Guerra y Marina entre 1830 y agosto de 1832 [2].",
+    "cites": [
+     10,
+     11,
+     2
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "En 1831 fue designado comandante del 4° batallón de guardias cívicas de Santiago y Teniente-Coronel de infantería [12][13], y fue ministro del Interior [14].",
+    "cites": [
+     12,
+     13,
+     14
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "En 1832 asumió como Gobernador de Valparaíso y comandante en comisión del batallón de guardias cívicas de esa ciudad [16][17][18].",
+    "cites": [
+     16,
+     17,
+     18
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "En 1835 fue nuevamente nombrado Ministro de Guerra y Marina por José Joaquín Prieto, asumiendo como Ministro del Interior, Relaciones Exteriores y de Guerra y Marina [19][20][21].",
+    "cites": [
+     19,
+     20,
+     21
+    ],
+    "queries": [],
+    "flags": []
+   }
+  ],
+  "rows": [
+   {
+    "n": 1,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_b28f941f8d21",
+      "tier": "periodo",
+      "predicate": "encabezar",
+      "predicate_text": "encabezada por José Joaquín Prieto y Diego Portales",
+      "canonical": "p_2eee95e84a79",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_2ecf47081a90",
+        "as": "José Joaquín Prieto"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_12be5ef24594",
+        "as": "Diego Portales"
+       },
+       {
+        "role": "objeto",
+        "literal": "la rebelión de la oposición conservadora"
+       }
+      ],
+      "time": {
+       "value": "1829",
+       "kind": "year",
+       "start": "1829-01-01",
+       "end": "1829-12-31",
+       "explicit": true
+      },
+      "stem": "La construcción del Estado republicano (1823-1831)",
+      "title": "La construcción del Estado republicano (1823-1831)",
+      "part": "cronologia",
+      "unit": 27,
+      "char_start": 1126,
+      "char_end": 1497,
+      "sentence": "1829\nReelección como Presidente de Francisco Antonio Pinto. El Congreso designa como vicepresidente a la cuarta mayoría, Joaquín Vicuña, desencadenando la rebelión de la oposición conservadora, encabezada por José Joaquín Prieto y Diego Portales, contra los liberales y el Presidente Prieto, quien renuncia a su cargo. Esto provoca una guerra civil durante más de un año."
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_3f4784f9b7e5",
+      "tier": "periodo",
+      "predicate": "quedar a cargo",
+      "predicate_text": "quedó a cargo",
+      "canonical": "p_b81ac7ac1db4",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_12be5ef24594",
+        "as": "Diego Portales"
+       },
+       {
+        "role": "de",
+        "entity": "e_b7fca356839d",
+        "as": "ministerio de Guerra y Marina"
+       }
+      ],
+      "time": {
+       "value": "1830/1832-08",
+       "kind": "period",
+       "start": "1830-01-01",
+       "end": "1832-08-31",
+       "explicit": true
+      },
+      "stem": "Diego Portales Palazuelos (1793-1837)",
+      "title": "Diego Portales Palazuelos (1793-1837)",
+      "part": "presentacion",
+      "unit": 12,
+      "char_start": 2242,
+      "char_end": 2366,
+      "sentence": "Al asumir la presidencia José Joaquín Prieto, Portales quedó a cargo del ministerio de Guerra y Marina hasta agosto de 1832."
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_64550e570c8f",
+      "tier": "periodo",
+      "predicate": "ser hijo",
+      "predicate_text": "Hijo de",
+      "canonical": "p_112145af82c2",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_12be5ef24594",
+        "as": "Diego Portales"
+       },
+       {
+        "role": "de",
+        "entity": "e_29ff3c102186",
+        "as": "María Encarnación Fernández"
+       },
+       {
+        "role": "de",
+        "entity": "e_53f8533048b2",
+        "as": "José Santiago Portales Larraín"
+       }
+      ],
+      "time": {
+       "value": "1793",
+       "kind": "year",
+       "start": "1793-01-01",
+       "end": "1793-12-31",
+       "explicit": false
+      },
+      "stem": "Diego Portales Palazuelos (1793-1837)",
+      "title": "Diego Portales Palazuelos (1793-1837)",
+      "part": "cronologia",
+      "unit": 19,
+      "char_start": 0,
+      "char_end": 91,
+      "sentence": "1793\nNace en Santiago. Hijo de María Encarnación Fernández y José Santiago Portales Larraín"
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "own": false,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_a7c1eff93427",
+      "tier": "periodo",
+      "predicate": "designar",
+      "predicate_text": "Se le designa ensayador interino",
+      "canonical": "p_8f77ae06ca75",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_12be5ef24594",
+        "as": "Diego Portales"
+       },
+       {
+        "role": "atributo",
+        "literal": "ensayador interino"
+       },
+       {
+        "role": "en",
+        "entity": "e_4010aec24fcb",
+        "as": "Casa de Moneda"
+       }
+      ],
+      "time": {
+       "value": "1817",
+       "kind": "year",
+       "start": "1817-01-01",
+       "end": "1817-12-31",
+       "explicit": true
+      },
+      "stem": "Diego Portales Palazuelos (1793-1837)",
+      "title": "Diego Portales Palazuelos (1793-1837)",
+      "part": "cronologia",
+      "unit": 20,
+      "char_start": 93,
+      "char_end": 151,
+      "sentence": "1817\nSe le designa ensayador interino de la Casa de Moneda"
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "own": false,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_001c016e9812",
+      "tier": "periodo",
+      "predicate": "designar",
+      "predicate_text": "fue designado en comisión",
+      "canonical": "p_8f77ae06ca75",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_90ad3cb666c4",
+        "as": "Corte de Representantes"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_12be5ef24594",
+        "as": "Diego Portales"
+       },
+       {
+        "role": "atributo",
+        "literal": "en comisión"
+       }
+      ],
+      "time": {
+       "value": "1823",
+       "kind": "year",
+       "start": "1823-01-01",
+       "end": "1823-12-31",
+       "explicit": true
+      },
+      "stem": "Diego Portales Palazuelos (1793-1837)",
+      "title": "Diego Portales Palazuelos (1793-1837)",
+      "part": "cronologia",
+      "unit": 24,
+      "char_start": 558,
+      "char_end": 681,
+      "sentence": "1823\nPor nombramiento de la Corte de Representantes fue designado en comisión para elaborar un proyecto de arancel aduanero"
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "own": false,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_924d91e9d098",
+      "tier": "periodo",
+      "predicate": "nombrar miembro",
+      "predicate_text": "le nombra miembro",
+      "canonical": "p_adf54e7bd612",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_4769986fcb4d",
+        "as": "Ramón Freire"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_12be5ef24594",
+        "as": "Diego Portales"
+       },
+       {
+        "role": "de",
+        "entity": "e_0dc959a53903",
+        "as": "Consejo Consultivo"
+       }
+      ],
+      "time": {
+       "value": "1825",
+       "kind": "year",
+       "start": "1825-01-01",
+       "end": "1825-12-31",
+       "explicit": true
+      },
+      "stem": "Diego Portales Palazuelos (1793-1837)",
+      "title": "Diego Portales Palazuelos (1793-1837)",
+      "part": "cronologia",
+      "unit": 26,
+      "char_start": 815,
+      "char_end": 897,
+      "sentence": "1825\nFreire le nombra miembro del Consejo Consultivo en representación de comercio"
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_86f7efedc7dc",
+      "tier": "periodo",
+      "predicate": "ser el máximo referente",
+      "predicate_text": "cuyo máximo referente es el ministro Diego Portales",
+      "canonical": "p_7eaa20782c14",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_12be5ef24594",
+        "as": "Diego Portales"
+       },
+       {
+        "role": "de",
+        "entity": "e_80f6e7bcf363",
+        "as": "República Conservadora"
+       }
+      ],
+      "time": {
+       "value": "1829",
+       "kind": "year",
+       "start": "1829-01-01",
+       "end": "1829-12-31",
+       "explicit": true
+      },
+      "stem": "Memorias de formación de la nación (1810-1879)",
+      "title": "Memorias de formación de la nación (1810-1879)",
+      "part": "cronologia",
+      "unit": 23,
+      "char_start": 493,
+      "char_end": 749,
+      "sentence": "1829\nRevolución de 1829 entre pipiolos y pelucones que da inicio a la República Conservadora cuyo máximo referente es el ministro Diego Portales, que sienta las bases de la organización del país durante gran parte del siglo XIX con la Constitución de 1833."
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_a902e4b98e77",
+      "tier": "periodo",
+      "predicate": "liderar",
+      "predicate_text": "lideradas por",
+      "canonical": "p_2eee95e84a79",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_12be5ef24594",
+        "as": "Diego Portales"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_2ecf47081a90",
+        "as": "José Joaquín Prieto"
+       },
+       {
+        "role": "objeto",
+        "literal": "las fuerzas conservadoras"
+       }
+      ],
+      "time": {
+       "value": "1829/1830",
+       "kind": "period",
+       "start": "1829-01-01",
+       "end": "1830-12-31",
+       "explicit": false
+      },
+      "stem": "La construcción del Estado republicano (1823-1831)",
+      "title": "La construcción del Estado republicano (1823-1831)",
+      "part": "presentacion",
+      "unit": 13,
+      "char_start": 3146,
+      "char_end": 3347,
+      "sentence": "El resultado de esta confrontación fue favorable a las fuerzas conservadoras lideradas por Diego Portales y el general José Joaquín Prieto, asumiendo este último la Presidencia de la República en 1831."
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_28c169513fea",
+      "tier": "periodo",
+      "predicate": "liderar",
+      "predicate_text": "Liderados por",
+      "canonical": "p_2eee95e84a79",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_12be5ef24594",
+        "as": "Diego Portales"
+       },
+       {
+        "role": "objeto",
+        "literal": "los pelucones"
+       }
+      ],
+      "time": {
+       "value": "1829/1833",
+       "kind": "period",
+       "start": "1829-01-01",
+       "end": "1833-12-31",
+       "explicit": false
+      },
+      "stem": "Francisco Bilbao Barquín (1823-1865)",
+      "title": "Francisco Bilbao Barquín (1823-1865)",
+      "part": "presentacion",
+      "unit": 1,
+      "char_start": 201,
+      "char_end": 371,
+      "sentence": "Liderados por el ministro Diego Portales, los pelucones instauraron las bases de una organización política que perduró por décadas, consagrada en la Constitución de 1833."
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "own": false,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_c8dfc9c11526",
+      "tier": "periodo",
+      "predicate": "asumir",
+      "predicate_text": "asumió como",
+      "canonical": "p_28bb91ab209f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_12be5ef24594",
+        "as": "Diego Portales"
+       },
+       {
+        "role": "atributo",
+        "entity": "e_17b5c0410d38",
+        "as": "Ministro del Interior, Relaciones Exteriores, de Guerra y Marina"
+       },
+       {
+        "role": "bajo",
+        "entity": "e_e0c77ea636ba",
+        "as": "José Tomás Ovalle"
+       }
+      ],
+      "time": {
+       "value": "1830-04-06",
+       "kind": "date",
+       "start": "1830-04-06",
+       "end": "1830-04-06",
+       "explicit": true
+      },
+      "stem": "Diego Portales Palazuelos (1793-1837)",
+      "title": "Diego Portales Palazuelos (1793-1837)",
+      "part": "presentacion",
+      "unit": 9,
+      "char_start": 1641,
+      "char_end": 1889,
+      "sentence": "Con el triunfo pelucón en el campo de batalla, Portales, quien había apoyado el levantamiento en armas, asumió como Ministro del Interior, Relaciones Exteriores, de Guerra y Marina el 6 de abril de 1830 bajo la vicepresidencia de José Tomás Ovalle."
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "own": false,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_f63b9230a3b6",
+      "tier": "periodo",
+      "predicate": "nombrar",
+      "predicate_text": "nombra",
+      "canonical": "p_aba1c00c537a",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_e0c77ea636ba",
+        "as": "José Tomás Ovalle"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_12be5ef24594",
+        "as": "Diego Portales"
+       },
+       {
+        "role": "atributo",
+        "entity": "e_17b5c0410d38",
+        "as": "Ministro del Interior, Relaciones Exteriores, de Guerra y Marina"
+       }
+      ],
+      "time": {
+       "value": "1830",
+       "kind": "year",
+       "start": "1830-01-01",
+       "end": "1830-12-31",
+       "explicit": true
+      },
+      "stem": "Diego Portales Palazuelos (1793-1837)",
+      "title": "Diego Portales Palazuelos (1793-1837)",
+      "part": "cronologia",
+      "unit": 31,
+      "char_start": 1246,
+      "char_end": 1376,
+      "sentence": "1830\nEl presidente José Tomás Ovalle, nombra a Diego Portales Ministro del Interior, de Relaciones Exteriores y de Guerra y Marina"
+     },
+     {
+      "id": "s_15c413bdf52e",
+      "tier": "periodo",
+      "predicate": "nombrar",
+      "predicate_text": "nombra",
+      "canonical": "p_aba1c00c537a",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_e0c77ea636ba",
+        "as": "José Tomás Ovalle"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_12be5ef24594",
+        "as": "Diego Portales"
+       },
+       {
+        "role": "atributo",
+        "entity": "e_17b5c0410d38",
+        "as": "Ministro del Interior, de Relaciones Exteriores y de Guerra y Marina"
+       }
+      ],
+      "time": {
+       "value": "1830",
+       "kind": "year",
+       "start": "1830-01-01",
+       "end": "1830-12-31",
+       "explicit": true
+      },
+      "stem": "La construcción del Estado republicano (1823-1831)",
+      "title": "La construcción del Estado republicano (1823-1831)",
+      "part": "cronologia",
+      "unit": 32,
+      "char_start": 1955,
+      "char_end": 2069,
+      "sentence": "1830\nJosé Tomás Ovalle nombra Diego Portales Ministro del Interior, de Relaciones Exteriores y de Guerra y Marina."
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "own": false,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_1bcf7e3642c1",
+      "tier": "periodo",
+      "predicate": "designar",
+      "predicate_text": "Es designado",
+      "canonical": "p_8f77ae06ca75",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_12be5ef24594",
+        "as": "Diego Portales"
+       },
+       {
+        "role": "atributo",
+        "literal": "comandante"
+       },
+       {
+        "role": "de",
+        "entity": "e_644453621a8c",
+        "as": "4° batallón de guardias cívicas de Santiago"
+       }
+      ],
+      "time": {
+       "value": "1831",
+       "kind": "year",
+       "start": "1831-01-01",
+       "end": "1831-12-31",
+       "explicit": true
+      },
+      "stem": "Diego Portales Palazuelos (1793-1837)",
+      "title": "Diego Portales Palazuelos (1793-1837)",
+      "part": "cronologia",
+      "unit": 35,
+      "char_start": 1663,
+      "char_end": 1787,
+      "sentence": "1831\nEs designado Teniente-Coronel de infantería en el ejército y comandante del 4° batallón de guardias cívicas de Santiago"
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "own": false,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_43e15eebd512",
+      "tier": "periodo",
+      "predicate": "designar",
+      "predicate_text": "Es designado",
+      "canonical": "p_8f77ae06ca75",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_12be5ef24594",
+        "as": "Diego Portales"
+       },
+       {
+        "role": "atributo",
+        "entity": "e_bd4d025d8ab1",
+        "as": "Teniente-Coronel de infantería"
+       },
+       {
+        "role": "en",
+        "literal": "el ejército"
+       }
+      ],
+      "time": {
+       "value": "1831",
+       "kind": "year",
+       "start": "1831-01-01",
+       "end": "1831-12-31",
+       "explicit": true
+      },
+      "stem": "Diego Portales Palazuelos (1793-1837)",
+      "title": "Diego Portales Palazuelos (1793-1837)",
+      "part": "cronologia",
+      "unit": 35,
+      "char_start": 1663,
+      "char_end": 1787,
+      "sentence": "1831\nEs designado Teniente-Coronel de infantería en el ejército y comandante del 4° batallón de guardias cívicas de Santiago"
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "own": false,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_fdd2403c15a2",
+      "tier": "periodo",
+      "predicate": "ser ministro del Interior",
+      "predicate_text": "",
+      "canonical": "p_fb2c54ec8814",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_12be5ef24594",
+        "as": "Diego Portales"
+       }
+      ],
+      "time": {
+       "value": "1831",
+       "kind": "year",
+       "start": "1831-01-01",
+       "end": "1831-12-31",
+       "explicit": true
+      },
+      "stem": "Estado chileno republicano y fiestas nacionales (1810-1837)",
+      "title": "Estado chileno republicano y fiestas nacionales (1810-1837)",
+      "part": "cronologia",
+      "unit": 39,
+      "char_start": 618,
+      "char_end": 718,
+      "sentence": "1831\nJosé Joaquín Prieto asume la Presidencia de la República; Ministro del Interior, Diego Portales"
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_46a9b7ab11f9",
+      "tier": "periodo",
+      "predicate": "liderar",
+      "predicate_text": "liderada",
+      "canonical": "p_2eee95e84a79",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_12be5ef24594",
+        "as": "Diego Portales"
+       },
+       {
+        "role": "objeto",
+        "literal": "la elite conservadora"
+       }
+      ],
+      "time": {
+       "value": "1831/1833",
+       "kind": "period",
+       "start": "1831-01-01",
+       "end": "1833-12-31",
+       "explicit": false
+      },
+      "stem": "La Constitución de 1833",
+      "title": "La Constitución de 1833",
+      "part": "presentacion",
+      "unit": 7,
+      "char_start": 1396,
+      "char_end": 1737,
+      "sentence": "Tras un largo debate ideológico al interior de la Gran Convención y, no obstante las aprehensiones, el texto redactado por Egaña, que fue en parte modificado por una Comisión Revisora y Redactora, se transformó en el cuerpo fundamental de la nueva Constitución y en el soporte ideológico de la elite conservadora liderada por Diego Portales."
+     }
+    ]
+   },
+   {
+    "n": 16,
+    "own": false,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_0f36d16fa006",
+      "tier": "periodo",
+      "predicate": "asumir",
+      "predicate_text": "asumió como",
+      "canonical": "p_28bb91ab209f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_12be5ef24594",
+        "as": "Diego Portales"
+       },
+       {
+        "role": "atributo",
+        "entity": "e_983a92179029",
+        "as": "Gobernador de Valparaíso"
+       }
+      ],
+      "time": {
+       "value": "1832",
+       "kind": "year",
+       "start": "1832-01-01",
+       "end": "1832-12-31",
+       "explicit": false
+      },
+      "stem": "Diego Portales Palazuelos (1793-1837)",
+      "title": "Diego Portales Palazuelos (1793-1837)",
+      "part": "presentacion",
+      "unit": 13,
+      "char_start": 2367,
+      "char_end": 2504,
+      "sentence": "A fines de ese año asumió como Gobernador de Valparaíso, pero nuevamente, en septiembre de 1835 fue nombrado ministro de Guerra y Marina."
+     }
+    ]
+   },
+   {
+    "n": 17,
+    "own": false,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_553c68bd31e7",
+      "tier": "periodo",
+      "predicate": "designar",
+      "predicate_text": "Es designado",
+      "canonical": "p_8f77ae06ca75",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_12be5ef24594",
+        "as": "Diego Portales"
+       },
+       {
+        "role": "atributo",
+        "literal": "comandante en comisión"
+       },
+       {
+        "role": "de",
+        "entity": "e_7f9f7cb516d5",
+        "as": "batallón de guardias cívicas de Valparaíso"
+       }
+      ],
+      "time": {
+       "value": "1832",
+       "kind": "year",
+       "start": "1832-01-01",
+       "end": "1832-12-31",
+       "explicit": true
+      },
+      "stem": "Diego Portales Palazuelos (1793-1837)",
+      "title": "Diego Portales Palazuelos (1793-1837)",
+      "part": "cronologia",
+      "unit": 36,
+      "char_start": 1789,
+      "char_end": 1876,
+      "sentence": "1832\nEs designado comandante en comisión del batallón de guardias cívicas de Valparaíso"
+     }
+    ]
+   },
+   {
+    "n": 18,
+    "own": false,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_fbb30d27dd7b",
+      "tier": "periodo",
+      "predicate": "ser",
+      "predicate_text": "",
+      "canonical": "p_605d3374e661",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_12be5ef24594",
+        "as": "Diego Portales"
+       },
+       {
+        "role": "atributo",
+        "entity": "e_983a92179029",
+        "as": "Gobernador de Valparaíso"
+       }
+      ],
+      "time": {
+       "value": "1832",
+       "kind": "year",
+       "start": "1832-01-01",
+       "end": "1832-12-31",
+       "explicit": true
+      },
+      "stem": "Diego Portales Palazuelos (1793-1837)",
+      "title": "Diego Portales Palazuelos (1793-1837)",
+      "part": "cronologia",
+      "unit": 38,
+      "char_start": 1969,
+      "char_end": 2007,
+      "sentence": "1832\nGobernador interino de Valparaíso"
+     }
+    ]
+   },
+   {
+    "n": 19,
+    "own": false,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_34f90ce85c71",
+      "tier": "periodo",
+      "predicate": "nombrar",
+      "predicate_text": "fue nombrado",
+      "canonical": "p_aba1c00c537a",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_12be5ef24594",
+        "as": "Diego Portales"
+       },
+       {
+        "role": "atributo",
+        "entity": "e_b7fca356839d",
+        "as": "ministerio de Guerra y Marina"
+       }
+      ],
+      "time": {
+       "value": "1835-09",
+       "kind": "date",
+       "start": "1835-09-01",
+       "end": "1835-09-30",
+       "explicit": true
+      },
+      "stem": "Diego Portales Palazuelos (1793-1837)",
+      "title": "Diego Portales Palazuelos (1793-1837)",
+      "part": "presentacion",
+      "unit": 13,
+      "char_start": 2367,
+      "char_end": 2504,
+      "sentence": "A fines de ese año asumió como Gobernador de Valparaíso, pero nuevamente, en septiembre de 1835 fue nombrado ministro de Guerra y Marina."
+     }
+    ]
+   },
+   {
+    "n": 20,
+    "own": false,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_6df1bccee5e7",
+      "tier": "periodo",
+      "predicate": "asumir",
+      "predicate_text": "asume como",
+      "canonical": "p_28bb91ab209f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_12be5ef24594",
+        "as": "Diego Portales"
+       },
+       {
+        "role": "como",
+        "entity": "e_17b5c0410d38",
+        "as": "Ministro del Interior, Relaciones Exteriores, de Guerra y Marina"
+       }
+      ],
+      "time": {
+       "value": "1835",
+       "kind": "year",
+       "start": "1835-01-01",
+       "end": "1835-12-31",
+       "explicit": true
+      },
+      "stem": "Diego Portales Palazuelos (1793-1837)",
+      "title": "Diego Portales Palazuelos (1793-1837)",
+      "part": "cronologia",
+      "unit": 41,
+      "char_start": 2168,
+      "char_end": 2277,
+      "sentence": "1835\nSin perjuicio de sus funciones ministeriales, asume como Ministro de Relaciones Exteriores y de Interior"
+     }
+    ]
+   },
+   {
+    "n": 21,
+    "own": false,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_b29b29723756",
+      "tier": "periodo",
+      "predicate": "nombrar",
+      "predicate_text": "nombra",
+      "canonical": "p_aba1c00c537a",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_2ecf47081a90",
+        "as": "José Joaquín Prieto"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_12be5ef24594",
+        "as": "Diego Portales"
+       },
+       {
+        "role": "atributo",
+        "entity": "e_b7fca356839d",
+        "as": "ministerio de Guerra y Marina"
+       }
+      ],
+      "time": {
+       "value": "1835",
+       "kind": "year",
+       "start": "1835-01-01",
+       "end": "1835-12-31",
+       "explicit": true
+      },
+      "stem": "Diego Portales Palazuelos (1793-1837)",
+      "title": "Diego Portales Palazuelos (1793-1837)",
+      "part": "cronologia",
+      "unit": 42,
+      "char_start": 2279,
+      "char_end": 2365,
+      "sentence": "1835\nEl Presidente Joaquín Prieto, nombra a Diego Portales Ministro de Guerra y Marina"
+     }
+    ]
+   },
+   {
+    "n": 22,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_35832453fb58",
+      "tier": "periodo",
+      "predicate": "sentar las bases",
+      "predicate_text": "sienta las bases de la organización del país",
+      "canonical": "p_bd06cbc2e6ca",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_12be5ef24594",
+        "as": "Diego Portales"
+       },
+       {
+        "role": "de",
+        "literal": "la organización del país"
+       },
+       {
+        "role": "con",
+        "entity": "e_f43d4955b82c",
+        "as": "Constitución de 1833"
+       }
+      ],
+      "time": {
+       "value": "XIX",
+       "kind": "century",
+       "start": "1800-01-01",
+       "end": "1899-12-31",
+       "explicit": true
+      },
+      "stem": "Memorias de formación de la nación (1810-1879)",
+      "title": "Memorias de formación de la nación (1810-1879)",
+      "part": "cronologia",
+      "unit": 23,
+      "char_start": 493,
+      "char_end": 749,
+      "sentence": "1829\nRevolución de 1829 entre pipiolos y pelucones que da inicio a la República Conservadora cuyo máximo referente es el ministro Diego Portales, que sienta las bases de la organización del país durante gran parte del siglo XIX con la Constitución de 1833."
+     }
+    ]
+   },
+   {
+    "n": 23,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_ebfe8e09d4f4",
+      "tier": "periodo",
+      "predicate": "renunciar",
+      "predicate_text": "Renuncia",
+      "canonical": "p_1a593bde3742",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_12be5ef24594",
+        "as": "Diego Portales"
+       }
+      ],
+      "time": {
+       "value": "1823",
+       "kind": "year",
+       "start": "1823-01-01",
+       "end": "1823-12-31",
+       "explicit": true
+      },
+      "stem": "Diego Portales Palazuelos (1793-1837)",
+      "title": "Diego Portales Palazuelos (1793-1837)",
+      "part": "cronologia",
+      "unit": 23,
+      "char_start": 346,
+      "char_end": 556,
+      "sentence": "1823\nEl gobierno le llama a formar parte de un tribunal de residencia encargado de juzgar a los funcionarios de la administración O'Higgins, por nombramiento del Senado. Renuncia, pero fue rechazada su renuncia"
+     }
+    ]
+   },
+   {
+    "n": 24,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_ca1da8107827",
+      "tier": "periodo",
+      "predicate": "elaborar",
+      "predicate_text": "para elaborar",
+      "canonical": "p_be08bcede508",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_12be5ef24594",
+        "as": "Diego Portales"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_50d865253d7d",
+        "as": "proyecto de arancel aduanero"
+       }
+      ],
+      "time": {
+       "value": "1823",
+       "kind": "year",
+       "start": "1823-01-01",
+       "end": "1823-12-31",
+       "explicit": false
+      },
+      "stem": "Diego Portales Palazuelos (1793-1837)",
+      "title": "Diego Portales Palazuelos (1793-1837)",
+      "part": "cronologia",
+      "unit": 24,
+      "char_start": 558,
+      "char_end": 681,
+      "sentence": "1823\nPor nombramiento de la Corte de Representantes fue designado en comisión para elaborar un proyecto de arancel aduanero"
+     }
+    ]
+   },
+   {
+    "n": 25,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_3f6769166546",
+      "tier": "periodo",
+      "predicate": "apoyar",
+      "predicate_text": "había apoyado",
+      "canonical": "p_14d09807de7e",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_12be5ef24594",
+        "as": "Diego Portales"
+       },
+       {
+        "role": "objeto",
+        "literal": "el levantamiento en armas"
+       }
+      ],
+      "time": {
+       "value": "1829/1830",
+       "kind": "period",
+       "start": "1829-01-01",
+       "end": "1830-12-31",
+       "explicit": false
+      },
+      "stem": "Diego Portales Palazuelos (1793-1837)",
+      "title": "Diego Portales Palazuelos (1793-1837)",
+      "part": "presentacion",
+      "unit": 9,
+      "char_start": 1641,
+      "char_end": 1889,
+      "sentence": "Con el triunfo pelucón en el campo de batalla, Portales, quien había apoyado el levantamiento en armas, asumió como Ministro del Interior, Relaciones Exteriores, de Guerra y Marina el 6 de abril de 1830 bajo la vicepresidencia de José Tomás Ovalle."
+     }
+    ]
+   },
+   {
+    "n": 26,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_55b42fff4f4e",
+      "tier": "periodo",
+      "predicate": "organizar",
+      "predicate_text": "se organizaron",
+      "canonical": "p_2115163ec68d",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_12be5ef24594",
+        "as": "Diego Portales"
+       },
+       {
+        "role": "objeto",
+        "literal": "los primeros cuerpos policiales estables"
+       }
+      ],
+      "time": {
+       "value": "1830/1839",
+       "kind": "period",
+       "start": "1830-01-01",
+       "end": "1839-12-31",
+       "explicit": true
+      },
+      "stem": "Inicios de la policía contemporánea (1830-1933)",
+      "title": "Inicios de la policía contemporánea (1830-1933)",
+      "part": "presentacion",
+      "unit": 4,
+      "char_start": 825,
+      "char_end": 1032,
+      "sentence": "Los primeros cuerpos policiales estables se organizaron durante la década de 1830 a instancias del ministro Diego Portales, con la finalidad de reprimir el bandidaje rural y controlar la delincuencia urbana."
+     }
+    ]
+   },
+   {
+    "n": 27,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_968e6221a620",
+      "tier": "periodo",
+      "predicate": "encargar",
+      "predicate_text": "le encargó fundar nuevas bandas militares",
+      "canonical": "p_7dbcaa3c0ddb",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_12be5ef24594",
+        "as": "Diego Portales"
+       },
+       {
+        "role": "a",
+        "entity": "e_b7f1ac4c2959",
+        "as": "José Luis Zapiola Cortés"
+       },
+       {
+        "role": "objeto",
+        "literal": "fundar nuevas bandas militares"
+       }
+      ],
+      "time": {
+       "value": "1830/1839",
+       "kind": "period",
+       "start": "1830-01-01",
+       "end": "1839-12-31",
+       "explicit": false
+      },
+      "stem": "José Zapiola Cortés (1802-1885)",
+      "title": "José Zapiola Cortés (1802-1885)",
+      "part": "presentacion",
+      "unit": 13,
+      "char_start": 1925,
+      "char_end": 2025,
+      "sentence": "Durante la década del treinta, el ministro Diego Portales le encargó fundar nuevas bandas militares."
+     }
+    ]
+   },
+   {
+    "n": 28,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_bcc503168635",
+      "tier": "periodo",
+      "predicate": "iniciar un plan de rearme",
+      "predicate_text": "inició",
+      "canonical": "p_9331030b4c2c",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_12be5ef24594",
+        "as": "Diego Portales"
+       },
+       {
+        "role": "de",
+        "literal": "los buques de guerra"
+       }
+      ],
+      "time": {
+       "value": "1830/1839",
+       "kind": "period",
+       "start": "1830-01-01",
+       "end": "1839-12-31",
+       "explicit": true
+      },
+      "stem": "La Armada de Chile en el siglo XIX",
+      "title": "La Armada de Chile en el siglo XIX",
+      "part": "presentacion",
+      "unit": 12,
+      "char_start": 1560,
+      "char_end": 1817,
+      "sentence": "En la década de 1830, el ministro Diego Portales, convencido de la necesidad de una Escuadra fuerte para que Chile dominara el comercio del Pacífico, inició un plan de rearme de los buques de guerra con los cuales enfrentó a la Confederación Perú-Boliviana."
+     }
+    ]
+   },
+   {
+    "n": 29,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_a7147fe1b8d2",
+      "tier": "periodo",
+      "predicate": "secundar",
+      "predicate_text": "secundado por Portales en los ministerios de Interior y Guerra",
+      "canonical": "p_28abb14415ec",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_12be5ef24594",
+        "as": "Diego Portales"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_2ecf47081a90",
+        "as": "José Joaquín Prieto"
+       },
+       {
+        "role": "en",
+        "entity": "e_17b5c0410d38",
+        "as": "Ministro del Interior, de Relaciones Exteriores y de Guerra y Marina"
+       }
+      ],
+      "time": {
+       "value": "1833",
+       "kind": "year",
+       "start": "1833-01-01",
+       "end": "1833-12-31",
+       "explicit": false
+      },
+      "stem": "La construcción del Estado republicano (1823-1831)",
+      "title": "La construcción del Estado republicano (1823-1831)",
+      "part": "presentacion",
+      "unit": 14,
+      "char_start": 3348,
+      "char_end": 3576,
+      "sentence": "Bajo su gobierno, secundado por Portales en los ministerios de Interior y Guerra, se promulgó la Constitución de 1833, que sentó las bases de un régimen autoritario, que trajo la anhelada estabilidad al sistema político chileno."
+     }
+    ]
+   },
+   {
+    "n": 30,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_87f42af37695",
+      "tier": "periodo",
+      "predicate": "impulsar",
+      "predicate_text": "impulsado por el enérgico ministro Diego Portales",
+      "canonical": "p_39bc8cf7fa2d",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_12be5ef24594",
+        "as": "Diego Portales"
+       },
+       {
+        "role": "objeto",
+        "literal": "el nuevo orden"
+       }
+      ],
+      "time": {
+       "value": "1833",
+       "kind": "year",
+       "start": "1833-01-01",
+       "end": "1833-12-31",
+       "explicit": false
+      },
+      "stem": "Los ciclos mineros del cobre y la plata (1820-1880)",
+      "title": "Los ciclos mineros del cobre y la plata (1820-1880)",
+      "part": "presentacion",
+      "unit": 1,
+      "char_start": 234,
+      "char_end": 472,
+      "sentence": "El nuevo orden, consagrado en la Constitución de 1833 e impulsado por el enérgico ministro Diego Portales, tuvo como base económica la actividad minera de exportación, la que llegó a convertirse en la más dinámica de la economía nacional."
+     }
+    ]
+   },
+   {
+    "n": 31,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_b8fa9e871659",
+      "tier": "periodo",
+      "predicate": "crear",
+      "predicate_text": "crea",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_12be5ef24594",
+        "as": "Diego Portales"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_977b4ce242bf",
+        "as": "presidio ambulante"
+       }
+      ],
+      "time": {
+       "value": "1836",
+       "kind": "year",
+       "start": "1836-01-01",
+       "end": "1836-12-31",
+       "explicit": true
+      },
+      "stem": "Bandidaje rural en Chile central (1820-1920)",
+      "title": "Bandidaje rural en Chile central (1820-1920)",
+      "part": "cronologia",
+      "unit": 20,
+      "char_start": 285,
+      "char_end": 427,
+      "sentence": "1836\nEl ministro Diego Portales crea el presidio ambulante, carros enjaulados que transportaban a los presos para el trabajo en obras públicas"
+     },
+     {
+      "id": "s_ec058bfa921f",
+      "tier": "periodo",
+      "predicate": "crear",
+      "predicate_text": "crea",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_12be5ef24594",
+        "as": "Diego Portales"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_977b4ce242bf",
+        "as": "presidio ambulante"
+       }
+      ],
+      "time": {
+       "value": "1836",
+       "kind": "year",
+       "start": "1836-01-01",
+       "end": "1836-12-31",
+       "explicit": true
+      },
+      "stem": "El crimen en Chile (1569-1930)",
+      "title": "El crimen en Chile (1569-1930)",
+      "part": "cronologia",
+      "unit": 28,
+      "char_start": 804,
+      "char_end": 879,
+      "sentence": "1836\nDiego Portales crea una nueva forma de castigo: el presidio ambulante."
+     },
+     {
+      "id": "s_6ed50136828d",
+      "tier": "periodo",
+      "predicate": "crear",
+      "predicate_text": "crea",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_12be5ef24594",
+        "as": "Diego Portales"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_977b4ce242bf",
+        "as": "presidio ambulante"
+       }
+      ],
+      "time": {
+       "value": "1836",
+       "kind": "year",
+       "start": "1836-01-01",
+       "end": "1836-12-31",
+       "explicit": true
+      },
+      "stem": "Formación del sistema carcelario en Chile (1800-1911)",
+      "title": "Formación del sistema carcelario en Chile (1800-1911)",
+      "part": "cronologia",
+      "unit": 23,
+      "char_start": 313,
+      "char_end": 479,
+      "sentence": "1836\nDiego Portales crea el presidio ambulante, consistente en carros en los que se exponía públicamente a los presos y que los conducían a trabajar en obras públicas"
+     }
+    ]
+   },
+   {
+    "n": 32,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_1da9e4291b04",
+      "tier": "periodo",
+      "predicate": "enfrentar",
+      "predicate_text": "enfrentó",
+      "canonical": "p_399ae37e928f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_12be5ef24594",
+        "as": "Diego Portales"
+       },
+       {
+        "role": "a",
+        "entity": "e_fc0d1c538a4c",
+        "as": "Confederación Perú-Boliviana"
+       }
+      ],
+      "time": {
+       "value": "1836/1839",
+       "kind": "period",
+       "start": "1836-01-01",
+       "end": "1839-12-31",
+       "explicit": false
+      },
+      "stem": "La Armada de Chile en el siglo XIX",
+      "title": "La Armada de Chile en el siglo XIX",
+      "part": "presentacion",
+      "unit": 12,
+      "char_start": 1560,
+      "char_end": 1817,
+      "sentence": "En la década de 1830, el ministro Diego Portales, convencido de la necesidad de una Escuadra fuerte para que Chile dominara el comercio del Pacífico, inició un plan de rearme de los buques de guerra con los cuales enfrentó a la Confederación Perú-Boliviana."
+     }
+    ]
+   }
+  ],
+  "entities": {
+   "e_2ecf47081a90": {
+    "name": "José Joaquín Prieto",
+    "type": "PERSON"
+   },
+   "e_12be5ef24594": {
+    "name": "Diego Portales",
+    "type": "PERSON"
+   },
+   "e_b7fca356839d": {
+    "name": "Ministro de Guerra y Marina",
+    "type": "ROLE"
+   },
+   "e_29ff3c102186": {
+    "name": "María Encarnación Fernández",
+    "type": "PERSON"
+   },
+   "e_53f8533048b2": {
+    "name": "José Santiago Portales Larraín",
+    "type": "PERSON"
+   },
+   "e_4010aec24fcb": {
+    "name": "Casa de Moneda",
+    "type": "ORG"
+   },
+   "e_90ad3cb666c4": {
+    "name": "Corte de Representantes",
+    "type": "ORG"
+   },
+   "e_4769986fcb4d": {
+    "name": "Ramón Freire",
+    "type": "PERSON"
+   },
+   "e_0dc959a53903": {
+    "name": "Consejo Consultivo",
+    "type": "ORG"
+   },
+   "e_80f6e7bcf363": {
+    "name": "República Conservadora",
+    "type": "EVENT"
+   },
+   "e_17b5c0410d38": {
+    "name": "Ministro del Interior, Relaciones Exteriores, de Guerra y Marina",
+    "type": "ROLE"
+   },
+   "e_e0c77ea636ba": {
+    "name": "José Tomás Ovalle",
+    "type": "PERSON"
+   },
+   "e_644453621a8c": {
+    "name": "4° batallón de guardias cívicas de Santiago",
+    "type": "ORG"
+   },
+   "e_bd4d025d8ab1": {
+    "name": "Teniente-Coronel de infantería",
+    "type": "ROLE"
+   },
+   "e_983a92179029": {
+    "name": "Gobernador de Valparaíso",
+    "type": "ROLE"
+   },
+   "e_7f9f7cb516d5": {
+    "name": "batallón de guardias cívicas de Valparaíso",
+    "type": "ORG"
+   },
+   "e_f43d4955b82c": {
+    "name": "Constitución de 1833",
+    "type": "WORK"
+   },
+   "e_50d865253d7d": {
+    "name": "proyecto de arancel aduanero",
+    "type": "WORK"
+   },
+   "e_b7f1ac4c2959": {
+    "name": "José Zapiola",
+    "type": "PERSON"
+   },
+   "e_977b4ce242bf": {
+    "name": "presidio ambulante",
+    "type": "OTHER"
+   },
+   "e_fc0d1c538a4c": {
+    "name": "Confederación Perú-Boliviana",
+    "type": "ORG"
+   }
+  },
+  "focal": [
+   "e_12be5ef24594"
+  ],
+  "queries": [
+   {
+    "label": "C1",
+    "ownLevel": 0,
+    "read": 32,
+    "ownRows": 2,
+    "levels": [
+     {
+      "name": "como se planteó",
+      "title": "Diego Portales · «ser» o «nombrar» o «estar a cargo» o «asumir» o «encabezar» o «designar» … · oraciones con «cargo»",
+      "url": "e=e_12be5ef24594&p=p_605d3374e661&p=p_aba1c00c537a&p=p_b81ac7ac1db4&p=p_28bb91ab209f&p=p_2eee95e84a79&p=p_8f77ae06ca75&p=p_112145af82c2&p=p_adf54e7bd612&p=p_fb2c54ec8814&p=p_7eaa20782c14&texto=cargo",
+      "total": 2,
+      "minisites": 2
+     },
+     {
+      "name": "sin exigir las palabras",
+      "title": "Diego Portales · «ser» o «nombrar» o «estar a cargo» o «asumir» o «encabezar» o «designar» …",
+      "url": "e=e_12be5ef24594&p=p_605d3374e661&p=p_aba1c00c537a&p=p_b81ac7ac1db4&p=p_28bb91ab209f&p=p_2eee95e84a79&p=p_8f77ae06ca75&p=p_112145af82c2&p=p_adf54e7bd612&p=p_fb2c54ec8814&p=p_7eaa20782c14",
+      "total": 22,
+      "minisites": 6
+     },
+     {
+      "name": "todo lo de estas entidades",
+      "title": "Diego Portales",
+      "url": "e=e_12be5ef24594",
+      "total": 99,
+      "minisites": 32
+     }
+    ]
+   }
+  ],
+  "bridges": [],
+  "linked": [
+   {
+    "mention": "Diego Portales",
+    "how": "nombre",
+    "candidates": [
+     {
+      "key": "e_12be5ef24594",
+      "name": "Diego Portales",
+      "type": "PERSON",
+      "statements": 99,
+      "minisites": 32,
+      "years": [
+       1793,
+       2005
+      ],
+      "description": "Ministro y estadista chileno, impulsor de los primeros cuerpos policiales estables en la década de 1830.",
+      "chosen": true
+     },
+     {
+      "key": "e_54d20febd1e4",
+      "name": "Editorial Universidad Diego Portales",
+      "type": "ORG",
+      "statements": 7,
+      "minisites": 5,
+      "years": [
+       2003,
+       2011
+      ],
+      "description": "Editorial universitaria chilena que inició su colección de poesía en 2003.",
+      "chosen": false
+     },
+     {
+      "key": "e_80bc80b76cc4",
+      "name": "Canto Fúnebre a la muerte de Diego Portales",
+      "type": "WORK",
+      "statements": 2,
+      "minisites": 2,
+      "years": [
+       1837,
+       1837
+      ],
+      "description": "Elegía de Mercedes Marín publicada de forma anónima en 1837 tras el asesinato de Diego Portales.",
+      "chosen": false
+     },
+     {
+      "key": "e_85cb361c640c",
+      "name": "Centro Nacional de Patrimonio Fotográfico de la Universidad Diego Portales",
+      "type": "ORG",
+      "statements": 2,
+      "minisites": 2,
+      "years": null,
+      "description": "Centro de la Universidad Diego Portales que colaboró en el desarrollo del minisitio.",
+      "chosen": false
+     }
+    ]
+   }
+  ],
+  "missing": [],
+  "read": {
+   "ambito": "grafo",
+   "menciones": [
+    "Diego Portales"
+   ],
+   "desde": null,
+   "hasta": null,
+   "tipo": "lista"
+  },
+  "stats": {
+   "seconds": 3.62,
+   "cost": 0.000499,
+   "readRows": 32,
+   "cited": 15,
+   "dropped": 0,
+   "flagged": 0,
+   "calls": [
+    {
+     "step": "leer",
+     "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+     "prompt_tokens": 739,
+     "completion_tokens": 39,
+     "cached_tokens": 640,
+     "reasoning_tokens": 0,
+     "cost": 2.30496e-05,
+     "seconds": 0.64,
+     "finish": "stop"
+    },
+    {
+     "step": "consultar",
+     "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+     "prompt_tokens": 2049,
+     "completion_tokens": 113,
+     "cached_tokens": 1152,
+     "reasoning_tokens": 0,
+     "cost": 0.00012451488,
+     "seconds": 0.96,
+     "finish": "stop"
+    },
+    {
+     "step": "responder",
+     "model": "zai-org/GLM-5.3-Flash",
+     "prompt_tokens": 2949,
+     "completion_tokens": 287,
+     "cached_tokens": 0,
+     "reasoning_tokens": 0,
+     "cost": 0.00035151000000000003,
+     "seconds": 1.96,
+     "finish": "stop"
+    }
+   ]
+  }
+ },
+ "trace": {
+  "steps": [
+   {
+    "round": 1,
+    "plan": {
+     "consultas": [
+      {
+       "entidades": [
+        {
+         "id": "E1",
+         "rol": null
+        }
+       ],
+       "modo": "todas",
+       "predicados": [
+        "asumir",
+        "ser ministro de Hacienda",
+        "nombrar",
+        "designar",
+        "estar a cargo",
+        "encabezar",
+        "ser"
+       ],
+       "desde": null,
+       "hasta": null,
+       "palabras": "cargo",
+       "tipo_participante": null
+      }
+     ],
+     "ver_antes": false
+    }
+   }
+  ],
+  "unknown_words": [],
+  "calls": [
+   {
+    "step": "leer",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "sent": "¿Qué cargos ocupó Diego Portales?",
+    "got": "{\"ambito\": \"grafo\", \"menciones\": [\"Diego Portales\"], \"desde\": null, \"hasta\": null, \"tipo\": \"lista\"}"
+   },
+   {
+    "step": "consultar",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "sent": "Pregunta: «¿Qué cargos ocupó Diego Portales?»\nLeído de la pregunta: tipo «lista»; período: no dice.\n\nEntidades del grafo para «Diego Portales»:\n[E1] Diego Portales · persona · 99 afirmaciones en 32 minisitios · 1793–2005 · «Ministro y estadista chileno, impulsor de los primeros cuerpos policiales estables en la década de 1830.»\n     perfil: sujeto (57): fundar 6, encabezar 4, asumir 3, impulsar 2, morir 2, organizar 2, adquirir, apoyar, casarse, dar de baja, deber dejar caer, definir, dejar, derrotar, disponer la creación, encargar, enfrentar, enviar, estar a cargo, formar parte, idear, impulsar la creación, iniciar, iniciar un plan de rearme, iniciarse, instalar, nacer, no asumir, otorgar, participar, pasar revista, producir, propugnar, realizar, retirarse, secundar, sentar las bases, ser, ser el principal referente, ser hijo, ser ministro de Hacienda, tomar medidas, trabajar, vincularse; objeto (21): designar 5, nombrar 4, asesinar 2, revalorizar 2, apresar, detener, fusilar, invitar a formar parte, nombrar miembro, proclamar, reconocer, secuestrar; de (12): hacer una reinterpretación 2, caracterizar la obra, componer, dejar espacio la hijuela, exponer temas íntimos, iniciar la publicación, iniciar una campaña para desmitificar la imagen, y 4 más; a (2): escribir, publicar un poema; a pedido de (2): formar nuevas bandas, fundar; con (2): publicar, relacionarse; como (1): caracterizarse; sobre (1): escribir libros; bajo (1): iniciar la publicación\n     aparece con: José Joaquín Prieto 7, Ministro del Interior, Relaciones Exteriores, de Guerra y Marina 5, José Zapiola 4, Santiago 3, regimiento Maipú 3, Quillota 3, presidio ambulante 3, Ministro de Guerra y Marina 3\n[E2] Editorial Universidad Diego Portales · organización · 7 afirmaciones en 5 minisitios · 2003–2011 · «Editorial universitaria chilena que inició su colección de poesía en 2003.»\n     perfil: sujeto (6): publicar 3, editar, iniciar, reeditar; bajo (1): publicar\n     aparece con: Los Archivos del Cardenal: Casos Reales 2, Canciones oficiales 1, Poemas del otro 1, Lobos y ovejas 1, La otra casa: ensayos sobre escritores chilenos 1\n[E3] Canto Fúnebre a la muerte de Diego Portales · obra · 2 afirmaciones en 2 minisitios · 1837–1837 · «Elegía de Mercedes Marín publicada de forma anónima en 1837 tras el asesinato de Diego Portales.»\n[E4] Centro Nacional de Patrimonio Fotográfico de la Universidad Diego Portales · organización · 2 afirmaciones en 2 minisitios · «Centro de la Universidad Diego Portales que colaboró en el desarrollo del minisitio.»",
+    "got": "{\"consultas\": [{\"entidades\": [{\"id\": \"E1\", \"rol\": null}], \"modo\": \"todas\", \"predicados\": [\"asumir\", \"ser ministro de Hacienda\", \"nombrar\", \"designar\", \"estar a cargo\", \"encabezar\", \"ser\"], \"desde\": null, \"hasta\": null, \"palabras\": \"cargo\", \"tipo_participante\": null}], \"ver_antes\": false}"
+   },
+   {
+    "step": "responder",
+    "model": "zai-org/GLM-5.3-Flash",
+    "sent": "Pregunta: «¿Qué cargos ocupó Diego Portales?»\n\n[C1] Consulta 1: Diego Portales · «ser» o «nombrar» o «estar a cargo» o «asumir» o «encabezar» o «designar» … · oraciones con «cargo». La base de datos cuenta 2 afirmaciones de 2 minisitios, entre 1829 y 1830.\nEn ellas participan, en cualquier rol y además de lo consultado, estas entidades distintas: 1 personas, 1 cargos (no todas son lo que se pregunta). Las más frecuentes, con su número de afirmaciones: José Joaquín Prieto (1), Ministro de Guerra y Marina (1).\n[1] encabezar {sujeto: José Joaquín Prieto, sujeto: Diego Portales, objeto: «la rebelión de la oposición conservadora»}, 1829 — «La construcción del Estado republicano (1823-1831)»\n[2] quedar a cargo {sujeto: Diego Portales, de: Ministro de Guerra y Marina}, 1830–ago 1832 — «Diego Portales Palazuelos (1793-1837)»\nOtras afirmaciones de las mismas entidades, como contexto (30 de 99):\n[3] ser hijo {sujeto: Diego Portales, de: María Encarnación Fernández, de: José Santiago Portales Larraín}, 1793 — «Diego Portales Palazuelos (1793-1837)»\n[4] designar {objeto: Diego Portales, atributo: «ensayador interino», en: Casa de Moneda}, 1817 — «Diego Portales Palazuelos (1793-1837)»\n[5] designar {sujeto: Corte de Representantes, objeto: Diego Portales, atributo: «en comisión»}, 1823 — «Diego Portales Palazuelos (1793-1837)»\n[6] nombrar miembro {sujeto: Ramón Freire, objeto: Diego Portales, de: Consejo Consultivo}, 1825 — «Diego Portales Palazuelos (1793-1837)»\n[7] ser el máximo referente {sujeto: Diego Portales, de: República Conservadora}, 1829 — «Memorias de formación de la nación (1810-1879)»\n[8] liderar {sujeto: Diego Portales, sujeto: José Joaquín Prieto, objeto: «las fuerzas conservadoras»}, 1829–1830 — «La construcción del Estado republicano (1823-1831)»\n[9] liderar {sujeto: Diego Portales, objeto: «los pelucones»}, 1829–1833 — «Francisco Bilbao Barquín (1823-1865)»\n[10] asumir {sujeto: Diego Portales, atributo: Ministro del Interior, Relaciones Exteriores, de Guerra y Marina, bajo: José Tomás Ovalle}, 6 abr 1830 — «Diego Portales Palazuelos (1793-1837)»\n[11] nombrar {sujeto: José Tomás Ovalle, objeto: Diego Portales, atributo: Ministro del Interior, Relaciones Exteriores, de Guerra y Marina}, 1830 ×2 — «Diego Portales Palazuelos (1793-1837)» · «La construcción del Estado republicano (1823-1831)»\n[12] designar {objeto: Diego Portales, atributo: «comandante», de: 4° batallón de guardias cívicas de Santiago}, 1831 — «Diego Portales Palazuelos (1793-1837)»\n[13] designar {objeto: Diego Portales, atributo: Teniente-Coronel de infantería, en: «el ejército»}, 1831 — «Diego Portales Palazuelos (1793-1837)»\n[14] ser ministro del Interior {sujeto: Diego Portales}, 1831 — «Estado chileno republicano y fiestas nacionales (1810-1837)»\n[15] liderar {sujeto: Diego Portales, objeto: «la elite conservadora»}, 1831–1833 — «La Constitución de 1833»\n[16] asumir {sujeto: Diego Portales, atributo: Gobernador de Valparaíso}, 1832 — «Diego Portales Palazuelos (1793-1837)»\n[17] designar {objeto: Diego Portales, atributo: «comandante en comisión», de: batallón de guardias cívicas de Valparaíso}, 1832 — «Diego Portales Palazuelos (1793-1837)»\n[18] ser {sujeto: Diego Portales, atributo: Gobernador de Valparaíso}, 1832 — «Diego Portales Palazuelos (1793-1837)»\n[19] nombrar {objeto: Diego Portales, atributo: Ministro de Guerra y Marina}, sep 1835 — «Diego Portales Palazuelos (1793-1837)»\n[20] asumir {sujeto: Diego Portales, como: Ministro del Interior, Relaciones Exteriores, de Guerra y Marina}, 1835 — «Diego Portales Palazuelos (1793-1837)»\n[21] nombrar {sujeto: José Joaquín Prieto, objeto: Diego Portales, atributo: Ministro de Guerra y Marina}, 1835 — «Diego Portales Palazuelos (1793-1837)»\n[22] sentar las bases {sujeto: Diego Portales, de: «la organización del país», con: Constitución de 1833}, s. XIX — «Memorias de formación de la nación (1810-1879)»\n[23] renunciar {sujeto: Diego Portales}, 1823 — «Diego Portales Palazuelos (1793-1837)»\n[24] elaborar {sujeto: Diego Portales, objeto: proyecto de arancel aduanero}, 1823 — «Diego Portales Palazuelos (1793-1837)»\n[25] apoyar {sujeto: Diego Portales, objeto: «el levantamiento en armas»}, 1829–1830 — «Diego Portales Palazuelos (1793-1837)»\n[26] organizar {sujeto: Diego Portales, objeto: «los primeros cuerpos policiales estables»}, 1830–1839 — «Inicios de la policía contemporánea (1830-1933)»\n[27] encargar {sujeto: Diego Portales, a: José Zapiola, objeto: «fundar nuevas bandas militares»}, 1830–1839 — «José Zapiola Cortés (1802-1885)»\n[28] iniciar un plan de rearme {sujeto: Diego Portales, de: «los buques de guerra»}, 1830–1839 — «La Armada de Chile en el siglo XIX»\n[29] secundar {sujeto: Diego Portales, objeto: José Joaquín Prieto, en: Ministro del Interior, Relaciones Exteriores, de Guerra y Marina}, 1833 — «La construcción del Estado republicano (1823-1831)»\n[30] impulsar {sujeto: Diego Portales, objeto: «el nuevo orden»}, 1833 — «Los ciclos mineros del cobre y la plata (1820-1880)»\n[31] crear {sujeto: Diego Portales, objeto: presidio ambulante}, 1836 ×3 — «Bandidaje rural en Chile central (1820-1920)» · «El crimen en Chile (1569-1930)» · «Formación del sistema carcelario en Chile (1800-1911)»\n[32] enfrentar {sujeto: Diego Portales, a: Confederación Perú-Boliviana}, 1836–1839 — «La Armada de Chile en el siglo XIX»",
+    "got": "{\"respuesta\": \"Diego Portales ocupó varios cargos: fue designado «ensayador interino» en la Casa de Moneda en 1817 [4]; en 1823 la Corte de Representantes lo designó «en comisión» [5]; en 1825 Ramón Freire lo nombró miembro del Consejo Consultivo [6]. En 1830, bajo José Tomás Ovalle, asumió como Ministro del Interior, Relaciones Exteriores y de Guerra y Marina [10][11], y quedó a cargo del Ministerio de Guerra y Marina entre 1830 y agosto de 1832 [2]. En 1831 fue designado comandante del 4° batallón de guardias cívicas de Santiago y Teniente-Coronel de infantería [12][13], y fue ministro del Interior [14]. En 1832 asumió como Gobernador de Valparaíso y comandante en comisión del batallón de guardias cívicas de esa ciudad [16][17][18]. En 1835 fue nuevamente nombrado Ministro de Guerra y Marina por José Joaquín Prieto, asumiendo como Ministro del Interior, Relaciones Exteriores y de Guerra y Marina [19][20][21].\", \"en_grafo\": true}"
+   }
+  ],
+  "setup": "2026-11-30|deepseek-ai/DeepSeek-V4.1-Flash-1017|deepseek-ai/DeepSeek-V4.1-Flash-1017|zai-org/GLM-5.3-Flash"
+ }
+}

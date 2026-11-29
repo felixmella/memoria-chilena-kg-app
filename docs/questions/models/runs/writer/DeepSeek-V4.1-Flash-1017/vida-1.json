@@ -1,0 +1,68 @@
+{
+ "id": "vida-1",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "Pedro Aguirre Cerda fue elegido presidente en 1938 y gobernó hasta su muerte en 1941. Fue proclamado candidato del Frente Popular en 1938 [36] y triunfó en las elecciones presidenciales de ese año [5][25], asumiendo la Presidencia de la República el 25 de diciembre de 1938 [7][9][10]. Durante su gobierno impulsó un fuerte proceso de industrialización [50], fundó la Corporación de Fomento de la Producción en 1939 [65] y promovió la educación popular [48]. Enfrentó el terremoto de Chillán y el Ariostazo en 1938-1939 [45]. Murió el 25 de noviembre de 1941 de tuberculosis [78].",
+ "sentences": [
+  {
+   "text": "Pedro Aguirre Cerda fue elegido presidente en 1938 y gobernó hasta su muerte en 1941.",
+   "cites": [],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Fue proclamado candidato del Frente Popular en 1938 [36] y triunfó en las elecciones presidenciales de ese año [5][25], asumiendo la Presidencia de la República el 25 de diciembre de 1938 [7][9][10].",
+   "cites": [
+    36,
+    5,
+    25,
+    7,
+    9,
+    10
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Durante su gobierno impulsó un fuerte proceso de industrialización [50], fundó la Corporación de Fomento de la Producción en 1939 [65] y promovió la educación popular [48].",
+   "cites": [
+    50,
+    65,
+    48
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Enfrentó el terremoto de Chillán y el Ariostazo en 1938-1939 [45].",
+   "cites": [
+    45
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Murió el 25 de noviembre de 1941 de tuberculosis [78].",
+   "cites": [
+    78
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 86,
+  "cited": 11,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 1.84,
+ "cost": 0.00049644056,
+ "calls": 1,
+ "tokens_in": 5471,
+ "tokens_out": 196,
+ "reasoning": 0
+}

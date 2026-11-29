@@ -1,0 +1,86 @@
+{
+ "id": "naive-8",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "Valparaíso fue fundado por Juan de Saavedra en 1536 [3]. Pedro de Valdivia lo declaró puerto de Santiago en 1544 [7][9]. Durante el siglo XIX, se transformó en el principal acceso de ideas progresistas y puerto estratégico [35][38]. En 1850 se convirtió en la capital comercial y financiera del país [56]. La ciudad sufrió el bombardeo de la Escuadra Española en 1866 [63] y el terremoto de 1906 [C1]. En el siglo XX, fue sede de vanguardias literarias y residencia de Pablo Neruda [85][98]. En 2003, fue declarada Patrimonio Cultural de la Humanidad [115].",
+ "sentences": [
+  {
+   "text": "Valparaíso fue fundado por Juan de Saavedra en 1536 [3].",
+   "cites": [
+    3
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Pedro de Valdivia lo declaró puerto de Santiago en 1544 [7][9].",
+   "cites": [
+    7,
+    9
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Durante el siglo XIX, se transformó en el principal acceso de ideas progresistas y puerto estratégico [35][38].",
+   "cites": [
+    35,
+    38
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1850 se convirtió en la capital comercial y financiera del país [56].",
+   "cites": [
+    56
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "La ciudad sufrió el bombardeo de la Escuadra Española en 1866 [63] y el terremoto de 1906 [C1].",
+   "cites": [
+    63
+   ],
+   "queries": [
+    "C1"
+   ],
+   "flags": [
+    "año 1906"
+   ]
+  },
+  {
+   "text": "En el siglo XX, fue sede de vanguardias literarias y residencia de Pablo Neruda [85][98].",
+   "cites": [
+    85,
+    98
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 2003, fue declarada Patrimonio Cultural de la Humanidad [115].",
+   "cites": [
+    115
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 120,
+  "cited": 10,
+  "dropped": 0,
+  "flagged": 1
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 3.14,
+ "cost": 0.00089074439987712,
+ "calls": 1,
+ "tokens_in": 8140,
+ "tokens_out": 189,
+ "reasoning": 0
+}

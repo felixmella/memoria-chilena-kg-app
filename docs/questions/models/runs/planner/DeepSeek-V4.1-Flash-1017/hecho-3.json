@@ -1,0 +1,97 @@
+{
+ "id": "hecho-3",
+ "kind": "modelo",
+ "plans": [
+  {
+   "consultas": [
+    {
+     "entidades": [
+      {
+       "id": "E1",
+       "rol": null
+      }
+     ],
+     "modo": "todas",
+     "predicados": [
+      "escribir",
+      "publicar"
+     ],
+     "desde": null,
+     "hasta": null,
+     "palabras": "",
+     "tipo_participante": null
+    }
+   ],
+   "ver_antes": false
+  }
+ ],
+ "failed": null,
+ "queries": [
+  {
+   "label": "C1",
+   "ownLevel": 0,
+   "read": 12,
+   "ownRows": 5,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Martín Rivas · «publicar» o «escribir»",
+     "url": "e=e_91b1381b7705&p=p_6dcdad719fe7&p=p_6aaf02f17df8",
+     "total": 6,
+     "minisites": 6
+    },
+    {
+     "name": "todo lo de estas entidades",
+     "title": "Martín Rivas",
+     "url": "e=e_91b1381b7705",
+     "total": 13,
+     "minisites": 8
+    }
+   ]
+  }
+ ],
+ "read": [
+  [
+   "s_a0fd3f623700"
+  ],
+  [
+   "s_8e32a3fab4e5",
+   "s_50362408239c"
+  ],
+  [
+   "s_31a5cf6499e7"
+  ],
+  [
+   "s_87835ab3379f"
+  ],
+  [
+   "s_bda64cd4abbd"
+  ],
+  [
+   "s_4838b97de0fb"
+  ],
+  [
+   "s_04d02e2b67af"
+  ],
+  [
+   "s_421e832cc9d3"
+  ],
+  [
+   "s_252098d06549"
+  ],
+  [
+   "s_a690f03748d0"
+  ],
+  [
+   "s_6910ee5e1096"
+  ],
+  [
+   "s_01cd84fb36da"
+  ]
+ ],
+ "own": 5,
+ "seconds": 0.73,
+ "cost": 7.081088e-05,
+ "calls": 1,
+ "tokens_out": 70
+}

@@ -1,0 +1,283 @@
+{
+ "question": "¿En qué año recibió Vicente Huidobro el Premio Nobel de Literatura?",
+ "graph": "corpus-final",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "writer": "zai-org/GLM-5.3-Flash",
+ "calls": [
+  {
+   "step": "leer",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "prompt_tokens": 693,
+   "completion_tokens": 50,
+   "cached": 640,
+   "cost": 2.17756e-05,
+   "seconds": 0.89,
+   "finish": "stop",
+   "user": "¿En qué año recibió Vicente Huidobro el Premio Nobel de Literatura?",
+   "raw": "{\"ambito\": \"grafo\", \"menciones\": [\"Vicente Huidobro\", \"Premio Nobel de Literatura\"], \"desde\": null, \"hasta\": null, \"tipo\": \"hecho\"}"
+  },
+  {
+   "step": "consultar",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "prompt_tokens": 2195,
+   "completion_tokens": 106,
+   "cached": 2176,
+   "cost": 3.9423439999999995e-05,
+   "seconds": 1.13,
+   "finish": "stop",
+   "user": "Pregunta: «¿En qué año recibió Vicente Huidobro el Premio Nobel de Literatura?»\nLeído de la pregunta: tipo «hecho»; período: no dice.\n\nEntidades del grafo para «Vicente Huidobro»:\n[E1] Vicente Huidobro · persona · 185 afirmaciones en 42 minisitios · 1893–1993 · «Poeta chileno (1893-1948), principal divulgador del creacionismo en Chile y América Latina.»\n     perfil: sujeto (140): publicar 43, colaborar 7, fundar 7, participar 7, regresar 5, viajar 5, recibir 3, casarse 2, conocer 2, desarrollar la teoría estética 2, destacar 2, dictar 2, dirigir 2, escribir 2, ingresar 2, nacer 2, proponer 2, separarse 2, aparecer el primer número, apostar, apoyar, aventurarse a realizar cruces, ayudar, compartir tribuna, concluir la publicación, dar a luz, dar inicio, desenvolverse en círculos literarios, editar, encabezar, enriquecer, entrar en contacto, escribir el guión, establecer vínculos, estudiar, firmar, formar parte, generar, iniciar, instalarse, leer, marcar el inicio, morir, no terminar, pasar una temporada, presentar, prologar, pronunciar, proponer liberar, relacionarse, retomar la escritura, sentar las bases, ser candidato, ser considerado, señalar, tener influencia, trabar amistad, ver, visitar; de (14): acercarse, aparecer, coincidir un tercer periodo de la producción literaria con la publicación, consistir, incluir el retrato, y 9 más; objeto (10): incluir 2, enterrar, marcar, presentar, y 5 más; a (9): dedicar 3, ser homenaje 2, acompañar, conocer, y 2 más; con (4): entrar en contacto, reconocer filiaciones, tener vínculos de parentesco, y 1 más; entre (2): contribuir, generarse; sobre (2): escribir textos, hablar; junto a (2): fundar, presentar; con la ayuda de (1): escapar; atributo (1): firmar; bajo la dirección de (1): imprimir; de la mano de (1): remontarse\n     aparece con: Pablo Neruda 10, Madrid 8, Pablo de Rokha 7, Santiago 6, Gabriela Mistral 5, revista Musa joven 5, Ángel Cruchaga Santa María 5, Eduardo Anguita 5\n[E2] Vicente Huidobro o el atentado celeste · obra · 1 afirmaciones en 1 minisitios · 1998–1998 · «Ensayo crítico de Óscar Hahn publicado en 1998.»\n     perfil: objeto (1): publicar\n     aparece con: Óscar Hahn 1\n[E3] Antología de Vicente Huidobro · obra · 3 afirmaciones en 1 minisitios · 1945–1945 · «Antología publicada por Anguita en 1945.»\n\nEntidades del grafo para «Premio Nobel de Literatura»:\n[E4] Premio Nobel de Literatura · otro · 18 afirmaciones en 9 minisitios · 1930–1972 · «Distinción promovida para Gabriela Mistral en 1939 y obtenida en 1945.»\n     perfil: objeto (9): recibir 7, otorgar, recibir el premio; de (3): galardonar, promover el otorgamiento, recibir la noticia; por (2): retratar, retratar el homenaje; a (1): aparecer el interés; con ocasión de (1): dirigir; para (1): impulsar; atributo (1): nombrar\n     aparece con: Gabriela Mistral 9, Pablo Neruda 8, Estadio Nacional 2, Armindo Cardoso 2, Gustavo V de Suecia 1, Fritz Lipmann 1, Severo Ochoa 1, Pedro Aguirre Cerda 1",
+   "raw": "{\"consultas\": [{\"entidades\": [{\"id\": \"E1\", \"rol\": null}, {\"id\": \"E4\", \"rol\": null}], \"modo\": \"todas\", \"predicados\": [\"recibir\", \"recibir el premio\", \"otorgar\", \"galardonar\"], \"desde\": null, \"hasta\": null, \"palabras\": \"\", \"tipo_participante\": null}], \"ver_antes\": false}"
+  }
+ ],
+ "steps": [
+  {
+   "round": 1,
+   "plan": {
+    "consultas": [
+     {
+      "entidades": [
+       {
+        "id": "E1",
+        "rol": null
+       },
+       {
+        "id": "E4",
+        "rol": null
+       }
+      ],
+      "modo": "todas",
+      "predicados": [
+       "recibir",
+       "recibir el premio",
+       "otorgar",
+       "galardonar"
+      ],
+      "desde": null,
+      "hasta": null,
+      "palabras": "",
+      "tipo_participante": null
+     }
+    ],
+    "ver_antes": false
+   },
+   "queries": [
+    {
+     "levels": [
+      {
+       "name": "como se planteó",
+       "title": "Vicente Huidobro y Premio Nobel de Literatura · «recibir» o «otorgar» o «galardonar» o «recibir el premio» o «recibir la noticia»",
+       "url": "/explorar?e=e_0be5bd68dce0&e=e_caccfca4715c&p=p_d13ac57f4b47&p=p_10a906fe81e5&p=p_e61cc93c729e&p=p_d01d3adef3c7&p=p_3cf8cecbbde6",
+       "total": 0,
+       "minisites": 0,
+       "years": null,
+       "top_entities": [],
+       "distinct": {},
+       "bridges": [
+        {
+         "key": "e_c6f79bb3d074",
+         "name": "Pablo Neruda",
+         "type": "PERSON",
+         "a": 10,
+         "b": 8
+        },
+        {
+         "key": "e_0aaf67b5ace7",
+         "name": "Gabriela Mistral",
+         "type": "PERSON",
+         "a": 5,
+         "b": 9
+        }
+       ]
+      },
+      {
+       "name": "todo lo de estas entidades",
+       "title": "Vicente Huidobro y Premio Nobel de Literatura",
+       "url": "/explorar?e=e_0be5bd68dce0&e=e_caccfca4715c",
+       "total": 0,
+       "minisites": 0,
+       "years": null,
+       "top_entities": [],
+       "distinct": {},
+       "bridges": [
+        {
+         "key": "e_c6f79bb3d074",
+         "name": "Pablo Neruda",
+         "type": "PERSON",
+         "a": 10,
+         "b": 8
+        },
+        {
+         "key": "e_0aaf67b5ace7",
+         "name": "Gabriela Mistral",
+         "type": "PERSON",
+         "a": 5,
+         "b": 9
+        }
+       ]
+      }
+     ],
+     "unresolved": [],
+     "found": 0
+    }
+   ]
+  }
+ ],
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "Vicente Huidobro",
+   "Premio Nobel de Literatura"
+  ],
+  "desde": null,
+  "hasta": null,
+  "tipo": "hecho"
+ },
+ "linked": [
+  {
+   "mention": "Vicente Huidobro",
+   "how": "nombre",
+   "candidates": [
+    {
+     "handle": "E1",
+     "key": "e_0be5bd68dce0",
+     "name": "Vicente Huidobro",
+     "type": "PERSON",
+     "statements": 185,
+     "minisites": 42,
+     "years": [
+      1893,
+      1993
+     ],
+     "description": "Poeta chileno (1893-1948), principal divulgador del creacionismo en Chile y América Latina."
+    },
+    {
+     "handle": "E2",
+     "key": "e_ab4dc00fe9b8",
+     "name": "Vicente Huidobro o el atentado celeste",
+     "type": "WORK",
+     "statements": 1,
+     "minisites": 1,
+     "years": [
+      1998,
+      1998
+     ],
+     "description": "Ensayo crítico de Óscar Hahn publicado en 1998."
+    },
+    {
+     "handle": "E3",
+     "key": "e_51747557d78b",
+     "name": "Antología de Vicente Huidobro",
+     "type": "WORK",
+     "statements": 3,
+     "minisites": 1,
+     "years": [
+      1945,
+      1945
+     ],
+     "description": "Antología publicada por Anguita en 1945."
+    }
+   ]
+  },
+  {
+   "mention": "Premio Nobel de Literatura",
+   "how": "nombre",
+   "candidates": [
+    {
+     "handle": "E4",
+     "key": "e_caccfca4715c",
+     "name": "Premio Nobel de Literatura",
+     "type": "OTHER",
+     "statements": 18,
+     "minisites": 9,
+     "years": [
+      1930,
+      1972
+     ],
+     "description": "Distinción promovida para Gabriela Mistral en 1939 y obtenida en 1945."
+    }
+   ]
+  }
+ ],
+ "missing": [],
+ "handles": {
+  "E1": "e_0be5bd68dce0",
+  "E2": "e_ab4dc00fe9b8",
+  "E3": "e_51747557d78b",
+  "E4": "e_caccfca4715c"
+ },
+ "read_rows": 0,
+ "queries": [
+  {
+   "label": "C1",
+   "own_level": null,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Vicente Huidobro y Premio Nobel de Literatura · «recibir» o «otorgar» o «galardonar» o «recibir el premio» o «recibir la noticia»",
+     "url": "/explorar?e=e_0be5bd68dce0&e=e_caccfca4715c&p=p_d13ac57f4b47&p=p_10a906fe81e5&p=p_e61cc93c729e&p=p_d01d3adef3c7&p=p_3cf8cecbbde6",
+     "total": 0,
+     "minisites": 0,
+     "years": null,
+     "top_entities": [],
+     "distinct": {},
+     "bridges": [
+      {
+       "key": "e_c6f79bb3d074",
+       "name": "Pablo Neruda",
+       "type": "PERSON",
+       "a": 10,
+       "b": 8
+      },
+      {
+       "key": "e_0aaf67b5ace7",
+       "name": "Gabriela Mistral",
+       "type": "PERSON",
+       "a": 5,
+       "b": 9
+      }
+     ]
+    },
+    {
+     "name": "todo lo de estas entidades",
+     "title": "Vicente Huidobro y Premio Nobel de Literatura",
+     "url": "/explorar?e=e_0be5bd68dce0&e=e_caccfca4715c",
+     "total": 0,
+     "minisites": 0,
+     "years": null,
+     "top_entities": [],
+     "distinct": {},
+     "bridges": [
+      {
+       "key": "e_c6f79bb3d074",
+       "name": "Pablo Neruda",
+       "type": "PERSON",
+       "a": 10,
+       "b": 8
+      },
+      {
+       "key": "e_0aaf67b5ace7",
+       "name": "Gabriela Mistral",
+       "type": "PERSON",
+       "a": 5,
+       "b": 9
+      }
+     ]
+    }
+   ],
+   "read": 0,
+   "own_rows": 0,
+   "entities": [
+    "e_0be5bd68dce0",
+    "e_caccfca4715c"
+   ]
+  }
+ ],
+ "answer": "El grafo no tiene ninguna afirmación en que participen a la vez Vicente Huidobro y Premio Nobel de Literatura. Las conectan otras entidades: Pablo Neruda, Gabriela Mistral.",
+ "in_graph": false,
+ "check": null,
+ "rows": [],
+ "seconds": 2.13,
+ "cost": 6.119904e-05,
+ "id": "no-2",
+ "kind": "premisa falsa"
+}

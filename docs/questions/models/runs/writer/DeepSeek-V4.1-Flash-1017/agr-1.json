@@ -1,0 +1,54 @@
+{
+ "id": "agr-1",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "El grafo registra 145 afirmaciones de 67 minisitios sobre el Premio Nacional de Literatura, en las que participan 62 personas distintas [C1]. Entre los galardonados que se pueden identificar están Augusto D'Halmar en 1942 [3], Joaquín Edwards Bello en 1943 [5], Mariano Latorre en 1944 [8], Pablo Neruda en 1945 [9], Eduardo Barrios en 1946 [11], Gabriela Mistral en 1951 [19], Nicanor Parra en 1969 [46], Isabel Allende en 2010 [89], Óscar Hahn en 2012 [94] y Elvira Hernández en 2024 [104], entre muchos otros. La lista completa de las 62 personas no cabe en esta respuesta.",
+ "sentences": [
+  {
+   "text": "El grafo registra 145 afirmaciones de 67 minisitios sobre el Premio Nacional de Literatura, en las que participan 62 personas distintas [C1].",
+   "cites": [],
+   "queries": [
+    "C1"
+   ],
+   "flags": []
+  },
+  {
+   "text": "Entre los galardonados que se pueden identificar están Augusto D'Halmar en 1942 [3], Joaquín Edwards Bello en 1943 [5], Mariano Latorre en 1944 [8], Pablo Neruda en 1945 [9], Eduardo Barrios en 1946 [11], Gabriela Mistral en 1951 [19], Nicanor Parra en 1969 [46], Isabel Allende en 2010 [89], Óscar Hahn en 2012 [94] y Elvira Hernández en 2024 [104], entre muchos otros.",
+   "cites": [
+    3,
+    5,
+    8,
+    9,
+    11,
+    19,
+    46,
+    89,
+    94,
+    104
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "La lista completa de las 62 personas no cabe en esta respuesta.",
+   "cites": [],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 120,
+  "cited": 10,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 1.9,
+ "cost": 0.0006238405599999999,
+ "calls": 1,
+ "tokens_in": 6771,
+ "tokens_out": 196,
+ "reasoning": 0
+}

@@ -1,0 +1,15 @@
+{
+ "id": "salto-2",
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "Sociedad de Fomento Fabril"
+  ],
+  "desde": null,
+  "hasta": null,
+  "tipo": "hecho"
+ },
+ "seconds": 0.69,
+ "cost": 4.3146e-05,
+ "calls": 1
+}

@@ -1,0 +1,15 @@
+{
+ "id": "rol-2",
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "Pedro Aguirre Cerda"
+  ],
+  "desde": null,
+  "hasta": null,
+  "tipo": "lista"
+ },
+ "seconds": 1.31,
+ "cost": 6.252499999999999e-05,
+ "calls": 1
+}

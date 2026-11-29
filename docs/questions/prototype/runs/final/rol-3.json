@@ -1,0 +1,5324 @@
+{
+ "question": "¿Quiénes estudiaron en el Instituto Nacional?",
+ "graph": "corpus-final",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "writer": "zai-org/GLM-5.3-Flash",
+ "calls": [
+  {
+   "step": "leer",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "prompt_tokens": 686,
+   "completion_tokens": 38,
+   "cached": 640,
+   "cost": 1.7561599999999998e-05,
+   "seconds": 1.09,
+   "finish": "stop",
+   "user": "¿Quiénes estudiaron en el Instituto Nacional?",
+   "raw": "{\"ambito\": \"grafo\", \"menciones\": [\"Instituto Nacional\"], \"desde\": null, \"hasta\": null, \"tipo\": \"lista\"}"
+  },
+  {
+   "step": "consultar",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "prompt_tokens": 1965,
+   "completion_tokens": 124,
+   "cached": 1920,
+   "cost": 4.65108e-05,
+   "seconds": 1.15,
+   "finish": "stop",
+   "user": "Pregunta: «¿Quiénes estudiaron en el Instituto Nacional?»\nLeído de la pregunta: tipo «lista»; período: no dice.\n\nEntidades del grafo para «Instituto Nacional»:\n[E1] Instituto Nacional · organización · 196 afirmaciones en 109 minisitios · 1664–1958 · «Institución educativa reinaugurada donde los catedráticos de la Universidad de San Felipe dictaron clases desde 1819»\n     perfil: en (100): estudiar 37, desempeñarse 8, enseñar 4, iniciar 3, iniciar sus estudios 3, nombrar 3, rendir 3, terminar 3, trabajar 3, establecer 2, realizar 2, recibir 2, recibirse 2, comenzar a trabajar, comenzar la formación, completar, datar, dedicar, dejar, destituir, educarse, encargar, formarse, generar, ingresar, iniciarse, llevar a cabo, nacer, nombrar miembro, obtener el grado de bachiller en Filosofía y Humanidades, ordenar, prometer contratar, seguir, ser alumno, solicitar, tener como maestro, terminar sus estudios, volver a desempeñarse; de (43): ser rector 7, desempeñarse 4, egresar 4, nombrar 4, ser alumno 4, encargarse 2, recibir 2, ser inspector 2, aprobar la fundación, cooperar con la fundación, depender, estudiar, frecuentar, independizar, y 8 más; a (21): ingresar 15, ingresar a estudiar 2, dedicar, ingresar a un curso, participar, vincularse; objeto (19): fundar 10, inaugurar 3, cerrar, dirigir, iniciar, recibir, y 2 más; sujeto (11): aparecer, confirmar, consolidarse, convertirse, y 7 más; con destino a (1): enviar; para (1): proponer\n     aparece con: Miguel Luis Amunátegui 10, José Victorino Lastarria 9, Diego Barros Arana 6, José Toribio Medina 5, Universidad de Chile 5, Valentín Letelier 5, Manuel Montt 4, Francisco Bilbao 4\n[E2] Instituto Nacional de Estadísticas · organización · 7 afirmaciones en 3 minisitios · 1970–2013 · «Organismo estatal chileno creado en 1970, a cargo de la estadística oficial y los censos del país.»\n     perfil: objeto (3): fundar 3; sujeto (3): estimar, funcionar, retirar; de (1): estimar el Censo\n[E3] Instituto Nacional de Propiedad Industrial · organización · 5 afirmaciones en 1 minisitios · 2000–2009 · «Institución chilena que sanciona la propiedad industrial, en funcionamiento desde 2009.»\n[E4] Instituto Nacional de la Juventud · organización · 4 afirmaciones en 1 minisitios · 1991–1991 · «Organismo técnico chileno creado en 1991 para coordinar políticas públicas de juventud.»",
+   "raw": "{\"consultas\": [{\"entidades\": [{\"id\": \"E1\", \"rol\": null}], \"modo\": \"todas\", \"predicados\": [\"estudiar\", \"ser alumno\", \"ingresar a estudiar\", \"iniciar sus estudios\", \"formarse\", \"educarse\", \"egresar\", \"terminar sus estudios\", \"recibirse\"], \"desde\": null, \"hasta\": null, \"palabras\": \"\", \"tipo_participante\": \"PERSON\"}], \"ver_antes\": false}"
+  },
+  {
+   "step": "responder",
+   "model": "zai-org/GLM-5.3-Flash",
+   "prompt_tokens": 5523,
+   "completion_tokens": 307,
+   "cached": 0,
+   "cost": 0.00058917,
+   "seconds": 2.01,
+   "finish": "stop",
+   "user": "Pregunta: «¿Quiénes estudiaron en el Instituto Nacional?»\n\n[C1] Consulta 1: Instituto Nacional · «estudiar» o «recibirse» o «egresar» o «formarse» o «ser alumno» o «iniciar sus estudios» … · con persona. La base de datos cuenta 58 afirmaciones de 50 minisitios, entre 1825 y 1958.\nEn ellas participan, en cualquier rol y además de lo consultado, estas entidades distintas: 58 personas, 12 organizaciones, 1 lugares (no todas son lo que se pregunta). Las más frecuentes, con su número de afirmaciones: José Toribio Medina (3), Universidad de Chile (3), Arturo Prat (2), Jorge González Bastías (2), Jorge Guzmán (2), Sady Zañartu (2), José Miguel Varas (2), Internado Nacional Barros Arana (2), Francisco Contreras (2), Guillermo Atías (2), José Victorino Lastarria (2), Instituto de Aplicación (2), Liceo de Aplicación (1), Manuel Silva Acevedo (1), Rodulfo Amando Philippi (1).\n[1] ser alumno {sujeto: Francisco Bilbao, sujeto: Benjamín Vicuña Mackenna, sujeto: José Victorino Lastarria, sujeto: Miguel Luis Amunátegui, de: Instituto Nacional}, s. XIX — «El Instituto Nacional»\n[2] egresar {sujeto: José Toribio Medina, sujeto: José Francisco Vergara, sujeto: Arturo Prat, sujeto: José Manuel Balmaceda, sujeto: Valentín Letelier, sujeto: Pedro Aguirre Cerda, de: Instituto Nacional}, s. XIX — «El Instituto Nacional»\n[3] ingresar a estudiar {sujeto: Ramón Briseño, a: Instituto Nacional}, jun 1825 — «Ramón Briseño (1814-1910)»\n[4] seguir la clase de legislación {sujeto: José Joaquín Vallejo, de: Instituto Nacional}, 1832 — «José Joaquín Vallejo (1811-1858)»\n[5] egresar {sujeto: José Victorino Lastarria, de: Instituto Nacional}, 1836–1839 — «José Victorino Lastarria (1817-1888)»\n[6] cursar {sujeto: Zorobabel Rodríguez, objeto: «Leyes», en: Instituto Nacional}, 1839–1865 — «Zorobabel Rodríguez Benavides (1839-1901)»\n[7] realizar sus primeros estudios {sujeto: Recaredo Santos Tornero, en: Instituto Nacional, en: escuela superior de Comercio}, 1842–1860 — «Recaredo Santos Tornero - Chile ilustrado»\n[8] comenzar sus estudios {sujeto: Alberto Blest Gana, en: Instituto Nacional}, 1843 — «Alberto Blest Gana (1830-1920)»\n[9] realizar estudios {sujeto: Guillermo Matta, en: Instituto Nacional, en: Alemania}, 1845–1847 — «Guillermo Matta (1829-1899)»\n[10] educarse {sujeto: Juan Rafael Allende, en: Instituto Nacional}, 1848–1869 — «Juan Rafael Allende (1848-1909)»\n[11] estudiar {sujeto: Ismael Valdés Vergara, objeto: «Humanidades», en: Instituto Nacional}, 1853–1878 — «Ismael Valdés Vergara (1853-1916)»\n[12] cursar estudios {sujeto: Adolfo Murillo, de: «Filosofía y Humanidades», en: Instituto Nacional}, 1855–1856 — «Adolfo Murillo Sotomayor (1838-1899)»\n[13] ser alumno {sujeto: José Toribio Medina, de: Rodulfo Amando Philippi, de: Diego Barros Arana, en: Instituto Nacional}, 1865–1869 — «José Toribio Medina (1852-1930)»\n[14] cursar {sujeto: Federico Gana, objeto: «Sus estudios básicos y secundarios», en: Instituto Nacional}, 1867–1890 — «Federico Gana (1867-1926)»\n[15] egresar {sujeto: José Toribio Medina, de: Instituto Nacional, atributo: «con distinciones en latín y literatura»}, 1869 — «José Toribio Medina (1852-1930)»\n[16] recibir el título de bachiller {sujeto: Arturo Prat, de: Instituto Nacional, con: «una distinción especial en filosofía y literatura»}, ago 1871 — «Arturo Prat Chacón (1848-1879)»\n[17] hacer sus estudios secundarios {sujeto: Tomás Guevara, en: Instituto Nacional}, 1875 — «Tomás Guevara Silva (1865-1935)»\n[18] cursar sus estudios {sujeto: Luis Orrego Luco, en: colegio Británico, en: Instituto Nacional}, 1880 — «Luis Orrego Luco (1866-1948)»\n[19] realizar sus estudios secundarios {sujeto: Fernando Vives Solar, en: Instituto Nacional}, 1885–1896 — «Fernando Vives Solar (1871-1935)»\n[20] estudiar {sujeto: Manuel Magallanes Moure, en: Instituto Nacional}, 1888 — «Manuel Magallanes Moure (1878-1924)»\n[21] estudiar {sujeto: Francisco Contreras, en: Instituto Nacional}, 1890 ×2 — «Francisco Contreras (1877-1933)»\n[22] cursar {sujeto: Carlos Dorlhiac Sabourin, objeto: «clases de Dibujo Natural», en: Instituto Nacional}, 1893–1896 — «Carlos Dorlhiac Sabourin (1880-1973)»\n[23] continuar la enseñanza secundaria {sujeto: Jorge González Bastías, en: Instituto Nacional}, 1898 — «Jorge González Bastías (1879-1950)»\n[24] terminar sus estudios {sujeto: Jorge González Bastías, en: Instituto Nacional}, 1898 — «Jorge González Bastías (1879-1950)»\n[25] estudiar {sujeto: Fernando Santiván, en: Instituto Nacional, en: Escuela de Artes y Oficios}, 1899–1905 — «Fernando Santiván (1886-1973)»\n[26] estudiar {sujeto: Pedro Prado, en: Instituto Nacional}, 1902 — «Pedro Prado Calvo (1886-1952)»\n[27] recibirse {sujeto: Julio Bertrand Vidal, de: «bachiller», en: Instituto Nacional}, 1906 — «Julio Bertrand Vidal (1888-1918)»\n[28] estudiar {sujeto: Sady Zañartu, en: Internado Nacional Barros Arana, en: Instituto de Aplicación, en: Instituto Nacional}, 1906 — «Sady Zañartu Bustos (1893-1983)»\n[29] ingresar a estudiar {sujeto: Arturo Aldunate Phillips, a: Instituto Nacional}, 1907 — «Arturo Aldunate Phillips (1902-1985)»\n[30] cursar {sujeto: Luis Durand, objeto: «los dos primeros años de Humanidades», en: Instituto Nacional}, 1913 — «Luis Durand (1895-1954)»\n[31] estudiar {sujeto: Fernando Alegría, en: Instituto Nacional}, 1918–1945 — «Fernando Alegría (1918-2005)»\n[32] proseguir sus estudios de humanidades {sujeto: Julio Barrenechea, en: Instituto Nacional}, 1919 — «Julio Barrenechea (1910-1979)»\n[33] comenzar sus estudios {sujeto: Joaquín Luco Valenzuela, en: Instituto Nacional}, 1921 — «Joaquín Luco Valenzuela (1913-2002)»\n[34] estudiar {sujeto: Miguel Arteche, en: Liceo de Los Ángeles, en: Instituto Nacional}, 1926–1947 — «Miguel Arteche (1926-2012)»\n[35] estudiar {sujeto: Guillermo Atías, en: Instituto Nacional}, 1930 — «Guillermo Atías Martín (1917 -1979)»\n[36] estudiar {sujeto: Guillermo Atías, en: Instituto Nacional}, desde 1930 — «Guillermo Atías Martín (1917 -1979)»\n[37] iniciar sus estudios {sujeto: José Miguel Varas, en: Instituto Nacional}, 1934 — «José Miguel Varas Morel (1928-2011)»\n[38] ser alumno {sujeto: José Miguel Varas, de: Instituto Nacional}, 1941 — «José Miguel Varas Morel (1928-2011)»\n[39] formarse {sujeto: Manuel Silva Acevedo, en: Instituto Nacional}, 1942–1959 — «Manuel Silva Acevedo (1942-)»\n[40] graduarse {sujeto: Jorge Guzmán, de: Instituto Nacional}, 1958 — «Jorge Guzmán (1930-2024)»\n[41] estudiar {sujeto: Carlos Silva Vildósola, en: Academia Tomás de Aquino del Colegio San Ignacio, en: Instituto Nacional} — «Carlos Silva Vildósola (1870-1939)»\n[42] realizar sus estudios primarios {sujeto: Eugenio Pereira Salas, en: Colegio La Salle, en: Instituto Nacional} — «Eugenio Pereira Salas (1904-1979)»\n[43] realizar sus estudios secundarios {sujeto: Fanor Velasco, en: Instituto Nacional} — «Fanor Velasco Salamó (1843-1907)»\n[44] recibirse {sujeto: Federico Errázuriz Echaurren, de: «bachiller», en: Instituto Nacional} — «Federico Errázuriz Echaurren (1850-1901)»\n[45] ser alumno {sujeto: Germán Riesco, de: Seminario de Santiago, de: Instituto Nacional} — «Germán Riesco Errázuriz (1854-1916)»\n[46] ser alumno {sujeto: Guillermo Blest Gana, de: Instituto Nacional} — «Guillermo Blest Gana (1829-1905)»\n[47] realizar sus estudios {sujeto: Guillermo Feliú Cruz, en: Instituto Nacional, en: Liceo de Aplicación} — «Guillermo Feliú Cruz (1900-1973)»\n[48] estudiar {sujeto: Jorge Alessandri Rodríguez, en: Instituto Nacional, en: Universidad de Chile} — «Jorge Alessandri Rodríguez (1896-1986)»\n[49] cursar {sujeto: Jorge Guzmán, objeto: «su educación secundaria», en: Instituto Nacional} — «Jorge Guzmán (1930-2024)»\n[50] realizar sus estudios {sujeto: Juan Luis Espejo, en: Instituto Nacional} — «Juan Luis Espejo Tapia (1888-1983)»\n[51] realizar sus estudios {sujeto: Juan Luis Sanfuentes, en: Instituto Nacional, en: Universidad de Chile} — «Juan Luis Sanfuentes (1858-1930)»\n[52] estudiar {sujeto: Manuel Bilbao, en: Instituto Nacional} — «Manuel Bilbao Barquín (1828-1895)»\n[53] cursar {sujeto: Octavio Cintolessi, objeto: «sus estudios», en: Instituto Nacional} — «Octavio Cintolesi Castro (1924-1999)»\n[54] cursar sus estudios {sujeto: Ramón Barros Luco, en: Instituto Nacional, en: Universidad de Chile} — «Ramón Barros Luco (1835-1919)»\n[55] estudiar {sujeto: Raúl Silva Castro, en: Instituto de Humanidades Luis Campino, en: Instituto Nacional} — «Raúl Silva Castro (1903-1970)»\n[56] estudiar {sujeto: Sady Zañartu, en: Internado Nacional Barros Arana, en: Instituto de Aplicación, en: Instituto Nacional} — «Sady Zañartu Bustos (1893-1983)»\n[57] realizar estudios {sujeto: Vicente Grez, en: Instituto Nacional} — «Vicente Grez (1847-1909)»\nOtras afirmaciones de las mismas entidades, como contexto (30 de 196):\n[58] utilizar {objeto: iglesia de San Diego de Alcalá, como: «biblioteca», de: Instituto Nacional}, desde 1664 — «Órdenes religiosas en Chile colonial»\n[59] consolidarse {sujeto: Instituto Nacional, como: «el principal centro de estudios secundarios del país», como: «el centro de discusión en torno a la educación»}, s. XIX — «El Instituto Nacional»\n[60] retomar {sujeto: Instituto Nacional, objeto: «la materia»}, 1809–1847 — «Profesionalización de la medicina en Chile (1750-1930)»\n[61] validar {sujeto: Instituto Nacional, objeto: «los títulos profesionales»}, 1809–1847 — «Profesionalización de la medicina en Chile (1750-1930)»\n[62] surgir {sujeto: Instituto Nacional}, 1810–1823 — «Universidad de Chile (1842-1990)»\n[63] formar {sujeto: Instituto Nacional, objeto: «ciudadanos para la patria»}, 1813 — «El Instituto Nacional»\n[64] fundar {objeto: Instituto Nacional}, 1813 ×3 — «El Instituto Nacional» · «José Miguel Carrera Verdugo (1785-1821)» · «Revolución y Guerra de Independencia en Chile (1808-1826)»\n[65] encargarse del establecimiento {sujeto: José Ignacio Cienfuegos, de: Instituto Nacional}, 1814 ×2 — «El clero en la Independencia de Chile (1808-1823)»\n[66] ingresar {sujeto: Manuel Montt, a: Instituto Nacional}, 1821 — «Manuel Montt Torres (1809-1880)»\n[67] ingresar {sujeto: Ramón Briseño, a: Instituto Nacional}, jun 1825 — «Ramón Briseño (1814-1910)»\n[68] ingresar {sujeto: Francisco Bilbao, a: Instituto Nacional}, 1839 — «Francisco Bilbao Barquín (1823-1865)»\n[69] ingresar {sujeto: Miguel Luis Amunátegui, sujeto: Gregorio Víctor Amunátegui, a: Instituto Nacional}, 1840 ×2 — «Miguel Luis Amunátegui Aldunate (1828-1888)»\n[70] ingresar al curso {sujeto: José Toribio Medina, de: Instituto Nacional}, 1865 — «José Toribio Medina (1852-1930)»\n[71] ingresar {sujeto: José Toribio Medina, como: «alumno», a: Instituto Nacional}, 1865 — «José Toribio Medina (1852-1930)»\n[72] ingresar {sujeto: Valentín Letelier, a: «el curso de Humanidades», en: Instituto Nacional}, 1867 — «Valentín Letelier Madariaga (1852-1919)»\n[73] iniciar {sujeto: Daniel Riquelme Venegas, objeto: «sus estudios», en: Instituto Nacional}, 1868 — «Daniel Riquelme Venegas (1857-1912)»\n[74] ingresar {sujeto: Tomás Guevara, a: Instituto Nacional}, 1875 — «Tomás Guevara Silva (1865-1935)»\n[75] solicitar {sujeto: Eloísa Díaz, objeto: «la rendición de sus exámenes», en: Instituto Nacional}, 1878–1881 — «Eloísa Díaz Insunza (1866-1950)»\n[76] ingresar {sujeto: Carlos Dorlhiac Sabourin, a: Instituto Nacional}, 1893–1896 — «Carlos Dorlhiac Sabourin (1880-1973)»\n[77] ingresar {sujeto: Rafael Maluenda, a: Instituto Nacional}, 1897 — «Rafael Maluenda (1885-1963)»\n[78] iniciar {sujeto: Pedro Prado, objeto: Instituto Nacional}, 1902 — «Pedro Prado Calvo (1886-1952)»\n[79] realizar {sujeto: Ricardo Latcham, objeto: «parte de sus primeros estudios», en: Instituto de Humanidades Luis Campino, en: Instituto Nacional}, 1903–1919 — «Ricardo Latcham (1903-1965)»\n[80] ser profesor {sujeto: Pedro Aguirre Cerda, atributo: «profesor de Educación Cívica, Castellano y Filosofía», en: Escuela de Suboficiales, en: Liceo Barros Borgoño, en: Instituto Nacional}, 1904–1910 — «Pedro Aguirre Cerda (1879-1941)»\n[81] ingresar {sujeto: Benjamín Subercaseaux, a: Instituto Nacional, a: Colegio de los Sagrados Corazones}, 1912 — «Benjamín Subercaseaux (1902-1973)»\n[82] ser profesor de castellano {sujeto: Samuel Lillo, de: Julio Barrenechea, en: Instituto Nacional}, 1919 — «Julio Barrenechea (1910-1979)»\n[83] ingresar {sujeto: Julio Barrenechea, a: Instituto Nacional}, 1919 — «Julio Barrenechea (1910-1979)»\n[84] continuar {sujeto: Emilio Rodríguez Mendoza, objeto: «sus estudios de Humanidades», en: Instituto Nacional} — «Emilio Rodríguez Mendoza (1873-1960)»\n[85] terminar {sujeto: Federico Errázuriz Echaurren, objeto: «sus humanidades», en: Instituto Nacional} — «Federico Errázuriz Echaurren (1850-1901)»\n[86] ser rector {sujeto: Juan Nepomuceno Espejo, de: Instituto Nacional} — «Juan Luis Espejo Tapia (1888-1983)»\n[87] iniciar {sujeto: Luis Montt Montt, objeto: «sus estudios de Humanidades», en: Instituto Nacional} — «Luis Montt Montt (1848-1909)»",
+   "raw": "{\"respuesta\": \"El grafo registra 58 afirmaciones de 50 minisitios, entre 1825 y 1958, sobre personas que estudiaron en el Instituto Nacional [C1]. Entre ellas figuran Francisco Bilbao, Benjamín Vicuña Mackenna, José Victorino Lastarria y Miguel Luis Amunátegui [1]; egresaron José Toribio Medina, José Francisco Vergara, Arturo Prat, José Manuel Balmaceda, Valentín Letelier y Pedro Aguirre Cerda [2]. Otros alumnos fueron Ramón Briseño [3], José Joaquín Vallejo [4], Alberto Blest Gana [8], Juan Rafael Allende [10], Federico Gana [14], Fernando Vives Solar [19], Francisco Contreras [21], Jorge González Bastías [23], Fernando Santiván [25], Pedro Prado [26], Sady Zañartu [28], Fernando Alegría [31], Guillermo Atías [35], José Miguel Varas [37], Manuel Silva Acevedo [39] y Jorge Guzmán [40]. También estudiaron allí Federico Errázuriz Echaurren [44], Germán Riesco [45], Jorge Alessandri Rodríguez [48], Juan Luis Sanfuentes [51], Ramón Barros Luco [54] y Vicente Grez [57], entre otros.\", \"en_grafo\": true}"
+  }
+ ],
+ "steps": [
+  {
+   "round": 1,
+   "plan": {
+    "consultas": [
+     {
+      "entidades": [
+       {
+        "id": "E1",
+        "rol": null
+       }
+      ],
+      "modo": "todas",
+      "predicados": [
+       "estudiar",
+       "ser alumno",
+       "ingresar a estudiar",
+       "iniciar sus estudios",
+       "formarse",
+       "educarse",
+       "egresar",
+       "terminar sus estudios",
+       "recibirse"
+      ],
+      "desde": null,
+      "hasta": null,
+      "palabras": "",
+      "tipo_participante": "PERSON"
+     }
+    ],
+    "ver_antes": false
+   },
+   "queries": [
+    {
+     "levels": [
+      {
+       "name": "como se planteó",
+       "title": "Instituto Nacional · «estudiar» o «recibirse» o «egresar» o «formarse» o «ser alumno» o «iniciar sus estudios» … · con persona",
+       "url": "/explorar?e=e_e49fbc1d0dc7&p=p_1d4d6c819a82&p=p_160f77154ea0&p=p_2a543d55c081&p=p_553efa70caa7&p=p_416069634e6b&p=p_7daada202ff0&p=p_ea9671cbbbd2&p=p_2aaadf357a42&p=p_a6ed10c2ed6e&tipo=PERSON",
+       "total": 58,
+       "minisites": 50,
+       "years": [
+        1825,
+        1958
+       ],
+       "top_entities": [
+        {
+         "key": "e_249971f0dd1d",
+         "name": "José Toribio Medina",
+         "type": "PERSON",
+         "n": 3
+        },
+        {
+         "key": "e_68261cf8ecf9",
+         "name": "Universidad de Chile",
+         "type": "ORG",
+         "n": 3
+        },
+        {
+         "key": "e_05c1dac2f5b3",
+         "name": "Arturo Prat",
+         "type": "PERSON",
+         "n": 2
+        },
+        {
+         "key": "e_2eae596e4619",
+         "name": "Jorge González Bastías",
+         "type": "PERSON",
+         "n": 2
+        },
+        {
+         "key": "e_49327102f5c4",
+         "name": "Jorge Guzmán",
+         "type": "PERSON",
+         "n": 2
+        },
+        {
+         "key": "e_699ded48729d",
+         "name": "Sady Zañartu",
+         "type": "PERSON",
+         "n": 2
+        },
+        {
+         "key": "e_764a709997a6",
+         "name": "José Miguel Varas",
+         "type": "PERSON",
+         "n": 2
+        },
+        {
+         "key": "e_980a93c3a140",
+         "name": "Internado Nacional Barros Arana",
+         "type": "ORG",
+         "n": 2
+        },
+        {
+         "key": "e_a56e64a68d4f",
+         "name": "Francisco Contreras",
+         "type": "PERSON",
+         "n": 2
+        },
+        {
+         "key": "e_b7b24634a37c",
+         "name": "Guillermo Atías",
+         "type": "PERSON",
+         "n": 2
+        },
+        {
+         "key": "e_d64758a0ab47",
+         "name": "José Victorino Lastarria",
+         "type": "PERSON",
+         "n": 2
+        },
+        {
+         "key": "e_f5322c8d5f37",
+         "name": "Instituto de Aplicación",
+         "type": "ORG",
+         "n": 2
+        },
+        {
+         "key": "e_00e39edd34d4",
+         "name": "Liceo de Aplicación",
+         "type": "ORG",
+         "n": 1
+        },
+        {
+         "key": "e_00f8dbef07f5",
+         "name": "Manuel Silva Acevedo",
+         "type": "PERSON",
+         "n": 1
+        },
+        {
+         "key": "e_0898222dc052",
+         "name": "Rodulfo Amando Philippi",
+         "type": "PERSON",
+         "n": 1
+        }
+       ],
+       "distinct": {
+        "PERSON": 58,
+        "ORG": 12,
+        "PLACE": 1
+       },
+       "bridges": null
+      },
+      {
+       "name": "todo lo de estas entidades",
+       "title": "Instituto Nacional",
+       "url": "/explorar?e=e_e49fbc1d0dc7",
+       "total": 196,
+       "minisites": 109,
+       "years": [
+        1664,
+        1958
+       ],
+       "top_entities": [
+        {
+         "key": "e_c4a54e213f45",
+         "name": "Miguel Luis Amunátegui",
+         "type": "PERSON",
+         "n": 10
+        },
+        {
+         "key": "e_d64758a0ab47",
+         "name": "José Victorino Lastarria",
+         "type": "PERSON",
+         "n": 9
+        },
+        {
+         "key": "e_117e071e6f74",
+         "name": "Diego Barros Arana",
+         "type": "PERSON",
+         "n": 6
+        },
+        {
+         "key": "e_249971f0dd1d",
+         "name": "José Toribio Medina",
+         "type": "PERSON",
+         "n": 5
+        },
+        {
+         "key": "e_68261cf8ecf9",
+         "name": "Universidad de Chile",
+         "type": "ORG",
+         "n": 5
+        },
+        {
+         "key": "e_de6534332637",
+         "name": "Valentín Letelier",
+         "type": "PERSON",
+         "n": 5
+        },
+        {
+         "key": "e_bb498edda8e5",
+         "name": "Manuel Montt",
+         "type": "PERSON",
+         "n": 4
+        },
+        {
+         "key": "e_f95bb917c45d",
+         "name": "Francisco Bilbao",
+         "type": "PERSON",
+         "n": 4
+        },
+        {
+         "key": "e_0898222dc052",
+         "name": "Rodulfo Amando Philippi",
+         "type": "PERSON",
+         "n": 3
+        },
+        {
+         "key": "e_0f728d4ab727",
+         "name": "Samuel Lillo",
+         "type": "PERSON",
+         "n": 3
+        },
+        {
+         "key": "e_2cfa3ae47f81",
+         "name": "Guillermo Feliú Cruz",
+         "type": "PERSON",
+         "n": 3
+        },
+        {
+         "key": "e_3378ac567160",
+         "name": "Ramón Briseño",
+         "type": "PERSON",
+         "n": 3
+        },
+        {
+         "key": "e_577623a9fc82",
+         "name": "Juan Egaña",
+         "type": "PERSON",
+         "n": 3
+        },
+        {
+         "key": "e_5a46143c8f08",
+         "name": "Julio Barrenechea",
+         "type": "PERSON",
+         "n": 3
+        },
+        {
+         "key": "e_70c9fae341c2",
+         "name": "Andrés Bello",
+         "type": "PERSON",
+         "n": 3
+        }
+       ],
+       "distinct": {
+        "PERSON": 99,
+        "ORG": 27,
+        "PLACE": 7,
+        "ROLE": 3,
+        "OTHER": 1,
+        "WORK": 1,
+        "EVENT": 1
+       },
+       "bridges": null
+      }
+     ],
+     "unresolved": [],
+     "found": 196
+    }
+   ]
+  }
+ ],
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "Instituto Nacional"
+  ],
+  "desde": null,
+  "hasta": null,
+  "tipo": "lista"
+ },
+ "linked": [
+  {
+   "mention": "Instituto Nacional",
+   "how": "nombre",
+   "candidates": [
+    {
+     "handle": "E1",
+     "key": "e_e49fbc1d0dc7",
+     "name": "Instituto Nacional",
+     "type": "ORG",
+     "statements": 196,
+     "minisites": 109,
+     "years": [
+      1664,
+      1958
+     ],
+     "description": "Institución educativa reinaugurada donde los catedráticos de la Universidad de San Felipe dictaron clases desde 1819"
+    },
+    {
+     "handle": "E2",
+     "key": "e_17e931abf211",
+     "name": "Instituto Nacional de Estadísticas",
+     "type": "ORG",
+     "statements": 7,
+     "minisites": 3,
+     "years": [
+      1970,
+      2013
+     ],
+     "description": "Organismo estatal chileno creado en 1970, a cargo de la estadística oficial y los censos del país."
+    },
+    {
+     "handle": "E3",
+     "key": "e_3bd7736bafb3",
+     "name": "Instituto Nacional de Propiedad Industrial",
+     "type": "ORG",
+     "statements": 5,
+     "minisites": 1,
+     "years": [
+      2000,
+      2009
+     ],
+     "description": "Institución chilena que sanciona la propiedad industrial, en funcionamiento desde 2009."
+    },
+    {
+     "handle": "E4",
+     "key": "e_b6169da90c3c",
+     "name": "Instituto Nacional de la Juventud",
+     "type": "ORG",
+     "statements": 4,
+     "minisites": 1,
+     "years": [
+      1991,
+      1991
+     ],
+     "description": "Organismo técnico chileno creado en 1991 para coordinar políticas públicas de juventud."
+    }
+   ]
+  }
+ ],
+ "missing": [],
+ "handles": {
+  "E1": "e_e49fbc1d0dc7",
+  "E2": "e_17e931abf211",
+  "E3": "e_3bd7736bafb3",
+  "E4": "e_b6169da90c3c"
+ },
+ "read_rows": 87,
+ "queries": [
+  {
+   "label": "C1",
+   "own_level": 0,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Instituto Nacional · «estudiar» o «recibirse» o «egresar» o «formarse» o «ser alumno» o «iniciar sus estudios» … · con persona",
+     "url": "/explorar?e=e_e49fbc1d0dc7&p=p_1d4d6c819a82&p=p_160f77154ea0&p=p_2a543d55c081&p=p_553efa70caa7&p=p_416069634e6b&p=p_7daada202ff0&p=p_ea9671cbbbd2&p=p_2aaadf357a42&p=p_a6ed10c2ed6e&tipo=PERSON",
+     "total": 58,
+     "minisites": 50,
+     "years": [
+      1825,
+      1958
+     ],
+     "top_entities": [
+      {
+       "key": "e_249971f0dd1d",
+       "name": "José Toribio Medina",
+       "type": "PERSON",
+       "n": 3
+      },
+      {
+       "key": "e_68261cf8ecf9",
+       "name": "Universidad de Chile",
+       "type": "ORG",
+       "n": 3
+      },
+      {
+       "key": "e_05c1dac2f5b3",
+       "name": "Arturo Prat",
+       "type": "PERSON",
+       "n": 2
+      },
+      {
+       "key": "e_2eae596e4619",
+       "name": "Jorge González Bastías",
+       "type": "PERSON",
+       "n": 2
+      },
+      {
+       "key": "e_49327102f5c4",
+       "name": "Jorge Guzmán",
+       "type": "PERSON",
+       "n": 2
+      },
+      {
+       "key": "e_699ded48729d",
+       "name": "Sady Zañartu",
+       "type": "PERSON",
+       "n": 2
+      },
+      {
+       "key": "e_764a709997a6",
+       "name": "José Miguel Varas",
+       "type": "PERSON",
+       "n": 2
+      },
+      {
+       "key": "e_980a93c3a140",
+       "name": "Internado Nacional Barros Arana",
+       "type": "ORG",
+       "n": 2
+      },
+      {
+       "key": "e_a56e64a68d4f",
+       "name": "Francisco Contreras",
+       "type": "PERSON",
+       "n": 2
+      },
+      {
+       "key": "e_b7b24634a37c",
+       "name": "Guillermo Atías",
+       "type": "PERSON",
+       "n": 2
+      },
+      {
+       "key": "e_d64758a0ab47",
+       "name": "José Victorino Lastarria",
+       "type": "PERSON",
+       "n": 2
+      },
+      {
+       "key": "e_f5322c8d5f37",
+       "name": "Instituto de Aplicación",
+       "type": "ORG",
+       "n": 2
+      },
+      {
+       "key": "e_00e39edd34d4",
+       "name": "Liceo de Aplicación",
+       "type": "ORG",
+       "n": 1
+      },
+      {
+       "key": "e_00f8dbef07f5",
+       "name": "Manuel Silva Acevedo",
+       "type": "PERSON",
+       "n": 1
+      },
+      {
+       "key": "e_0898222dc052",
+       "name": "Rodulfo Amando Philippi",
+       "type": "PERSON",
+       "n": 1
+      }
+     ],
+     "distinct": {
+      "PERSON": 58,
+      "ORG": 12,
+      "PLACE": 1
+     },
+     "bridges": null
+    },
+    {
+     "name": "todo lo de estas entidades",
+     "title": "Instituto Nacional",
+     "url": "/explorar?e=e_e49fbc1d0dc7",
+     "total": 196,
+     "minisites": 109,
+     "years": [
+      1664,
+      1958
+     ],
+     "top_entities": [
+      {
+       "key": "e_c4a54e213f45",
+       "name": "Miguel Luis Amunátegui",
+       "type": "PERSON",
+       "n": 10
+      },
+      {
+       "key": "e_d64758a0ab47",
+       "name": "José Victorino Lastarria",
+       "type": "PERSON",
+       "n": 9
+      },
+      {
+       "key": "e_117e071e6f74",
+       "name": "Diego Barros Arana",
+       "type": "PERSON",
+       "n": 6
+      },
+      {
+       "key": "e_249971f0dd1d",
+       "name": "José Toribio Medina",
+       "type": "PERSON",
+       "n": 5
+      },
+      {
+       "key": "e_68261cf8ecf9",
+       "name": "Universidad de Chile",
+       "type": "ORG",
+       "n": 5
+      },
+      {
+       "key": "e_de6534332637",
+       "name": "Valentín Letelier",
+       "type": "PERSON",
+       "n": 5
+      },
+      {
+       "key": "e_bb498edda8e5",
+       "name": "Manuel Montt",
+       "type": "PERSON",
+       "n": 4
+      },
+      {
+       "key": "e_f95bb917c45d",
+       "name": "Francisco Bilbao",
+       "type": "PERSON",
+       "n": 4
+      },
+      {
+       "key": "e_0898222dc052",
+       "name": "Rodulfo Amando Philippi",
+       "type": "PERSON",
+       "n": 3
+      },
+      {
+       "key": "e_0f728d4ab727",
+       "name": "Samuel Lillo",
+       "type": "PERSON",
+       "n": 3
+      },
+      {
+       "key": "e_2cfa3ae47f81",
+       "name": "Guillermo Feliú Cruz",
+       "type": "PERSON",
+       "n": 3
+      },
+      {
+       "key": "e_3378ac567160",
+       "name": "Ramón Briseño",
+       "type": "PERSON",
+       "n": 3
+      },
+      {
+       "key": "e_577623a9fc82",
+       "name": "Juan Egaña",
+       "type": "PERSON",
+       "n": 3
+      },
+      {
+       "key": "e_5a46143c8f08",
+       "name": "Julio Barrenechea",
+       "type": "PERSON",
+       "n": 3
+      },
+      {
+       "key": "e_70c9fae341c2",
+       "name": "Andrés Bello",
+       "type": "PERSON",
+       "n": 3
+      }
+     ],
+     "distinct": {
+      "PERSON": 99,
+      "ORG": 27,
+      "PLACE": 7,
+      "ROLE": 3,
+      "OTHER": 1,
+      "WORK": 1,
+      "EVENT": 1
+     },
+     "bridges": null
+    }
+   ],
+   "read": 87,
+   "own_rows": 57,
+   "entities": [
+    "e_e49fbc1d0dc7"
+   ]
+  }
+ ],
+ "context": "Pregunta: «¿Quiénes estudiaron en el Instituto Nacional?»\n\n[C1] Consulta 1: Instituto Nacional · «estudiar» o «recibirse» o «egresar» o «formarse» o «ser alumno» o «iniciar sus estudios» … · con persona. La base de datos cuenta 58 afirmaciones de 50 minisitios, entre 1825 y 1958.\nEn ellas participan, en cualquier rol y además de lo consultado, estas entidades distintas: 58 personas, 12 organizaciones, 1 lugares (no todas son lo que se pregunta). Las más frecuentes, con su número de afirmaciones: José Toribio Medina (3), Universidad de Chile (3), Arturo Prat (2), Jorge González Bastías (2), Jorge Guzmán (2), Sady Zañartu (2), José Miguel Varas (2), Internado Nacional Barros Arana (2), Francisco Contreras (2), Guillermo Atías (2), José Victorino Lastarria (2), Instituto de Aplicación (2), Liceo de Aplicación (1), Manuel Silva Acevedo (1), Rodulfo Amando Philippi (1).\n[1] ser alumno {sujeto: Francisco Bilbao, sujeto: Benjamín Vicuña Mackenna, sujeto: José Victorino Lastarria, sujeto: Miguel Luis Amunátegui, de: Instituto Nacional}, s. XIX — «El Instituto Nacional»\n[2] egresar {sujeto: José Toribio Medina, sujeto: José Francisco Vergara, sujeto: Arturo Prat, sujeto: José Manuel Balmaceda, sujeto: Valentín Letelier, sujeto: Pedro Aguirre Cerda, de: Instituto Nacional}, s. XIX — «El Instituto Nacional»\n[3] ingresar a estudiar {sujeto: Ramón Briseño, a: Instituto Nacional}, jun 1825 — «Ramón Briseño (1814-1910)»\n[4] seguir la clase de legislación {sujeto: José Joaquín Vallejo, de: Instituto Nacional}, 1832 — «José Joaquín Vallejo (1811-1858)»\n[5] egresar {sujeto: José Victorino Lastarria, de: Instituto Nacional}, 1836–1839 — «José Victorino Lastarria (1817-1888)»\n[6] cursar {sujeto: Zorobabel Rodríguez, objeto: «Leyes», en: Instituto Nacional}, 1839–1865 — «Zorobabel Rodríguez Benavides (1839-1901)»\n[7] realizar sus primeros estudios {sujeto: Recaredo Santos Tornero, en: Instituto Nacional, en: escuela superior de Comercio}, 1842–1860 — «Recaredo Santos Tornero - Chile ilustrado»\n[8] comenzar sus estudios {sujeto: Alberto Blest Gana, en: Instituto Nacional}, 1843 — «Alberto Blest Gana (1830-1920)»\n[9] realizar estudios {sujeto: Guillermo Matta, en: Instituto Nacional, en: Alemania}, 1845–1847 — «Guillermo Matta (1829-1899)»\n[10] educarse {sujeto: Juan Rafael Allende, en: Instituto Nacional}, 1848–1869 — «Juan Rafael Allende (1848-1909)»\n[11] estudiar {sujeto: Ismael Valdés Vergara, objeto: «Humanidades», en: Instituto Nacional}, 1853–1878 — «Ismael Valdés Vergara (1853-1916)»\n[12] cursar estudios {sujeto: Adolfo Murillo, de: «Filosofía y Humanidades», en: Instituto Nacional}, 1855–1856 — «Adolfo Murillo Sotomayor (1838-1899)»\n[13] ser alumno {sujeto: José Toribio Medina, de: Rodulfo Amando Philippi, de: Diego Barros Arana, en: Instituto Nacional}, 1865–1869 — «José Toribio Medina (1852-1930)»\n[14] cursar {sujeto: Federico Gana, objeto: «Sus estudios básicos y secundarios», en: Instituto Nacional}, 1867–1890 — «Federico Gana (1867-1926)»\n[15] egresar {sujeto: José Toribio Medina, de: Instituto Nacional, atributo: «con distinciones en latín y literatura»}, 1869 — «José Toribio Medina (1852-1930)»\n[16] recibir el título de bachiller {sujeto: Arturo Prat, de: Instituto Nacional, con: «una distinción especial en filosofía y literatura»}, ago 1871 — «Arturo Prat Chacón (1848-1879)»\n[17] hacer sus estudios secundarios {sujeto: Tomás Guevara, en: Instituto Nacional}, 1875 — «Tomás Guevara Silva (1865-1935)»\n[18] cursar sus estudios {sujeto: Luis Orrego Luco, en: colegio Británico, en: Instituto Nacional}, 1880 — «Luis Orrego Luco (1866-1948)»\n[19] realizar sus estudios secundarios {sujeto: Fernando Vives Solar, en: Instituto Nacional}, 1885–1896 — «Fernando Vives Solar (1871-1935)»\n[20] estudiar {sujeto: Manuel Magallanes Moure, en: Instituto Nacional}, 1888 — «Manuel Magallanes Moure (1878-1924)»\n[21] estudiar {sujeto: Francisco Contreras, en: Instituto Nacional}, 1890 ×2 — «Francisco Contreras (1877-1933)»\n[22] cursar {sujeto: Carlos Dorlhiac Sabourin, objeto: «clases de Dibujo Natural», en: Instituto Nacional}, 1893–1896 — «Carlos Dorlhiac Sabourin (1880-1973)»\n[23] continuar la enseñanza secundaria {sujeto: Jorge González Bastías, en: Instituto Nacional}, 1898 — «Jorge González Bastías (1879-1950)»\n[24] terminar sus estudios {sujeto: Jorge González Bastías, en: Instituto Nacional}, 1898 — «Jorge González Bastías (1879-1950)»\n[25] estudiar {sujeto: Fernando Santiván, en: Instituto Nacional, en: Escuela de Artes y Oficios}, 1899–1905 — «Fernando Santiván (1886-1973)»\n[26] estudiar {sujeto: Pedro Prado, en: Instituto Nacional}, 1902 — «Pedro Prado Calvo (1886-1952)»\n[27] recibirse {sujeto: Julio Bertrand Vidal, de: «bachiller», en: Instituto Nacional}, 1906 — «Julio Bertrand Vidal (1888-1918)»\n[28] estudiar {sujeto: Sady Zañartu, en: Internado Nacional Barros Arana, en: Instituto de Aplicación, en: Instituto Nacional}, 1906 — «Sady Zañartu Bustos (1893-1983)»\n[29] ingresar a estudiar {sujeto: Arturo Aldunate Phillips, a: Instituto Nacional}, 1907 — «Arturo Aldunate Phillips (1902-1985)»\n[30] cursar {sujeto: Luis Durand, objeto: «los dos primeros años de Humanidades», en: Instituto Nacional}, 1913 — «Luis Durand (1895-1954)»\n[31] estudiar {sujeto: Fernando Alegría, en: Instituto Nacional}, 1918–1945 — «Fernando Alegría (1918-2005)»\n[32] proseguir sus estudios de humanidades {sujeto: Julio Barrenechea, en: Instituto Nacional}, 1919 — «Julio Barrenechea (1910-1979)»\n[33] comenzar sus estudios {sujeto: Joaquín Luco Valenzuela, en: Instituto Nacional}, 1921 — «Joaquín Luco Valenzuela (1913-2002)»\n[34] estudiar {sujeto: Miguel Arteche, en: Liceo de Los Ángeles, en: Instituto Nacional}, 1926–1947 — «Miguel Arteche (1926-2012)»\n[35] estudiar {sujeto: Guillermo Atías, en: Instituto Nacional}, 1930 — «Guillermo Atías Martín (1917 -1979)»\n[36] estudiar {sujeto: Guillermo Atías, en: Instituto Nacional}, desde 1930 — «Guillermo Atías Martín (1917 -1979)»\n[37] iniciar sus estudios {sujeto: José Miguel Varas, en: Instituto Nacional}, 1934 — «José Miguel Varas Morel (1928-2011)»\n[38] ser alumno {sujeto: José Miguel Varas, de: Instituto Nacional}, 1941 — «José Miguel Varas Morel (1928-2011)»\n[39] formarse {sujeto: Manuel Silva Acevedo, en: Instituto Nacional}, 1942–1959 — «Manuel Silva Acevedo (1942-)»\n[40] graduarse {sujeto: Jorge Guzmán, de: Instituto Nacional}, 1958 — «Jorge Guzmán (1930-2024)»\n[41] estudiar {sujeto: Carlos Silva Vildósola, en: Academia Tomás de Aquino del Colegio San Ignacio, en: Instituto Nacional} — «Carlos Silva Vildósola (1870-1939)»\n[42] realizar sus estudios primarios {sujeto: Eugenio Pereira Salas, en: Colegio La Salle, en: Instituto Nacional} — «Eugenio Pereira Salas (1904-1979)»\n[43] realizar sus estudios secundarios {sujeto: Fanor Velasco, en: Instituto Nacional} — «Fanor Velasco Salamó (1843-1907)»\n[44] recibirse {sujeto: Federico Errázuriz Echaurren, de: «bachiller», en: Instituto Nacional} — «Federico Errázuriz Echaurren (1850-1901)»\n[45] ser alumno {sujeto: Germán Riesco, de: Seminario de Santiago, de: Instituto Nacional} — «Germán Riesco Errázuriz (1854-1916)»\n[46] ser alumno {sujeto: Guillermo Blest Gana, de: Instituto Nacional} — «Guillermo Blest Gana (1829-1905)»\n[47] realizar sus estudios {sujeto: Guillermo Feliú Cruz, en: Instituto Nacional, en: Liceo de Aplicación} — «Guillermo Feliú Cruz (1900-1973)»\n[48] estudiar {sujeto: Jorge Alessandri Rodríguez, en: Instituto Nacional, en: Universidad de Chile} — «Jorge Alessandri Rodríguez (1896-1986)»\n[49] cursar {sujeto: Jorge Guzmán, objeto: «su educación secundaria», en: Instituto Nacional} — «Jorge Guzmán (1930-2024)»\n[50] realizar sus estudios {sujeto: Juan Luis Espejo, en: Instituto Nacional} — «Juan Luis Espejo Tapia (1888-1983)»\n[51] realizar sus estudios {sujeto: Juan Luis Sanfuentes, en: Instituto Nacional, en: Universidad de Chile} — «Juan Luis Sanfuentes (1858-1930)»\n[52] estudiar {sujeto: Manuel Bilbao, en: Instituto Nacional} — «Manuel Bilbao Barquín (1828-1895)»\n[53] cursar {sujeto: Octavio Cintolessi, objeto: «sus estudios», en: Instituto Nacional} — «Octavio Cintolesi Castro (1924-1999)»\n[54] cursar sus estudios {sujeto: Ramón Barros Luco, en: Instituto Nacional, en: Universidad de Chile} — «Ramón Barros Luco (1835-1919)»\n[55] estudiar {sujeto: Raúl Silva Castro, en: Instituto de Humanidades Luis Campino, en: Instituto Nacional} — «Raúl Silva Castro (1903-1970)»\n[56] estudiar {sujeto: Sady Zañartu, en: Internado Nacional Barros Arana, en: Instituto de Aplicación, en: Instituto Nacional} — «Sady Zañartu Bustos (1893-1983)»\n[57] realizar estudios {sujeto: Vicente Grez, en: Instituto Nacional} — «Vicente Grez (1847-1909)»\nOtras afirmaciones de las mismas entidades, como contexto (30 de 196):\n[58] utilizar {objeto: iglesia de San Diego de Alcalá, como: «biblioteca», de: Instituto Nacional}, desde 1664 — «Órdenes religiosas en Chile colonial»\n[59] consolidarse {sujeto: Instituto Nacional, como: «el principal centro de estudios secundarios del país», como: «el centro de discusión en torno a la educación»}, s. XIX — «El Instituto Nacional»\n[60] retomar {sujeto: Instituto Nacional, objeto: «la materia»}, 1809–1847 — «Profesionalización de la medicina en Chile (1750-1930)»\n[61] validar {sujeto: Instituto Nacional, objeto: «los títulos profesionales»}, 1809–1847 — «Profesionalización de la medicina en Chile (1750-1930)»\n[62] surgir {sujeto: Instituto Nacional}, 1810–1823 — «Universidad de Chile (1842-1990)»\n[63] formar {sujeto: Instituto Nacional, objeto: «ciudadanos para la patria»}, 1813 — «El Instituto Nacional»\n[64] fundar {objeto: Instituto Nacional}, 1813 ×3 — «El Instituto Nacional» · «José Miguel Carrera Verdugo (1785-1821)» · «Revolución y Guerra de Independencia en Chile (1808-1826)»\n[65] encargarse del establecimiento {sujeto: José Ignacio Cienfuegos, de: Instituto Nacional}, 1814 ×2 — «El clero en la Independencia de Chile (1808-1823)»\n[66] ingresar {sujeto: Manuel Montt, a: Instituto Nacional}, 1821 — «Manuel Montt Torres (1809-1880)»\n[67] ingresar {sujeto: Ramón Briseño, a: Instituto Nacional}, jun 1825 — «Ramón Briseño (1814-1910)»\n[68] ingresar {sujeto: Francisco Bilbao, a: Instituto Nacional}, 1839 — «Francisco Bilbao Barquín (1823-1865)»\n[69] ingresar {sujeto: Miguel Luis Amunátegui, sujeto: Gregorio Víctor Amunátegui, a: Instituto Nacional}, 1840 ×2 — «Miguel Luis Amunátegui Aldunate (1828-1888)»\n[70] ingresar al curso {sujeto: José Toribio Medina, de: Instituto Nacional}, 1865 — «José Toribio Medina (1852-1930)»\n[71] ingresar {sujeto: José Toribio Medina, como: «alumno», a: Instituto Nacional}, 1865 — «José Toribio Medina (1852-1930)»\n[72] ingresar {sujeto: Valentín Letelier, a: «el curso de Humanidades», en: Instituto Nacional}, 1867 — «Valentín Letelier Madariaga (1852-1919)»\n[73] iniciar {sujeto: Daniel Riquelme Venegas, objeto: «sus estudios», en: Instituto Nacional}, 1868 — «Daniel Riquelme Venegas (1857-1912)»\n[74] ingresar {sujeto: Tomás Guevara, a: Instituto Nacional}, 1875 — «Tomás Guevara Silva (1865-1935)»\n[75] solicitar {sujeto: Eloísa Díaz, objeto: «la rendición de sus exámenes», en: Instituto Nacional}, 1878–1881 — «Eloísa Díaz Insunza (1866-1950)»\n[76] ingresar {sujeto: Carlos Dorlhiac Sabourin, a: Instituto Nacional}, 1893–1896 — «Carlos Dorlhiac Sabourin (1880-1973)»\n[77] ingresar {sujeto: Rafael Maluenda, a: Instituto Nacional}, 1897 — «Rafael Maluenda (1885-1963)»\n[78] iniciar {sujeto: Pedro Prado, objeto: Instituto Nacional}, 1902 — «Pedro Prado Calvo (1886-1952)»\n[79] realizar {sujeto: Ricardo Latcham, objeto: «parte de sus primeros estudios», en: Instituto de Humanidades Luis Campino, en: Instituto Nacional}, 1903–1919 — «Ricardo Latcham (1903-1965)»\n[80] ser profesor {sujeto: Pedro Aguirre Cerda, atributo: «profesor de Educación Cívica, Castellano y Filosofía», en: Escuela de Suboficiales, en: Liceo Barros Borgoño, en: Instituto Nacional}, 1904–1910 — «Pedro Aguirre Cerda (1879-1941)»\n[81] ingresar {sujeto: Benjamín Subercaseaux, a: Instituto Nacional, a: Colegio de los Sagrados Corazones}, 1912 — «Benjamín Subercaseaux (1902-1973)»\n[82] ser profesor de castellano {sujeto: Samuel Lillo, de: Julio Barrenechea, en: Instituto Nacional}, 1919 — «Julio Barrenechea (1910-1979)»\n[83] ingresar {sujeto: Julio Barrenechea, a: Instituto Nacional}, 1919 — «Julio Barrenechea (1910-1979)»\n[84] continuar {sujeto: Emilio Rodríguez Mendoza, objeto: «sus estudios de Humanidades», en: Instituto Nacional} — «Emilio Rodríguez Mendoza (1873-1960)»\n[85] terminar {sujeto: Federico Errázuriz Echaurren, objeto: «sus humanidades», en: Instituto Nacional} — «Federico Errázuriz Echaurren (1850-1901)»\n[86] ser rector {sujeto: Juan Nepomuceno Espejo, de: Instituto Nacional} — «Juan Luis Espejo Tapia (1888-1983)»\n[87] iniciar {sujeto: Luis Montt Montt, objeto: «sus estudios de Humanidades», en: Instituto Nacional} — «Luis Montt Montt (1848-1909)»",
+ "answer": "El grafo registra 58 afirmaciones de 50 minisitios, entre 1825 y 1958, sobre personas que estudiaron en el Instituto Nacional [C1]. Entre ellas figuran Francisco Bilbao, Benjamín Vicuña Mackenna, José Victorino Lastarria y Miguel Luis Amunátegui [1]; egresaron José Toribio Medina, José Francisco Vergara, Arturo Prat, José Manuel Balmaceda, Valentín Letelier y Pedro Aguirre Cerda [2]. Otros alumnos fueron Ramón Briseño [3], José Joaquín Vallejo [4], Alberto Blest Gana [8], Juan Rafael Allende [10], Federico Gana [14], Fernando Vives Solar [19], Francisco Contreras [21], Jorge González Bastías [23], Fernando Santiván [25], Pedro Prado [26], Sady Zañartu [28], Fernando Alegría [31], Guillermo Atías [35], José Miguel Varas [37], Manuel Silva Acevedo [39] y Jorge Guzmán [40]. También estudiaron allí Federico Errázuriz Echaurren [44], Germán Riesco [45], Jorge Alessandri Rodríguez [48], Juan Luis Sanfuentes [51], Ramón Barros Luco [54] y Vicente Grez [57], entre otros.",
+ "in_graph": true,
+ "check": {
+  "text": "El grafo registra 58 afirmaciones de 50 minisitios, entre 1825 y 1958, sobre personas que estudiaron en el Instituto Nacional [C1]. Entre ellas figuran Francisco Bilbao, Benjamín Vicuña Mackenna, José Victorino Lastarria y Miguel Luis Amunátegui [1]; egresaron José Toribio Medina, José Francisco Vergara, Arturo Prat, José Manuel Balmaceda, Valentín Letelier y Pedro Aguirre Cerda [2]. Otros alumnos fueron Ramón Briseño [3], José Joaquín Vallejo [4], Alberto Blest Gana [8], Juan Rafael Allende [10], Federico Gana [14], Fernando Vives Solar [19], Francisco Contreras [21], Jorge González Bastías [23], Fernando Santiván [25], Pedro Prado [26], Sady Zañartu [28], Fernando Alegría [31], Guillermo Atías [35], José Miguel Varas [37], Manuel Silva Acevedo [39] y Jorge Guzmán [40]. También estudiaron allí Federico Errázuriz Echaurren [44], Germán Riesco [45], Jorge Alessandri Rodríguez [48], Juan Luis Sanfuentes [51], Ramón Barros Luco [54] y Vicente Grez [57], entre otros.",
+  "sentences": [
+   {
+    "text": "El grafo registra 58 afirmaciones de 50 minisitios, entre 1825 y 1958, sobre personas que estudiaron en el Instituto Nacional [C1].",
+    "cites": [],
+    "queries": [
+     "C1"
+    ],
+    "flags": []
+   },
+   {
+    "text": "Entre ellas figuran Francisco Bilbao, Benjamín Vicuña Mackenna, José Victorino Lastarria y Miguel Luis Amunátegui [1]; egresaron José Toribio Medina, José Francisco Vergara, Arturo Prat, José Manuel Balmaceda, Valentín Letelier y Pedro Aguirre Cerda [2].",
+    "cites": [
+     1,
+     2
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "Otros alumnos fueron Ramón Briseño [3], José Joaquín Vallejo [4], Alberto Blest Gana [8], Juan Rafael Allende [10], Federico Gana [14], Fernando Vives Solar [19], Francisco Contreras [21], Jorge González Bastías [23], Fernando Santiván [25], Pedro Prado [26], Sady Zañartu [28], Fernando Alegría [31], Guillermo Atías [35], José Miguel Varas [37], Manuel Silva Acevedo [39] y Jorge Guzmán [40].",
+    "cites": [
+     3,
+     4,
+     8,
+     10,
+     14,
+     19,
+     21,
+     23,
+     25,
+     26,
+     28,
+     31,
+     35,
+     37,
+     39,
+     40
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "También estudiaron allí Federico Errázuriz Echaurren [44], Germán Riesco [45], Jorge Alessandri Rodríguez [48], Juan Luis Sanfuentes [51], Ramón Barros Luco [54] y Vicente Grez [57], entre otros.",
+    "cites": [
+     44,
+     45,
+     48,
+     51,
+     54,
+     57
+    ],
+    "queries": [],
+    "flags": []
+   }
+  ],
+  "cited": [
+   1,
+   2,
+   3,
+   4,
+   8,
+   10,
+   14,
+   19,
+   21,
+   23,
+   25,
+   26,
+   28,
+   31,
+   35,
+   37,
+   39,
+   40,
+   44,
+   45,
+   48,
+   51,
+   54,
+   57
+  ],
+  "queries_cited": [
+   "C1"
+  ],
+  "dropped": [],
+  "unsupported": 0,
+  "unknown_words": []
+ },
+ "rows": [
+  {
+   "n": 1,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_9fc6c6f66dff"
+   ],
+   "notation": "ser alumno {sujeto: Francisco Bilbao, sujeto: Benjamín Vicuña Mackenna, sujeto: José Victorino Lastarria, sujeto: Miguel Luis Amunátegui, de: Instituto Nacional}, s. XIX",
+   "sources": [
+    "El Instituto Nacional"
+   ],
+   "sentences": [
+    "Como alumnos y más tarde profesores, Francisco Bilbao, Benjamín Vicuña Mackenna, José Victorino Lastarria y Miguel Luis Amunátegui."
+   ],
+   "statement": {
+    "id": "s_9fc6c6f66dff",
+    "tier": "periodo",
+    "predicate": "ser alumno",
+    "predicate_text": "",
+    "canonical": "p_416069634e6b",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_f95bb917c45d",
+      "as": "Francisco Bilbao"
+     },
+     {
+      "role": "sujeto",
+      "entity": "e_4bce83953cb3",
+      "as": "Benjamín Vicuña Mackenna"
+     },
+     {
+      "role": "sujeto",
+      "entity": "e_d64758a0ab47",
+      "as": "José Victorino Lastarria"
+     },
+     {
+      "role": "sujeto",
+      "entity": "e_c4a54e213f45",
+      "as": "Miguel Luis Amunátegui"
+     },
+     {
+      "role": "de",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": "XIX",
+     "kind": "century",
+     "start": "1800-01-01",
+     "end": "1899-12-31",
+     "explicit": false
+    },
+    "stem": "El Instituto Nacional",
+    "title": "El Instituto Nacional",
+    "part": "presentacion",
+    "unit": 11,
+    "char_start": 2024,
+    "char_end": 2155,
+    "sentence": "Como alumnos y más tarde profesores, Francisco Bilbao, Benjamín Vicuña Mackenna, José Victorino Lastarria y Miguel Luis Amunátegui.",
+    "level": 0
+   }
+  },
+  {
+   "n": 2,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_9deef760c446"
+   ],
+   "notation": "egresar {sujeto: José Toribio Medina, sujeto: José Francisco Vergara, sujeto: Arturo Prat, sujeto: José Manuel Balmaceda, sujeto: Valentín Letelier, sujeto: Pedro Aguirre Cerda, de: Instituto Nacional}, s. XIX",
+   "sources": [
+    "El Instituto Nacional"
+   ],
+   "sentences": [
+    "Prohombres como José Toribio Medina, José Francisco Vergara, Arturo Prat, José Manuel Balmaceda, Valentín Letelier y Pedro Aguirre Cerda egresaron de sus aulas, y en ellas hicieron clases destacados intelectuales extranjeros como Rodulfo Amando Philippi, Ignacio Domeyko, Gustave Courcelle-Seneuil, Hans Steffen y Andrés Bello."
+   ],
+   "statement": {
+    "id": "s_9deef760c446",
+    "tier": "periodo",
+    "predicate": "egresar",
+    "predicate_text": "egresaron de sus aulas",
+    "canonical": "p_2a543d55c081",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_249971f0dd1d",
+      "as": "José Toribio Medina"
+     },
+     {
+      "role": "sujeto",
+      "entity": "e_08e54feb545e",
+      "as": "José Francisco Vergara"
+     },
+     {
+      "role": "sujeto",
+      "entity": "e_05c1dac2f5b3",
+      "as": "Arturo Prat"
+     },
+     {
+      "role": "sujeto",
+      "entity": "e_cfb65a64d272",
+      "as": "José Manuel Balmaceda"
+     },
+     {
+      "role": "sujeto",
+      "entity": "e_de6534332637",
+      "as": "Valentín Letelier"
+     },
+     {
+      "role": "sujeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     },
+     {
+      "role": "de",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": "XIX",
+     "kind": "century",
+     "start": "1800-01-01",
+     "end": "1899-12-31",
+     "explicit": false
+    },
+    "stem": "El Instituto Nacional",
+    "title": "El Instituto Nacional",
+    "part": "presentacion",
+    "unit": 13,
+    "char_start": 2353,
+    "char_end": 2680,
+    "sentence": "Prohombres como José Toribio Medina, José Francisco Vergara, Arturo Prat, José Manuel Balmaceda, Valentín Letelier y Pedro Aguirre Cerda egresaron de sus aulas, y en ellas hicieron clases destacados intelectuales extranjeros como Rodulfo Amando Philippi, Ignacio Domeyko, Gustave Courcelle-Seneuil, Hans Steffen y Andrés Bello.",
+    "level": 0
+   }
+  },
+  {
+   "n": 3,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_c29d041ec101"
+   ],
+   "notation": "ingresar a estudiar {sujeto: Ramón Briseño, a: Instituto Nacional}, jun 1825",
+   "sources": [
+    "Ramón Briseño (1814-1910)"
+   ],
+   "sentences": [
+    "1825\nJunio. Ramón Briseño ingresa a estudiar al Instituto Nacional."
+   ],
+   "statement": {
+    "id": "s_c29d041ec101",
+    "tier": "periodo",
+    "predicate": "ingresar a estudiar",
+    "predicate_text": "ingresa a estudiar",
+    "canonical": "p_ea9671cbbbd2",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_3378ac567160",
+      "as": "Ramón Briseño y Ruiz Calderón"
+     },
+     {
+      "role": "a",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": "1825-06",
+     "kind": "date",
+     "start": "1825-06-01",
+     "end": "1825-06-30",
+     "explicit": true
+    },
+    "stem": "Ramón Briseño (1814-1910)",
+    "title": "Ramón Briseño (1814-1910)",
+    "part": "cronologia",
+    "unit": 31,
+    "char_start": 123,
+    "char_end": 190,
+    "sentence": "1825\nJunio. Ramón Briseño ingresa a estudiar al Instituto Nacional.",
+    "level": 0
+   }
+  },
+  {
+   "n": 4,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_778508954a56"
+   ],
+   "notation": "seguir la clase de legislación {sujeto: José Joaquín Vallejo, de: Instituto Nacional}, 1832",
+   "sources": [
+    "José Joaquín Vallejo (1811-1858)"
+   ],
+   "sentences": [
+    "1832\nSigue la clase de legislación del Instituto Nacional, como alumno externo. No logra terminar por falta de recursos"
+   ],
+   "statement": {
+    "id": "s_778508954a56",
+    "tier": "periodo",
+    "predicate": "seguir la clase de legislación",
+    "predicate_text": "Sigue la clase de legislación",
+    "canonical": "p_1d4d6c819a82",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_96a627e38948",
+      "as": "José Joaquín Vallejo"
+     },
+     {
+      "role": "de",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": "1832",
+     "kind": "year",
+     "start": "1832-01-01",
+     "end": "1832-12-31",
+     "explicit": true
+    },
+    "stem": "José Joaquín Vallejo (1811-1858)",
+    "title": "José Joaquín Vallejo (1811-1858)",
+    "part": "cronologia",
+    "unit": 13,
+    "char_start": 498,
+    "char_end": 617,
+    "sentence": "1832\nSigue la clase de legislación del Instituto Nacional, como alumno externo. No logra terminar por falta de recursos",
+    "level": 0
+   }
+  },
+  {
+   "n": 5,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_e35eac2a145b"
+   ],
+   "notation": "egresar {sujeto: José Victorino Lastarria, de: Instituto Nacional}, 1836–1839",
+   "sources": [
+    "José Victorino Lastarria (1817-1888)"
+   ],
+   "sentences": [
+    "Realizó sus estudios en el Liceo de Chile, dirigido por José Joaquín de Mora y egresó del Instituto Nacional, perteneciendo así, a la primera generación de chilenos formados en la vida republicana."
+   ],
+   "statement": {
+    "id": "s_e35eac2a145b",
+    "tier": "periodo",
+    "predicate": "egresar",
+    "predicate_text": "egresó",
+    "canonical": "p_2a543d55c081",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_d64758a0ab47",
+      "as": "José Victorino Lastarria"
+     },
+     {
+      "role": "de",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": "1836/1839",
+     "kind": "period",
+     "start": "1836-01-01",
+     "end": "1839-12-31",
+     "explicit": false
+    },
+    "stem": "José Victorino Lastarria (1817-1888)",
+    "title": "José Victorino Lastarria (1817-1888)",
+    "part": "presentacion",
+    "unit": 2,
+    "char_start": 191,
+    "char_end": 388,
+    "sentence": "Realizó sus estudios en el Liceo de Chile, dirigido por José Joaquín de Mora y egresó del Instituto Nacional, perteneciendo así, a la primera generación de chilenos formados en la vida republicana.",
+    "level": 0
+   }
+  },
+  {
+   "n": 6,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_c29e658f5491"
+   ],
+   "notation": "cursar {sujeto: Zorobabel Rodríguez, objeto: «Leyes», en: Instituto Nacional}, 1839–1865",
+   "sources": [
+    "Zorobabel Rodríguez Benavides (1839-1901)"
+   ],
+   "sentences": [
+    "Posteriormente, cursó Leyes en la sección universitaria del Instituto Nacional, lugar en el que recibió su licenciatura con la memoria \"Estado comparativo de la mujer bajo el influjo de la legislación pagana y de la cristiana\", que se publicó en los Anales de la Universidad de Chile en 1865."
+   ],
+   "statement": {
+    "id": "s_c29e658f5491",
+    "tier": "periodo",
+    "predicate": "cursar",
+    "predicate_text": "cursó",
+    "canonical": "p_1d4d6c819a82",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_4e77fdea5cc6",
+      "as": "Zorobabel Rodríguez"
+     },
+     {
+      "role": "objeto",
+      "literal": "Leyes"
+     },
+     {
+      "role": "en",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": "1839/1865",
+     "kind": "period",
+     "start": "1839-01-01",
+     "end": "1865-12-31",
+     "explicit": false
+    },
+    "stem": "Zorobabel Rodríguez Benavides (1839-1901)",
+    "title": "Zorobabel Rodríguez Benavides (1839-1901)",
+    "part": "presentacion",
+    "unit": 4,
+    "char_start": 1064,
+    "char_end": 1356,
+    "sentence": "Posteriormente, cursó Leyes en la sección universitaria del Instituto Nacional, lugar en el que recibió su licenciatura con la memoria \"Estado comparativo de la mujer bajo el influjo de la legislación pagana y de la cristiana\", que se publicó en los Anales de la Universidad de Chile en 1865.",
+    "level": 0
+   }
+  },
+  {
+   "n": 7,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_24de35b94290"
+   ],
+   "notation": "realizar sus primeros estudios {sujeto: Recaredo Santos Tornero, en: Instituto Nacional, en: escuela superior de Comercio}, 1842–1860",
+   "sources": [
+    "Recaredo Santos Tornero - Chile ilustrado"
+   ],
+   "sentences": [
+    "Realizó sus primeros estudios en el Instituto Nacional de Santiago y en la escuela superior de Comercio en París, ciudad de donde regresó en 1860, para dedicarse a la actividad librera en Chile."
+   ],
+   "statement": {
+    "id": "s_24de35b94290",
+    "tier": "periodo",
+    "predicate": "realizar sus primeros estudios",
+    "predicate_text": "Realizó sus primeros estudios",
+    "canonical": "p_1d4d6c819a82",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_20db87de3c15",
+      "as": "Recaredo Santos Tornero"
+     },
+     {
+      "role": "en",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional de Santiago"
+     },
+     {
+      "role": "en",
+      "entity": "e_c4573bf70c3a",
+      "as": "escuela superior de Comercio"
+     }
+    ],
+    "time": {
+     "value": "1842/1860",
+     "kind": "period",
+     "start": "1842-01-01",
+     "end": "1860-12-31",
+     "explicit": false
+    },
+    "stem": "Recaredo Santos Tornero - Chile ilustrado",
+    "title": "Recaredo Santos Tornero - Chile ilustrado",
+    "part": "presentacion",
+    "unit": 1,
+    "char_start": 273,
+    "char_end": 467,
+    "sentence": "Realizó sus primeros estudios en el Instituto Nacional de Santiago y en la escuela superior de Comercio en París, ciudad de donde regresó en 1860, para dedicarse a la actividad librera en Chile.",
+    "level": 0
+   }
+  },
+  {
+   "n": 8,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_e63d1bd5e58b"
+   ],
+   "notation": "comenzar sus estudios {sujeto: Alberto Blest Gana, en: Instituto Nacional}, 1843",
+   "sources": [
+    "Alberto Blest Gana (1830-1920)"
+   ],
+   "sentences": [
+    "Alberto comenzó sus estudios en el Instituto Nacional y continuó su formación en la Escuela Militar, entre 1843 y 1847, experiencia que marcó el inicio de su servicio castrense."
+   ],
+   "statement": {
+    "id": "s_e63d1bd5e58b",
+    "tier": "periodo",
+    "predicate": "comenzar sus estudios",
+    "predicate_text": "comenzó sus estudios",
+    "canonical": "p_7daada202ff0",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_a4b2be75f45f",
+      "as": "Alberto Blest Gana"
+     },
+     {
+      "role": "en",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": "1843",
+     "kind": "year",
+     "start": "1843-01-01",
+     "end": "1843-12-31",
+     "explicit": true
+    },
+    "stem": "Alberto Blest Gana (1830-1920)",
+    "title": "Alberto Blest Gana (1830-1920)",
+    "part": "presentacion",
+    "unit": 5,
+    "char_start": 1076,
+    "char_end": 1253,
+    "sentence": "Alberto comenzó sus estudios en el Instituto Nacional y continuó su formación en la Escuela Militar, entre 1843 y 1847, experiencia que marcó el inicio de su servicio castrense.",
+    "level": 0
+   }
+  },
+  {
+   "n": 9,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_b71f7b5c93ea"
+   ],
+   "notation": "realizar estudios {sujeto: Guillermo Matta, en: Instituto Nacional, en: Alemania}, 1845–1847",
+   "sources": [
+    "Guillermo Matta (1829-1899)"
+   ],
+   "sentences": [
+    "Realizó estudios en el Instituto Nacional de Santiago y, posteriormente, en Alemania."
+   ],
+   "statement": {
+    "id": "s_b71f7b5c93ea",
+    "tier": "periodo",
+    "predicate": "realizar estudios",
+    "predicate_text": "Realizó estudios",
+    "canonical": "p_1d4d6c819a82",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_ba47e26dd850",
+      "as": "Guillermo Matta Goyenechea"
+     },
+     {
+      "role": "en",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional de Santiago"
+     },
+     {
+      "role": "en",
+      "entity": "e_f94f8f8021fb",
+      "as": "Alemania"
+     }
+    ],
+    "time": {
+     "value": "1845/1847",
+     "kind": "period",
+     "start": "1845-01-01",
+     "end": "1847-12-31",
+     "explicit": false
+    },
+    "stem": "Guillermo Matta (1829-1899)",
+    "title": "Guillermo Matta (1829-1899)",
+    "part": "presentacion",
+    "unit": 2,
+    "char_start": 270,
+    "char_end": 355,
+    "sentence": "Realizó estudios en el Instituto Nacional de Santiago y, posteriormente, en Alemania.",
+    "level": 0
+   }
+  },
+  {
+   "n": 10,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_b441f247f149"
+   ],
+   "notation": "educarse {sujeto: Juan Rafael Allende, en: Instituto Nacional}, 1848–1869",
+   "sources": [
+    "Juan Rafael Allende (1848-1909)"
+   ],
+   "sentences": [
+    "Nació en Santiago en 1848 y se educó en el Instituto Nacional."
+   ],
+   "statement": {
+    "id": "s_b441f247f149",
+    "tier": "periodo",
+    "predicate": "educarse",
+    "predicate_text": "se educó",
+    "canonical": "p_2aaadf357a42",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_9d4979b3a802",
+      "as": "Juan Rafael Allende"
+     },
+     {
+      "role": "en",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": "1848/1869",
+     "kind": "period",
+     "start": "1848-01-01",
+     "end": "1869-12-31",
+     "explicit": false
+    },
+    "stem": "Juan Rafael Allende (1848-1909)",
+    "title": "Juan Rafael Allende (1848-1909)",
+    "part": "presentacion",
+    "unit": 1,
+    "char_start": 338,
+    "char_end": 400,
+    "sentence": "Nació en Santiago en 1848 y se educó en el Instituto Nacional.",
+    "level": 0
+   }
+  },
+  {
+   "n": 11,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_8e8074506a79"
+   ],
+   "notation": "estudiar {sujeto: Ismael Valdés Vergara, objeto: «Humanidades», en: Instituto Nacional}, 1853–1878",
+   "sources": [
+    "Ismael Valdés Vergara (1853-1916)"
+   ],
+   "sentences": [
+    "Ismael Valdés Vergara realizó sus primeros estudios en el Colegio de San Ignacio de la Orden Jesuita y estudió Humanidades en el Instituto Nacional."
+   ],
+   "statement": {
+    "id": "s_8e8074506a79",
+    "tier": "periodo",
+    "predicate": "estudiar",
+    "predicate_text": "estudió",
+    "canonical": "p_1d4d6c819a82",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_59aa65242520",
+      "as": "Ismael Valdés Vergara"
+     },
+     {
+      "role": "objeto",
+      "literal": "Humanidades"
+     },
+     {
+      "role": "en",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": "1853/1878",
+     "kind": "period",
+     "start": "1853-01-01",
+     "end": "1878-12-31",
+     "explicit": false
+    },
+    "stem": "Ismael Valdés Vergara (1853-1916)",
+    "title": "Ismael Valdés Vergara (1853-1916)",
+    "part": "presentacion",
+    "unit": 4,
+    "char_start": 582,
+    "char_end": 730,
+    "sentence": "Ismael Valdés Vergara realizó sus primeros estudios en el Colegio de San Ignacio de la Orden Jesuita y estudió Humanidades en el Instituto Nacional.",
+    "level": 0
+   }
+  },
+  {
+   "n": 12,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_0dc98a0d0e4f"
+   ],
+   "notation": "cursar estudios {sujeto: Adolfo Murillo, de: «Filosofía y Humanidades», en: Instituto Nacional}, 1855–1856",
+   "sources": [
+    "Adolfo Murillo Sotomayor (1838-1899)"
+   ],
+   "sentences": [
+    "Cursó estudios de Filosofía y Humanidades en el Instituto Nacional y, en 1856, ingresó a la Facultad de Medicina de la Universidad de Chile."
+   ],
+   "statement": {
+    "id": "s_0dc98a0d0e4f",
+    "tier": "periodo",
+    "predicate": "cursar estudios",
+    "predicate_text": "Cursó",
+    "canonical": "p_1d4d6c819a82",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_56e07afbc574",
+      "as": "Adolfo Murillo Sotomayor"
+     },
+     {
+      "role": "de",
+      "literal": "Filosofía y Humanidades"
+     },
+     {
+      "role": "en",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": "1855/1856",
+     "kind": "period",
+     "start": "1855-01-01",
+     "end": "1856-12-31",
+     "explicit": false
+    },
+    "stem": "Adolfo Murillo Sotomayor (1838-1899)",
+    "title": "Adolfo Murillo Sotomayor (1838-1899)",
+    "part": "presentacion",
+    "unit": 3,
+    "char_start": 234,
+    "char_end": 374,
+    "sentence": "Cursó estudios de Filosofía y Humanidades en el Instituto Nacional y, en 1856, ingresó a la Facultad de Medicina de la Universidad de Chile.",
+    "level": 0
+   }
+  },
+  {
+   "n": 13,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_fff567cf8b77"
+   ],
+   "notation": "ser alumno {sujeto: José Toribio Medina, de: Rodulfo Amando Philippi, de: Diego Barros Arana, en: Instituto Nacional}, 1865–1869",
+   "sources": [
+    "José Toribio Medina (1852-1930)"
+   ],
+   "sentences": [
+    "En ese establecimiento fue alumno de destacados intelectuales de la época como Rodulfo Philippi y Diego Barros Arana, quienes tuvieron una gran influencia en él."
+   ],
+   "statement": {
+    "id": "s_fff567cf8b77",
+    "tier": "periodo",
+    "predicate": "ser alumno",
+    "predicate_text": "fue alumno de",
+    "canonical": "p_416069634e6b",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_249971f0dd1d",
+      "as": "José Toribio Medina Zavala"
+     },
+     {
+      "role": "de",
+      "entity": "e_0898222dc052",
+      "as": "Rodulfo Philippi"
+     },
+     {
+      "role": "de",
+      "entity": "e_117e071e6f74",
+      "as": "Diego Barros Arana"
+     },
+     {
+      "role": "en",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": "1865/1869",
+     "kind": "period",
+     "start": "1865-01-01",
+     "end": "1869-12-31",
+     "explicit": false
+    },
+    "stem": "José Toribio Medina (1852-1930)",
+    "title": "José Toribio Medina (1852-1930)",
+    "part": "presentacion",
+    "unit": 2,
+    "char_start": 205,
+    "char_end": 366,
+    "sentence": "En ese establecimiento fue alumno de destacados intelectuales de la época como Rodulfo Philippi y Diego Barros Arana, quienes tuvieron una gran influencia en él.",
+    "level": 0
+   }
+  },
+  {
+   "n": 14,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_704de5a7b3ec"
+   ],
+   "notation": "cursar {sujeto: Federico Gana, objeto: «Sus estudios básicos y secundarios», en: Instituto Nacional}, 1867–1890",
+   "sources": [
+    "Federico Gana (1867-1926)"
+   ],
+   "sentences": [
+    "Sus estudios básicos y secundarios los cursó en el Instituto Nacional."
+   ],
+   "statement": {
+    "id": "s_704de5a7b3ec",
+    "tier": "periodo",
+    "predicate": "cursar",
+    "predicate_text": "cursó",
+    "canonical": "p_1d4d6c819a82",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_0e42ce95c5c5",
+      "as": "Federico Gana"
+     },
+     {
+      "role": "objeto",
+      "literal": "Sus estudios básicos y secundarios"
+     },
+     {
+      "role": "en",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": "1867/1890",
+     "kind": "period",
+     "start": "1867-01-01",
+     "end": "1890-12-31",
+     "explicit": false
+    },
+    "stem": "Federico Gana (1867-1926)",
+    "title": "Federico Gana (1867-1926)",
+    "part": "presentacion",
+    "unit": 3,
+    "char_start": 413,
+    "char_end": 483,
+    "sentence": "Sus estudios básicos y secundarios los cursó en el Instituto Nacional.",
+    "level": 0
+   }
+  },
+  {
+   "n": 15,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_78f8b5bb4822"
+   ],
+   "notation": "egresar {sujeto: José Toribio Medina, de: Instituto Nacional, atributo: «con distinciones en latín y literatura»}, 1869",
+   "sources": [
+    "José Toribio Medina (1852-1930)"
+   ],
+   "sentences": [
+    "A los trece años ingresó al curso de Humanidades del Instituto Nacional, donde egresó en 1869 con distinciones en latín y literatura."
+   ],
+   "statement": {
+    "id": "s_78f8b5bb4822",
+    "tier": "periodo",
+    "predicate": "egresar",
+    "predicate_text": "egresó",
+    "canonical": "p_2a543d55c081",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_249971f0dd1d",
+      "as": "José Toribio Medina Zavala"
+     },
+     {
+      "role": "de",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     },
+     {
+      "role": "atributo",
+      "literal": "con distinciones en latín y literatura"
+     }
+    ],
+    "time": {
+     "value": "1869",
+     "kind": "year",
+     "start": "1869-01-01",
+     "end": "1869-12-31",
+     "explicit": true
+    },
+    "stem": "José Toribio Medina (1852-1930)",
+    "title": "José Toribio Medina (1852-1930)",
+    "part": "presentacion",
+    "unit": 1,
+    "char_start": 71,
+    "char_end": 204,
+    "sentence": "A los trece años ingresó al curso de Humanidades del Instituto Nacional, donde egresó en 1869 con distinciones en latín y literatura.",
+    "level": 0
+   }
+  },
+  {
+   "n": 16,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_2e42867dba9c"
+   ],
+   "notation": "recibir el título de bachiller {sujeto: Arturo Prat, de: Instituto Nacional, con: «una distinción especial en filosofía y literatura»}, ago 1871",
+   "sources": [
+    "Arturo Prat Chacón (1848-1879)"
+   ],
+   "sentences": [
+    "Recibió el título de bachiller del Instituto Nacional en agosto de 1871, con una distinción especial en filosofía y literatura."
+   ],
+   "statement": {
+    "id": "s_2e42867dba9c",
+    "tier": "periodo",
+    "predicate": "recibir el título de bachiller",
+    "predicate_text": "Recibió el título de bachiller",
+    "canonical": "p_160f77154ea0",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_05c1dac2f5b3",
+      "as": "Arturo Prat Chacón"
+     },
+     {
+      "role": "de",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     },
+     {
+      "role": "con",
+      "literal": "una distinción especial en filosofía y literatura"
+     }
+    ],
+    "time": {
+     "value": "1871-08",
+     "kind": "year",
+     "start": "1871-08-01",
+     "end": "1871-08-31",
+     "explicit": true
+    },
+    "stem": "Arturo Prat Chacón (1848-1879)",
+    "title": "Arturo Prat Chacón (1848-1879)",
+    "part": "presentacion",
+    "unit": 10,
+    "char_start": 1494,
+    "char_end": 1621,
+    "sentence": "Recibió el título de bachiller del Instituto Nacional en agosto de 1871, con una distinción especial en filosofía y literatura.",
+    "level": 0
+   }
+  },
+  {
+   "n": 17,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_b060e761fa44"
+   ],
+   "notation": "hacer sus estudios secundarios {sujeto: Tomás Guevara, en: Instituto Nacional}, 1875",
+   "sources": [
+    "Tomás Guevara Silva (1865-1935)"
+   ],
+   "sentences": [
+    "Nació en Curicó en 1865, hizo sus estudios de primaria en esa misma ciudad y en 1875 se trasladó a Santiago para hacer sus estudios secundarios en el Instituto Nacional."
+   ],
+   "statement": {
+    "id": "s_b060e761fa44",
+    "tier": "periodo",
+    "predicate": "hacer sus estudios secundarios",
+    "predicate_text": "para hacer sus estudios secundarios",
+    "canonical": "p_1d4d6c819a82",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_c16e0fff00c7",
+      "as": "Tomás Guevara Silva"
+     },
+     {
+      "role": "en",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": "1875",
+     "kind": "year",
+     "start": "1875-01-01",
+     "end": "1875-12-31",
+     "explicit": false
+    },
+    "stem": "Tomás Guevara Silva (1865-1935)",
+    "title": "Tomás Guevara Silva (1865-1935)",
+    "part": "presentacion",
+    "unit": 2,
+    "char_start": 289,
+    "char_end": 458,
+    "sentence": "Nació en Curicó en 1865, hizo sus estudios de primaria en esa misma ciudad y en 1875 se trasladó a Santiago para hacer sus estudios secundarios en el Instituto Nacional.",
+    "level": 0
+   }
+  },
+  {
+   "n": 18,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_2205a7ad92d0"
+   ],
+   "notation": "cursar sus estudios {sujeto: Luis Orrego Luco, en: colegio Británico, en: Instituto Nacional}, 1880",
+   "sources": [
+    "Luis Orrego Luco (1866-1948)"
+   ],
+   "sentences": [
+    "1880\nRegresa a Chile hablando tres lenguas con soltura: francés, alemán e italiano, además de su propio idioma. Cursa sus estudios en el colegio Británico y en el Instituto Nacional"
+   ],
+   "statement": {
+    "id": "s_2205a7ad92d0",
+    "tier": "periodo",
+    "predicate": "cursar sus estudios",
+    "predicate_text": "Cursa sus estudios",
+    "canonical": "p_1d4d6c819a82",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_d57f71d22381",
+      "as": "Luis Orrego Luco"
+     },
+     {
+      "role": "en",
+      "entity": "e_5c63acc467c6",
+      "as": "colegio Británico"
+     },
+     {
+      "role": "en",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": "1880",
+     "kind": "year",
+     "start": "1880-01-01",
+     "end": "1880-12-31",
+     "explicit": true
+    },
+    "stem": "Luis Orrego Luco (1866-1948)",
+    "title": "Luis Orrego Luco (1866-1948)",
+    "part": "cronologia",
+    "unit": 21,
+    "char_start": 246,
+    "char_end": 427,
+    "sentence": "1880\nRegresa a Chile hablando tres lenguas con soltura: francés, alemán e italiano, además de su propio idioma. Cursa sus estudios en el colegio Británico y en el Instituto Nacional",
+    "level": 0
+   }
+  },
+  {
+   "n": 19,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_2e2bc85dda23"
+   ],
+   "notation": "realizar sus estudios secundarios {sujeto: Fernando Vives Solar, en: Instituto Nacional}, 1885–1896",
+   "sources": [
+    "Fernando Vives Solar (1871-1935)"
+   ],
+   "sentences": [
+    "Realizó sus estudios secundarios en el Instituto Nacional, ingresando posteriormente a la Facultad de Derecho de la Universidad de Chile, que más tarde dejó para incorporarse a la Facultad de Derecho de la Universidad Católica."
+   ],
+   "statement": {
+    "id": "s_2e2bc85dda23",
+    "tier": "periodo",
+    "predicate": "realizar sus estudios secundarios",
+    "predicate_text": "Realizó sus estudios secundarios",
+    "canonical": "p_1d4d6c819a82",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_a19bd040241d",
+      "as": "Fernando Vives Solar"
+     },
+     {
+      "role": "en",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": "1885/1896",
+     "kind": "period",
+     "start": "1885-01-01",
+     "end": "1896-12-31",
+     "explicit": false
+    },
+    "stem": "Fernando Vives Solar (1871-1935)",
+    "title": "Fernando Vives Solar (1871-1935)",
+    "part": "presentacion",
+    "unit": 8,
+    "char_start": 1055,
+    "char_end": 1282,
+    "sentence": "Realizó sus estudios secundarios en el Instituto Nacional, ingresando posteriormente a la Facultad de Derecho de la Universidad de Chile, que más tarde dejó para incorporarse a la Facultad de Derecho de la Universidad Católica.",
+    "level": 0
+   }
+  },
+  {
+   "n": 20,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_9ffc2c649500"
+   ],
+   "notation": "estudiar {sujeto: Manuel Magallanes Moure, en: Instituto Nacional}, 1888",
+   "sources": [
+    "Manuel Magallanes Moure (1878-1924)"
+   ],
+   "sentences": [
+    "1888\nA la edad de diez años se traslada junto a su madre a Santiago. Estudia en el Instituto Nacional"
+   ],
+   "statement": {
+    "id": "s_9ffc2c649500",
+    "tier": "periodo",
+    "predicate": "estudiar",
+    "predicate_text": "Estudia",
+    "canonical": "p_1d4d6c819a82",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_f2e1dd0f9d9e",
+      "as": "Manuel Magallanes Moure"
+     },
+     {
+      "role": "en",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": "1888",
+     "kind": "year",
+     "start": "1888-01-01",
+     "end": "1888-12-31",
+     "explicit": true
+    },
+    "stem": "Manuel Magallanes Moure (1878-1924)",
+    "title": "Manuel Magallanes Moure (1878-1924)",
+    "part": "cronologia",
+    "unit": 16,
+    "char_start": 114,
+    "char_end": 215,
+    "sentence": "1888\nA la edad de diez años se traslada junto a su madre a Santiago. Estudia en el Instituto Nacional",
+    "level": 0
+   }
+  },
+  {
+   "n": 21,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_cea0aa42e135",
+    "s_c9b95e687851"
+   ],
+   "notation": "estudiar {sujeto: Francisco Contreras, en: Instituto Nacional}, 1890",
+   "sources": [
+    "Francisco Contreras (1877-1933)"
+   ],
+   "sentences": [
+    "Muy joven partió a Santiago enviado por su padre para estudiar en el Instituto Nacional.",
+    "1890\nSu padre lo envía a Santiago para que estudie en el Instituto Nacional"
+   ],
+   "statement": {
+    "id": "s_cea0aa42e135",
+    "tier": "periodo",
+    "predicate": "estudiar",
+    "predicate_text": "para estudiar",
+    "canonical": "p_1d4d6c819a82",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_a56e64a68d4f",
+      "as": "Francisco Contreras Valenzuela"
+     },
+     {
+      "role": "en",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": "1890",
+     "kind": "year",
+     "start": "1890-01-01",
+     "end": "1890-12-31",
+     "explicit": false
+    },
+    "stem": "Francisco Contreras (1877-1933)",
+    "title": "Francisco Contreras (1877-1933)",
+    "part": "presentacion",
+    "unit": 1,
+    "char_start": 107,
+    "char_end": 195,
+    "sentence": "Muy joven partió a Santiago enviado por su padre para estudiar en el Instituto Nacional.",
+    "level": 0
+   }
+  },
+  {
+   "n": 22,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_abdd9894b946"
+   ],
+   "notation": "cursar {sujeto: Carlos Dorlhiac Sabourin, objeto: «clases de Dibujo Natural», en: Instituto Nacional}, 1893–1896",
+   "sources": [
+    "Carlos Dorlhiac Sabourin (1880-1973)"
+   ],
+   "sentences": [
+    "Carlos Dorlhiac, debido a las circunstancias económicas familiares, no pudo iniciar sus estudios sino hasta el año 1893, cuando ingresó al colegio francés de Santiago L. Berger y, posteriormente, al Instituto Nacional, donde cursó clases de Dibujo Natural."
+   ],
+   "statement": {
+    "id": "s_abdd9894b946",
+    "tier": "periodo",
+    "predicate": "cursar",
+    "predicate_text": "cursó",
+    "canonical": "p_1d4d6c819a82",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_3a75f3f164fe",
+      "as": "Carlos Dorlhiac Sabourin"
+     },
+     {
+      "role": "objeto",
+      "literal": "clases de Dibujo Natural"
+     },
+     {
+      "role": "en",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": "1893/1896",
+     "kind": "period",
+     "start": "1893-01-01",
+     "end": "1896-12-31",
+     "explicit": false
+    },
+    "stem": "Carlos Dorlhiac Sabourin (1880-1973)",
+    "title": "Carlos Dorlhiac Sabourin (1880-1973)",
+    "part": "presentacion",
+    "unit": 3,
+    "char_start": 434,
+    "char_end": 690,
+    "sentence": "Carlos Dorlhiac, debido a las circunstancias económicas familiares, no pudo iniciar sus estudios sino hasta el año 1893, cuando ingresó al colegio francés de Santiago L. Berger y, posteriormente, al Instituto Nacional, donde cursó clases de Dibujo Natural.",
+    "level": 0
+   }
+  },
+  {
+   "n": 23,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_acfccf484fd3"
+   ],
+   "notation": "continuar la enseñanza secundaria {sujeto: Jorge González Bastías, en: Instituto Nacional}, 1898",
+   "sources": [
+    "Jorge González Bastías (1879-1950)"
+   ],
+   "sentences": [
+    "Sus estudios básicos los realizó en el Liceo de Hombres de Talca y en 1898 viajó a Santiago para continuar la enseñanza secundaria en el Instituto Nacional."
+   ],
+   "statement": {
+    "id": "s_acfccf484fd3",
+    "tier": "periodo",
+    "predicate": "continuar la enseñanza secundaria",
+    "predicate_text": "para continuar la enseñanza secundaria",
+    "canonical": "p_1d4d6c819a82",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_2eae596e4619",
+      "as": "Jorge Arturo González Bastías"
+     },
+     {
+      "role": "en",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": "1898",
+     "kind": "year",
+     "start": "1898-01-01",
+     "end": "1898-12-31",
+     "explicit": true
+    },
+    "stem": "Jorge González Bastías (1879-1950)",
+    "title": "Jorge González Bastías (1879-1950)",
+    "part": "presentacion",
+    "unit": 5,
+    "char_start": 1769,
+    "char_end": 1925,
+    "sentence": "Sus estudios básicos los realizó en el Liceo de Hombres de Talca y en 1898 viajó a Santiago para continuar la enseñanza secundaria en el Instituto Nacional.",
+    "level": 0
+   }
+  },
+  {
+   "n": 24,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_110340285a8a"
+   ],
+   "notation": "terminar sus estudios {sujeto: Jorge González Bastías, en: Instituto Nacional}, 1898",
+   "sources": [
+    "Jorge González Bastías (1879-1950)"
+   ],
+   "sentences": [
+    "1898\nJorge González se traslada a Santiago a terminar sus estudios de Humanidades en el Instituto Nacional."
+   ],
+   "statement": {
+    "id": "s_110340285a8a",
+    "tier": "periodo",
+    "predicate": "terminar sus estudios",
+    "predicate_text": "a terminar sus estudios de Humanidades",
+    "canonical": "p_a6ed10c2ed6e",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_2eae596e4619",
+      "as": "Jorge Arturo González Bastías"
+     },
+     {
+      "role": "en",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": "1898",
+     "kind": "year",
+     "start": "1898-01-01",
+     "end": "1898-12-31",
+     "explicit": true
+    },
+    "stem": "Jorge González Bastías (1879-1950)",
+    "title": "Jorge González Bastías (1879-1950)",
+    "part": "cronologia",
+    "unit": 33,
+    "char_start": 171,
+    "char_end": 278,
+    "sentence": "1898\nJorge González se traslada a Santiago a terminar sus estudios de Humanidades en el Instituto Nacional.",
+    "level": 0
+   }
+  },
+  {
+   "n": 25,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_4072f366d8d9"
+   ],
+   "notation": "estudiar {sujeto: Fernando Santiván, en: Instituto Nacional, en: Escuela de Artes y Oficios}, 1899–1905",
+   "sources": [
+    "Fernando Santiván (1886-1973)"
+   ],
+   "sentences": [
+    "En la capital estudió en el Instituto Nacional y en la Escuela de Artes y Oficios, de la que fue expulsado por dirigir una huelga estudiantil."
+   ],
+   "statement": {
+    "id": "s_4072f366d8d9",
+    "tier": "periodo",
+    "predicate": "estudiar",
+    "predicate_text": "estudió",
+    "canonical": "p_1d4d6c819a82",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_efba7a0ac184",
+      "as": "Fernando Santiván"
+     },
+     {
+      "role": "en",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     },
+     {
+      "role": "en",
+      "entity": "e_51a6634af5f6",
+      "as": "Escuela de Artes y Oficios"
+     }
+    ],
+    "time": {
+     "value": "1899/1905",
+     "kind": "period",
+     "start": "1899-01-01",
+     "end": "1905-12-31",
+     "explicit": false
+    },
+    "stem": "Fernando Santiván (1886-1973)",
+    "title": "Fernando Santiván (1886-1973)",
+    "part": "presentacion",
+    "unit": 2,
+    "char_start": 182,
+    "char_end": 324,
+    "sentence": "En la capital estudió en el Instituto Nacional y en la Escuela de Artes y Oficios, de la que fue expulsado por dirigir una huelga estudiantil.",
+    "level": 0
+   }
+  },
+  {
+   "n": 26,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_28def8cb0121"
+   ],
+   "notation": "estudiar {sujeto: Pedro Prado, en: Instituto Nacional}, 1902",
+   "sources": [
+    "Pedro Prado Calvo (1886-1952)"
+   ],
+   "sentences": [
+    "1902\nEstudia en el Instituto Nacional y, posteriormente, Arquitectura en el anexo de la Escuela de Ingeniería."
+   ],
+   "statement": {
+    "id": "s_28def8cb0121",
+    "tier": "periodo",
+    "predicate": "estudiar",
+    "predicate_text": "Estudia",
+    "canonical": "p_1d4d6c819a82",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_0ba8d81380c3",
+      "as": "Pedro Prado Calvo"
+     },
+     {
+      "role": "en",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": "1902",
+     "kind": "year",
+     "start": "1902-01-01",
+     "end": "1902-12-31",
+     "explicit": true
+    },
+    "stem": "Pedro Prado Calvo (1886-1952)",
+    "title": "Pedro Prado Calvo (1886-1952)",
+    "part": "cronologia",
+    "unit": 21,
+    "char_start": 102,
+    "char_end": 212,
+    "sentence": "1902\nEstudia en el Instituto Nacional y, posteriormente, Arquitectura en el anexo de la Escuela de Ingeniería.",
+    "level": 0
+   }
+  },
+  {
+   "n": 27,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_1f9e53d8479f"
+   ],
+   "notation": "recibirse {sujeto: Julio Bertrand Vidal, de: «bachiller», en: Instituto Nacional}, 1906",
+   "sources": [
+    "Julio Bertrand Vidal (1888-1918)"
+   ],
+   "sentences": [
+    "Durante su juventud se trasladó a la ciudad de Santiago, donde se recibió de bachiller en el Instituto Nacional en 1906, dirigido en ese entonces por Diego Barros Arana, amigo muy cercano de su padre."
+   ],
+   "statement": {
+    "id": "s_1f9e53d8479f",
+    "tier": "periodo",
+    "predicate": "recibirse",
+    "predicate_text": "se recibió",
+    "canonical": "p_160f77154ea0",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_d2bc314b9f73",
+      "as": "Julio Bertrand Vidal"
+     },
+     {
+      "role": "de",
+      "literal": "bachiller"
+     },
+     {
+      "role": "en",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": "1906",
+     "kind": "year",
+     "start": "1906-01-01",
+     "end": "1906-12-31",
+     "explicit": true
+    },
+    "stem": "Julio Bertrand Vidal (1888-1918)",
+    "title": "Julio Bertrand Vidal (1888-1918)",
+    "part": "presentacion",
+    "unit": 1,
+    "char_start": 169,
+    "char_end": 369,
+    "sentence": "Durante su juventud se trasladó a la ciudad de Santiago, donde se recibió de bachiller en el Instituto Nacional en 1906, dirigido en ese entonces por Diego Barros Arana, amigo muy cercano de su padre.",
+    "level": 0
+   }
+  },
+  {
+   "n": 28,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_651d14c81a7a"
+   ],
+   "notation": "estudiar {sujeto: Sady Zañartu, en: Internado Nacional Barros Arana, en: Instituto de Aplicación, en: Instituto Nacional}, 1906",
+   "sources": [
+    "Sady Zañartu Bustos (1893-1983)"
+   ],
+   "sentences": [
+    "1906\nViaja a Santiago y estudia en el Internado Nacional, Instituto de Aplicación e Instituto Nacional"
+   ],
+   "statement": {
+    "id": "s_651d14c81a7a",
+    "tier": "periodo",
+    "predicate": "estudiar",
+    "predicate_text": "estudia",
+    "canonical": "p_1d4d6c819a82",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_699ded48729d",
+      "as": "Sady Zañartu"
+     },
+     {
+      "role": "en",
+      "entity": "e_980a93c3a140",
+      "as": "Internado Nacional Barros Arana"
+     },
+     {
+      "role": "en",
+      "entity": "e_f5322c8d5f37",
+      "as": "Instituto de Aplicación"
+     },
+     {
+      "role": "en",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": "1906",
+     "kind": "year",
+     "start": "1906-01-01",
+     "end": "1906-12-31",
+     "explicit": true
+    },
+    "stem": "Sady Zañartu Bustos (1893-1983)",
+    "title": "Sady Zañartu Bustos (1893-1983)",
+    "part": "cronologia",
+    "unit": 23,
+    "char_start": 48,
+    "char_end": 150,
+    "sentence": "1906\nViaja a Santiago y estudia en el Internado Nacional, Instituto de Aplicación e Instituto Nacional",
+    "level": 0
+   }
+  },
+  {
+   "n": 29,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_d93df357edd0"
+   ],
+   "notation": "ingresar a estudiar {sujeto: Arturo Aldunate Phillips, a: Instituto Nacional}, 1907",
+   "sources": [
+    "Arturo Aldunate Phillips (1902-1985)"
+   ],
+   "sentences": [
+    "1907\nIngresa a estudiar al Instituto Nacional"
+   ],
+   "statement": {
+    "id": "s_d93df357edd0",
+    "tier": "periodo",
+    "predicate": "ingresar a estudiar",
+    "predicate_text": "Ingresa a estudiar",
+    "canonical": "p_ea9671cbbbd2",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_81d244e7acd9",
+      "as": "Arturo Aldunate Phillips"
+     },
+     {
+      "role": "a",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": "1907",
+     "kind": "year",
+     "start": "1907-01-01",
+     "end": "1907-12-31",
+     "explicit": true
+    },
+    "stem": "Arturo Aldunate Phillips (1902-1985)",
+    "title": "Arturo Aldunate Phillips (1902-1985)",
+    "part": "cronologia",
+    "unit": 27,
+    "char_start": 62,
+    "char_end": 107,
+    "sentence": "1907\nIngresa a estudiar al Instituto Nacional",
+    "level": 0
+   }
+  },
+  {
+   "n": 30,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_bae1037c6fb3"
+   ],
+   "notation": "cursar {sujeto: Luis Durand, objeto: «los dos primeros años de Humanidades», en: Instituto Nacional}, 1913",
+   "sources": [
+    "Luis Durand (1895-1954)"
+   ],
+   "sentences": [
+    "1913\nCursó los dos primeros años de Humanidades en el Instituto Nacional, cuya biblioteca debió frecuentar más que sus aulas"
+   ],
+   "statement": {
+    "id": "s_bae1037c6fb3",
+    "tier": "periodo",
+    "predicate": "cursar",
+    "predicate_text": "Cursó",
+    "canonical": "p_1d4d6c819a82",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_8faeedac5ea8",
+      "as": "Luis Durand"
+     },
+     {
+      "role": "objeto",
+      "literal": "los dos primeros años de Humanidades"
+     },
+     {
+      "role": "en",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": "1913",
+     "kind": "year",
+     "start": "1913-01-01",
+     "end": "1913-12-31",
+     "explicit": true
+    },
+    "stem": "Luis Durand (1895-1954)",
+    "title": "Luis Durand (1895-1954)",
+    "part": "cronologia",
+    "unit": 24,
+    "char_start": 47,
+    "char_end": 171,
+    "sentence": "1913\nCursó los dos primeros años de Humanidades en el Instituto Nacional, cuya biblioteca debió frecuentar más que sus aulas",
+    "level": 0
+   }
+  },
+  {
+   "n": 31,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_bbb281525dd1"
+   ],
+   "notation": "estudiar {sujeto: Fernando Alegría, en: Instituto Nacional}, 1918–1945",
+   "sources": [
+    "Fernando Alegría (1918-2005)"
+   ],
+   "sentences": [
+    "Estudió en el Instituto Nacional, se tituló de profesor de castellano y filosofía en el Instituto Pedagógico de la Universidad de Chile y se doctoró en la Universidad de California."
+   ],
+   "statement": {
+    "id": "s_bbb281525dd1",
+    "tier": "periodo",
+    "predicate": "estudiar",
+    "predicate_text": "Estudió",
+    "canonical": "p_1d4d6c819a82",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_c845219ce952",
+      "as": "Fernando Alegría"
+     },
+     {
+      "role": "en",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": "1918/1945",
+     "kind": "period",
+     "start": "1918-01-01",
+     "end": "1945-12-31",
+     "explicit": false
+    },
+    "stem": "Fernando Alegría (1918-2005)",
+    "title": "Fernando Alegría (1918-2005)",
+    "part": "presentacion",
+    "unit": 1,
+    "char_start": 101,
+    "char_end": 282,
+    "sentence": "Estudió en el Instituto Nacional, se tituló de profesor de castellano y filosofía en el Instituto Pedagógico de la Universidad de Chile y se doctoró en la Universidad de California.",
+    "level": 0
+   }
+  },
+  {
+   "n": 32,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_e09ee5da9dce"
+   ],
+   "notation": "proseguir sus estudios de humanidades {sujeto: Julio Barrenechea, en: Instituto Nacional}, 1919",
+   "sources": [
+    "Julio Barrenechea (1910-1979)"
+   ],
+   "sentences": [
+    "Luego de cursar las preparatorias en la escuela anexa al Liceo de Aplicación, prosiguió sus estudios de humanidades en el Instituto Nacional, donde fue su profesor de castellano, el poeta Samuel Lillo, quien descubrió su vocación poética."
+   ],
+   "statement": {
+    "id": "s_e09ee5da9dce",
+    "tier": "periodo",
+    "predicate": "proseguir sus estudios de humanidades",
+    "predicate_text": "prosiguió sus estudios de humanidades",
+    "canonical": "p_1d4d6c819a82",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_5a46143c8f08",
+      "as": "Julio Barrenechea"
+     },
+     {
+      "role": "en",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": "1919",
+     "kind": "year",
+     "start": "1919-01-01",
+     "end": "1919-12-31",
+     "explicit": false
+    },
+    "stem": "Julio Barrenechea (1910-1979)",
+    "title": "Julio Barrenechea (1910-1979)",
+    "part": "presentacion",
+    "unit": 1,
+    "char_start": 166,
+    "char_end": 404,
+    "sentence": "Luego de cursar las preparatorias en la escuela anexa al Liceo de Aplicación, prosiguió sus estudios de humanidades en el Instituto Nacional, donde fue su profesor de castellano, el poeta Samuel Lillo, quien descubrió su vocación poética.",
+    "level": 0
+   }
+  },
+  {
+   "n": 33,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_3d85310c42a9"
+   ],
+   "notation": "comenzar sus estudios {sujeto: Joaquín Luco Valenzuela, en: Instituto Nacional}, 1921",
+   "sources": [
+    "Joaquín Luco Valenzuela (1913-2002)"
+   ],
+   "sentences": [
+    "1921\nComienza sus estudios en el Instituto Nacional."
+   ],
+   "statement": {
+    "id": "s_3d85310c42a9",
+    "tier": "periodo",
+    "predicate": "comenzar sus estudios",
+    "predicate_text": "Comienza sus estudios",
+    "canonical": "p_7daada202ff0",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_2a6a0b9cf018",
+      "as": "Joaquín Luco Valenzuela"
+     },
+     {
+      "role": "en",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": "1921",
+     "kind": "year",
+     "start": "1921-01-01",
+     "end": "1921-12-31",
+     "explicit": true
+    },
+    "stem": "Joaquín Luco Valenzuela (1913-2002)",
+    "title": "Joaquín Luco Valenzuela (1913-2002)",
+    "part": "cronologia",
+    "unit": 17,
+    "char_start": 39,
+    "char_end": 91,
+    "sentence": "1921\nComienza sus estudios en el Instituto Nacional.",
+    "level": 0
+   }
+  },
+  {
+   "n": 34,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_7528ad4dea32"
+   ],
+   "notation": "estudiar {sujeto: Miguel Arteche, en: Liceo de Los Ángeles, en: Instituto Nacional}, 1926–1947",
+   "sources": [
+    "Miguel Arteche (1926-2012)"
+   ],
+   "sentences": [
+    "Estudió en el Liceo de Los Ángeles y en el Instituto Nacional de Santiago."
+   ],
+   "statement": {
+    "id": "s_7528ad4dea32",
+    "tier": "periodo",
+    "predicate": "estudiar",
+    "predicate_text": "Estudió",
+    "canonical": "p_1d4d6c819a82",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_20dbf182abb4",
+      "as": "Miguel Arteche"
+     },
+     {
+      "role": "en",
+      "entity": "e_be70b1ca6b5e",
+      "as": "Liceo de Los Ángeles"
+     },
+     {
+      "role": "en",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional de Santiago"
+     }
+    ],
+    "time": {
+     "value": "1926/1947",
+     "kind": "period",
+     "start": "1926-01-01",
+     "end": "1947-12-31",
+     "explicit": false
+    },
+    "stem": "Miguel Arteche (1926-2012)",
+    "title": "Miguel Arteche (1926-2012)",
+    "part": "presentacion",
+    "unit": 1,
+    "char_start": 63,
+    "char_end": 137,
+    "sentence": "Estudió en el Liceo de Los Ángeles y en el Instituto Nacional de Santiago.",
+    "level": 0
+   }
+  },
+  {
+   "n": 35,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_c5e07eb434c4"
+   ],
+   "notation": "estudiar {sujeto: Guillermo Atías, en: Instituto Nacional}, 1930",
+   "sources": [
+    "Guillermo Atías Martín (1917 -1979)"
+   ],
+   "sentences": [
+    "1930\nLlega a Santiago a estudiar en el Instituto Nacional."
+   ],
+   "statement": {
+    "id": "s_c5e07eb434c4",
+    "tier": "periodo",
+    "predicate": "estudiar",
+    "predicate_text": "a estudiar",
+    "canonical": "p_1d4d6c819a82",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_b7b24634a37c",
+      "as": "Guillermo Atías"
+     },
+     {
+      "role": "en",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": "1930",
+     "kind": "year",
+     "start": "1930-01-01",
+     "end": "1930-12-31",
+     "explicit": true
+    },
+    "stem": "Guillermo Atías Martín (1917 -1979)",
+    "title": "Guillermo Atías Martín (1917 -1979)",
+    "part": "cronologia",
+    "unit": 23,
+    "char_start": 67,
+    "char_end": 125,
+    "sentence": "1930\nLlega a Santiago a estudiar en el Instituto Nacional.",
+    "level": 0
+   }
+  },
+  {
+   "n": 36,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_6b1e44fb5659"
+   ],
+   "notation": "estudiar {sujeto: Guillermo Atías, en: Instituto Nacional}, desde 1930",
+   "sources": [
+    "Guillermo Atías Martín (1917 -1979)"
+   ],
+   "sentences": [
+    "Guillermo Atías nació el 6 de febrero de 1917 en la ciudad de Ovalle, viajó a Santiago en 1930 donde estudió en el Instituto Nacional para, luego de cursar la carrera de Leyes, titularse de abogado."
+   ],
+   "statement": {
+    "id": "s_6b1e44fb5659",
+    "tier": "periodo",
+    "predicate": "estudiar",
+    "predicate_text": "estudió",
+    "canonical": "p_1d4d6c819a82",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_b7b24634a37c",
+      "as": "Guillermo Atías"
+     },
+     {
+      "role": "en",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": "1930/..",
+     "kind": "period",
+     "start": "1930-01-01",
+     "end": null,
+     "explicit": false
+    },
+    "stem": "Guillermo Atías Martín (1917 -1979)",
+    "title": "Guillermo Atías Martín (1917 -1979)",
+    "part": "presentacion",
+    "unit": 5,
+    "char_start": 1269,
+    "char_end": 1467,
+    "sentence": "Guillermo Atías nació el 6 de febrero de 1917 en la ciudad de Ovalle, viajó a Santiago en 1930 donde estudió en el Instituto Nacional para, luego de cursar la carrera de Leyes, titularse de abogado.",
+    "level": 0
+   }
+  },
+  {
+   "n": 37,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_f6856303e02f"
+   ],
+   "notation": "iniciar sus estudios {sujeto: José Miguel Varas, en: Instituto Nacional}, 1934",
+   "sources": [
+    "José Miguel Varas Morel (1928-2011)"
+   ],
+   "sentences": [
+    "1934\nInicia sus estudios en el Instituto Nacional de Santiago. Cursa sólo cuarto de humanidades en el Liceo de Hombres de Punta Arenas"
+   ],
+   "statement": {
+    "id": "s_f6856303e02f",
+    "tier": "periodo",
+    "predicate": "iniciar sus estudios",
+    "predicate_text": "Inicia sus estudios",
+    "canonical": "p_7daada202ff0",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_764a709997a6",
+      "as": "José Miguel Varas Morel"
+     },
+     {
+      "role": "en",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": "1934",
+     "kind": "year",
+     "start": "1934-01-01",
+     "end": "1934-12-31",
+     "explicit": true
+    },
+    "stem": "José Miguel Varas Morel (1928-2011)",
+    "title": "José Miguel Varas Morel (1928-2011)",
+    "part": "cronologia",
+    "unit": 26,
+    "char_start": 104,
+    "char_end": 238,
+    "sentence": "1934\nInicia sus estudios en el Instituto Nacional de Santiago. Cursa sólo cuarto de humanidades en el Liceo de Hombres de Punta Arenas",
+    "level": 0
+   }
+  },
+  {
+   "n": 38,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_f0c630e3e6f0"
+   ],
+   "notation": "ser alumno {sujeto: José Miguel Varas, de: Instituto Nacional}, 1941",
+   "sources": [
+    "José Miguel Varas Morel (1928-2011)"
+   ],
+   "sentences": [
+    "Varas comenzó a escribir a los 13 años de edad, cuando era alumno del Instituto Nacional."
+   ],
+   "statement": {
+    "id": "s_f0c630e3e6f0",
+    "tier": "periodo",
+    "predicate": "ser alumno",
+    "predicate_text": "era alumno",
+    "canonical": "p_416069634e6b",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_764a709997a6",
+      "as": "José Miguel Varas Morel"
+     },
+     {
+      "role": "de",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": "1941",
+     "kind": "year",
+     "start": "1941-01-01",
+     "end": "1941-12-31",
+     "explicit": false
+    },
+    "stem": "José Miguel Varas Morel (1928-2011)",
+    "title": "José Miguel Varas Morel (1928-2011)",
+    "part": "presentacion",
+    "unit": 2,
+    "char_start": 478,
+    "char_end": 567,
+    "sentence": "Varas comenzó a escribir a los 13 años de edad, cuando era alumno del Instituto Nacional.",
+    "level": 0
+   }
+  },
+  {
+   "n": 39,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_299545a1761c"
+   ],
+   "notation": "formarse {sujeto: Manuel Silva Acevedo, en: Instituto Nacional}, 1942–1959",
+   "sources": [
+    "Manuel Silva Acevedo (1942-)"
+   ],
+   "sentences": [
+    "Nació en Santiago en el año 1942, se formó en el Instituto Nacional y fue presidente de la Academia de Letras de esta entidad en 1959."
+   ],
+   "statement": {
+    "id": "s_299545a1761c",
+    "tier": "periodo",
+    "predicate": "formarse",
+    "predicate_text": "se formó",
+    "canonical": "p_553efa70caa7",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_00f8dbef07f5",
+      "as": "Manuel Silva Acevedo"
+     },
+     {
+      "role": "en",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": "1942/1959",
+     "kind": "period",
+     "start": "1942-01-01",
+     "end": "1959-12-31",
+     "explicit": false
+    },
+    "stem": "Manuel Silva Acevedo (1942-)",
+    "title": "Manuel Silva Acevedo (1942-)",
+    "part": "presentacion",
+    "unit": 0,
+    "char_start": 0,
+    "char_end": 134,
+    "sentence": "Nació en Santiago en el año 1942, se formó en el Instituto Nacional y fue presidente de la Academia de Letras de esta entidad en 1959.",
+    "level": 0
+   }
+  },
+  {
+   "n": 40,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_f4b3a2d1a622"
+   ],
+   "notation": "graduarse {sujeto: Jorge Guzmán, de: Instituto Nacional}, 1958",
+   "sources": [
+    "Jorge Guzmán (1930-2024)"
+   ],
+   "sentences": [
+    "Tras graduarse del Instituto Nacional ingresó a estudiar Pedagogía en Castellano en la Universidad de Chile y más tarde realizó un doctorado en Filología Románica en la Universidad de Iowa, Estados Unidos."
+   ],
+   "statement": {
+    "id": "s_f4b3a2d1a622",
+    "tier": "periodo",
+    "predicate": "graduarse",
+    "predicate_text": "graduarse",
+    "canonical": "p_2a543d55c081",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_49327102f5c4",
+      "as": "Jorge Guzmán"
+     },
+     {
+      "role": "de",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": "1958",
+     "kind": "year",
+     "start": "1958-01-01",
+     "end": "1958-12-31",
+     "explicit": false
+    },
+    "stem": "Jorge Guzmán (1930-2024)",
+    "title": "Jorge Guzmán (1930-2024)",
+    "part": "presentacion",
+    "unit": 5,
+    "char_start": 656,
+    "char_end": 861,
+    "sentence": "Tras graduarse del Instituto Nacional ingresó a estudiar Pedagogía en Castellano en la Universidad de Chile y más tarde realizó un doctorado en Filología Románica en la Universidad de Iowa, Estados Unidos.",
+    "level": 0
+   }
+  },
+  {
+   "n": 41,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_be2425df83b8"
+   ],
+   "notation": "estudiar {sujeto: Carlos Silva Vildósola, en: Academia Tomás de Aquino del Colegio San Ignacio, en: Instituto Nacional}",
+   "sources": [
+    "Carlos Silva Vildósola (1870-1939)"
+   ],
+   "sentences": [
+    "Su infancia se desarrolló en Chillán y Concepción hasta que viajó a Santiago para estudiar bajo la tutela de los jesuitas en la Academia Tomás de Aquino del Colegio San Ignacio y en el Instituto Nacional, lugar en que fue discípulo de Diego Barros Arana."
+   ],
+   "statement": {
+    "id": "s_be2425df83b8",
+    "tier": "sinfecha",
+    "predicate": "estudiar",
+    "predicate_text": "estudiar",
+    "canonical": "p_1d4d6c819a82",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_26bb6acea49a",
+      "as": "Carlos Silva Vildósola"
+     },
+     {
+      "role": "en",
+      "entity": "e_36f526563eaf",
+      "as": "Academia Tomás de Aquino del Colegio San Ignacio"
+     },
+     {
+      "role": "en",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": null,
+     "kind": "unknown",
+     "start": null,
+     "end": null,
+     "explicit": false
+    },
+    "stem": "Carlos Silva Vildósola (1870-1939)",
+    "title": "Carlos Silva Vildósola (1870-1939)",
+    "part": "presentacion",
+    "unit": 2,
+    "char_start": 407,
+    "char_end": 661,
+    "sentence": "Su infancia se desarrolló en Chillán y Concepción hasta que viajó a Santiago para estudiar bajo la tutela de los jesuitas en la Academia Tomás de Aquino del Colegio San Ignacio y en el Instituto Nacional, lugar en que fue discípulo de Diego Barros Arana.",
+    "level": 0
+   }
+  },
+  {
+   "n": 42,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_7cf863b7aaa8"
+   ],
+   "notation": "realizar sus estudios primarios {sujeto: Eugenio Pereira Salas, en: Colegio La Salle, en: Instituto Nacional}",
+   "sources": [
+    "Eugenio Pereira Salas (1904-1979)"
+   ],
+   "sentences": [
+    "Hijo de una familia de clase media, realizó sus estudios primarios en el Colegio La Salle y luego en el Instituto Nacional."
+   ],
+   "statement": {
+    "id": "s_7cf863b7aaa8",
+    "tier": "sinfecha",
+    "predicate": "realizar sus estudios primarios",
+    "predicate_text": "realizó sus estudios primarios",
+    "canonical": "p_1d4d6c819a82",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_5b5a4c27048b",
+      "as": "Eugenio Pereira Salas"
+     },
+     {
+      "role": "en",
+      "entity": "e_49cc1badc85b",
+      "as": "Colegio La Salle"
+     },
+     {
+      "role": "en",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": null,
+     "kind": "unknown",
+     "start": null,
+     "end": null,
+     "explicit": false
+    },
+    "stem": "Eugenio Pereira Salas (1904-1979)",
+    "title": "Eugenio Pereira Salas (1904-1979)",
+    "part": "presentacion",
+    "unit": 1,
+    "char_start": 63,
+    "char_end": 186,
+    "sentence": "Hijo de una familia de clase media, realizó sus estudios primarios en el Colegio La Salle y luego en el Instituto Nacional.",
+    "level": 0
+   }
+  },
+  {
+   "n": 43,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_6184e8a88195"
+   ],
+   "notation": "realizar sus estudios secundarios {sujeto: Fanor Velasco, en: Instituto Nacional}",
+   "sources": [
+    "Fanor Velasco Salamó (1843-1907)"
+   ],
+   "sentences": [
+    "Realizó sus estudios secundarios en el Instituto Nacional, lugar en el que mostró interés por las letras, publicando periódicos escolares manuscritos."
+   ],
+   "statement": {
+    "id": "s_6184e8a88195",
+    "tier": "sinfecha",
+    "predicate": "realizar sus estudios secundarios",
+    "predicate_text": "Realizó sus estudios secundarios",
+    "canonical": "p_1d4d6c819a82",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_cb922274dcff",
+      "as": "Fanor Velasco Salamó"
+     },
+     {
+      "role": "en",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": null,
+     "kind": "unknown",
+     "start": null,
+     "end": null,
+     "explicit": false
+    },
+    "stem": "Fanor Velasco Salamó (1843-1907)",
+    "title": "Fanor Velasco Salamó (1843-1907)",
+    "part": "presentacion",
+    "unit": 2,
+    "char_start": 220,
+    "char_end": 370,
+    "sentence": "Realizó sus estudios secundarios en el Instituto Nacional, lugar en el que mostró interés por las letras, publicando periódicos escolares manuscritos.",
+    "level": 0
+   }
+  },
+  {
+   "n": 44,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_53e9ac78eaf8"
+   ],
+   "notation": "recibirse {sujeto: Federico Errázuriz Echaurren, de: «bachiller», en: Instituto Nacional}",
+   "sources": [
+    "Federico Errázuriz Echaurren (1850-1901)"
+   ],
+   "sentences": [
+    "Sus estudios primarios los inició en el colegio San Ignacio, terminando sus humanidades en el Instituto Nacional, donde se recibió de bachiller."
+   ],
+   "statement": {
+    "id": "s_53e9ac78eaf8",
+    "tier": "sinfecha",
+    "predicate": "recibirse",
+    "predicate_text": "se recibió",
+    "canonical": "p_160f77154ea0",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_67a4c8e35fa7",
+      "as": "Federico Errázuriz Echaurren"
+     },
+     {
+      "role": "de",
+      "literal": "bachiller"
+     },
+     {
+      "role": "en",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": null,
+     "kind": "unknown",
+     "start": null,
+     "end": null,
+     "explicit": false
+    },
+    "stem": "Federico Errázuriz Echaurren (1850-1901)",
+    "title": "Federico Errázuriz Echaurren (1850-1901)",
+    "part": "presentacion",
+    "unit": 4,
+    "char_start": 868,
+    "char_end": 1012,
+    "sentence": "Sus estudios primarios los inició en el colegio San Ignacio, terminando sus humanidades en el Instituto Nacional, donde se recibió de bachiller.",
+    "level": 0
+   }
+  },
+  {
+   "n": 45,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_a78b7caf2166"
+   ],
+   "notation": "ser alumno {sujeto: Germán Riesco, de: Seminario de Santiago, de: Instituto Nacional}",
+   "sources": [
+    "Germán Riesco Errázuriz (1854-1916)"
+   ],
+   "sentences": [
+    "Alumno del Seminario Conciliar de Santiago y del Instituto Nacional, comenzó su vida laboral tempranamente y, pese a sus apellidos, la familia Riesco-Errázuriz no contaba con una muy buena situación económica."
+   ],
+   "statement": {
+    "id": "s_a78b7caf2166",
+    "tier": "sinfecha",
+    "predicate": "ser alumno",
+    "predicate_text": "Alumno del",
+    "canonical": "p_416069634e6b",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_d123419d908d",
+      "as": "Germán Riesco Errázuriz"
+     },
+     {
+      "role": "de",
+      "entity": "e_b82b77889780",
+      "as": "Seminario Conciliar de Santiago"
+     },
+     {
+      "role": "de",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": null,
+     "kind": "unknown",
+     "start": null,
+     "end": null,
+     "explicit": false
+    },
+    "stem": "Germán Riesco Errázuriz (1854-1916)",
+    "title": "Germán Riesco Errázuriz (1854-1916)",
+    "part": "presentacion",
+    "unit": 6,
+    "char_start": 910,
+    "char_end": 1119,
+    "sentence": "Alumno del Seminario Conciliar de Santiago y del Instituto Nacional, comenzó su vida laboral tempranamente y, pese a sus apellidos, la familia Riesco-Errázuriz no contaba con una muy buena situación económica.",
+    "level": 0
+   }
+  },
+  {
+   "n": 46,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_212543e047e4"
+   ],
+   "notation": "ser alumno {sujeto: Guillermo Blest Gana, de: Instituto Nacional}",
+   "sources": [
+    "Guillermo Blest Gana (1829-1905)"
+   ],
+   "sentences": [
+    "Fue alumno del Instituto Nacional, donde -además de compartir la sala de clases con varios de los más destacados intelectuales liberales del siglo XIX- mostró desde temprano dotes líricas que ya se advierten en sus primeras poesías."
+   ],
+   "statement": {
+    "id": "s_212543e047e4",
+    "tier": "sinfecha",
+    "predicate": "ser alumno",
+    "predicate_text": "Fue alumno",
+    "canonical": "p_416069634e6b",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_618662edc7c7",
+      "as": "Guillermo Blest Gana"
+     },
+     {
+      "role": "de",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": null,
+     "kind": "unknown",
+     "start": null,
+     "end": null,
+     "explicit": false
+    },
+    "stem": "Guillermo Blest Gana (1829-1905)",
+    "title": "Guillermo Blest Gana (1829-1905)",
+    "part": "presentacion",
+    "unit": 2,
+    "char_start": 218,
+    "char_end": 450,
+    "sentence": "Fue alumno del Instituto Nacional, donde -además de compartir la sala de clases con varios de los más destacados intelectuales liberales del siglo XIX- mostró desde temprano dotes líricas que ya se advierten en sus primeras poesías.",
+    "level": 0
+   }
+  },
+  {
+   "n": 47,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_9d226d6640c5"
+   ],
+   "notation": "realizar sus estudios {sujeto: Guillermo Feliú Cruz, en: Instituto Nacional, en: Liceo de Aplicación}",
+   "sources": [
+    "Guillermo Feliú Cruz (1900-1973)"
+   ],
+   "sentences": [
+    "Nació en Talca el 3 de mayo de 1900, trasladándose unos años después con su familia a Santiago, donde realizó sus estudios en el Instituto Nacional y en el Liceo de Aplicación."
+   ],
+   "statement": {
+    "id": "s_9d226d6640c5",
+    "tier": "sinfecha",
+    "predicate": "realizar sus estudios",
+    "predicate_text": "realizó",
+    "canonical": "p_1d4d6c819a82",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_2cfa3ae47f81",
+      "as": "Guillermo Feliú Cruz"
+     },
+     {
+      "role": "en",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     },
+     {
+      "role": "en",
+      "entity": "e_00e39edd34d4",
+      "as": "Liceo de Aplicación"
+     }
+    ],
+    "time": {
+     "value": null,
+     "kind": "unknown",
+     "start": null,
+     "end": null,
+     "explicit": false
+    },
+    "stem": "Guillermo Feliú Cruz (1900-1973)",
+    "title": "Guillermo Feliú Cruz (1900-1973)",
+    "part": "presentacion",
+    "unit": 1,
+    "char_start": 153,
+    "char_end": 329,
+    "sentence": "Nació en Talca el 3 de mayo de 1900, trasladándose unos años después con su familia a Santiago, donde realizó sus estudios en el Instituto Nacional y en el Liceo de Aplicación.",
+    "level": 0
+   }
+  },
+  {
+   "n": 48,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_feddb0005ec6"
+   ],
+   "notation": "estudiar {sujeto: Jorge Alessandri Rodríguez, en: Instituto Nacional, en: Universidad de Chile}",
+   "sources": [
+    "Jorge Alessandri Rodríguez (1896-1986)"
+   ],
+   "sentences": [
+    "Hijo de Arturo Alessandri Palma y Rosa Ester Rodríguez Velasco, estudió en el Instituto Nacional y en la Universidad de Chile, donde se recibió de ingeniero civil en 1919 y luego ejerció docente."
+   ],
+   "statement": {
+    "id": "s_feddb0005ec6",
+    "tier": "sinfecha",
+    "predicate": "estudiar",
+    "predicate_text": "estudió",
+    "canonical": "p_1d4d6c819a82",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_08eea14137ec",
+      "as": "Jorge Alessandri Rodríguez"
+     },
+     {
+      "role": "en",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     },
+     {
+      "role": "en",
+      "entity": "e_68261cf8ecf9",
+      "as": "Universidad de Chile"
+     }
+    ],
+    "time": {
+     "value": null,
+     "kind": "unknown",
+     "start": null,
+     "end": null,
+     "explicit": false
+    },
+    "stem": "Jorge Alessandri Rodríguez (1896-1986)",
+    "title": "Jorge Alessandri Rodríguez (1896-1986)",
+    "part": "presentacion",
+    "unit": 1,
+    "char_start": 212,
+    "char_end": 407,
+    "sentence": "Hijo de Arturo Alessandri Palma y Rosa Ester Rodríguez Velasco, estudió en el Instituto Nacional y en la Universidad de Chile, donde se recibió de ingeniero civil en 1919 y luego ejerció docente.",
+    "level": 0
+   }
+  },
+  {
+   "n": 49,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_47c9efe7d452"
+   ],
+   "notation": "cursar {sujeto: Jorge Guzmán, objeto: «su educación secundaria», en: Instituto Nacional}",
+   "sources": [
+    "Jorge Guzmán (1930-2024)"
+   ],
+   "sentences": [
+    "Guzmán cursó su educación secundaria en el Instituto Nacional, donde participó en la Academia de Letras."
+   ],
+   "statement": {
+    "id": "s_47c9efe7d452",
+    "tier": "sinfecha",
+    "predicate": "cursar",
+    "predicate_text": "cursó",
+    "canonical": "p_1d4d6c819a82",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_49327102f5c4",
+      "as": "Jorge Guzmán"
+     },
+     {
+      "role": "objeto",
+      "literal": "su educación secundaria"
+     },
+     {
+      "role": "en",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": null,
+     "kind": "unknown",
+     "start": null,
+     "end": null,
+     "explicit": false
+    },
+    "stem": "Jorge Guzmán (1930-2024)",
+    "title": "Jorge Guzmán (1930-2024)",
+    "part": "presentacion",
+    "unit": 2,
+    "char_start": 273,
+    "char_end": 377,
+    "sentence": "Guzmán cursó su educación secundaria en el Instituto Nacional, donde participó en la Academia de Letras.",
+    "level": 0
+   }
+  },
+  {
+   "n": 50,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_82c052b8309c"
+   ],
+   "notation": "realizar sus estudios {sujeto: Juan Luis Espejo, en: Instituto Nacional}",
+   "sources": [
+    "Juan Luis Espejo Tapia (1888-1983)"
+   ],
+   "sentences": [
+    "Realizó sus estudios en el Instituto Nacional e ingresó a la Universidad de Chile para seguir la carrera de ingeniería, como quería su padre."
+   ],
+   "statement": {
+    "id": "s_82c052b8309c",
+    "tier": "sinfecha",
+    "predicate": "realizar sus estudios",
+    "predicate_text": "Realizó sus estudios",
+    "canonical": "p_1d4d6c819a82",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_9fc0884e0506",
+      "as": "Juan Luis Espejo"
+     },
+     {
+      "role": "en",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": null,
+     "kind": "unknown",
+     "start": null,
+     "end": null,
+     "explicit": false
+    },
+    "stem": "Juan Luis Espejo Tapia (1888-1983)",
+    "title": "Juan Luis Espejo Tapia (1888-1983)",
+    "part": "presentacion",
+    "unit": 2,
+    "char_start": 460,
+    "char_end": 601,
+    "sentence": "Realizó sus estudios en el Instituto Nacional e ingresó a la Universidad de Chile para seguir la carrera de ingeniería, como quería su padre.",
+    "level": 0
+   }
+  },
+  {
+   "n": 51,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_78c2b7a0632c"
+   ],
+   "notation": "realizar sus estudios {sujeto: Juan Luis Sanfuentes, en: Instituto Nacional, en: Universidad de Chile}",
+   "sources": [
+    "Juan Luis Sanfuentes (1858-1930)"
+   ],
+   "sentences": [
+    "Realizó sus estudios en el Instituto Nacional, y luego en la Universidad de Chile, en donde siguió la carrera de Leyes."
+   ],
+   "statement": {
+    "id": "s_78c2b7a0632c",
+    "tier": "sinfecha",
+    "predicate": "realizar sus estudios",
+    "predicate_text": "Realizó sus estudios",
+    "canonical": "p_1d4d6c819a82",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e2a0a0aef8d0",
+      "as": "Juan Luis Sanfuentes"
+     },
+     {
+      "role": "en",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     },
+     {
+      "role": "en",
+      "entity": "e_68261cf8ecf9",
+      "as": "Universidad de Chile"
+     }
+    ],
+    "time": {
+     "value": null,
+     "kind": "unknown",
+     "start": null,
+     "end": null,
+     "explicit": false
+    },
+    "stem": "Juan Luis Sanfuentes (1858-1930)",
+    "title": "Juan Luis Sanfuentes (1858-1930)",
+    "part": "presentacion",
+    "unit": 2,
+    "char_start": 275,
+    "char_end": 394,
+    "sentence": "Realizó sus estudios en el Instituto Nacional, y luego en la Universidad de Chile, en donde siguió la carrera de Leyes.",
+    "level": 0
+   }
+  },
+  {
+   "n": 52,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_a43278ca1eb6"
+   ],
+   "notation": "estudiar {sujeto: Manuel Bilbao, en: Instituto Nacional}",
+   "sources": [
+    "Manuel Bilbao Barquín (1828-1895)"
+   ],
+   "sentences": [
+    "Tras estudiar en el Instituto Nacional, Manuel Bilbao se recibió de abogado por la Universidad de Chile a comienzos de 1850 con la tesis Los mayorazgos están disueltos."
+   ],
+   "statement": {
+    "id": "s_a43278ca1eb6",
+    "tier": "sinfecha",
+    "predicate": "estudiar",
+    "predicate_text": "Tras estudiar en el Instituto Nacional",
+    "canonical": "p_1d4d6c819a82",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_6650dd23982f",
+      "as": "Manuel Bilbao Barquín"
+     },
+     {
+      "role": "en",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": null,
+     "kind": "unknown",
+     "start": null,
+     "end": null,
+     "explicit": false
+    },
+    "stem": "Manuel Bilbao Barquín (1828-1895)",
+    "title": "Manuel Bilbao Barquín (1828-1895)",
+    "part": "presentacion",
+    "unit": 6,
+    "char_start": 1958,
+    "char_end": 2126,
+    "sentence": "Tras estudiar en el Instituto Nacional, Manuel Bilbao se recibió de abogado por la Universidad de Chile a comienzos de 1850 con la tesis Los mayorazgos están disueltos.",
+    "level": 0
+   }
+  },
+  {
+   "n": 53,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_962a63ba7ac9"
+   ],
+   "notation": "cursar {sujeto: Octavio Cintolessi, objeto: «sus estudios», en: Instituto Nacional}",
+   "sources": [
+    "Octavio Cintolesi Castro (1924-1999)"
+   ],
+   "sentences": [
+    "Luego de cursar sus estudios en el Instituto Nacional y tras fallecer su padre, comenzó a trabajar como obrero en la fábrica de sombreros de su familia."
+   ],
+   "statement": {
+    "id": "s_962a63ba7ac9",
+    "tier": "sinfecha",
+    "predicate": "cursar",
+    "predicate_text": "cursar",
+    "canonical": "p_1d4d6c819a82",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_f88a67ee21ab",
+      "as": "Octavio Cintolesi Castro"
+     },
+     {
+      "role": "objeto",
+      "literal": "sus estudios"
+     },
+     {
+      "role": "en",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": null,
+     "kind": "unknown",
+     "start": null,
+     "end": null,
+     "explicit": false
+    },
+    "stem": "Octavio Cintolesi Castro (1924-1999)",
+    "title": "Octavio Cintolesi Castro (1924-1999)",
+    "part": "presentacion",
+    "unit": 2,
+    "char_start": 260,
+    "char_end": 412,
+    "sentence": "Luego de cursar sus estudios en el Instituto Nacional y tras fallecer su padre, comenzó a trabajar como obrero en la fábrica de sombreros de su familia.",
+    "level": 0
+   }
+  },
+  {
+   "n": 54,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_f917c5285727"
+   ],
+   "notation": "cursar sus estudios {sujeto: Ramón Barros Luco, en: Instituto Nacional, en: Universidad de Chile}",
+   "sources": [
+    "Ramón Barros Luco (1835-1919)"
+   ],
+   "sentences": [
+    "Cursó sus estudios en el Instituto Nacional y luego en la Universidad de Chile, donde siguió la carrera de Leyes para titularse de abogado en 1858."
+   ],
+   "statement": {
+    "id": "s_f917c5285727",
+    "tier": "sinfecha",
+    "predicate": "cursar sus estudios",
+    "predicate_text": "Cursó sus estudios",
+    "canonical": "p_1d4d6c819a82",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_f7154b165920",
+      "as": "Ramón Barros Luco"
+     },
+     {
+      "role": "en",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     },
+     {
+      "role": "en",
+      "entity": "e_68261cf8ecf9",
+      "as": "Universidad de Chile"
+     }
+    ],
+    "time": {
+     "value": null,
+     "kind": "unknown",
+     "start": null,
+     "end": null,
+     "explicit": false
+    },
+    "stem": "Ramón Barros Luco (1835-1919)",
+    "title": "Ramón Barros Luco (1835-1919)",
+    "part": "presentacion",
+    "unit": 1,
+    "char_start": 131,
+    "char_end": 278,
+    "sentence": "Cursó sus estudios en el Instituto Nacional y luego en la Universidad de Chile, donde siguió la carrera de Leyes para titularse de abogado en 1858.",
+    "level": 0
+   }
+  },
+  {
+   "n": 55,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_1e663fd42447"
+   ],
+   "notation": "estudiar {sujeto: Raúl Silva Castro, en: Instituto de Humanidades Luis Campino, en: Instituto Nacional}",
+   "sources": [
+    "Raúl Silva Castro (1903-1970)"
+   ],
+   "sentences": [
+    "Nacido en Santiago el 8 de diciembre de 1903, estudió en el Instituto de Humanidades y en el Instituto Nacional y con posterioridad continuó su formación en forma autodidacta."
+   ],
+   "statement": {
+    "id": "s_1e663fd42447",
+    "tier": "sinfecha",
+    "predicate": "estudiar",
+    "predicate_text": "estudió",
+    "canonical": "p_1d4d6c819a82",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_c11943a8781d",
+      "as": "Raúl Silva Castro"
+     },
+     {
+      "role": "en",
+      "entity": "e_4fb320bbd834",
+      "as": "Instituto de Humanidades"
+     },
+     {
+      "role": "en",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": null,
+     "kind": "unknown",
+     "start": null,
+     "end": null,
+     "explicit": false
+    },
+    "stem": "Raúl Silva Castro (1903-1970)",
+    "title": "Raúl Silva Castro (1903-1970)",
+    "part": "presentacion",
+    "unit": 2,
+    "char_start": 497,
+    "char_end": 672,
+    "sentence": "Nacido en Santiago el 8 de diciembre de 1903, estudió en el Instituto de Humanidades y en el Instituto Nacional y con posterioridad continuó su formación en forma autodidacta.",
+    "level": 0
+   }
+  },
+  {
+   "n": 56,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_0235d424fe01"
+   ],
+   "notation": "estudiar {sujeto: Sady Zañartu, en: Internado Nacional Barros Arana, en: Instituto de Aplicación, en: Instituto Nacional}",
+   "sources": [
+    "Sady Zañartu Bustos (1893-1983)"
+   ],
+   "sentences": [
+    "Ya en Santiago, estudió en el Internado Nacional Barros Arana, Instituto de Aplicación e Instituto Nacional."
+   ],
+   "statement": {
+    "id": "s_0235d424fe01",
+    "tier": "sinfecha",
+    "predicate": "estudiar",
+    "predicate_text": "estudió",
+    "canonical": "p_1d4d6c819a82",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_699ded48729d",
+      "as": "Sady Zañartu"
+     },
+     {
+      "role": "en",
+      "entity": "e_980a93c3a140",
+      "as": "Internado Nacional Barros Arana"
+     },
+     {
+      "role": "en",
+      "entity": "e_f5322c8d5f37",
+      "as": "Instituto de Aplicación"
+     },
+     {
+      "role": "en",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": null,
+     "kind": "unknown",
+     "start": null,
+     "end": null,
+     "explicit": false
+    },
+    "stem": "Sady Zañartu Bustos (1893-1983)",
+    "title": "Sady Zañartu Bustos (1893-1983)",
+    "part": "presentacion",
+    "unit": 4,
+    "char_start": 728,
+    "char_end": 836,
+    "sentence": "Ya en Santiago, estudió en el Internado Nacional Barros Arana, Instituto de Aplicación e Instituto Nacional.",
+    "level": 0
+   }
+  },
+  {
+   "n": 57,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_2af9fd20f1c6"
+   ],
+   "notation": "realizar estudios {sujeto: Vicente Grez, en: Instituto Nacional}",
+   "sources": [
+    "Vicente Grez (1847-1909)"
+   ],
+   "sentences": [
+    "Nacido en Santiago en 1847, realizó sus estudios de humanidades en el Instituto Nacional, después de algunos cursos elementales en el Colegio San Luis."
+   ],
+   "statement": {
+    "id": "s_2af9fd20f1c6",
+    "tier": "sinfecha",
+    "predicate": "realizar estudios",
+    "predicate_text": "realizó sus estudios de humanidades",
+    "canonical": "p_1d4d6c819a82",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_6ba9ae1d2e75",
+      "as": "Vicente Grez"
+     },
+     {
+      "role": "en",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": null,
+     "kind": "unknown",
+     "start": null,
+     "end": null,
+     "explicit": false
+    },
+    "stem": "Vicente Grez (1847-1909)",
+    "title": "Vicente Grez (1847-1909)",
+    "part": "presentacion",
+    "unit": 0,
+    "char_start": 0,
+    "char_end": 151,
+    "sentence": "Nacido en Santiago en 1847, realizó sus estudios de humanidades en el Instituto Nacional, después de algunos cursos elementales en el Colegio San Luis.",
+    "level": 0
+   }
+  },
+  {
+   "n": 58,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_35a2f94fede8"
+   ],
+   "notation": "utilizar {objeto: iglesia de San Diego de Alcalá, como: «biblioteca», de: Instituto Nacional}, desde 1664",
+   "sources": [
+    "Órdenes religiosas en Chile colonial"
+   ],
+   "sentences": [
+    "1664\nLa Orden Franciscana recibe donación de territorio al norte de la Cañada, en el cual erige una iglesia en honor a San Diego de Alcalá. Tiempo después esta construcción fue utilizada como biblioteca del Instituto Nacional y actualmente es parte de las dependencias de la Universidad de Chile"
+   ],
+   "statement": {
+    "id": "s_35a2f94fede8",
+    "tier": "periodo",
+    "predicate": "utilizar",
+    "predicate_text": "fue utilizada",
+    "canonical": "p_c0a34a4bd21a",
+    "args": [
+     {
+      "role": "objeto",
+      "entity": "e_a14876b34fe4",
+      "as": "iglesia de San Diego de Alcalá"
+     },
+     {
+      "role": "como",
+      "literal": "biblioteca"
+     },
+     {
+      "role": "de",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": "1664/..",
+     "kind": "period",
+     "start": "1664-01-01",
+     "end": null,
+     "explicit": false
+    },
+    "stem": "Órdenes religiosas en Chile colonial",
+    "title": "Órdenes religiosas en Chile colonial",
+    "part": "cronologia",
+    "unit": 33,
+    "char_start": 1589,
+    "char_end": 1884,
+    "sentence": "1664\nLa Orden Franciscana recibe donación de territorio al norte de la Cañada, en el cual erige una iglesia en honor a San Diego de Alcalá. Tiempo después esta construcción fue utilizada como biblioteca del Instituto Nacional y actualmente es parte de las dependencias de la Universidad de Chile",
+    "level": 1
+   }
+  },
+  {
+   "n": 59,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_c49bee6dd7bc"
+   ],
+   "notation": "consolidarse {sujeto: Instituto Nacional, como: «el principal centro de estudios secundarios del país», como: «el centro de discusión en torno a la educación»}, s. XIX",
+   "sources": [
+    "El Instituto Nacional"
+   ],
+   "sentences": [
+    "A lo largo del siglo XIX, el Instituto Nacional se consolidó como el principal centro de estudios secundarios del país y en el centro de discusión en torno a la educación."
+   ],
+   "statement": {
+    "id": "s_c49bee6dd7bc",
+    "tier": "periodo",
+    "predicate": "consolidarse",
+    "predicate_text": "se consolidó",
+    "canonical": "p_75b4823d56d7",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     },
+     {
+      "role": "como",
+      "literal": "el principal centro de estudios secundarios del país"
+     },
+     {
+      "role": "como",
+      "literal": "el centro de discusión en torno a la educación"
+     }
+    ],
+    "time": {
+     "value": "XIX",
+     "kind": "century",
+     "start": "1800-01-01",
+     "end": "1899-12-31",
+     "explicit": true
+    },
+    "stem": "El Instituto Nacional",
+    "title": "El Instituto Nacional",
+    "part": "presentacion",
+    "unit": 9,
+    "char_start": 1649,
+    "char_end": 1820,
+    "sentence": "A lo largo del siglo XIX, el Instituto Nacional se consolidó como el principal centro de estudios secundarios del país y en el centro de discusión en torno a la educación.",
+    "level": 1
+   }
+  },
+  {
+   "n": 60,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_5de38d885a42"
+   ],
+   "notation": "retomar {sujeto: Instituto Nacional, objeto: «la materia»}, 1809–1847",
+   "sources": [
+    "Profesionalización de la medicina en Chile (1750-1930)"
+   ],
+   "sentences": [
+    "Dicha materia la retomó el Instituto Nacional que validó los títulos profesionales hasta 1847, cuando la instrucción universitaria quedó en manos de la Universidad de Chile, dando inicio a una nueva etapa en la enseñanza de la disciplina durante el siglo XIX."
+   ],
+   "statement": {
+    "id": "s_5de38d885a42",
+    "tier": "periodo",
+    "predicate": "retomar",
+    "predicate_text": "la retomó",
+    "canonical": "p_5b99e7d25c93",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     },
+     {
+      "role": "objeto",
+      "literal": "la materia"
+     }
+    ],
+    "time": {
+     "value": "1809/1847",
+     "kind": "period",
+     "start": "1809-01-01",
+     "end": "1847-12-31",
+     "explicit": false
+    },
+    "stem": "Profesionalización de la medicina en Chile (1750-1930)",
+    "title": "Profesionalización de la medicina en Chile (1750-1930)",
+    "part": "presentacion",
+    "unit": 6,
+    "char_start": 1149,
+    "char_end": 1408,
+    "sentence": "Dicha materia la retomó el Instituto Nacional que validó los títulos profesionales hasta 1847, cuando la instrucción universitaria quedó en manos de la Universidad de Chile, dando inicio a una nueva etapa en la enseñanza de la disciplina durante el siglo XIX.",
+    "level": 1
+   }
+  },
+  {
+   "n": 61,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_b35fe89f5d33"
+   ],
+   "notation": "validar {sujeto: Instituto Nacional, objeto: «los títulos profesionales»}, 1809–1847",
+   "sources": [
+    "Profesionalización de la medicina en Chile (1750-1930)"
+   ],
+   "sentences": [
+    "Dicha materia la retomó el Instituto Nacional que validó los títulos profesionales hasta 1847, cuando la instrucción universitaria quedó en manos de la Universidad de Chile, dando inicio a una nueva etapa en la enseñanza de la disciplina durante el siglo XIX."
+   ],
+   "statement": {
+    "id": "s_b35fe89f5d33",
+    "tier": "periodo",
+    "predicate": "validar",
+    "predicate_text": "validó",
+    "canonical": "p_cfa33587adc3",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     },
+     {
+      "role": "objeto",
+      "literal": "los títulos profesionales"
+     }
+    ],
+    "time": {
+     "value": "1809/1847",
+     "kind": "period",
+     "start": "1809-01-01",
+     "end": "1847-12-31",
+     "explicit": false
+    },
+    "stem": "Profesionalización de la medicina en Chile (1750-1930)",
+    "title": "Profesionalización de la medicina en Chile (1750-1930)",
+    "part": "presentacion",
+    "unit": 6,
+    "char_start": 1149,
+    "char_end": 1408,
+    "sentence": "Dicha materia la retomó el Instituto Nacional que validó los títulos profesionales hasta 1847, cuando la instrucción universitaria quedó en manos de la Universidad de Chile, dando inicio a una nueva etapa en la enseñanza de la disciplina durante el siglo XIX.",
+    "level": 1
+   }
+  },
+  {
+   "n": 62,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_876a198142dc"
+   ],
+   "notation": "surgir {sujeto: Instituto Nacional}, 1810–1823",
+   "sources": [
+    "Universidad de Chile (1842-1990)"
+   ],
+   "sentences": [
+    "La independencia de Chile, señaló la necesidad de formar un nuevo tipo de ciudadano, que fuese proclive a las ideas patrióticas y nacionales; entonces surgió el Instituto Nacional como modelo para la educación pública."
+   ],
+   "statement": {
+    "id": "s_876a198142dc",
+    "tier": "periodo",
+    "predicate": "surgir",
+    "predicate_text": "surgió",
+    "canonical": "p_631d2273f11f",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": "1810/1823",
+     "kind": "period",
+     "start": "1810-01-01",
+     "end": "1823-12-31",
+     "explicit": false
+    },
+    "stem": "Universidad de Chile (1842-1990)",
+    "title": "Universidad de Chile (1842-1990)",
+    "part": "presentacion",
+    "unit": 2,
+    "char_start": 243,
+    "char_end": 461,
+    "sentence": "La independencia de Chile, señaló la necesidad de formar un nuevo tipo de ciudadano, que fuese proclive a las ideas patrióticas y nacionales; entonces surgió el Instituto Nacional como modelo para la educación pública.",
+    "level": 1
+   }
+  },
+  {
+   "n": 63,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_9752752ed3d6"
+   ],
+   "notation": "formar {sujeto: Instituto Nacional, objeto: «ciudadanos para la patria»}, 1813",
+   "sources": [
+    "El Instituto Nacional"
+   ],
+   "sentences": [
+    "Así, en 1813 se funda el Instituto Nacional, cuyo objetivo inicial fue formar ciudadanos para la patria: que la defendieran, la dirigieran, la hicieran florecer y le dieran honor."
+   ],
+   "statement": {
+    "id": "s_9752752ed3d6",
+    "tier": "periodo",
+    "predicate": "formar",
+    "predicate_text": "fue formar",
+    "canonical": "p_8aec4aa679d2",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     },
+     {
+      "role": "objeto",
+      "literal": "ciudadanos para la patria"
+     }
+    ],
+    "time": {
+     "value": "1813",
+     "kind": "year",
+     "start": "1813-01-01",
+     "end": "1813-12-31",
+     "explicit": false
+    },
+    "stem": "El Instituto Nacional",
+    "title": "El Instituto Nacional",
+    "part": "presentacion",
+    "unit": 3,
+    "char_start": 629,
+    "char_end": 808,
+    "sentence": "Así, en 1813 se funda el Instituto Nacional, cuyo objetivo inicial fue formar ciudadanos para la patria: que la defendieran, la dirigieran, la hicieran florecer y le dieran honor.",
+    "level": 1
+   }
+  },
+  {
+   "n": 64,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_d4d637dda0a0",
+    "s_839dd65e6aad",
+    "s_47164902889b"
+   ],
+   "notation": "fundar {objeto: Instituto Nacional}, 1813",
+   "sources": [
+    "El Instituto Nacional",
+    "José Miguel Carrera Verdugo (1785-1821)",
+    "Revolución y Guerra de Independencia en Chile (1808-1826)"
+   ],
+   "sentences": [
+    "Así, en 1813 se funda el Instituto Nacional, cuyo objetivo inicial fue formar ciudadanos para la patria: que la defendieran, la dirigieran, la hicieran florecer y le dieran honor.",
+    "1812\nJosé Miguel Carrera ejerce una dictadura bajo la cual se crean el Reglamento Constitucional Provisorio de 1812, que reconocía los derechos de Fernando VII pero declaraba a Chile un territorio con autonomía, y la bandera de la Patria Vieja, además de publicarse la Aurora de Chile, decretarse la Libertad de Vientres, fundarse el Intituto Nacional (1813) y la Biblioteca Nacional (1813).",
+    "1812\nJosé Miguel Carrera ejerce una dictadura bajo la cual se crean el Reglamento Constitucional Provisorio de 1812, que reconocía los derechos de Fernando VII pero declaraba a Chile un territorio con autonomía, y la bandera de la Patria Vieja, además de publicarse la Aurora de Chile, decretarse la Libertad de Vientres, fundarse el Intituto Nacional (1813) y la Biblioteca Nacional (1813)."
+   ],
+   "statement": {
+    "id": "s_d4d637dda0a0",
+    "tier": "periodo",
+    "predicate": "fundar",
+    "predicate_text": "se funda",
+    "canonical": "p_8aec4aa679d2",
+    "args": [
+     {
+      "role": "objeto",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": "1813",
+     "kind": "year",
+     "start": "1813-01-01",
+     "end": "1813-12-31",
+     "explicit": true
+    },
+    "stem": "El Instituto Nacional",
+    "title": "El Instituto Nacional",
+    "part": "presentacion",
+    "unit": 3,
+    "char_start": 629,
+    "char_end": 808,
+    "sentence": "Así, en 1813 se funda el Instituto Nacional, cuyo objetivo inicial fue formar ciudadanos para la patria: que la defendieran, la dirigieran, la hicieran florecer y le dieran honor.",
+    "level": 1
+   }
+  },
+  {
+   "n": 65,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_4f3e4b96cb52",
+    "s_61b4f189358e"
+   ],
+   "notation": "encargarse del establecimiento {sujeto: José Ignacio Cienfuegos, de: Instituto Nacional}, 1814",
+   "sources": [
+    "El clero en la Independencia de Chile (1808-1823)"
+   ],
+   "sentences": [
+    "1814\nEntre otros religiosos, forman parte del Congreso Nacional el dominico José Ignacio Cienfuegos, quien también se encarga del establecimiento del Instituto Nacional.",
+    "1817\nSe hace cargo de la diócesis de Santiago, por designación del Director Supremo, José Ignacio Cienfuegos Arteaga."
+   ],
+   "statement": {
+    "id": "s_4f3e4b96cb52",
+    "tier": "periodo",
+    "predicate": "encargarse del establecimiento",
+    "predicate_text": "se encarga del establecimiento del Instituto Nacional",
+    "canonical": "p_1f74f30df481",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_cf789cba3072",
+      "as": "José Ignacio Cienfuegos"
+     },
+     {
+      "role": "de",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": "1814",
+     "kind": "year",
+     "start": "1814-01-01",
+     "end": "1814-12-31",
+     "explicit": true
+    },
+    "stem": "El clero en la Independencia de Chile (1808-1823)",
+    "title": "El clero en la Independencia de Chile (1808-1823)",
+    "part": "cronologia",
+    "unit": 34,
+    "char_start": 1442,
+    "char_end": 1611,
+    "sentence": "1814\nEntre otros religiosos, forman parte del Congreso Nacional el dominico José Ignacio Cienfuegos, quien también se encarga del establecimiento del Instituto Nacional.",
+    "level": 1
+   }
+  },
+  {
+   "n": 66,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_621addc422f9"
+   ],
+   "notation": "ingresar {sujeto: Manuel Montt, a: Instituto Nacional}, 1821",
+   "sources": [
+    "Manuel Montt Torres (1809-1880)"
+   ],
+   "sentences": [
+    "1821\nIngresa a estudiar en el Instituto Nacional"
+   ],
+   "statement": {
+    "id": "s_621addc422f9",
+    "tier": "periodo",
+    "predicate": "ingresar",
+    "predicate_text": "Ingresa a estudiar",
+    "canonical": "p_44105d11d77e",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_bb498edda8e5",
+      "as": "Manuel Montt Torres"
+     },
+     {
+      "role": "a",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": "1821",
+     "kind": "year",
+     "start": "1821-01-01",
+     "end": "1821-12-31",
+     "explicit": true
+    },
+    "stem": "Manuel Montt Torres (1809-1880)",
+    "title": "Manuel Montt Torres (1809-1880)",
+    "part": "cronologia",
+    "unit": 17,
+    "char_start": 39,
+    "char_end": 87,
+    "sentence": "1821\nIngresa a estudiar en el Instituto Nacional",
+    "level": 1
+   }
+  },
+  {
+   "n": 67,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_a430b8ef6877"
+   ],
+   "notation": "ingresar {sujeto: Ramón Briseño, a: Instituto Nacional}, jun 1825",
+   "sources": [
+    "Ramón Briseño (1814-1910)"
+   ],
+   "sentences": [
+    "En junio de 1825, Ramón Briseño ingresó al Instituto Nacional y, en 1837, pasó a la sección universitaria del establecimiento en la Academia de Práctica Forense, iniciando sus estudios como abogado (Feliú Cruz, Guillermo. Ramón Briseño: Vida y obra del primer bibliógrafo chileno, 1814-1910. Santiago de Chile: Universidad Católica, 1966, p. 12-13)."
+   ],
+   "statement": {
+    "id": "s_a430b8ef6877",
+    "tier": "periodo",
+    "predicate": "ingresar",
+    "predicate_text": "ingresó",
+    "canonical": "p_44105d11d77e",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_3378ac567160",
+      "as": "Ramón Briseño y Ruiz Calderón"
+     },
+     {
+      "role": "a",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": "1825-06",
+     "kind": "date",
+     "start": "1825-06-01",
+     "end": "1825-06-30",
+     "explicit": true
+    },
+    "stem": "Ramón Briseño (1814-1910)",
+    "title": "Ramón Briseño (1814-1910)",
+    "part": "presentacion",
+    "unit": 1,
+    "char_start": 180,
+    "char_end": 529,
+    "sentence": "En junio de 1825, Ramón Briseño ingresó al Instituto Nacional y, en 1837, pasó a la sección universitaria del establecimiento en la Academia de Práctica Forense, iniciando sus estudios como abogado (Feliú Cruz, Guillermo. Ramón Briseño: Vida y obra del primer bibliógrafo chileno, 1814-1910. Santiago de Chile: Universidad Católica, 1966, p. 12-13).",
+    "level": 1
+   }
+  },
+  {
+   "n": 68,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_8250da4dadc4"
+   ],
+   "notation": "ingresar {sujeto: Francisco Bilbao, a: Instituto Nacional}, 1839",
+   "sources": [
+    "Francisco Bilbao Barquín (1823-1865)"
+   ],
+   "sentences": [
+    "1839\nLa familia Bilbao regresa a Chile tras cinco años de exilio en el Perú. Al llegar, Francisco Bilbao ingresa al Instituto Nacional e inicia estudios de derecho"
+   ],
+   "statement": {
+    "id": "s_8250da4dadc4",
+    "tier": "periodo",
+    "predicate": "ingresar",
+    "predicate_text": "ingresa",
+    "canonical": "p_44105d11d77e",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_f95bb917c45d",
+      "as": "Francisco Bilbao"
+     },
+     {
+      "role": "a",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": "1839",
+     "kind": "year",
+     "start": "1839-01-01",
+     "end": "1839-12-31",
+     "explicit": true
+    },
+    "stem": "Francisco Bilbao Barquín (1823-1865)",
+    "title": "Francisco Bilbao Barquín (1823-1865)",
+    "part": "cronologia",
+    "unit": 24,
+    "char_start": 89,
+    "char_end": 252,
+    "sentence": "1839\nLa familia Bilbao regresa a Chile tras cinco años de exilio en el Perú. Al llegar, Francisco Bilbao ingresa al Instituto Nacional e inicia estudios de derecho",
+    "level": 1
+   }
+  },
+  {
+   "n": 69,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_7cd0ecd62279",
+    "s_833bbb77d523"
+   ],
+   "notation": "ingresar {sujeto: Miguel Luis Amunátegui, sujeto: Gregorio Víctor Amunátegui, a: Instituto Nacional}, 1840",
+   "sources": [
+    "Miguel Luis Amunátegui Aldunate (1828-1888)"
+   ],
+   "sentences": [
+    "Ambos ingresaron al Instituto Nacional en 1840 donde fueron compañeros de otras figuras renombradas de su generación como Eusebio Lillo y Alberto Blest Gana.",
+    "1840\nLos hermanos Miguel Luis y Gregorio Víctor Amunátegui Aldunate ingresan a estudiar en el Instituto Nacional"
+   ],
+   "statement": {
+    "id": "s_7cd0ecd62279",
+    "tier": "periodo",
+    "predicate": "ingresar",
+    "predicate_text": "ingresaron",
+    "canonical": "p_44105d11d77e",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_c4a54e213f45",
+      "as": "Miguel Luis Amunátegui Aldunate"
+     },
+     {
+      "role": "sujeto",
+      "entity": "e_c9deab01ff9f",
+      "as": "Gregorio Víctor Amunátegui Aldunate"
+     },
+     {
+      "role": "a",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": "1840",
+     "kind": "year",
+     "start": "1840-01-01",
+     "end": "1840-12-31",
+     "explicit": true
+    },
+    "stem": "Miguel Luis Amunátegui Aldunate (1828-1888)",
+    "title": "Miguel Luis Amunátegui Aldunate (1828-1888)",
+    "part": "presentacion",
+    "unit": 4,
+    "char_start": 604,
+    "char_end": 761,
+    "sentence": "Ambos ingresaron al Instituto Nacional en 1840 donde fueron compañeros de otras figuras renombradas de su generación como Eusebio Lillo y Alberto Blest Gana.",
+    "level": 1
+   }
+  },
+  {
+   "n": 70,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_cbfda65893b6"
+   ],
+   "notation": "ingresar al curso {sujeto: José Toribio Medina, de: Instituto Nacional}, 1865",
+   "sources": [
+    "José Toribio Medina (1852-1930)"
+   ],
+   "sentences": [
+    "A los trece años ingresó al curso de Humanidades del Instituto Nacional, donde egresó en 1869 con distinciones en latín y literatura."
+   ],
+   "statement": {
+    "id": "s_cbfda65893b6",
+    "tier": "periodo",
+    "predicate": "ingresar al curso",
+    "predicate_text": "ingresó al curso de Humanidades",
+    "canonical": "p_d20434cd6de2",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_249971f0dd1d",
+      "as": "José Toribio Medina Zavala"
+     },
+     {
+      "role": "de",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": "1865",
+     "kind": "year",
+     "start": "1865-01-01",
+     "end": "1865-12-31",
+     "explicit": false
+    },
+    "stem": "José Toribio Medina (1852-1930)",
+    "title": "José Toribio Medina (1852-1930)",
+    "part": "presentacion",
+    "unit": 1,
+    "char_start": 71,
+    "char_end": 204,
+    "sentence": "A los trece años ingresó al curso de Humanidades del Instituto Nacional, donde egresó en 1869 con distinciones en latín y literatura.",
+    "level": 1
+   }
+  },
+  {
+   "n": 71,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_1f432a97a7c3"
+   ],
+   "notation": "ingresar {sujeto: José Toribio Medina, como: «alumno», a: Instituto Nacional}, 1865",
+   "sources": [
+    "José Toribio Medina (1852-1930)"
+   ],
+   "sentences": [
+    "1865\nIngresa como alumno al tercer año de Humanidades en el Instituto Nacional"
+   ],
+   "statement": {
+    "id": "s_1f432a97a7c3",
+    "tier": "periodo",
+    "predicate": "ingresar",
+    "predicate_text": "Ingresa",
+    "canonical": "p_44105d11d77e",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_249971f0dd1d",
+      "as": "José Toribio Medina Zavala"
+     },
+     {
+      "role": "como",
+      "literal": "alumno"
+     },
+     {
+      "role": "a",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": "1865",
+     "kind": "year",
+     "start": "1865-01-01",
+     "end": "1865-12-31",
+     "explicit": true
+    },
+    "stem": "José Toribio Medina (1852-1930)",
+    "title": "José Toribio Medina (1852-1930)",
+    "part": "cronologia",
+    "unit": 18,
+    "char_start": 545,
+    "char_end": 623,
+    "sentence": "1865\nIngresa como alumno al tercer año de Humanidades en el Instituto Nacional",
+    "level": 1
+   }
+  },
+  {
+   "n": 72,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_ed12e0f66a78"
+   ],
+   "notation": "ingresar {sujeto: Valentín Letelier, a: «el curso de Humanidades», en: Instituto Nacional}, 1867",
+   "sources": [
+    "Valentín Letelier Madariaga (1852-1919)"
+   ],
+   "sentences": [
+    "En 1867 ingresó al curso de Humanidades en el Instituto Nacional de Santiago, y más tarde continuó los estudios de Derecho en la Universidad de Chile."
+   ],
+   "statement": {
+    "id": "s_ed12e0f66a78",
+    "tier": "periodo",
+    "predicate": "ingresar",
+    "predicate_text": "ingresó",
+    "canonical": "p_44105d11d77e",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_de6534332637",
+      "as": "Valentín Letelier Madariaga"
+     },
+     {
+      "role": "a",
+      "literal": "el curso de Humanidades"
+     },
+     {
+      "role": "en",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional de Santiago"
+     }
+    ],
+    "time": {
+     "value": "1867",
+     "kind": "year",
+     "start": "1867-01-01",
+     "end": "1867-12-31",
+     "explicit": true
+    },
+    "stem": "Valentín Letelier Madariaga (1852-1919)",
+    "title": "Valentín Letelier Madariaga (1852-1919)",
+    "part": "presentacion",
+    "unit": 3,
+    "char_start": 312,
+    "char_end": 462,
+    "sentence": "En 1867 ingresó al curso de Humanidades en el Instituto Nacional de Santiago, y más tarde continuó los estudios de Derecho en la Universidad de Chile.",
+    "level": 1
+   }
+  },
+  {
+   "n": 73,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_9c93d2c2ee2a"
+   ],
+   "notation": "iniciar {sujeto: Daniel Riquelme Venegas, objeto: «sus estudios», en: Instituto Nacional}, 1868",
+   "sources": [
+    "Daniel Riquelme Venegas (1857-1912)"
+   ],
+   "sentences": [
+    "1868\nDaniel Riquelme inicia sus estudios en el Instituto Nacional."
+   ],
+   "statement": {
+    "id": "s_9c93d2c2ee2a",
+    "tier": "periodo",
+    "predicate": "iniciar",
+    "predicate_text": "inicia sus estudios",
+    "canonical": "p_931e78502f18",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_1bc8840014d7",
+      "as": "Daniel Riquelme Venegas"
+     },
+     {
+      "role": "objeto",
+      "literal": "sus estudios"
+     },
+     {
+      "role": "en",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": "1868",
+     "kind": "year",
+     "start": "1868-01-01",
+     "end": "1868-12-31",
+     "explicit": true
+    },
+    "stem": "Daniel Riquelme Venegas (1857-1912)",
+    "title": "Daniel Riquelme Venegas (1857-1912)",
+    "part": "cronologia",
+    "unit": 23,
+    "char_start": 151,
+    "char_end": 217,
+    "sentence": "1868\nDaniel Riquelme inicia sus estudios en el Instituto Nacional.",
+    "level": 1
+   }
+  },
+  {
+   "n": 74,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_b0a273f86fa7"
+   ],
+   "notation": "ingresar {sujeto: Tomás Guevara, a: Instituto Nacional}, 1875",
+   "sources": [
+    "Tomás Guevara Silva (1865-1935)"
+   ],
+   "sentences": [
+    "1875\nTomás Guevara Silva ingresa al Instituto Nacional y termina sus estudios en liceos de provincia."
+   ],
+   "statement": {
+    "id": "s_b0a273f86fa7",
+    "tier": "periodo",
+    "predicate": "ingresar",
+    "predicate_text": "ingresa",
+    "canonical": "p_44105d11d77e",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_c16e0fff00c7",
+      "as": "Tomás Guevara Silva"
+     },
+     {
+      "role": "a",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": "1875",
+     "kind": "year",
+     "start": "1875-01-01",
+     "end": "1875-12-31",
+     "explicit": true
+    },
+    "stem": "Tomás Guevara Silva (1865-1935)",
+    "title": "Tomás Guevara Silva (1865-1935)",
+    "part": "cronologia",
+    "unit": 29,
+    "char_start": 55,
+    "char_end": 156,
+    "sentence": "1875\nTomás Guevara Silva ingresa al Instituto Nacional y termina sus estudios en liceos de provincia.",
+    "level": 1
+   }
+  },
+  {
+   "n": 75,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_836126f464fb"
+   ],
+   "notation": "solicitar {sujeto: Eloísa Díaz, objeto: «la rendición de sus exámenes», en: Instituto Nacional}, 1878–1881",
+   "sources": [
+    "Eloísa Díaz Insunza (1866-1950)"
+   ],
+   "sentences": [
+    "Realizó sus estudios iniciales en el Colegio de Primeras Letras que dirigió Dolores Cabrera de Martínez y posteriormente cursó los estudios secundarios en el Liceo Isabel Le Brun de Pinochet, donde obtuvo el título de Bachiller en Humanidades tras solicitar la rendición de sus exámenes en el Instituto Nacional, establecimiento designado para conceder ese servicio educacional a las mujeres que lo solicitaran."
+   ],
+   "statement": {
+    "id": "s_836126f464fb",
+    "tier": "periodo",
+    "predicate": "solicitar",
+    "predicate_text": "solicitar",
+    "canonical": "p_499b7081af33",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_4ee5117c04e3",
+      "as": "Eloísa Díaz Insunza"
+     },
+     {
+      "role": "objeto",
+      "literal": "la rendición de sus exámenes"
+     },
+     {
+      "role": "en",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": "1878/1881",
+     "kind": "period",
+     "start": "1878-01-01",
+     "end": "1881-12-31",
+     "explicit": false
+    },
+    "stem": "Eloísa Díaz Insunza (1866-1950)",
+    "title": "Eloísa Díaz Insunza (1866-1950)",
+    "part": "presentacion",
+    "unit": 1,
+    "char_start": 176,
+    "char_end": 587,
+    "sentence": "Realizó sus estudios iniciales en el Colegio de Primeras Letras que dirigió Dolores Cabrera de Martínez y posteriormente cursó los estudios secundarios en el Liceo Isabel Le Brun de Pinochet, donde obtuvo el título de Bachiller en Humanidades tras solicitar la rendición de sus exámenes en el Instituto Nacional, establecimiento designado para conceder ese servicio educacional a las mujeres que lo solicitaran.",
+    "level": 1
+   }
+  },
+  {
+   "n": 76,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_39c34220e728"
+   ],
+   "notation": "ingresar {sujeto: Carlos Dorlhiac Sabourin, a: Instituto Nacional}, 1893–1896",
+   "sources": [
+    "Carlos Dorlhiac Sabourin (1880-1973)"
+   ],
+   "sentences": [
+    "Carlos Dorlhiac, debido a las circunstancias económicas familiares, no pudo iniciar sus estudios sino hasta el año 1893, cuando ingresó al colegio francés de Santiago L. Berger y, posteriormente, al Instituto Nacional, donde cursó clases de Dibujo Natural."
+   ],
+   "statement": {
+    "id": "s_39c34220e728",
+    "tier": "periodo",
+    "predicate": "ingresar",
+    "predicate_text": "ingresó",
+    "canonical": "p_44105d11d77e",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_3a75f3f164fe",
+      "as": "Carlos Dorlhiac Sabourin"
+     },
+     {
+      "role": "a",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": "1893/1896",
+     "kind": "period",
+     "start": "1893-01-01",
+     "end": "1896-12-31",
+     "explicit": false
+    },
+    "stem": "Carlos Dorlhiac Sabourin (1880-1973)",
+    "title": "Carlos Dorlhiac Sabourin (1880-1973)",
+    "part": "presentacion",
+    "unit": 3,
+    "char_start": 434,
+    "char_end": 690,
+    "sentence": "Carlos Dorlhiac, debido a las circunstancias económicas familiares, no pudo iniciar sus estudios sino hasta el año 1893, cuando ingresó al colegio francés de Santiago L. Berger y, posteriormente, al Instituto Nacional, donde cursó clases de Dibujo Natural.",
+    "level": 1
+   }
+  },
+  {
+   "n": 77,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_7e0c03462909"
+   ],
+   "notation": "ingresar {sujeto: Rafael Maluenda, a: Instituto Nacional}, 1897",
+   "sources": [
+    "Rafael Maluenda (1885-1963)"
+   ],
+   "sentences": [
+    "1897\nIngresa al Instituto Nacional de Santiago. Durante esos años de estudio edita un periódico escolar, el que titula El Deber"
+   ],
+   "statement": {
+    "id": "s_7e0c03462909",
+    "tier": "periodo",
+    "predicate": "ingresar",
+    "predicate_text": "Ingresa",
+    "canonical": "p_44105d11d77e",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_8687dd413334",
+      "as": "Rafael Maluenda"
+     },
+     {
+      "role": "a",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": "1897",
+     "kind": "year",
+     "start": "1897-01-01",
+     "end": "1897-12-31",
+     "explicit": true
+    },
+    "stem": "Rafael Maluenda (1885-1963)",
+    "title": "Rafael Maluenda (1885-1963)",
+    "part": "cronologia",
+    "unit": 24,
+    "char_start": 39,
+    "char_end": 166,
+    "sentence": "1897\nIngresa al Instituto Nacional de Santiago. Durante esos años de estudio edita un periódico escolar, el que titula El Deber",
+    "level": 1
+   }
+  },
+  {
+   "n": 78,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_1e2951a5237a"
+   ],
+   "notation": "iniciar {sujeto: Pedro Prado, objeto: Instituto Nacional}, 1902",
+   "sources": [
+    "Pedro Prado Calvo (1886-1952)"
+   ],
+   "sentences": [
+    "Nacido en 1886, hijo de Absalón Prado y Laura Calvo Mackenna, inició su formación en el Instituto Nacional, continuándola en la Escuela de Ingeniería de la Universidad de Chile, donde cursó Arquitectura, disciplina que ejerció posteriormente, en sociedad con Julio Bertrand Vidal (1888-1918)."
+   ],
+   "statement": {
+    "id": "s_1e2951a5237a",
+    "tier": "periodo",
+    "predicate": "iniciar",
+    "predicate_text": "inició",
+    "canonical": "p_931e78502f18",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_0ba8d81380c3",
+      "as": "Pedro Prado Calvo"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": "1902",
+     "kind": "year",
+     "start": "1902-01-01",
+     "end": "1902-12-31",
+     "explicit": false
+    },
+    "stem": "Pedro Prado Calvo (1886-1952)",
+    "title": "Pedro Prado Calvo (1886-1952)",
+    "part": "presentacion",
+    "unit": 2,
+    "char_start": 433,
+    "char_end": 725,
+    "sentence": "Nacido en 1886, hijo de Absalón Prado y Laura Calvo Mackenna, inició su formación en el Instituto Nacional, continuándola en la Escuela de Ingeniería de la Universidad de Chile, donde cursó Arquitectura, disciplina que ejerció posteriormente, en sociedad con Julio Bertrand Vidal (1888-1918).",
+    "level": 1
+   }
+  },
+  {
+   "n": 79,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_e596823d408a"
+   ],
+   "notation": "realizar {sujeto: Ricardo Latcham, objeto: «parte de sus primeros estudios», en: Instituto de Humanidades Luis Campino, en: Instituto Nacional}, 1903–1919",
+   "sources": [
+    "Ricardo Latcham (1903-1965)"
+   ],
+   "sentences": [
+    "Parte de sus primeros estudios los realizó en el Instituto de Humanidades y en el Instituto Nacional, terminando su educación secundaria, en calidad de alumno privado, en 1919, fecha en que además publicó sus primeras crónicas en El Chileno de La Serena."
+   ],
+   "statement": {
+    "id": "s_e596823d408a",
+    "tier": "periodo",
+    "predicate": "realizar",
+    "predicate_text": "realizó",
+    "canonical": "p_42d652e4f94c",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_3fc80eb54dfc",
+      "as": "Ricardo Antonio Latcham"
+     },
+     {
+      "role": "objeto",
+      "literal": "parte de sus primeros estudios"
+     },
+     {
+      "role": "en",
+      "entity": "e_4fb320bbd834",
+      "as": "Instituto de Humanidades"
+     },
+     {
+      "role": "en",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": "1903/1919",
+     "kind": "period",
+     "start": "1903-01-01",
+     "end": "1919-12-31",
+     "explicit": false
+    },
+    "stem": "Ricardo Latcham (1903-1965)",
+    "title": "Ricardo Latcham (1903-1965)",
+    "part": "presentacion",
+    "unit": 1,
+    "char_start": 160,
+    "char_end": 414,
+    "sentence": "Parte de sus primeros estudios los realizó en el Instituto de Humanidades y en el Instituto Nacional, terminando su educación secundaria, en calidad de alumno privado, en 1919, fecha en que además publicó sus primeras crónicas en El Chileno de La Serena.",
+    "level": 1
+   }
+  },
+  {
+   "n": 80,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_d930c717f33e"
+   ],
+   "notation": "ser profesor {sujeto: Pedro Aguirre Cerda, atributo: «profesor de Educación Cívica, Castellano y Filosofía», en: Escuela de Suboficiales, en: Liceo Barros Borgoño, en: Instituto Nacional}, 1904–1910",
+   "sources": [
+    "Pedro Aguirre Cerda (1879-1941)"
+   ],
+   "sentences": [
+    "Una vez recibido, fue profesor de Educación Cívica, Castellano y Filosofía en la Escuela de Suboficiales del Ejército, en el Liceo Barros Borgoño y en el Instituto Nacional."
+   ],
+   "statement": {
+    "id": "s_d930c717f33e",
+    "tier": "periodo",
+    "predicate": "ser profesor",
+    "predicate_text": "fue profesor",
+    "canonical": "p_a8d15d3097c4",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     },
+     {
+      "role": "atributo",
+      "literal": "profesor de Educación Cívica, Castellano y Filosofía"
+     },
+     {
+      "role": "en",
+      "entity": "e_adff6b7ce612",
+      "as": "Escuela de Suboficiales del Ejército"
+     },
+     {
+      "role": "en",
+      "entity": "e_d2b2c5c4f703",
+      "as": "Liceo Barros Borgoño"
+     },
+     {
+      "role": "en",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": "1904/1910",
+     "kind": "period",
+     "start": "1904-01-01",
+     "end": "1910-12-31",
+     "explicit": false
+    },
+    "stem": "Pedro Aguirre Cerda (1879-1941)",
+    "title": "Pedro Aguirre Cerda (1879-1941)",
+    "part": "presentacion",
+    "unit": 5,
+    "char_start": 870,
+    "char_end": 1043,
+    "sentence": "Una vez recibido, fue profesor de Educación Cívica, Castellano y Filosofía en la Escuela de Suboficiales del Ejército, en el Liceo Barros Borgoño y en el Instituto Nacional.",
+    "level": 1
+   }
+  },
+  {
+   "n": 81,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_adc49ac2e3c7"
+   ],
+   "notation": "ingresar {sujeto: Benjamín Subercaseaux, a: Instituto Nacional, a: Colegio de los Sagrados Corazones}, 1912",
+   "sources": [
+    "Benjamín Subercaseaux (1902-1973)"
+   ],
+   "sentences": [
+    "De regreso en Chile inició sus estudios en su propio hogar, para posteriormente, en 1912, ingresar al Instituto Nacional y luego al Colegio de los Sagrados Corazones, comenzando así una educación de carácter formal."
+   ],
+   "statement": {
+    "id": "s_adc49ac2e3c7",
+    "tier": "periodo",
+    "predicate": "ingresar",
+    "predicate_text": "ingresar",
+    "canonical": "p_44105d11d77e",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_5f727c4d017e",
+      "as": "Benjamín Subercaseaux"
+     },
+     {
+      "role": "a",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     },
+     {
+      "role": "a",
+      "entity": "e_7ccf5b276ccf",
+      "as": "Colegio de los Sagrados Corazones"
+     }
+    ],
+    "time": {
+     "value": "1912",
+     "kind": "year",
+     "start": "1912-01-01",
+     "end": "1912-12-31",
+     "explicit": true
+    },
+    "stem": "Benjamín Subercaseaux (1902-1973)",
+    "title": "Benjamín Subercaseaux (1902-1973)",
+    "part": "presentacion",
+    "unit": 3,
+    "char_start": 496,
+    "char_end": 711,
+    "sentence": "De regreso en Chile inició sus estudios en su propio hogar, para posteriormente, en 1912, ingresar al Instituto Nacional y luego al Colegio de los Sagrados Corazones, comenzando así una educación de carácter formal.",
+    "level": 1
+   }
+  },
+  {
+   "n": 82,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_3db2928034cf"
+   ],
+   "notation": "ser profesor de castellano {sujeto: Samuel Lillo, de: Julio Barrenechea, en: Instituto Nacional}, 1919",
+   "sources": [
+    "Julio Barrenechea (1910-1979)"
+   ],
+   "sentences": [
+    "Luego de cursar las preparatorias en la escuela anexa al Liceo de Aplicación, prosiguió sus estudios de humanidades en el Instituto Nacional, donde fue su profesor de castellano, el poeta Samuel Lillo, quien descubrió su vocación poética."
+   ],
+   "statement": {
+    "id": "s_3db2928034cf",
+    "tier": "periodo",
+    "predicate": "ser profesor de castellano",
+    "predicate_text": "fue su profesor de castellano",
+    "canonical": "p_a8d15d3097c4",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_0f728d4ab727",
+      "as": "Samuel Lillo"
+     },
+     {
+      "role": "de",
+      "entity": "e_5a46143c8f08",
+      "as": "Julio Barrenechea"
+     },
+     {
+      "role": "en",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": "1919",
+     "kind": "year",
+     "start": "1919-01-01",
+     "end": "1919-12-31",
+     "explicit": false
+    },
+    "stem": "Julio Barrenechea (1910-1979)",
+    "title": "Julio Barrenechea (1910-1979)",
+    "part": "presentacion",
+    "unit": 1,
+    "char_start": 166,
+    "char_end": 404,
+    "sentence": "Luego de cursar las preparatorias en la escuela anexa al Liceo de Aplicación, prosiguió sus estudios de humanidades en el Instituto Nacional, donde fue su profesor de castellano, el poeta Samuel Lillo, quien descubrió su vocación poética.",
+    "level": 1
+   }
+  },
+  {
+   "n": 83,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_8f5772ab91f1"
+   ],
+   "notation": "ingresar {sujeto: Julio Barrenechea, a: Instituto Nacional}, 1919",
+   "sources": [
+    "Julio Barrenechea (1910-1979)"
+   ],
+   "sentences": [
+    "1919\nIngresa al Instituto Nacional donde conoce al poeta Samuel Lillo quien descubre su vocación poética"
+   ],
+   "statement": {
+    "id": "s_8f5772ab91f1",
+    "tier": "periodo",
+    "predicate": "ingresar",
+    "predicate_text": "Ingresa",
+    "canonical": "p_44105d11d77e",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_5a46143c8f08",
+      "as": "Julio Barrenechea"
+     },
+     {
+      "role": "a",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": "1919",
+     "kind": "year",
+     "start": "1919-01-01",
+     "end": "1919-12-31",
+     "explicit": true
+    },
+    "stem": "Julio Barrenechea (1910-1979)",
+    "title": "Julio Barrenechea (1910-1979)",
+    "part": "cronologia",
+    "unit": 24,
+    "char_start": 62,
+    "char_end": 166,
+    "sentence": "1919\nIngresa al Instituto Nacional donde conoce al poeta Samuel Lillo quien descubre su vocación poética",
+    "level": 1
+   }
+  },
+  {
+   "n": 84,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_6de764f69372"
+   ],
+   "notation": "continuar {sujeto: Emilio Rodríguez Mendoza, objeto: «sus estudios de Humanidades», en: Instituto Nacional}",
+   "sources": [
+    "Emilio Rodríguez Mendoza (1873-1960)"
+   ],
+   "sentences": [
+    "Inició sus estudios de Humanidades en el Colegio San Agustín y los continuó en el Instituto Nacional."
+   ],
+   "statement": {
+    "id": "s_6de764f69372",
+    "tier": "sinfecha",
+    "predicate": "continuar",
+    "predicate_text": "los continuó",
+    "canonical": "p_33acf95ee22f",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_2d6a5444cd0e",
+      "as": "Emilio Rodríguez Mendoza"
+     },
+     {
+      "role": "objeto",
+      "literal": "sus estudios de Humanidades"
+     },
+     {
+      "role": "en",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": null,
+     "kind": "unknown",
+     "start": null,
+     "end": null,
+     "explicit": false
+    },
+    "stem": "Emilio Rodríguez Mendoza (1873-1960)",
+    "title": "Emilio Rodríguez Mendoza (1873-1960)",
+    "part": "presentacion",
+    "unit": 1,
+    "char_start": 211,
+    "char_end": 312,
+    "sentence": "Inició sus estudios de Humanidades en el Colegio San Agustín y los continuó en el Instituto Nacional.",
+    "level": 1
+   }
+  },
+  {
+   "n": 85,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_acf4f1f60e05"
+   ],
+   "notation": "terminar {sujeto: Federico Errázuriz Echaurren, objeto: «sus humanidades», en: Instituto Nacional}",
+   "sources": [
+    "Federico Errázuriz Echaurren (1850-1901)"
+   ],
+   "sentences": [
+    "Sus estudios primarios los inició en el colegio San Ignacio, terminando sus humanidades en el Instituto Nacional, donde se recibió de bachiller."
+   ],
+   "statement": {
+    "id": "s_acf4f1f60e05",
+    "tier": "sinfecha",
+    "predicate": "terminar",
+    "predicate_text": "terminando",
+    "canonical": "p_0eee41895fb3",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_67a4c8e35fa7",
+      "as": "Federico Errázuriz Echaurren"
+     },
+     {
+      "role": "objeto",
+      "literal": "sus humanidades"
+     },
+     {
+      "role": "en",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": null,
+     "kind": "unknown",
+     "start": null,
+     "end": null,
+     "explicit": false
+    },
+    "stem": "Federico Errázuriz Echaurren (1850-1901)",
+    "title": "Federico Errázuriz Echaurren (1850-1901)",
+    "part": "presentacion",
+    "unit": 4,
+    "char_start": 868,
+    "char_end": 1012,
+    "sentence": "Sus estudios primarios los inició en el colegio San Ignacio, terminando sus humanidades en el Instituto Nacional, donde se recibió de bachiller.",
+    "level": 1
+   }
+  },
+  {
+   "n": 86,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_d80abc256f54"
+   ],
+   "notation": "ser rector {sujeto: Juan Nepomuceno Espejo, de: Instituto Nacional}",
+   "sources": [
+    "Juan Luis Espejo Tapia (1888-1983)"
+   ],
+   "sentences": [
+    "Nació en Santiago el 21 de febrero de 1888, en un hogar de intelectuales formado por su padre Juan Nepomuceno Espejo Varas, quien fue rector del Instituto Nacional por varias décadas y Aurora Tapia y Luco."
+   ],
+   "statement": {
+    "id": "s_d80abc256f54",
+    "tier": "sinfecha",
+    "predicate": "ser rector",
+    "predicate_text": "fue rector",
+    "canonical": "p_7ca6b2dabd5a",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_df07c13f9025",
+      "as": "Juan Nepomuceno Espejo Varas"
+     },
+     {
+      "role": "de",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": null,
+     "kind": "unknown",
+     "start": null,
+     "end": null,
+     "explicit": false
+    },
+    "stem": "Juan Luis Espejo Tapia (1888-1983)",
+    "title": "Juan Luis Espejo Tapia (1888-1983)",
+    "part": "presentacion",
+    "unit": 1,
+    "char_start": 254,
+    "char_end": 459,
+    "sentence": "Nació en Santiago el 21 de febrero de 1888, en un hogar de intelectuales formado por su padre Juan Nepomuceno Espejo Varas, quien fue rector del Instituto Nacional por varias décadas y Aurora Tapia y Luco.",
+    "level": 1
+   }
+  },
+  {
+   "n": 87,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_9f54da1345d8"
+   ],
+   "notation": "iniciar {sujeto: Luis Montt Montt, objeto: «sus estudios de Humanidades», en: Instituto Nacional}",
+   "sources": [
+    "Luis Montt Montt (1848-1909)"
+   ],
+   "sentences": [
+    "Inició sus estudios de Humanidades en el Instituto Nacional, para luego cursar Derecho en la Universidad de Chile, de donde se graduó el 16 de septiembre de 1880."
+   ],
+   "statement": {
+    "id": "s_9f54da1345d8",
+    "tier": "sinfecha",
+    "predicate": "iniciar",
+    "predicate_text": "Inició",
+    "canonical": "p_931e78502f18",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_4e6180d03b04",
+      "as": "Luis Montt Montt"
+     },
+     {
+      "role": "objeto",
+      "literal": "sus estudios de Humanidades"
+     },
+     {
+      "role": "en",
+      "entity": "e_e49fbc1d0dc7",
+      "as": "Instituto Nacional"
+     }
+    ],
+    "time": {
+     "value": null,
+     "kind": "unknown",
+     "start": null,
+     "end": null,
+     "explicit": false
+    },
+    "stem": "Luis Montt Montt (1848-1909)",
+    "title": "Luis Montt Montt (1848-1909)",
+    "part": "presentacion",
+    "unit": 3,
+    "char_start": 334,
+    "char_end": 496,
+    "sentence": "Inició sus estudios de Humanidades en el Instituto Nacional, para luego cursar Derecho en la Universidad de Chile, de donde se graduó el 16 de septiembre de 1880.",
+    "level": 1
+   }
+  }
+ ],
+ "seconds": 6.33,
+ "cost": 0.0006532424,
+ "id": "rol-3",
+ "kind": "lista por rol"
+}

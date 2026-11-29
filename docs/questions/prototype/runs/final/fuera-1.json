@@ -1,0 +1,126 @@
+{
+ "question": "¿Cuál es la capital de Francia?",
+ "graph": "corpus-final",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "writer": "zai-org/GLM-5.3-Flash",
+ "calls": [
+  {
+   "step": "leer",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "prompt_tokens": 684,
+   "completion_tokens": 38,
+   "cached": 640,
+   "cost": 1.7365600000000002e-05,
+   "seconds": 0.6,
+   "user": "¿Cuál es la capital de Francia?",
+   "raw": "{\"ambito\": \"grafo\", \"menciones\": [\"Francia\"], \"desde\": null, \"hasta\": null, \"tipo\": \"hecho\"}"
+  },
+  {
+   "step": "consultar",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "prompt_tokens": 2211,
+   "completion_tokens": 13,
+   "cached": 2176,
+   "cost": 1.3649440000000001e-05,
+   "seconds": 0.57,
+   "user": "Pregunta: «¿Cuál es la capital de Francia?»\nLeído de la pregunta: tipo «hecho»; período: no dice.\n\nEntidades del grafo para «Francia»:\n[E1] Francia · lugar · 207 afirmaciones en 106 minisitios · 1700–2011 · «País europeo donde se realizaron la primera proyección (1895) y la primera exhibición cinematográfica pública.»\n     perfil: en (89): publicar 9, instalarse 8, morir 6, participar 4, aparecer 3, estrenar 3, realizar 3, residir 3, vivir 3, estudiar 2, exiliarse 2, fundar 2, nacer 2, nombrar 2, patentar 2, permanecer 2, presentar 2, realizar giras 2, asumir como cónsul, continuar, desempeñarse, detenerse, ejercer obligaciones diplomáticas, enviar, escribir, exponer, implementar, iniciar la publicación, iniciar sus estudios, invitar a quedarse, llevar, llevarse, mantener informados, otorgar, pasar, pasar una temporada, proseguir, publicar un anticipo, recibir, recopilar materiales documentales, refugiarse, y 6 más; a (52): viajar 26, regresar 8, referir los viajes 3, enviar 2, invitar 2, traducir 2, becar, decidir abandonar, dejar, devolver, emprender viaje, iniciar su carrera diplomática, realizar, solicitar apoyo económico, visitar; de (14): adoptar, contar con el apoyo, enviar, expulsar, influenciar, y 9 más; desde (13): llegar 5, continuar la difusión, contribuir a institucionalizar, enviar, y 5 más; objeto (12): recorrer 5, visitar 4, declarar, enfrentar, y 1 más; sujeto (10): abatir, acudir al llamado, comprometer la participación, contar, y 6 más; por (6): viajar 4, exiliarse, realizar pasantías; con (5): mantener 2, advertir, generar un inconveniente diplomático, y 1 más; con destino a (2): recibir 2; entre (2): iniciar, pasar su tiempo; ante (1): designar; contra (1): estudiar\n     aparece con: España 23, Inglaterra 22, Italia 21, Estados Unidos 15, Alemania 14, Suiza 13, Chile 11, Bélgica 11\n[E2] Aldo Francia · persona · 44 afirmaciones en 3 minisitios · 1923–1996 · «Cineasta y médico pediatra chileno (1923-1996), figura central del Nuevo Cine Chileno y fundador del Festival de Cine de Viña del Mar.»\n     perfil: sujeto (37): presentar 5, fundar 3, realizar 3, recibir 3, ser 3, adquirir, concluir, conocer, decidir, decidir no filmar, desarrollarse, descubrir, desempeñarse, entrar en contacto, estrenar, formarse, iniciar, interpretar, morir, nacer, no terminar, poner en marcha, ser autor, titularse, viajar; de (5): ser 3, aparecer, inaugurar; en (1): dejar; objeto (1): impulsar\n     aparece con: Valparaíso, mi amor 4, Viña del Mar 3, Ya no basta con rezar 3, Lluvia 3, Nuevo Cine Latinoamericano en Viña del Mar 2, Carnaval 2, Neorrealismo italiano 2, Paceña 2\n[E3] Embajada de Francia · organización · 5 afirmaciones en 3 minisitios · 1973–1985 · «Misión diplomática de Francia en Chile, sede de la ceremonia de 1985.»\n[E4] Agregado Cultural de la Embajada de Chile en Francia · cargo · 4 afirmaciones en 1 minisitios · 1955–1955 · «Cargo diplomático-cultural que Opazo ocupó entre 1955 y 1958.»",
+   "raw": "{\"consultas\": [], \"ver_antes\": false}"
+  }
+ ],
+ "steps": [
+  {
+   "round": 1,
+   "plan": {
+    "consultas": [],
+    "ver_antes": false
+   },
+   "queries": []
+  }
+ ],
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "Francia"
+  ],
+  "desde": null,
+  "hasta": null,
+  "tipo": "hecho"
+ },
+ "linked": [
+  {
+   "mention": "Francia",
+   "how": "nombre",
+   "candidates": [
+    {
+     "handle": "E1",
+     "key": "e_a52fa11e6e12",
+     "name": "Francia",
+     "type": "PLACE",
+     "statements": 207,
+     "minisites": 106,
+     "years": [
+      1700,
+      2011
+     ],
+     "description": "País europeo donde se realizaron la primera proyección (1895) y la primera exhibición cinematográfica pública."
+    },
+    {
+     "handle": "E2",
+     "key": "e_309ec6f10061",
+     "name": "Aldo Francia",
+     "type": "PERSON",
+     "statements": 44,
+     "minisites": 3,
+     "years": [
+      1923,
+      1996
+     ],
+     "description": "Cineasta y médico pediatra chileno (1923-1996), figura central del Nuevo Cine Chileno y fundador del Festival de Cine de Viña del Mar."
+    },
+    {
+     "handle": "E3",
+     "key": "e_1007d4e2b2b1",
+     "name": "Embajada de Francia",
+     "type": "ORG",
+     "statements": 5,
+     "minisites": 3,
+     "years": [
+      1973,
+      1985
+     ],
+     "description": "Misión diplomática de Francia en Chile, sede de la ceremonia de 1985."
+    },
+    {
+     "handle": "E4",
+     "key": "e_05eb1cc94e66",
+     "name": "Agregado Cultural de la Embajada de Chile en Francia",
+     "type": "ROLE",
+     "statements": 4,
+     "minisites": 1,
+     "years": [
+      1955,
+      1955
+     ],
+     "description": "Cargo diplomático-cultural que Opazo ocupó entre 1955 y 1958."
+    }
+   ]
+  }
+ ],
+ "missing": [],
+ "handles": {
+  "E1": "e_a52fa11e6e12",
+  "E2": "e_309ec6f10061",
+  "E3": "e_1007d4e2b2b1",
+  "E4": "e_05eb1cc94e66"
+ },
+ "read_rows": 0,
+ "queries": [],
+ "answer": "El grafo no contiene afirmaciones con las que responder esta pregunta.",
+ "in_graph": false,
+ "check": null,
+ "rows": [],
+ "seconds": 1.2,
+ "cost": 3.101504e-05,
+ "id": "fuera-1",
+ "kind": "fuera de ámbito"
+}

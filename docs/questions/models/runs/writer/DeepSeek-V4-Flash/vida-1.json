@@ -1,0 +1,69 @@
+{
+ "id": "vida-1",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "Entre 1938 y 1941, Pedro Aguirre Cerda fue elegido presidente de Chile [4][5][21][22][25][42] y asumió el cargo el 24 o 25 de diciembre de 1938 [7][8][9][10]. Su gobierno promovió la industrialización y la educación al servicio de los intereses populares [48], impulsó un fuerte proceso de industrialización [50] y fundó la Corporación de Fomento de la Producción en 1939 [65]. También enfrentó el terremoto de Chillán y el Ariostazo [45], gestionó el traslado de refugiados españoles [67] y judíos [72], y promulgó leyes como el Decreto N° 1747 en 1940 [74]. Falleció de tuberculosis el 25 de noviembre de 1941 [78].",
+ "sentences": [
+  {
+   "text": "Entre 1938 y 1941, Pedro Aguirre Cerda fue elegido presidente de Chile [4][5][21][22][25][42] y asumió el cargo el 24 o 25 de diciembre de 1938 [7][8][9][10].",
+   "cites": [
+    4,
+    5,
+    21,
+    22,
+    25,
+    42,
+    7,
+    8,
+    9,
+    10
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Su gobierno promovió la industrialización y la educación al servicio de los intereses populares [48], impulsó un fuerte proceso de industrialización [50] y fundó la Corporación de Fomento de la Producción en 1939 [65].",
+   "cites": [
+    48,
+    50,
+    65
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "También enfrentó el terremoto de Chillán y el Ariostazo [45], gestionó el traslado de refugiados españoles [67] y judíos [72], y promulgó leyes como el Decreto N° 1747 en 1940 [74].",
+   "cites": [
+    45,
+    67,
+    72,
+    74
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Falleció de tuberculosis el 25 de noviembre de 1941 [78].",
+   "cites": [
+    78
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 86,
+  "cited": 18,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 2.21,
+ "cost": 0.0005383800000000001,
+ "calls": 1,
+ "tokens_in": 5560,
+ "tokens_out": 211,
+ "reasoning": 0
+}

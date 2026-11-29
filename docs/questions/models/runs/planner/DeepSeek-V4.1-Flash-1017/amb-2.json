@@ -1,0 +1,205 @@
+{
+ "id": "amb-2",
+ "kind": "modelo",
+ "plans": [
+  {
+   "consultas": [
+    {
+     "entidades": [
+      {
+       "id": "E1",
+       "rol": "objeto"
+      }
+     ],
+     "modo": "todas",
+     "predicados": [
+      "elegir",
+      "nombrar",
+      "investir",
+      "ratificar"
+     ],
+     "desde": null,
+     "hasta": null,
+     "palabras": "presidente",
+     "tipo_participante": null
+    }
+   ],
+   "ver_antes": false
+  }
+ ],
+ "failed": null,
+ "queries": [
+  {
+   "label": "C1",
+   "ownLevel": 0,
+   "read": 40,
+   "ownRows": 10,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Salvador Allende (objeto) · «nombrar» o «elegir» o «ratificar» o «investir» o «ratificar el triunfo presidencial» · oraciones con «presidente»",
+     "url": "e=e_b9ea386d3944~objeto&p=p_aba1c00c537a&p=p_06e58c40c3f4&p=p_7d58e166fe70&p=p_17f57adbf504&p=p_56ac8f79b4a4&texto=presidente",
+     "total": 14,
+     "minisites": 12
+    },
+    {
+     "name": "sin fijar los roles",
+     "title": "Salvador Allende · «nombrar» o «elegir» o «ratificar» o «investir» o «ratificar el triunfo presidencial» · oraciones con «presidente»",
+     "url": "e=e_b9ea386d3944&p=p_aba1c00c537a&p=p_06e58c40c3f4&p=p_7d58e166fe70&p=p_17f57adbf504&p=p_56ac8f79b4a4&texto=presidente",
+     "total": 17,
+     "minisites": 14
+    },
+    {
+     "name": "sin exigir las palabras",
+     "title": "Salvador Allende · «nombrar» o «elegir» o «ratificar» o «investir» o «ratificar el triunfo presidencial»",
+     "url": "e=e_b9ea386d3944&p=p_aba1c00c537a&p=p_06e58c40c3f4&p=p_7d58e166fe70&p=p_17f57adbf504&p=p_56ac8f79b4a4",
+     "total": 28,
+     "minisites": 16
+    },
+    {
+     "name": "todo lo de estas entidades",
+     "title": "Salvador Allende",
+     "url": "e=e_b9ea386d3944",
+     "total": 151,
+     "minisites": 53
+    }
+   ]
+  }
+ ],
+ "read": [
+  [
+   "s_496bf5f4f69a"
+  ],
+  [
+   "s_ccfbd2753579"
+  ],
+  [
+   "s_eb2be0afd79d"
+  ],
+  [
+   "s_9c026ca8ecdf"
+  ],
+  [
+   "s_9cddba47cfb5"
+  ],
+  [
+   "s_0163749edcb4"
+  ],
+  [
+   "s_630daa330519",
+   "s_e9fa284bf010"
+  ],
+  [
+   "s_88a78dbe1307"
+  ],
+  [
+   "s_60b36133df73",
+   "s_07e142d0697a",
+   "s_e950e1818cde",
+   "s_8afc57a83b53",
+   "s_ff5253ec0558"
+  ],
+  [
+   "s_ef4bf37cf342"
+  ],
+  [
+   "s_d3d9d2142175"
+  ],
+  [
+   "s_aeb9486422e5"
+  ],
+  [
+   "s_d0139a59640c"
+  ],
+  [
+   "s_f0bc099cb15d",
+   "s_4f0b9502d9ee"
+  ],
+  [
+   "s_d76afb595650",
+   "s_b1d9ee985b8f"
+  ],
+  [
+   "s_8bd43def711f"
+  ],
+  [
+   "s_cf016fb32e5c"
+  ],
+  [
+   "s_87af39416491"
+  ],
+  [
+   "s_2f4402075d41"
+  ],
+  [
+   "s_1f662d13f269"
+  ],
+  [
+   "s_cdacad2b2970"
+  ],
+  [
+   "s_e35c6bdf5cc7"
+  ],
+  [
+   "s_a060048d909b"
+  ],
+  [
+   "s_e0b16334437d"
+  ],
+  [
+   "s_d8476d5a50b5"
+  ],
+  [
+   "s_2ba9a9c2c6f7"
+  ],
+  [
+   "s_ae9f7f8859bf"
+  ],
+  [
+   "s_69db895b3d45"
+  ],
+  [
+   "s_fabaccd72714"
+  ],
+  [
+   "s_45ad7f6dbff8"
+  ],
+  [
+   "s_19b81aa5da1a"
+  ],
+  [
+   "s_92587f568d98",
+   "s_4b9dd687875c"
+  ],
+  [
+   "s_92867058ac02"
+  ],
+  [
+   "s_cce9c71f5a3a"
+  ],
+  [
+   "s_9b904a17b8c1"
+  ],
+  [
+   "s_129f755fd104"
+  ],
+  [
+   "s_fcaf07a56fe1"
+  ],
+  [
+   "s_2406768d25f0"
+  ],
+  [
+   "s_6a4eeb1830e4"
+  ],
+  [
+   "s_86e16dae3a18",
+   "s_816041f10d7c"
+  ]
+ ],
+ "own": 10,
+ "seconds": 0.79,
+ "cost": 0.00015558088000000003,
+ "calls": 1,
+ "tokens_out": 96
+}

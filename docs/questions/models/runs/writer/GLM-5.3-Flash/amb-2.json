@@ -1,0 +1,53 @@
+{
+ "id": "amb-2",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "Salvador Allende obtuvo la primera mayoría relativa (36,3 por ciento) en la elección presidencial del 4 de septiembre de 1970 [33][34]. El Congreso Nacional lo eligió Presidente de la República el 24 de octubre de 1970, con 153 votos contra 35, frente a Jorge Alessandri Rodríguez [3], y lo ratificó el 26 de octubre [4]. Fue investido y asumió como Presidente de la República el 3 y 4 de noviembre de 1970 [5][35][36].",
+ "sentences": [
+  {
+   "text": "Salvador Allende obtuvo la primera mayoría relativa (36,3 por ciento) en la elección presidencial del 4 de septiembre de 1970 [33][34].",
+   "cites": [
+    33,
+    34
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "El Congreso Nacional lo eligió Presidente de la República el 24 de octubre de 1970, con 153 votos contra 35, frente a Jorge Alessandri Rodríguez [3], y lo ratificó el 26 de octubre [4].",
+   "cites": [
+    3,
+    4
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Fue investido y asumió como Presidente de la República el 3 y 4 de noviembre de 1970 [5][35][36].",
+   "cites": [
+    5,
+    35,
+    36
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 40,
+  "cited": 7,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [
+  "investido"
+ ],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 1.25,
+ "cost": 0.00034020000000000003,
+ "calls": 1,
+ "tokens_in": 3320,
+ "tokens_out": 138,
+ "reasoning": 0
+}

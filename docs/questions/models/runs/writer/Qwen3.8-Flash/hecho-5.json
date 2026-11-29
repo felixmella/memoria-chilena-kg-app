@@ -1,0 +1,50 @@
+{
+ "id": "hecho-5",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "José Manuel Balmaceda se suicidó el 19 de septiembre de 1891 [1][2][3]. El lugar de su muerte se identifica como la Legación Argentina [2] o la embajada de Argentina [3]. Previamente, se había asilado en la embajada de Argentina el 29 de agosto de 1891 [32].",
+ "sentences": [
+  {
+   "text": "José Manuel Balmaceda se suicidó el 19 de septiembre de 1891 [1][2][3].",
+   "cites": [
+    1,
+    2,
+    3
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "El lugar de su muerte se identifica como la Legación Argentina [2] o la embajada de Argentina [3].",
+   "cites": [
+    2,
+    3
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Previamente, se había asilado en la embajada de Argentina el 29 de agosto de 1891 [32].",
+   "cites": [
+    32
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 34,
+  "cited": 4,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 2.07,
+ "cost": 0.00029951639987712,
+ "calls": 1,
+ "tokens_in": 3202,
+ "tokens_out": 102,
+ "reasoning": 0
+}

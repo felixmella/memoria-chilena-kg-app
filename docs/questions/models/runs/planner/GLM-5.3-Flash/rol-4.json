@@ -1,0 +1,178 @@
+{
+ "id": "rol-4",
+ "kind": "modelo",
+ "plans": [
+  {
+   "consultas": [
+    {
+     "entidades": [
+      {
+       "id": "E1",
+       "rol": "atributo"
+      },
+      {
+       "id": "E2",
+       "rol": "atributo"
+      },
+      {
+       "id": "E3",
+       "rol": "atributo"
+      }
+     ],
+     "modo": "cualquiera",
+     "predicados": [
+      "nombrar",
+      "designar",
+      "ser",
+      "asumir",
+      "desempeñarse",
+      "ocupar"
+     ],
+     "desde": null,
+     "hasta": null,
+     "palabras": "",
+     "tipo_participante": "PERSON"
+    }
+   ],
+   "ver_antes": false
+  }
+ ],
+ "failed": null,
+ "queries": [
+  {
+   "label": "C1",
+   "ownLevel": 0,
+   "read": 32,
+   "ownRows": 24,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Ministro del Interior (atributo) o Ministro del Interior, Relaciones Exteriores, de Guerra y Marina (atributo) o Ministro del Interior y Relaciones Exteriores (atributo) · «ser» o «desempeñarse» o «nombrar» o «asumir» o «designar» o «ocupar» … · con persona",
+     "url": "e=e_2e1400214302~atributo&e=e_17b5c0410d38~atributo&e=e_c740f216155b~atributo&modo=cualquiera&p=p_605d3374e661&p=p_a8d15d3097c4&p=p_aba1c00c537a&p=p_28bb91ab209f&p=p_8f77ae06ca75&p=p_456c21fa37f1&p=p_fb2c54ec8814&tipo=PERSON",
+     "total": 27,
+     "minisites": 18
+    },
+    {
+     "name": "sin fijar los roles",
+     "title": "Ministro del Interior o Ministro del Interior, Relaciones Exteriores, de Guerra y Marina o Ministro del Interior y Relaciones Exteriores · «ser» o «desempeñarse» o «nombrar» o «asumir» o «designar» o «ocupar» … · con persona",
+     "url": "e=e_2e1400214302&e=e_17b5c0410d38&e=e_c740f216155b&modo=cualquiera&p=p_605d3374e661&p=p_a8d15d3097c4&p=p_aba1c00c537a&p=p_28bb91ab209f&p=p_8f77ae06ca75&p=p_456c21fa37f1&p=p_fb2c54ec8814&tipo=PERSON",
+     "total": 30,
+     "minisites": 20
+    },
+    {
+     "name": "todo lo de estas entidades",
+     "title": "Ministro del Interior o Ministro del Interior, Relaciones Exteriores, de Guerra y Marina o Ministro del Interior y Relaciones Exteriores",
+     "url": "e=e_2e1400214302&e=e_17b5c0410d38&e=e_c740f216155b&modo=cualquiera",
+     "total": 35,
+     "minisites": 21
+    }
+   ]
+  }
+ ],
+ "read": [
+  [
+   "s_269ad7d4b6d2"
+  ],
+  [
+   "s_c8dfc9c11526"
+  ],
+  [
+   "s_f63b9230a3b6",
+   "s_15c413bdf52e"
+  ],
+  [
+   "s_6aaed09337c5"
+  ],
+  [
+   "s_a81f86f1a109"
+  ],
+  [
+   "s_59116117bcff"
+  ],
+  [
+   "s_3811f2b5e95d"
+  ],
+  [
+   "s_521e29138ba5",
+   "s_cecabd5a80c8"
+  ],
+  [
+   "s_36e9315a26b4"
+  ],
+  [
+   "s_b7a59096acf3"
+  ],
+  [
+   "s_608e99db1218"
+  ],
+  [
+   "s_43f2f50bb2c7"
+  ],
+  [
+   "s_432e6e337ac8"
+  ],
+  [
+   "s_f6ef0936cedb"
+  ],
+  [
+   "s_942f46f964ad"
+  ],
+  [
+   "s_8486f604ae40"
+  ],
+  [
+   "s_7a02d041b5a0"
+  ],
+  [
+   "s_2564b760d9f4"
+  ],
+  [
+   "s_f5f78d8c7897"
+  ],
+  [
+   "s_9d6757713727"
+  ],
+  [
+   "s_a0555e4375ab"
+  ],
+  [
+   "s_4b967963e00f"
+  ],
+  [
+   "s_330aed97e909"
+  ],
+  [
+   "s_009c7343da8b",
+   "s_1d583b74f354"
+  ],
+  [
+   "s_6df1bccee5e7"
+  ],
+  [
+   "s_35961f6a8a76"
+  ],
+  [
+   "s_562f8dec1f35"
+  ],
+  [
+   "s_a7147fe1b8d2"
+  ],
+  [
+   "s_c965f866db5d"
+  ],
+  [
+   "s_772fb358616b"
+  ],
+  [
+   "s_032758f4b84d"
+  ],
+  [
+   "s_22a1f82456fb"
+  ]
+ ],
+ "own": 24,
+ "seconds": 0.97,
+ "cost": 0.00017357999999999997,
+ "calls": 1,
+ "tokens_out": 98
+}

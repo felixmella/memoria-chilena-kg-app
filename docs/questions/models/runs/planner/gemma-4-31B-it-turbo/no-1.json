@@ -1,0 +1,18 @@
+{
+ "id": "no-1",
+ "kind": "aplicacion",
+ "plans": [
+  {
+   "consultas": [],
+   "ver_antes": false
+  }
+ ],
+ "failed": null,
+ "queries": [],
+ "read": [],
+ "own": 0,
+ "seconds": 1.24,
+ "cost": 0.000109620000448,
+ "calls": 1,
+ "tokens_out": 19
+}

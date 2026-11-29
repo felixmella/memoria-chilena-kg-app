@@ -1,0 +1,68 @@
+{
+ "id": "fuera-3",
+ "espera": "fuera",
+ "answer": {
+  "id": "a_c7b0679309d2",
+  "graph": "corpus-final",
+  "question": "¿Cuántos minisitios tiene este grafo?",
+  "asked_at": "2026-11-29T23:05:25+00:00",
+  "kind": "fuera",
+  "inGraph": false,
+  "text": "Esta vista responde preguntas sobre lo que el grafo contiene: personas, instituciones, obras, lugares, hechos y períodos de la historia y la cultura de Chile.",
+  "sentences": [
+   {
+    "text": "Esta vista responde preguntas sobre lo que el grafo contiene: personas, instituciones, obras, lugares, hechos y períodos de la historia y la cultura de Chile.",
+    "cites": [],
+    "queries": [],
+    "flags": []
+   }
+  ],
+  "rows": [],
+  "entities": {},
+  "focal": [],
+  "queries": [],
+  "bridges": [],
+  "linked": [],
+  "missing": [],
+  "read": {
+   "ambito": "fuera",
+   "menciones": [],
+   "desde": null,
+   "hasta": null,
+   "tipo": "cuenta"
+  },
+  "stats": {
+   "seconds": 0.48,
+   "cost": 2.2e-05,
+   "readRows": 0,
+   "cited": 0,
+   "dropped": 0,
+   "flagged": 0,
+   "calls": [
+    {
+     "step": "leer",
+     "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+     "prompt_tokens": 742,
+     "completion_tokens": 35,
+     "cached_tokens": 640,
+     "reasoning_tokens": 0,
+     "cost": 2.2167599999999994e-05,
+     "seconds": 0.48,
+     "finish": "stop"
+    }
+   ]
+  }
+ },
+ "trace": {
+  "steps": [],
+  "calls": [
+   {
+    "step": "leer",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "sent": "¿Cuántos minisitios tiene este grafo?",
+    "got": "{\"ambito\": \"fuera\", \"menciones\": [], \"desde\": null, \"hasta\": null, \"tipo\": \"cuenta\"}"
+   }
+  ],
+  "setup": "2026-11-30|deepseek-ai/DeepSeek-V4.1-Flash-1017|deepseek-ai/DeepSeek-V4.1-Flash-1017|zai-org/GLM-5.3-Flash"
+ }
+}

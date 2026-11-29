@@ -1,0 +1,77 @@
+{
+ "id": "rol-1",
+ "kind": "modelo",
+ "plans": [
+  {
+   "consultas": [
+    {
+     "entidades": [
+      {
+       "id": "E1",
+       "rol": "objeto"
+      },
+      {
+       "id": "E4",
+       "rol": "atributo"
+      }
+     ],
+     "modo": "todas",
+     "predicados": [
+      "nombrar",
+      "designar"
+     ],
+     "desde": null,
+     "hasta": null,
+     "palabras": "",
+     "tipo_participante": null
+    }
+   ],
+   "ver_antes": false
+  }
+ ],
+ "failed": null,
+ "queries": [
+  {
+   "label": "C1",
+   "ownLevel": 0,
+   "read": 2,
+   "ownRows": 1,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Pedro Aguirre Cerda (objeto) y Ministro del Interior (atributo) · «nombrar» o «designar» o «nombrar director»",
+     "url": "e=e_e76a6a4ae998~objeto&e=e_2e1400214302~atributo&p=p_aba1c00c537a&p=p_8f77ae06ca75&p=p_be1528991b78",
+     "total": 1,
+     "minisites": 1
+    },
+    {
+     "name": "sin fijar los roles",
+     "title": "Pedro Aguirre Cerda y Ministro del Interior · «nombrar» o «designar» o «nombrar director»",
+     "url": "e=e_e76a6a4ae998&e=e_2e1400214302&p=p_aba1c00c537a&p=p_8f77ae06ca75&p=p_be1528991b78",
+     "total": 1,
+     "minisites": 1
+    },
+    {
+     "name": "todo lo de estas entidades",
+     "title": "Pedro Aguirre Cerda y Ministro del Interior",
+     "url": "e=e_e76a6a4ae998&e=e_2e1400214302",
+     "total": 2,
+     "minisites": 1
+    }
+   ]
+  }
+ ],
+ "read": [
+  [
+   "s_f5f78d8c7897"
+  ],
+  [
+   "s_2564b760d9f4"
+  ]
+ ],
+ "own": 1,
+ "seconds": 7.88,
+ "cost": 0.00026069,
+ "calls": 1,
+ "tokens_out": 146
+}

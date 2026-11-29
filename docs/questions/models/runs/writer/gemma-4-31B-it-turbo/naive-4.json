@@ -1,0 +1,75 @@
+{
+ "id": "naive-4",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "La Corporación de Fomento de la Producción fue creada en 1939 [4][5][7], siendo fundada por Pedro Aguirre Cerda [18], el Frente Popular [13] y el gobierno de Pedro Aguirre Cerda [16], mediante la ley Nº6.334 el 29 de abril de ese año [4]. Su objetivo era el fomento de la economía nacional [12] y estuvo encargada de elaborar y realizar un vasto plan de fomento productivo [8].\n\nDesde 1930 lideró una industrialización por sustitución de importaciones [2], de la cual fue base en 1939 [17]. Impulsó la industrialización del país a través del acero, el petróleo y la electricidad [20], permitiendo el surgimiento de un plan de electrificación nacional [14] y logrando la creación de empresas estatales básicas para la industrialización entre 1938 y 1952 [3]. Además, creó Chile Films en 1942 [27], descubrió petróleo en Magallanes en 1945 [31] y aportó a la Editora Nacional Quimantú en 1971 [36].",
+ "sentences": [
+  {
+   "text": "La Corporación de Fomento de la Producción fue creada en 1939 [4][5][7], siendo fundada por Pedro Aguirre Cerda [18], el Frente Popular [13] y el gobierno de Pedro Aguirre Cerda [16], mediante la ley Nº6.334 el 29 de abril de ese año [4].",
+   "cites": [
+    4,
+    5,
+    7,
+    18,
+    13,
+    16,
+    4
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Su objetivo era el fomento de la economía nacional [12] y estuvo encargada de elaborar y realizar un vasto plan de fomento productivo [8].",
+   "cites": [
+    12,
+    8
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Desde 1930 lideró una industrialización por sustitución de importaciones [2], de la cual fue base en 1939 [17].",
+   "cites": [
+    2,
+    17
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Impulsó la industrialización del país a través del acero, el petróleo y la electricidad [20], permitiendo el surgimiento de un plan de electrificación nacional [14] y logrando la creación de empresas estatales básicas para la industrialización entre 1938 y 1952 [3].",
+   "cites": [
+    20,
+    14,
+    3
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Además, creó Chile Films en 1942 [27], descubrió petróleo en Magallanes en 1945 [31] y aportó a la Editora Nacional Quimantú en 1971 [36].",
+   "cites": [
+    27,
+    31,
+    36
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 40,
+  "cited": 16,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 5.13,
+ "cost": 0.00036590000039680006,
+ "calls": 1,
+ "tokens_in": 3426,
+ "tokens_out": 286,
+ "reasoning": 0
+}

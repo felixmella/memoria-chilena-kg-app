@@ -1,0 +1,2152 @@
+{
+ "id": "naive-4",
+ "espera": "si",
+ "answer": {
+  "id": "a_f1d3455a0234",
+  "graph": "corpus-final",
+  "question": "¿Qué es la CORFO?",
+  "asked_at": "2026-11-29T23:05:40+00:00",
+  "kind": "modelo",
+  "inGraph": true,
+  "text": "La Corporación de Fomento de la Producción (CORFO) fue creada el 29 de abril de 1939, mediante la ley Nº6.334, durante el gobierno de Pedro Aguirre Cerda [4][5][16][18]. Su objetivo fue el fomento de la economía nacional [12], y estuvo encargada de elaborar y realizar un vasto plan de fomento productivo [8], proponiendo formular un plan general de fomento de la producción [21]. Lideró desde 1930 una industrialización por sustitución de importaciones [2] y logró el surgimiento de empresas estatales básicas para la industrialización entre 1938 y 1952 [3]. Impulsó la industrialización del país por medio de la electricidad, el acero y el petróleo [20], aprobó el Plan de Electrificación del país en 1943 [30] y descubrió petróleo en Magallanes el 29 de diciembre de 1945 [31]. También creó Chile Films en 1942 [27], inauguró una oficina en Nueva York en 1940 [23] y aportó a la Editora Nacional Quimantú en 1971 [36].",
+  "sentences": [
+   {
+    "text": "La Corporación de Fomento de la Producción (CORFO) fue creada el 29 de abril de 1939, mediante la ley Nº6.334, durante el gobierno de Pedro Aguirre Cerda [4][5][16][18].",
+    "cites": [
+     4,
+     5,
+     16,
+     18
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "Su objetivo fue el fomento de la economía nacional [12], y estuvo encargada de elaborar y realizar un vasto plan de fomento productivo [8], proponiendo formular un plan general de fomento de la producción [21].",
+    "cites": [
+     12,
+     8,
+     21
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "Lideró desde 1930 una industrialización por sustitución de importaciones [2] y logró el surgimiento de empresas estatales básicas para la industrialización entre 1938 y 1952 [3].",
+    "cites": [
+     2,
+     3
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "Impulsó la industrialización del país por medio de la electricidad, el acero y el petróleo [20], aprobó el Plan de Electrificación del país en 1943 [30] y descubrió petróleo en Magallanes el 29 de diciembre de 1945 [31].",
+    "cites": [
+     20,
+     30,
+     31
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "También creó Chile Films en 1942 [27], inauguró una oficina en Nueva York en 1940 [23] y aportó a la Editora Nacional Quimantú en 1971 [36].",
+    "cites": [
+     27,
+     23,
+     36
+    ],
+    "queries": [],
+    "flags": []
+   }
+  ],
+  "rows": [
+   {
+    "n": 1,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_7d14f50cac2e",
+      "tier": "periodo",
+      "predicate": "asumir un activo papel en el fomento",
+      "predicate_text": "asumió un activo papel en el fomento a la actividad industrial",
+      "canonical": "p_240acf233a21",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_d0fe885324c3",
+        "as": "Estado chileno"
+       },
+       {
+        "role": "a través de",
+        "entity": "e_06882b115c73",
+        "as": "CORFO"
+       },
+       {
+        "role": "a",
+        "literal": "la actividad industrial"
+       }
+      ],
+      "time": {
+       "value": "XX",
+       "kind": "century",
+       "start": "1900-01-01",
+       "end": "1999-12-31",
+       "explicit": true
+      },
+      "stem": "Fotografía industrial",
+      "title": "Fotografía industrial",
+      "part": "presentacion",
+      "unit": 17,
+      "char_start": 3809,
+      "char_end": 4097,
+      "sentence": "A mediados del siglo XX el Estado chileno, a través de la CORFO, asumió un activo papel en el fomento a la actividad industrial, creando la Empresa Nacional de Electricidad (ENDESA) en 1944, la Compañía de Acero del Pacífico (CAP) en 1946 y la Empresa Nacional de Petróleo (ENAP) en 1950."
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_9f5106c39790",
+      "tier": "periodo",
+      "predicate": "liderar",
+      "predicate_text": "lideradas",
+      "canonical": "p_2eee95e84a79",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_06882b115c73",
+        "as": "Corporación de Fomento a la Producción"
+       },
+       {
+        "role": "objeto",
+        "literal": "una industrialización por sustitución de importaciones"
+       }
+      ],
+      "time": {
+       "value": "1930/..",
+       "kind": "period",
+       "start": "1930-01-01",
+       "end": null,
+       "explicit": false
+      },
+      "stem": "La industria textil en Chile",
+      "title": "La industria textil en Chile",
+      "part": "presentacion",
+      "unit": 11,
+      "char_start": 1972,
+      "char_end": 2230,
+      "sentence": "Tras esta crisis financiera la economía nacional se volvió proteccionista, y buscó fomentar el \"crecimiento hacia adentro\" mediante una industrialización por sustitución de importaciones, todas medidas lideradas por la Corporación de Fomento a la Producción."
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_e3542260c66e",
+      "tier": "periodo",
+      "predicate": "lograr el surgimiento",
+      "predicate_text": "logró el surgimiento de empresas estatales básicas para la industrialización",
+      "canonical": "p_e983b720e3b1",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_06882b115c73",
+        "as": "Corporación de Fomento de la Producción"
+       },
+       {
+        "role": "de",
+        "literal": "empresas estatales básicas para la industrialización"
+       }
+      ],
+      "time": {
+       "value": "1938/1952",
+       "kind": "period",
+       "start": "1938-01-01",
+       "end": "1952-12-31",
+       "explicit": false
+      },
+      "stem": "El Partido Radical (1858-1938)",
+      "title": "El Partido Radical (1858-1938)",
+      "part": "presentacion",
+      "unit": 15,
+      "char_start": 5090,
+      "char_end": 5404,
+      "sentence": "Durante estos gobiernos se implementó el modelo económico de \"industrialización por sustitución de importaciones\" que bajo la conducción de la Corporación de Fomento de la Producción logró el surgimiento de empresas estatales básicas para la industrialización y se intentó en diversas ocasiones la reforma agraria."
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_298c404384c6",
+      "tier": "periodo",
+      "predicate": "crear",
+      "predicate_text": "que crea",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_a77414957066",
+        "as": "ley Nº6.334"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_06882b115c73",
+        "as": "Corporación de Fomento a la Producción"
+       }
+      ],
+      "time": {
+       "value": "1939-04-29",
+       "kind": "date",
+       "start": "1939-04-29",
+       "end": "1939-04-29",
+       "explicit": true
+      },
+      "stem": "Corporación de Fomento a la Producción (1939-1952)",
+      "title": "Corporación de Fomento a la Producción (1939-1952)",
+      "part": "cronologia",
+      "unit": 9,
+      "char_start": 0,
+      "char_end": 96,
+      "sentence": "1939\n29 abril. Se dicta la ley Nª6.334 que crea la Corporación de Fomento a la Producción, CORFO"
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_c220cae25f59",
+      "tier": "periodo",
+      "predicate": "crear",
+      "predicate_text": "",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_06882b115c73",
+        "as": "Corporación de Fomento a la Producción"
+       }
+      ],
+      "time": {
+       "value": "1939-04-29",
+       "kind": "date",
+       "start": "1939-04-29",
+       "end": "1939-04-29",
+       "explicit": true
+      },
+      "stem": "Pedro Aguirre Cerda (1879-1941)",
+      "title": "Pedro Aguirre Cerda (1879-1941)",
+      "part": "cronologia",
+      "unit": 32,
+      "char_start": 871,
+      "char_end": 951,
+      "sentence": "1939\n29 de abril. Creación de la Corporación de Fomento a la Producción (CORFO)."
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_65505cdf492b",
+      "tier": "periodo",
+      "predicate": "fundar",
+      "predicate_text": "Su fundación",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_06882b115c73",
+        "as": "Corporación de Fomento a la Producción"
+       }
+      ],
+      "time": {
+       "value": "1939-04",
+       "kind": "date",
+       "start": "1939-04-01",
+       "end": "1939-04-30",
+       "explicit": true
+      },
+      "stem": "Corporación de Fomento a la Producción (1939-1952)",
+      "title": "Corporación de Fomento a la Producción (1939-1952)",
+      "part": "presentacion",
+      "unit": 1,
+      "char_start": 451,
+      "char_end": 662,
+      "sentence": "Su fundación, en abril de 1939, estuvo relacionada con las iniciativas del gobierno de Pedro Aguirre Cerda para socorrer a los damnificados del terremoto de Chillán y el fomento de la infraestructura productiva."
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_1afbbf6ecc6f",
+      "tier": "periodo",
+      "predicate": "crear",
+      "predicate_text": "Se crearon",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_06882b115c73",
+        "as": "Corporación de Fomento a la Producción"
+       }
+      ],
+      "time": {
+       "value": "1939",
+       "kind": "year",
+       "start": "1939-01-01",
+       "end": "1939-12-31",
+       "explicit": false
+      },
+      "stem": "Corporación de Fomento a la Producción (1939-1952)",
+      "title": "Corporación de Fomento a la Producción (1939-1952)",
+      "part": "presentacion",
+      "unit": 2,
+      "char_start": 663,
+      "char_end": 816,
+      "sentence": "Se crearon dos corporaciones, una bajo el nombre de \"Corporación de Reconstrucción y Auxilio\" y otra denominada \"Corporación de Fomento a la Producción\"."
+     },
+     {
+      "id": "s_625613a7cdfe",
+      "tier": "periodo",
+      "predicate": "crear",
+      "predicate_text": "Se crea",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_06882b115c73",
+        "as": "Corporación de Fomento a la Producción"
+       }
+      ],
+      "time": {
+       "value": "1939",
+       "kind": "year",
+       "start": "1939-01-01",
+       "end": "1939-12-31",
+       "explicit": true
+      },
+      "stem": "La energía hidráulica en Chile",
+      "title": "La energía hidráulica en Chile",
+      "part": "cronologia",
+      "unit": 27,
+      "char_start": 507,
+      "char_end": 562,
+      "sentence": "1939\nSe crea la Corporación del Fomento a la Producción"
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_268209628b7b",
+      "tier": "periodo",
+      "predicate": "estar encargada",
+      "predicate_text": "estar encargada de elaborar y realizar",
+      "canonical": "p_1f74f30df481",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_06882b115c73",
+        "as": "Corporación de Fomento a la Producción"
+       },
+       {
+        "role": "de",
+        "literal": "elaborar y realizar un vasto plan de fomento productivo"
+       }
+      ],
+      "time": {
+       "value": "1939",
+       "kind": "year",
+       "start": "1939-01-01",
+       "end": "1939-12-31",
+       "explicit": false
+      },
+      "stem": "Corporación de Fomento a la Producción (1939-1952)",
+      "title": "Corporación de Fomento a la Producción (1939-1952)",
+      "part": "presentacion",
+      "unit": 3,
+      "char_start": 817,
+      "char_end": 1159,
+      "sentence": "Esta última, estaría encargada de elaborar y realizar un vasto plan de fomento productivo, autorizándose para su financiamiento la contratación de empréstitos, un aumento general de los impuestos, un impuesto adicional a las utilidades de las empresas del cobre y el empleo transitorio de los fondos asignados al servicio de la deuda externa."
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_36b1ea99da06",
+      "tier": "periodo",
+      "predicate": "implementar",
+      "predicate_text": "estuvo en implementar",
+      "canonical": "p_2bef16237f37",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_06882b115c73",
+        "as": "Corporación de Fomento a la Producción"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_250b79082595",
+        "as": "Planes de Acción Inmediata"
+       }
+      ],
+      "time": {
+       "value": "1939",
+       "kind": "year",
+       "start": "1939-01-01",
+       "end": "1939-12-31",
+       "explicit": false
+      },
+      "stem": "Corporación de Fomento a la Producción (1939-1952)",
+      "title": "Corporación de Fomento a la Producción (1939-1952)",
+      "part": "presentacion",
+      "unit": 4,
+      "char_start": 1161,
+      "char_end": 1584,
+      "sentence": "La Corporación se proponía \"formular un plan general de fomento de la producción, destinado a elevar el nivel de vida de la población\"; sin embargo, su estrategia inicial estuvo en implementar los llamados \"Planes de Acción Inmediata\" que reunían proyectos de fomento que ingenieros y gremios empresariales habían propuesto por años en los ámbitos de la industria, electricidad, minería, comercio, transporte y agricultura."
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_25040ae89816",
+      "tier": "periodo",
+      "predicate": "poner en acción",
+      "predicate_text": "pone en acción",
+      "canonical": "p_7298b429e2ad",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_06882b115c73",
+        "as": "Corporación de Fomento a la Producción"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_250b79082595",
+        "as": "Planes de Acción Inmediata"
+       }
+      ],
+      "time": {
+       "value": "1939",
+       "kind": "year",
+       "start": "1939-01-01",
+       "end": "1939-12-31",
+       "explicit": true
+      },
+      "stem": "Corporación de Fomento a la Producción (1939-1952)",
+      "title": "Corporación de Fomento a la Producción (1939-1952)",
+      "part": "cronologia",
+      "unit": 10,
+      "char_start": 98,
+      "char_end": 157,
+      "sentence": "1939\nLa CORFO pone en acción los Planes de Acción Inmediata"
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_a44c82f4a6c8",
+      "tier": "periodo",
+      "predicate": "crear",
+      "predicate_text": "creó",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_fefa0102d749",
+        "as": "Frente Popular"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_06882b115c73",
+        "as": "Corporación de Fomento de la Producción"
+       }
+      ],
+      "time": {
+       "value": "1939",
+       "kind": "year",
+       "start": "1939-01-01",
+       "end": "1939-12-31",
+       "explicit": true
+      },
+      "stem": "El Frente Popular (1936-1941)",
+      "title": "El Frente Popular (1936-1941)",
+      "part": "presentacion",
+      "unit": 12,
+      "char_start": 2677,
+      "char_end": 2990,
+      "sentence": "Una vez en el gobierno, la coalición de centroizquierda creó, en 1939, la Corporación de Fomento de la Producción (CORFO), cuyo objetivo fue el fomento de la economía nacional en sus diversas áreas, mediante políticas públicas tendientes a fomentar la producción industrial y la modernización del sector agrícola."
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_e684731893a7",
+      "tier": "periodo",
+      "predicate": "ser el objetivo",
+      "predicate_text": "cuyo objetivo fue",
+      "canonical": "p_a3b897122f5f",
+      "args": [
+       {
+        "role": "de",
+        "entity": "e_06882b115c73",
+        "as": "Corporación de Fomento de la Producción"
+       },
+       {
+        "role": "atributo",
+        "literal": "el fomento de la economía nacional"
+       }
+      ],
+      "time": {
+       "value": "1939",
+       "kind": "year",
+       "start": "1939-01-01",
+       "end": "1939-12-31",
+       "explicit": true
+      },
+      "stem": "El Frente Popular (1936-1941)",
+      "title": "El Frente Popular (1936-1941)",
+      "part": "presentacion",
+      "unit": 12,
+      "char_start": 2677,
+      "char_end": 2990,
+      "sentence": "Una vez en el gobierno, la coalición de centroizquierda creó, en 1939, la Corporación de Fomento de la Producción (CORFO), cuyo objetivo fue el fomento de la economía nacional en sus diversas áreas, mediante políticas públicas tendientes a fomentar la producción industrial y la modernización del sector agrícola."
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_b802f96ecf6e",
+      "tier": "periodo",
+      "predicate": "fundar",
+      "predicate_text": "Se funda la Corporación de Fomento de la Producción (CORFO)",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_06882b115c73",
+        "as": "Corporación de Fomento de la Producción"
+       }
+      ],
+      "time": {
+       "value": "1939",
+       "kind": "year",
+       "start": "1939-01-01",
+       "end": "1939-12-31",
+       "explicit": true
+      },
+      "stem": "El Frente Popular (1936-1941)",
+      "title": "El Frente Popular (1936-1941)",
+      "part": "cronologia",
+      "unit": 30,
+      "char_start": 1596,
+      "char_end": 1660,
+      "sentence": "1939\nSe funda la Corporación de Fomento de la Producción (CORFO)"
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_82912b461afd",
+      "tier": "periodo",
+      "predicate": "permitir el surgimiento",
+      "predicate_text": "permitió el surgimiento",
+      "canonical": "p_bdc8e93c4e70",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_06882b115c73",
+        "as": "Corporación de Fomento a la Producción"
+       },
+       {
+        "role": "objeto",
+        "literal": "un plan de electrificación nacional"
+       }
+      ],
+      "time": {
+       "value": "1939",
+       "kind": "year",
+       "start": "1939-01-01",
+       "end": "1939-12-31",
+       "explicit": false
+      },
+      "stem": "La energía hidráulica en Chile",
+      "title": "La energía hidráulica en Chile",
+      "part": "presentacion",
+      "unit": 11,
+      "char_start": 1973,
+      "char_end": 2307,
+      "sentence": "Dos años más tarde, la fundación de la Corporación de Fomento a la Producción permitió el surgimiento de un plan de electrificación nacional, el que proponía que, en un lapso de dos décadas, se construyeran centrales hidroeléctricas de generación y líneas de distribución para mejorar los servicios eléctricos de norte a sur de Chile."
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_763567b13823",
+      "tier": "periodo",
+      "predicate": "aprobar la creación",
+      "predicate_text": "aprobó la creación de la Corporación de Fomento y Reconstrucción (CORFO)",
+      "canonical": "p_244e439e6838",
+      "args": [
+       {
+        "role": "sujeto",
+        "literal": "el parlamento"
+       },
+       {
+        "role": "de",
+        "entity": "e_06882b115c73",
+        "as": "Corporación de Fomento y Reconstrucción"
+       }
+      ],
+      "time": {
+       "value": "1939",
+       "kind": "year",
+       "start": "1939-01-01",
+       "end": "1939-12-31",
+       "explicit": false
+      },
+      "stem": "Los terremotos en Chile (1570-2010)",
+      "title": "Los terremotos en Chile (1570-2010)",
+      "part": "presentacion",
+      "unit": 25,
+      "char_start": 3987,
+      "char_end": 4240,
+      "sentence": "Esto representó la oportunidad ideal para que el parlamento aprobara la creación de la Corporación de Fomento y Reconstrucción (CORFO), institución a través de la cual el Estado dirigió la reconstrucción del país y el fomento de la actividad industrial."
+     }
+    ]
+   },
+   {
+    "n": 16,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_c142f89e3219",
+      "tier": "periodo",
+      "predicate": "crear",
+      "predicate_text": "creó",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_37f619265c71",
+        "as": "gobierno de Pedro Aguirre Cerda"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_06882b115c73",
+        "as": "Corporación de fomento a la producción (CORFO)"
+       }
+      ],
+      "time": {
+       "value": "1939",
+       "kind": "year",
+       "start": "1939-01-01",
+       "end": "1939-12-31",
+       "explicit": true
+      },
+      "stem": "Migración campo ciudad (1885-1952)",
+      "title": "Migración campo ciudad (1885-1952)",
+      "part": "presentacion",
+      "unit": 14,
+      "char_start": 2323,
+      "char_end": 2542,
+      "sentence": "Buscando remediar este problema, en 1939, el gobierno de Pedro Aguirre Cerda creó la Corporación de fomento a la producción (CORFO), base de un programa estatal de Industrialización para la sustitución de importaciones."
+     }
+    ]
+   },
+   {
+    "n": 17,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_f0d712e9616e",
+      "tier": "periodo",
+      "predicate": "ser base",
+      "predicate_text": "base",
+      "canonical": "p_2223aeeba8a0",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_06882b115c73",
+        "as": "Corporación de fomento a la producción (CORFO)"
+       },
+       {
+        "role": "de",
+        "entity": "e_c9d1fd309996",
+        "as": "Industrialización para la sustitución de importaciones"
+       }
+      ],
+      "time": {
+       "value": "1939",
+       "kind": "year",
+       "start": "1939-01-01",
+       "end": "1939-12-31",
+       "explicit": true
+      },
+      "stem": "Migración campo ciudad (1885-1952)",
+      "title": "Migración campo ciudad (1885-1952)",
+      "part": "presentacion",
+      "unit": 14,
+      "char_start": 2323,
+      "char_end": 2542,
+      "sentence": "Buscando remediar este problema, en 1939, el gobierno de Pedro Aguirre Cerda creó la Corporación de fomento a la producción (CORFO), base de un programa estatal de Industrialización para la sustitución de importaciones."
+     }
+    ]
+   },
+   {
+    "n": 18,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_449edb17faab",
+      "tier": "periodo",
+      "predicate": "fundar",
+      "predicate_text": "fundó",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_e76a6a4ae998",
+        "as": "Pedro Aguirre Cerda"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_06882b115c73",
+        "as": "Corporación de Fomento a la Producción"
+       }
+      ],
+      "time": {
+       "value": "1939",
+       "kind": "year",
+       "start": "1939-01-01",
+       "end": "1939-12-31",
+       "explicit": false
+      },
+      "stem": "Pedro Aguirre Cerda (1879-1941)",
+      "title": "Pedro Aguirre Cerda (1879-1941)",
+      "part": "presentacion",
+      "unit": 9,
+      "char_start": 1478,
+      "char_end": 1834,
+      "sentence": "Durante su mandato, impulsó un fuerte proceso de industrialización, para lo que fundó la Corporación de Fomento a la Producción como parte de un ambicioso plan de desarrollo económico que contemplaba la construcción de plantas eléctricas y siderúrgicas, la explotación de petróleo, el apoyo a la industria manufacturera y la mecanización de la agricultura."
+     }
+    ]
+   },
+   {
+    "n": 19,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_a2b34b97f99b",
+      "tier": "periodo",
+      "predicate": "incluir la creación",
+      "predicate_text": "incluyeron la creación",
+      "canonical": "p_8ab84767594f",
+      "args": [
+       {
+        "role": "sujeto",
+        "literal": "las acciones reparadoras del gobierno"
+       },
+       {
+        "role": "de",
+        "entity": "e_06882b115c73",
+        "as": "Corporación de Fomento"
+       }
+      ],
+      "time": {
+       "value": "1939/..",
+       "kind": "period",
+       "start": "1939-01-01",
+       "end": null,
+       "explicit": false
+      },
+      "stem": "Concepción y Talcahuano en el siglo XX",
+      "title": "Concepción y Talcahuano en el siglo XX",
+      "part": "presentacion",
+      "unit": 5,
+      "char_start": 888,
+      "char_end": 1203,
+      "sentence": "Después del terremoto de 1939, que afectó seriamente a la zona, las acciones reparadoras del gobierno incluyeron la creación de la Corporación de Fomento, CORFO, organismo que impulsó la industrialización del país por medio de proyectos claves para la economía nacional como la electricidad, el acero y el petróleo."
+     }
+    ]
+   },
+   {
+    "n": 20,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_f6938b395e7b",
+      "tier": "periodo",
+      "predicate": "impulsar la industrialización",
+      "predicate_text": "impulsó la industrialización",
+      "canonical": "p_db496056e731",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_06882b115c73",
+        "as": "Corporación de Fomento"
+       },
+       {
+        "role": "de",
+        "literal": "el país"
+       },
+       {
+        "role": "por medio de",
+        "literal": "la electricidad"
+       },
+       {
+        "role": "por medio de",
+        "literal": "el acero"
+       },
+       {
+        "role": "por medio de",
+        "literal": "el petróleo"
+       }
+      ],
+      "time": {
+       "value": "1939/..",
+       "kind": "period",
+       "start": "1939-01-01",
+       "end": null,
+       "explicit": false
+      },
+      "stem": "Concepción y Talcahuano en el siglo XX",
+      "title": "Concepción y Talcahuano en el siglo XX",
+      "part": "presentacion",
+      "unit": 5,
+      "char_start": 888,
+      "char_end": 1203,
+      "sentence": "Después del terremoto de 1939, que afectó seriamente a la zona, las acciones reparadoras del gobierno incluyeron la creación de la Corporación de Fomento, CORFO, organismo que impulsó la industrialización del país por medio de proyectos claves para la economía nacional como la electricidad, el acero y el petróleo."
+     }
+    ]
+   },
+   {
+    "n": 21,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_2acfd1927416",
+      "tier": "periodo",
+      "predicate": "proponer formular",
+      "predicate_text": "se proponía formular",
+      "canonical": "p_6a66d6c3d696",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_06882b115c73",
+        "as": "Corporación de Fomento a la Producción"
+       },
+       {
+        "role": "objeto",
+        "literal": "un plan general de fomento de la producción"
+       }
+      ],
+      "time": {
+       "value": "1939/..",
+       "kind": "period",
+       "start": "1939-01-01",
+       "end": null,
+       "explicit": false
+      },
+      "stem": "Corporación de Fomento a la Producción (1939-1952)",
+      "title": "Corporación de Fomento a la Producción (1939-1952)",
+      "part": "presentacion",
+      "unit": 4,
+      "char_start": 1161,
+      "char_end": 1584,
+      "sentence": "La Corporación se proponía \"formular un plan general de fomento de la producción, destinado a elevar el nivel de vida de la población\"; sin embargo, su estrategia inicial estuvo en implementar los llamados \"Planes de Acción Inmediata\" que reunían proyectos de fomento que ingenieros y gremios empresariales habían propuesto por años en los ámbitos de la industria, electricidad, minería, comercio, transporte y agricultura."
+     }
+    ]
+   },
+   {
+    "n": 22,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_adb9df45a21a",
+      "tier": "periodo",
+      "predicate": "mantener",
+      "predicate_text": "fue mantener",
+      "canonical": "p_57b5bf939209",
+      "args": [
+       {
+        "role": "sujeto",
+        "literal": "el costo político"
+       },
+       {
+        "role": "de",
+        "entity": "e_06882b115c73",
+        "as": "Corporación de fomento a la producción (CORFO)"
+       },
+       {
+        "role": "objeto",
+        "literal": "la legislación sindical"
+       },
+       {
+        "role": "en",
+        "literal": "el agro"
+       }
+      ],
+      "time": {
+       "value": "1939/..",
+       "kind": "period",
+       "start": "1939-01-01",
+       "end": null,
+       "explicit": false
+      },
+      "stem": "Migración campo ciudad (1885-1952)",
+      "title": "Migración campo ciudad (1885-1952)",
+      "part": "presentacion",
+      "unit": 15,
+      "char_start": 2543,
+      "char_end": 2803,
+      "sentence": "No obstante, el costo político de la creación de CORFO fue mantener inmutable la legislación sindical en el agro, por lo que las condiciones de vida de los campesinos, el principal grupo atraído por la migración, continuaron tan desmejoradas como en el pasado."
+     }
+    ]
+   },
+   {
+    "n": 23,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_15b28b5b0b9a",
+      "tier": "periodo",
+      "predicate": "inaugurar",
+      "predicate_text": "inaugura",
+      "canonical": "p_ca20a3c62a13",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_06882b115c73",
+        "as": "Corporación de Fomento a la Producción"
+       },
+       {
+        "role": "objeto",
+        "literal": "su oficina"
+       },
+       {
+        "role": "en",
+        "entity": "e_6da0b455f128",
+        "as": "Nueva York"
+       }
+      ],
+      "time": {
+       "value": "1940",
+       "kind": "year",
+       "start": "1940-01-01",
+       "end": "1940-12-31",
+       "explicit": true
+      },
+      "stem": "Corporación de Fomento a la Producción (1939-1952)",
+      "title": "Corporación de Fomento a la Producción (1939-1952)",
+      "part": "cronologia",
+      "unit": 11,
+      "char_start": 159,
+      "char_end": 206,
+      "sentence": "1940\nLa CORFO inaugura su oficina en Nueva York"
+     }
+    ]
+   },
+   {
+    "n": 24,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_7f4402a38f97",
+      "tier": "periodo",
+      "predicate": "aumentar el número",
+      "predicate_text": "aumentó el número",
+      "canonical": "p_605260220b71",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_2607d062a441",
+        "as": "villa de Santa Cruz de Triana"
+       },
+       {
+        "role": "de",
+        "literal": "establecimientos agroindustriales"
+       },
+       {
+        "role": "con",
+        "entity": "e_06882b115c73",
+        "as": "CORFO"
+       }
+      ],
+      "time": {
+       "value": "1940/..",
+       "kind": "period",
+       "start": "1940-01-01",
+       "end": null,
+       "explicit": true
+      },
+      "stem": "Rancagua y los valles de Cachapoal y Colchagua (1500-2007)",
+      "title": "Rancagua y los valles de Cachapoal y Colchagua (1500-2007)",
+      "part": "presentacion",
+      "unit": 10,
+      "char_start": 2385,
+      "char_end": 2496,
+      "sentence": "A partir de 1940 y con el impulso de la CORFO, Rancagua aumentó el número de establecimientos agroindustriales."
+     }
+    ]
+   },
+   {
+    "n": 25,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_09fd770e21d0",
+      "tier": "periodo",
+      "predicate": "ser filial",
+      "predicate_text": "filial",
+      "canonical": "p_da513294cd71",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_729b48adb978",
+        "as": "Chile Films"
+       },
+       {
+        "role": "de",
+        "entity": "e_06882b115c73",
+        "as": "Corporación de Fomento de la Producción"
+       }
+      ],
+      "time": {
+       "value": "1942-07-16",
+       "kind": "date",
+       "start": "1942-07-16",
+       "end": "1942-07-16",
+       "explicit": false
+      },
+      "stem": "Cine y literatura en Chile",
+      "title": "Cine y literatura en Chile",
+      "part": "cronologia",
+      "unit": 21,
+      "char_start": 474,
+      "char_end": 630,
+      "sentence": "1942\n16 de julio. A través del Decreto Supremo Nº 2581 se crea Chile Films, filial de la CORFO, con el objeto de apoyar la industria cinematográfica chilena"
+     }
+    ]
+   },
+   {
+    "n": 26,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_243477e4d9b1",
+      "tier": "periodo",
+      "predicate": "crear",
+      "predicate_text": "se creó",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_729b48adb978",
+        "as": "Chile Films"
+       },
+       {
+        "role": "con el apoyo de",
+        "entity": "e_06882b115c73",
+        "as": "Corporación de Fomento de la Producción"
+       }
+      ],
+      "time": {
+       "value": "1942",
+       "kind": "year",
+       "start": "1942-01-01",
+       "end": "1942-12-31",
+       "explicit": true
+      },
+      "stem": "Cine y literatura en Chile",
+      "title": "Cine y literatura en Chile",
+      "part": "presentacion",
+      "unit": 8,
+      "char_start": 1565,
+      "char_end": 1739,
+      "sentence": "En 1942, con el apoyo de la Corporación de Fomento de la Producción se creó Chile Films, con el objeto de sistematizar y promocionar la producción cinematográfica en el país."
+     }
+    ]
+   },
+   {
+    "n": 27,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_a38f7d1d5176",
+      "tier": "periodo",
+      "predicate": "crear",
+      "predicate_text": "crea",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_06882b115c73",
+        "as": "CORFO"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_729b48adb978",
+        "as": "Chile Films"
+       }
+      ],
+      "time": {
+       "value": "1942",
+       "kind": "year",
+       "start": "1942-01-01",
+       "end": "1942-12-31",
+       "explicit": true
+      },
+      "stem": "El Cine Documental en Chile (1896-1965)",
+      "title": "El Cine Documental en Chile (1896-1965)",
+      "part": "cronologia",
+      "unit": 25,
+      "char_start": 378,
+      "char_end": 442,
+      "sentence": "1942\nLa Corporación de Fomento de la Producción crea Chile Films"
+     },
+     {
+      "id": "s_9acac1c6930f",
+      "tier": "periodo",
+      "predicate": "crear",
+      "predicate_text": "crea",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_06882b115c73",
+        "as": "Corporación de Fomento"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_729b48adb978",
+        "as": "Chile Films"
+       }
+      ],
+      "time": {
+       "value": "1942",
+       "kind": "year",
+       "start": "1942-01-01",
+       "end": "1942-12-31",
+       "explicit": true
+      },
+      "stem": "El cine chileno (1910-1950)",
+      "title": "El cine chileno (1910-1950)",
+      "part": "cronologia",
+      "unit": 30,
+      "char_start": 802,
+      "char_end": 866,
+      "sentence": "1942\nLa Corporación de Fomento de la Producción crea Chile Films"
+     },
+     {
+      "id": "s_89a06159c797",
+      "tier": "periodo",
+      "predicate": "crear",
+      "predicate_text": "crea",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_06882b115c73",
+        "as": "Corporación de Fomento de la Producción"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_729b48adb978",
+        "as": "Chile Films"
+       }
+      ],
+      "time": {
+       "value": "1942",
+       "kind": "year",
+       "start": "1942-01-01",
+       "end": "1942-12-31",
+       "explicit": true
+      },
+      "stem": "Las Revistas de Cine (1915-2006)",
+      "title": "Las Revistas de Cine (1915-2006)",
+      "part": "cronologia",
+      "unit": 19,
+      "char_start": 232,
+      "char_end": 296,
+      "sentence": "1942\nLa Corporación de Fomento de la Producción crea Chile Films"
+     },
+     {
+      "id": "s_7aeb9cb63c9f",
+      "tier": "periodo",
+      "predicate": "crear",
+      "predicate_text": "crea",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_06882b115c73",
+        "as": "Corporación de Fomento de la Producción"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_729b48adb978",
+        "as": "Chile Films"
+       }
+      ],
+      "time": {
+       "value": "1942",
+       "kind": "year",
+       "start": "1942-01-01",
+       "end": "1942-12-31",
+       "explicit": true
+      },
+      "stem": "Las salas de cine en Chile (1896-2000)",
+      "title": "Las salas de cine en Chile (1896-2000)",
+      "part": "cronologia",
+      "unit": 33,
+      "char_start": 439,
+      "char_end": 503,
+      "sentence": "1942\nLa Corporación de Fomento de la Producción crea Chile Films"
+     }
+    ]
+   },
+   {
+    "n": 28,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_557d99444238",
+      "tier": "periodo",
+      "predicate": "decidir crear",
+      "predicate_text": "decidió crear",
+      "canonical": "p_fab755522d7d",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_06882b115c73",
+        "as": "Corporación de Fomento"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_729b48adb978",
+        "as": "Chile Films"
+       }
+      ],
+      "time": {
+       "value": "1942",
+       "kind": "year",
+       "start": "1942-01-01",
+       "end": "1942-12-31",
+       "explicit": true
+      },
+      "stem": "El cine chileno (1910-1950)",
+      "title": "El cine chileno (1910-1950)",
+      "part": "presentacion",
+      "unit": 18,
+      "char_start": 2321,
+      "char_end": 3004,
+      "sentence": "Y fue en estos años en los que se consolidaron directores como Jorge \"Coke\" Délano (con Norte y Sur, de 1934, primer film sonoro chileno), el italiano Eugenio de Liguoro (Verdejo gasta un millón de 1941 y Entre gallos y medianoche de 1942) y el argentino José Bohr (P'al otro la'o, de 1942), que lograron convocar en masa al público nacional. a partir de estos éxitos, la recién instalada Corporación de Fomento decidió crear en 1942 una compañía nacional, Chile Films, que en menos de una década produjo varias obras, destacando La amarga verdad (1945) de Carlos Borcosque, El hombre que se llevaron (1946) de Jorge Délano y La dama de las camelias (1947) de José Bohr, entre otras."
+     }
+    ]
+   },
+   {
+    "n": 29,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_472f07825d34",
+      "tier": "periodo",
+      "predicate": "continuar impulsando el desarrollo",
+      "predicate_text": "continuó impulsando el desarrollo",
+      "canonical": "p_220d87ff7531",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_6a68e6a4afc2",
+        "as": "gobierno de Juan Antonio Ríos"
+       },
+       {
+        "role": "por medio de",
+        "entity": "e_06882b115c73",
+        "as": "Corporación de Fomento de la Producción"
+       },
+       {
+        "role": "de",
+        "literal": "las industrias del acero, la electricidad y el petróleo"
+       }
+      ],
+      "time": {
+       "value": "1942/1946",
+       "kind": "period",
+       "start": "1942-01-01",
+       "end": "1946-12-31",
+       "explicit": false
+      },
+      "stem": "Juan Antonio Ríos (1888-1946)",
+      "title": "Juan Antonio Ríos (1888-1946)",
+      "part": "presentacion",
+      "unit": 15,
+      "char_start": 2933,
+      "char_end": 3276,
+      "sentence": "Por medio de la Corporación de Fomento de la Producción, su gobierno continuó impulsando el desarrollo de las industrias del acero, la electricidad y el petróleo, además de crear la Empresa Nacional de Electricidad S.A. (ENDESA) en 1943, la Compañía de Aceros del Pacífico S.A. (CAP) en 1946 y la exitosa prospección de petróleo en Magallanes."
+     }
+    ]
+   },
+   {
+    "n": 30,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_4b9d931f5aa2",
+      "tier": "periodo",
+      "predicate": "aprobar",
+      "predicate_text": "aprueba",
+      "canonical": "p_decfe0955274",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_06882b115c73",
+        "as": "Corporación de Fomento a la Producción"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_512801795dd1",
+        "as": "Plan de Electrificación del país"
+       }
+      ],
+      "time": {
+       "value": "1943",
+       "kind": "year",
+       "start": "1943-01-01",
+       "end": "1943-12-31",
+       "explicit": true
+      },
+      "stem": "Corporación de Fomento a la Producción (1939-1952)",
+      "title": "Corporación de Fomento a la Producción (1939-1952)",
+      "part": "cronologia",
+      "unit": 12,
+      "char_start": 208,
+      "char_end": 265,
+      "sentence": "1943\nLa CORFO aprueba el Plan de Electrificación del país"
+     }
+    ]
+   },
+   {
+    "n": 31,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_3e9a5723d8dc",
+      "tier": "periodo",
+      "predicate": "descubrir",
+      "predicate_text": "descubre",
+      "canonical": "p_9a701cdab6b0",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_06882b115c73",
+        "as": "Corporación de Fomento a la Producción"
+       },
+       {
+        "role": "objeto",
+        "literal": "petróleo"
+       },
+       {
+        "role": "en",
+        "entity": "e_ff95f6095047",
+        "as": "Magallanes"
+       }
+      ],
+      "time": {
+       "value": "1945-12-29",
+       "kind": "date",
+       "start": "1945-12-29",
+       "end": "1945-12-29",
+       "explicit": true
+      },
+      "stem": "Corporación de Fomento a la Producción (1939-1952)",
+      "title": "Corporación de Fomento a la Producción (1939-1952)",
+      "part": "cronologia",
+      "unit": 15,
+      "char_start": 369,
+      "char_end": 428,
+      "sentence": "1945\n29 diciembre. La CORFO descubre petróleo en Magallanes"
+     }
+    ]
+   },
+   {
+    "n": 32,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_197b038158e2",
+      "tier": "periodo",
+      "predicate": "permitir el término",
+      "predicate_text": "permitió",
+      "canonical": "p_675847d10ab2",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_6457cec2ea99",
+        "as": "Segunda Guerra Mundial"
+       },
+       {
+        "role": "a",
+        "entity": "e_06882b115c73",
+        "as": "Corporación de Fomento a la Producción"
+       },
+       {
+        "role": "objeto",
+        "literal": "la concreción de empresas estatales básicas para la industrialización"
+       }
+      ],
+      "time": {
+       "value": "1945",
+       "kind": "year",
+       "start": "1945-01-01",
+       "end": "1945-12-31",
+       "explicit": false
+      },
+      "stem": "Corporación de Fomento a la Producción (1939-1952)",
+      "title": "Corporación de Fomento a la Producción (1939-1952)",
+      "part": "presentacion",
+      "unit": 6,
+      "char_start": 1765,
+      "char_end": 2197,
+      "sentence": "Empero, el término del conflico bélico permitió a la CORFO la concreción de empresas estatales básicas para la industrialización: la Empresa Nacional de Electricidad S.A. (1944), con un plan de electrificación nacional exitoso; la Compañía de Acero de Pacífico S.A. (1946), una gran usina de acero en Huachipato; la Empresa Nacional de Petróleos S.A. (1950), prospección petrolífera en Magallanes y abastecimiento de crudo nacional."
+     }
+    ]
+   },
+   {
+    "n": 33,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_a31b7cb84d75",
+      "tier": "periodo",
+      "predicate": "arrendar",
+      "predicate_text": "arrienda",
+      "canonical": "p_5620d6b69b9a",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_06882b115c73",
+        "as": "Corporación de Fomento"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_729b48adb978",
+        "as": "Chile Films"
+       },
+       {
+        "role": "a",
+        "literal": "particulares"
+       }
+      ],
+      "time": {
+       "value": "1949",
+       "kind": "year",
+       "start": "1949-01-01",
+       "end": "1949-12-31",
+       "explicit": true
+      },
+      "stem": "El cine chileno (1910-1950)",
+      "title": "El cine chileno (1910-1950)",
+      "part": "cronologia",
+      "unit": 32,
+      "char_start": 1055,
+      "char_end": 1101,
+      "sentence": "1949\nCORFO arrienda Chile Films a particulares"
+     }
+    ]
+   },
+   {
+    "n": 34,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_1f6e87bddb07",
+      "tier": "periodo",
+      "predicate": "producir los stands y exhibiciones",
+      "predicate_text": "produce",
+      "canonical": "p_f8d473650321",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_1c66aed4f7f0",
+        "as": "Luis Ladrón de Guevara"
+       },
+       {
+        "role": "de",
+        "entity": "e_06882b115c73",
+        "as": "Corfo"
+       },
+       {
+        "role": "para",
+        "literal": "múltiples ferias industriales"
+       },
+       {
+        "role": "en",
+        "entity": "e_65051a2c090a",
+        "as": "Chile"
+       },
+       {
+        "role": "en",
+        "literal": "el extranjero"
+       }
+      ],
+      "time": {
+       "value": "1961",
+       "kind": "year",
+       "start": "1961-01-01",
+       "end": "1961-12-31",
+       "explicit": true
+      },
+      "stem": "Luis Ladrón de Guevara (1926-2015)",
+      "title": "Luis Ladrón de Guevara (1926-2015)",
+      "part": "cronologia",
+      "unit": 27,
+      "char_start": 1330,
+      "char_end": 1469,
+      "sentence": "1961\nDiseña y produce los stands y exhibiciones de las filiales de la Corfo para múltiples ferias industriales en Chile y en el extranjero."
+     }
+    ]
+   },
+   {
+    "n": 35,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_5e6644bb9f3d",
+      "tier": "periodo",
+      "predicate": "diseñar los stands y exhibiciones",
+      "predicate_text": "Diseña",
+      "canonical": "p_0096d2b0f7c1",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_1c66aed4f7f0",
+        "as": "Luis Ladrón de Guevara"
+       },
+       {
+        "role": "de",
+        "entity": "e_06882b115c73",
+        "as": "Corfo"
+       },
+       {
+        "role": "para",
+        "literal": "múltiples ferias industriales"
+       },
+       {
+        "role": "en",
+        "entity": "e_65051a2c090a",
+        "as": "Chile"
+       },
+       {
+        "role": "en",
+        "literal": "el extranjero"
+       }
+      ],
+      "time": {
+       "value": "1961",
+       "kind": "year",
+       "start": "1961-01-01",
+       "end": "1961-12-31",
+       "explicit": true
+      },
+      "stem": "Luis Ladrón de Guevara (1926-2015)",
+      "title": "Luis Ladrón de Guevara (1926-2015)",
+      "part": "cronologia",
+      "unit": 27,
+      "char_start": 1330,
+      "char_end": 1469,
+      "sentence": "1961\nDiseña y produce los stands y exhibiciones de las filiales de la Corfo para múltiples ferias industriales en Chile y en el extranjero."
+     }
+    ]
+   },
+   {
+    "n": 36,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_6e8f136ef0de",
+      "tier": "periodo",
+      "predicate": "aportar",
+      "predicate_text": "el aporte de dos socios accionistas",
+      "canonical": "p_c88e2e95b314",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_06882b115c73",
+        "as": "Corporación de Fomento de la Producción"
+       },
+       {
+        "role": "a",
+        "entity": "e_c53fa0bb2ca2",
+        "as": "Sociedad Empresa Editora Quimantú Limitada"
+       }
+      ],
+      "time": {
+       "value": "1971-04-01",
+       "kind": "date",
+       "start": "1971-04-01",
+       "end": "1971-04-01",
+       "explicit": true
+      },
+      "stem": "Editora Nacional Quimantú (1971-1973)",
+      "title": "Editora Nacional Quimantú (1971-1973)",
+      "part": "presentacion",
+      "unit": 6,
+      "char_start": 1486,
+      "char_end": 1707,
+      "sentence": "Con fecha 1 de abril de 1971, se conformó la Sociedad Empresa Editora Quimantú Limitada, que inició sus actividades con el aporte de dos socios accionistas: la Corporación de Fomento de la Producción (CORFO) y Chilefilms."
+     }
+    ]
+   },
+   {
+    "n": 37,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_c0442f078635",
+      "tier": "sinfecha",
+      "predicate": "estar relacionada",
+      "predicate_text": "estuvo relacionada",
+      "canonical": "p_a1ca6c149f2b",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_06882b115c73",
+        "as": "Corporación de Fomento a la Producción"
+       },
+       {
+        "role": "con",
+        "literal": "sentar las bases de una industrialización"
+       },
+       {
+        "role": "con",
+        "literal": "el desarrollo de la agricultura"
+       },
+       {
+        "role": "con",
+        "literal": "el fomento pesquero y turístico"
+       },
+       {
+        "role": "con",
+        "entity": "e_ffeb23c961c2",
+        "as": "Fundición de Paipote"
+       }
+      ],
+      "time": {
+       "value": null,
+       "kind": "unknown",
+       "start": null,
+       "end": null,
+       "explicit": false
+      },
+      "stem": "Corporación de Fomento a la Producción (1939-1952)",
+      "title": "Corporación de Fomento a la Producción (1939-1952)",
+      "part": "presentacion",
+      "unit": 7,
+      "char_start": 2199,
+      "char_end": 2528,
+      "sentence": "La obra de la Corporación de Fomento no sólo estuvo relacionada con sentar las bases de una industrialización, sino que también con el desarrollo de la agricultura - Industria Azucarera Nacional S.A.-, el fomento pesquero y turístico, la Fundición de Paipote para ayudar a la pequeña y mediana minería, entre otras realizaciones."
+     }
+    ]
+   },
+   {
+    "n": 38,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_0b14b58e6d21",
+      "tier": "sinfecha",
+      "predicate": "producir",
+      "predicate_text": "produjeron",
+      "canonical": "p_be08bcede508",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_06882b115c73",
+        "as": "CORFO"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_79df0a8ab015",
+        "as": "Servicio Nacional de Salud"
+       },
+       {
+        "role": "objeto",
+        "literal": "numerosas obras"
+       },
+       {
+        "role": "sobre",
+        "literal": "la temática del desarrollo nacional"
+       }
+      ],
+      "time": {
+       "value": null,
+       "kind": "unknown",
+       "start": null,
+       "end": null,
+       "explicit": false
+      },
+      "stem": "El Cine Documental en Chile (1896-1965)",
+      "title": "El Cine Documental en Chile (1896-1965)",
+      "part": "presentacion",
+      "unit": 11,
+      "char_start": 2008,
+      "char_end": 2273,
+      "sentence": "El documental corporativo también fue desarrollado por el Estado, cuando reparticiones públicas como la CORFO, el Servicio Nacional de Salud y en la década de 1970 el Servicio Nacional de Turismo produjeron numerosas obras sobre la temática del desarrollo nacional."
+     }
+    ]
+   },
+   {
+    "n": 39,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_aa210a67aa69",
+      "tier": "sinfecha",
+      "predicate": "estimular el desarrollo",
+      "predicate_text": "estimuló",
+      "canonical": "p_c72a50ae0f4a",
+      "args": [
+       {
+        "role": "sujeto",
+        "literal": "la naciente política de industrialización"
+       },
+       {
+        "role": "en",
+        "entity": "e_06882b115c73",
+        "as": "Corporación de Fomento de la Producción"
+       },
+       {
+        "role": "de",
+        "literal": "las ciencias aplicadas"
+       }
+      ],
+      "time": {
+       "value": null,
+       "kind": "unknown",
+       "start": null,
+       "end": null,
+       "explicit": false
+      },
+      "stem": "Las Ciencias Exactas en Chile (1930 - 2010)",
+      "title": "Las Ciencias Exactas en Chile (1930 - 2010)",
+      "part": "presentacion",
+      "unit": 13,
+      "char_start": 2473,
+      "char_end": 2883,
+      "sentence": "Por otra parte,en este período, la naciente política de industrialización estructurada luego en la Corporación de Fomento de la Producción (CORFO), estimuló el desarrollo de las ciencias aplicadas; esta vez orientadas a consolidar el crecimiento económico nacional a través de su aplicación en ámbitos prácticos como la utilización de electricidad, el agua potable y obras de ingeniería, entre otros proyectos."
+     }
+    ]
+   },
+   {
+    "n": 40,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_b17faaa16510",
+      "tier": "sinfecha",
+      "predicate": "crear",
+      "predicate_text": "se creó",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_729b48adb978",
+        "as": "Chile Films"
+       },
+       {
+        "role": "bajo el alero de",
+        "entity": "e_06882b115c73",
+        "as": "CORFO"
+       }
+      ],
+      "time": {
+       "value": null,
+       "kind": "unknown",
+       "start": null,
+       "end": null,
+       "explicit": false
+      },
+      "stem": "Las mujeres en el cine (1910-1973)",
+      "title": "Las mujeres en el cine (1910-1973)",
+      "part": "presentacion",
+      "unit": 10,
+      "char_start": 1862,
+      "char_end": 2035,
+      "sentence": "Una vez que se introduce la sonoridad en el cine, no aparece ninguna mujer dirigiendo películas de ficción; tampoco luego, cuando se creó Chile Films bajo el alero de CORFO."
+     }
+    ]
+   }
+  ],
+  "entities": {
+   "e_d0fe885324c3": {
+    "name": "Estado",
+    "type": "ORG"
+   },
+   "e_06882b115c73": {
+    "name": "Corporación de Fomento de la Producción",
+    "type": "ORG"
+   },
+   "e_a77414957066": {
+    "name": "ley Nº6.334",
+    "type": "WORK"
+   },
+   "e_250b79082595": {
+    "name": "Planes de Acción Inmediata",
+    "type": "EVENT"
+   },
+   "e_fefa0102d749": {
+    "name": "Frente Popular",
+    "type": "ORG"
+   },
+   "e_37f619265c71": {
+    "name": "gobierno de Pedro Aguirre Cerda",
+    "type": "EVENT"
+   },
+   "e_c9d1fd309996": {
+    "name": "industria de sustitución de importaciones (ISI)",
+    "type": "OTHER"
+   },
+   "e_e76a6a4ae998": {
+    "name": "Pedro Aguirre Cerda",
+    "type": "PERSON"
+   },
+   "e_6da0b455f128": {
+    "name": "Nueva York",
+    "type": "PLACE"
+   },
+   "e_2607d062a441": {
+    "name": "Rancagua",
+    "type": "PLACE"
+   },
+   "e_729b48adb978": {
+    "name": "Chile Films",
+    "type": "ORG"
+   },
+   "e_6a68e6a4afc2": {
+    "name": "gobierno de Juan Antonio Ríos",
+    "type": "EVENT"
+   },
+   "e_512801795dd1": {
+    "name": "Plan de Electrificación del país",
+    "type": "EVENT"
+   },
+   "e_ff95f6095047": {
+    "name": "Magallanes",
+    "type": "PLACE"
+   },
+   "e_6457cec2ea99": {
+    "name": "Segunda Guerra Mundial",
+    "type": "EVENT"
+   },
+   "e_1c66aed4f7f0": {
+    "name": "Luis Ladrón de Guevara",
+    "type": "PERSON"
+   },
+   "e_65051a2c090a": {
+    "name": "Chile",
+    "type": "PLACE"
+   },
+   "e_c53fa0bb2ca2": {
+    "name": "Editora Nacional Quimantú",
+    "type": "ORG"
+   },
+   "e_ffeb23c961c2": {
+    "name": "ENAMI-Paipote",
+    "type": "ORG"
+   },
+   "e_79df0a8ab015": {
+    "name": "Servicio Nacional de Salud",
+    "type": "ORG"
+   }
+  },
+  "focal": [
+   "e_06882b115c73"
+  ],
+  "queries": [
+   {
+    "label": "C1",
+    "ownLevel": 0,
+    "read": 40,
+    "ownRows": 40,
+    "levels": [
+     {
+      "name": "como se planteó",
+      "title": "Corporación de Fomento de la Producción",
+      "url": "e=e_06882b115c73",
+      "total": 44,
+      "minisites": 21
+     }
+    ]
+   }
+  ],
+  "bridges": [],
+  "linked": [
+   {
+    "mention": "CORFO",
+    "how": "nombre",
+    "candidates": [
+     {
+      "key": "e_61207faf0e90",
+      "name": "CORFO",
+      "type": "ORG",
+      "statements": 5,
+      "minisites": 2,
+      "years": [
+       1938,
+       1973
+      ],
+      "description": "Corporación de Fomento de la Producción, institución chilena de desarrollo.",
+      "chosen": false
+     },
+     {
+      "key": "e_06882b115c73",
+      "name": "Corporación de Fomento de la Producción",
+      "type": "ORG",
+      "statements": 44,
+      "minisites": 21,
+      "years": [
+       1930,
+       1971
+      ],
+      "description": "Institución estatal chilena creada tras el terremoto de 1939 para dirigir la reconstrucción y el fomento industrial",
+      "chosen": true
+     },
+     {
+      "key": "e_3f3eb9acc651",
+      "name": "Plan Decenal de Desarrollo de la CORFO",
+      "type": "EVENT",
+      "statements": 1,
+      "minisites": 1,
+      "years": [
+       1961,
+       1961
+      ],
+      "description": "Plan en cuyo marco se modernizó Ferrocarriles del Estado entre 1961 y 1970",
+      "chosen": false
+     }
+    ]
+   }
+  ],
+  "missing": [],
+  "read": {
+   "ambito": "grafo",
+   "menciones": [
+    "CORFO"
+   ],
+   "desde": null,
+   "hasta": null,
+   "tipo": "vida"
+  },
+  "stats": {
+   "seconds": 3.42,
+   "cost": 0.000225,
+   "readRows": 40,
+   "cited": 15,
+   "dropped": 0,
+   "flagged": 0,
+   "calls": [
+    {
+     "step": "leer",
+     "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+     "prompt_tokens": 736,
+     "completion_tokens": 38,
+     "cached_tokens": 640,
+     "reasoning_tokens": 0,
+     "cost": 2.2461600000000002e-05,
+     "seconds": 0.65,
+     "finish": "stop"
+    },
+    {
+     "step": "consultar",
+     "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+     "prompt_tokens": 1793,
+     "completion_tokens": 74,
+     "cached_tokens": 1664,
+     "reasoning_tokens": 0,
+     "cost": 3.9290159999999996e-05,
+     "seconds": 0.97,
+     "finish": "stop"
+    },
+    {
+     "step": "responder",
+     "model": "zai-org/GLM-5.3-Flash",
+     "prompt_tokens": 3511,
+     "completion_tokens": 290,
+     "cached_tokens": 3328,
+     "reasoning_tokens": 0,
+     "cost": 0.00016337399999999998,
+     "seconds": 1.77,
+     "finish": "stop"
+    }
+   ]
+  }
+ },
+ "trace": {
+  "steps": [
+   {
+    "round": 1,
+    "plan": {
+     "consultas": [
+      {
+       "entidades": [
+        {
+         "id": "E2",
+         "rol": null
+        }
+       ],
+       "modo": "todas",
+       "predicados": [],
+       "desde": null,
+       "hasta": null,
+       "palabras": "",
+       "tipo_participante": null
+      }
+     ],
+     "ver_antes": false
+    }
+   }
+  ],
+  "unknown_words": [],
+  "calls": [
+   {
+    "step": "leer",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "sent": "¿Qué es la CORFO?",
+    "got": "{\"ambito\": \"grafo\", \"menciones\": [\"CORFO\"], \"desde\": null, \"hasta\": null, \"tipo\": \"vida\"}"
+   },
+   {
+    "step": "consultar",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "sent": "Pregunta: «¿Qué es la CORFO?»\nLeído de la pregunta: tipo «vida»; período: no dice.\n\nEntidades del grafo para «CORFO»:\n[E1] CORFO · organización · 5 afirmaciones en 2 minisitios · 1938–1973 · «Corporación de Fomento de la Producción, institución chilena de desarrollo.»\n     perfil: sujeto (4): adquirir 2, transformar 2; a través de (1): financiar\n     aparece con: editorial Zig-Zag 4, Editora Nacional Gabriela Mistral 2\n[E2] Corporación de Fomento de la Producción · organización · 44 afirmaciones en 21 minisitios · 1930–1971 · «Institución estatal chilena creada tras el terremoto de 1939 para dirigir la reconstrucción y el fomento industrial»\n     perfil: sujeto (20): fundar 4, aprobar, arrendar, constituir la base, contribuir, decidir crear, descubrir, encabezar, implementar, inaugurar, llevar a cabo, lograr el surgimiento, permitir el surgimiento, producir, promover la industrialización, proponer, vincularse; objeto (10): fundar 9, encargarse; de (7): aprobar la creación, diseñar los stands y exhibiciones, incluir la creación, mantener, producir los stands y exhibiciones, ser filial, tener como objetivo; con (1): aumentar el número; por medio de (1): continuar impulsando el desarrollo; en (1): estimular la aparición; bajo el alero de (1): fundar; con el apoyo de (1): fundar; a (1): permitir terminar; a través de (1): tomar un rol activo\n     aparece con: Chile Films 9, Luis Ladrón de Guevara 2, Planes de Acción Inmediata 2, Chile 2, Rancagua 1, gobierno de Pedro Aguirre Cerda 1, Plan de Electrificación del país 1, Segunda Guerra Mundial 1\n[E3] Plan Decenal de Desarrollo de la CORFO · acontecimiento · 1 afirmaciones en 1 minisitios · 1961–1961 · «Plan en cuyo marco se modernizó Ferrocarriles del Estado entre 1961 y 1970»",
+    "got": "{\"consultas\": [{\"entidades\": [{\"id\": \"E2\", \"rol\": null}], \"modo\": \"todas\", \"predicados\": [], \"desde\": null, \"hasta\": null, \"palabras\": \"\", \"tipo_participante\": null}], \"ver_antes\": false}"
+   },
+   {
+    "step": "responder",
+    "model": "zai-org/GLM-5.3-Flash",
+    "sent": "Pregunta: «¿Qué es la CORFO?»\n\nConsulta 1: Corporación de Fomento de la Producción.\n[1] asumir un activo papel en el fomento {sujeto: Estado, a través de: Corporación de Fomento de la Producción, a: «la actividad industrial»}, s. XX — «Fotografía industrial»\n[2] liderar {sujeto: Corporación de Fomento de la Producción, objeto: «una industrialización por sustitución de importaciones»}, desde 1930 — «La industria textil en Chile»\n[3] lograr el surgimiento {sujeto: Corporación de Fomento de la Producción, de: «empresas estatales básicas para la industrialización»}, 1938–1952 — «El Partido Radical (1858-1938)»\n[4] crear {sujeto: ley Nº6.334, objeto: Corporación de Fomento de la Producción}, 29 abr 1939 — «Corporación de Fomento a la Producción (1939-1952)»\n[5] crear {objeto: Corporación de Fomento de la Producción}, 29 abr 1939 — «Pedro Aguirre Cerda (1879-1941)»\n[6] fundar {objeto: Corporación de Fomento de la Producción}, abr 1939 — «Corporación de Fomento a la Producción (1939-1952)»\n[7] crear {objeto: Corporación de Fomento de la Producción}, 1939 ×2 — «Corporación de Fomento a la Producción (1939-1952)» · «La energía hidráulica en Chile»\n[8] estar encargada {objeto: Corporación de Fomento de la Producción, de: «elaborar y realizar un vasto plan de fomento productivo»}, 1939 — «Corporación de Fomento a la Producción (1939-1952)»\n[9] implementar {sujeto: Corporación de Fomento de la Producción, objeto: Planes de Acción Inmediata}, 1939 — «Corporación de Fomento a la Producción (1939-1952)»\n[10] poner en acción {sujeto: Corporación de Fomento de la Producción, objeto: Planes de Acción Inmediata}, 1939 — «Corporación de Fomento a la Producción (1939-1952)»\n[11] crear {sujeto: Frente Popular, objeto: Corporación de Fomento de la Producción}, 1939 — «El Frente Popular (1936-1941)»\n[12] ser el objetivo {de: Corporación de Fomento de la Producción, atributo: «el fomento de la economía nacional»}, 1939 — «El Frente Popular (1936-1941)»\n[13] fundar {objeto: Corporación de Fomento de la Producción}, 1939 — «El Frente Popular (1936-1941)»\n[14] permitir el surgimiento {sujeto: Corporación de Fomento de la Producción, objeto: «un plan de electrificación nacional»}, 1939 — «La energía hidráulica en Chile»\n[15] aprobar la creación {sujeto: «el parlamento», de: Corporación de Fomento de la Producción}, 1939 — «Los terremotos en Chile (1570-2010)»\n[16] crear {sujeto: gobierno de Pedro Aguirre Cerda, objeto: Corporación de Fomento de la Producción}, 1939 — «Migración campo ciudad (1885-1952)»\n[17] ser base {sujeto: Corporación de Fomento de la Producción, de: industria de sustitución de importaciones (ISI)}, 1939 — «Migración campo ciudad (1885-1952)»\n[18] fundar {sujeto: Pedro Aguirre Cerda, objeto: Corporación de Fomento de la Producción}, 1939 — «Pedro Aguirre Cerda (1879-1941)»\n[19] incluir la creación {sujeto: «las acciones reparadoras del gobierno», de: Corporación de Fomento de la Producción}, desde 1939 — «Concepción y Talcahuano en el siglo XX»\n[20] impulsar la industrialización {sujeto: Corporación de Fomento de la Producción, de: «el país», por medio de: «la electricidad», por medio de: «el acero», por medio de: «el petróleo»}, desde 1939 — «Concepción y Talcahuano en el siglo XX»\n[21] proponer formular {sujeto: Corporación de Fomento de la Producción, objeto: «un plan general de fomento de la producción»}, desde 1939 — «Corporación de Fomento a la Producción (1939-1952)»\n[22] mantener {sujeto: «el costo político», de: Corporación de Fomento de la Producción, objeto: «la legislación sindical», en: «el agro»}, desde 1939 — «Migración campo ciudad (1885-1952)»\n[23] inaugurar {sujeto: Corporación de Fomento de la Producción, objeto: «su oficina», en: Nueva York}, 1940 — «Corporación de Fomento a la Producción (1939-1952)»\n[24] aumentar el número {sujeto: Rancagua, de: «establecimientos agroindustriales», con: Corporación de Fomento de la Producción}, desde 1940 — «Rancagua y los valles de Cachapoal y Colchagua (1500-2007)»\n[25] ser filial {sujeto: Chile Films, de: Corporación de Fomento de la Producción}, 16 jul 1942 — «Cine y literatura en Chile»\n[26] crear {objeto: Chile Films, con el apoyo de: Corporación de Fomento de la Producción}, 1942 — «Cine y literatura en Chile»\n[27] crear {sujeto: Corporación de Fomento de la Producción, objeto: Chile Films}, 1942 ×4 — «El Cine Documental en Chile (1896-1965)» · «El cine chileno (1910-1950)» · «Las Revistas de Cine (1915-2006)» …\n[28] decidir crear {sujeto: Corporación de Fomento de la Producción, objeto: Chile Films}, 1942 — «El cine chileno (1910-1950)»\n[29] continuar impulsando el desarrollo {sujeto: gobierno de Juan Antonio Ríos, por medio de: Corporación de Fomento de la Producción, de: «las industrias del acero, la electricidad y el petróleo»}, 1942–1946 — «Juan Antonio Ríos (1888-1946)»\n[30] aprobar {sujeto: Corporación de Fomento de la Producción, objeto: Plan de Electrificación del país}, 1943 — «Corporación de Fomento a la Producción (1939-1952)»\n[31] descubrir {sujeto: Corporación de Fomento de la Producción, objeto: «petróleo», en: Magallanes}, 29 dic 1945 — «Corporación de Fomento a la Producción (1939-1952)»\n[32] permitir el término {sujeto: Segunda Guerra Mundial, a: Corporación de Fomento de la Producción, objeto: «la concreción de empresas estatales básicas para la industrialización»}, 1945 — «Corporación de Fomento a la Producción (1939-1952)»\n[33] arrendar {sujeto: Corporación de Fomento de la Producción, objeto: Chile Films, a: «particulares»}, 1949 — «El cine chileno (1910-1950)»\n[34] producir los stands y exhibiciones {sujeto: Luis Ladrón de Guevara, de: Corporación de Fomento de la Producción, para: «múltiples ferias industriales», en: Chile, en: «el extranjero»}, 1961 — «Luis Ladrón de Guevara (1926-2015)»\n[35] diseñar los stands y exhibiciones {sujeto: Luis Ladrón de Guevara, de: Corporación de Fomento de la Producción, para: «múltiples ferias industriales», en: Chile, en: «el extranjero»}, 1961 — «Luis Ladrón de Guevara (1926-2015)»\n[36] aportar {sujeto: Corporación de Fomento de la Producción, a: Editora Nacional Quimantú}, 1 abr 1971 — «Editora Nacional Quimantú (1971-1973)»\n[37] estar relacionada {sujeto: Corporación de Fomento de la Producción, con: «sentar las bases de una industrialización», con: «el desarrollo de la agricultura», con: «el fomento pesquero y turístico», con: ENAMI-Paipote} — «Corporación de Fomento a la Producción (1939-1952)»\n[38] producir {sujeto: Corporación de Fomento de la Producción, sujeto: Servicio Nacional de Salud, objeto: «numerosas obras», sobre: «la temática del desarrollo nacional»} — «El Cine Documental en Chile (1896-1965)»\n[39] estimular el desarrollo {sujeto: «la naciente política de industrialización», en: Corporación de Fomento de la Producción, de: «las ciencias aplicadas»} — «Las Ciencias Exactas en Chile (1930 - 2010)»\n[40] crear {objeto: Chile Films, bajo el alero de: Corporación de Fomento de la Producción} — «Las mujeres en el cine (1910-1973)»",
+    "got": "{\"respuesta\":\"La Corporación de Fomento de la Producción (CORFO) fue creada el 29 de abril de 1939, mediante la ley Nº6.334, durante el gobierno de Pedro Aguirre Cerda [4][5][16][18]. Su objetivo fue el fomento de la economía nacional [12], y estuvo encargada de elaborar y realizar un vasto plan de fomento productivo [8], proponiendo formular un plan general de fomento de la producción [21]. Lideró desde 1930 una industrialización por sustitución de importaciones [2] y logró el surgimiento de empresas estatales básicas para la industrialización entre 1938 y 1952 [3]. Impulsó la industrialización del país por medio de la electricidad, el acero y el petróleo [20], aprobó el Plan de Electrificación del país en 1943 [30] y descubrió petróleo en Magallanes el 29 de diciembre de 1945 [31]. También creó Chile Films en 1942 [27], inauguró una oficina en Nueva York en 1940 [23] y aportó a la Editora Nacional Quimantú en 1971 [36].\",\"en_grafo\":true}"
+   }
+  ],
+  "setup": "2026-11-30|deepseek-ai/DeepSeek-V4.1-Flash-1017|deepseek-ai/DeepSeek-V4.1-Flash-1017|zai-org/GLM-5.3-Flash"
+ }
+}

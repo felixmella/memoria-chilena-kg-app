@@ -1,0 +1,96 @@
+{
+ "id": "naive-6",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "En 1973 ocurrió el golpe de Estado del 11 de septiembre, que derrocó al gobierno de Salvador Allende y de la Unidad Popular [51][57][62][68][70][72][74][83][92][93][102], encabezado por Augusto Pinochet [52][54][63] y la Junta Militar [53][87][89]. Ese día se cerró la Editora Nacional Quimantú [58][59][60], se detuvo a Orlando Letelier [90] y a Rolando Cárdenas [104][105], y Patricio Guzmán permaneció incomunicado en el Estadio Nacional [95]. Salvador Allende murió [91] y Pablo Neruda falleció el 23 de septiembre [106]. El golpe puso fin a la Reforma Agraria [81] e interrumpió la Reforma Universitaria [84][85]. Antes, en marzo, la Unidad Popular obtuvo el 43,4% de los votos en las elecciones parlamentarias [8][9]; en abril se creó la Corporación Nacional Forestal [10][11]; en junio ocurrió el Tanquetazo [24][26][27]; y en agosto Salvador Allende nombró a Augusto Pinochet Comandante en Jefe del Ejército [39][40].",
+ "sentences": [
+  {
+   "text": "En 1973 ocurrió el golpe de Estado del 11 de septiembre, que derrocó al gobierno de Salvador Allende y de la Unidad Popular [51][57][62][68][70][72][74][83][92][93][102], encabezado por Augusto Pinochet [52][54][63] y la Junta Militar [53][87][89].",
+   "cites": [
+    51,
+    57,
+    62,
+    68,
+    70,
+    72,
+    74,
+    83,
+    92,
+    93,
+    102,
+    52,
+    54,
+    63,
+    53,
+    87,
+    89
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Ese día se cerró la Editora Nacional Quimantú [58][59][60], se detuvo a Orlando Letelier [90] y a Rolando Cárdenas [104][105], y Patricio Guzmán permaneció incomunicado en el Estadio Nacional [95].",
+   "cites": [
+    58,
+    59,
+    60,
+    90,
+    104,
+    105,
+    95
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Salvador Allende murió [91] y Pablo Neruda falleció el 23 de septiembre [106].",
+   "cites": [
+    91,
+    106
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "El golpe puso fin a la Reforma Agraria [81] e interrumpió la Reforma Universitaria [84][85].",
+   "cites": [
+    81,
+    84,
+    85
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Antes, en marzo, la Unidad Popular obtuvo el 43,4% de los votos en las elecciones parlamentarias [8][9]; en abril se creó la Corporación Nacional Forestal [10][11]; en junio ocurrió el Tanquetazo [24][26][27]; y en agosto Salvador Allende nombró a Augusto Pinochet Comandante en Jefe del Ejército [39][40].",
+   "cites": [
+    8,
+    9,
+    10,
+    11,
+    24,
+    26,
+    27,
+    39,
+    40
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 120,
+  "cited": 38,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 4.98,
+ "cost": 0.0007356600000000001,
+ "calls": 1,
+ "tokens_in": 7534,
+ "tokens_out": 320,
+ "reasoning": 0
+}

@@ -1,0 +1,89 @@
+{
+ "id": "per-1",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "En 1891 estalló la Guerra Civil de 1891 [90][92][94], que comenzó con la sublevación de la Armada el 7 de enero [6][8][10]. El Congreso Nacional declaró la destitución del Presidente de la República [2] y Balmaceda clausuró el Congreso el 11 de febrero [17][18]. Se sucedieron la Batalla de Pozo Almonte el 7 de marzo [20], el hundimiento del Blanco Encalada en Caldera el 23 de abril [24], la Masacre de Lo Cañas el 20 de agosto [39] y las batallas de Concón y Placilla el 22 y 28 de agosto [42][43]. Balmaceda delegó el mando en Manuel Baquedano y se asiló en la Legación Argentina el 29 de agosto [45][47], y se suicidó el 19 de septiembre [62][63]. Jorge Montt asumió la Presidencia de la República el 26 de septiembre [65] y en diciembre se dictó la Ley de Comuna Autónoma [77][89]. El grafo registra 407 afirmaciones de 84 minisitios sobre 1891 [C1].",
+ "sentences": [
+  {
+   "text": "En 1891 estalló la Guerra Civil de 1891 [90][92][94], que comenzó con la sublevación de la Armada el 7 de enero [6][8][10].",
+   "cites": [
+    90,
+    92,
+    94,
+    6,
+    8,
+    10
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "El Congreso Nacional declaró la destitución del Presidente de la República [2] y Balmaceda clausuró el Congreso el 11 de febrero [17][18].",
+   "cites": [
+    2,
+    17,
+    18
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Se sucedieron la Batalla de Pozo Almonte el 7 de marzo [20], el hundimiento del Blanco Encalada en Caldera el 23 de abril [24], la Masacre de Lo Cañas el 20 de agosto [39] y las batallas de Concón y Placilla el 22 y 28 de agosto [42][43].",
+   "cites": [
+    20,
+    24,
+    39,
+    42,
+    43
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Balmaceda delegó el mando en Manuel Baquedano y se asiló en la Legación Argentina el 29 de agosto [45][47], y se suicidó el 19 de septiembre [62][63].",
+   "cites": [
+    45,
+    47,
+    62,
+    63
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Jorge Montt asumió la Presidencia de la República el 26 de septiembre [65] y en diciembre se dictó la Ley de Comuna Autónoma [77][89].",
+   "cites": [
+    65,
+    77,
+    89
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "El grafo registra 407 afirmaciones de 84 minisitios sobre 1891 [C1].",
+   "cites": [],
+   "queries": [
+    "C1"
+   ],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 120,
+  "cited": 21,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [
+  "delego"
+ ],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 2.05,
+ "cost": 0.00068215056,
+ "calls": 1,
+ "tokens_in": 7069,
+ "tokens_out": 295,
+ "reasoning": 0
+}

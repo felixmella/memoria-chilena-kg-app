@@ -1,0 +1,68 @@
+{
+ "id": "vida-1",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "Pedro Aguirre Cerda ganó la elección presidencial de 1938 como candidato del Frente Popular [5][20] y asumió como Presidente de la República el 25 de diciembre [7][8][10]. Su gobierno, con el lema «Gobernar es educar» [18], impulsó la industrialización y la educación [48][50], fundó la Corporación de Fomento de la Producción [65] y creó la Escuela de Ingenieros Industriales [75]. Enfrentó el terremoto de Chillán y el Ariostazo [45], gestionó el traslado de refugiados españoles [60][67] y judíos [72], y designó a Pablo Neruda y Gabriela Mistral en cargos diplomáticos [58][63]. Murió de tuberculosis el 25 de noviembre de 1941 [78].",
+ "sentences": [
+  {
+   "text": "Pedro Aguirre Cerda ganó la elección presidencial de 1938 como candidato del Frente Popular [5][20] y asumió como Presidente de la República el 25 de diciembre [7][8][10].",
+   "cites": [
+    5,
+    20,
+    7,
+    8,
+    10
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Su gobierno, con el lema «Gobernar es educar» [18], impulsó la industrialización y la educación [48][50], fundó la Corporación de Fomento de la Producción [65] y creó la Escuela de Ingenieros Industriales [75].",
+   "cites": [
+    18,
+    48,
+    50,
+    65,
+    75
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Enfrentó el terremoto de Chillán y el Ariostazo [45], gestionó el traslado de refugiados españoles [60][67] y judíos [72], y designó a Pablo Neruda y Gabriela Mistral en cargos diplomáticos [58][63].",
+   "cites": [
+    45,
+    60,
+    67,
+    72,
+    58,
+    63
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Murió de tuberculosis el 25 de noviembre de 1941 [78].",
+   "cites": [
+    78
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 86,
+  "cited": 17,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 3.04,
+ "cost": 0.00065995939987712,
+ "calls": 1,
+ "tokens_in": 6003,
+ "tokens_out": 217,
+ "reasoning": 0
+}

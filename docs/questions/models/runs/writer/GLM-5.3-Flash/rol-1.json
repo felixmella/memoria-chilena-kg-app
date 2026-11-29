@@ -1,0 +1,39 @@
+{
+ "id": "rol-1",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "Arturo Alessandri Palma nombró a Pedro Aguirre Cerda ministro del Interior en 1924 [1]. El minisitio también señala que Aguirre Cerda se desempeñó como ministro del Interior en el gobierno de Alessandri en 1920 [2].",
+ "sentences": [
+  {
+   "text": "Arturo Alessandri Palma nombró a Pedro Aguirre Cerda ministro del Interior en 1924 [1].",
+   "cites": [
+    1
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "El minisitio también señala que Aguirre Cerda se desempeñó como ministro del Interior en el gobierno de Alessandri en 1920 [2].",
+   "cites": [
+    2
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 2,
+  "cited": 2,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 1.24,
+ "cost": 0.00013833,
+ "calls": 1,
+ "tokens_in": 1277,
+ "tokens_out": 78,
+ "reasoning": 0
+}

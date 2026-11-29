@@ -1,0 +1,15 @@
+{
+ "id": "agr-2",
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "Premio Nacional de Literatura"
+  ],
+  "desde": 1950,
+  "hasta": 1959,
+  "tipo": "lista"
+ },
+ "seconds": 1.35,
+ "cost": 0.000127262,
+ "calls": 1
+}

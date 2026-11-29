@@ -1,0 +1,275 @@
+{
+ "id": "rol-2",
+ "kind": "modelo",
+ "plans": [
+  {
+   "consultas": [
+    {
+     "entidades": [
+      {
+       "id": "E1",
+       "rol": "sujeto"
+      }
+     ],
+     "modo": "cualquiera",
+     "predicados": [
+      "nombrar",
+      "designar",
+      "nombrar director"
+     ],
+     "desde": null,
+     "hasta": null,
+     "palabras": "",
+     "tipo_participante": null
+    },
+    {
+     "entidades": [
+      {
+       "id": "E2",
+       "rol": "sujeto"
+      }
+     ],
+     "modo": "cualquiera",
+     "predicados": [
+      "nombrar"
+     ],
+     "desde": null,
+     "hasta": null,
+     "palabras": "",
+     "tipo_participante": null
+    }
+   ],
+   "ver_antes": false
+  }
+ ],
+ "failed": null,
+ "queries": [
+  {
+   "label": "C1",
+   "ownLevel": 0,
+   "read": 36,
+   "ownRows": 6,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Pedro Aguirre Cerda (sujeto) · «nombrar» o «designar» o «nombrar director»",
+     "url": "e=e_e76a6a4ae998~sujeto&p=p_aba1c00c537a&p=p_8f77ae06ca75&p=p_be1528991b78",
+     "total": 6,
+     "minisites": 4
+    },
+    {
+     "name": "sin fijar los roles",
+     "title": "Pedro Aguirre Cerda · «nombrar» o «designar» o «nombrar director»",
+     "url": "e=e_e76a6a4ae998&p=p_aba1c00c537a&p=p_8f77ae06ca75&p=p_be1528991b78",
+     "total": 10,
+     "minisites": 6
+    },
+    {
+     "name": "todo lo de estas entidades",
+     "title": "Pedro Aguirre Cerda",
+     "url": "e=e_e76a6a4ae998",
+     "total": 125,
+     "minisites": 43
+    }
+   ]
+  },
+  {
+   "label": "C2",
+   "ownLevel": 0,
+   "read": 17,
+   "ownRows": 1,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "gobierno de Pedro Aguirre Cerda (sujeto) · «nombrar»",
+     "url": "e=e_37f619265c71~sujeto&p=p_aba1c00c537a",
+     "total": 1,
+     "minisites": 1
+    },
+    {
+     "name": "sin fijar los roles",
+     "title": "gobierno de Pedro Aguirre Cerda · «nombrar»",
+     "url": "e=e_37f619265c71&p=p_aba1c00c537a",
+     "total": 3,
+     "minisites": 2
+    },
+    {
+     "name": "todo lo de estas entidades",
+     "title": "gobierno de Pedro Aguirre Cerda",
+     "url": "e=e_37f619265c71",
+     "total": 18,
+     "minisites": 10
+    }
+   ]
+  }
+ ],
+ "read": [
+  [
+   "s_03d6b4663c2b"
+  ],
+  [
+   "s_bfa80c30acfd"
+  ],
+  [
+   "s_1a2581e7c9f9"
+  ],
+  [
+   "s_c8ce25a5be45"
+  ],
+  [
+   "s_fcb1651e21ca"
+  ],
+  [
+   "s_6953fcf65ae6"
+  ],
+  [
+   "s_ee754e67d682"
+  ],
+  [
+   "s_02a9d17833fd"
+  ],
+  [
+   "s_f5f78d8c7897"
+  ],
+  [
+   "s_ab05fe5cb696"
+  ],
+  [
+   "s_9deef760c446"
+  ],
+  [
+   "s_c3612bc42b04"
+  ],
+  [
+   "s_ea6156b5ce60"
+  ],
+  [
+   "s_b00174f88641"
+  ],
+  [
+   "s_2925960cfc2d"
+  ],
+  [
+   "s_7c3324b64662"
+  ],
+  [
+   "s_5753f3be390d"
+  ],
+  [
+   "s_abb1d04e9597"
+  ],
+  [
+   "s_f907c4de387e"
+  ],
+  [
+   "s_b637039ec836"
+  ],
+  [
+   "s_cf09b474d608"
+  ],
+  [
+   "s_279c14a5db84",
+   "s_c31015445f61"
+  ],
+  [
+   "s_88e2bafec00a",
+   "s_886102c53e20"
+  ],
+  [
+   "s_b9900c0c5c0b"
+  ],
+  [
+   "s_e9722c48556d"
+  ],
+  [
+   "s_52aa91d84e66"
+  ],
+  [
+   "s_0a47ef56c586"
+  ],
+  [
+   "s_936c574da141"
+  ],
+  [
+   "s_db12c393dfb1"
+  ],
+  [
+   "s_8b9b94d156ae"
+  ],
+  [
+   "s_13064986c6f0"
+  ],
+  [
+   "s_7862946fc266"
+  ],
+  [
+   "s_c97c99141883"
+  ],
+  [
+   "s_11ba3e5a023d"
+  ],
+  [
+   "s_1f4dfcfb94a1"
+  ],
+  [
+   "s_17a67d1809d8"
+  ],
+  [
+   "s_6eaf40bb3b82"
+  ],
+  [
+   "s_d76afb595650",
+   "s_b1d9ee985b8f"
+  ],
+  [
+   "s_a832ea5a7016"
+  ],
+  [
+   "s_68e3497c707f"
+  ],
+  [
+   "s_221c7c193775"
+  ],
+  [
+   "s_bb1723886a48"
+  ],
+  [
+   "s_04ae0a5e8259"
+  ],
+  [
+   "s_bfbb7b4166e9"
+  ],
+  [
+   "s_9069bd92860d"
+  ],
+  [
+   "s_7ff019fc652b"
+  ],
+  [
+   "s_5b6335cc5c50"
+  ],
+  [
+   "s_e935e410801f"
+  ],
+  [
+   "s_c142f89e3219"
+  ],
+  [
+   "s_8398e188095c"
+  ],
+  [
+   "s_d58869f2e8a8"
+  ],
+  [
+   "s_de50c7149dbf"
+  ],
+  [
+   "s_4c287ee59bf0"
+  ]
+ ],
+ "own": 7,
+ "seconds": 4.41,
+ "cost": 0.00025565,
+ "calls": 1,
+ "tokens_out": 227
+}

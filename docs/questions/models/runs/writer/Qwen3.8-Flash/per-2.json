@@ -1,0 +1,93 @@
+{
+ "id": "per-2",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "En la década de 1920 se fundaron varias revistas. En 1920 se creó Claridad [3]. En 1921 surgieron Babel [9], Chile Magazine [12] y Nuevos Rumbos [14]. En 1923 se fundó Los Sports [23]. En 1925 nacieron Ariel [38], Match [39] y Dínamo [28]. En 1926 se creó Germinal [45]. En 1928 aparecieron Letras [58], Revista de Educación [60] y Acronal [62]. En 1929 se fundaron Gong [65], Revista Musical [69] y se reafirmó la creación de Revista de Educación [70].",
+ "sentences": [
+  {
+   "text": "En la década de 1920 se fundaron varias revistas.",
+   "cites": [],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1920 se creó Claridad [3].",
+   "cites": [
+    3
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1921 surgieron Babel [9], Chile Magazine [12] y Nuevos Rumbos [14].",
+   "cites": [
+    9,
+    12,
+    14
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1923 se fundó Los Sports [23].",
+   "cites": [
+    23
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1925 nacieron Ariel [38], Match [39] y Dínamo [28].",
+   "cites": [
+    38,
+    39,
+    28
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1926 se creó Germinal [45].",
+   "cites": [
+    45
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1928 aparecieron Letras [58], Revista de Educación [60] y Acronal [62].",
+   "cites": [
+    58,
+    60,
+    62
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1929 se fundaron Gong [65], Revista Musical [69] y se reafirmó la creación de Revista de Educación [70].",
+   "cites": [
+    65,
+    69,
+    70
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 72,
+  "cited": 15,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 2.84,
+ "cost": 0.00056377039987712,
+ "calls": 1,
+ "tokens_in": 5216,
+ "tokens_out": 198,
+ "reasoning": 0
+}

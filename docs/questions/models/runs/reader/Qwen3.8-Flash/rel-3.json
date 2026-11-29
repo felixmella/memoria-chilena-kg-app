@@ -1,0 +1,16 @@
+{
+ "id": "rel-3",
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "Diego Portales",
+   "Víctor Jara"
+  ],
+  "desde": null,
+  "hasta": null,
+  "tipo": "relacion"
+ },
+ "seconds": 1.52,
+ "cost": 0.00012647100000000002,
+ "calls": 1
+}

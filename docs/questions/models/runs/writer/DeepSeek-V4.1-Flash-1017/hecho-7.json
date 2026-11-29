@@ -1,0 +1,46 @@
+{
+ "id": "hecho-7",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "Pedro Aguirre Cerda asumió la Presidencia de la República el 25 de diciembre de 1938 [3][4][5], aunque un minisitio señala que asumió como Presidente de la República el 24 de diciembre de 1938 [2]. Su llegada al gobierno se produjo tras ganar la elección presidencial del 25 de octubre de 1938 como candidato del Frente Popular [1][14][19], convirtiéndose en el primer presidente de Chile de ese frente [8][25].",
+ "sentences": [
+  {
+   "text": "Pedro Aguirre Cerda asumió la Presidencia de la República el 25 de diciembre de 1938 [3][4][5], aunque un minisitio señala que asumió como Presidente de la República el 24 de diciembre de 1938 [2].",
+   "cites": [
+    3,
+    4,
+    5,
+    2
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Su llegada al gobierno se produjo tras ganar la elección presidencial del 25 de octubre de 1938 como candidato del Frente Popular [1][14][19], convirtiéndose en el primer presidente de Chile de ese frente [8][25].",
+   "cites": [
+    1,
+    14,
+    19,
+    8,
+    25
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 38,
+  "cited": 9,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 1.36,
+ "cost": 0.00024301256000000004,
+ "calls": 1,
+ "tokens_in": 3068,
+ "tokens_out": 135,
+ "reasoning": 0
+}

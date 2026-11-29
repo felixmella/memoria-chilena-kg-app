@@ -1,0 +1,73 @@
+{
+ "id": "rel-1",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "Pedro Aguirre Cerda nombró a Gabriela Mistral como profesora de Castellano y directora del Liceo de Niñas de Punta Arenas en 1918 [1][2]. En 1919, a pedido de Aguirre Cerda, Luis Orrego Luco la designó directora en Los Andes [3]. Ambos mantuvieron correspondencia, como una carta de Mistral en diciembre de 1926 [4]. Entre 1930 y 1939, Aguirre Cerda promovió la traducción de su obra [5]. En 1939, la designó Enviado Extraordinario y Ministro Plenipotenciario ante América Central en San José de Costa Rica [6] y promovió el otorgamiento del Premio Nobel de Literatura [7]. Una estrecha amistad los unió desde 1939 hasta 1941 [8].",
+ "sentences": [
+  {
+   "text": "Pedro Aguirre Cerda nombró a Gabriela Mistral como profesora de Castellano y directora del Liceo de Niñas de Punta Arenas en 1918 [1][2].",
+   "cites": [
+    1,
+    2
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1919, a pedido de Aguirre Cerda, Luis Orrego Luco la designó directora en Los Andes [3].",
+   "cites": [
+    3
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Ambos mantuvieron correspondencia, como una carta de Mistral en diciembre de 1926 [4].",
+   "cites": [
+    4
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Entre 1930 y 1939, Aguirre Cerda promovió la traducción de su obra [5].",
+   "cites": [
+    5
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1939, la designó Enviado Extraordinario y Ministro Plenipotenciario ante América Central en San José de Costa Rica [6] y promovió el otorgamiento del Premio Nobel de Literatura [7].",
+   "cites": [
+    6,
+    7
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Una estrecha amistad los unió desde 1939 hasta 1941 [8].",
+   "cites": [
+    8
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 8,
+  "cited": 8,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 3.8,
+ "cost": 0.00016900139987712,
+ "calls": 1,
+ "tokens_in": 1665,
+ "tokens_out": 215,
+ "reasoning": 0
+}

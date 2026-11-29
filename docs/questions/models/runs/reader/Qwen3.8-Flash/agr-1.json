@@ -1,0 +1,15 @@
+{
+ "id": "agr-1",
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "Premio Nacional de Literatura"
+  ],
+  "desde": null,
+  "hasta": null,
+  "tipo": "cuenta"
+ },
+ "seconds": 1.31,
+ "cost": 0.000123684,
+ "calls": 1
+}

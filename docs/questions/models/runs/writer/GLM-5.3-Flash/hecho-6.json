@@ -1,0 +1,68 @@
+{
+ "id": "hecho-6",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "Gabriela Mistral recibió varios premios. En 1914 obtuvo La Flor Natural en los Juegos Florales [1], con Los sonetos de la muerte [13]. En 1945 recibió el Premio Nobel de Literatura: la noticia le llegó el 15 de noviembre [2] y el galardón se lo entregó Gustavo V de Suecia el 10 de diciembre [3][4][5][6]. Ese mismo año la Asociación Bibliográfica y Cultural de Cuba le otorgó la Medalla Enrique José Varona [7]. En 1950 obtuvo el Premio Serra de las Américas [8] y en 1951 recibió en Chile el Premio Nacional de Literatura [9][10].",
+ "sentences": [
+  {
+   "text": "Gabriela Mistral recibió varios premios.",
+   "cites": [],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1914 obtuvo La Flor Natural en los Juegos Florales [1], con Los sonetos de la muerte [13].",
+   "cites": [
+    1,
+    13
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1945 recibió el Premio Nobel de Literatura: la noticia le llegó el 15 de noviembre [2] y el galardón se lo entregó Gustavo V de Suecia el 10 de diciembre [3][4][5][6].",
+   "cites": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Ese mismo año la Asociación Bibliográfica y Cultural de Cuba le otorgó la Medalla Enrique José Varona [7].",
+   "cites": [
+    7
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1950 obtuvo el Premio Serra de las Américas [8] y en 1951 recibió en Chile el Premio Nacional de Literatura [9][10].",
+   "cites": [
+    8,
+    9,
+    10
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 40,
+  "cited": 11,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 1.38,
+ "cost": 0.00036015,
+ "calls": 1,
+ "tokens_in": 3415,
+ "tokens_out": 176,
+ "reasoning": 0
+}

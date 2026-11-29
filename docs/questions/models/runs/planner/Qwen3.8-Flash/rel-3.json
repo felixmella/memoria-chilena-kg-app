@@ -1,0 +1,367 @@
+{
+ "id": "rel-3",
+ "kind": "modelo",
+ "plans": [
+  {
+   "consultas": [
+    {
+     "entidades": [
+      {
+       "id": "E1",
+       "rol": null
+      },
+      {
+       "id": "E5",
+       "rol": null
+      }
+     ],
+     "modo": "todas",
+     "predicados": [],
+     "desde": null,
+     "hasta": null,
+     "palabras": "",
+     "tipo_participante": null
+    },
+    {
+     "entidades": [
+      {
+       "id": "E1",
+       "rol": null
+      }
+     ],
+     "modo": "cualquiera",
+     "predicados": [
+      "relacionarse",
+      "vincularse",
+      "escribir",
+      "componer",
+      "publicar"
+     ],
+     "desde": null,
+     "hasta": null,
+     "palabras": "Jara",
+     "tipo_participante": null
+    },
+    {
+     "entidades": [
+      {
+       "id": "E5",
+       "rol": null
+      }
+     ],
+     "modo": "cualquiera",
+     "predicados": [
+      "relacionarse",
+      "vincularse",
+      "escribir",
+      "componer",
+      "publicar",
+      "interpretar"
+     ],
+     "desde": null,
+     "hasta": null,
+     "palabras": "Portales",
+     "tipo_participante": null
+    }
+   ],
+   "ver_antes": false
+  }
+ ],
+ "failed": null,
+ "queries": [
+  {
+   "label": "C1",
+   "ownLevel": null,
+   "read": 0,
+   "ownRows": 0,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Diego Portales y Víctor Jara",
+     "url": "e=e_12be5ef24594&e=e_f9a33f8a517c",
+     "total": 0,
+     "minisites": 0
+    }
+   ]
+  },
+  {
+   "label": "C2",
+   "ownLevel": 1,
+   "read": 37,
+   "ownRows": 7,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Diego Portales · «publicar» o «escribir» o «vincularse» o «componer» o «relacionarse» o «publicar un poema» … · oraciones con «jara»",
+     "url": "e=e_12be5ef24594&p=p_6dcdad719fe7&p=p_6aaf02f17df8&p=p_a1ca6c149f2b&p=p_aab8b9a5945c&p=p_6a4159b2d04d&p=p_3c3c9400259c&p=p_d07885ec5ff4&texto=jara",
+     "total": 0,
+     "minisites": 0
+    },
+    {
+     "name": "sin exigir las palabras",
+     "title": "Diego Portales · «publicar» o «escribir» o «vincularse» o «componer» o «relacionarse» o «publicar un poema» …",
+     "url": "e=e_12be5ef24594&p=p_6dcdad719fe7&p=p_6aaf02f17df8&p=p_a1ca6c149f2b&p=p_aab8b9a5945c&p=p_6a4159b2d04d&p=p_3c3c9400259c&p=p_d07885ec5ff4",
+     "total": 7,
+     "minisites": 6
+    },
+    {
+     "name": "todo lo de estas entidades",
+     "title": "Diego Portales",
+     "url": "e=e_12be5ef24594",
+     "total": 99,
+     "minisites": 32
+    }
+   ]
+  },
+  {
+   "label": "C3",
+   "ownLevel": 1,
+   "read": 33,
+   "ownRows": 3,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Víctor Jara · «publicar» o «interpretar» o «publicar una entrevista» · oraciones con «portales»",
+     "url": "e=e_f9a33f8a517c&p=p_6dcdad719fe7&p=p_6954ddf6de9a&p=p_65bc4e000de9&texto=portales",
+     "total": 0,
+     "minisites": 0
+    },
+    {
+     "name": "sin exigir las palabras",
+     "title": "Víctor Jara · «publicar» o «interpretar» o «publicar una entrevista»",
+     "url": "e=e_f9a33f8a517c&p=p_6dcdad719fe7&p=p_6954ddf6de9a&p=p_65bc4e000de9",
+     "total": 3,
+     "minisites": 3
+    },
+    {
+     "name": "todo lo de estas entidades",
+     "title": "Víctor Jara",
+     "url": "e=e_f9a33f8a517c",
+     "total": 96,
+     "minisites": 12
+    }
+   ]
+  }
+ ],
+ "read": [
+  [
+   "s_01d80c675a6e"
+  ],
+  [
+   "s_6d2a8d71c025"
+  ],
+  [
+   "s_c9d2bd664e00"
+  ],
+  [
+   "s_e299f3e55ade"
+  ],
+  [
+   "s_4af60c0266dc"
+  ],
+  [
+   "s_31a5f0ce28e6"
+  ],
+  [
+   "s_c412ae78cc28"
+  ],
+  [
+   "s_64550e570c8f"
+  ],
+  [
+   "s_829f3be4f538"
+  ],
+  [
+   "s_35832453fb58"
+  ],
+  [
+   "s_7bdd50284562"
+  ],
+  [
+   "s_c92907dab1e8"
+  ],
+  [
+   "s_ca12883cc61e"
+  ],
+  [
+   "s_d7e4f0dbbc35"
+  ],
+  [
+   "s_ebfe8e09d4f4"
+  ],
+  [
+   "s_ca1da8107827"
+  ],
+  [
+   "s_c9932a7518f8"
+  ],
+  [
+   "s_86f7efedc7dc"
+  ],
+  [
+   "s_3f6769166546"
+  ],
+  [
+   "s_c8dfc9c11526"
+  ],
+  [
+   "s_f63b9230a3b6",
+   "s_15c413bdf52e"
+  ],
+  [
+   "s_b24d453c3c29"
+  ],
+  [
+   "s_d609074d2557"
+  ],
+  [
+   "s_24254cdfa154"
+  ],
+  [
+   "s_6df1bccee5e7"
+  ],
+  [
+   "s_b8fa9e871659",
+   "s_ec058bfa921f",
+   "s_6ed50136828d"
+  ],
+  [
+   "s_24ee3bdcb516"
+  ],
+  [
+   "s_92f2af55379c"
+  ],
+  [
+   "s_db79596fd46c"
+  ],
+  [
+   "s_781b7b94431a"
+  ],
+  [
+   "s_95c2a4a7f63e"
+  ],
+  [
+   "s_3d72e929d1a3"
+  ],
+  [
+   "s_746a7a640e5e"
+  ],
+  [
+   "s_e47cfcd0c7d3"
+  ],
+  [
+   "s_5b41ad5330b2"
+  ],
+  [
+   "s_0422286bb435"
+  ],
+  [
+   "s_b1ac370e6917"
+  ],
+  [
+   "s_f534cdca89ec"
+  ],
+  [
+   "s_380ae083c8bb"
+  ],
+  [
+   "s_7c2e30f97218"
+  ],
+  [
+   "s_c45a0b9d49cc"
+  ],
+  [
+   "s_2568902131a4"
+  ],
+  [
+   "s_3db568e2573a"
+  ],
+  [
+   "s_79d325ff2ee3"
+  ],
+  [
+   "s_382310a1fd56"
+  ],
+  [
+   "s_cdfed47afbb9"
+  ],
+  [
+   "s_067c2a47e249"
+  ],
+  [
+   "s_f2053b7f1398"
+  ],
+  [
+   "s_f6f80e7a3230"
+  ],
+  [
+   "s_6daf1b547c4a"
+  ],
+  [
+   "s_9a2dd9dace25"
+  ],
+  [
+   "s_15cd162b1e17"
+  ],
+  [
+   "s_736c1ce27927"
+  ],
+  [
+   "s_f98e8fc84c94",
+   "s_f092e2d6bc26"
+  ],
+  [
+   "s_641252c6fb6a"
+  ],
+  [
+   "s_413cec6b528c"
+  ],
+  [
+   "s_9fe9808b9db6"
+  ],
+  [
+   "s_c39099f503dc"
+  ],
+  [
+   "s_13f894d308cd"
+  ],
+  [
+   "s_e4d1279cdaaf"
+  ],
+  [
+   "s_1923820cdc8a"
+  ],
+  [
+   "s_41948953a9c4"
+  ],
+  [
+   "s_5fab24855225"
+  ],
+  [
+   "s_98bcf336d74d"
+  ],
+  [
+   "s_5a5f77403100"
+  ],
+  [
+   "s_71351715bdc9"
+  ],
+  [
+   "s_32a3ca4a43d1"
+  ],
+  [
+   "s_3356ac06b0b4"
+  ],
+  [
+   "s_69763cbc6db3"
+  ],
+  [
+   "s_eff0ba7c86e6"
+  ]
+ ],
+ "own": 10,
+ "seconds": 3.73,
+ "cost": 0.00033836439987712,
+ "calls": 1,
+ "tokens_out": 380
+}

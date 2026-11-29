@@ -1,0 +1,66 @@
+{
+ "id": "rel-1",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "Pedro Aguirre Cerda nombró a Gabriela Mistral profesora de Castellano en 1918 [1] y directora del Liceo de Niñas de Punta Arenas ese mismo año [2]. En 1919, a su pedido, fue nombrada directora en Los Andes [3]. Mistral le escribió en diciembre de 1926 [4]. Aguirre Cerda promovió la traducción de su obra entre 1930 y 1939 [5], la designó Enviado Extraordinario y Ministro Plenipotenciario en Costa Rica en 1939 [6] y promovió el otorgamiento del Premio Nobel de Literatura para ella ese mismo año [7]. Los unió una estrecha amistad entre 1939 y 1941 [8].",
+ "sentences": [
+  {
+   "text": "Pedro Aguirre Cerda nombró a Gabriela Mistral profesora de Castellano en 1918 [1] y directora del Liceo de Niñas de Punta Arenas ese mismo año [2].",
+   "cites": [
+    1,
+    2
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1919, a su pedido, fue nombrada directora en Los Andes [3].",
+   "cites": [
+    3
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Mistral le escribió en diciembre de 1926 [4].",
+   "cites": [
+    4
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Aguirre Cerda promovió la traducción de su obra entre 1930 y 1939 [5], la designó Enviado Extraordinario y Ministro Plenipotenciario en Costa Rica en 1939 [6] y promovió el otorgamiento del Premio Nobel de Literatura para ella ese mismo año [7].",
+   "cites": [
+    5,
+    6,
+    7
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Los unió una estrecha amistad entre 1939 y 1941 [8].",
+   "cites": [
+    8
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 8,
+  "cited": 8,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 2.07,
+ "cost": 0.00018792,
+ "calls": 1,
+ "tokens_in": 1696,
+ "tokens_out": 196,
+ "reasoning": 0
+}

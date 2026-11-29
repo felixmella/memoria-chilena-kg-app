@@ -1,0 +1,29 @@
+{
+ "id": "no-3",
+ "kind": "modelo",
+ "in_graph": false,
+ "text": "El grafo no registra cuánto medía Bernardo O'Higgins.",
+ "sentences": [
+  {
+   "text": "El grafo no registra cuánto medía Bernardo O'Higgins.",
+   "cites": [],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 40,
+  "cited": 0,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 0.89,
+ "cost": 0.00028851000039680007,
+ "calls": 1,
+ "tokens_in": 3537,
+ "tokens_out": 29,
+ "reasoning": 0
+}

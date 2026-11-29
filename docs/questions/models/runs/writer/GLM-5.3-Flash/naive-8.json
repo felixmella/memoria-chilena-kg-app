@@ -1,0 +1,83 @@
+{
+ "id": "naive-8",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "Valparaíso fue fundado por Juan de Saavedra en la bahía de Quintil en 1536, año en que también bautizó ese lugar con ese nombre [3][4]. En 1544, Pedro de Valdivia lo declaró puerto de Santiago y puerto natural abastecedor de la capital [7][9]. Durante la época colonial articuló el comercio exterior de Chile (1541–1810) [5], y fue asaltado y saqueado por corsarios como Francis Drake en diciembre de 1578, Richard Hawkins en 1594 y Oliver Van Noort en 1600 [10][11][12][13][15]. En el siglo XIX se transformó en el puerto estratégico de las comunicaciones ultramarinas [35], se convirtió en el emporio comercial del Océano Pacífico hacia 1830 [48] y en la capital comercial, industrial y financiera del país en 1850 [56]. Fue bombardeado por la Escuadra Española el 31 de marzo de 1866 [63]. En el siglo XX se iniciaron obras portuarias (1910–1915) [81], y en 2003 fue declarado Patrimonio Cultural de la Humanidad [115].",
+ "sentences": [
+  {
+   "text": "Valparaíso fue fundado por Juan de Saavedra en la bahía de Quintil en 1536, año en que también bautizó ese lugar con ese nombre [3][4].",
+   "cites": [
+    3,
+    4
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1544, Pedro de Valdivia lo declaró puerto de Santiago y puerto natural abastecedor de la capital [7][9].",
+   "cites": [
+    7,
+    9
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Durante la época colonial articuló el comercio exterior de Chile (1541–1810) [5], y fue asaltado y saqueado por corsarios como Francis Drake en diciembre de 1578, Richard Hawkins en 1594 y Oliver Van Noort en 1600 [10][11][12][13][15].",
+   "cites": [
+    5,
+    10,
+    11,
+    12,
+    13,
+    15
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En el siglo XIX se transformó en el puerto estratégico de las comunicaciones ultramarinas [35], se convirtió en el emporio comercial del Océano Pacífico hacia 1830 [48] y en la capital comercial, industrial y financiera del país en 1850 [56].",
+   "cites": [
+    35,
+    48,
+    56
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Fue bombardeado por la Escuadra Española el 31 de marzo de 1866 [63].",
+   "cites": [
+    63
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En el siglo XX se iniciaron obras portuarias (1910–1915) [81], y en 2003 fue declarado Patrimonio Cultural de la Humanidad [115].",
+   "cites": [
+    81,
+    115
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 120,
+  "cited": 16,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [
+  "saqueado"
+ ],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 2.05,
+ "cost": 0.00077916,
+ "calls": 1,
+ "tokens_in": 7704,
+ "tokens_out": 286,
+ "reasoning": 0
+}

@@ -1,0 +1,71 @@
+### rol-1 (hecho por rol)
+PREGUNTA  ¿Quién nombró a Pedro Aguirre Cerda ministro del Interior?
+  leer:   {"ambito": "grafo", "menciones": ["Pedro Aguirre Cerda", "ministro del Interior"], "desde": null, "hasta": null, "tipo": "hecho"}
+  «Pedro Aguirre Cerda» (nombre): [E1] Pedro Aguirre Cerda (PERSON, 154); [E2] gobierno de Pedro Aguirre Cerda (EVENT, 20); [E3] Campaña presidencial de Pedro Aguirre Cerda "Pan, techo y abrigo" (EVENT, 2)
+  «ministro del Interior» (nombre): [E4] Ministro del Interior (ROLE, 29); [E5] Ministro del Interior, Relaciones Exteriores, de Guerra y Marina (ROLE, 6)
+  consulta r1: {"entidades": [{"id": "E1", "rol": "objeto"}, {"id": "E4", "rol": "atributo"}], "modo": "todas", "predicados": ["nombrar", "designar", "ser nombrado", "ser designado"], "desde": null, "hasta": null, "palabras": "", "tipo_participante": null}
+     como se planteó: Pedro Aguirre Cerda (objeto) y Ministro del Interior (atributo) · «ser nombrado» o «designar» → 0 | sin fijar los roles: Pedro Aguirre Cerda y Ministro del Interior · «ser nombrado» o «designar» → 1 | todo lo de estas entidades: Pedro Aguirre Cerda y Ministro del Interior → 2
+  leídas: 2 filas
+RESPUESTA (NO en el grafo)  El grafo no contiene quién nombró a Pedro Aguirre Cerda ministro del Interior; solo registra que fue designado en ese cargo en 1924 [1] y que se desempeñó como ministro del Interior en 1920 [2].
+    [1] ser designado {sujeto: Pedro Aguirre Cerda, objeto: Ministro del Interior}, 1924 — Pedro Aguirre Cerda (1879-1941)
+    [2] (contexto) desempeñarse como {sujeto: Pedro Aguirre Cerda, objeto: Ministro del Interior}, 1920 — Pedro Aguirre Cerda (1879-1941)
+  leer 693+49 (640 en caché) 1.0 s, consultar 2453+109 (1280 en caché) 1.12 s, responder 1188+76 (0 en caché) 0.82 s · USD 0.00030 · 6.44 s
+
+### rol-2 (hecho por rol)
+PREGUNTA  ¿A quiénes nombró Pedro Aguirre Cerda en algún cargo?
+  leer:   {"ambito": "grafo", "menciones": ["Pedro Aguirre Cerda"], "desde": null, "hasta": null, "tipo": "lista"}
+  «Pedro Aguirre Cerda» (nombre): [E1] Pedro Aguirre Cerda (PERSON, 154); [E2] gobierno de Pedro Aguirre Cerda (EVENT, 20); [E3] Campaña presidencial de Pedro Aguirre Cerda "Pan, techo y abrigo" (EVENT, 2)
+  consulta r1: {"entidades": [{"id": "E1", "rol": "sujeto"}], "modo": "todas", "predicados": ["nombrar", "designar", "nombrar director", "proponer", "solicitar a"], "desde": null, "hasta": null, "palabras": "", "tipo_participante": null}
+     como se planteó: Pedro Aguirre Cerda (sujeto) · «ser nombrado» o «proponer» o «designar» o «solicitar a» → 13 | sin fijar los roles: Pedro Aguirre Cerda · «ser nombrado» o «proponer» o «designar» o «solicitar a» → 15 | todo lo de estas entidades: Pedro Aguirre Cerda → 154
+  leídas: 43 filas
+RESPUESTA (en el grafo)  Según el grafo, Pedro Aguirre Cerda nombró o designó a Gabriela Mistral en 1918 y nuevamente en 1939 [1][9], a Salvador Allende entre 1938 y 1941 [8], a Pablo Neruda en 1939 [10], a Marta Brunet en 1939 [11] y a Elena Caffarena en 1940 [12]. Además, en 1919 pidió algo a Luis Orrego Luco [3] y en 1941 solicitó a Tótila Albert la inauguración de la obra El vuelo del genio [13][43]. Las afirmaciones no indican los cargos exactos en la mayoría de estos casos. Cabe señalar que también él mismo fue designado ministro de Justicia e Instrucción Pública en 1918 y ministro del Interior en 1924 [2][4][14][15].
+    [1] nombrar {sujeto: Pedro Aguirre Cerda, objeto: Gabriela Mistral}, 1918 — Gabriela Mistral (1889-1957)
+    [9] designar {sujeto: Pedro Aguirre Cerda, objeto: Gabriela Mistral}, 1939 — Gabriela Mistral (1889-1957)
+    [8] nombrar {sujeto: Pedro Aguirre Cerda, objeto: Salvador Allende}, 1938–1941 — Salvador Allende Gossens (1908-1973)
+    [10] designar {sujeto: Pedro Aguirre Cerda, objeto: Pablo Neruda}, 1939 — Los refugiados españoles en Chile (1939)
+    [11] nombrar {sujeto: Pedro Aguirre Cerda, objeto: Marta Brunet}, 1939 — Marta Brunet (1897-1967)
+    [12] nombrar {sujeto: Pedro Aguirre Cerda, objeto: Elena Caffarena}, 1940 — Elena Caffarena (1903-2003)
+    [3] pedir a {sujeto: Pedro Aguirre Cerda, objeto: Luis Orrego Luco}, 1919 — Luis Orrego Luco (1866-1948)
+    [13] solicitar a {sujeto: Pedro Aguirre Cerda, objeto: Tótila Albert}, 1941 — Tótila Albert Schneider (1892-1967)
+    [43] (contexto) solicitar la inauguración de {sujeto: Pedro Aguirre Cerda, objeto: El vuelo del genio}, 1941 — Tótila Albert Schneider (1892-1967)
+    [2] ser designado {sujeto: Pedro Aguirre Cerda, objeto: Ministro de Justicia e Instrucción Pública}, 1918 — Pedro Aguirre Cerda (1879-1941)
+    [4] ser designado {sujeto: Pedro Aguirre Cerda, objeto: Ministro del Interior}, 1924 — Pedro Aguirre Cerda (1879-1941)
+    [14] (contexto) designar {sujeto: Juan Luis Sanfuentes, objeto: Pedro Aguirre Cerda}, 1918 — Pedro Aguirre Cerda (1879-1941)
+    [15] (contexto) designar {sujeto: Arturo Alessandri Palma, objeto: Pedro Aguirre Cerda}, 1924 — Pedro Aguirre Cerda (1879-1941)
+  AVISOS: citas quitadas []; palabras desconocidas ['exactos']; []
+  leer 693+42 (640 en caché) 0.59 s, consultar 2149+102 (1280 en caché) 1.09 s, responder 3357+287 (0 en caché) 2.26 s · USD 0.00053 · 4.54 s
+
+### hecho-7 (hecho, errata)
+PREGUNTA  ¿Cuándo asumió la presidencia Pedro Aguirre Serda?
+  leer:   {"ambito": "grafo", "menciones": ["Pedro Aguirre Cerda", "presidencia"], "desde": null, "hasta": null, "tipo": "hecho"}
+  «Pedro Aguirre Cerda» (nombre): [E1] Pedro Aguirre Cerda (PERSON, 154); [E2] gobierno de Pedro Aguirre Cerda (EVENT, 20); [E3] Campaña presidencial de Pedro Aguirre Cerda "Pan, techo y abrigo" (EVENT, 2)
+  «presidencia» (nombre): [E4] Presidente de la República (ROLE, 128); [E5] Presidente de Chile (ROLE, 72); [E6] gobierno de Manuel Montt (EVENT, 61); [E7] Presidencia de la República argentina (ROLE, 5)
+  consulta r1: {"entidades": [{"id": "E1", "rol": "sujeto"}], "modo": "todas", "predicados": ["asumir", "asumir como", "ser elegido presidente de", "convertirse en Presidente de", "ser elegido", "iniciar el gobierno de"], "desde": null, "hasta": null, "palabras": "", "tipo_participante": null}
+     como se planteó: Pedro Aguirre Cerda (sujeto) · «asumir como director de» o «ser elegido» o «asumir» o «asumir como» o «ser elegido presidente de» o «iniciar el gobierno de» … → 16 | sin fijar los roles: Pedro Aguirre Cerda · «asumir como director de» o «ser elegido» o «asumir» o «asumir como» o «ser elegido presidente de» o «iniciar el gobierno de» … → 16 | todo lo de estas entidades: Pedro Aguirre Cerda → 154
+  leídas: 45 filas
+RESPUESTA (en el grafo)  Pedro Aguirre Cerda asumió como Presidente de la República el 24 de diciembre de 1938 según un minisitio [6], mientras que otros tres minisitios sitúan la asunción el 25 de diciembre de 1938 [7][8][9]. Había sido elegido presidente de Chile en 1938 [11][14][15].
+    [6] asumir como {sujeto: Pedro Aguirre Cerda, objeto: Presidente de la República}, 24 dic 1938 — Pedro Aguirre Cerda (1879-1941)
+    [7] asumir {sujeto: Pedro Aguirre Cerda, objeto: gobierno de Pedro Aguirre Cerda}, 25 dic 1938 — El Frente Popular (1936-1941)
+    [8] asumir {sujeto: Pedro Aguirre Cerda, objeto: «la Presidencia de la República»}, 25 dic 1938 — Multitud (1939-1944)
+    [9] asumir como {sujeto: Pedro Aguirre Cerda, objeto: Presidente de la República}, 25 dic 1938 — Pedro Aguirre Cerda (1879-1941)
+    [11] ser electo presidente de {sujeto: Pedro Aguirre Cerda, objeto: Chile}, 1938 — El Partido Radical (1858-1938); El Partido Socialista de Chile (1932-2010)
+    [14] ser elegido {sujeto: Pedro Aguirre Cerda, objeto: Presidente de Chile}, 1938 — Presidentes de Chile (1810-2010)
+    [15] ser elegido {sujeto: Pedro Aguirre Cerda, objeto: «Presidente de Chile»}, 1938 — Presidentes de Chile (1810-2010)
+  leer 692+47 (640 en caché) 0.63 s, consultar 3003+114 (1280 en caché) 1.04 s, responder 3321+101 (0 en caché) 1.1 s · USD 0.00056 · 2.91 s
+
+### rel-1 (dos entidades)
+PREGUNTA  ¿Qué relación hubo entre Gabriela Mistral y Pedro Aguirre Cerda?
+  leer:   {"ambito": "grafo", "menciones": ["Gabriela Mistral", "Pedro Aguirre Cerda"], "desde": null, "hasta": null, "tipo": "relacion"}
+  «Gabriela Mistral» (nombre): [E1] Gabriela Mistral (PERSON, 349); [E2] Concurso Gabriela Mistral (EVENT, 16); [E3] Editora Nacional Gabriela Mistral (ORG, 12); [E4] Homenaje a Gabriela Mistral (WORK, 9)
+  «Pedro Aguirre Cerda» (nombre): [E5] Pedro Aguirre Cerda (PERSON, 154); [E6] gobierno de Pedro Aguirre Cerda (EVENT, 20); [E7] Campaña presidencial de Pedro Aguirre Cerda "Pan, techo y abrigo" (EVENT, 2)
+  consulta r1: {"entidades": [{"id": "E1", "rol": null}, {"id": "E5", "rol": null}], "modo": "todas", "predicados": [], "desde": null, "hasta": null, "palabras": "", "tipo_participante": null}
+     como se planteó: Gabriela Mistral y Pedro Aguirre Cerda → 6
+  leídas: 6 filas
+RESPUESTA (en el grafo)  Gabriela Mistral tuvo amistad con Pedro Aguirre Cerda [6]. En 1918 Aguirre Cerda la nombró en un cargo [1], en diciembre de 1926 ella le escribió [2], y entre 1930 y 1939 él mostró interés en respaldar su candidatura [3]. En 1939 Aguirre Cerda la designó [4] y promovió el otorgamiento de e20 a Gabriela Mistral [5].
+    [6] tener amistad con {sujeto: Pedro Aguirre Cerda, objeto: Gabriela Mistral} — Pedro Aguirre Cerda (1879-1941)
+    [1] nombrar {sujeto: Pedro Aguirre Cerda, objeto: Gabriela Mistral}, 1918 — Gabriela Mistral (1889-1957)
+    [2] escribir a {sujeto: Gabriela Mistral, objeto: Pedro Aguirre Cerda}, dic 1926 — Gabriela Mistral (1889-1957)
+    [3] mostrar interés en respaldar la candidatura de {sujeto: Pedro Aguirre Cerda, objeto: Gabriela Mistral}, 1930–1939 — Gabriela Mistral (1889-1957)
+    [4] designar {sujeto: Pedro Aguirre Cerda, objeto: Gabriela Mistral}, 1939 — Gabriela Mistral (1889-1957)
+    [5] promover el otorgamiento de e20 a {sujeto: Pedro Aguirre Cerda, objeto: Gabriela Mistral}, 1939 — Pedro Aguirre Cerda (1879-1941)
+  leer 693+50 (640 en caché) 0.66 s, consultar 3123+86 (1280 en caché) 1.09 s, responder 1301+126 (0 en caché) 1.13 s · USD 0.00039 · 3.01 s

@@ -1,0 +1,102 @@
+{
+ "id": "naive-2",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "Pablo Neruda nació en Parral el 12 de julio de 1904, hijo de Rosa Basoalto y José del Carmen Reyes [5][6]. Fue uno de los poetas más fecundos de la literatura chilena y mundial del siglo XX [8]. Inició su actividad poética en 1910 y adoptó su seudónimo en 1920 [10][22]. Publicó obras como Crepusculario (1923) y Canto General (1940) [31][53]. Ejerció como diplomático en Asia y Europa, y dirigió la Alianza de Intelectuales de Chile [38][45]. Ingresó al Partido Comunista en 1945 y fue exiliado en 1949 [58][60]. Regresó a Chile en 1952, construyó La Chascona y participó en la campaña de Salvador Allende en 1970 [61][71][86]. Murió en Santiago el 23 de septiembre de 1973 [97].",
+ "sentences": [
+  {
+   "text": "Pablo Neruda nació en Parral el 12 de julio de 1904, hijo de Rosa Basoalto y José del Carmen Reyes [5][6].",
+   "cites": [
+    5,
+    6
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Fue uno de los poetas más fecundos de la literatura chilena y mundial del siglo XX [8].",
+   "cites": [
+    8
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Inició su actividad poética en 1910 y adoptó su seudónimo en 1920 [10][22].",
+   "cites": [
+    10,
+    22
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Publicó obras como Crepusculario (1923) y Canto General (1940) [31][53].",
+   "cites": [
+    31,
+    53
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Ejerció como diplomático en Asia y Europa, y dirigió la Alianza de Intelectuales de Chile [38][45].",
+   "cites": [
+    38,
+    45
+   ],
+   "queries": [],
+   "flags": [
+    "nombre Asia",
+    "nombre Europa"
+   ]
+  },
+  {
+   "text": "Ingresó al Partido Comunista en 1945 y fue exiliado en 1949 [58][60].",
+   "cites": [
+    58,
+    60
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Regresó a Chile en 1952, construyó La Chascona y participó en la campaña de Salvador Allende en 1970 [61][71][86].",
+   "cites": [
+    61,
+    71,
+    86
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Murió en Santiago el 23 de septiembre de 1973 [97].",
+   "cites": [
+    97
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 120,
+  "cited": 15,
+  "dropped": 0,
+  "flagged": 1
+ },
+ "unknown": [],
+ "rewritten": {
+  "first": "Pablo Neruda nació en Parral el 12 de julio de 1904, hijo de Rosa Basoalto y José del Carmen Reyes [5][6]. Fue uno de los poetas más fecundos del siglo XX [8]. Estudió en Temuco, donde comenzó su actividad poética en 1910 [9][10]. Adoptó su seudónimo en 1920 [22]. Publicó Crepusculario en 1923 y dirigió la revista Caballo de bastos en 1925 [31][32]. Ejerció como diplomático en Asia y Europa, casándose con María Antonia Hagenaar en 1930 [35][38]. En 1935 fue cónsul en Madrid [43]. Ingresó al Partido Comunista en 1945 [58]. Fue exiliado en 1949, regresando en 1952 [60][61]. Escribió Canto General y Odas elementales [53][67]. Construyó La Chascona y La Sebastiana [71][82]. Participó en la campaña de Salvador Allende en 1970 [86]. Murió en Santiago el 23 de septiembre de 1973 [97]. Sus restos descansan en Isla Negra desde 1992 [102].",
+  "unknown": [
+   "casandose"
+  ]
+ },
+ "failed": null,
+ "seconds": 7.63,
+ "cost": 0.0011921911990169602,
+ "calls": 2,
+ "tokens_in": 15702,
+ "tokens_out": 597,
+ "reasoning": 0
+}

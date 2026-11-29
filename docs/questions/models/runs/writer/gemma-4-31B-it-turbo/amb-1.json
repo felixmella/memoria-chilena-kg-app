@@ -1,0 +1,49 @@
+{
+ "id": "amb-1",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "En 1932, la Junta de Gobierno tomó el poder [6]. El 4 de junio de ese año, ingresó a La Moneda [2] y proclamó la República Socialista [1]. Posteriormente, el 7 de junio, ordenó a la Caja de Crédito Prendario devolver las prendas empeñadas [3] y el 16 de junio nombró a Juan Antonio Ríos como Ministro del Interior [4].",
+ "sentences": [
+  {
+   "text": "En 1932, la Junta de Gobierno tomó el poder [6].",
+   "cites": [
+    6
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "El 4 de junio de ese año, ingresó a La Moneda [2] y proclamó la República Socialista [1].",
+   "cites": [
+    2,
+    1
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Posteriormente, el 7 de junio, ordenó a la Caja de Crédito Prendario devolver las prendas empeñadas [3] y el 16 de junio nombró a Juan Antonio Ríos como Ministro del Interior [4].",
+   "cites": [
+    3,
+    4
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 8,
+  "cited": 5,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 1.95,
+ "cost": 0.00017937,
+ "calls": 1,
+ "tokens_in": 1585,
+ "tokens_out": 108,
+ "reasoning": 0
+}

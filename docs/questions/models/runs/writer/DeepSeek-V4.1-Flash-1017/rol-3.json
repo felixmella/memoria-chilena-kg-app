@@ -1,0 +1,114 @@
+{
+ "id": "rol-3",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "El grafo registra 59 afirmaciones de 50 minisitios sobre personas que estudiaron o se formaron en el Instituto Nacional entre 1825 y 1958 [C1]. Entre ellas, Francisco Bilbao, Benjamín Vicuña Mackenna, José Victorino Lastarria y Miguel Luis Amunátegui fueron alumnos del Instituto Nacional en el siglo XIX [1]; José Toribio Medina, José Francisco Vergara, Arturo Prat, José Manuel Balmaceda, Valentín Letelier y Pedro Aguirre Cerda egresaron de él en el siglo XIX [2]. Ramón Briseño ingresó a estudiar en junio de 1825 [3], y José Joaquín Vallejo siguió la clase de legislación en 1832 [4]. Lastarria egresó entre 1836 y 1839 [5], Zorobabel Rodríguez cursó Leyes entre 1839 y 1865 [6], y Recaredo Santos Tornero realizó sus primeros estudios entre 1842 y 1860 [7]. La lista continúa con Alberto Blest Gana, Guillermo Matta, Juan Rafael Allende, Ismael Valdés Vergara, Adolfo Murillo, Federico Gana, Tomás Guevara, Luis Orrego Luco, Fernando Vives Solar, Manuel Magallanes Moure, Francisco Contreras, Carlos Dorlhiac Sabourin, Jorge González Bastías, Fernando Santiván, Pedro Prado, Julio Bertrand Vidal, Sady Zañartu, Arturo Aldunate Phillips, Luis Durand, Fernando Alegría, Julio Barrenechea, Joaquín Luco Valenzuela, Miguel Arteche, Guillermo Atías, José Miguel Varas, Manuel Silva Acevedo, Jorge Guzmán, Carlos Silva Vildósola, Eugenio Pereira Salas, Fanor Velasco, Federico Errázuriz Echaurren, Germán Riesco, Guillermo Blest Gana, Guillermo Feliú Cruz, Jorge Alessandri Rodríguez, Juan Luis Espejo, Juan Luis Sanfuentes, Manuel Bilbao, Octavio Cintolessi, Ramón Barros Luco, Raúl Silva Castro y Vicente Grez [8][9][10][11][12][13][15][18][19][20][21][22][23][24][25][26][27][28][29][30][31][32][33][34][35][36][37][38][39][40][41][42][43][44][45][46][47][48][49][50][51][52][53][54][55][56][57][58].",
+ "sentences": [
+  {
+   "text": "El grafo registra 59 afirmaciones de 50 minisitios sobre personas que estudiaron o se formaron en el Instituto Nacional entre 1825 y 1958 [C1].",
+   "cites": [],
+   "queries": [
+    "C1"
+   ],
+   "flags": []
+  },
+  {
+   "text": "Entre ellas, Francisco Bilbao, Benjamín Vicuña Mackenna, José Victorino Lastarria y Miguel Luis Amunátegui fueron alumnos del Instituto Nacional en el siglo XIX [1]; José Toribio Medina, José Francisco Vergara, Arturo Prat, José Manuel Balmaceda, Valentín Letelier y Pedro Aguirre Cerda egresaron de él en el siglo XIX [2].",
+   "cites": [
+    1,
+    2
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Ramón Briseño ingresó a estudiar en junio de 1825 [3], y José Joaquín Vallejo siguió la clase de legislación en 1832 [4].",
+   "cites": [
+    3,
+    4
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Lastarria egresó entre 1836 y 1839 [5], Zorobabel Rodríguez cursó Leyes entre 1839 y 1865 [6], y Recaredo Santos Tornero realizó sus primeros estudios entre 1842 y 1860 [7].",
+   "cites": [
+    5,
+    6,
+    7
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "La lista continúa con Alberto Blest Gana, Guillermo Matta, Juan Rafael Allende, Ismael Valdés Vergara, Adolfo Murillo, Federico Gana, Tomás Guevara, Luis Orrego Luco, Fernando Vives Solar, Manuel Magallanes Moure, Francisco Contreras, Carlos Dorlhiac Sabourin, Jorge González Bastías, Fernando Santiván, Pedro Prado, Julio Bertrand Vidal, Sady Zañartu, Arturo Aldunate Phillips, Luis Durand, Fernando Alegría, Julio Barrenechea, Joaquín Luco Valenzuela, Miguel Arteche, Guillermo Atías, José Miguel Varas, Manuel Silva Acevedo, Jorge Guzmán, Carlos Silva Vildósola, Eugenio Pereira Salas, Fanor Velasco, Federico Errázuriz Echaurren, Germán Riesco, Guillermo Blest Gana, Guillermo Feliú Cruz, Jorge Alessandri Rodríguez, Juan Luis Espejo, Juan Luis Sanfuentes, Manuel Bilbao, Octavio Cintolessi, Ramón Barros Luco, Raúl Silva Castro y Vicente Grez [8][9][10][11][12][13][15][18][19][20][21][22][23][24][25][26][27][28][29][30][31][32][33][34][35][36][37][38][39][40][41][42][43][44][45][46][47][48][49][50][51][52][53][54][55][56][57][58].",
+   "cites": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    15,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 88,
+  "cited": 55,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 4.35,
+ "cost": 0.00062109656,
+ "calls": 1,
+ "tokens_in": 5552,
+ "tokens_out": 593,
+ "reasoning": 0
+}

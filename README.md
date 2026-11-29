@@ -12,8 +12,9 @@ repository receives its graph snapshots as files (`data/snapshots/`, catalogued 
 Built so far: the app's layout (Spanish), Neo4j's own interface framed and read-only with
 example queries (view 1), the explorer (view 2: preset filters, and the statements they select
 drawn as a chronology that is a graph, each with its sentence; `docs/EXPLORER.md`), the reader
-of the stored source texts, the explanations (Acerca) and the data for download. The questions
-in natural language (view 3) are designed before they are built: `docs/PLAN.md`.
+of the stored source texts, the explanations (Acerca) and the data for download. And the
+questions in natural language (view 3): a question in Spanish, answered only from the graph's
+statements, each citation a click from its sentence (`docs/QUESTIONS.md`).
 
 ## Run it
 
@@ -30,6 +31,10 @@ The importer loads each graph's snapshot into its own Neo4j container, checks ev
 statement's offsets against the stored text, and leaves the container serving it read-only.
 The imported data stays in Docker volumes: later, `docker compose up -d` is enough.
 
+The questions call open-weight models on DeepInfra: copy `.env.example` to `.env` and put the
+key there (the compose file gives it to the app). Without a key the view still shows the
+example answers kept in `config/ask_examples/`. A question costs about USD 0.0003.
+
 ## Develop
 
 ```bash
@@ -42,12 +47,13 @@ cd web && npm install && npm run dev            # the frontend: http://localhost
 
 | Path | What it holds |
 |---|---|
-| `kgapp/` | the app server (FastAPI), the importer, the example queries (`queries/ejemplos.cypher`), the explorer's queries (`explorer.py`), the downloads |
-| `web/` | the frontend (React, TypeScript, Vite); `src/explorer/` is the explorer's layout and drawing |
-| `config/app.json` | which graphs are served, on which ports, under which names |
+| `kgapp/` | the app server (FastAPI), the importer, the example queries (`queries/ejemplos.cypher`), the explorer's queries (`explorer.py`), the questions (`ask.py`, the model client `llm.py`, the log `asklog.py`), the downloads |
+| `web/` | the frontend (React, TypeScript, Vite); `src/explorer/` is the explorer's layout and drawing, `src/ask/` the answer to a question |
+| `config/app.json` | which graphs are served, on which ports, under which names; which model does each step of a question, and the limits on asking |
+| `config/ask_examples/` | the example answers of the questions' start page (`python -m kgapp.ask --example "…"` keeps one) |
 | `docker-compose.yml` | one read-only Neo4j per graph, and the app |
-| `tests/` | offline tests; read-only checks on each graph's database that is up; the explorer against a reference on the pilot; browser checks of the running app |
-| `docs/` | the plan, the brief, the data contract, the project context, the explorer's design and how it is built (`EXPLORER.md`; `explorer/` has its screenshots, the script that takes them and the prototype of the design); `reference/` holds read-only copies of the pipeline's documents, code, queries and figures |
+| `tests/` | offline tests (the questions with a fake model: no test makes a paid call); read-only checks on each graph's database that is up; the explorer against a reference on the pilot, and the questions on it with a scripted model; browser checks of the running app |
+| `docs/` | the plan, the brief, the data contract, the project context, the explorer's design and how it is built (`EXPLORER.md`; `explorer/` has its screenshots, the script that takes them and the prototype of the design), the questions' (`QUESTIONS.md`; `questions/` has the development questions, the comparison of models, the runs, the screenshots and the design session's prototype); `reference/` holds read-only copies of the pipeline's documents, code, queries and figures |
 | `data/` | the graph snapshots and their catalogue (`graphs.json`), the corpus texts and the editors' links; the snapshots with vectors and the raw extraction runs stay local (the pipeline's repository and its release `corpus-final` have them) |
 
 The texts are from Memoria Chilena, Biblioteca Nacional de Chile, under CC BY-SA 3.0; the

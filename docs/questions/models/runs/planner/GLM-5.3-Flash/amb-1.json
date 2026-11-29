@@ -1,0 +1,74 @@
+{
+ "id": "amb-1",
+ "kind": "modelo",
+ "plans": [
+  {
+   "consultas": [
+    {
+     "entidades": [
+      {
+       "id": "E2",
+       "rol": null
+      }
+     ],
+     "modo": "cualquiera",
+     "predicados": [],
+     "desde": 1932,
+     "hasta": 1932,
+     "palabras": "",
+     "tipo_participante": null
+    }
+   ],
+   "ver_antes": false
+  }
+ ],
+ "failed": null,
+ "queries": [
+  {
+   "label": "C1",
+   "ownLevel": 0,
+   "read": 8,
+   "ownRows": 8,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Junta de Gobierno · 1932",
+     "url": "e=e_3b5f9fbb99e4&desde=1932&hasta=1932",
+     "total": 8,
+     "minisites": 3
+    }
+   ]
+  }
+ ],
+ "read": [
+  [
+   "s_7c1a99bf1a93"
+  ],
+  [
+   "s_f3552c2883a9"
+  ],
+  [
+   "s_3077c71332b6"
+  ],
+  [
+   "s_4b967963e00f"
+  ],
+  [
+   "s_9c7a3be76a6c"
+  ],
+  [
+   "s_534537799d2b"
+  ],
+  [
+   "s_5daab2f43835"
+  ],
+  [
+   "s_183958bb4be9"
+  ]
+ ],
+ "own": 8,
+ "seconds": 0.88,
+ "cost": 0.000103182,
+ "calls": 1,
+ "tokens_out": 74
+}

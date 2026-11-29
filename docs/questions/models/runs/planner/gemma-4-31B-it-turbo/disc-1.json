@@ -1,0 +1,170 @@
+{
+ "id": "disc-1",
+ "kind": "modelo",
+ "plans": [
+  {
+   "consultas": [
+    {
+     "entidades": [
+      {
+       "id": "E1",
+       "rol": "sujeto"
+      }
+     ],
+     "modo": "cualquiera",
+     "predicados": [
+      "nacer"
+     ],
+     "desde": null,
+     "hasta": null,
+     "palabras": "",
+     "tipo_participante": null
+    }
+   ],
+   "ver_antes": false
+  }
+ ],
+ "failed": null,
+ "queries": [
+  {
+   "label": "C1",
+   "ownLevel": 0,
+   "read": 32,
+   "ownRows": 2,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Pedro Lemebel (sujeto) · «nacer»",
+     "url": "e=e_e55e9f0604b5~sujeto&p=p_d351fa946f89",
+     "total": 3,
+     "minisites": 2
+    },
+    {
+     "name": "sin fijar los roles",
+     "title": "Pedro Lemebel · «nacer»",
+     "url": "e=e_e55e9f0604b5&p=p_d351fa946f89",
+     "total": 3,
+     "minisites": 2
+    },
+    {
+     "name": "todo lo de estas entidades",
+     "title": "Pedro Lemebel",
+     "url": "e=e_e55e9f0604b5",
+     "total": 66,
+     "minisites": 4
+    }
+   ]
+  }
+ ],
+ "read": [
+  [
+   "s_ae4a4cfaf39c",
+   "s_294bf1b700b1"
+  ],
+  [
+   "s_688ee9e4c110"
+  ],
+  [
+   "s_21cb1600b540"
+  ],
+  [
+   "s_962ca2fe7438",
+   "s_3535baef919f"
+  ],
+  [
+   "s_a0b8baa02616"
+  ],
+  [
+   "s_ee066880c80e"
+  ],
+  [
+   "s_16130710d43c"
+  ],
+  [
+   "s_add711539600"
+  ],
+  [
+   "s_02c846e23c63"
+  ],
+  [
+   "s_35fdf15e8edc"
+  ],
+  [
+   "s_0881431ebe94"
+  ],
+  [
+   "s_d2110cc5172d",
+   "s_b9ff56654814"
+  ],
+  [
+   "s_1d3ccc8e3075"
+  ],
+  [
+   "s_59852d572dbf",
+   "s_8fc7123dc528"
+  ],
+  [
+   "s_3d63bd4e8e97"
+  ],
+  [
+   "s_0bb93579cef8"
+  ],
+  [
+   "s_9bc95c7a9270"
+  ],
+  [
+   "s_9097a620e236"
+  ],
+  [
+   "s_7eceafede336"
+  ],
+  [
+   "s_ce0bb7a614a4"
+  ],
+  [
+   "s_d0709b0ee19b"
+  ],
+  [
+   "s_3aac73885e2d"
+  ],
+  [
+   "s_8a4374d28ef7"
+  ],
+  [
+   "s_377072ba8ba5"
+  ],
+  [
+   "s_5b72498e24b9"
+  ],
+  [
+   "s_1d5b12f20394"
+  ],
+  [
+   "s_e08213d8fcee"
+  ],
+  [
+   "s_ea73a87c77eb",
+   "s_34a352d9398d"
+  ],
+  [
+   "s_bbca42ced00e",
+   "s_8ae9784e2ece",
+   "s_2741a6e6e067"
+  ],
+  [
+   "s_ecfee92b801f",
+   "s_56f7b996ae77"
+  ],
+  [
+   "s_12a853df1c03"
+  ],
+  [
+   "s_369b4cb49c20"
+  ]
+ ],
+ "own": 2,
+ "seconds": 2.37,
+ "cost": 0.00016846,
+ "calls": 1,
+ "tokens_out": 118
+}

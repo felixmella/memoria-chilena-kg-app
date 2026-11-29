@@ -1,0 +1,3981 @@
+{
+ "id": "salto-1",
+ "espera": "si",
+ "answer": {
+  "id": "a_730c37a59bfc",
+  "graph": "corpus-final",
+  "question": "¿Qué otras obras escribió el autor de Martín Rivas?",
+  "asked_at": "2026-11-29T23:04:59+00:00",
+  "kind": "modelo",
+  "inGraph": true,
+  "text": "El autor de Martín Rivas fue Alberto Blest Gana, quien la publicó en 1861 [1][3]. Además de esa novela, publicó Engaños y desengaños y Los desposados en la Revista de Santiago en 1855 [16][17][18]; El primer amor y La Fascinación en la Revista del Pacífico en 1858 [19][20][22]; Juan de Aria en El Aguinaldo en 1858 [21]; Un drama en el campo en La Semana en 1859 [24]; De los trabajos literarios en Chile en La Semana en 1859 [25]; y en 1862 publicó La Venganza y Mariluán en La Voz de Chile [2][4]. Luego vinieron El ideal de un calavera en La Voz de Chile en 1863 [26], La Flor de la Higuera en El Independiente en 1864 [27], De Nueva York al Niágara en 1867 [28], Durante la Reconquista en 1897 [29], Los transplantados en 1904 [30][31], El loco Estero en 1909 [32] y Gladys Fairfield en 1912 [33]. También escribió poemas en 1853 [15].",
+  "sentences": [
+   {
+    "text": "El autor de Martín Rivas fue Alberto Blest Gana, quien la publicó en 1861 [1][3].",
+    "cites": [
+     1,
+     3
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "Además de esa novela, publicó Engaños y desengaños y Los desposados en la Revista de Santiago en 1855 [16][17][18]; El primer amor y La Fascinación en la Revista del Pacífico en 1858 [19][20][22]; Juan de Aria en El Aguinaldo en 1858 [21]; Un drama en el campo en La Semana en 1859 [24]; De los trabajos literarios en Chile en La Semana en 1859 [25]; y en 1862 publicó La Venganza y Mariluán en La Voz de Chile [2][4].",
+    "cites": [
+     16,
+     17,
+     18,
+     19,
+     20,
+     22,
+     21,
+     24,
+     25,
+     2,
+     4
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "Luego vinieron El ideal de un calavera en La Voz de Chile en 1863 [26], La Flor de la Higuera en El Independiente en 1864 [27], De Nueva York al Niágara en 1867 [28], Durante la Reconquista en 1897 [29], Los transplantados en 1904 [30][31], El loco Estero en 1909 [32] y Gladys Fairfield en 1912 [33].",
+    "cites": [
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "También escribió poemas en 1853 [15].",
+    "cites": [
+     15
+    ],
+    "queries": [],
+    "flags": []
+   }
+  ],
+  "rows": [
+   {
+    "n": 1,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_a0fd3f623700",
+      "tier": "periodo",
+      "predicate": "publicar",
+      "predicate_text": "publica",
+      "canonical": "p_6dcdad719fe7",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_91b1381b7705",
+        "as": "Martín Rivas"
+       }
+      ],
+      "time": {
+       "value": "1861",
+       "kind": "year",
+       "start": "1861-01-01",
+       "end": "1861-12-31",
+       "explicit": true
+      },
+      "stem": "Literatura chilena de formación",
+      "title": "Literatura chilena de formación",
+      "part": "cronologia",
+      "unit": 16,
+      "char_start": 0,
+      "char_end": 106,
+      "sentence": "1861\nAlberto Blest Gana publica Martín Rivas, una de las más importantes novelas de la literatura chilena."
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_8e32a3fab4e5",
+      "tier": "periodo",
+      "predicate": "publicar",
+      "predicate_text": "publica",
+      "canonical": "p_6dcdad719fe7",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_58bb3f93c501",
+        "as": "La Venganza"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_91b1381b7705",
+        "as": "Martín Rivas"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_3b69e98178b2",
+        "as": "Mariluán"
+       },
+       {
+        "role": "en",
+        "entity": "e_fca570d601fe",
+        "as": "La Voz de Chile"
+       }
+      ],
+      "time": {
+       "value": "1862",
+       "kind": "year",
+       "start": "1862-01-01",
+       "end": "1862-12-31",
+       "explicit": true
+      },
+      "stem": "Alberto Blest Gana (1830-1920)",
+      "title": "Alberto Blest Gana (1830-1920)",
+      "part": "cronologia",
+      "unit": 44,
+      "char_start": 1520,
+      "char_end": 1608,
+      "sentence": "1862\nAlberto Blest Gana publica La Venganza, Martín Rivas y Mariluán en La Voz de Chile."
+     },
+     {
+      "id": "s_50362408239c",
+      "tier": "periodo",
+      "predicate": "publicar",
+      "predicate_text": "publica",
+      "canonical": "p_6dcdad719fe7",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_58bb3f93c501",
+        "as": "La Venganza"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_91b1381b7705",
+        "as": "Martín Rivas"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_3b69e98178b2",
+        "as": "Mariluán"
+       },
+       {
+        "role": "en",
+        "entity": "e_fca570d601fe",
+        "as": "La Voz de Chile"
+       }
+      ],
+      "time": {
+       "value": "1862",
+       "kind": "year",
+       "start": "1862-01-01",
+       "end": "1862-12-31",
+       "explicit": true
+      },
+      "stem": "Realismo en Chile (1848-1909)",
+      "title": "Realismo en Chile (1848-1909)",
+      "part": "cronologia",
+      "unit": 27,
+      "char_start": 743,
+      "char_end": 831,
+      "sentence": "1862\nAlberto Blest Gana publica La Venganza, Martín Rivas y Mariluán en La Voz de Chile."
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_31a5cf6499e7",
+      "tier": "periodo",
+      "predicate": "publicar",
+      "predicate_text": "publica",
+      "canonical": "p_6dcdad719fe7",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_91b1381b7705",
+        "as": "Martín Rivas"
+       }
+      ],
+      "time": {
+       "value": "1862",
+       "kind": "year",
+       "start": "1862-01-01",
+       "end": "1862-12-31",
+       "explicit": true
+      },
+      "stem": "El Criollismo",
+      "title": "El Criollismo",
+      "part": "cronologia",
+      "unit": 13,
+      "char_start": 0,
+      "char_end": 214,
+      "sentence": "1862\nAlberto Blest Gana publica su obra maestra Martín Rivas. Aparecen en la prensa además, las novelas cortas Mariluán; Un drama en el campo y La venganza, que introducen con fuerza el tema rural en su novelística"
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_87835ab3379f",
+      "tier": "periodo",
+      "predicate": "publicar",
+      "predicate_text": "publica",
+      "canonical": "p_6dcdad719fe7",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_58bb3f93c501",
+        "as": "La venganza"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_91b1381b7705",
+        "as": "Martín Rivas"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_71ffec9307b5",
+        "as": "Un drama de campo"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_3b69e98178b2",
+        "as": "Mariluán"
+       },
+       {
+        "role": "en",
+        "entity": "e_fca570d601fe",
+        "as": "La voz de Chile"
+       }
+      ],
+      "time": {
+       "value": "1862",
+       "kind": "year",
+       "start": "1862-01-01",
+       "end": "1862-12-31",
+       "explicit": true
+      },
+      "stem": "Literatura de folletín",
+      "title": "Literatura de folletín",
+      "part": "cronologia",
+      "unit": 26,
+      "char_start": 712,
+      "char_end": 906,
+      "sentence": "1862\nAlberto Blest Gana publica en el diario La voz de Chile, sus novelas La venganza, Martín Rivas, Un drama de campo y Mariluán. Al año siguiente publica en ese diario El ideal de un calavera."
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_bda64cd4abbd",
+      "tier": "sinfecha",
+      "predicate": "escribir",
+      "predicate_text": "la novela homónima del mismo autor",
+      "canonical": "p_6aaf02f17df8",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_91b1381b7705",
+        "as": "Martín Rivas"
+       }
+      ],
+      "time": {
+       "value": null,
+       "kind": "unknown",
+       "start": null,
+       "end": null,
+       "explicit": false
+      },
+      "stem": "Cine y literatura en Chile",
+      "title": "Cine y literatura en Chile",
+      "part": "presentacion",
+      "unit": 2,
+      "char_start": 279,
+      "char_end": 633,
+      "sentence": "Es así como, a pesar que, las primeras películas nacionales fueron tomas de la vida cotidiana, hacia fines de la década de 1920, se rodaron películas como Manuel Rodríguez, estrenada en 1920, cuyo argumento fue una adaptación de la novela de Alberto Blest Gana, Durante la reconquista, y Martín Rivas (1925), basada en la novela homónima del mismo autor."
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_4838b97de0fb",
+      "tier": "periodo",
+      "predicate": "seguir la publicación",
+      "predicate_text": "siguió",
+      "canonical": "p_4ff6dba768eb",
+      "args": [
+       {
+        "role": "sujeto",
+        "literal": "el público"
+       },
+       {
+        "role": "objeto",
+        "literal": "la publicación de obras"
+       },
+       {
+        "role": "entre",
+        "entity": "e_91b1381b7705",
+        "as": "Martín Rivas"
+       },
+       {
+        "role": "de",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       }
+      ],
+      "time": {
+       "value": "XIX",
+       "kind": "century",
+       "start": "1800-01-01",
+       "end": "1899-12-31",
+       "explicit": false
+      },
+      "stem": "Fenómenos editoriales chilenos, siglo XIX y XX",
+      "title": "Fenómenos editoriales chilenos, siglo XIX y XX",
+      "part": "presentacion",
+      "unit": 6,
+      "char_start": 1278,
+      "char_end": 1456,
+      "sentence": "A través de ellos, el público siguió con entusiasmo la publicación de obras que hoy son representativas de la literatura chilena, entre ellas Martín Rivas, de Alberto Blest Gana."
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_04d02e2b67af",
+      "tier": "periodo",
+      "predicate": "aparecer",
+      "predicate_text": "aparecieron",
+      "canonical": "p_631d2273f11f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_91b1381b7705",
+        "as": "Martín Rivas"
+       },
+       {
+        "role": "en",
+        "entity": "e_fca570d601fe",
+        "as": "La Voz de Chile"
+       }
+      ],
+      "time": {
+       "value": "1862",
+       "kind": "year",
+       "start": "1862-01-01",
+       "end": "1862-12-31",
+       "explicit": true
+      },
+      "stem": "Alberto Blest Gana (1830-1920)",
+      "title": "Alberto Blest Gana (1830-1920)",
+      "part": "presentacion",
+      "unit": 15,
+      "char_start": 3076,
+      "char_end": 3292,
+      "sentence": "Sin embargo, al año siguiente, el autor continuó con la publicación de folletines: en La Voz de Chile (1862-1864) aparecieron La Venganza (1862), Mariluán (1862), Martín Rivas (1862) y El ideal de un calavera (1863)."
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_421e832cc9d3",
+      "tier": "periodo",
+      "predicate": "basar",
+      "predicate_text": "basada",
+      "canonical": "p_3f670e53dfa2",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_89e71923c13e",
+        "as": "Martín Rivas"
+       },
+       {
+        "role": "en",
+        "entity": "e_91b1381b7705",
+        "as": "Martín Rivas"
+       },
+       {
+        "role": "de",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       }
+      ],
+      "time": {
+       "value": "1925",
+       "kind": "year",
+       "start": "1925-01-01",
+       "end": "1925-12-31",
+       "explicit": false
+      },
+      "stem": "Cine y literatura en Chile",
+      "title": "Cine y literatura en Chile",
+      "part": "cronologia",
+      "unit": 19,
+      "char_start": 250,
+      "char_end": 339,
+      "sentence": "1925\nSe estrena el filme Martín Rivas, basada en la novela homónima de Alberto Blest Gana"
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_252098d06549",
+      "tier": "sinfecha",
+      "predicate": "basarse en la novela homónima",
+      "predicate_text": "basada en la novela homónima",
+      "canonical": "p_a27d042fe912",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_89e71923c13e",
+        "as": "Martín Rivas"
+       },
+       {
+        "role": "de",
+        "entity": "e_91b1381b7705",
+        "as": "Martín Rivas"
+       }
+      ],
+      "time": {
+       "value": null,
+       "kind": "unknown",
+       "start": null,
+       "end": null,
+       "explicit": false
+      },
+      "stem": "Cine y literatura en Chile",
+      "title": "Cine y literatura en Chile",
+      "part": "presentacion",
+      "unit": 2,
+      "char_start": 279,
+      "char_end": 633,
+      "sentence": "Es así como, a pesar que, las primeras películas nacionales fueron tomas de la vida cotidiana, hacia fines de la década de 1920, se rodaron películas como Manuel Rodríguez, estrenada en 1920, cuyo argumento fue una adaptación de la novela de Alberto Blest Gana, Durante la reconquista, y Martín Rivas (1925), basada en la novela homónima del mismo autor."
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_a690f03748d0",
+      "tier": "sinfecha",
+      "predicate": "ser representativo",
+      "predicate_text": "son representativas",
+      "canonical": "p_7a87257e713e",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_91b1381b7705",
+        "as": "Martín Rivas"
+       },
+       {
+        "role": "de",
+        "literal": "la literatura chilena"
+       }
+      ],
+      "time": {
+       "value": null,
+       "kind": "unknown",
+       "start": null,
+       "end": null,
+       "explicit": false
+      },
+      "stem": "Fenómenos editoriales chilenos, siglo XIX y XX",
+      "title": "Fenómenos editoriales chilenos, siglo XIX y XX",
+      "part": "presentacion",
+      "unit": 6,
+      "char_start": 1278,
+      "char_end": 1456,
+      "sentence": "A través de ellos, el público siguió con entusiasmo la publicación de obras que hoy son representativas de la literatura chilena, entre ellas Martín Rivas, de Alberto Blest Gana."
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_6910ee5e1096",
+      "tier": "sinfecha",
+      "predicate": "considerar",
+      "predicate_text": "Se ha considerado",
+      "canonical": "p_be08e92bb40b",
+      "args": [
+       {
+        "role": "objeto",
+        "literal": "la aparición"
+       },
+       {
+        "role": "de",
+        "entity": "e_91b1381b7705",
+        "as": "Martín Rivas"
+       },
+       {
+        "role": "atributo",
+        "literal": "el punto cronológico de la fijación de la óptica realista de herencia balzaciana"
+       }
+      ],
+      "time": {
+       "value": null,
+       "kind": "unknown",
+       "start": null,
+       "end": null,
+       "explicit": false
+      },
+      "stem": "Realismo en Chile (1848-1909)",
+      "title": "Realismo en Chile (1848-1909)",
+      "part": "presentacion",
+      "unit": 3,
+      "char_start": 728,
+      "char_end": 1271,
+      "sentence": "Se ha considerado la aparición de Martín Rivas (1862) de Alberto Blest Gana (1830-1920) como \"el punto cronológico de la fijación de la óptica realista de herencia balzaciana\", hito que daba cuenta de la transición del autor desde su \"formación romántica\" hacia \"la observación directa de la naturaleza y de los incidentes verosímiles de la existencia\", (Varela Jácome, Benito. \"Evolución de la novela Hispanoamericana en el XIX\". En Íñigo-Madrigal, Luis. Historia de la literatura hispanoamericana. Volumen II. Madrid: Cátedra, 2008, p. 108)."
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_01cd84fb36da",
+      "tier": "sinfecha",
+      "predicate": "atribuir",
+      "predicate_text": "se ha atribuido",
+      "canonical": "p_d18aa209d6e4",
+      "args": [
+       {
+        "role": "objeto",
+        "literal": "la predominancia de una representación dual del mundo"
+       },
+       {
+        "role": "a",
+        "entity": "e_91b1381b7705",
+        "as": "Martín Rivas"
+       }
+      ],
+      "time": {
+       "value": null,
+       "kind": "unknown",
+       "start": null,
+       "end": null,
+       "explicit": false
+      },
+      "stem": "Romanticismo en Chile (1840-1890)",
+      "title": "Romanticismo en Chile (1840-1890)",
+      "part": "presentacion",
+      "unit": 14,
+      "char_start": 4929,
+      "char_end": 5215,
+      "sentence": "En el género de la novela, además, se ha observado la predominancia de una representación dual del mundo, por medio de personajes virtuosos y otros que eran representantes de valores regresivos, aspecto que se ha atribuido, por ejemplo, a Martín Rivas de Alberto Blest Gana (1830-1920)."
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "own": true,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_bafff8f9757f",
+      "tier": "periodo",
+      "predicate": "publicar",
+      "predicate_text": "publicaron en los folletines",
+      "canonical": "p_6dcdad719fe7",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_d64758a0ab47",
+        "as": "José Victorino Lastarria"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_4bce83953cb3",
+        "as": "Benjamín Vicuña Mackenna"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_e18c0f7a2d03",
+        "as": "Domingo Faustino Sarmiento"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_be0eaad38a83",
+        "as": "Daniel Barros Grez"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_f2c0e7ec9a1f",
+        "as": "Justo Abel Rosales"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_2250b18b084e",
+        "as": "José Antonio Torres"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_b38b3927220d",
+        "as": "Liborio Brieba"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_2e6e71a22621",
+        "as": "Ramón Pacheco"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_1e6499f8412a",
+        "as": "Moisés Vargas"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_2ae36fa980af",
+        "as": "Wenceslao Vial Guzmán"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_3a2164978242",
+        "as": "Martín Palma"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_ce3801ec1ea0",
+        "as": "Francisco Ulloa"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_848f370df46a",
+        "as": "Alejandro Greek"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_46569076f6ff",
+        "as": "Román Vial"
+       },
+       {
+        "role": "en",
+        "literal": "los folletines"
+       }
+      ],
+      "time": {
+       "value": "XIX",
+       "kind": "century",
+       "start": "1800-01-01",
+       "end": "1899-12-31",
+       "explicit": false
+      },
+      "stem": "Literatura de folletín",
+      "title": "Literatura de folletín",
+      "part": "presentacion",
+      "unit": 17,
+      "char_start": 3165,
+      "char_end": 3568,
+      "sentence": "Entre los escritores que publicaron en los folletines sobresalen intelectuales como José Victorino Lastarria, Benjamín Vicuña Mackenna y el argentino Domingo Faustino Sarmiento, los escritores Alberto Blest Gana, Daniel Barros Grez, Justo Abel Rosales, José Antonio Torres, Liborio Brieba, Ramón Pacheco, Moisés Vargas, Wenceslao Vial Guzmán, Martín Palma, Francisco Ulloa, Alejandro Greek y Román Vial."
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "own": true,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_2ac16ab9b908",
+      "tier": "periodo",
+      "predicate": "escribir",
+      "predicate_text": "escribió",
+      "canonical": "p_6aaf02f17df8",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "objeto",
+        "literal": "las novelas"
+       }
+      ],
+      "time": {
+       "value": "1850/1859",
+       "kind": "period",
+       "start": "1850-01-01",
+       "end": "1859-12-31",
+       "explicit": true
+      },
+      "stem": "Realismo en Chile (1848-1909)",
+      "title": "Realismo en Chile (1848-1909)",
+      "part": "presentacion",
+      "unit": 8,
+      "char_start": 2372,
+      "char_end": 2748,
+      "sentence": "En un texto del año siguiente, volvió sobre esta idea, pero esta vez argumentando que sí era posible el desarrollo de una literatura local que no fuera copia de modelos extranjeros, si los escritores se avocaban a la observación y estudio de la sociedad, posibilidad que podía ejemplificarse, para el autor, en las novelas que Alberto Blest Gana escribió en la década de 1850."
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "own": true,
+    "query": 1,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_2a88c9d4a357",
+      "tier": "periodo",
+      "predicate": "escribir",
+      "predicate_text": "escribiendo",
+      "canonical": "p_6aaf02f17df8",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "objeto",
+        "literal": "poemas"
+       }
+      ],
+      "time": {
+       "value": "1853",
+       "kind": "year",
+       "start": "1853-01-01",
+       "end": "1853-12-31",
+       "explicit": false
+      },
+      "stem": "Alberto Blest Gana (1830-1920)",
+      "title": "Alberto Blest Gana (1830-1920)",
+      "part": "presentacion",
+      "unit": 9,
+      "char_start": 1710,
+      "char_end": 1869,
+      "sentence": "Se inició en la literatura escribiendo poemas, casi todos desestimados por el propio autor, a excepción de \"Al corazón\", que fue publicado en 1853 en El Museo."
+     }
+    ]
+   },
+   {
+    "n": 16,
+    "own": true,
+    "query": 1,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_963a8e0b9960",
+      "tier": "periodo",
+      "predicate": "publicar",
+      "predicate_text": "continuó publicando",
+      "canonical": "p_6dcdad719fe7",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_ea528b060601",
+        "as": "Engaños y desengaños"
+       },
+       {
+        "role": "en",
+        "entity": "e_595c23197ffa",
+        "as": "Revista de Santiago"
+       }
+      ],
+      "time": {
+       "value": "1855",
+       "kind": "year",
+       "start": "1855-01-01",
+       "end": "1855-12-31",
+       "explicit": true
+      },
+      "stem": "Alberto Blest Gana (1830-1920)",
+      "title": "Alberto Blest Gana (1830-1920)",
+      "part": "presentacion",
+      "unit": 11,
+      "char_start": 1939,
+      "char_end": 2405,
+      "sentence": "Con posterioridad a esta publicación, Blest Gana continuó publicando novelas por entregas en diferentes medios hasta fines de la década de 1850: Engaños y desengaños (1855) y Los desposados (1855) en la Revista de Santiago (1848-1855); El primer amor (1858) y La Fascinación (1858) en la Revista del Pacífico (1858-1861); Juan de Aria (1858) en El Aguinaldo, publicación vinculada a El Ferrocarril (1855-1910); y Un drama en el campo (1859) en La Semana (1859-1860)."
+     }
+    ]
+   },
+   {
+    "n": 17,
+    "own": true,
+    "query": 1,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_fc326e07ac03",
+      "tier": "periodo",
+      "predicate": "publicar",
+      "predicate_text": "continuó publicando",
+      "canonical": "p_6dcdad719fe7",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_27bd82692fce",
+        "as": "Los desposados"
+       },
+       {
+        "role": "en",
+        "entity": "e_595c23197ffa",
+        "as": "Revista de Santiago"
+       }
+      ],
+      "time": {
+       "value": "1855",
+       "kind": "year",
+       "start": "1855-01-01",
+       "end": "1855-12-31",
+       "explicit": true
+      },
+      "stem": "Alberto Blest Gana (1830-1920)",
+      "title": "Alberto Blest Gana (1830-1920)",
+      "part": "presentacion",
+      "unit": 11,
+      "char_start": 1939,
+      "char_end": 2405,
+      "sentence": "Con posterioridad a esta publicación, Blest Gana continuó publicando novelas por entregas en diferentes medios hasta fines de la década de 1850: Engaños y desengaños (1855) y Los desposados (1855) en la Revista de Santiago (1848-1855); El primer amor (1858) y La Fascinación (1858) en la Revista del Pacífico (1858-1861); Juan de Aria (1858) en El Aguinaldo, publicación vinculada a El Ferrocarril (1855-1910); y Un drama en el campo (1859) en La Semana (1859-1860)."
+     }
+    ]
+   },
+   {
+    "n": 18,
+    "own": true,
+    "query": 1,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_f2baab1b921b",
+      "tier": "periodo",
+      "predicate": "publicar",
+      "predicate_text": "publica",
+      "canonical": "p_6dcdad719fe7",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_ea528b060601",
+        "as": "Engaños y desengaños"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_27bd82692fce",
+        "as": "Los desposados"
+       },
+       {
+        "role": "en",
+        "entity": "e_595c23197ffa",
+        "as": "Revista de Santiago"
+       }
+      ],
+      "time": {
+       "value": "1855",
+       "kind": "year",
+       "start": "1855-01-01",
+       "end": "1855-12-31",
+       "explicit": true
+      },
+      "stem": "Alberto Blest Gana (1830-1920)",
+      "title": "Alberto Blest Gana (1830-1920)",
+      "part": "cronologia",
+      "unit": 36,
+      "char_start": 524,
+      "char_end": 633,
+      "sentence": "1855\nAlberto Blest Gana publica por entregas Engaños y desengaños y Los desposados en la Revista de Santiago."
+     }
+    ]
+   },
+   {
+    "n": 19,
+    "own": true,
+    "query": 1,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_22b303b6b1d6",
+      "tier": "periodo",
+      "predicate": "publicar",
+      "predicate_text": "continuó publicando",
+      "canonical": "p_6dcdad719fe7",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_ff4ca63b0de8",
+        "as": "El primer amor"
+       },
+       {
+        "role": "en",
+        "entity": "e_cf5a1c062f46",
+        "as": "Revista del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1858",
+       "kind": "year",
+       "start": "1858-01-01",
+       "end": "1858-12-31",
+       "explicit": true
+      },
+      "stem": "Alberto Blest Gana (1830-1920)",
+      "title": "Alberto Blest Gana (1830-1920)",
+      "part": "presentacion",
+      "unit": 11,
+      "char_start": 1939,
+      "char_end": 2405,
+      "sentence": "Con posterioridad a esta publicación, Blest Gana continuó publicando novelas por entregas en diferentes medios hasta fines de la década de 1850: Engaños y desengaños (1855) y Los desposados (1855) en la Revista de Santiago (1848-1855); El primer amor (1858) y La Fascinación (1858) en la Revista del Pacífico (1858-1861); Juan de Aria (1858) en El Aguinaldo, publicación vinculada a El Ferrocarril (1855-1910); y Un drama en el campo (1859) en La Semana (1859-1860)."
+     }
+    ]
+   },
+   {
+    "n": 20,
+    "own": true,
+    "query": 1,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_26e6e200f45c",
+      "tier": "periodo",
+      "predicate": "publicar",
+      "predicate_text": "continuó publicando",
+      "canonical": "p_6dcdad719fe7",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_142fcae96ef1",
+        "as": "La Fascinación"
+       },
+       {
+        "role": "en",
+        "entity": "e_cf5a1c062f46",
+        "as": "Revista del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1858",
+       "kind": "year",
+       "start": "1858-01-01",
+       "end": "1858-12-31",
+       "explicit": true
+      },
+      "stem": "Alberto Blest Gana (1830-1920)",
+      "title": "Alberto Blest Gana (1830-1920)",
+      "part": "presentacion",
+      "unit": 11,
+      "char_start": 1939,
+      "char_end": 2405,
+      "sentence": "Con posterioridad a esta publicación, Blest Gana continuó publicando novelas por entregas en diferentes medios hasta fines de la década de 1850: Engaños y desengaños (1855) y Los desposados (1855) en la Revista de Santiago (1848-1855); El primer amor (1858) y La Fascinación (1858) en la Revista del Pacífico (1858-1861); Juan de Aria (1858) en El Aguinaldo, publicación vinculada a El Ferrocarril (1855-1910); y Un drama en el campo (1859) en La Semana (1859-1860)."
+     }
+    ]
+   },
+   {
+    "n": 21,
+    "own": true,
+    "query": 1,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_4377271faa07",
+      "tier": "periodo",
+      "predicate": "publicar",
+      "predicate_text": "continuó publicando",
+      "canonical": "p_6dcdad719fe7",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_f16cc83ffd8b",
+        "as": "Juan de Aria"
+       },
+       {
+        "role": "en",
+        "entity": "e_1741b35b6a79",
+        "as": "El Aguinaldo"
+       }
+      ],
+      "time": {
+       "value": "1858",
+       "kind": "year",
+       "start": "1858-01-01",
+       "end": "1858-12-31",
+       "explicit": true
+      },
+      "stem": "Alberto Blest Gana (1830-1920)",
+      "title": "Alberto Blest Gana (1830-1920)",
+      "part": "presentacion",
+      "unit": 11,
+      "char_start": 1939,
+      "char_end": 2405,
+      "sentence": "Con posterioridad a esta publicación, Blest Gana continuó publicando novelas por entregas en diferentes medios hasta fines de la década de 1850: Engaños y desengaños (1855) y Los desposados (1855) en la Revista de Santiago (1848-1855); El primer amor (1858) y La Fascinación (1858) en la Revista del Pacífico (1858-1861); Juan de Aria (1858) en El Aguinaldo, publicación vinculada a El Ferrocarril (1855-1910); y Un drama en el campo (1859) en La Semana (1859-1860)."
+     },
+     {
+      "id": "s_2cacbf780e68",
+      "tier": "periodo",
+      "predicate": "publicar",
+      "predicate_text": "publica",
+      "canonical": "p_6dcdad719fe7",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_f16cc83ffd8b",
+        "as": "Juan de Aria"
+       },
+       {
+        "role": "en",
+        "entity": "e_1741b35b6a79",
+        "as": "El Aguinaldo"
+       }
+      ],
+      "time": {
+       "value": "1858",
+       "kind": "year",
+       "start": "1858-01-01",
+       "end": "1858-12-31",
+       "explicit": true
+      },
+      "stem": "Alberto Blest Gana (1830-1920)",
+      "title": "Alberto Blest Gana (1830-1920)",
+      "part": "cronologia",
+      "unit": 37,
+      "char_start": 635,
+      "char_end": 815,
+      "sentence": "1858\nAlberto Blest Gana publica las novelas: El primer amor y La fascinación en la Revista del Pacífico y Juan de Aria en El Aguinaldo, periódico asociado al diario El Ferrocarril."
+     }
+    ]
+   },
+   {
+    "n": 22,
+    "own": true,
+    "query": 1,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_1dc1d1699294",
+      "tier": "periodo",
+      "predicate": "publicar",
+      "predicate_text": "publica",
+      "canonical": "p_6dcdad719fe7",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_ff4ca63b0de8",
+        "as": "El primer amor"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_142fcae96ef1",
+        "as": "La Fascinación"
+       },
+       {
+        "role": "en",
+        "entity": "e_cf5a1c062f46",
+        "as": "Revista del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1858",
+       "kind": "year",
+       "start": "1858-01-01",
+       "end": "1858-12-31",
+       "explicit": true
+      },
+      "stem": "Alberto Blest Gana (1830-1920)",
+      "title": "Alberto Blest Gana (1830-1920)",
+      "part": "cronologia",
+      "unit": 37,
+      "char_start": 635,
+      "char_end": 815,
+      "sentence": "1858\nAlberto Blest Gana publica las novelas: El primer amor y La fascinación en la Revista del Pacífico y Juan de Aria en El Aguinaldo, periódico asociado al diario El Ferrocarril."
+     }
+    ]
+   },
+   {
+    "n": 23,
+    "own": true,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_13d9c19500ac",
+      "tier": "periodo",
+      "predicate": "publicar",
+      "predicate_text": "publicó novelas por entregas",
+      "canonical": "p_6dcdad719fe7",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "objeto",
+        "literal": "novelas por entregas"
+       },
+       {
+        "role": "en",
+        "entity": "e_cf5a1c062f46",
+        "as": "Revista del Pacífico"
+       }
+      ],
+      "time": {
+       "value": "1858/1859",
+       "kind": "period",
+       "start": "1858-01-01",
+       "end": "1859-12-31",
+       "explicit": false
+      },
+      "stem": "Revista del Pacífico (1858-1861)",
+      "title": "Revista del Pacífico (1858-1861)",
+      "part": "presentacion",
+      "unit": 11,
+      "char_start": 1981,
+      "char_end": 2147,
+      "sentence": "Guillermo Blest Gana también incluyó colaboraciones de sus hermanos Alberto, quien publicó novelas por entregas, y Joaquín, quien publicó en esta revista sus diarios."
+     }
+    ]
+   },
+   {
+    "n": 24,
+    "own": true,
+    "query": 1,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_59d83cb96b5a",
+      "tier": "periodo",
+      "predicate": "publicar",
+      "predicate_text": "continuó publicando",
+      "canonical": "p_6dcdad719fe7",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_71ffec9307b5",
+        "as": "Un drama en el campo"
+       },
+       {
+        "role": "en",
+        "entity": "e_dd591ff22c11",
+        "as": "La Semana"
+       }
+      ],
+      "time": {
+       "value": "1859",
+       "kind": "year",
+       "start": "1859-01-01",
+       "end": "1859-12-31",
+       "explicit": true
+      },
+      "stem": "Alberto Blest Gana (1830-1920)",
+      "title": "Alberto Blest Gana (1830-1920)",
+      "part": "presentacion",
+      "unit": 11,
+      "char_start": 1939,
+      "char_end": 2405,
+      "sentence": "Con posterioridad a esta publicación, Blest Gana continuó publicando novelas por entregas en diferentes medios hasta fines de la década de 1850: Engaños y desengaños (1855) y Los desposados (1855) en la Revista de Santiago (1848-1855); El primer amor (1858) y La Fascinación (1858) en la Revista del Pacífico (1858-1861); Juan de Aria (1858) en El Aguinaldo, publicación vinculada a El Ferrocarril (1855-1910); y Un drama en el campo (1859) en La Semana (1859-1860)."
+     }
+    ]
+   },
+   {
+    "n": 25,
+    "own": true,
+    "query": 1,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_5fef1eceaecf",
+      "tier": "periodo",
+      "predicate": "publicar",
+      "predicate_text": "publica por primera vez",
+      "canonical": "p_6dcdad719fe7",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_8251623a68ba",
+        "as": "De los trabajos literarios en Chile"
+       },
+       {
+        "role": "en",
+        "entity": "e_dd591ff22c11",
+        "as": "La semana"
+       }
+      ],
+      "time": {
+       "value": "1859",
+       "kind": "year",
+       "start": "1859-01-01",
+       "end": "1859-12-31",
+       "explicit": true
+      },
+      "stem": "La semana (1859-1860)",
+      "title": "La semana (1859-1860)",
+      "part": "cronologia",
+      "unit": 22,
+      "char_start": 550,
+      "char_end": 665,
+      "sentence": "1859\nAlberto Blest Gana publica por primera vez en La semana, nº 4, el texto \"De los trabajos literarios en Chile\"."
+     }
+    ]
+   },
+   {
+    "n": 26,
+    "own": true,
+    "query": 1,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_d28724b3a035",
+      "tier": "periodo",
+      "predicate": "publicar",
+      "predicate_text": "publica",
+      "canonical": "p_6dcdad719fe7",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_f15be1745e21",
+        "as": "El ideal de un calavera"
+       },
+       {
+        "role": "en",
+        "entity": "e_fca570d601fe",
+        "as": "La voz de Chile"
+       }
+      ],
+      "time": {
+       "value": "1863",
+       "kind": "year",
+       "start": "1863-01-01",
+       "end": "1863-12-31",
+       "explicit": false
+      },
+      "stem": "Literatura de folletín",
+      "title": "Literatura de folletín",
+      "part": "cronologia",
+      "unit": 26,
+      "char_start": 712,
+      "char_end": 906,
+      "sentence": "1862\nAlberto Blest Gana publica en el diario La voz de Chile, sus novelas La venganza, Martín Rivas, Un drama de campo y Mariluán. Al año siguiente publica en ese diario El ideal de un calavera."
+     }
+    ]
+   },
+   {
+    "n": 27,
+    "own": true,
+    "query": 1,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_c18a57e2706f",
+      "tier": "periodo",
+      "predicate": "publicar",
+      "predicate_text": "publicó",
+      "canonical": "p_6dcdad719fe7",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_b5c596faca51",
+        "as": "La Flor de la Higuera"
+       },
+       {
+        "role": "en",
+        "entity": "e_cac63609a695",
+        "as": "El Independiente"
+       }
+      ],
+      "time": {
+       "value": "1864",
+       "kind": "year",
+       "start": "1864-01-01",
+       "end": "1864-12-31",
+       "explicit": true
+      },
+      "stem": "Alberto Blest Gana (1830-1920)",
+      "title": "Alberto Blest Gana (1830-1920)",
+      "part": "presentacion",
+      "unit": 16,
+      "char_start": 3293,
+      "char_end": 3364,
+      "sentence": "En 1864, publicó La Flor de la Higuera en El Independiente (1864-1890)."
+     },
+     {
+      "id": "s_f034465caf18",
+      "tier": "periodo",
+      "predicate": "publicar",
+      "predicate_text": "publica",
+      "canonical": "p_6dcdad719fe7",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_b5c596faca51",
+        "as": "La flor de la higuera"
+       },
+       {
+        "role": "en",
+        "entity": "e_cac63609a695",
+        "as": "El Independiente"
+       }
+      ],
+      "time": {
+       "value": "1864",
+       "kind": "year",
+       "start": "1864-01-01",
+       "end": "1864-12-31",
+       "explicit": true
+      },
+      "stem": "Literatura de folletín",
+      "title": "Literatura de folletín",
+      "part": "cronologia",
+      "unit": 27,
+      "char_start": 908,
+      "char_end": 992,
+      "sentence": "1864\nAlberto Blest Gana publica La flor de la higuera en el diario El Independiente."
+     }
+    ]
+   },
+   {
+    "n": 28,
+    "own": true,
+    "query": 1,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_6bcd58c22b4b",
+      "tier": "periodo",
+      "predicate": "publicar",
+      "predicate_text": "publicó",
+      "canonical": "p_6dcdad719fe7",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_d542998843dd",
+        "as": "De Nueva York al Niágara"
+       },
+       {
+        "role": "a propósito de",
+        "entity": "e_a612cef95ff5",
+        "as": "Estados Unidos"
+       }
+      ],
+      "time": {
+       "value": "1867",
+       "kind": "year",
+       "start": "1867-01-01",
+       "end": "1867-12-31",
+       "explicit": true
+      },
+      "stem": "Alberto Blest Gana (1830-1920)",
+      "title": "Alberto Blest Gana (1830-1920)",
+      "part": "presentacion",
+      "unit": 19,
+      "char_start": 3779,
+      "char_end": 3893,
+      "sentence": "A propósito de su labor en Estados Unidos, Blest Gana publicó el diario de viajes De Nueva York al Niágara (1867)."
+     }
+    ]
+   },
+   {
+    "n": 29,
+    "own": true,
+    "query": 1,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_547a4f1852c1",
+      "tier": "periodo",
+      "predicate": "publicar",
+      "predicate_text": "publicó",
+      "canonical": "p_6dcdad719fe7",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_52befdabb220",
+        "as": "Durante la Reconquista"
+       }
+      ],
+      "time": {
+       "value": "1897",
+       "kind": "year",
+       "start": "1897-01-01",
+       "end": "1897-12-31",
+       "explicit": true
+      },
+      "stem": "Alberto Blest Gana (1830-1920)",
+      "title": "Alberto Blest Gana (1830-1920)",
+      "part": "presentacion",
+      "unit": 20,
+      "char_start": 3895,
+      "char_end": 4059,
+      "sentence": "En 1897, Blest Gana publicó Durante la Reconquista, novela histórica que marcó el inicio de lo que se ha visto como un tercer periodo de su trayectoria novelística."
+     },
+     {
+      "id": "s_557060938bb1",
+      "tier": "periodo",
+      "predicate": "publicar",
+      "predicate_text": "publica",
+      "canonical": "p_6dcdad719fe7",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_52befdabb220",
+        "as": "Durante la Reconquista"
+       }
+      ],
+      "time": {
+       "value": "1897",
+       "kind": "year",
+       "start": "1897-01-01",
+       "end": "1897-12-31",
+       "explicit": true
+      },
+      "stem": "Alberto Blest Gana (1830-1920)",
+      "title": "Alberto Blest Gana (1830-1920)",
+      "part": "cronologia",
+      "unit": 51,
+      "char_start": 2199,
+      "char_end": 2254,
+      "sentence": "1897\nAlberto Blest Gana publica Durante la Reconquista."
+     },
+     {
+      "id": "s_7c824fe233d1",
+      "tier": "periodo",
+      "predicate": "publicar",
+      "predicate_text": "publica",
+      "canonical": "p_6dcdad719fe7",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_52befdabb220",
+        "as": "Durante la Reconquista"
+       }
+      ],
+      "time": {
+       "value": "1897",
+       "kind": "year",
+       "start": "1897-01-01",
+       "end": "1897-12-31",
+       "explicit": true
+      },
+      "stem": "La novela histórica en Chile (1840-1940)",
+      "title": "La novela histórica en Chile (1840-1940)",
+      "part": "cronologia",
+      "unit": 17,
+      "char_start": 590,
+      "char_end": 746,
+      "sentence": "1897\nAlberto Blest Gana, considerado el fundador de la novela histórica en Chile, publica Durante la reconquista, ambientada en la época de la Independencia"
+     }
+    ]
+   },
+   {
+    "n": 30,
+    "own": true,
+    "query": 1,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_ec7d8aed608d",
+      "tier": "periodo",
+      "predicate": "publicar",
+      "predicate_text": "publica",
+      "canonical": "p_6dcdad719fe7",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_7d9ab9f78bac",
+        "as": "Los transplantados"
+       },
+       {
+        "role": "en",
+        "entity": "e_ee5a5d36602d",
+        "as": "París"
+       }
+      ],
+      "time": {
+       "value": "1904",
+       "kind": "year",
+       "start": "1904-01-01",
+       "end": "1904-12-31",
+       "explicit": true
+      },
+      "stem": "El viaje en la narrativa chilena en el siglo XX",
+      "title": "El viaje en la narrativa chilena en el siglo XX",
+      "part": "cronologia",
+      "unit": 16,
+      "char_start": 0,
+      "char_end": 59,
+      "sentence": "1904\nAlberto Blest Gana publica en París Los trasplantados."
+     }
+    ]
+   },
+   {
+    "n": 31,
+    "own": true,
+    "query": 1,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_034b8bb536ce",
+      "tier": "periodo",
+      "predicate": "publicar",
+      "predicate_text": "publica",
+      "canonical": "p_6dcdad719fe7",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_7d9ab9f78bac",
+        "as": "Los trasplantados"
+       }
+      ],
+      "time": {
+       "value": "1904",
+       "kind": "year",
+       "start": "1904-01-01",
+       "end": "1904-12-31",
+       "explicit": true
+      },
+      "stem": "Viajeros chilenos a Europa y Estados Unidos",
+      "title": "Viajeros chilenos a Europa y Estados Unidos",
+      "part": "cronologia",
+      "unit": 42,
+      "char_start": 1410,
+      "char_end": 1525,
+      "sentence": "1904\nEl escritor Alberto Blest Gana publica Los trasplantados, novela sobre la clase alta chilena radicada en París"
+     }
+    ]
+   },
+   {
+    "n": 32,
+    "own": true,
+    "query": 1,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_19072ea4b7c1",
+      "tier": "periodo",
+      "predicate": "publicar",
+      "predicate_text": "publica",
+      "canonical": "p_6dcdad719fe7",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_2d82d74dfa09",
+        "as": "El loco Estero"
+       }
+      ],
+      "time": {
+       "value": "1909",
+       "kind": "year",
+       "start": "1909-01-01",
+       "end": "1909-12-31",
+       "explicit": true
+      },
+      "stem": "Alberto Blest Gana (1830-1920)",
+      "title": "Alberto Blest Gana (1830-1920)",
+      "part": "cronologia",
+      "unit": 53,
+      "char_start": 2319,
+      "char_end": 2366,
+      "sentence": "1909\nAlberto Blest Gana publica El loco Estero."
+     }
+    ]
+   },
+   {
+    "n": 33,
+    "own": true,
+    "query": 1,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_28c18dcf9ce5",
+      "tier": "periodo",
+      "predicate": "publicar",
+      "predicate_text": "Publica",
+      "canonical": "p_6dcdad719fe7",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_048bcb11fe24",
+        "as": "Gladys Fairfield"
+       }
+      ],
+      "time": {
+       "value": "1912",
+       "kind": "year",
+       "start": "1912-01-01",
+       "end": "1912-12-31",
+       "explicit": true
+      },
+      "stem": "Alberto Blest Gana (1830-1920)",
+      "title": "Alberto Blest Gana (1830-1920)",
+      "part": "cronologia",
+      "unit": 55,
+      "char_start": 2438,
+      "char_end": 2505,
+      "sentence": "1912\nPublica Gladys Fairfield, última novela de Alberto Blest Gana."
+     }
+    ]
+   },
+   {
+    "n": 34,
+    "own": true,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_793466c467da",
+      "tier": "sinfecha",
+      "predicate": "escribir",
+      "predicate_text": "la novela de Alberto Blest Gana",
+      "canonical": "p_6aaf02f17df8",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_52befdabb220",
+        "as": "Durante la reconquista"
+       }
+      ],
+      "time": {
+       "value": null,
+       "kind": "unknown",
+       "start": null,
+       "end": null,
+       "explicit": false
+      },
+      "stem": "Cine y literatura en Chile",
+      "title": "Cine y literatura en Chile",
+      "part": "presentacion",
+      "unit": 2,
+      "char_start": 279,
+      "char_end": 633,
+      "sentence": "Es así como, a pesar que, las primeras películas nacionales fueron tomas de la vida cotidiana, hacia fines de la década de 1920, se rodaron películas como Manuel Rodríguez, estrenada en 1920, cuyo argumento fue una adaptación de la novela de Alberto Blest Gana, Durante la reconquista, y Martín Rivas (1925), basada en la novela homónima del mismo autor."
+     }
+    ]
+   },
+   {
+    "n": 35,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_e1f1cad29221",
+      "tier": "periodo",
+      "predicate": "publicar",
+      "predicate_text": "publicó",
+      "canonical": "p_6dcdad719fe7",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_618662edc7c7",
+        "as": "Guillermo Blest Gana"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_5325e210da48",
+        "as": "Poesías"
+       },
+       {
+        "role": "a instancias de",
+        "entity": "e_a23e8ab20c70",
+        "as": "Joaquín Blest Gana"
+       },
+       {
+        "role": "a instancias de",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       }
+      ],
+      "time": {
+       "value": "1854",
+       "kind": "year",
+       "start": "1854-01-01",
+       "end": "1854-12-31",
+       "explicit": false
+      },
+      "stem": "Guillermo Blest Gana (1829-1905)",
+      "title": "Guillermo Blest Gana (1829-1905)",
+      "part": "presentacion",
+      "unit": 14,
+      "char_start": 2647,
+      "char_end": 2862,
+      "sentence": "Fue, de hecho, a instancias de sus hermanos que publicó Poesías, considerado por Enrique Nercasseau como el primer poemario de un solo autor impreso en Chile (Pinilla, Norberto. \"Un poeta romántico chileno\", p. 57)."
+     }
+    ]
+   },
+   {
+    "n": 36,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_90fb46383b9b",
+      "tier": "periodo",
+      "predicate": "publicar",
+      "predicate_text": "Aparece",
+      "canonical": "p_6dcdad719fe7",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_71ffec9307b5",
+        "as": "Un drama en el campo"
+       },
+       {
+        "role": "de",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "en",
+        "entity": "e_dd591ff22c11",
+        "as": "La Semana"
+       }
+      ],
+      "time": {
+       "value": "1859",
+       "kind": "year",
+       "start": "1859-01-01",
+       "end": "1859-12-31",
+       "explicit": true
+      },
+      "stem": "Alberto Blest Gana (1830-1920)",
+      "title": "Alberto Blest Gana (1830-1920)",
+      "part": "cronologia",
+      "unit": 39,
+      "char_start": 950,
+      "char_end": 1054,
+      "sentence": "1859\nAparece Un diario en el campo, novela de Alberto Blest Gana que se publica en la revista La Semana."
+     }
+    ]
+   },
+   {
+    "n": 37,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_ec4f9b95a898",
+      "tier": "periodo",
+      "predicate": "publicar",
+      "predicate_text": "Aparece",
+      "canonical": "p_6dcdad719fe7",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_af193ad6362f",
+        "as": "El pago de las deudas"
+       },
+       {
+        "role": "de",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       }
+      ],
+      "time": {
+       "value": "1861",
+       "kind": "year",
+       "start": "1861-01-01",
+       "end": "1861-12-31",
+       "explicit": true
+      },
+      "stem": "Alberto Blest Gana (1830-1920)",
+      "title": "Alberto Blest Gana (1830-1920)",
+      "part": "cronologia",
+      "unit": 42,
+      "char_start": 1317,
+      "char_end": 1374,
+      "sentence": "1861\nAparece El pago de las deudas de Alberto Blest Gana."
+     }
+    ]
+   },
+   {
+    "n": 38,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_e6af9b254e61",
+      "tier": "periodo",
+      "predicate": "publicar",
+      "predicate_text": "Se publica",
+      "canonical": "p_6dcdad719fe7",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_f15be1745e21",
+        "as": "El ideal de un calavera"
+       },
+       {
+        "role": "en",
+        "entity": "e_fca570d601fe",
+        "as": "La Voz de Chile"
+       },
+       {
+        "role": "de",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       }
+      ],
+      "time": {
+       "value": "1863",
+       "kind": "year",
+       "start": "1863-01-01",
+       "end": "1863-12-31",
+       "explicit": true
+      },
+      "stem": "Alberto Blest Gana (1830-1920)",
+      "title": "Alberto Blest Gana (1830-1920)",
+      "part": "cronologia",
+      "unit": 45,
+      "char_start": 1610,
+      "char_end": 1769,
+      "sentence": "1863\nSe publica El ideal de un calavera en La Voz de Chile de Alberto Blest Gana, novela inspirada en el levantamiento de Quillota, donde muere Diego Portales."
+     }
+    ]
+   },
+   {
+    "n": 39,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_af5f420a8f64",
+      "tier": "periodo",
+      "predicate": "publicar",
+      "predicate_text": "Aparece",
+      "canonical": "p_6dcdad719fe7",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_b5c596faca51",
+        "as": "La Flor de la Higuera"
+       },
+       {
+        "role": "de",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       }
+      ],
+      "time": {
+       "value": "1864",
+       "kind": "year",
+       "start": "1864-01-01",
+       "end": "1864-12-31",
+       "explicit": true
+      },
+      "stem": "Alberto Blest Gana (1830-1920)",
+      "title": "Alberto Blest Gana (1830-1920)",
+      "part": "cronologia",
+      "unit": 46,
+      "char_start": 1771,
+      "char_end": 1828,
+      "sentence": "1864\nAparece La flor de la higuera de Alberto Blest Gana."
+     }
+    ]
+   },
+   {
+    "n": 40,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_9f5860a18c58",
+      "tier": "periodo",
+      "predicate": "escribir trabajos",
+      "predicate_text": "sus trabajos sobre",
+      "canonical": "p_1030bf936d7b",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c11943a8781d",
+        "as": "Raúl Silva Castro"
+       },
+       {
+        "role": "sobre",
+        "entity": "e_194536330259",
+        "as": "Rubén Darío"
+       },
+       {
+        "role": "sobre",
+        "entity": "e_0aaf67b5ace7",
+        "as": "Gabriela Mistral"
+       },
+       {
+        "role": "sobre",
+        "entity": "e_0be5bd68dce0",
+        "as": "Vicente Huidobro"
+       },
+       {
+        "role": "sobre",
+        "entity": "e_0ba8d81380c3",
+        "as": "Pedro Prado"
+       },
+       {
+        "role": "sobre",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "sobre",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       }
+      ],
+      "time": {
+       "value": "1903/1970",
+       "kind": "period",
+       "start": "1903-01-01",
+       "end": "1970-12-31",
+       "explicit": false
+      },
+      "stem": "Raúl Silva Castro (1903-1970)",
+      "title": "Raúl Silva Castro (1903-1970)",
+      "part": "presentacion",
+      "unit": 7,
+      "char_start": 1499,
+      "char_end": 1726,
+      "sentence": "Autor de numerosos ensayos, antologías y otras obras de variada naturaleza, destacan en su extensa bibliografía sus trabajos sobre Rubén Darío, Gabriela Mistral, Vicente Huidobro, Pedro Prado, Pablo Neruda y Alberto Blest Gana."
+     }
+    ]
+   },
+   {
+    "n": 41,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_8a1a0126b2da",
+      "tier": "periodo",
+      "predicate": "transitar",
+      "predicate_text": "transitaron",
+      "canonical": "p_e65ef79b6bcf",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_be0eaad38a83",
+        "as": "Daniel Barros Grez"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_e3cb644c9f56",
+        "as": "Joaquín Díaz Garcés"
+       },
+       {
+        "role": "por",
+        "literal": "los ideales del nacionalismo literario"
+       }
+      ],
+      "time": {
+       "value": "XIX",
+       "kind": "century",
+       "start": "1800-01-01",
+       "end": "1899-12-31",
+       "explicit": false
+      },
+      "stem": "José Joaquín Vallejo (1811-1858)",
+      "title": "José Joaquín Vallejo (1811-1858)",
+      "part": "presentacion",
+      "unit": 9,
+      "char_start": 1964,
+      "char_end": 2594,
+      "sentence": "Sin embargo, el principal legado de José Joaquín Vallejo debemos buscarlo en su escritura y en el valor literario de su obra, que no solo se expresó a través de su pertenencia al movimiento intelectual de 1842, en el que compartió con figuras como José Victorino Lastarria, Salvador Sanfuentes, Antonio García Reyes y Manuel A. Tocornal, sino que permitió abrir el camino a la escritura costumbrista y dar cauce a los ideales del nacionalismo literario por los que transitaron creadores como Alberto Blest Gana, Daniel Barros Grez y Joaquín Díaz Garcés, por mencionar a algunos de los más renombrados exponentes de esta corriente."
+     }
+    ]
+   },
+   {
+    "n": 42,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_5e49a0eb20b2",
+      "tier": "periodo",
+      "predicate": "participar",
+      "predicate_text": "participó",
+      "canonical": "p_0317c965acb6",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "en",
+        "literal": "el debate"
+       }
+      ],
+      "time": {
+       "value": "XIX",
+       "kind": "century",
+       "start": "1800-01-01",
+       "end": "1899-12-31",
+       "explicit": false
+      },
+      "stem": "Realismo en Chile (1848-1909)",
+      "title": "Realismo en Chile (1848-1909)",
+      "part": "presentacion",
+      "unit": 4,
+      "char_start": 1272,
+      "char_end": 1512,
+      "sentence": "Sin embargo, el debate respecto al fenómeno del realismo en la novela -del que también participó el mismo Blest Gana- se comenzó a desarrollar a mediados del siglo XIX, a partir de discusiones sobre la originalidad de la literatura chilena."
+     }
+    ]
+   },
+   {
+    "n": 43,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_b05fffa7359e",
+      "tier": "periodo",
+      "predicate": "nacer",
+      "predicate_text": "nació",
+      "canonical": "p_d351fa946f89",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "en",
+        "entity": "e_6e4a5777d55e",
+        "as": "Santiago"
+       }
+      ],
+      "time": {
+       "value": "1830-05-04",
+       "kind": "date",
+       "start": "1830-05-04",
+       "end": "1830-05-04",
+       "explicit": true
+      },
+      "stem": "Alberto Blest Gana (1830-1920)",
+      "title": "Alberto Blest Gana (1830-1920)",
+      "part": "presentacion",
+      "unit": 2,
+      "char_start": 652,
+      "char_end": 785,
+      "sentence": "Alberto Blest Gana nació en Santiago el día 4 de mayo de 1830, hijo de Guillermo Cunningham Blest (1800-1884) y María de la Luz Gana."
+     },
+     {
+      "id": "s_2d85be2e90c3",
+      "tier": "periodo",
+      "predicate": "nacer",
+      "predicate_text": "nace",
+      "canonical": "p_d351fa946f89",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "en",
+        "entity": "e_6e4a5777d55e",
+        "as": "Santiago"
+       }
+      ],
+      "time": {
+       "value": "1830-05-04",
+       "kind": "date",
+       "start": "1830-05-04",
+       "end": "1830-05-04",
+       "explicit": true
+      },
+      "stem": "Alberto Blest Gana (1830-1920)",
+      "title": "Alberto Blest Gana (1830-1920)",
+      "part": "cronologia",
+      "unit": 29,
+      "char_start": 0,
+      "char_end": 52,
+      "sentence": "1830\n4 de mayo. Alberto Blest Gana nace en Santiago."
+     }
+    ]
+   },
+   {
+    "n": 44,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_7ee1d8f17bdb",
+      "tier": "periodo",
+      "predicate": "ser hijo",
+      "predicate_text": "hijo de",
+      "canonical": "p_112145af82c2",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "de",
+        "entity": "e_572d0fa79517",
+        "as": "Guillermo Cunningham Blest"
+       },
+       {
+        "role": "de",
+        "entity": "e_f540913bd8bf",
+        "as": "María de la Luz Gana"
+       }
+      ],
+      "time": {
+       "value": "1830",
+       "kind": "year",
+       "start": "1830-01-01",
+       "end": "1830-12-31",
+       "explicit": false
+      },
+      "stem": "Alberto Blest Gana (1830-1920)",
+      "title": "Alberto Blest Gana (1830-1920)",
+      "part": "presentacion",
+      "unit": 2,
+      "char_start": 652,
+      "char_end": 785,
+      "sentence": "Alberto Blest Gana nació en Santiago el día 4 de mayo de 1830, hijo de Guillermo Cunningham Blest (1800-1884) y María de la Luz Gana."
+     }
+    ]
+   },
+   {
+    "n": 45,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_5f637e1ca29f",
+      "tier": "periodo",
+      "predicate": "ser compañeros",
+      "predicate_text": "fueron compañeros",
+      "canonical": "p_75944cff423f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c4a54e213f45",
+        "as": "Miguel Luis Amunátegui Aldunate"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_c9deab01ff9f",
+        "as": "Gregorio Víctor Amunátegui Aldunate"
+       },
+       {
+        "role": "de",
+        "entity": "e_ada38b9e7a45",
+        "as": "Eusebio Lillo"
+       },
+       {
+        "role": "de",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       }
+      ],
+      "time": {
+       "value": "1840",
+       "kind": "year",
+       "start": "1840-01-01",
+       "end": "1840-12-31",
+       "explicit": false
+      },
+      "stem": "Miguel Luis Amunátegui Aldunate (1828-1888)",
+      "title": "Miguel Luis Amunátegui Aldunate (1828-1888)",
+      "part": "presentacion",
+      "unit": 4,
+      "char_start": 604,
+      "char_end": 761,
+      "sentence": "Ambos ingresaron al Instituto Nacional en 1840 donde fueron compañeros de otras figuras renombradas de su generación como Eusebio Lillo y Alberto Blest Gana."
+     }
+    ]
+   },
+   {
+    "n": 46,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_e63d1bd5e58b",
+      "tier": "periodo",
+      "predicate": "comenzar sus estudios",
+      "predicate_text": "comenzó sus estudios",
+      "canonical": "p_7daada202ff0",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "en",
+        "entity": "e_e49fbc1d0dc7",
+        "as": "Instituto Nacional"
+       }
+      ],
+      "time": {
+       "value": "1843",
+       "kind": "year",
+       "start": "1843-01-01",
+       "end": "1843-12-31",
+       "explicit": true
+      },
+      "stem": "Alberto Blest Gana (1830-1920)",
+      "title": "Alberto Blest Gana (1830-1920)",
+      "part": "presentacion",
+      "unit": 5,
+      "char_start": 1076,
+      "char_end": 1253,
+      "sentence": "Alberto comenzó sus estudios en el Instituto Nacional y continuó su formación en la Escuela Militar, entre 1843 y 1847, experiencia que marcó el inicio de su servicio castrense."
+     }
+    ]
+   },
+   {
+    "n": 47,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_5a3e34271484",
+      "tier": "periodo",
+      "predicate": "ingresar",
+      "predicate_text": "ingresa",
+      "canonical": "p_44105d11d77e",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "a",
+        "entity": "e_fde64c356527",
+        "as": "Escuela Militar"
+       }
+      ],
+      "time": {
+       "value": "1843",
+       "kind": "year",
+       "start": "1843-01-01",
+       "end": "1843-12-31",
+       "explicit": true
+      },
+      "stem": "Alberto Blest Gana (1830-1920)",
+      "title": "Alberto Blest Gana (1830-1920)",
+      "part": "cronologia",
+      "unit": 30,
+      "char_start": 54,
+      "char_end": 107,
+      "sentence": "1843\nAlberto Blest Gana ingresa a la Escuela Militar."
+     }
+    ]
+   },
+   {
+    "n": 48,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_f1b13caa2406",
+      "tier": "periodo",
+      "predicate": "continuar su formación",
+      "predicate_text": "continuó su formación",
+      "canonical": "p_1d4d6c819a82",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "en",
+        "entity": "e_fde64c356527",
+        "as": "Escuela Militar"
+       }
+      ],
+      "time": {
+       "value": "1843/1847",
+       "kind": "period",
+       "start": "1843-01-01",
+       "end": "1847-12-31",
+       "explicit": true
+      },
+      "stem": "Alberto Blest Gana (1830-1920)",
+      "title": "Alberto Blest Gana (1830-1920)",
+      "part": "presentacion",
+      "unit": 5,
+      "char_start": 1076,
+      "char_end": 1253,
+      "sentence": "Alberto comenzó sus estudios en el Instituto Nacional y continuó su formación en la Escuela Militar, entre 1843 y 1847, experiencia que marcó el inicio de su servicio castrense."
+     }
+    ]
+   },
+   {
+    "n": 49,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_64faecaf60cc",
+      "tier": "periodo",
+      "predicate": "partir",
+      "predicate_text": "partió",
+      "canonical": "p_3ce867c1d2a0",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "a",
+        "entity": "e_a52fa11e6e12",
+        "as": "Francia"
+       }
+      ],
+      "time": {
+       "value": "1847",
+       "kind": "year",
+       "start": "1847-01-01",
+       "end": "1847-12-31",
+       "explicit": true
+      },
+      "stem": "Alberto Blest Gana (1830-1920)",
+      "title": "Alberto Blest Gana (1830-1920)",
+      "part": "presentacion",
+      "unit": 6,
+      "char_start": 1254,
+      "char_end": 1381,
+      "sentence": "En 1847, partió a Francia para proseguir sus estudios militares, lugar en el que permaneció hasta 1851, cuando regresó a Chile."
+     }
+    ]
+   },
+   {
+    "n": 50,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_b0b63c0da178",
+      "tier": "periodo",
+      "predicate": "iniciar sus estudios",
+      "predicate_text": "inicia sus estudios",
+      "canonical": "p_7daada202ff0",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "en",
+        "entity": "e_3b832b1af2f5",
+        "as": "Escuela Preparatoria de Versalles"
+       },
+       {
+        "role": "en",
+        "entity": "e_a52fa11e6e12",
+        "as": "Francia"
+       }
+      ],
+      "time": {
+       "value": "1847",
+       "kind": "year",
+       "start": "1847-01-01",
+       "end": "1847-12-31",
+       "explicit": true
+      },
+      "stem": "Alberto Blest Gana (1830-1920)",
+      "title": "Alberto Blest Gana (1830-1920)",
+      "part": "cronologia",
+      "unit": 31,
+      "char_start": 109,
+      "char_end": 205,
+      "sentence": "1847\nAlberto Blest Gana inicia sus estudios en la Escuela Preparatoria de Versalles, en Francia."
+     }
+    ]
+   },
+   {
+    "n": 51,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_e2237cf52582",
+      "tier": "periodo",
+      "predicate": "iniciarse",
+      "predicate_text": "Se inició",
+      "canonical": "p_2421c74488c6",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "en",
+        "literal": "la literatura"
+       }
+      ],
+      "time": {
+       "value": "1853",
+       "kind": "year",
+       "start": "1853-01-01",
+       "end": "1853-12-31",
+       "explicit": false
+      },
+      "stem": "Alberto Blest Gana (1830-1920)",
+      "title": "Alberto Blest Gana (1830-1920)",
+      "part": "presentacion",
+      "unit": 9,
+      "char_start": 1710,
+      "char_end": 1869,
+      "sentence": "Se inició en la literatura escribiendo poemas, casi todos desestimados por el propio autor, a excepción de \"Al corazón\", que fue publicado en 1853 en El Museo."
+     }
+    ]
+   },
+   {
+    "n": 52,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_a1458f27b17d",
+      "tier": "periodo",
+      "predicate": "ser la primera novela",
+      "predicate_text": "primera novela de Alberto Blest Gana",
+      "canonical": "p_04cf31908320",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_09e046c7f0a8",
+        "as": "Una escena social"
+       },
+       {
+        "role": "de",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       }
+      ],
+      "time": {
+       "value": "1853",
+       "kind": "year",
+       "start": "1853-01-01",
+       "end": "1853-12-31",
+       "explicit": true
+      },
+      "stem": "Realismo en Chile (1848-1909)",
+      "title": "Realismo en Chile (1848-1909)",
+      "part": "cronologia",
+      "unit": 22,
+      "char_start": 173,
+      "char_end": 258,
+      "sentence": "1853\nSe publica Una escena social, primera novela de Alberto Blest Gana, en El Museo."
+     }
+    ]
+   },
+   {
+    "n": 53,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_0d90e6ace7ea",
+      "tier": "periodo",
+      "predicate": "dedicar",
+      "predicate_text": "dedicado",
+      "canonical": "p_718a3f6059c6",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_618662edc7c7",
+        "as": "Guillermo Blest Gana"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_5325e210da48",
+        "as": "Poesías"
+       },
+       {
+        "role": "a",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "a",
+        "entity": "e_a23e8ab20c70",
+        "as": "Joaquín Blest Gana"
+       }
+      ],
+      "time": {
+       "value": "1854",
+       "kind": "year",
+       "start": "1854-01-01",
+       "end": "1854-12-31",
+       "explicit": true
+      },
+      "stem": "Guillermo Blest Gana (1829-1905)",
+      "title": "Guillermo Blest Gana (1829-1905)",
+      "part": "cronologia",
+      "unit": 22,
+      "char_start": 269,
+      "char_end": 360,
+      "sentence": "1854\nGuillermo Blest Gana publica Poesías, libro dedicado a sus hermanos Alberto y Joaquín."
+     },
+     {
+      "id": "s_68e7ff1d1ca6",
+      "tier": "periodo",
+      "predicate": "dedicar",
+      "predicate_text": "dedicado",
+      "canonical": "p_718a3f6059c6",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_618662edc7c7",
+        "as": "Guillermo Blest Gana"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_5325e210da48",
+        "as": "Poesías"
+       },
+       {
+        "role": "a",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "a",
+        "entity": "e_a23e8ab20c70",
+        "as": "Joaquín Blest Gana"
+       }
+      ],
+      "time": {
+       "value": "1854",
+       "kind": "year",
+       "start": "1854-01-01",
+       "end": "1854-12-31",
+       "explicit": false
+      },
+      "stem": "Romanticismo en Chile (1840-1890)",
+      "title": "Romanticismo en Chile (1840-1890)",
+      "part": "cronologia",
+      "unit": 44,
+      "char_start": 2578,
+      "char_end": 2669,
+      "sentence": "1854\nGuillermo Blest Gana publica Poesías, libro dedicado a sus hermanos Alberto y Joaquín."
+     }
+    ]
+   },
+   {
+    "n": 54,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_92905b32cda0",
+      "tier": "periodo",
+      "predicate": "iniciar la publicación",
+      "predicate_text": "Se inicia la publicación",
+      "canonical": "p_9c2026dc9a46",
+      "args": [
+       {
+        "role": "de",
+        "entity": "e_81299b0e3314",
+        "as": "El jefe de la familia"
+       },
+       {
+        "role": "de",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "en",
+        "entity": "e_b24348f93e39",
+        "as": "El Correo Literario"
+       }
+      ],
+      "time": {
+       "value": "1858-09-11",
+       "kind": "date",
+       "start": "1858-09-11",
+       "end": "1858-09-11",
+       "explicit": true
+      },
+      "stem": "Alberto Blest Gana (1830-1920)",
+      "title": "Alberto Blest Gana (1830-1920)",
+      "part": "cronologia",
+      "unit": 38,
+      "char_start": 817,
+      "char_end": 948,
+      "sentence": "1858\n11 de septiembre. Se inicia la publicación por entregas de El jefe de la familia de Alberto Blest Gana en El Correo Literario."
+     }
+    ]
+   },
+   {
+    "n": 55,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_cc3a09844f2c",
+      "tier": "periodo",
+      "predicate": "colaborar",
+      "predicate_text": "colaboran",
+      "canonical": "p_707f6c968c8f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_ba47e26dd850",
+        "as": "Guillermo Matta"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_618662edc7c7",
+        "as": "Guillermo Blest Gana"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_4bce83953cb3",
+        "as": "Benjamín Vicuña Mackenna"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_117e071e6f74",
+        "as": "Diego Barros Arana"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_65520d556e43",
+        "as": "Marcial González"
+       },
+       {
+        "role": "en",
+        "entity": "e_b24348f93e39",
+        "as": "El Correo Literario"
+       }
+      ],
+      "time": {
+       "value": "1858",
+       "kind": "year",
+       "start": "1858-01-01",
+       "end": "1858-12-31",
+       "explicit": true
+      },
+      "stem": "El Correo Literario (1858) (1864-1865) (1867)",
+      "title": "El Correo Literario (1858) (1864-1865) (1867)",
+      "part": "cronologia",
+      "unit": 16,
+      "char_start": 0,
+      "char_end": 289,
+      "sentence": "1858\nSe publican veintiún números del semanario, en el que colaboran destacados intelectuales del siglo XIX como Guillermo Matta, Alberto y Guillermo Blest Gana, Benjamín Vicuña Mackenna, Diego Barros Arana y Marcial González, entre otros. Las ilustraciones están a cargo de Antonio Smith."
+     }
+    ]
+   },
+   {
+    "n": 56,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_cdf45b7024c7",
+      "tier": "periodo",
+      "predicate": "incluir",
+      "predicate_text": "incluyó",
+      "canonical": "p_7e9fa7fa476e",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_618662edc7c7",
+        "as": "Guillermo Blest Gana"
+       },
+       {
+        "role": "objeto",
+        "literal": "colaboraciones"
+       },
+       {
+        "role": "de",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "de",
+        "entity": "e_a23e8ab20c70",
+        "as": "Joaquín Blest Gana"
+       }
+      ],
+      "time": {
+       "value": "1858/1859",
+       "kind": "period",
+       "start": "1858-01-01",
+       "end": "1859-12-31",
+       "explicit": false
+      },
+      "stem": "Revista del Pacífico (1858-1861)",
+      "title": "Revista del Pacífico (1858-1861)",
+      "part": "presentacion",
+      "unit": 11,
+      "char_start": 1981,
+      "char_end": 2147,
+      "sentence": "Guillermo Blest Gana también incluyó colaboraciones de sus hermanos Alberto, quien publicó novelas por entregas, y Joaquín, quien publicó en esta revista sus diarios."
+     }
+    ]
+   },
+   {
+    "n": 57,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_472a6590043f",
+      "tier": "periodo",
+      "predicate": "contar",
+      "predicate_text": "se contaron",
+      "canonical": "p_3408567b6b19",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_dd591ff22c11",
+        "as": "La semana"
+       },
+       {
+        "role": "con",
+        "entity": "e_be0eaad38a83",
+        "as": "Daniel Barros Grez"
+       },
+       {
+        "role": "con",
+        "entity": "e_d8ce933adf9b",
+        "as": "Rosario Orrego"
+       },
+       {
+        "role": "con",
+        "entity": "e_fa009349bfa4",
+        "as": "Hermógenes de Irisarri"
+       },
+       {
+        "role": "con",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "con",
+        "entity": "e_c32d8bf16f1f",
+        "as": "Martín José Lira"
+       }
+      ],
+      "time": {
+       "value": "1859/1860",
+       "kind": "period",
+       "start": "1859-01-01",
+       "end": "1860-12-31",
+       "explicit": false
+      },
+      "stem": "La semana (1859-1860)",
+      "title": "La semana (1859-1860)",
+      "part": "presentacion",
+      "unit": 12,
+      "char_start": 2518,
+      "char_end": 2748,
+      "sentence": "De aquí se desprende el carácter diverso de sus colaboradores, entre quienes se contaron intelectuales de la altura de Daniel Barros Grez, Rosario Orrego, Hermógenes de Irisarri, Alberto Blest Gana y Martín José Lira, entre otros."
+     }
+    ]
+   },
+   {
+    "n": 58,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_fa3db0d9294f",
+      "tier": "periodo",
+      "predicate": "ejercer obligaciones diplomáticas",
+      "predicate_text": "ejerció",
+      "canonical": "p_0d2f528e4242",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "en",
+        "entity": "e_a612cef95ff5",
+        "as": "Estados Unidos"
+       },
+       {
+        "role": "en",
+        "entity": "e_6df50c2863da",
+        "as": "Inglaterra"
+       },
+       {
+        "role": "en",
+        "entity": "e_a52fa11e6e12",
+        "as": "Francia"
+       }
+      ],
+      "time": {
+       "value": "1866/1897",
+       "kind": "period",
+       "start": "1866-01-01",
+       "end": "1897-12-31",
+       "explicit": false
+      },
+      "stem": "Alberto Blest Gana (1830-1920)",
+      "title": "Alberto Blest Gana (1830-1920)",
+      "part": "presentacion",
+      "unit": 18,
+      "char_start": 3535,
+      "char_end": 3778,
+      "sentence": "Después de estas publicaciones, se produjo un largo período de silencio que coincidió con las obligaciones diplomáticas que Alberto Blest Gana ejerció, consecutivamente, en Estados Unidos, Inglaterra y Francia, donde vivió el resto de su vida."
+     }
+    ]
+   },
+   {
+    "n": 59,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_3fdfe6ecddbf",
+      "tier": "periodo",
+      "predicate": "vivir",
+      "predicate_text": "vivió",
+      "canonical": "p_a8c28ff883d0",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "en",
+        "entity": "e_a52fa11e6e12",
+        "as": "Francia"
+       }
+      ],
+      "time": {
+       "value": "1867/1920",
+       "kind": "period",
+       "start": "1867-01-01",
+       "end": "1920-12-31",
+       "explicit": false
+      },
+      "stem": "Alberto Blest Gana (1830-1920)",
+      "title": "Alberto Blest Gana (1830-1920)",
+      "part": "presentacion",
+      "unit": 18,
+      "char_start": 3535,
+      "char_end": 3778,
+      "sentence": "Después de estas publicaciones, se produjo un largo período de silencio que coincidió con las obligaciones diplomáticas que Alberto Blest Gana ejerció, consecutivamente, en Estados Unidos, Inglaterra y Francia, donde vivió el resto de su vida."
+     }
+    ]
+   },
+   {
+    "n": 60,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_88c659419cf1",
+      "tier": "periodo",
+      "predicate": "participar",
+      "predicate_text": "participan",
+      "canonical": "p_0317c965acb6",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_d12102bbaf89",
+        "as": "Justo Arteaga Alemparte"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_1f9e77c38909",
+        "as": "Domingo Arteaga Alemparte"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_618662edc7c7",
+        "as": "Guillermo Blest Gana"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_117ae4d26f39",
+        "as": "Eduardo de la Barra"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_c05cdd29b6c5",
+        "as": "Manuel Blanco Cuartín"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_da8a91d9a755",
+        "as": "Francisco Gandarillas"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_fd1ac0905e87",
+        "as": "Emilio Bello"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_2ef1623388e8",
+        "as": "Pedro Lira"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_ada38b9e7a45",
+        "as": "Eusebio Lillo"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_b439cbf4dc75",
+        "as": "Manuel Antonio Matta"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_ba47e26dd850",
+        "as": "Guillermo Matta"
+       },
+       {
+        "role": "en",
+        "entity": "e_b24348f93e39",
+        "as": "El Correo Literario"
+       }
+      ],
+      "time": {
+       "value": "1964",
+       "kind": "year",
+       "start": "1964-01-01",
+       "end": "1964-12-31",
+       "explicit": true
+      },
+      "stem": "El Correo Literario (1858) (1864-1865) (1867)",
+      "title": "El Correo Literario (1858) (1864-1865) (1867)",
+      "part": "cronologia",
+      "unit": 36,
+      "char_start": 2832,
+      "char_end": 3190,
+      "sentence": "1964\nAparece una segunda edición de El Correo Literario. En esta segunda etapa participan escritores e intelectuales de la época como Justo y Domingo Arteaga Alemparte, Alberto Blest Gana, Guillermo Blest Gana, Eduardo de la Barra, Manuel Blanco Cuartín, Francisco Gandarillas, Emilio Bello, Pedro Lira, Eusebio Lillo, Manuel Antonio Matta y Guillermo Matta."
+     }
+    ]
+   },
+   {
+    "n": 61,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_ef0f96cebf73",
+      "tier": "sinfecha",
+      "predicate": "ser primera novela",
+      "predicate_text": "",
+      "canonical": "p_04cf31908320",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_09e046c7f0a8",
+        "as": "Una escena social"
+       },
+       {
+        "role": "de",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       }
+      ],
+      "time": {
+       "value": null,
+       "kind": "unknown",
+       "start": null,
+       "end": null,
+       "explicit": false
+      },
+      "stem": "Alberto Blest Gana (1830-1920)",
+      "title": "Alberto Blest Gana (1830-1920)",
+      "part": "cronologia",
+      "unit": 34,
+      "char_start": 349,
+      "char_end": 434,
+      "sentence": "1853\nSe publica Una escena social, primera novela de Alberto Blest Gana, en El Museo."
+     }
+    ]
+   },
+   {
+    "n": 62,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_729bd6221c42",
+      "tier": "sinfecha",
+      "predicate": "destacarse",
+      "predicate_text": "se destacaron",
+      "canonical": "p_fd2d43a23376",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_959a2b7f0611",
+        "as": "Francisco Gana"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_23ace9bd07d0",
+        "as": "padre López"
+       }
+      ],
+      "time": {
+       "value": null,
+       "kind": "unknown",
+       "start": null,
+       "end": null,
+       "explicit": false
+      },
+      "stem": "Federico Gana (1867-1926)",
+      "title": "Federico Gana (1867-1926)",
+      "part": "presentacion",
+      "unit": 2,
+      "char_start": 164,
+      "char_end": 411,
+      "sentence": "Entre sus familiares se destacaron varios talentos literarios y artísticos: Francisco Gana, uno de los primeros pintores chilenos; el afamado escritor Alberto Blest Gana, su primo; el padre López, poeta satírico de la colonia, entre algunos otros."
+     }
+    ]
+   },
+   {
+    "n": 63,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_0a863f56a5ea",
+      "tier": "sinfecha",
+      "predicate": "considerar",
+      "predicate_text": "considerado el fundador de la novela histórica en Chile",
+      "canonical": "p_be08e92bb40b",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "atributo",
+        "literal": "el fundador"
+       },
+       {
+        "role": "de",
+        "entity": "e_547bb10981c9",
+        "as": "novela histórica"
+       },
+       {
+        "role": "en",
+        "entity": "e_65051a2c090a",
+        "as": "Chile"
+       }
+      ],
+      "time": {
+       "value": null,
+       "kind": "unknown",
+       "start": null,
+       "end": null,
+       "explicit": false
+      },
+      "stem": "La novela histórica en Chile (1840-1940)",
+      "title": "La novela histórica en Chile (1840-1940)",
+      "part": "cronologia",
+      "unit": 17,
+      "char_start": 590,
+      "char_end": 746,
+      "sentence": "1897\nAlberto Blest Gana, considerado el fundador de la novela histórica en Chile, publica Durante la reconquista, ambientada en la época de la Independencia"
+     }
+    ]
+   },
+   {
+    "n": 64,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_e1af368c98ff",
+      "tier": "sinfecha",
+      "predicate": "promover",
+      "predicate_text": "promovió",
+      "canonical": "p_39bc8cf7fa2d",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_7e70e0fe5087",
+        "as": "criollismo"
+       },
+       {
+        "role": "objeto",
+        "literal": "la revalorización de motivos campesinos"
+       },
+       {
+        "role": "con",
+        "entity": "e_a4b2be75f45f",
+        "as": "Alberto Blest Gana"
+       },
+       {
+        "role": "con",
+        "entity": "e_e77c2b5cfbc7",
+        "as": "Baldomero Lillo"
+       }
+      ],
+      "time": {
+       "value": null,
+       "kind": "unknown",
+       "start": null,
+       "end": null,
+       "explicit": false
+      },
+      "stem": "Literatura de bajos fondos",
+      "title": "Literatura de bajos fondos",
+      "part": "presentacion",
+      "unit": 3,
+      "char_start": 658,
+      "char_end": 988,
+      "sentence": "En nuestro país, este subgénero comienza a tomar cuerpo durante las primeras décadas del siglo XX, debido en parte a la revalorización de motivos campesinos que promovió el criollismo con autores como Alberto Blest Gana o Baldomero Lillo, entre otros, además de algunas características de la novela social de la generación del 38."
+     }
+    ]
+   }
+  ],
+  "entities": {
+   "e_a4b2be75f45f": {
+    "name": "Alberto Blest Gana",
+    "type": "PERSON"
+   },
+   "e_91b1381b7705": {
+    "name": "Martín Rivas",
+    "type": "WORK"
+   },
+   "e_58bb3f93c501": {
+    "name": "La Venganza",
+    "type": "WORK"
+   },
+   "e_3b69e98178b2": {
+    "name": "Mariluán",
+    "type": "WORK"
+   },
+   "e_fca570d601fe": {
+    "name": "La Voz de Chile",
+    "type": "WORK"
+   },
+   "e_71ffec9307b5": {
+    "name": "Un drama en el campo",
+    "type": "WORK"
+   },
+   "e_89e71923c13e": {
+    "name": "Martín Rivas",
+    "type": "WORK"
+   },
+   "e_d64758a0ab47": {
+    "name": "José Victorino Lastarria",
+    "type": "PERSON"
+   },
+   "e_4bce83953cb3": {
+    "name": "Benjamín Vicuña Mackenna",
+    "type": "PERSON"
+   },
+   "e_e18c0f7a2d03": {
+    "name": "Domingo Faustino Sarmiento",
+    "type": "PERSON"
+   },
+   "e_be0eaad38a83": {
+    "name": "Daniel Barros Grez",
+    "type": "PERSON"
+   },
+   "e_f2c0e7ec9a1f": {
+    "name": "Justo Abel Rosales",
+    "type": "PERSON"
+   },
+   "e_2250b18b084e": {
+    "name": "José Antonio Torres",
+    "type": "PERSON"
+   },
+   "e_b38b3927220d": {
+    "name": "Liborio Brieba",
+    "type": "PERSON"
+   },
+   "e_2e6e71a22621": {
+    "name": "Ramón Pacheco",
+    "type": "PERSON"
+   },
+   "e_1e6499f8412a": {
+    "name": "Moisés Vargas",
+    "type": "PERSON"
+   },
+   "e_2ae36fa980af": {
+    "name": "Wenceslao Vial Guzmán",
+    "type": "PERSON"
+   },
+   "e_3a2164978242": {
+    "name": "Martín Palma",
+    "type": "PERSON"
+   },
+   "e_ce3801ec1ea0": {
+    "name": "Francisco Ulloa",
+    "type": "PERSON"
+   },
+   "e_848f370df46a": {
+    "name": "Alejandro Greek",
+    "type": "PERSON"
+   },
+   "e_46569076f6ff": {
+    "name": "Román Vial",
+    "type": "PERSON"
+   },
+   "e_ea528b060601": {
+    "name": "Engaños y desengaños",
+    "type": "WORK"
+   },
+   "e_595c23197ffa": {
+    "name": "Revista de Santiago",
+    "type": "WORK"
+   },
+   "e_27bd82692fce": {
+    "name": "Los desposados",
+    "type": "WORK"
+   },
+   "e_ff4ca63b0de8": {
+    "name": "El primer amor",
+    "type": "WORK"
+   },
+   "e_cf5a1c062f46": {
+    "name": "Revista del Pacífico",
+    "type": "WORK"
+   },
+   "e_142fcae96ef1": {
+    "name": "La Fascinación",
+    "type": "WORK"
+   },
+   "e_f16cc83ffd8b": {
+    "name": "Juan de Aria",
+    "type": "WORK"
+   },
+   "e_1741b35b6a79": {
+    "name": "El Aguinaldo",
+    "type": "WORK"
+   },
+   "e_dd591ff22c11": {
+    "name": "La Semana",
+    "type": "WORK"
+   },
+   "e_8251623a68ba": {
+    "name": "De los trabajos literarios en Chile",
+    "type": "WORK"
+   },
+   "e_f15be1745e21": {
+    "name": "El ideal de un calavera",
+    "type": "WORK"
+   },
+   "e_b5c596faca51": {
+    "name": "La Flor de la Higuera",
+    "type": "WORK"
+   },
+   "e_cac63609a695": {
+    "name": "El Independiente",
+    "type": "WORK"
+   },
+   "e_d542998843dd": {
+    "name": "De Nueva York al Niágara",
+    "type": "WORK"
+   },
+   "e_a612cef95ff5": {
+    "name": "Estados Unidos",
+    "type": "PLACE"
+   },
+   "e_52befdabb220": {
+    "name": "Durante la Reconquista",
+    "type": "WORK"
+   },
+   "e_7d9ab9f78bac": {
+    "name": "Los transplantados",
+    "type": "WORK"
+   },
+   "e_ee5a5d36602d": {
+    "name": "París",
+    "type": "PLACE"
+   },
+   "e_2d82d74dfa09": {
+    "name": "El loco Estero",
+    "type": "WORK"
+   },
+   "e_048bcb11fe24": {
+    "name": "Gladys Fairfield",
+    "type": "WORK"
+   },
+   "e_618662edc7c7": {
+    "name": "Guillermo Blest Gana",
+    "type": "PERSON"
+   },
+   "e_5325e210da48": {
+    "name": "Poesías",
+    "type": "WORK"
+   },
+   "e_a23e8ab20c70": {
+    "name": "Joaquín Blest Gana",
+    "type": "PERSON"
+   },
+   "e_af193ad6362f": {
+    "name": "El pago de las deudas",
+    "type": "WORK"
+   },
+   "e_c11943a8781d": {
+    "name": "Raúl Silva Castro",
+    "type": "PERSON"
+   },
+   "e_194536330259": {
+    "name": "Rubén Darío",
+    "type": "PERSON"
+   },
+   "e_0aaf67b5ace7": {
+    "name": "Gabriela Mistral",
+    "type": "PERSON"
+   },
+   "e_0be5bd68dce0": {
+    "name": "Vicente Huidobro",
+    "type": "PERSON"
+   },
+   "e_0ba8d81380c3": {
+    "name": "Pedro Prado",
+    "type": "PERSON"
+   },
+   "e_c6f79bb3d074": {
+    "name": "Pablo Neruda",
+    "type": "PERSON"
+   },
+   "e_e3cb644c9f56": {
+    "name": "Joaquín Díaz Garcés",
+    "type": "PERSON"
+   },
+   "e_6e4a5777d55e": {
+    "name": "Santiago",
+    "type": "PLACE"
+   },
+   "e_572d0fa79517": {
+    "name": "Guillermo Cunningham Blest",
+    "type": "PERSON"
+   },
+   "e_f540913bd8bf": {
+    "name": "María de la Luz Gana",
+    "type": "PERSON"
+   },
+   "e_c4a54e213f45": {
+    "name": "Miguel Luis Amunátegui",
+    "type": "PERSON"
+   },
+   "e_c9deab01ff9f": {
+    "name": "Gregorio Víctor Amunátegui",
+    "type": "PERSON"
+   },
+   "e_ada38b9e7a45": {
+    "name": "Eusebio Lillo",
+    "type": "PERSON"
+   },
+   "e_e49fbc1d0dc7": {
+    "name": "Instituto Nacional",
+    "type": "ORG"
+   },
+   "e_fde64c356527": {
+    "name": "Escuela Militar",
+    "type": "ORG"
+   },
+   "e_a52fa11e6e12": {
+    "name": "Francia",
+    "type": "PLACE"
+   },
+   "e_3b832b1af2f5": {
+    "name": "Escuela Preparatoria de Versalles",
+    "type": "ORG"
+   },
+   "e_09e046c7f0a8": {
+    "name": "Una escena social",
+    "type": "WORK"
+   },
+   "e_81299b0e3314": {
+    "name": "El jefe de la familia",
+    "type": "WORK"
+   },
+   "e_b24348f93e39": {
+    "name": "El Correo Literario",
+    "type": "WORK"
+   },
+   "e_ba47e26dd850": {
+    "name": "Guillermo Matta",
+    "type": "PERSON"
+   },
+   "e_117e071e6f74": {
+    "name": "Diego Barros Arana",
+    "type": "PERSON"
+   },
+   "e_65520d556e43": {
+    "name": "Marcial González",
+    "type": "PERSON"
+   },
+   "e_d8ce933adf9b": {
+    "name": "Rosario Orrego",
+    "type": "PERSON"
+   },
+   "e_fa009349bfa4": {
+    "name": "Hermógenes de Irisarri",
+    "type": "PERSON"
+   },
+   "e_c32d8bf16f1f": {
+    "name": "Martín José Lira",
+    "type": "PERSON"
+   },
+   "e_6df50c2863da": {
+    "name": "Inglaterra",
+    "type": "PLACE"
+   },
+   "e_d12102bbaf89": {
+    "name": "Justo Arteaga Alemparte",
+    "type": "PERSON"
+   },
+   "e_1f9e77c38909": {
+    "name": "Domingo Arteaga Alemparte",
+    "type": "PERSON"
+   },
+   "e_117ae4d26f39": {
+    "name": "Eduardo de la Barra",
+    "type": "PERSON"
+   },
+   "e_c05cdd29b6c5": {
+    "name": "Manuel Blanco Cuartín",
+    "type": "PERSON"
+   },
+   "e_da8a91d9a755": {
+    "name": "Francisco Gandarillas",
+    "type": "PERSON"
+   },
+   "e_fd1ac0905e87": {
+    "name": "Emilio Bello",
+    "type": "PERSON"
+   },
+   "e_2ef1623388e8": {
+    "name": "Pedro Lira",
+    "type": "PERSON"
+   },
+   "e_b439cbf4dc75": {
+    "name": "Manuel Antonio Matta",
+    "type": "PERSON"
+   },
+   "e_959a2b7f0611": {
+    "name": "Francisco Gana",
+    "type": "PERSON"
+   },
+   "e_23ace9bd07d0": {
+    "name": "padre López",
+    "type": "PERSON"
+   },
+   "e_547bb10981c9": {
+    "name": "novela histórica",
+    "type": "OTHER"
+   },
+   "e_65051a2c090a": {
+    "name": "Chile",
+    "type": "PLACE"
+   },
+   "e_7e70e0fe5087": {
+    "name": "criollismo",
+    "type": "OTHER"
+   },
+   "e_e77c2b5cfbc7": {
+    "name": "Baldomero Lillo",
+    "type": "PERSON"
+   }
+  },
+  "focal": [
+   "e_91b1381b7705",
+   "e_a4b2be75f45f"
+  ],
+  "queries": [
+   {
+    "label": "C1",
+    "ownLevel": 0,
+    "read": 12,
+    "ownRows": 5,
+    "levels": [
+     {
+      "name": "como se planteó",
+      "title": "Martín Rivas · «publicar» o «escribir»",
+      "url": "e=e_91b1381b7705&p=p_6dcdad719fe7&p=p_6aaf02f17df8",
+      "total": 6,
+      "minisites": 6
+     },
+     {
+      "name": "todo lo de estas entidades",
+      "title": "Martín Rivas",
+      "url": "e=e_91b1381b7705",
+      "total": 13,
+      "minisites": 8
+     }
+    ]
+   },
+   {
+    "label": "C2",
+    "ownLevel": 0,
+    "read": 52,
+    "ownRows": 22,
+    "levels": [
+     {
+      "name": "como se planteó",
+      "title": "Alberto Blest Gana (sujeto) · «publicar» o «escribir» o «escribir textos»",
+      "url": "e=e_a4b2be75f45f~sujeto&p=p_6dcdad719fe7&p=p_6aaf02f17df8&p=p_1030bf936d7b",
+      "total": 32,
+      "minisites": 11
+     },
+     {
+      "name": "sin fijar los roles",
+      "title": "Alberto Blest Gana · «publicar» o «escribir» o «escribir textos»",
+      "url": "e=e_a4b2be75f45f&p=p_6dcdad719fe7&p=p_6aaf02f17df8&p=p_1030bf936d7b",
+      "total": 38,
+      "minisites": 13
+     },
+     {
+      "name": "todo lo de estas entidades",
+      "title": "Alberto Blest Gana",
+      "url": "e=e_a4b2be75f45f",
+      "total": 109,
+      "minisites": 21
+     }
+    ]
+   }
+  ],
+  "bridges": [],
+  "linked": [
+   {
+    "mention": "Martín Rivas",
+    "how": "nombre",
+    "candidates": [
+     {
+      "key": "e_91b1381b7705",
+      "name": "Martín Rivas",
+      "type": "WORK",
+      "statements": 13,
+      "minisites": 8,
+      "years": [
+       1861,
+       1925
+      ],
+      "description": "Novela de Alberto Blest Gana, representativa de la literatura chilena, publicada por entregas como folletín.",
+      "chosen": true
+     },
+     {
+      "key": "e_89e71923c13e",
+      "name": "Martín Rivas",
+      "type": "WORK",
+      "statements": 5,
+      "minisites": 1,
+      "years": [
+       1925,
+       1927
+      ],
+      "description": "Película chilena de 1925, basada en la novela homónima de Blest Gana.",
+      "chosen": false
+     },
+     {
+      "key": "e_3a4117ca56f3",
+      "name": "Martín Rivas",
+      "type": "WORK",
+      "statements": 1,
+      "minisites": 1,
+      "years": [
+       1973,
+       1973
+      ],
+      "description": "Obra de Alberto Blest Gana adaptada por Gertner, estrenada en 1973.",
+      "chosen": false
+     }
+    ]
+   }
+  ],
+  "missing": [],
+  "read": {
+   "ambito": "grafo",
+   "menciones": [
+    "Martín Rivas"
+   ],
+   "desde": null,
+   "hasta": null,
+   "tipo": "lista"
+  },
+  "stats": {
+   "seconds": 4.81,
+   "cost": 0.000647,
+   "readRows": 64,
+   "cited": 22,
+   "dropped": 0,
+   "flagged": 0,
+   "calls": [
+    {
+     "step": "leer",
+     "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+     "prompt_tokens": 742,
+     "completion_tokens": 39,
+     "cached_tokens": 640,
+     "reasoning_tokens": 0,
+     "cost": 2.33436e-05,
+     "seconds": 0.69,
+     "finish": "stop"
+    },
+    {
+     "step": "consultar",
+     "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+     "prompt_tokens": 1633,
+     "completion_tokens": 100,
+     "cached_tokens": 1536,
+     "reasoning_tokens": 0,
+     "cost": 4.342184000000001e-05,
+     "seconds": 1.13,
+     "finish": "stop"
+    },
+    {
+     "step": "consultar",
+     "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+     "prompt_tokens": 1982,
+     "completion_tokens": 97,
+     "cached_tokens": 1920,
+     "reasoning_tokens": 0,
+     "cost": 4.0238800000000005e-05,
+     "seconds": 0.93,
+     "finish": "stop"
+    },
+    {
+     "step": "responder",
+     "model": "zai-org/GLM-5.3-Flash",
+     "prompt_tokens": 5020,
+     "completion_tokens": 294,
+     "cached_tokens": 0,
+     "reasoning_tokens": 0,
+     "cost": 0.0005400000000000001,
+     "seconds": 2.0,
+     "finish": "stop"
+    }
+   ]
+  }
+ },
+ "trace": {
+  "steps": [
+   {
+    "round": 1,
+    "plan": {
+     "consultas": [
+      {
+       "entidades": [
+        {
+         "id": "E1",
+         "rol": null
+        }
+       ],
+       "modo": "todas",
+       "predicados": [
+        "escribir",
+        "publicar"
+       ],
+       "desde": null,
+       "hasta": null,
+       "palabras": "",
+       "tipo_participante": null
+      }
+     ],
+     "ver_antes": true
+    }
+   },
+   {
+    "round": 2,
+    "plan": {
+     "consultas": [
+      {
+       "entidades": [
+        {
+         "id": "E4",
+         "rol": "sujeto"
+        }
+       ],
+       "modo": "todas",
+       "predicados": [
+        "escribir",
+        "publicar",
+        "componer",
+        "crear",
+        "autor"
+       ],
+       "desde": null,
+       "hasta": null,
+       "palabras": "",
+       "tipo_participante": null
+      }
+     ],
+     "ver_antes": false
+    }
+   }
+  ],
+  "unknown_words": [],
+  "calls": [
+   {
+    "step": "leer",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "sent": "¿Qué otras obras escribió el autor de Martín Rivas?",
+    "got": "{\"ambito\": \"grafo\", \"menciones\": [\"Martín Rivas\"], \"desde\": null, \"hasta\": null, \"tipo\": \"lista\"}"
+   },
+   {
+    "step": "consultar",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "sent": "Pregunta: «¿Qué otras obras escribió el autor de Martín Rivas?»\nLeído de la pregunta: tipo «lista»; período: no dice.\n\nEntidades del grafo para «Martín Rivas»:\n[E1] Martín Rivas · obra · 13 afirmaciones en 8 minisitios · 1861–1925 · «Novela de Alberto Blest Gana, representativa de la literatura chilena, publicada por entregas como folletín.»\n     perfil: objeto (6): publicar 5, escribir; sujeto (2): aparecer, representar; de (2): considerar, ser adaptación de la novela; a (1): atribuir; en (1): basar; entre (1): continuar la publicación\n     aparece con: Alberto Blest Gana 8, La Voz de Chile 4, Mariluán 3, La Venganza 3, Martín Rivas 2, Un drama en el campo 1\n[E2] Martín Rivas · obra · 5 afirmaciones en 1 minisitios · 1925–1927 · «Película chilena de 1925, basada en la novela homónima de Blest Gana.»\n     perfil: objeto (4): estrenar 2, basar, rodar; sujeto (1): ser adaptación de la novela\n     aparece con: Martín Rivas 2, Manuel Rodríguez 1, Alberto Blest Gana 1\n[E3] Martín Rivas · obra · 1 afirmaciones en 1 minisitios · 1973–1973 · «Obra de Alberto Blest Gana adaptada por Gertner, estrenada en 1973.»",
+    "got": "{\n  \"consultas\": [\n    {\n      \"entidades\": [\n        {\"id\": \"E1\", \"rol\": null}\n      ],\n      \"modo\": \"todas\",\n      \"predicados\": [\"escribir\", \"publicar\"],\n      \"desde\": null,\n      \"hasta\": null,\n      \"palabras\": \"\",\n      \"tipo_participante\": null\n    }\n  ],\n  \"ver_antes\": true\n}"
+   },
+   {
+    "step": "consultar",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "sent": "Pregunta: «¿Qué otras obras escribió el autor de Martín Rivas?»\nLeído de la pregunta: tipo «lista»; período: no dice.\n\nEntidades del grafo para «Martín Rivas»:\n[E1] Martín Rivas · obra · 13 afirmaciones en 8 minisitios · 1861–1925 · «Novela de Alberto Blest Gana, representativa de la literatura chilena, publicada por entregas como folletín.»\n     perfil: objeto (6): publicar 5, escribir; sujeto (2): aparecer, representar; de (2): considerar, ser adaptación de la novela; a (1): atribuir; en (1): basar; entre (1): continuar la publicación\n     aparece con: Alberto Blest Gana 8, La Voz de Chile 4, Mariluán 3, La Venganza 3, Martín Rivas 2, Un drama en el campo 1\n[E2] Martín Rivas · obra · 5 afirmaciones en 1 minisitios · 1925–1927 · «Película chilena de 1925, basada en la novela homónima de Blest Gana.»\n     perfil: objeto (4): estrenar 2, basar, rodar; sujeto (1): ser adaptación de la novela\n     aparece con: Martín Rivas 2, Manuel Rodríguez 1, Alberto Blest Gana 1\n[E3] Martín Rivas · obra · 1 afirmaciones en 1 minisitios · 1973–1973 · «Obra de Alberto Blest Gana adaptada por Gertner, estrenada en 1973.»\n\nResultado de tus consultas anteriores (puedes usar estas entidades en las siguientes):\n- Martín Rivas · «publicar» o «escribir»: 6 afirmaciones.\n  publicar {sujeto: Alberto Blest Gana [E4], objeto: Martín Rivas [E1]}, 1861\n  publicar {sujeto: Alberto Blest Gana [E4], objeto: La Venganza [E5], objeto: Martín Rivas [E1], objeto: Mariluán [E6], en: La Voz de Chile [E7]}, 1862\n  publicar {sujeto: Alberto Blest Gana [E4], objeto: Martín Rivas [E1]}, 1862\n  publicar {sujeto: Alberto Blest Gana [E4], objeto: La Venganza [E5], objeto: Martín Rivas [E1], objeto: Un drama en el campo [E8], objeto: Mariluán [E6], en: La Voz de Chile [E7]}, 1862\n  publicar {sujeto: Alberto Blest Gana [E4], objeto: La Venganza [E5], objeto: Martín Rivas [E1], objeto: Mariluán [E6], en: La Voz de Chile [E7]}, 1862\n  escribir {sujeto: Alberto Blest Gana [E4], objeto: Martín Rivas [E1]}\nAhora devuelve solo las consultas que faltan, con \"ver_antes\": false si ya no necesitas ver más.",
+    "got": "{\"consultas\": [{\"entidades\": [{\"id\": \"E4\", \"rol\": \"sujeto\"}], \"modo\": \"todas\", \"predicados\": [\"escribir\", \"publicar\", \"componer\", \"crear\", \"autor\"], \"desde\": null, \"hasta\": null, \"palabras\": \"\", \"tipo_participante\": null}], \"ver_antes\": false}"
+   },
+   {
+    "step": "responder",
+    "model": "zai-org/GLM-5.3-Flash",
+    "sent": "Pregunta: «¿Qué otras obras escribió el autor de Martín Rivas?»\n\n[C1] Consulta 1: Martín Rivas · «publicar» o «escribir». La base de datos cuenta 6 afirmaciones de 6 minisitios, entre 1861 y 1862.\nEn ellas participan, en cualquier rol y además de lo consultado, estas entidades distintas: 4 obras, 1 personas (no todas son lo que se pregunta). Las más frecuentes, con su número de afirmaciones: Alberto Blest Gana (6), Mariluán (3), La Venganza (3), La Voz de Chile (3), Un drama en el campo (1).\n[1] publicar {sujeto: Alberto Blest Gana, objeto: Martín Rivas}, 1861 — «Literatura chilena de formación»\n[2] publicar {sujeto: Alberto Blest Gana, objeto: La Venganza, objeto: Martín Rivas, objeto: Mariluán, en: La Voz de Chile}, 1862 ×2 — «Alberto Blest Gana (1830-1920)» · «Realismo en Chile (1848-1909)»\n[3] publicar {sujeto: Alberto Blest Gana, objeto: Martín Rivas}, 1862 — «El Criollismo»\n[4] publicar {sujeto: Alberto Blest Gana, objeto: La Venganza, objeto: Martín Rivas, objeto: Un drama en el campo, objeto: Mariluán, en: La Voz de Chile}, 1862 — «Literatura de folletín»\n[5] escribir {sujeto: Alberto Blest Gana, objeto: Martín Rivas} — «Cine y literatura en Chile»\nOtras afirmaciones de las mismas entidades, como contexto (7 de 13):\n[6] seguir la publicación {sujeto: «el público», objeto: «la publicación de obras», entre: Martín Rivas, de: Alberto Blest Gana}, s. XIX — «Fenómenos editoriales chilenos, siglo XIX y XX»\n[7] aparecer {sujeto: Martín Rivas, en: La Voz de Chile}, 1862 — «Alberto Blest Gana (1830-1920)»\n[8] basar {objeto: Martín Rivas, en: Martín Rivas, de: Alberto Blest Gana}, 1925 — «Cine y literatura en Chile»\n[9] basarse en la novela homónima {sujeto: Martín Rivas, de: Martín Rivas} — «Cine y literatura en Chile»\n[10] ser representativo {sujeto: Martín Rivas, de: «la literatura chilena»} — «Fenómenos editoriales chilenos, siglo XIX y XX»\n[11] considerar {objeto: «la aparición», de: Martín Rivas, atributo: «el punto cronológico de la fijación de la óptica realista de herencia balzaciana»} — «Realismo en Chile (1848-1909)»\n[12] atribuir {objeto: «la predominancia de una representación dual del mundo», a: Martín Rivas} — «Romanticismo en Chile (1840-1890)»\n\n[C2] Consulta 2: Alberto Blest Gana (sujeto) · «publicar» o «escribir» o «escribir textos». La base de datos cuenta 32 afirmaciones de 11 minisitios, entre 1850 y 1912.\nEn ellas participan, en cualquier rol y además de lo consultado, estas entidades distintas: 23 obras, 14 personas, 2 lugares (no todas son lo que se pregunta). Las más frecuentes, con su número de afirmaciones: Martín Rivas (6), Durante la Reconquista (4), Revista del Pacífico (4), La Voz de Chile (4), Mariluán (3), La Venganza (3), Revista de Santiago (3), La Fascinación (2), El Aguinaldo (2), Los desposados (2), Un drama en el campo (2), Los transplantados (2), La Flor de la Higuera (2), El Independiente (2), La Semana (2).\n[13] publicar {sujeto: José Victorino Lastarria, sujeto: Benjamín Vicuña Mackenna, sujeto: Domingo Faustino Sarmiento, sujeto: Alberto Blest Gana, sujeto: Daniel Barros Grez, sujeto: Justo Abel Rosales, sujeto: José Antonio Torres, sujeto: Liborio Brieba, sujeto: Ramón Pacheco, sujeto: Moisés Vargas, sujeto: Wenceslao Vial Guzmán, sujeto: Martín Palma, sujeto: Francisco Ulloa, sujeto: Alejandro Greek, sujeto: Román Vial, en: «los folletines»}, s. XIX — «Literatura de folletín»\n[14] escribir {sujeto: Alberto Blest Gana, objeto: «las novelas»}, 1850–1859 — «Realismo en Chile (1848-1909)»\n[15] escribir {sujeto: Alberto Blest Gana, objeto: «poemas»}, 1853 — «Alberto Blest Gana (1830-1920)»\n[16] publicar {sujeto: Alberto Blest Gana, objeto: Engaños y desengaños, en: Revista de Santiago}, 1855 — «Alberto Blest Gana (1830-1920)»\n[17] publicar {sujeto: Alberto Blest Gana, objeto: Los desposados, en: Revista de Santiago}, 1855 — «Alberto Blest Gana (1830-1920)»\n[18] publicar {sujeto: Alberto Blest Gana, objeto: Engaños y desengaños, objeto: Los desposados, en: Revista de Santiago}, 1855 — «Alberto Blest Gana (1830-1920)»\n[19] publicar {sujeto: Alberto Blest Gana, objeto: El primer amor, en: Revista del Pacífico}, 1858 — «Alberto Blest Gana (1830-1920)»\n[20] publicar {sujeto: Alberto Blest Gana, objeto: La Fascinación, en: Revista del Pacífico}, 1858 — «Alberto Blest Gana (1830-1920)»\n[21] publicar {sujeto: Alberto Blest Gana, objeto: Juan de Aria, en: El Aguinaldo}, 1858 ×2 — «Alberto Blest Gana (1830-1920)»\n[22] publicar {sujeto: Alberto Blest Gana, objeto: El primer amor, objeto: La Fascinación, en: Revista del Pacífico}, 1858 — «Alberto Blest Gana (1830-1920)»\n[23] publicar {sujeto: Alberto Blest Gana, objeto: «novelas por entregas», en: Revista del Pacífico}, 1858–1859 — «Revista del Pacífico (1858-1861)»\n[24] publicar {sujeto: Alberto Blest Gana, objeto: Un drama en el campo, en: La Semana}, 1859 — «Alberto Blest Gana (1830-1920)»\n[25] publicar {sujeto: Alberto Blest Gana, objeto: De los trabajos literarios en Chile, en: La Semana}, 1859 — «La semana (1859-1860)»\n[26] publicar {sujeto: Alberto Blest Gana, objeto: El ideal de un calavera, en: La Voz de Chile}, 1863 — «Literatura de folletín»\n[27] publicar {sujeto: Alberto Blest Gana, objeto: La Flor de la Higuera, en: El Independiente}, 1864 ×2 — «Alberto Blest Gana (1830-1920)» · «Literatura de folletín»\n[28] publicar {sujeto: Alberto Blest Gana, objeto: De Nueva York al Niágara, a propósito de: Estados Unidos}, 1867 — «Alberto Blest Gana (1830-1920)»\n[29] publicar {sujeto: Alberto Blest Gana, objeto: Durante la Reconquista}, 1897 ×3 — «Alberto Blest Gana (1830-1920)» · «La novela histórica en Chile (1840-1940)»\n[30] publicar {sujeto: Alberto Blest Gana, objeto: Los transplantados, en: París}, 1904 — «El viaje en la narrativa chilena en el siglo XX»\n[31] publicar {sujeto: Alberto Blest Gana, objeto: Los transplantados}, 1904 — «Viajeros chilenos a Europa y Estados Unidos»\n[32] publicar {sujeto: Alberto Blest Gana, objeto: El loco Estero}, 1909 — «Alberto Blest Gana (1830-1920)»\n[33] publicar {sujeto: Alberto Blest Gana, objeto: Gladys Fairfield}, 1912 — «Alberto Blest Gana (1830-1920)»\n[34] escribir {sujeto: Alberto Blest Gana, objeto: Durante la Reconquista} — «Cine y literatura en Chile»\nOtras afirmaciones de las mismas entidades, como contexto (30 de 109):\n[35] publicar {sujeto: Guillermo Blest Gana, objeto: Poesías, a instancias de: Joaquín Blest Gana, a instancias de: Alberto Blest Gana}, 1854 — «Guillermo Blest Gana (1829-1905)»\n[36] publicar {objeto: Un drama en el campo, de: Alberto Blest Gana, en: La Semana}, 1859 — «Alberto Blest Gana (1830-1920)»\n[37] publicar {objeto: El pago de las deudas, de: Alberto Blest Gana}, 1861 — «Alberto Blest Gana (1830-1920)»\n[38] publicar {objeto: El ideal de un calavera, en: La Voz de Chile, de: Alberto Blest Gana}, 1863 — «Alberto Blest Gana (1830-1920)»\n[39] publicar {objeto: La Flor de la Higuera, de: Alberto Blest Gana}, 1864 — «Alberto Blest Gana (1830-1920)»\n[40] escribir trabajos {sujeto: Raúl Silva Castro, sobre: Rubén Darío, sobre: Gabriela Mistral, sobre: Vicente Huidobro, sobre: Pedro Prado, sobre: Pablo Neruda, sobre: Alberto Blest Gana}, 1903–1970 — «Raúl Silva Castro (1903-1970)»\n[41] transitar {sujeto: Alberto Blest Gana, sujeto: Daniel Barros Grez, sujeto: Joaquín Díaz Garcés, por: «los ideales del nacionalismo literario»}, s. XIX — «José Joaquín Vallejo (1811-1858)»\n[42] participar {sujeto: Alberto Blest Gana, en: «el debate»}, s. XIX — «Realismo en Chile (1848-1909)»\n[43] nacer {sujeto: Alberto Blest Gana, en: Santiago}, 4 may 1830 ×2 — «Alberto Blest Gana (1830-1920)»\n[44] ser hijo {sujeto: Alberto Blest Gana, de: Guillermo Cunningham Blest, de: María de la Luz Gana}, 1830 — «Alberto Blest Gana (1830-1920)»\n[45] ser compañeros {sujeto: Miguel Luis Amunátegui, sujeto: Gregorio Víctor Amunátegui, de: Eusebio Lillo, de: Alberto Blest Gana}, 1840 — «Miguel Luis Amunátegui Aldunate (1828-1888)»\n[46] comenzar sus estudios {sujeto: Alberto Blest Gana, en: Instituto Nacional}, 1843 — «Alberto Blest Gana (1830-1920)»\n[47] ingresar {sujeto: Alberto Blest Gana, a: Escuela Militar}, 1843 — «Alberto Blest Gana (1830-1920)»\n[48] continuar su formación {sujeto: Alberto Blest Gana, en: Escuela Militar}, 1843–1847 — «Alberto Blest Gana (1830-1920)»\n[49] partir {sujeto: Alberto Blest Gana, a: Francia}, 1847 — «Alberto Blest Gana (1830-1920)»\n[50] iniciar sus estudios {sujeto: Alberto Blest Gana, en: Escuela Preparatoria de Versalles, en: Francia}, 1847 — «Alberto Blest Gana (1830-1920)»\n[51] iniciarse {sujeto: Alberto Blest Gana, en: «la literatura»}, 1853 — «Alberto Blest Gana (1830-1920)»\n[52] ser la primera novela {sujeto: Una escena social, de: Alberto Blest Gana}, 1853 — «Realismo en Chile (1848-1909)»\n[53] dedicar {sujeto: Guillermo Blest Gana, objeto: Poesías, a: Alberto Blest Gana, a: Joaquín Blest Gana}, 1854 ×2 — «Guillermo Blest Gana (1829-1905)» · «Romanticismo en Chile (1840-1890)»\n[54] iniciar la publicación {de: El jefe de la familia, de: Alberto Blest Gana, en: El Correo Literario}, 11 sep 1858 — «Alberto Blest Gana (1830-1920)»\n[55] colaborar {sujeto: Guillermo Matta, sujeto: Alberto Blest Gana, sujeto: Guillermo Blest Gana, sujeto: Benjamín Vicuña Mackenna, sujeto: Diego Barros Arana, sujeto: Marcial González, en: El Correo Literario}, 1858 — «El Correo Literario (1858) (1864-1865) (1867)»\n[56] incluir {sujeto: Guillermo Blest Gana, objeto: «colaboraciones», de: Alberto Blest Gana, de: Joaquín Blest Gana}, 1858–1859 — «Revista del Pacífico (1858-1861)»\n[57] contar {sujeto: La Semana, con: Daniel Barros Grez, con: Rosario Orrego, con: Hermógenes de Irisarri, con: Alberto Blest Gana, con: Martín José Lira}, 1859–1860 — «La semana (1859-1860)»\n[58] ejercer obligaciones diplomáticas {sujeto: Alberto Blest Gana, en: Estados Unidos, en: Inglaterra, en: Francia}, 1866–1897 — «Alberto Blest Gana (1830-1920)»\n[59] vivir {sujeto: Alberto Blest Gana, en: Francia}, 1867–1920 — «Alberto Blest Gana (1830-1920)»\n[60] participar {sujeto: Justo Arteaga Alemparte, sujeto: Domingo Arteaga Alemparte, sujeto: Alberto Blest Gana, sujeto: Guillermo Blest Gana, sujeto: Eduardo de la Barra, sujeto: Manuel Blanco Cuartín, sujeto: Francisco Gandarillas, sujeto: Emilio Bello, sujeto: Pedro Lira, sujeto: Eusebio Lillo, sujeto: Manuel Antonio Matta, sujeto: Guillermo Matta, en: El Correo Literario}, 1964 — «El Correo Literario (1858) (1864-1865) (1867)»\n[61] ser primera novela {sujeto: Una escena social, de: Alberto Blest Gana} — «Alberto Blest Gana (1830-1920)»\n[62] destacarse {sujeto: Francisco Gana, sujeto: Alberto Blest Gana, sujeto: padre López} — «Federico Gana (1867-1926)»\n[63] considerar {objeto: Alberto Blest Gana, atributo: «el fundador», de: novela histórica, en: Chile} — «La novela histórica en Chile (1840-1940)»\n[64] promover {sujeto: criollismo, objeto: «la revalorización de motivos campesinos», con: Alberto Blest Gana, con: Baldomero Lillo} — «Literatura de bajos fondos»",
+    "got": "{\"respuesta\": \"El autor de Martín Rivas fue Alberto Blest Gana, quien la publicó en 1861 [1][3]. Además de esa novela, publicó Engaños y desengaños y Los desposados en la Revista de Santiago en 1855 [16][17][18]; El primer amor y La Fascinación en la Revista del Pacífico en 1858 [19][20][22]; Juan de Aria en El Aguinaldo en 1858 [21]; Un drama en el campo en La Semana en 1859 [24]; De los trabajos literarios en Chile en La Semana en 1859 [25]; y en 1862 publicó La Venganza y Mariluán en La Voz de Chile [2][4]. Luego vinieron El ideal de un calavera en La Voz de Chile en 1863 [26], La Flor de la Higuera en El Independiente en 1864 [27], De Nueva York al Niágara en 1867 [28], Durante la Reconquista en 1897 [29], Los transplantados en 1904 [30][31], El loco Estero en 1909 [32] y Gladys Fairfield en 1912 [33]. También escribió poemas en 1853 [15].\", \"en_grafo\": true}"
+   }
+  ],
+  "setup": "2026-11-30|deepseek-ai/DeepSeek-V4.1-Flash-1017|deepseek-ai/DeepSeek-V4.1-Flash-1017|zai-org/GLM-5.3-Flash"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "id": "disc-1",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "Las afirmaciones dan dos versiones: según el minisitio «Pedro Lemebel (1952-2015)», nació el 21 de noviembre de 1952 en el Zanjón de la Aguada [1], mientras que el minisitio «Cronistas del siglo XX» indica 1955 [2].",
+ "sentences": [
+  {
+   "text": "Las afirmaciones dan dos versiones: según el minisitio «Pedro Lemebel (1952-2015)», nació el 21 de noviembre de 1952 en el Zanjón de la Aguada [1], mientras que el minisitio «Cronistas del siglo XX» indica 1955 [2].",
+   "cites": [
+    1,
+    2
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 32,
+  "cited": 2,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 0.95,
+ "cost": 0.00026736,
+ "calls": 1,
+ "tokens_in": 2674,
+ "tokens_out": 89,
+ "reasoning": 0
+}

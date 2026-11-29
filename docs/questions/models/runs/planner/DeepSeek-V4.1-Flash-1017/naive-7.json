@@ -1,0 +1,217 @@
+{
+ "id": "naive-7",
+ "kind": "modelo",
+ "plans": [
+  {
+   "consultas": [
+    {
+     "entidades": [
+      {
+       "id": "E1",
+       "rol": null
+      }
+     ],
+     "modo": "cualquiera",
+     "predicados": [],
+     "desde": null,
+     "hasta": null,
+     "palabras": "",
+     "tipo_participante": null
+    }
+   ],
+   "ver_antes": false
+  }
+ ],
+ "failed": null,
+ "queries": [
+  {
+   "label": "C1",
+   "ownLevel": 0,
+   "read": 55,
+   "ownRows": 55,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Violeta Parra",
+     "url": "e=e_5453e9e94781",
+     "total": 57,
+     "minisites": 11
+    }
+   ]
+  }
+ ],
+ "read": [
+  [
+   "s_19d34d88b8d7"
+  ],
+  [
+   "s_2bec39f0fa5b"
+  ],
+  [
+   "s_d089dd1b2219"
+  ],
+  [
+   "s_993c90b79ce6"
+  ],
+  [
+   "s_bc951db274ce"
+  ],
+  [
+   "s_68fe5b5fe719"
+  ],
+  [
+   "s_9e53fcb21023"
+  ],
+  [
+   "s_2d1724f755d0"
+  ],
+  [
+   "s_03ce153e0e10",
+   "s_b41a6b833c9f"
+  ],
+  [
+   "s_eabc528172a0",
+   "s_03d905420b00"
+  ],
+  [
+   "s_6af0d7f26313"
+  ],
+  [
+   "s_3b9d4d88fc66"
+  ],
+  [
+   "s_2e5293c6676e"
+  ],
+  [
+   "s_61fa4b87f7b7"
+  ],
+  [
+   "s_bed419774cea"
+  ],
+  [
+   "s_675677529ad9"
+  ],
+  [
+   "s_5fc183003d65"
+  ],
+  [
+   "s_96e2bb1c331e"
+  ],
+  [
+   "s_48ae9278426e"
+  ],
+  [
+   "s_c4e7d81b938a"
+  ],
+  [
+   "s_0f79496efb32"
+  ],
+  [
+   "s_e6db84f6e280"
+  ],
+  [
+   "s_47a5e052f995"
+  ],
+  [
+   "s_57e705217da9"
+  ],
+  [
+   "s_fabc209c960f"
+  ],
+  [
+   "s_b7135702f9b7"
+  ],
+  [
+   "s_e769777577e1"
+  ],
+  [
+   "s_63da09171282"
+  ],
+  [
+   "s_eb36bfd44041"
+  ],
+  [
+   "s_02f51aaa1060"
+  ],
+  [
+   "s_150b4a087f28"
+  ],
+  [
+   "s_1ddc6ddef6c2"
+  ],
+  [
+   "s_25bbf7f3dbce"
+  ],
+  [
+   "s_21f6ba0fb72c"
+  ],
+  [
+   "s_f27ad454ba81"
+  ],
+  [
+   "s_92d6a53ada02"
+  ],
+  [
+   "s_f8bcca2b5174"
+  ],
+  [
+   "s_f31c2b59f24d"
+  ],
+  [
+   "s_bd2aaa60d042"
+  ],
+  [
+   "s_331e9aa28379"
+  ],
+  [
+   "s_0b9b0a799c57"
+  ],
+  [
+   "s_ed4e08f06c8c"
+  ],
+  [
+   "s_5e7e94befa7b"
+  ],
+  [
+   "s_7c2e30f97218"
+  ],
+  [
+   "s_fc81e2e7baca"
+  ],
+  [
+   "s_327c883522d7"
+  ],
+  [
+   "s_36370b63e759"
+  ],
+  [
+   "s_63132a54a10a"
+  ],
+  [
+   "s_29d8dc1eef5d"
+  ],
+  [
+   "s_393ca2da54ad"
+  ],
+  [
+   "s_b6db2fd976d1"
+  ],
+  [
+   "s_730b062a52bc"
+  ],
+  [
+   "s_4ca179df7c32"
+  ],
+  [
+   "s_d9da893cfabb"
+  ],
+  [
+   "s_dbd258e553ca"
+  ]
+ ],
+ "own": 55,
+ "seconds": 0.74,
+ "cost": 9.364488000000001e-05,
+ "calls": 1,
+ "tokens_out": 92
+}

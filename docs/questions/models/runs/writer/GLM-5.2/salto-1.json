@@ -1,0 +1,84 @@
+{
+ "id": "salto-1",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "Alberto Blest Gana, autor de Martín Rivas [1][5], escribió además poemas en 1853 [15] y novelas entre 1850 y 1859 [14]. Publicó Engaños y desengaños y Los desposados en la Revista de Santiago (1855) [16][17][18]; El primer amor y La Fascinación en la Revista del Pacífico (1858) [19][20][22]; Juan de Aria en El Aguinaldo (1858) [21]; Un drama en el campo y De los trabajos literarios en Chile en La Semana (1859) [24][25]; La Venganza y Mariluán en La Voz de Chile (1862) [2][4]; El ideal de un calavera en La Voz de Chile (1863) [26][38]; La Flor de la Higuera en El Independiente (1864) [27]; y De Nueva York al Niágara (1867) [28]. Posteriormente publicó Durante la Reconquista (1897) [29][34], Los transplantados (1904) [30][31], El loco Estero (1909) [32] y Gladys Fairfield (1912) [33]. El grafo registra además otras obras como El pago de las deudas (1861) [37] y El jefe de la familia (1858) [53][55], y una primera novela titulada Una escena social (1853) [51][61].",
+ "sentences": [
+  {
+   "text": "Alberto Blest Gana, autor de Martín Rivas [1][5], escribió además poemas en 1853 [15] y novelas entre 1850 y 1859 [14].",
+   "cites": [
+    1,
+    5,
+    15,
+    14
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Publicó Engaños y desengaños y Los desposados en la Revista de Santiago (1855) [16][17][18]; El primer amor y La Fascinación en la Revista del Pacífico (1858) [19][20][22]; Juan de Aria en El Aguinaldo (1858) [21]; Un drama en el campo y De los trabajos literarios en Chile en La Semana (1859) [24][25]; La Venganza y Mariluán en La Voz de Chile (1862) [2][4]; El ideal de un calavera en La Voz de Chile (1863) [26][38]; La Flor de la Higuera en El Independiente (1864) [27]; y De Nueva York al Niágara (1867) [28].",
+   "cites": [
+    16,
+    17,
+    18,
+    19,
+    20,
+    22,
+    21,
+    24,
+    25,
+    2,
+    4,
+    26,
+    38,
+    27,
+    28
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Posteriormente publicó Durante la Reconquista (1897) [29][34], Los transplantados (1904) [30][31], El loco Estero (1909) [32] y Gladys Fairfield (1912) [33].",
+   "cites": [
+    29,
+    34,
+    30,
+    31,
+    32,
+    33
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "El grafo registra además otras obras como El pago de las deudas (1861) [37] y El jefe de la familia (1858) [53][55], y una primera novela titulada Una escena social (1853) [51][61].",
+   "cites": [
+    37,
+    53,
+    55,
+    51,
+    61
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 64,
+  "cited": 30,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": {
+  "first": "Alberto Blest Gana, autor de Martín Rivas [1][5], escribió numerosas obras a lo largo de su carrera. Antes de Martín Rivas publicó Engaños y desengaños y Los desposados en la Revista de Santiago (1855) [16][17][18], El primer amor y La Fascinación en la Revista del Pacífico (1858) [19][20][22], Juan de Aria en El Aguinaldo (1858) [21], y Un drama en el campo en La Semana (1859) [24]. También publicó La Venganza y Mariluán en La Voz de Chile (1862) [2][4]. Posteriormente publicó El ideal de un calavera (1863) [26], La Flor de la Higuera (1864) [27], Durante la Reconquista (1897) [29], Los transplantados (1904) [30][31], El loco Estero (1909) [32] y Gladys Fairfield (1912) [33]. El grafo registra 32 afirmaciones sobre sus publicaciones en 11 minisitios [C2].",
+  "unknown": []
+ },
+ "failed": null,
+ "seconds": 10.39,
+ "cost": 0.0040123350111600006,
+ "calls": 2,
+ "tokens_in": 10022,
+ "tokens_out": 610,
+ "reasoning": 0
+}

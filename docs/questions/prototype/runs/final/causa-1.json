@@ -1,0 +1,2626 @@
+{
+ "question": "¿Por qué estalló la Guerra Civil de 1891?",
+ "graph": "corpus-final",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "writer": "zai-org/GLM-5.3-Flash",
+ "calls": [
+  {
+   "step": "leer",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "prompt_tokens": 689,
+   "completion_tokens": 44,
+   "cached": 640,
+   "cost": 1.96196e-05,
+   "seconds": 0.63,
+   "user": "¿Por qué estalló la Guerra Civil de 1891?",
+   "raw": "{\"ambito\": \"grafo\", \"menciones\": [\"Guerra Civil de 1891\"], \"desde\": null, \"hasta\": null, \"tipo\": \"hecho\"}"
+  },
+  {
+   "step": "consultar",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "prompt_tokens": 1768,
+   "completion_tokens": 122,
+   "cached": 1664,
+   "cost": 5.095216000000001e-05,
+   "seconds": 1.05,
+   "user": "Pregunta: «¿Por qué estalló la Guerra Civil de 1891?»\nLeído de la pregunta: tipo «hecho»; período: no dice.\n\nEntidades del grafo para «Guerra Civil de 1891»:\n[E1] Guerra Civil de 1891 · acontecimiento · 67 afirmaciones en 37 minisitios · 1876–1938 · «Conflicto que marcó el fin del gobierno de José Manuel Balmaceda y de la República Liberal, e inició el Parlamentarismo.»\n     perfil: sujeto (27): estallar 6, desatarse 2, durar 2, marcar el fin 2, ocurrir 2, costar la vida, darse, derrotar, enfrentar, generar, iniciar, iniciarse, interrumpir, involucrar, marcar la llegada, obligar a abandonar, producir, terminar; en (12): participar 2, apoyar, circular, colaborar, derivar, derrotar, desembocar, desencadenar, involucrarse, luchar, tener un rol protagónico; objeto (9): celebrar, concluir, decantar en, desencadenar, incluir, iniciar, protagonizar, provocar, retratar; durante (5): consagrar, desempeñarse, impulsar, remover, ser secretario; de (3): ocurrir 2, describir; hasta (3): polarizar, publicar, representar; debido a (2): cesar su funcionamiento, vivir el exilio; en medio de (1): atacar; a (1): dar inicio; sobre (1): escribir; después de (1): orientarse; posterior a (1): referirse; tras (1): viajar\n     aparece con: José Manuel Balmaceda 4, Ismael Valdés Vergara 3, Armada 3, Luis Orrego Luco 3, Chile 2, Jorge Montt 2, República Liberal 2, Congreso Nacional 2\n[E2] La guerra civil de 1891: antecedentes económicos · obra · 1 afirmaciones en 1 minisitios · 1951–1951 · «Primer libro de Ramírez Necochea, editado en 1951»\n     perfil: objeto (1): editar\n     aparece con: Hernán Ramírez Necochea 1",
+   "raw": "{\"consultas\": [{\"entidades\": [{\"id\": \"E1\", \"rol\": null}], \"modo\": \"todas\", \"predicados\": [\"estallar\", \"desatarse\", \"desencadenar\", \"provocar\", \"generar\", \"producir\", \"derivar\", \"desembocar\", \"deberse a\", \"causar\"], \"desde\": null, \"hasta\": null, \"palabras\": \"\", \"tipo_participante\": null}], \"ver_antes\": false}"
+  },
+  {
+   "step": "responder",
+   "model": "zai-org/GLM-5.3-Flash",
+   "prompt_tokens": 3138,
+   "completion_tokens": 221,
+   "cached": 0,
+   "cost": 0.00034872,
+   "seconds": 1.61,
+   "user": "Pregunta: «¿Por qué estalló la Guerra Civil de 1891?»\n\nConsulta 1: Guerra Civil de 1891 · «producir» o «provocar» o «estallar» o «generar» o «derivar» o «desencadenar» ….\n[1] desencadenar {sujeto: «el acta de deposición», en: Guerra Civil de 1891}, 1891 — «Augusto Orrego Luco (1848-1930)»\n[2] estallar {sujeto: Guerra Civil de 1891}, 1891 ×4 — «Diego Barros Arana (1830-1907)» · «El Partido Conservador (1823-1921)» · «La prensa católica en Chile (1843-1891)» …\n[3] causar {sujeto: «Conflicto entre los poderes ejecutivo y legislativo», objeto: Guerra Civil de 1891}, 1891 — «El Congreso Nacional de Chile (1811-1925)»\n[4] desembocar {sujeto: «una pugna constante entre el poder ejecutivo y legislativo», en: Guerra Civil de 1891}, 1891 — «El Partido Liberal (1849-1966)»\n[5] estallar {sujeto: Guerra Civil de 1891, durante: gobierno de José Manuel Balmaceda}, 1891 — «El Partido Radical (1858-1938)»\n[6] desatarse {sujeto: Guerra Civil de 1891}, 1891 ×2 — «Fanor Velasco Salamó (1843-1907)» · «Revista de Artes y Letras (1884-1890)»\n[7] estallar tras la sublevación {sujeto: Guerra Civil de 1891, de: Armada}, 1891 — «José Manuel Balmaceda (1840-1891)»\n[8] producir {sujeto: Guerra Civil de 1891, objeto: «menor cantidad de documentos»}, 1891 — «La novela histórica en Chile (1840-1940)»\n[9] desencadenar {sujeto: «defender las prerrogativas presidenciales», a: «otros factores políticos y económicos», objeto: Guerra Civil de 1891}, 1891 — «Los liberales en el siglo XIX»\n[10] derivar {sujeto: gobierno de José Manuel Balmaceda, en: Guerra Civil de 1891}, 1891 — «Román Vial y Ureta (1833-1896)»\n[11] generar {sujeto: Guerra Civil de 1891, objeto: «múltiples críticas», contra: «la oligarquía»}, 1893 — «La prensa satírica durante la Guerra Civil de 1891»\nOtras afirmaciones de las mismas entidades, como contexto (30 de 67):\n[12] polarizar {sujeto: «un conjunto de reformas liberales», objeto: «la elite nacional», hasta: Guerra Civil de 1891}, 1876–1891 — «Partidos políticos chilenos del siglo XIX»\n[13] representar {sujeto: Vicente Grez, objeto: Taltal, hasta: Guerra Civil de 1891}, 1885–1891 — «Vicente Grez (1847-1909)»\n[14] dar comienzo {sujeto: Armada, a: Guerra Civil de 1891}, 7 ene 1891 — «José Manuel Balmaceda (1840-1891)»\n[15] ocurrir {sujeto: Batalla de Concón, de: Guerra Civil de 1891}, 22 ago 1891 — «La Guerra Civil de 1891»\n[16] ocurrir {sujeto: Batalla de Placilla, de: Guerra Civil de 1891}, 28 ago 1891 — «La Guerra Civil de 1891»\n[17] involucrarse {sujeto: Augusto Orrego Luco, en: Guerra Civil de 1891, desde el lado de: «el parlamento»}, 1891 — «Augusto Orrego Luco (1848-1930)»\n[18] atacar {sujeto: «una turba», objeto: «la casa», de: Pedro Pablo Figueroa, en medio de: Guerra Civil de 1891}, 1891 — «Diccionarios Biográficos e Históricos»\n[19] decantar en {sujeto: «los mecanismos de intervención electoral y la obstrucción de proyectos de ley», objeto: Guerra Civil de 1891}, 1891 — «El Congreso Nacional de Chile (1811-1925)»\n[20] iniciar {sujeto: Guerra Civil de 1891, objeto: período parlamentario}, 1891 — «El Partido Conservador (1823-1921)»\n[21] marcar el fin {sujeto: Guerra Civil de 1891, de: José Manuel Balmaceda}, 1891 — «El Partido Liberal (1849-1966)»\n[22] marcar la llegada {sujeto: Guerra Civil de 1891, de: período parlamentario}, 1891 — «El Partido Liberal (1849-1966)»\n[23] marcar el fin {sujeto: Guerra Civil de 1891, de: República Liberal}, 1891 — «El Partido Liberal (1849-1966)»\n[24] terminar con el triunfo {sujeto: Guerra Civil de 1891, de: Congreso Nacional, sobre: José Manuel Balmaceda}, 1891 — «Elecciones, sufragio y democracia en Chile (1810-2012)»\n[25] ser tesorero {sujeto: Emiliano Figueroa, de: «la campaña balmacedista», durante: Guerra Civil de 1891}, 1891 — «Emiliano Figueroa Larraín (1866-1931)»\n[26] consagrar {sujeto: «Su actividad», durante: Guerra Civil de 1891, objeto: «su carrera política»}, 1891 — «Ismael Valdés Vergara (1853-1916)»\n[27] propiciar {sujeto: «Su actividad», durante: Guerra Civil de 1891, objeto: «un lugar de relevancia», en: Partido Liberal}, 1891 — «Ismael Valdés Vergara (1853-1916)»\n[28] participar {sujeto: Jorge Montt, en: Guerra Civil de 1891}, 1891 — «Jorge Montt Álvarez (1845-1922)»\n[29] contribuir {sujeto: Jorge Montt, en: Guerra Civil de 1891}, 1891 — «Jorge Montt Álvarez (1845-1922)»\n[30] protagonizar {sujeto: «los comandantes de buques», objeto: Guerra Civil de 1891}, 1891 — «La Armada de Chile en el siglo XIX»\n[31] iniciar {sujeto: «Sublevación», de: Armada, objeto: Guerra Civil de 1891}, 1891 — «La Armada de Chile en el siglo XIX»\n[32] orientarse {sujeto: «la prensa», a: «el ámbito comercial», después de: Guerra Civil de 1891}, 1891 — «La Publicidad en Chile (1900-1940)»\n[33] derrotar {objeto: José Manuel Balmaceda, en: Guerra Civil de 1891}, 1891 — «La república parlamentaria (1891-1925)»\n[34] acabar {sujeto: Guerra Civil de 1891, de: República Liberal}, 1891 — «Los liberales en el siglo XIX»\n[35] remover {objeto: Luis Montt Montt, de: «su cargo de director», durante: Guerra Civil de 1891}, 1891 — «Luis Montt Montt (1848-1909)»\n[36] cesar sus funciones {sujeto: Academia Chilena de la Lengua, debido a: Guerra Civil de 1891}, 1891 — «Ortografía en Chile (1823-1927)»\n[37] actuar como agente confidencial {sujeto: Pedro Montt, de: «los revolucionarios», ante: Estados Unidos, durante: Guerra Civil de 1891}, 1891 — «Pedro Montt Montt (1849-1910)»\n[38] realizar un nuevo viaje {sujeto: John Thomas North, a: Chile, tras: Guerra Civil de 1891}, 1891 — «The Illustrated London News»\n[39] publicar {objeto: «veinte tomos», desde: Conquista, hasta: Guerra Civil de 1891}, 1938–1952 — «Francisco Encina Armanet (1874-1965)»\n[40] vivir el exilio {sujeto: «los chilenos», a causa de: guerra de Independencia, de: «las guerras civiles de 1851 y 1859», debido a: Guerra Civil de 1891} — «El exilio»\n[41] incluir {sujeto: «Reporteros y dibujantes», objeto: Guerra Civil de 1891} — «The Illustrated London News»",
+   "raw": "{\"respuesta\": \"La Guerra Civil de 1891 estalló en 1891, durante el gobierno de José Manuel Balmaceda [2][5]. Según el grafo, fue causada por el conflicto entre los poderes ejecutivo y legislativo [3], que derivó de una pugna constante entre ambos poderes [4], y en la que los mecanismos de intervención electoral y la obstrucción de proyectos de ley decantaron en la guerra [19]. También se señala que la defensa de las prerrogativas presidenciales, junto a otros factores políticos y económicos, la desencadenó [9], que el acta de deposición la desencadenó [1], y que estalló tras la sublevación de la Armada, con la que la Armada dio comienzo a la guerra el 7 de enero de 1891 [7][14][31]. El gobierno de Balmaceda derivó en ella [10].\", \"en_grafo\": true}"
+  }
+ ],
+ "steps": [
+  {
+   "round": 1,
+   "plan": {
+    "consultas": [
+     {
+      "entidades": [
+       {
+        "id": "E1",
+        "rol": null
+       }
+      ],
+      "modo": "todas",
+      "predicados": [
+       "estallar",
+       "desatarse",
+       "desencadenar",
+       "provocar",
+       "generar",
+       "producir",
+       "derivar",
+       "desembocar",
+       "deberse a",
+       "causar"
+      ],
+      "desde": null,
+      "hasta": null,
+      "palabras": "",
+      "tipo_participante": null
+     }
+    ],
+    "ver_antes": false
+   },
+   "queries": [
+    {
+     "levels": [
+      {
+       "name": "como se planteó",
+       "title": "Guerra Civil de 1891 · «producir» o «provocar» o «estallar» o «generar» o «derivar» o «desencadenar» …",
+       "url": "/explorar?e=e_e334c8960e7a&p=p_be08bcede508&p=p_0ff9c1b950df&p=p_01777eb771f2&p=p_d458b7543e5d&p=p_d81af6fe9f4c&p=p_787bbaea75c2&p=p_1beeb95c9c84&p=p_eb7a22fb3353",
+       "total": 15,
+       "minisites": 15,
+       "years": [
+        1891,
+        1893
+       ],
+       "top_entities": [
+        {
+         "key": "e_dd7daad51524",
+         "name": "gobierno de José Manuel Balmaceda",
+         "type": "EVENT",
+         "n": 2
+        },
+        {
+         "key": "e_89f68eb34315",
+         "name": "Armada",
+         "type": "ORG",
+         "n": 1
+        }
+       ],
+       "distinct": {
+        "EVENT": 1,
+        "ORG": 1
+       },
+       "bridges": null
+      },
+      {
+       "name": "todo lo de estas entidades",
+       "title": "Guerra Civil de 1891",
+       "url": "/explorar?e=e_e334c8960e7a",
+       "total": 67,
+       "minisites": 37,
+       "years": [
+        1876,
+        1938
+       ],
+       "top_entities": [
+        {
+         "key": "e_cfb65a64d272",
+         "name": "José Manuel Balmaceda",
+         "type": "PERSON",
+         "n": 4
+        },
+        {
+         "key": "e_59aa65242520",
+         "name": "Ismael Valdés Vergara",
+         "type": "PERSON",
+         "n": 3
+        },
+        {
+         "key": "e_89f68eb34315",
+         "name": "Armada",
+         "type": "ORG",
+         "n": 3
+        },
+        {
+         "key": "e_d57f71d22381",
+         "name": "Luis Orrego Luco",
+         "type": "PERSON",
+         "n": 3
+        },
+        {
+         "key": "e_65051a2c090a",
+         "name": "Chile",
+         "type": "PLACE",
+         "n": 2
+        },
+        {
+         "key": "e_73222855eee8",
+         "name": "Jorge Montt",
+         "type": "PERSON",
+         "n": 2
+        },
+        {
+         "key": "e_8c990648712d",
+         "name": "República Liberal",
+         "type": "EVENT",
+         "n": 2
+        },
+        {
+         "key": "e_8dbe30fe6339",
+         "name": "Congreso Nacional",
+         "type": "ORG",
+         "n": 2
+        },
+        {
+         "key": "e_9969fb4f2f45",
+         "name": "período parlamentario",
+         "type": "EVENT",
+         "n": 2
+        },
+        {
+         "key": "e_dd7daad51524",
+         "name": "gobierno de José Manuel Balmaceda",
+         "type": "EVENT",
+         "n": 2
+        },
+        {
+         "key": "e_0248e52bda4d",
+         "name": "Europa",
+         "type": "PLACE",
+         "n": 1
+        },
+        {
+         "key": "e_2962209ddf5b",
+         "name": "Crónica política",
+         "type": "WORK",
+         "n": 1
+        },
+        {
+         "key": "e_3504969fe1c7",
+         "name": "El Moscardón",
+         "type": "WORK",
+         "n": 1
+        },
+        {
+         "key": "e_366d23bc9ebc",
+         "name": "Batalla de Concón",
+         "type": "EVENT",
+         "n": 1
+        },
+        {
+         "key": "e_3bf3b278275e",
+         "name": "Pedro Montt",
+         "type": "PERSON",
+         "n": 1
+        }
+       ],
+       "distinct": {
+        "PERSON": 14,
+        "EVENT": 8,
+        "PLACE": 5,
+        "ORG": 4,
+        "WORK": 4
+       },
+       "bridges": null
+      }
+     ],
+     "unresolved": [],
+     "found": 67
+    }
+   ]
+  }
+ ],
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "Guerra Civil de 1891"
+  ],
+  "desde": null,
+  "hasta": null,
+  "tipo": "hecho"
+ },
+ "linked": [
+  {
+   "mention": "Guerra Civil de 1891",
+   "how": "nombre",
+   "candidates": [
+    {
+     "handle": "E1",
+     "key": "e_e334c8960e7a",
+     "name": "Guerra Civil de 1891",
+     "type": "EVENT",
+     "statements": 67,
+     "minisites": 37,
+     "years": [
+      1876,
+      1938
+     ],
+     "description": "Conflicto que marcó el fin del gobierno de José Manuel Balmaceda y de la República Liberal, e inició el Parlamentarismo."
+    },
+    {
+     "handle": "E2",
+     "key": "e_8255f663c196",
+     "name": "La guerra civil de 1891: antecedentes económicos",
+     "type": "WORK",
+     "statements": 1,
+     "minisites": 1,
+     "years": [
+      1951,
+      1951
+     ],
+     "description": "Primer libro de Ramírez Necochea, editado en 1951"
+    }
+   ]
+  }
+ ],
+ "missing": [],
+ "handles": {
+  "E1": "e_e334c8960e7a",
+  "E2": "e_8255f663c196"
+ },
+ "read_rows": 41,
+ "queries": [
+  {
+   "label": "C1",
+   "own_level": 0,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Guerra Civil de 1891 · «producir» o «provocar» o «estallar» o «generar» o «derivar» o «desencadenar» …",
+     "url": "/explorar?e=e_e334c8960e7a&p=p_be08bcede508&p=p_0ff9c1b950df&p=p_01777eb771f2&p=p_d458b7543e5d&p=p_d81af6fe9f4c&p=p_787bbaea75c2&p=p_1beeb95c9c84&p=p_eb7a22fb3353",
+     "total": 15,
+     "minisites": 15,
+     "years": [
+      1891,
+      1893
+     ],
+     "top_entities": [
+      {
+       "key": "e_dd7daad51524",
+       "name": "gobierno de José Manuel Balmaceda",
+       "type": "EVENT",
+       "n": 2
+      },
+      {
+       "key": "e_89f68eb34315",
+       "name": "Armada",
+       "type": "ORG",
+       "n": 1
+      }
+     ],
+     "distinct": {
+      "EVENT": 1,
+      "ORG": 1
+     },
+     "bridges": null
+    },
+    {
+     "name": "todo lo de estas entidades",
+     "title": "Guerra Civil de 1891",
+     "url": "/explorar?e=e_e334c8960e7a",
+     "total": 67,
+     "minisites": 37,
+     "years": [
+      1876,
+      1938
+     ],
+     "top_entities": [
+      {
+       "key": "e_cfb65a64d272",
+       "name": "José Manuel Balmaceda",
+       "type": "PERSON",
+       "n": 4
+      },
+      {
+       "key": "e_59aa65242520",
+       "name": "Ismael Valdés Vergara",
+       "type": "PERSON",
+       "n": 3
+      },
+      {
+       "key": "e_89f68eb34315",
+       "name": "Armada",
+       "type": "ORG",
+       "n": 3
+      },
+      {
+       "key": "e_d57f71d22381",
+       "name": "Luis Orrego Luco",
+       "type": "PERSON",
+       "n": 3
+      },
+      {
+       "key": "e_65051a2c090a",
+       "name": "Chile",
+       "type": "PLACE",
+       "n": 2
+      },
+      {
+       "key": "e_73222855eee8",
+       "name": "Jorge Montt",
+       "type": "PERSON",
+       "n": 2
+      },
+      {
+       "key": "e_8c990648712d",
+       "name": "República Liberal",
+       "type": "EVENT",
+       "n": 2
+      },
+      {
+       "key": "e_8dbe30fe6339",
+       "name": "Congreso Nacional",
+       "type": "ORG",
+       "n": 2
+      },
+      {
+       "key": "e_9969fb4f2f45",
+       "name": "período parlamentario",
+       "type": "EVENT",
+       "n": 2
+      },
+      {
+       "key": "e_dd7daad51524",
+       "name": "gobierno de José Manuel Balmaceda",
+       "type": "EVENT",
+       "n": 2
+      },
+      {
+       "key": "e_0248e52bda4d",
+       "name": "Europa",
+       "type": "PLACE",
+       "n": 1
+      },
+      {
+       "key": "e_2962209ddf5b",
+       "name": "Crónica política",
+       "type": "WORK",
+       "n": 1
+      },
+      {
+       "key": "e_3504969fe1c7",
+       "name": "El Moscardón",
+       "type": "WORK",
+       "n": 1
+      },
+      {
+       "key": "e_366d23bc9ebc",
+       "name": "Batalla de Concón",
+       "type": "EVENT",
+       "n": 1
+      },
+      {
+       "key": "e_3bf3b278275e",
+       "name": "Pedro Montt",
+       "type": "PERSON",
+       "n": 1
+      }
+     ],
+     "distinct": {
+      "PERSON": 14,
+      "EVENT": 8,
+      "PLACE": 5,
+      "ORG": 4,
+      "WORK": 4
+     },
+     "bridges": null
+    }
+   ],
+   "read": 41,
+   "own_rows": 11,
+   "entities": [
+    "e_e334c8960e7a"
+   ]
+  }
+ ],
+ "context": "Pregunta: «¿Por qué estalló la Guerra Civil de 1891?»\n\nConsulta 1: Guerra Civil de 1891 · «producir» o «provocar» o «estallar» o «generar» o «derivar» o «desencadenar» ….\n[1] desencadenar {sujeto: «el acta de deposición», en: Guerra Civil de 1891}, 1891 — «Augusto Orrego Luco (1848-1930)»\n[2] estallar {sujeto: Guerra Civil de 1891}, 1891 ×4 — «Diego Barros Arana (1830-1907)» · «El Partido Conservador (1823-1921)» · «La prensa católica en Chile (1843-1891)» …\n[3] causar {sujeto: «Conflicto entre los poderes ejecutivo y legislativo», objeto: Guerra Civil de 1891}, 1891 — «El Congreso Nacional de Chile (1811-1925)»\n[4] desembocar {sujeto: «una pugna constante entre el poder ejecutivo y legislativo», en: Guerra Civil de 1891}, 1891 — «El Partido Liberal (1849-1966)»\n[5] estallar {sujeto: Guerra Civil de 1891, durante: gobierno de José Manuel Balmaceda}, 1891 — «El Partido Radical (1858-1938)»\n[6] desatarse {sujeto: Guerra Civil de 1891}, 1891 ×2 — «Fanor Velasco Salamó (1843-1907)» · «Revista de Artes y Letras (1884-1890)»\n[7] estallar tras la sublevación {sujeto: Guerra Civil de 1891, de: Armada}, 1891 — «José Manuel Balmaceda (1840-1891)»\n[8] producir {sujeto: Guerra Civil de 1891, objeto: «menor cantidad de documentos»}, 1891 — «La novela histórica en Chile (1840-1940)»\n[9] desencadenar {sujeto: «defender las prerrogativas presidenciales», a: «otros factores políticos y económicos», objeto: Guerra Civil de 1891}, 1891 — «Los liberales en el siglo XIX»\n[10] derivar {sujeto: gobierno de José Manuel Balmaceda, en: Guerra Civil de 1891}, 1891 — «Román Vial y Ureta (1833-1896)»\n[11] generar {sujeto: Guerra Civil de 1891, objeto: «múltiples críticas», contra: «la oligarquía»}, 1893 — «La prensa satírica durante la Guerra Civil de 1891»\nOtras afirmaciones de las mismas entidades, como contexto (30 de 67):\n[12] polarizar {sujeto: «un conjunto de reformas liberales», objeto: «la elite nacional», hasta: Guerra Civil de 1891}, 1876–1891 — «Partidos políticos chilenos del siglo XIX»\n[13] representar {sujeto: Vicente Grez, objeto: Taltal, hasta: Guerra Civil de 1891}, 1885–1891 — «Vicente Grez (1847-1909)»\n[14] dar comienzo {sujeto: Armada, a: Guerra Civil de 1891}, 7 ene 1891 — «José Manuel Balmaceda (1840-1891)»\n[15] ocurrir {sujeto: Batalla de Concón, de: Guerra Civil de 1891}, 22 ago 1891 — «La Guerra Civil de 1891»\n[16] ocurrir {sujeto: Batalla de Placilla, de: Guerra Civil de 1891}, 28 ago 1891 — «La Guerra Civil de 1891»\n[17] involucrarse {sujeto: Augusto Orrego Luco, en: Guerra Civil de 1891, desde el lado de: «el parlamento»}, 1891 — «Augusto Orrego Luco (1848-1930)»\n[18] atacar {sujeto: «una turba», objeto: «la casa», de: Pedro Pablo Figueroa, en medio de: Guerra Civil de 1891}, 1891 — «Diccionarios Biográficos e Históricos»\n[19] decantar en {sujeto: «los mecanismos de intervención electoral y la obstrucción de proyectos de ley», objeto: Guerra Civil de 1891}, 1891 — «El Congreso Nacional de Chile (1811-1925)»\n[20] iniciar {sujeto: Guerra Civil de 1891, objeto: período parlamentario}, 1891 — «El Partido Conservador (1823-1921)»\n[21] marcar el fin {sujeto: Guerra Civil de 1891, de: José Manuel Balmaceda}, 1891 — «El Partido Liberal (1849-1966)»\n[22] marcar la llegada {sujeto: Guerra Civil de 1891, de: período parlamentario}, 1891 — «El Partido Liberal (1849-1966)»\n[23] marcar el fin {sujeto: Guerra Civil de 1891, de: República Liberal}, 1891 — «El Partido Liberal (1849-1966)»\n[24] terminar con el triunfo {sujeto: Guerra Civil de 1891, de: Congreso Nacional, sobre: José Manuel Balmaceda}, 1891 — «Elecciones, sufragio y democracia en Chile (1810-2012)»\n[25] ser tesorero {sujeto: Emiliano Figueroa, de: «la campaña balmacedista», durante: Guerra Civil de 1891}, 1891 — «Emiliano Figueroa Larraín (1866-1931)»\n[26] consagrar {sujeto: «Su actividad», durante: Guerra Civil de 1891, objeto: «su carrera política»}, 1891 — «Ismael Valdés Vergara (1853-1916)»\n[27] propiciar {sujeto: «Su actividad», durante: Guerra Civil de 1891, objeto: «un lugar de relevancia», en: Partido Liberal}, 1891 — «Ismael Valdés Vergara (1853-1916)»\n[28] participar {sujeto: Jorge Montt, en: Guerra Civil de 1891}, 1891 — «Jorge Montt Álvarez (1845-1922)»\n[29] contribuir {sujeto: Jorge Montt, en: Guerra Civil de 1891}, 1891 — «Jorge Montt Álvarez (1845-1922)»\n[30] protagonizar {sujeto: «los comandantes de buques», objeto: Guerra Civil de 1891}, 1891 — «La Armada de Chile en el siglo XIX»\n[31] iniciar {sujeto: «Sublevación», de: Armada, objeto: Guerra Civil de 1891}, 1891 — «La Armada de Chile en el siglo XIX»\n[32] orientarse {sujeto: «la prensa», a: «el ámbito comercial», después de: Guerra Civil de 1891}, 1891 — «La Publicidad en Chile (1900-1940)»\n[33] derrotar {objeto: José Manuel Balmaceda, en: Guerra Civil de 1891}, 1891 — «La república parlamentaria (1891-1925)»\n[34] acabar {sujeto: Guerra Civil de 1891, de: República Liberal}, 1891 — «Los liberales en el siglo XIX»\n[35] remover {objeto: Luis Montt Montt, de: «su cargo de director», durante: Guerra Civil de 1891}, 1891 — «Luis Montt Montt (1848-1909)»\n[36] cesar sus funciones {sujeto: Academia Chilena de la Lengua, debido a: Guerra Civil de 1891}, 1891 — «Ortografía en Chile (1823-1927)»\n[37] actuar como agente confidencial {sujeto: Pedro Montt, de: «los revolucionarios», ante: Estados Unidos, durante: Guerra Civil de 1891}, 1891 — «Pedro Montt Montt (1849-1910)»\n[38] realizar un nuevo viaje {sujeto: John Thomas North, a: Chile, tras: Guerra Civil de 1891}, 1891 — «The Illustrated London News»\n[39] publicar {objeto: «veinte tomos», desde: Conquista, hasta: Guerra Civil de 1891}, 1938–1952 — «Francisco Encina Armanet (1874-1965)»\n[40] vivir el exilio {sujeto: «los chilenos», a causa de: guerra de Independencia, de: «las guerras civiles de 1851 y 1859», debido a: Guerra Civil de 1891} — «El exilio»\n[41] incluir {sujeto: «Reporteros y dibujantes», objeto: Guerra Civil de 1891} — «The Illustrated London News»",
+ "answer": "La Guerra Civil de 1891 estalló en 1891, durante el gobierno de José Manuel Balmaceda [2][5]. Según el grafo, fue causada por el conflicto entre los poderes ejecutivo y legislativo [3], que derivó de una pugna constante entre ambos poderes [4], y en la que los mecanismos de intervención electoral y la obstrucción de proyectos de ley decantaron en la guerra [19]. También se señala que la defensa de las prerrogativas presidenciales, junto a otros factores políticos y económicos, la desencadenó [9], que el acta de deposición la desencadenó [1], y que estalló tras la sublevación de la Armada, con la que la Armada dio comienzo a la guerra el 7 de enero de 1891 [7][14][31]. El gobierno de Balmaceda derivó en ella [10].",
+ "in_graph": true,
+ "check": {
+  "text": "La Guerra Civil de 1891 estalló en 1891, durante el gobierno de José Manuel Balmaceda [2][5]. Según el grafo, fue causada por el conflicto entre los poderes ejecutivo y legislativo [3], que derivó de una pugna constante entre ambos poderes [4], y en la que los mecanismos de intervención electoral y la obstrucción de proyectos de ley decantaron en la guerra [19]. También se señala que la defensa de las prerrogativas presidenciales, junto a otros factores políticos y económicos, la desencadenó [9], que el acta de deposición la desencadenó [1], y que estalló tras la sublevación de la Armada, con la que la Armada dio comienzo a la guerra el 7 de enero de 1891 [7][14][31]. El gobierno de Balmaceda derivó en ella [10].",
+  "sentences": [
+   {
+    "text": "La Guerra Civil de 1891 estalló en 1891, durante el gobierno de José Manuel Balmaceda [2][5].",
+    "cites": [
+     2,
+     5
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "Según el grafo, fue causada por el conflicto entre los poderes ejecutivo y legislativo [3], que derivó de una pugna constante entre ambos poderes [4], y en la que los mecanismos de intervención electoral y la obstrucción de proyectos de ley decantaron en la guerra [19].",
+    "cites": [
+     3,
+     4,
+     19
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "También se señala que la defensa de las prerrogativas presidenciales, junto a otros factores políticos y económicos, la desencadenó [9], que el acta de deposición la desencadenó [1], y que estalló tras la sublevación de la Armada, con la que la Armada dio comienzo a la guerra el 7 de enero de 1891 [7][14][31].",
+    "cites": [
+     9,
+     1,
+     7,
+     14,
+     31
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "El gobierno de Balmaceda derivó en ella [10].",
+    "cites": [
+     10
+    ],
+    "queries": [],
+    "flags": []
+   }
+  ],
+  "cited": [
+   2,
+   5,
+   3,
+   4,
+   19,
+   9,
+   1,
+   7,
+   14,
+   31,
+   10
+  ],
+  "queries_cited": [],
+  "dropped": [],
+  "unsupported": 0,
+  "unknown_words": []
+ },
+ "rows": [
+  {
+   "n": 1,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_7943ee0852a5"
+   ],
+   "notation": "desencadenar {sujeto: «el acta de deposición», en: Guerra Civil de 1891}, 1891",
+   "sources": [
+    "Augusto Orrego Luco (1848-1930)"
+   ],
+   "sentences": [
+    "1891\nFirma el acta de deposición del presidente José Manuel Balmaceda, que luego desencadenó en la Guerra Civil."
+   ],
+   "statement": {
+    "id": "s_7943ee0852a5",
+    "tier": "periodo",
+    "predicate": "desencadenar",
+    "predicate_text": "que luego desencadenó en la Guerra Civil",
+    "canonical": "p_787bbaea75c2",
+    "args": [
+     {
+      "role": "sujeto",
+      "literal": "el acta de deposición"
+     },
+     {
+      "role": "en",
+      "entity": "e_e334c8960e7a",
+      "as": "Guerra Civil de 1891"
+     }
+    ],
+    "time": {
+     "value": "1891",
+     "kind": "year",
+     "start": "1891-01-01",
+     "end": "1891-12-31",
+     "explicit": false
+    },
+    "stem": "Augusto Orrego Luco (1848-1930)",
+    "title": "Augusto Orrego Luco (1848-1930)",
+    "part": "cronologia",
+    "unit": 33,
+    "char_start": 2009,
+    "char_end": 2121,
+    "sentence": "1891\nFirma el acta de deposición del presidente José Manuel Balmaceda, que luego desencadenó en la Guerra Civil.",
+    "level": 0
+   }
+  },
+  {
+   "n": 2,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_ae0a6cd3902e",
+    "s_d2b1df3242d6",
+    "s_7eb81e979054",
+    "s_bae1eeb08954"
+   ],
+   "notation": "estallar {sujeto: Guerra Civil de 1891}, 1891",
+   "sources": [
+    "Diego Barros Arana (1830-1907)",
+    "El Partido Conservador (1823-1921)",
+    "La prensa católica en Chile (1843-1891)",
+    "Presidentes de Chile (1810-2010)"
+   ],
+   "sentences": [
+    "Del mismo modo, años después se opuso decididamente al gobierno de José Manuel Balmaceda (1891), debiendo esconderse en la Recoleta Dominica al estallar la guerra civil de 1891.",
+    "1891\nEstalla la guerra civil en contra del presidente José Manuel Balmaceda, iniciando la denominada \"república parlamentaria\"",
+    "1891\nCierre de El Estandarte Católico luego del estallido de la Guerra Civil de 1891.",
+    "Esta situación fue provocando creciente malestar en los sectores políticos de la elite decimonónica, hasta estallar en la guerra civil de 1891."
+   ],
+   "statement": {
+    "id": "s_ae0a6cd3902e",
+    "tier": "periodo",
+    "predicate": "estallar",
+    "predicate_text": "al estallar",
+    "canonical": "p_01777eb771f2",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e334c8960e7a",
+      "as": "guerra civil de 1891"
+     }
+    ],
+    "time": {
+     "value": "1891",
+     "kind": "year",
+     "start": "1891-01-01",
+     "end": "1891-12-31",
+     "explicit": true
+    },
+    "stem": "Diego Barros Arana (1830-1907)",
+    "title": "Diego Barros Arana (1830-1907)",
+    "part": "presentacion",
+    "unit": 13,
+    "char_start": 2567,
+    "char_end": 2744,
+    "sentence": "Del mismo modo, años después se opuso decididamente al gobierno de José Manuel Balmaceda (1891), debiendo esconderse en la Recoleta Dominica al estallar la guerra civil de 1891.",
+    "level": 0
+   }
+  },
+  {
+   "n": 3,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_2d6fd11679f8"
+   ],
+   "notation": "causar {sujeto: «Conflicto entre los poderes ejecutivo y legislativo», objeto: Guerra Civil de 1891}, 1891",
+   "sources": [
+    "El Congreso Nacional de Chile (1811-1925)"
+   ],
+   "sentences": [
+    "1891\nConflicto entre los poderes ejecutivo y legislativo causa la Guerra Civil de 1891"
+   ],
+   "statement": {
+    "id": "s_2d6fd11679f8",
+    "tier": "periodo",
+    "predicate": "causar",
+    "predicate_text": "causa la Guerra Civil de 1891",
+    "canonical": "p_0ff9c1b950df",
+    "args": [
+     {
+      "role": "sujeto",
+      "literal": "Conflicto entre los poderes ejecutivo y legislativo"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_e334c8960e7a",
+      "as": "guerra civil de 1891"
+     }
+    ],
+    "time": {
+     "value": "1891",
+     "kind": "year",
+     "start": "1891-01-01",
+     "end": "1891-12-31",
+     "explicit": true
+    },
+    "stem": "El Congreso Nacional de Chile (1811-1925)",
+    "title": "El Congreso Nacional de Chile (1811-1925)",
+    "part": "cronologia",
+    "unit": 33,
+    "char_start": 2445,
+    "char_end": 2531,
+    "sentence": "1891\nConflicto entre los poderes ejecutivo y legislativo causa la Guerra Civil de 1891",
+    "level": 0
+   }
+  },
+  {
+   "n": 4,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_c6a414c7f130"
+   ],
+   "notation": "desembocar {sujeto: «una pugna constante entre el poder ejecutivo y legislativo», en: Guerra Civil de 1891}, 1891",
+   "sources": [
+    "El Partido Liberal (1849-1966)"
+   ],
+   "sentences": [
+    "Esto último se tradujo en una pugna constante entre el poder ejecutivo y legislativo, lo que desembocó en la Guerra Civil de 1891, proceso que marcó el fin del gobierno de José Manuel Balmaceda, de la república liberal y la llegada del Parlamentarismo."
+   ],
+   "statement": {
+    "id": "s_c6a414c7f130",
+    "tier": "periodo",
+    "predicate": "desembocar",
+    "predicate_text": "desembocó",
+    "canonical": "p_eb7a22fb3353",
+    "args": [
+     {
+      "role": "sujeto",
+      "literal": "una pugna constante entre el poder ejecutivo y legislativo"
+     },
+     {
+      "role": "en",
+      "entity": "e_e334c8960e7a",
+      "as": "Guerra Civil de 1891"
+     }
+    ],
+    "time": {
+     "value": "1891",
+     "kind": "year",
+     "start": "1891-01-01",
+     "end": "1891-12-31",
+     "explicit": true
+    },
+    "stem": "El Partido Liberal (1849-1966)",
+    "title": "El Partido Liberal (1849-1966)",
+    "part": "presentacion",
+    "unit": 16,
+    "char_start": 3211,
+    "char_end": 3463,
+    "sentence": "Esto último se tradujo en una pugna constante entre el poder ejecutivo y legislativo, lo que desembocó en la Guerra Civil de 1891, proceso que marcó el fin del gobierno de José Manuel Balmaceda, de la república liberal y la llegada del Parlamentarismo.",
+    "level": 0
+   }
+  },
+  {
+   "n": 5,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_f07bd60cbc08"
+   ],
+   "notation": "estallar {sujeto: Guerra Civil de 1891, durante: gobierno de José Manuel Balmaceda}, 1891",
+   "sources": [
+    "El Partido Radical (1858-1938)"
+   ],
+   "sentences": [
+    "1891\nEstalla la guerra civil durante el gobierno de José Manuel Balmaceda, se dividen las facciones del liberalismo y el radicalismo, y se pone fin a la primera Alianza Liberal."
+   ],
+   "statement": {
+    "id": "s_f07bd60cbc08",
+    "tier": "periodo",
+    "predicate": "estallar",
+    "predicate_text": "Estalla",
+    "canonical": "p_01777eb771f2",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e334c8960e7a",
+      "as": "Guerra Civil de 1891"
+     },
+     {
+      "role": "durante",
+      "entity": "e_dd7daad51524",
+      "as": "gobierno de José Manuel Balmaceda"
+     }
+    ],
+    "time": {
+     "value": "1891",
+     "kind": "year",
+     "start": "1891-01-01",
+     "end": "1891-12-31",
+     "explicit": true
+    },
+    "stem": "El Partido Radical (1858-1938)",
+    "title": "El Partido Radical (1858-1938)",
+    "part": "cronologia",
+    "unit": 28,
+    "char_start": 1200,
+    "char_end": 1377,
+    "sentence": "1891\nEstalla la guerra civil durante el gobierno de José Manuel Balmaceda, se dividen las facciones del liberalismo y el radicalismo, y se pone fin a la primera Alianza Liberal.",
+    "level": 0
+   }
+  },
+  {
+   "n": 6,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_455120105ab6",
+    "s_edebcd962d01"
+   ],
+   "notation": "desatarse {sujeto: Guerra Civil de 1891}, 1891",
+   "sources": [
+    "Fanor Velasco Salamó (1843-1907)",
+    "Revista de Artes y Letras (1884-1890)"
+   ],
+   "sentences": [
+    "En 1887, fue nombrado subsecretario del Ministerio de Relaciones Exteriores, Culto y Colonización, cargo en el que trabajó cuando se desató la Guerra Civil de 1891.",
+    "1891\nFinaliza el mandato de José Manuel Balmaceda y se desata la Revolución de 1891."
+   ],
+   "statement": {
+    "id": "s_455120105ab6",
+    "tier": "periodo",
+    "predicate": "desatarse",
+    "predicate_text": "se desató",
+    "canonical": "p_1beeb95c9c84",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e334c8960e7a",
+      "as": "Guerra Civil de 1891"
+     }
+    ],
+    "time": {
+     "value": "1891",
+     "kind": "year",
+     "start": "1891-01-01",
+     "end": "1891-12-31",
+     "explicit": true
+    },
+    "stem": "Fanor Velasco Salamó (1843-1907)",
+    "title": "Fanor Velasco Salamó (1843-1907)",
+    "part": "presentacion",
+    "unit": 20,
+    "char_start": 3674,
+    "char_end": 3838,
+    "sentence": "En 1887, fue nombrado subsecretario del Ministerio de Relaciones Exteriores, Culto y Colonización, cargo en el que trabajó cuando se desató la Guerra Civil de 1891.",
+    "level": 0
+   }
+  },
+  {
+   "n": 7,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_b085278316a6"
+   ],
+   "notation": "estallar tras la sublevación {sujeto: Guerra Civil de 1891, de: Armada}, 1891",
+   "sources": [
+    "José Manuel Balmaceda (1840-1891)"
+   ],
+   "sentences": [
+    "1891\nEstalla la revolución, luego de la sublevación de la Armada"
+   ],
+   "statement": {
+    "id": "s_b085278316a6",
+    "tier": "periodo",
+    "predicate": "estallar tras la sublevación",
+    "predicate_text": "Estalla la revolución, luego de la sublevación",
+    "canonical": "p_01777eb771f2",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e334c8960e7a",
+      "as": "Guerra Civil de 1891"
+     },
+     {
+      "role": "de",
+      "entity": "e_89f68eb34315",
+      "as": "Escuadra"
+     }
+    ],
+    "time": {
+     "value": "1891",
+     "kind": "year",
+     "start": "1891-01-01",
+     "end": "1891-12-31",
+     "explicit": true
+    },
+    "stem": "José Manuel Balmaceda (1840-1891)",
+    "title": "José Manuel Balmaceda (1840-1891)",
+    "part": "cronologia",
+    "unit": 39,
+    "char_start": 1462,
+    "char_end": 1526,
+    "sentence": "1891\nEstalla la revolución, luego de la sublevación de la Armada",
+    "level": 0
+   }
+  },
+  {
+   "n": 8,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_602c7018ba07"
+   ],
+   "notation": "producir {sujeto: Guerra Civil de 1891, objeto: «menor cantidad de documentos»}, 1891",
+   "sources": [
+    "La novela histórica en Chile (1840-1940)"
+   ],
+   "sentences": [
+    "Por su parte, menor cantidad de documentos produjo la revolución de 1891."
+   ],
+   "statement": {
+    "id": "s_602c7018ba07",
+    "tier": "periodo",
+    "predicate": "producir",
+    "predicate_text": "produjo",
+    "canonical": "p_be08bcede508",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e334c8960e7a",
+      "as": "revolución de 1891"
+     },
+     {
+      "role": "objeto",
+      "literal": "menor cantidad de documentos"
+     }
+    ],
+    "time": {
+     "value": "1891",
+     "kind": "year",
+     "start": "1891-01-01",
+     "end": "1891-12-31",
+     "explicit": false
+    },
+    "stem": "La novela histórica en Chile (1840-1940)",
+    "title": "La novela histórica en Chile (1840-1940)",
+    "part": "presentacion",
+    "unit": 6,
+    "char_start": 1376,
+    "char_end": 1449,
+    "sentence": "Por su parte, menor cantidad de documentos produjo la revolución de 1891.",
+    "level": 0
+   }
+  },
+  {
+   "n": 9,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_08a7c36b3846"
+   ],
+   "notation": "desencadenar {sujeto: «defender las prerrogativas presidenciales», a: «otros factores políticos y económicos», objeto: Guerra Civil de 1891}, 1891",
+   "sources": [
+    "Los liberales en el siglo XIX"
+   ],
+   "sentences": [
+    "Si bien José Manuel Balmaceda fue elegido presidente con el apoyo de los liberales su gobierno se caracterizó por defender las prerrogativas presidenciales, lo cual, sumado a otros factores políticos y económicos, desencadenó la Guerra Civil de 1891 y con ella el fin de la denominada República Liberal."
+   ],
+   "statement": {
+    "id": "s_08a7c36b3846",
+    "tier": "periodo",
+    "predicate": "desencadenar",
+    "predicate_text": "desencadenó",
+    "canonical": "p_787bbaea75c2",
+    "args": [
+     {
+      "role": "sujeto",
+      "literal": "defender las prerrogativas presidenciales"
+     },
+     {
+      "role": "a",
+      "literal": "otros factores políticos y económicos"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_e334c8960e7a",
+      "as": "Guerra Civil de 1891"
+     }
+    ],
+    "time": {
+     "value": "1891",
+     "kind": "year",
+     "start": "1891-01-01",
+     "end": "1891-12-31",
+     "explicit": false
+    },
+    "stem": "Los liberales en el siglo XIX",
+    "title": "Los liberales en el siglo XIX",
+    "part": "presentacion",
+    "unit": 17,
+    "char_start": 3603,
+    "char_end": 3906,
+    "sentence": "Si bien José Manuel Balmaceda fue elegido presidente con el apoyo de los liberales su gobierno se caracterizó por defender las prerrogativas presidenciales, lo cual, sumado a otros factores políticos y económicos, desencadenó la Guerra Civil de 1891 y con ella el fin de la denominada República Liberal.",
+    "level": 0
+   }
+  },
+  {
+   "n": 10,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_bc9a2ad26058"
+   ],
+   "notation": "derivar {sujeto: gobierno de José Manuel Balmaceda, en: Guerra Civil de 1891}, 1891",
+   "sources": [
+    "Román Vial y Ureta (1833-1896)"
+   ],
+   "sentences": [
+    "La tardanza de tres años en la publicación de ese segundo tomo se debió a problemas con la demanda de la imprenta y también a la crisis política durante el gobierno de José Manuel Balmaceda (1840-1891) que derivó en la guerra civil de 1891."
+   ],
+   "statement": {
+    "id": "s_bc9a2ad26058",
+    "tier": "periodo",
+    "predicate": "derivar",
+    "predicate_text": "derivó",
+    "canonical": "p_d81af6fe9f4c",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_dd7daad51524",
+      "as": "gobierno de José Manuel Balmaceda"
+     },
+     {
+      "role": "en",
+      "entity": "e_e334c8960e7a",
+      "as": "guerra civil de 1891"
+     }
+    ],
+    "time": {
+     "value": "1891",
+     "kind": "year",
+     "start": "1891-01-01",
+     "end": "1891-12-31",
+     "explicit": true
+    },
+    "stem": "Román Vial y Ureta (1833-1896)",
+    "title": "Román Vial y Ureta (1833-1896)",
+    "part": "presentacion",
+    "unit": 11,
+    "char_start": 2533,
+    "char_end": 2773,
+    "sentence": "La tardanza de tres años en la publicación de ese segundo tomo se debió a problemas con la demanda de la imprenta y también a la crisis política durante el gobierno de José Manuel Balmaceda (1840-1891) que derivó en la guerra civil de 1891.",
+    "level": 0
+   }
+  },
+  {
+   "n": 11,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_d99c3908af29"
+   ],
+   "notation": "generar {sujeto: Guerra Civil de 1891, objeto: «múltiples críticas», contra: «la oligarquía»}, 1893",
+   "sources": [
+    "La prensa satírica durante la Guerra Civil de 1891"
+   ],
+   "sentences": [
+    "1893\nEl triunfo de la postura parlamentarista en la Guerra Civil de 1891 genera múltiples críticas contra la oligarquía, lo que conduce a una gradual revaloración del gobierno de José Manuel Balmaceda en la prensa popular."
+   ],
+   "statement": {
+    "id": "s_d99c3908af29",
+    "tier": "periodo",
+    "predicate": "generar",
+    "predicate_text": "genera múltiples críticas",
+    "canonical": "p_d458b7543e5d",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e334c8960e7a",
+      "as": "Guerra Civil de 1891"
+     },
+     {
+      "role": "objeto",
+      "literal": "múltiples críticas"
+     },
+     {
+      "role": "contra",
+      "literal": "la oligarquía"
+     }
+    ],
+    "time": {
+     "value": "1893",
+     "kind": "year",
+     "start": "1893-01-01",
+     "end": "1893-12-31",
+     "explicit": true
+    },
+    "stem": "La prensa satírica durante la Guerra Civil de 1891",
+    "title": "La prensa satírica durante la Guerra Civil de 1891",
+    "part": "cronologia",
+    "unit": 30,
+    "char_start": 2085,
+    "char_end": 2307,
+    "sentence": "1893\nEl triunfo de la postura parlamentarista en la Guerra Civil de 1891 genera múltiples críticas contra la oligarquía, lo que conduce a una gradual revaloración del gobierno de José Manuel Balmaceda en la prensa popular.",
+    "level": 0
+   }
+  },
+  {
+   "n": 12,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_a6f611317b87"
+   ],
+   "notation": "polarizar {sujeto: «un conjunto de reformas liberales», objeto: «la elite nacional», hasta: Guerra Civil de 1891}, 1876–1891",
+   "sources": [
+    "Partidos políticos chilenos del siglo XIX"
+   ],
+   "sentences": [
+    "Los posteriores gobiernos de Aníbal Pinto, Domingo Santa María y José Manuel Balmaceda, llevaron a cabo un conjunto de reformas liberales que, junto con permitir el desarrollo de las libertades públicas, polarizaron a la elite nacional hasta sumirla en la tragedia de la Guerra Civil de 1891."
+   ],
+   "statement": {
+    "id": "s_a6f611317b87",
+    "tier": "periodo",
+    "predicate": "polarizar",
+    "predicate_text": "polarizaron",
+    "canonical": "p_a57ab78ff033",
+    "args": [
+     {
+      "role": "sujeto",
+      "literal": "un conjunto de reformas liberales"
+     },
+     {
+      "role": "objeto",
+      "literal": "la elite nacional"
+     },
+     {
+      "role": "hasta",
+      "entity": "e_e334c8960e7a",
+      "as": "Guerra Civil de 1891"
+     }
+    ],
+    "time": {
+     "value": "1876/1891",
+     "kind": "period",
+     "start": "1876-01-01",
+     "end": "1891-12-31",
+     "explicit": false
+    },
+    "stem": "Partidos políticos chilenos del siglo XIX",
+    "title": "Partidos políticos chilenos del siglo XIX",
+    "part": "presentacion",
+    "unit": 13,
+    "char_start": 2776,
+    "char_end": 3068,
+    "sentence": "Los posteriores gobiernos de Aníbal Pinto, Domingo Santa María y José Manuel Balmaceda, llevaron a cabo un conjunto de reformas liberales que, junto con permitir el desarrollo de las libertades públicas, polarizaron a la elite nacional hasta sumirla en la tragedia de la Guerra Civil de 1891.",
+    "level": 1
+   }
+  },
+  {
+   "n": 13,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_0d8475dc34b1"
+   ],
+   "notation": "representar {sujeto: Vicente Grez, objeto: Taltal, hasta: Guerra Civil de 1891}, 1885–1891",
+   "sources": [
+    "Vicente Grez (1847-1909)"
+   ],
+   "sentences": [
+    "Sin embargo, esto no le impidió dedicarse también a otros quehaceres, entre ellos un cargo funcionario en la Dirección General de Correos y diputado suplente por Arauco (1882-1885) y por Taltal (1885-1888), departamento que seguiría representando hasta la revolución de 1891, año en que se desempeñaba como segundo vicepresidente de la Cámara de Diputados."
+   ],
+   "statement": {
+    "id": "s_0d8475dc34b1",
+    "tier": "periodo",
+    "predicate": "representar",
+    "predicate_text": "seguiría representando",
+    "canonical": "p_3e9efd36cd95",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_6ba9ae1d2e75",
+      "as": "Vicente Grez"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_ecbf8dacdb3f",
+      "as": "Taltal"
+     },
+     {
+      "role": "hasta",
+      "entity": "e_e334c8960e7a",
+      "as": "revolución de 1891"
+     }
+    ],
+    "time": {
+     "value": "1885/1891",
+     "kind": "period",
+     "start": "1885-01-01",
+     "end": "1891-12-31",
+     "explicit": false
+    },
+    "stem": "Vicente Grez (1847-1909)",
+    "title": "Vicente Grez (1847-1909)",
+    "part": "presentacion",
+    "unit": 4,
+    "char_start": 818,
+    "char_end": 1174,
+    "sentence": "Sin embargo, esto no le impidió dedicarse también a otros quehaceres, entre ellos un cargo funcionario en la Dirección General de Correos y diputado suplente por Arauco (1882-1885) y por Taltal (1885-1888), departamento que seguiría representando hasta la revolución de 1891, año en que se desempeñaba como segundo vicepresidente de la Cámara de Diputados.",
+    "level": 1
+   }
+  },
+  {
+   "n": 14,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_1e7d595590da"
+   ],
+   "notation": "dar comienzo {sujeto: Armada, a: Guerra Civil de 1891}, 7 ene 1891",
+   "sources": [
+    "José Manuel Balmaceda (1840-1891)"
+   ],
+   "sentences": [
+    "El 7 de enero de 1891, la Escuadra, apoyada por las fuerzas congresistas, se sublevó, dando comienzo a la guerra civil."
+   ],
+   "statement": {
+    "id": "s_1e7d595590da",
+    "tier": "periodo",
+    "predicate": "dar comienzo",
+    "predicate_text": "dando comienzo a",
+    "canonical": "p_57fa8183d7e0",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_89f68eb34315",
+      "as": "Escuadra"
+     },
+     {
+      "role": "a",
+      "entity": "e_e334c8960e7a",
+      "as": "Guerra Civil de 1891"
+     }
+    ],
+    "time": {
+     "value": "1891-01-07",
+     "kind": "date",
+     "start": "1891-01-07",
+     "end": "1891-01-07",
+     "explicit": true
+    },
+    "stem": "José Manuel Balmaceda (1840-1891)",
+    "title": "José Manuel Balmaceda (1840-1891)",
+    "part": "presentacion",
+    "unit": 18,
+    "char_start": 2795,
+    "char_end": 2914,
+    "sentence": "El 7 de enero de 1891, la Escuadra, apoyada por las fuerzas congresistas, se sublevó, dando comienzo a la guerra civil.",
+    "level": 1
+   }
+  },
+  {
+   "n": 15,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_b1ad8d8ca01c"
+   ],
+   "notation": "ocurrir {sujeto: Batalla de Concón, de: Guerra Civil de 1891}, 22 ago 1891",
+   "sources": [
+    "La Guerra Civil de 1891"
+   ],
+   "sentences": [
+    "1891\n22 de agosto. Batalla de Concón de la Guerra Civil"
+   ],
+   "statement": {
+    "id": "s_b1ad8d8ca01c",
+    "tier": "periodo",
+    "predicate": "ocurrir",
+    "predicate_text": "",
+    "canonical": "p_93aaffb160b8",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_366d23bc9ebc",
+      "as": "Batalla de Concón"
+     },
+     {
+      "role": "de",
+      "entity": "e_e334c8960e7a",
+      "as": "Guerra Civil de 1891"
+     }
+    ],
+    "time": {
+     "value": "1891-08-22",
+     "kind": "date",
+     "start": "1891-08-22",
+     "end": "1891-08-22",
+     "explicit": true
+    },
+    "stem": "La Guerra Civil de 1891",
+    "title": "La Guerra Civil de 1891",
+    "part": "cronologia",
+    "unit": 32,
+    "char_start": 1141,
+    "char_end": 1196,
+    "sentence": "1891\n22 de agosto. Batalla de Concón de la Guerra Civil",
+    "level": 1
+   }
+  },
+  {
+   "n": 16,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_59c9a2cb155d"
+   ],
+   "notation": "ocurrir {sujeto: Batalla de Placilla, de: Guerra Civil de 1891}, 28 ago 1891",
+   "sources": [
+    "La Guerra Civil de 1891"
+   ],
+   "sentences": [
+    "1891\n28 de agosto. Batalla de Placilla de la Guerra Civil"
+   ],
+   "statement": {
+    "id": "s_59c9a2cb155d",
+    "tier": "periodo",
+    "predicate": "ocurrir",
+    "predicate_text": "",
+    "canonical": "p_93aaffb160b8",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_b7d88299f22b",
+      "as": "Batalla de Placilla"
+     },
+     {
+      "role": "de",
+      "entity": "e_e334c8960e7a",
+      "as": "Guerra Civil de 1891"
+     }
+    ],
+    "time": {
+     "value": "1891-08-28",
+     "kind": "date",
+     "start": "1891-08-28",
+     "end": "1891-08-28",
+     "explicit": true
+    },
+    "stem": "La Guerra Civil de 1891",
+    "title": "La Guerra Civil de 1891",
+    "part": "cronologia",
+    "unit": 29,
+    "char_start": 876,
+    "char_end": 933,
+    "sentence": "1891\n28 de agosto. Batalla de Placilla de la Guerra Civil",
+    "level": 1
+   }
+  },
+  {
+   "n": 17,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_d2559e79b252"
+   ],
+   "notation": "involucrarse {sujeto: Augusto Orrego Luco, en: Guerra Civil de 1891, desde el lado de: «el parlamento»}, 1891",
+   "sources": [
+    "Augusto Orrego Luco (1848-1930)"
+   ],
+   "sentences": [
+    "Estuvo involucrado en la discusión en torno a la separación del Estado y la Iglesia en la década de 1880 y se involucró desde el lado del parlamento en la Guerra Civil de 1891."
+   ],
+   "statement": {
+    "id": "s_d2559e79b252",
+    "tier": "periodo",
+    "predicate": "involucrarse",
+    "predicate_text": "se involucró",
+    "canonical": "p_d1acb7f66f5b",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_d82509760569",
+      "as": "Augusto Orrego Luco"
+     },
+     {
+      "role": "en",
+      "entity": "e_e334c8960e7a",
+      "as": "Guerra Civil de 1891"
+     },
+     {
+      "role": "desde el lado de",
+      "literal": "el parlamento"
+     }
+    ],
+    "time": {
+     "value": "1891",
+     "kind": "year",
+     "start": "1891-01-01",
+     "end": "1891-12-31",
+     "explicit": true
+    },
+    "stem": "Augusto Orrego Luco (1848-1930)",
+    "title": "Augusto Orrego Luco (1848-1930)",
+    "part": "presentacion",
+    "unit": 12,
+    "char_start": 3437,
+    "char_end": 3613,
+    "sentence": "Estuvo involucrado en la discusión en torno a la separación del Estado y la Iglesia en la década de 1880 y se involucró desde el lado del parlamento en la Guerra Civil de 1891.",
+    "level": 1
+   }
+  },
+  {
+   "n": 18,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_de7d5339d635"
+   ],
+   "notation": "atacar {sujeto: «una turba», objeto: «la casa», de: Pedro Pablo Figueroa, en medio de: Guerra Civil de 1891}, 1891",
+   "sources": [
+    "Diccionarios Biográficos e Históricos"
+   ],
+   "sentences": [
+    "En 1891, en medio de la guerra civil, una turba atacó la casa de Figueroa y fue destruida la tercera versión."
+   ],
+   "statement": {
+    "id": "s_de7d5339d635",
+    "tier": "periodo",
+    "predicate": "atacar",
+    "predicate_text": "atacó",
+    "canonical": "p_5f71dd8824ff",
+    "args": [
+     {
+      "role": "sujeto",
+      "literal": "una turba"
+     },
+     {
+      "role": "objeto",
+      "literal": "la casa"
+     },
+     {
+      "role": "de",
+      "entity": "e_7788ce7ec894",
+      "as": "Pedro Pablo Figueroa"
+     },
+     {
+      "role": "en medio de",
+      "entity": "e_e334c8960e7a",
+      "as": "guerra civil de 1891"
+     }
+    ],
+    "time": {
+     "value": "1891",
+     "kind": "year",
+     "start": "1891-01-01",
+     "end": "1891-12-31",
+     "explicit": true
+    },
+    "stem": "Diccionarios Biográficos e Históricos",
+    "title": "Diccionarios Biográficos e Históricos",
+    "part": "presentacion",
+    "unit": 8,
+    "char_start": 1670,
+    "char_end": 1779,
+    "sentence": "En 1891, en medio de la guerra civil, una turba atacó la casa de Figueroa y fue destruida la tercera versión.",
+    "level": 1
+   }
+  },
+  {
+   "n": 19,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_164c5291f5a9"
+   ],
+   "notation": "decantar en {sujeto: «los mecanismos de intervención electoral y la obstrucción de proyectos de ley», objeto: Guerra Civil de 1891}, 1891",
+   "sources": [
+    "El Congreso Nacional de Chile (1811-1925)"
+   ],
+   "sentences": [
+    "Hacia fines del siglo XIX las tensiones entre el Congreso y el presidente José Manuel Balmaceda (1840-1891) se agravaron, debido a los mecanismos de intervención electoral y la obstrucción de proyectos de ley que decantaron en la guerra civil de 1891."
+   ],
+   "statement": {
+    "id": "s_164c5291f5a9",
+    "tier": "periodo",
+    "predicate": "decantar en",
+    "predicate_text": "decantaron en la guerra civil de 1891",
+    "canonical": "p_a2e14647f983",
+    "args": [
+     {
+      "role": "sujeto",
+      "literal": "los mecanismos de intervención electoral y la obstrucción de proyectos de ley"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_e334c8960e7a",
+      "as": "guerra civil de 1891"
+     }
+    ],
+    "time": {
+     "value": "1891",
+     "kind": "year",
+     "start": "1891-01-01",
+     "end": "1891-12-31",
+     "explicit": false
+    },
+    "stem": "El Congreso Nacional de Chile (1811-1925)",
+    "title": "El Congreso Nacional de Chile (1811-1925)",
+    "part": "presentacion",
+    "unit": 13,
+    "char_start": 2621,
+    "char_end": 2872,
+    "sentence": "Hacia fines del siglo XIX las tensiones entre el Congreso y el presidente José Manuel Balmaceda (1840-1891) se agravaron, debido a los mecanismos de intervención electoral y la obstrucción de proyectos de ley que decantaron en la guerra civil de 1891.",
+    "level": 1
+   }
+  },
+  {
+   "n": 20,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_69a09944dd42"
+   ],
+   "notation": "iniciar {sujeto: Guerra Civil de 1891, objeto: período parlamentario}, 1891",
+   "sources": [
+    "El Partido Conservador (1823-1921)"
+   ],
+   "sentences": [
+    "1891\nEstalla la guerra civil en contra del presidente José Manuel Balmaceda, iniciando la denominada \"república parlamentaria\""
+   ],
+   "statement": {
+    "id": "s_69a09944dd42",
+    "tier": "periodo",
+    "predicate": "iniciar",
+    "predicate_text": "iniciando",
+    "canonical": "p_931e78502f18",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e334c8960e7a",
+      "as": "guerra civil de 1891"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_9969fb4f2f45",
+      "as": "república parlamentarista"
+     }
+    ],
+    "time": {
+     "value": "1891",
+     "kind": "year",
+     "start": "1891-01-01",
+     "end": "1891-12-31",
+     "explicit": true
+    },
+    "stem": "El Partido Conservador (1823-1921)",
+    "title": "El Partido Conservador (1823-1921)",
+    "part": "cronologia",
+    "unit": 31,
+    "char_start": 2024,
+    "char_end": 2150,
+    "sentence": "1891\nEstalla la guerra civil en contra del presidente José Manuel Balmaceda, iniciando la denominada \"república parlamentaria\"",
+    "level": 1
+   }
+  },
+  {
+   "n": 21,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_978499dca226"
+   ],
+   "notation": "marcar el fin {sujeto: Guerra Civil de 1891, de: José Manuel Balmaceda}, 1891",
+   "sources": [
+    "El Partido Liberal (1849-1966)"
+   ],
+   "sentences": [
+    "Esto último se tradujo en una pugna constante entre el poder ejecutivo y legislativo, lo que desembocó en la Guerra Civil de 1891, proceso que marcó el fin del gobierno de José Manuel Balmaceda, de la república liberal y la llegada del Parlamentarismo."
+   ],
+   "statement": {
+    "id": "s_978499dca226",
+    "tier": "periodo",
+    "predicate": "marcar el fin",
+    "predicate_text": "marcó el fin",
+    "canonical": "p_a18c117091c1",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e334c8960e7a",
+      "as": "Guerra Civil de 1891"
+     },
+     {
+      "role": "de",
+      "entity": "e_cfb65a64d272",
+      "as": "José Manuel Balmaceda"
+     }
+    ],
+    "time": {
+     "value": "1891",
+     "kind": "year",
+     "start": "1891-01-01",
+     "end": "1891-12-31",
+     "explicit": true
+    },
+    "stem": "El Partido Liberal (1849-1966)",
+    "title": "El Partido Liberal (1849-1966)",
+    "part": "presentacion",
+    "unit": 16,
+    "char_start": 3211,
+    "char_end": 3463,
+    "sentence": "Esto último se tradujo en una pugna constante entre el poder ejecutivo y legislativo, lo que desembocó en la Guerra Civil de 1891, proceso que marcó el fin del gobierno de José Manuel Balmaceda, de la república liberal y la llegada del Parlamentarismo.",
+    "level": 1
+   }
+  },
+  {
+   "n": 22,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_d6edc8741d73"
+   ],
+   "notation": "marcar la llegada {sujeto: Guerra Civil de 1891, de: período parlamentario}, 1891",
+   "sources": [
+    "El Partido Liberal (1849-1966)"
+   ],
+   "sentences": [
+    "Esto último se tradujo en una pugna constante entre el poder ejecutivo y legislativo, lo que desembocó en la Guerra Civil de 1891, proceso que marcó el fin del gobierno de José Manuel Balmaceda, de la república liberal y la llegada del Parlamentarismo."
+   ],
+   "statement": {
+    "id": "s_d6edc8741d73",
+    "tier": "periodo",
+    "predicate": "marcar la llegada",
+    "predicate_text": "marcó la llegada",
+    "canonical": "p_5494c82a833d",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e334c8960e7a",
+      "as": "Guerra Civil de 1891"
+     },
+     {
+      "role": "de",
+      "entity": "e_9969fb4f2f45",
+      "as": "Parlamentarismo"
+     }
+    ],
+    "time": {
+     "value": "1891",
+     "kind": "year",
+     "start": "1891-01-01",
+     "end": "1891-12-31",
+     "explicit": true
+    },
+    "stem": "El Partido Liberal (1849-1966)",
+    "title": "El Partido Liberal (1849-1966)",
+    "part": "presentacion",
+    "unit": 16,
+    "char_start": 3211,
+    "char_end": 3463,
+    "sentence": "Esto último se tradujo en una pugna constante entre el poder ejecutivo y legislativo, lo que desembocó en la Guerra Civil de 1891, proceso que marcó el fin del gobierno de José Manuel Balmaceda, de la república liberal y la llegada del Parlamentarismo.",
+    "level": 1
+   }
+  },
+  {
+   "n": 23,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_ea6515d092bb"
+   ],
+   "notation": "marcar el fin {sujeto: Guerra Civil de 1891, de: República Liberal}, 1891",
+   "sources": [
+    "El Partido Liberal (1849-1966)"
+   ],
+   "sentences": [
+    "Esto último se tradujo en una pugna constante entre el poder ejecutivo y legislativo, lo que desembocó en la Guerra Civil de 1891, proceso que marcó el fin del gobierno de José Manuel Balmaceda, de la república liberal y la llegada del Parlamentarismo."
+   ],
+   "statement": {
+    "id": "s_ea6515d092bb",
+    "tier": "periodo",
+    "predicate": "marcar el fin",
+    "predicate_text": "marcó el fin",
+    "canonical": "p_a18c117091c1",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e334c8960e7a",
+      "as": "Guerra Civil de 1891"
+     },
+     {
+      "role": "de",
+      "entity": "e_8c990648712d",
+      "as": "República Liberal"
+     }
+    ],
+    "time": {
+     "value": "1891",
+     "kind": "year",
+     "start": "1891-01-01",
+     "end": "1891-12-31",
+     "explicit": true
+    },
+    "stem": "El Partido Liberal (1849-1966)",
+    "title": "El Partido Liberal (1849-1966)",
+    "part": "presentacion",
+    "unit": 16,
+    "char_start": 3211,
+    "char_end": 3463,
+    "sentence": "Esto último se tradujo en una pugna constante entre el poder ejecutivo y legislativo, lo que desembocó en la Guerra Civil de 1891, proceso que marcó el fin del gobierno de José Manuel Balmaceda, de la república liberal y la llegada del Parlamentarismo.",
+    "level": 1
+   }
+  },
+  {
+   "n": 24,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_b51727a0d1d9"
+   ],
+   "notation": "terminar con el triunfo {sujeto: Guerra Civil de 1891, de: Congreso Nacional, sobre: José Manuel Balmaceda}, 1891",
+   "sources": [
+    "Elecciones, sufragio y democracia en Chile (1810-2012)"
+   ],
+   "sentences": [
+    "1891\nGuerra civil termina con el triunfo del Congreso sobre el presidente Balmaceda. Se instaura un régimen parlamentario de gobierno"
+   ],
+   "statement": {
+    "id": "s_b51727a0d1d9",
+    "tier": "periodo",
+    "predicate": "terminar con el triunfo",
+    "predicate_text": "termina con",
+    "canonical": "p_13cfd60b91e8",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e334c8960e7a",
+      "as": "revolución de 1891"
+     },
+     {
+      "role": "de",
+      "entity": "e_8dbe30fe6339",
+      "as": "Congreso Nacional"
+     },
+     {
+      "role": "sobre",
+      "entity": "e_cfb65a64d272",
+      "as": "Balmaceda"
+     }
+    ],
+    "time": {
+     "value": "1891",
+     "kind": "year",
+     "start": "1891-01-01",
+     "end": "1891-12-31",
+     "explicit": true
+    },
+    "stem": "Elecciones, sufragio y democracia en Chile (1810-2012)",
+    "title": "Elecciones, sufragio y democracia en Chile (1810-2012)",
+    "part": "cronologia",
+    "unit": 34,
+    "char_start": 879,
+    "char_end": 1012,
+    "sentence": "1891\nGuerra civil termina con el triunfo del Congreso sobre el presidente Balmaceda. Se instaura un régimen parlamentario de gobierno",
+    "level": 1
+   }
+  },
+  {
+   "n": 25,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_0efe5d5864c9"
+   ],
+   "notation": "ser tesorero {sujeto: Emiliano Figueroa, de: «la campaña balmacedista», durante: Guerra Civil de 1891}, 1891",
+   "sources": [
+    "Emiliano Figueroa Larraín (1866-1931)"
+   ],
+   "sentences": [
+    "1891\nSe desempeña como tesorero de la campaña balmacedista durante la Guerra Civil."
+   ],
+   "statement": {
+    "id": "s_0efe5d5864c9",
+    "tier": "periodo",
+    "predicate": "ser tesorero",
+    "predicate_text": "Se desempeña como tesorero",
+    "canonical": "p_84124ea7beb2",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_7be42eacfeb7",
+      "as": "Emiliano Figueroa Larraín"
+     },
+     {
+      "role": "de",
+      "literal": "la campaña balmacedista"
+     },
+     {
+      "role": "durante",
+      "entity": "e_e334c8960e7a",
+      "as": "Guerra Civil de 1891"
+     }
+    ],
+    "time": {
+     "value": "1891",
+     "kind": "year",
+     "start": "1891-01-01",
+     "end": "1891-12-31",
+     "explicit": true
+    },
+    "stem": "Emiliano Figueroa Larraín (1866-1931)",
+    "title": "Emiliano Figueroa Larraín (1866-1931)",
+    "part": "cronologia",
+    "unit": 23,
+    "char_start": 166,
+    "char_end": 249,
+    "sentence": "1891\nSe desempeña como tesorero de la campaña balmacedista durante la Guerra Civil.",
+    "level": 1
+   }
+  },
+  {
+   "n": 26,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_68e789c9117c"
+   ],
+   "notation": "consagrar {sujeto: «Su actividad», durante: Guerra Civil de 1891, objeto: «su carrera política»}, 1891",
+   "sources": [
+    "Ismael Valdés Vergara (1853-1916)"
+   ],
+   "sentences": [
+    "Su actividad durante la guerra civil consagró su carrera política y le propició un lugar de relevancia al interior de su partido, siendo electo como diputado por Santiago para el periodo 1903-1906 -aunque no logró ejercer-, Ministro de Obras Públicas, Industria y Ferrocarriles (1910-1911) y alcalde de Santiago (1913-1915), cargo al que renunció en 1914, pero quedó vacante en 1915."
+   ],
+   "statement": {
+    "id": "s_68e789c9117c",
+    "tier": "periodo",
+    "predicate": "consagrar",
+    "predicate_text": "consagró",
+    "canonical": "p_7d5e5d6f0bbd",
+    "args": [
+     {
+      "role": "sujeto",
+      "literal": "Su actividad"
+     },
+     {
+      "role": "durante",
+      "entity": "e_e334c8960e7a",
+      "as": "Guerra Civil de 1891"
+     },
+     {
+      "role": "objeto",
+      "literal": "su carrera política"
+     }
+    ],
+    "time": {
+     "value": "1891",
+     "kind": "year",
+     "start": "1891-01-01",
+     "end": "1891-12-31",
+     "explicit": false
+    },
+    "stem": "Ismael Valdés Vergara (1853-1916)",
+    "title": "Ismael Valdés Vergara (1853-1916)",
+    "part": "presentacion",
+    "unit": 15,
+    "char_start": 2985,
+    "char_end": 3368,
+    "sentence": "Su actividad durante la guerra civil consagró su carrera política y le propició un lugar de relevancia al interior de su partido, siendo electo como diputado por Santiago para el periodo 1903-1906 -aunque no logró ejercer-, Ministro de Obras Públicas, Industria y Ferrocarriles (1910-1911) y alcalde de Santiago (1913-1915), cargo al que renunció en 1914, pero quedó vacante en 1915.",
+    "level": 1
+   }
+  },
+  {
+   "n": 27,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_b1acd5c1c1f5"
+   ],
+   "notation": "propiciar {sujeto: «Su actividad», durante: Guerra Civil de 1891, objeto: «un lugar de relevancia», en: Partido Liberal}, 1891",
+   "sources": [
+    "Ismael Valdés Vergara (1853-1916)"
+   ],
+   "sentences": [
+    "Su actividad durante la guerra civil consagró su carrera política y le propició un lugar de relevancia al interior de su partido, siendo electo como diputado por Santiago para el periodo 1903-1906 -aunque no logró ejercer-, Ministro de Obras Públicas, Industria y Ferrocarriles (1910-1911) y alcalde de Santiago (1913-1915), cargo al que renunció en 1914, pero quedó vacante en 1915."
+   ],
+   "statement": {
+    "id": "s_b1acd5c1c1f5",
+    "tier": "periodo",
+    "predicate": "propiciar",
+    "predicate_text": "propició",
+    "canonical": "p_39bc8cf7fa2d",
+    "args": [
+     {
+      "role": "sujeto",
+      "literal": "Su actividad"
+     },
+     {
+      "role": "durante",
+      "entity": "e_e334c8960e7a",
+      "as": "Guerra Civil de 1891"
+     },
+     {
+      "role": "objeto",
+      "literal": "un lugar de relevancia"
+     },
+     {
+      "role": "en",
+      "entity": "e_443e0ea59c81",
+      "as": "Partido Liberal"
+     }
+    ],
+    "time": {
+     "value": "1891",
+     "kind": "year",
+     "start": "1891-01-01",
+     "end": "1891-12-31",
+     "explicit": false
+    },
+    "stem": "Ismael Valdés Vergara (1853-1916)",
+    "title": "Ismael Valdés Vergara (1853-1916)",
+    "part": "presentacion",
+    "unit": 15,
+    "char_start": 2985,
+    "char_end": 3368,
+    "sentence": "Su actividad durante la guerra civil consagró su carrera política y le propició un lugar de relevancia al interior de su partido, siendo electo como diputado por Santiago para el periodo 1903-1906 -aunque no logró ejercer-, Ministro de Obras Públicas, Industria y Ferrocarriles (1910-1911) y alcalde de Santiago (1913-1915), cargo al que renunció en 1914, pero quedó vacante en 1915.",
+    "level": 1
+   }
+  },
+  {
+   "n": 28,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_fa74fa566671"
+   ],
+   "notation": "participar {sujeto: Jorge Montt, en: Guerra Civil de 1891}, 1891",
+   "sources": [
+    "Jorge Montt Álvarez (1845-1922)"
+   ],
+   "sentences": [
+    "Es más, su vinculación al mundo político derivó de su activa participación en la Guerra Civil de 1891, ocasión donde demostró sus excepcionales dotes de carácter y energía."
+   ],
+   "statement": {
+    "id": "s_fa74fa566671",
+    "tier": "periodo",
+    "predicate": "participar",
+    "predicate_text": "su activa participación en",
+    "canonical": "p_0317c965acb6",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_73222855eee8",
+      "as": "Jorge Montt Álvarez"
+     },
+     {
+      "role": "en",
+      "entity": "e_e334c8960e7a",
+      "as": "Guerra Civil de 1891"
+     }
+    ],
+    "time": {
+     "value": "1891",
+     "kind": "year",
+     "start": "1891-01-01",
+     "end": "1891-12-31",
+     "explicit": true
+    },
+    "stem": "Jorge Montt Álvarez (1845-1922)",
+    "title": "Jorge Montt Álvarez (1845-1922)",
+    "part": "presentacion",
+    "unit": 4,
+    "char_start": 376,
+    "char_end": 548,
+    "sentence": "Es más, su vinculación al mundo político derivó de su activa participación en la Guerra Civil de 1891, ocasión donde demostró sus excepcionales dotes de carácter y energía.",
+    "level": 1
+   }
+  },
+  {
+   "n": 29,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_1dab951b40ad"
+   ],
+   "notation": "contribuir {sujeto: Jorge Montt, en: Guerra Civil de 1891}, 1891",
+   "sources": [
+    "Jorge Montt Álvarez (1845-1922)"
+   ],
+   "sentences": [
+    "1891\nContribuye activamente en la Guerra Civil de 1891. Acompañado de los congresistas Ramón Barros Luco y Waldo Silva, zarpa desde Valparaíso rumbo al norte a cargo de la escuadra"
+   ],
+   "statement": {
+    "id": "s_1dab951b40ad",
+    "tier": "periodo",
+    "predicate": "contribuir",
+    "predicate_text": "Contribuye",
+    "canonical": "p_707f6c968c8f",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_73222855eee8",
+      "as": "Jorge Montt Álvarez"
+     },
+     {
+      "role": "en",
+      "entity": "e_e334c8960e7a",
+      "as": "Guerra Civil de 1891"
+     }
+    ],
+    "time": {
+     "value": "1891",
+     "kind": "year",
+     "start": "1891-01-01",
+     "end": "1891-12-31",
+     "explicit": true
+    },
+    "stem": "Jorge Montt Álvarez (1845-1922)",
+    "title": "Jorge Montt Álvarez (1845-1922)",
+    "part": "cronologia",
+    "unit": 38,
+    "char_start": 645,
+    "char_end": 825,
+    "sentence": "1891\nContribuye activamente en la Guerra Civil de 1891. Acompañado de los congresistas Ramón Barros Luco y Waldo Silva, zarpa desde Valparaíso rumbo al norte a cargo de la escuadra",
+    "level": 1
+   }
+  },
+  {
+   "n": 30,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_700efb7a2574"
+   ],
+   "notation": "protagonizar {sujeto: «los comandantes de buques», objeto: Guerra Civil de 1891}, 1891",
+   "sources": [
+    "La Armada de Chile en el siglo XIX"
+   ],
+   "sentences": [
+    "Vinculados a la oposición política y a la comunidad británica, los comandantes de buques se plegaron a la causa del Congreso y protagonizaron la guerra civil de 1891."
+   ],
+   "statement": {
+    "id": "s_700efb7a2574",
+    "tier": "periodo",
+    "predicate": "protagonizar",
+    "predicate_text": "protagonizaron",
+    "canonical": "p_b0d9bf616e16",
+    "args": [
+     {
+      "role": "sujeto",
+      "literal": "los comandantes de buques"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_e334c8960e7a",
+      "as": "guerra civil de 1891"
+     }
+    ],
+    "time": {
+     "value": "1891",
+     "kind": "year",
+     "start": "1891-01-01",
+     "end": "1891-12-31",
+     "explicit": true
+    },
+    "stem": "La Armada de Chile en el siglo XIX",
+    "title": "La Armada de Chile en el siglo XIX",
+    "part": "presentacion",
+    "unit": 22,
+    "char_start": 3325,
+    "char_end": 3491,
+    "sentence": "Vinculados a la oposición política y a la comunidad británica, los comandantes de buques se plegaron a la causa del Congreso y protagonizaron la guerra civil de 1891.",
+    "level": 1
+   }
+  },
+  {
+   "n": 31,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_f85942f9efb2"
+   ],
+   "notation": "iniciar {sujeto: «Sublevación», de: Armada, objeto: Guerra Civil de 1891}, 1891",
+   "sources": [
+    "La Armada de Chile en el siglo XIX"
+   ],
+   "sentences": [
+    "1891\nSublevación de la Escuadra inicia Guerra Civil"
+   ],
+   "statement": {
+    "id": "s_f85942f9efb2",
+    "tier": "periodo",
+    "predicate": "iniciar",
+    "predicate_text": "inicia",
+    "canonical": "p_931e78502f18",
+    "args": [
+     {
+      "role": "sujeto",
+      "literal": "Sublevación"
+     },
+     {
+      "role": "de",
+      "entity": "e_89f68eb34315",
+      "as": "Armada de Chile"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_e334c8960e7a",
+      "as": "guerra civil de 1891"
+     }
+    ],
+    "time": {
+     "value": "1891",
+     "kind": "year",
+     "start": "1891-01-01",
+     "end": "1891-12-31",
+     "explicit": true
+    },
+    "stem": "La Armada de Chile en el siglo XIX",
+    "title": "La Armada de Chile en el siglo XIX",
+    "part": "cronologia",
+    "unit": 46,
+    "char_start": 1470,
+    "char_end": 1521,
+    "sentence": "1891\nSublevación de la Escuadra inicia Guerra Civil",
+    "level": 1
+   }
+  },
+  {
+   "n": 32,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_d384781217bd"
+   ],
+   "notation": "orientarse {sujeto: «la prensa», a: «el ámbito comercial», después de: Guerra Civil de 1891}, 1891",
+   "sources": [
+    "La Publicidad en Chile (1900-1940)"
+   ],
+   "sentences": [
+    "1891\nDespués de la Guerra Civil de 1891, la prensa se orienta principalmente al ámbito comercial"
+   ],
+   "statement": {
+    "id": "s_d384781217bd",
+    "tier": "periodo",
+    "predicate": "orientarse",
+    "predicate_text": "se orienta",
+    "canonical": "p_ada5c2cfbd65",
+    "args": [
+     {
+      "role": "sujeto",
+      "literal": "la prensa"
+     },
+     {
+      "role": "a",
+      "literal": "el ámbito comercial"
+     },
+     {
+      "role": "después de",
+      "entity": "e_e334c8960e7a",
+      "as": "Guerra Civil de 1891"
+     }
+    ],
+    "time": {
+     "value": "1891",
+     "kind": "year",
+     "start": "1891-01-01",
+     "end": "1891-12-31",
+     "explicit": true
+    },
+    "stem": "La Publicidad en Chile (1900-1940)",
+    "title": "La Publicidad en Chile (1900-1940)",
+    "part": "cronologia",
+    "unit": 13,
+    "char_start": 105,
+    "char_end": 201,
+    "sentence": "1891\nDespués de la Guerra Civil de 1891, la prensa se orienta principalmente al ámbito comercial",
+    "level": 1
+   }
+  },
+  {
+   "n": 33,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_3c523a9f0340"
+   ],
+   "notation": "derrotar {objeto: José Manuel Balmaceda, en: Guerra Civil de 1891}, 1891",
+   "sources": [
+    "La república parlamentaria (1891-1925)"
+   ],
+   "sentences": [
+    "Luego de la derrota de José Manuel Balmaceda en la Guerra Civil de 1891, se impuso en el país un régimen político parlamentario, sistema que perduró hasta 1925."
+   ],
+   "statement": {
+    "id": "s_3c523a9f0340",
+    "tier": "periodo",
+    "predicate": "derrotar",
+    "predicate_text": "la derrota de",
+    "canonical": "p_13cfd60b91e8",
+    "args": [
+     {
+      "role": "objeto",
+      "entity": "e_cfb65a64d272",
+      "as": "José Manuel Balmaceda"
+     },
+     {
+      "role": "en",
+      "entity": "e_e334c8960e7a",
+      "as": "Guerra Civil de 1891"
+     }
+    ],
+    "time": {
+     "value": "1891",
+     "kind": "year",
+     "start": "1891-01-01",
+     "end": "1891-12-31",
+     "explicit": true
+    },
+    "stem": "La república parlamentaria (1891-1925)",
+    "title": "La república parlamentaria (1891-1925)",
+    "part": "presentacion",
+    "unit": 0,
+    "char_start": 0,
+    "char_end": 160,
+    "sentence": "Luego de la derrota de José Manuel Balmaceda en la Guerra Civil de 1891, se impuso en el país un régimen político parlamentario, sistema que perduró hasta 1925.",
+    "level": 1
+   }
+  },
+  {
+   "n": 34,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_81f9ff50089c"
+   ],
+   "notation": "acabar {sujeto: Guerra Civil de 1891, de: República Liberal}, 1891",
+   "sources": [
+    "Los liberales en el siglo XIX"
+   ],
+   "sentences": [
+    "Si bien José Manuel Balmaceda fue elegido presidente con el apoyo de los liberales su gobierno se caracterizó por defender las prerrogativas presidenciales, lo cual, sumado a otros factores políticos y económicos, desencadenó la Guerra Civil de 1891 y con ella el fin de la denominada República Liberal."
+   ],
+   "statement": {
+    "id": "s_81f9ff50089c",
+    "tier": "periodo",
+    "predicate": "acabar",
+    "predicate_text": "",
+    "canonical": "p_0eee41895fb3",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e334c8960e7a",
+      "as": "Guerra Civil de 1891"
+     },
+     {
+      "role": "de",
+      "entity": "e_8c990648712d",
+      "as": "República Liberal"
+     }
+    ],
+    "time": {
+     "value": "1891",
+     "kind": "year",
+     "start": "1891-01-01",
+     "end": "1891-12-31",
+     "explicit": false
+    },
+    "stem": "Los liberales en el siglo XIX",
+    "title": "Los liberales en el siglo XIX",
+    "part": "presentacion",
+    "unit": 17,
+    "char_start": 3603,
+    "char_end": 3906,
+    "sentence": "Si bien José Manuel Balmaceda fue elegido presidente con el apoyo de los liberales su gobierno se caracterizó por defender las prerrogativas presidenciales, lo cual, sumado a otros factores políticos y económicos, desencadenó la Guerra Civil de 1891 y con ella el fin de la denominada República Liberal.",
+    "level": 1
+   }
+  },
+  {
+   "n": 35,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_4b98a92e1272"
+   ],
+   "notation": "remover {objeto: Luis Montt Montt, de: «su cargo de director», durante: Guerra Civil de 1891}, 1891",
+   "sources": [
+    "Luis Montt Montt (1848-1909)"
+   ],
+   "sentences": [
+    "Montt, al ser del bando liberal contrario a José Manuel Balmaceda (1840-1891), durante la Guerra civil de 1891, fue removido de su cargo de director y reemplazado algunos meses por el adepto al presidente, Julio Alemany Sánchez (1860-1917)."
+   ],
+   "statement": {
+    "id": "s_4b98a92e1272",
+    "tier": "periodo",
+    "predicate": "remover",
+    "predicate_text": "fue removido",
+    "canonical": "p_72c3b1c9dbd5",
+    "args": [
+     {
+      "role": "objeto",
+      "entity": "e_4e6180d03b04",
+      "as": "Luis Montt Montt"
+     },
+     {
+      "role": "de",
+      "literal": "su cargo de director"
+     },
+     {
+      "role": "durante",
+      "entity": "e_e334c8960e7a",
+      "as": "Guerra civil de 1891"
+     }
+    ],
+    "time": {
+     "value": "1891",
+     "kind": "year",
+     "start": "1891-01-01",
+     "end": "1891-12-31",
+     "explicit": true
+    },
+    "stem": "Luis Montt Montt (1848-1909)",
+    "title": "Luis Montt Montt (1848-1909)",
+    "part": "presentacion",
+    "unit": 13,
+    "char_start": 3072,
+    "char_end": 3312,
+    "sentence": "Montt, al ser del bando liberal contrario a José Manuel Balmaceda (1840-1891), durante la Guerra civil de 1891, fue removido de su cargo de director y reemplazado algunos meses por el adepto al presidente, Julio Alemany Sánchez (1860-1917).",
+    "level": 1
+   }
+  },
+  {
+   "n": 36,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_4c5de7eff1dc"
+   ],
+   "notation": "cesar sus funciones {sujeto: Academia Chilena de la Lengua, debido a: Guerra Civil de 1891}, 1891",
+   "sources": [
+    "Ortografía en Chile (1823-1927)"
+   ],
+   "sentences": [
+    "Sin embargo, debido a la Guerra Civil y la muerte de algunos de sus miembros -como José Victorino Lastarria (1817-1888) y Miguel Luis Amunátegui Aldunate (1828-1888)-, la Academia Chilena cesó sus funciones en 1891."
+   ],
+   "statement": {
+    "id": "s_4c5de7eff1dc",
+    "tier": "periodo",
+    "predicate": "cesar sus funciones",
+    "predicate_text": "cesó sus funciones",
+    "canonical": "p_e891edc4be0b",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_5334ec8dba53",
+      "as": "Academia Chilena de la Lengua"
+     },
+     {
+      "role": "debido a",
+      "entity": "e_e334c8960e7a",
+      "as": "Guerra Civil"
+     }
+    ],
+    "time": {
+     "value": "1891",
+     "kind": "year",
+     "start": "1891-01-01",
+     "end": "1891-12-31",
+     "explicit": true
+    },
+    "stem": "Ortografía en Chile (1823-1927)",
+    "title": "Ortografía en Chile (1823-1927)",
+    "part": "presentacion",
+    "unit": 17,
+    "char_start": 3724,
+    "char_end": 3939,
+    "sentence": "Sin embargo, debido a la Guerra Civil y la muerte de algunos de sus miembros -como José Victorino Lastarria (1817-1888) y Miguel Luis Amunátegui Aldunate (1828-1888)-, la Academia Chilena cesó sus funciones en 1891.",
+    "level": 1
+   }
+  },
+  {
+   "n": 37,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_fed06a8cd98d"
+   ],
+   "notation": "actuar como agente confidencial {sujeto: Pedro Montt, de: «los revolucionarios», ante: Estados Unidos, durante: Guerra Civil de 1891}, 1891",
+   "sources": [
+    "Pedro Montt Montt (1849-1910)"
+   ],
+   "sentences": [
+    "Así, por ejemplo, durante la guerra civil de 1891, Pedro Montt actuó como agente confidencial de los revolucionarios ante el gobierno de los Estados Unidos de Norteamérica."
+   ],
+   "statement": {
+    "id": "s_fed06a8cd98d",
+    "tier": "periodo",
+    "predicate": "actuar como agente confidencial",
+    "predicate_text": "actuó como agente confidencial",
+    "canonical": "p_a8d15d3097c4",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_3bf3b278275e",
+      "as": "Pedro Montt Montt"
+     },
+     {
+      "role": "de",
+      "literal": "los revolucionarios"
+     },
+     {
+      "role": "ante",
+      "entity": "e_a612cef95ff5",
+      "as": "Estados Unidos de Norteamérica"
+     },
+     {
+      "role": "durante",
+      "entity": "e_e334c8960e7a",
+      "as": "guerra civil de 1891"
+     }
+    ],
+    "time": {
+     "value": "1891",
+     "kind": "year",
+     "start": "1891-01-01",
+     "end": "1891-12-31",
+     "explicit": true
+    },
+    "stem": "Pedro Montt Montt (1849-1910)",
+    "title": "Pedro Montt Montt (1849-1910)",
+    "part": "presentacion",
+    "unit": 3,
+    "char_start": 608,
+    "char_end": 780,
+    "sentence": "Así, por ejemplo, durante la guerra civil de 1891, Pedro Montt actuó como agente confidencial de los revolucionarios ante el gobierno de los Estados Unidos de Norteamérica.",
+    "level": 1
+   }
+  },
+  {
+   "n": 38,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_5400efd1cef7"
+   ],
+   "notation": "realizar un nuevo viaje {sujeto: John Thomas North, a: Chile, tras: Guerra Civil de 1891}, 1891",
+   "sources": [
+    "The Illustrated London News"
+   ],
+   "sentences": [
+    "1891\nNorth realiza un nuevo viaje a Chile tras la Guerra Civil"
+   ],
+   "statement": {
+    "id": "s_5400efd1cef7",
+    "tier": "periodo",
+    "predicate": "realizar un nuevo viaje",
+    "predicate_text": "realiza un nuevo viaje",
+    "canonical": "p_3ce867c1d2a0",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_8133d770b1a6",
+      "as": "John Thomas North"
+     },
+     {
+      "role": "a",
+      "entity": "e_65051a2c090a",
+      "as": "Chile"
+     },
+     {
+      "role": "tras",
+      "entity": "e_e334c8960e7a",
+      "as": "Guerra Civil de 1891"
+     }
+    ],
+    "time": {
+     "value": "1891",
+     "kind": "year",
+     "start": "1891-01-01",
+     "end": "1891-12-31",
+     "explicit": true
+    },
+    "stem": "The Illustrated London News",
+    "title": "The Illustrated London News",
+    "part": "cronologia",
+    "unit": 20,
+    "char_start": 1155,
+    "char_end": 1217,
+    "sentence": "1891\nNorth realiza un nuevo viaje a Chile tras la Guerra Civil",
+    "level": 1
+   }
+  },
+  {
+   "n": 39,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_9120e2bd1002"
+   ],
+   "notation": "publicar {objeto: «veinte tomos», desde: Conquista, hasta: Guerra Civil de 1891}, 1938–1952",
+   "sources": [
+    "Francisco Encina Armanet (1874-1965)"
+   ],
+   "sentences": [
+    "El trabajo fue realizado entre 1938 y 1952, publicándose veinte tomos que abarcan desde la Conquista de Chile hasta la Guerra Civil de 1891."
+   ],
+   "statement": {
+    "id": "s_9120e2bd1002",
+    "tier": "periodo",
+    "predicate": "publicar",
+    "predicate_text": "publicándose",
+    "canonical": "p_6dcdad719fe7",
+    "args": [
+     {
+      "role": "objeto",
+      "literal": "veinte tomos"
+     },
+     {
+      "role": "desde",
+      "entity": "e_6285e6756568",
+      "as": "Conquista de Chile"
+     },
+     {
+      "role": "hasta",
+      "entity": "e_e334c8960e7a",
+      "as": "Guerra Civil de 1891"
+     }
+    ],
+    "time": {
+     "value": "1938/1952",
+     "kind": "period",
+     "start": "1938-01-01",
+     "end": "1952-12-31",
+     "explicit": true
+    },
+    "stem": "Francisco Encina Armanet (1874-1965)",
+    "title": "Francisco Encina Armanet (1874-1965)",
+    "part": "presentacion",
+    "unit": 11,
+    "char_start": 1772,
+    "char_end": 1912,
+    "sentence": "El trabajo fue realizado entre 1938 y 1952, publicándose veinte tomos que abarcan desde la Conquista de Chile hasta la Guerra Civil de 1891.",
+    "level": 1
+   }
+  },
+  {
+   "n": 40,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_41a71b423e3f"
+   ],
+   "notation": "vivir el exilio {sujeto: «los chilenos», a causa de: guerra de Independencia, de: «las guerras civiles de 1851 y 1859», debido a: Guerra Civil de 1891}",
+   "sources": [
+    "El exilio"
+   ],
+   "sentences": [
+    "Primero a causa de las guerras de la independencia, luego de las guerras civiles de 1851 y 1859 y, al finalizar el siglo XIX, debido a la Guerra Civil de 1891."
+   ],
+   "statement": {
+    "id": "s_41a71b423e3f",
+    "tier": "sinfecha",
+    "predicate": "vivir el exilio",
+    "predicate_text": "",
+    "canonical": "p_4b0ef8c3bf9d",
+    "args": [
+     {
+      "role": "sujeto",
+      "literal": "los chilenos"
+     },
+     {
+      "role": "a causa de",
+      "entity": "e_89a1487aef7b",
+      "as": "Guerra de Independencia"
+     },
+     {
+      "role": "de",
+      "literal": "las guerras civiles de 1851 y 1859"
+     },
+     {
+      "role": "debido a",
+      "entity": "e_e334c8960e7a",
+      "as": "Guerra Civil de 1891"
+     }
+    ],
+    "time": {
+     "value": null,
+     "kind": "unknown",
+     "start": null,
+     "end": null,
+     "explicit": false
+    },
+    "stem": "El exilio",
+    "title": "El exilio",
+    "part": "presentacion",
+    "unit": 6,
+    "char_start": 1462,
+    "char_end": 1621,
+    "sentence": "Primero a causa de las guerras de la independencia, luego de las guerras civiles de 1851 y 1859 y, al finalizar el siglo XIX, debido a la Guerra Civil de 1891.",
+    "level": 1
+   }
+  },
+  {
+   "n": 41,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_ce7bd6910f7f"
+   ],
+   "notation": "incluir {sujeto: «Reporteros y dibujantes», objeto: Guerra Civil de 1891}",
+   "sources": [
+    "The Illustrated London News"
+   ],
+   "sentences": [
+    "Reporteros y dibujantes no sólo captaron imágenes, personajes y costumbres propias de nuestro país; también incluyeron acontecimientos políticos como la Guerra Civil de 1891."
+   ],
+   "statement": {
+    "id": "s_ce7bd6910f7f",
+    "tier": "sinfecha",
+    "predicate": "incluir",
+    "predicate_text": "incluyeron",
+    "canonical": "p_7e9fa7fa476e",
+    "args": [
+     {
+      "role": "sujeto",
+      "literal": "Reporteros y dibujantes"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_e334c8960e7a",
+      "as": "Guerra Civil de 1891"
+     }
+    ],
+    "time": {
+     "value": null,
+     "kind": "unknown",
+     "start": null,
+     "end": null,
+     "explicit": false
+    },
+    "stem": "The Illustrated London News",
+    "title": "The Illustrated London News",
+    "part": "presentacion",
+    "unit": 9,
+    "char_start": 2177,
+    "char_end": 2351,
+    "sentence": "Reporteros y dibujantes no sólo captaron imágenes, personajes y costumbres propias de nuestro país; también incluyeron acontecimientos políticos como la Guerra Civil de 1891.",
+    "level": 1
+   }
+  }
+ ],
+ "seconds": 3.4,
+ "cost": 0.00041929176,
+ "id": "causa-1",
+ "kind": "causa"
+}

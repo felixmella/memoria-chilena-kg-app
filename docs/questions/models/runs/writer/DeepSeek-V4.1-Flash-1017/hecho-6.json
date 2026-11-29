@@ -1,0 +1,70 @@
+{
+ "id": "hecho-6",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "Gabriela Mistral obtuvo La Flor Natural en los Juegos Florales en 1914 [1], y también se registra que ganó La Flor Natural con Los sonetos de la muerte ese año [13]. Recibió el Premio Nobel de Literatura en 1945 [4][5][6], con la noticia el 15 de noviembre de 1945 [2] y el galardón de manos de Gustavo V de Suecia el 10 de diciembre de 1945 [3]. En 1945 la Asociación Bibliográfica y Cultural de Cuba le otorgó la Medalla Enrique José Varona [7]. En 1950 obtuvo el Premio Serra de las Américas [8] y en 1951 se le otorgó el Premio Nacional de Literatura en Chile [9][10]. El grafo registra 12 afirmaciones de 5 minisitios sobre estos premios [C1].",
+ "sentences": [
+  {
+   "text": "Gabriela Mistral obtuvo La Flor Natural en los Juegos Florales en 1914 [1], y también se registra que ganó La Flor Natural con Los sonetos de la muerte ese año [13].",
+   "cites": [
+    1,
+    13
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Recibió el Premio Nobel de Literatura en 1945 [4][5][6], con la noticia el 15 de noviembre de 1945 [2] y el galardón de manos de Gustavo V de Suecia el 10 de diciembre de 1945 [3].",
+   "cites": [
+    4,
+    5,
+    6,
+    2,
+    3
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1945 la Asociación Bibliográfica y Cultural de Cuba le otorgó la Medalla Enrique José Varona [7].",
+   "cites": [
+    7
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1950 obtuvo el Premio Serra de las Américas [8] y en 1951 se le otorgó el Premio Nacional de Literatura en Chile [9][10].",
+   "cites": [
+    8,
+    9,
+    10
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "El grafo registra 12 afirmaciones de 5 minisitios sobre estos premios [C1].",
+   "cites": [],
+   "queries": [
+    "C1"
+   ],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 40,
+  "cited": 11,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 1.98,
+ "cost": 0.00030063656,
+ "calls": 1,
+ "tokens_in": 3401,
+ "tokens_out": 220,
+ "reasoning": 0
+}

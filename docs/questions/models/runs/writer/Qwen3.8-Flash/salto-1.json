@@ -1,0 +1,66 @@
+{
+ "id": "salto-1",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "El autor de Martín Rivas fue Alberto Blest Gana [1][5]. El grafo registra que publicó otras obras como Engaños y desengaños y Los desposados en 1855 [16][17][18]; El primer amor, La Fascinación y Juan de Aria en 1858 [19][20][21][22]; Un drama en el campo y De los trabajos literarios en Chile en 1859 [24][25]; El ideal de un calavera en 1863 [26]; La Flor de la Higuera en 1864 [27]; De Nueva York al Niágara en 1867 [28]; Durante la Reconquista en 1897 [29]; Los transplantados en 1904 [30][31]; El loco Estero en 1909 [32]; y Gladys Fairfield en 1912 [33]. También escribió poemas en 1853 [15] y se le atribuye Una escena social como su primera novela [51][61].",
+ "sentences": [
+  {
+   "text": "El autor de Martín Rivas fue Alberto Blest Gana [1][5].",
+   "cites": [
+    1,
+    5
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "El grafo registra que publicó otras obras como Engaños y desengaños y Los desposados en 1855 [16][17][18]; El primer amor, La Fascinación y Juan de Aria en 1858 [19][20][21][22]; Un drama en el campo y De los trabajos literarios en Chile en 1859 [24][25]; El ideal de un calavera en 1863 [26]; La Flor de la Higuera en 1864 [27]; De Nueva York al Niágara en 1867 [28]; Durante la Reconquista en 1897 [29]; Los transplantados en 1904 [30][31]; El loco Estero en 1909 [32]; y Gladys Fairfield en 1912 [33].",
+   "cites": [
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "También escribió poemas en 1853 [15] y se le atribuye Una escena social como su primera novela [51][61].",
+   "cites": [
+    15,
+    51,
+    61
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 64,
+  "cited": 22,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 4.42,
+ "cost": 0.00059717739987712,
+ "calls": 1,
+ "tokens_in": 5275,
+ "tokens_out": 268,
+ "reasoning": 0
+}

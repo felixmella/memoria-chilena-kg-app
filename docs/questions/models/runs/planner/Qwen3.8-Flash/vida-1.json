@@ -1,0 +1,310 @@
+{
+ "id": "vida-1",
+ "kind": "modelo",
+ "plans": [
+  {
+   "consultas": [
+    {
+     "entidades": [
+      {
+       "id": "E1",
+       "rol": null
+      }
+     ],
+     "modo": "todas",
+     "predicados": [],
+     "desde": 1938,
+     "hasta": 1941,
+     "palabras": "",
+     "tipo_participante": null
+    },
+    {
+     "entidades": [
+      {
+       "id": "E2",
+       "rol": null
+      }
+     ],
+     "modo": "todas",
+     "predicados": [],
+     "desde": 1938,
+     "hasta": 1941,
+     "palabras": "",
+     "tipo_participante": null
+    }
+   ],
+   "ver_antes": false
+  }
+ ],
+ "failed": null,
+ "queries": [
+  {
+   "label": "C1",
+   "ownLevel": 0,
+   "read": 60,
+   "ownRows": 86,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Pedro Aguirre Cerda · 1938–1941",
+     "url": "e=e_e76a6a4ae998&desde=1938&hasta=1941",
+     "total": 88,
+     "minisites": 35
+    }
+   ]
+  },
+  {
+   "label": "C2",
+   "ownLevel": 0,
+   "read": 16,
+   "ownRows": 16,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "gobierno de Pedro Aguirre Cerda · 1938–1941",
+     "url": "e=e_37f619265c71&desde=1938&hasta=1941",
+     "total": 18,
+     "minisites": 10
+    }
+   ]
+  }
+ ],
+ "read": [
+  [
+   "s_0e4e42102f86"
+  ],
+  [
+   "s_b637039ec836"
+  ],
+  [
+   "s_cf09b474d608"
+  ],
+  [
+   "s_92b36e35bdb3"
+  ],
+  [
+   "s_fd5c89254383"
+  ],
+  [
+   "s_7f403b45c590"
+  ],
+  [
+   "s_eb81edee3063"
+  ],
+  [
+   "s_a832ea5a7016"
+  ],
+  [
+   "s_e4cfc9afb8c4"
+  ],
+  [
+   "s_9e0731c7df73"
+  ],
+  [
+   "s_279c14a5db84",
+   "s_c31015445f61"
+  ],
+  [
+   "s_d402db89f033"
+  ],
+  [
+   "s_88e2bafec00a",
+   "s_886102c53e20"
+  ],
+  [
+   "s_2fa98734bed7"
+  ],
+  [
+   "s_a620cb3bcb0f"
+  ],
+  [
+   "s_adfbb364714b"
+  ],
+  [
+   "s_b9900c0c5c0b"
+  ],
+  [
+   "s_e9722c48556d"
+  ],
+  [
+   "s_1d12586aab4e"
+  ],
+  [
+   "s_300b5edfbc59"
+  ],
+  [
+   "s_b2b18fcb0089"
+  ],
+  [
+   "s_cbc4f0b5bc96"
+  ],
+  [
+   "s_4fc246dd0103"
+  ],
+  [
+   "s_8629b0b0ae9d"
+  ],
+  [
+   "s_dd1b525804ef"
+  ],
+  [
+   "s_91f48a6b4159"
+  ],
+  [
+   "s_52aa91d84e66"
+  ],
+  [
+   "s_91c2bb43fd9c"
+  ],
+  [
+   "s_d8820ef34fba"
+  ],
+  [
+   "s_0a47ef56c586"
+  ],
+  [
+   "s_b56b7135588e"
+  ],
+  [
+   "s_936c574da141"
+  ],
+  [
+   "s_db12c393dfb1"
+  ],
+  [
+   "s_b5ba34d79c86"
+  ],
+  [
+   "s_b5973157c97b"
+  ],
+  [
+   "s_e4aac39f8b32"
+  ],
+  [
+   "s_8a053d65df47"
+  ],
+  [
+   "s_6c9506213d52"
+  ],
+  [
+   "s_7a9628506ea7"
+  ],
+  [
+   "s_fd160c924514"
+  ],
+  [
+   "s_5a2781ff6f3a"
+  ],
+  [
+   "s_23e9549e6778"
+  ],
+  [
+   "s_9de03c2a19f9"
+  ],
+  [
+   "s_cd966c822ec5"
+  ],
+  [
+   "s_d65c8bc2dca1"
+  ],
+  [
+   "s_0a44ce041ccb"
+  ],
+  [
+   "s_e4f654a53d8f"
+  ],
+  [
+   "s_6953fcf65ae6"
+  ],
+  [
+   "s_9bd5efbb19d1"
+  ],
+  [
+   "s_773620fa1f90"
+  ],
+  [
+   "s_c97c99141883"
+  ],
+  [
+   "s_8b559ed41a21"
+  ],
+  [
+   "s_dd586857b810"
+  ],
+  [
+   "s_dbc5a8be3daa"
+  ],
+  [
+   "s_33d503eaf22c"
+  ],
+  [
+   "s_11ba3e5a023d"
+  ],
+  [
+   "s_1f4dfcfb94a1"
+  ],
+  [
+   "s_abb1d04e9597"
+  ],
+  [
+   "s_f907c4de387e"
+  ],
+  [
+   "s_45b35b576d9e"
+  ],
+  [
+   "s_68e3497c707f"
+  ],
+  [
+   "s_221c7c193775"
+  ],
+  [
+   "s_bb1723886a48"
+  ],
+  [
+   "s_04ae0a5e8259"
+  ],
+  [
+   "s_bfbb7b4166e9"
+  ],
+  [
+   "s_9069bd92860d"
+  ],
+  [
+   "s_7ff019fc652b"
+  ],
+  [
+   "s_5b6335cc5c50"
+  ],
+  [
+   "s_e935e410801f"
+  ],
+  [
+   "s_c142f89e3219"
+  ],
+  [
+   "s_8398e188095c"
+  ],
+  [
+   "s_d76afb595650",
+   "s_b1d9ee985b8f"
+  ],
+  [
+   "s_d58869f2e8a8"
+  ],
+  [
+   "s_de50c7149dbf"
+  ],
+  [
+   "s_4c287ee59bf0"
+  ],
+  [
+   "s_6eaf40bb3b82"
+  ]
+ ],
+ "own": 76,
+ "seconds": 5.62,
+ "cost": 0.00024699339987712,
+ "calls": 1,
+ "tokens_out": 205
+}

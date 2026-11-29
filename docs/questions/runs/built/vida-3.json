@@ -1,0 +1,5381 @@
+{
+ "id": "vida-3",
+ "espera": "si",
+ "answer": {
+  "id": "a_750bfc3070e4",
+  "graph": "corpus-final",
+  "question": "¿Qué cargos diplomáticos tuvo Pablo Neruda?",
+  "asked_at": "2026-11-29T23:04:25+00:00",
+  "kind": "modelo",
+  "inGraph": true,
+  "text": "Pablo Neruda inició su carrera diplomática en 1927, cuando fue nombrado cónsul ad honorem y luego Cónsul chileno en Birmania, en Rangoon [1][2][3][4][5]. En 1930 fue nombrado cónsul en Batavia, en Java, donde asumió un doble consulado junto con Singapur, y en 1931 fue designado cónsul en Singapur [6][8][29]. En 1929 había asumido las funciones de cónsul de Chile en Colombo, Ceilán [28]. Asumió como cónsul en Buenos Aires el 25 de agosto de 1933 [9]. El 5 de mayo de 1934 fue nombrado cónsul en Barcelona, cargo que desempeñó hasta 1936 [10][11][12][13], y el 3 de febrero de 1935 asumió como cónsul en Madrid [14]. En 1939, Pedro Aguirre Cerda lo designó cónsul delegado para la inmigración española en París, donde se hizo cargo de la organización y ejecución del traslado de los campos de concentración del sur de Francia [15][16][17][18][19][20]. El 16 de agosto de 1940 asumió como Cónsul general de Chile y fue designado cónsul en México [21][22][30]. En 1970, el gobierno de Salvador Allende lo designó cónsul en París y embajador de Chile ante el gobierno de Francia, cargo del que renunció en 1972 [23][47][63][52][53][54][66].",
+  "sentences": [
+   {
+    "text": "Pablo Neruda inició su carrera diplomática en 1927, cuando fue nombrado cónsul ad honorem y luego Cónsul chileno en Birmania, en Rangoon [1][2][3][4][5].",
+    "cites": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "En 1930 fue nombrado cónsul en Batavia, en Java, donde asumió un doble consulado junto con Singapur, y en 1931 fue designado cónsul en Singapur [6][8][29].",
+    "cites": [
+     6,
+     8,
+     29
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "En 1929 había asumido las funciones de cónsul de Chile en Colombo, Ceilán [28].",
+    "cites": [
+     28
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "Asumió como cónsul en Buenos Aires el 25 de agosto de 1933 [9].",
+    "cites": [
+     9
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "El 5 de mayo de 1934 fue nombrado cónsul en Barcelona, cargo que desempeñó hasta 1936 [10][11][12][13], y el 3 de febrero de 1935 asumió como cónsul en Madrid [14].",
+    "cites": [
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "En 1939, Pedro Aguirre Cerda lo designó cónsul delegado para la inmigración española en París, donde se hizo cargo de la organización y ejecución del traslado de los campos de concentración del sur de Francia [15][16][17][18][19][20].",
+    "cites": [
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "El 16 de agosto de 1940 asumió como Cónsul general de Chile y fue designado cónsul en México [21][22][30].",
+    "cites": [
+     21,
+     22,
+     30
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "En 1970, el gobierno de Salvador Allende lo designó cónsul en París y embajador de Chile ante el gobierno de Francia, cargo del que renunció en 1972 [23][47][63][52][53][54][66].",
+    "cites": [
+     23,
+     47,
+     63,
+     52,
+     53,
+     54,
+     66
+    ],
+    "queries": [],
+    "flags": []
+   }
+  ],
+  "rows": [
+   {
+    "n": 1,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_8a850a1497cd",
+      "tier": "periodo",
+      "predicate": "nombrar",
+      "predicate_text": "es nombrado",
+      "canonical": "p_aba1c00c537a",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "atributo",
+        "literal": "cónsul ad honorem"
+       },
+       {
+        "role": "en",
+        "entity": "e_ba4ddc4b08fc",
+        "as": "Birmania"
+       }
+      ],
+      "time": {
+       "value": "1927",
+       "kind": "year",
+       "start": "1927-01-01",
+       "end": "1927-12-31",
+       "explicit": true
+      },
+      "stem": "Generación literaria de 1920",
+      "title": "Generación literaria de 1920",
+      "part": "cronologia",
+      "unit": 19,
+      "char_start": 1146,
+      "char_end": 1199,
+      "sentence": "1927\nNeruda es nombrado cónsul ad honorem en Birmania"
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_ab11c31f51cf",
+      "tier": "periodo",
+      "predicate": "nombrar",
+      "predicate_text": "fue nombrado",
+      "canonical": "p_aba1c00c537a",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "atributo",
+        "entity": "e_b8047e7359c9",
+        "as": "Cónsul chileno en Birmania"
+       }
+      ],
+      "time": {
+       "value": "1927",
+       "kind": "year",
+       "start": "1927-01-01",
+       "end": "1927-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "presentacion",
+      "unit": 17,
+      "char_start": 3250,
+      "char_end": 3548,
+      "sentence": "A la par de estas circunstancias sociales, la introducción de la política en su poesía y vida fue impulsada por su temprana carrera diplomática iniciada en 1927, año en que fue nombrado como Cónsul chileno en Birmania, lo que inauguró sus contactos con el mundo y sus afanes por la justicia social."
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_b1ca3582189c",
+      "tier": "periodo",
+      "predicate": "designar",
+      "predicate_text": "Es designado cónsul de Chile ad honorem en Rangoon, Birmania",
+      "canonical": "p_8f77ae06ca75",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "atributo",
+        "entity": "e_b8047e7359c9",
+        "as": "Cónsul chileno en Birmania"
+       }
+      ],
+      "time": {
+       "value": "1927",
+       "kind": "year",
+       "start": "1927-01-01",
+       "end": "1927-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "cronologia",
+      "unit": 48,
+      "char_start": 5311,
+      "char_end": 5808,
+      "sentence": "1927\nEs designado cónsul de Chile ad honorem en Rangoon, Birmania. El 14 de junio, se embarca en el Baden desde Buenos Aires hasta Lisboa, con destino final a Rangoon. Lo acompaña su amigo Álvaro Hinojosa. El 14 de agosto envía su primera crónica: \"Imagen viajera\" al diario La Nación de Santiago, medio en el cual sigue colaborando regularmente. En Madrid las revistas El Sol y Revista de Occidente publican sus poemas. Entabla una relación amorosa con Jossie Bliss, con la cual vive algún tiempo"
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_3f51fc36c0d4",
+      "tier": "periodo",
+      "predicate": "designar",
+      "predicate_text": "ser designado",
+      "canonical": "p_8f77ae06ca75",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "atributo",
+        "literal": "cónsul"
+       },
+       {
+        "role": "en",
+        "entity": "e_c612992cb70c",
+        "as": "Rangoon"
+       },
+       {
+        "role": "en",
+        "entity": "e_ba4ddc4b08fc",
+        "as": "Birmania"
+       }
+      ],
+      "time": {
+       "value": "1927",
+       "kind": "year",
+       "start": "1927-01-01",
+       "end": "1927-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda diplomático (1927-1973)",
+      "title": "Pablo Neruda diplomático (1927-1973)",
+      "part": "presentacion",
+      "unit": 3,
+      "char_start": 415,
+      "char_end": 507,
+      "sentence": "Por fin, en 1927 vio realizado su íntimo deseo al ser designado cónsul en Rangoon, Birmania."
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_ef0cb47d4b82",
+      "tier": "periodo",
+      "predicate": "designar",
+      "predicate_text": "es designado cónsul Ad Honorem",
+      "canonical": "p_8f77ae06ca75",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "atributo",
+        "literal": "cónsul Ad Honorem"
+       },
+       {
+        "role": "en",
+        "entity": "e_c612992cb70c",
+        "as": "Rangoon"
+       }
+      ],
+      "time": {
+       "value": "1927",
+       "kind": "year",
+       "start": "1927-01-01",
+       "end": "1927-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda diplomático (1927-1973)",
+      "title": "Pablo Neruda diplomático (1927-1973)",
+      "part": "cronologia",
+      "unit": 28,
+      "char_start": 0,
+      "char_end": 241,
+      "sentence": "1927\nPablo Neruda es designado cónsul Ad Honorem en Rangoon, Birmania. En junio, en compañía de su amigo Álvaro Hinojosa, parte en tren desde Valparaíso hacia Buenos Aires. En la ciudad trasandina se embarca en el Baden con destino a Rangoon"
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_16fec1eaed88",
+      "tier": "periodo",
+      "predicate": "nombrar",
+      "predicate_text": "fue nombrado",
+      "canonical": "p_aba1c00c537a",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "atributo",
+        "literal": "cónsul"
+       },
+       {
+        "role": "en",
+        "entity": "e_c4cba8d59c08",
+        "as": "Batavia"
+       },
+       {
+        "role": "en",
+        "entity": "e_df5ff5ccdc5d",
+        "as": "Java"
+       }
+      ],
+      "time": {
+       "value": "1930",
+       "kind": "year",
+       "start": "1930-01-01",
+       "end": "1930-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda diplomático (1927-1973)",
+      "title": "Pablo Neruda diplomático (1927-1973)",
+      "part": "presentacion",
+      "unit": 8,
+      "char_start": 1042,
+      "char_end": 1087,
+      "sentence": "En 1930 fue nombrado cónsul en Batavia, Java."
+     },
+     {
+      "id": "s_7aaf5b4632d6",
+      "tier": "periodo",
+      "predicate": "nombrar",
+      "predicate_text": "Es nombrado cónsul",
+      "canonical": "p_aba1c00c537a",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "atributo",
+        "literal": "cónsul"
+       },
+       {
+        "role": "en",
+        "entity": "e_c4cba8d59c08",
+        "as": "Batavia"
+       },
+       {
+        "role": "en",
+        "entity": "e_df5ff5ccdc5d",
+        "as": "Java"
+       }
+      ],
+      "time": {
+       "value": "1930",
+       "kind": "year",
+       "start": "1930-01-01",
+       "end": "1930-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda diplomático (1927-1973)",
+      "title": "Pablo Neruda diplomático (1927-1973)",
+      "part": "cronologia",
+      "unit": 30,
+      "char_start": 363,
+      "char_end": 598,
+      "sentence": "1930\nEs nombrado cónsul en Batavia, Java. Allí conoce a María Antonieta Hageenar, con quien contrae matrimonio el 6 de diciembre. Envía a su amigo Rafael Alberti Residencia en la tierra, con el propósito de publicar esta obra en España"
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_9e9e8ff1c345",
+      "tier": "periodo",
+      "predicate": "recibir la visita",
+      "predicate_text": "Recibe la visita",
+      "canonical": "p_1606e43f79d4",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "de",
+        "entity": "e_6658f18cef1c",
+        "as": "Elvira Santa Cruz Ossa"
+       }
+      ],
+      "time": {
+       "value": "1931",
+       "kind": "year",
+       "start": "1931-01-01",
+       "end": "1931-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda diplomático (1927-1973)",
+      "title": "Pablo Neruda diplomático (1927-1973)",
+      "part": "cronologia",
+      "unit": 31,
+      "char_start": 600,
+      "char_end": 702,
+      "sentence": "1931\nEs designado cónsul en Singapur. Recibe la visita de la escritora Elvira Santa Cruz Ossa (Roxane)"
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_dee9fc2cbc32",
+      "tier": "periodo",
+      "predicate": "designar",
+      "predicate_text": "Es designado cónsul",
+      "canonical": "p_8f77ae06ca75",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "atributo",
+        "literal": "cónsul"
+       },
+       {
+        "role": "en",
+        "entity": "e_12fbf1e17963",
+        "as": "Singapur"
+       }
+      ],
+      "time": {
+       "value": "1931",
+       "kind": "year",
+       "start": "1931-01-01",
+       "end": "1931-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda diplomático (1927-1973)",
+      "title": "Pablo Neruda diplomático (1927-1973)",
+      "part": "cronologia",
+      "unit": 31,
+      "char_start": 600,
+      "char_end": 702,
+      "sentence": "1931\nEs designado cónsul en Singapur. Recibe la visita de la escritora Elvira Santa Cruz Ossa (Roxane)"
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_972dba97e665",
+      "tier": "periodo",
+      "predicate": "asumir",
+      "predicate_text": "Asume como cónsul",
+      "canonical": "p_28bb91ab209f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "como",
+        "literal": "cónsul"
+       },
+       {
+        "role": "de",
+        "entity": "e_f15041a96e7b",
+        "as": "Buenos Aires"
+       }
+      ],
+      "time": {
+       "value": "1933-08-25",
+       "kind": "date",
+       "start": "1933-08-25",
+       "end": "1933-08-25",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda diplomático (1927-1973)",
+      "title": "Pablo Neruda diplomático (1927-1973)",
+      "part": "cronologia",
+      "unit": 35,
+      "char_start": 1198,
+      "char_end": 1351,
+      "sentence": "1933\n25 de agosto. Asume como cónsul de Buenos Aires. Allí, se desempeña bajo las órdenes del cónsul general Sócrates Aguirre, padre de Margarita Aguirre"
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_8524f6a2ef45",
+      "tier": "periodo",
+      "predicate": "nombrar",
+      "predicate_text": "es nombrado cónsul",
+      "canonical": "p_aba1c00c537a",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "atributo",
+        "literal": "cónsul"
+       },
+       {
+        "role": "en",
+        "entity": "e_713ef32cd8d1",
+        "as": "Barcelona"
+       }
+      ],
+      "time": {
+       "value": "1934-05-05",
+       "kind": "date",
+       "start": "1934-05-05",
+       "end": "1934-05-05",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda diplomático (1927-1973)",
+      "title": "Pablo Neruda diplomático (1927-1973)",
+      "part": "cronologia",
+      "unit": 37,
+      "char_start": 1559,
+      "char_end": 1662,
+      "sentence": "1934\n5 de mayo. Viaja a Barcelona, donde es nombrado cónsul. Conoce a Delia del Carril, \"La Hormiguita\""
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_ddb8145b4f7f",
+      "tier": "periodo",
+      "predicate": "asumir",
+      "predicate_text": "asumir como cónsul",
+      "canonical": "p_28bb91ab209f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "como",
+        "literal": "cónsul"
+       },
+       {
+        "role": "en",
+        "entity": "e_713ef32cd8d1",
+        "as": "Barcelona"
+       }
+      ],
+      "time": {
+       "value": "1934",
+       "kind": "year",
+       "start": "1934-01-01",
+       "end": "1934-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda diplomático (1927-1973)",
+      "title": "Pablo Neruda diplomático (1927-1973)",
+      "part": "presentacion",
+      "unit": 14,
+      "char_start": 1470,
+      "char_end": 1544,
+      "sentence": "En 1934 emprendió viaje hacia Europa para asumir como cónsul en Barcelona."
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_baafebcc75c2",
+      "tier": "periodo",
+      "predicate": "nombrar cónsul",
+      "predicate_text": "Es nombrado Cónsul de Chile en Barcelona",
+      "canonical": "p_aba1c00c537a",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "de",
+        "entity": "e_65051a2c090a",
+        "as": "Chile"
+       },
+       {
+        "role": "en",
+        "entity": "e_713ef32cd8d1",
+        "as": "Barcelona"
+       }
+      ],
+      "time": {
+       "value": "1934",
+       "kind": "year",
+       "start": "1934-01-01",
+       "end": "1934-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda y la política",
+      "title": "Pablo Neruda y la política",
+      "part": "cronologia",
+      "unit": 15,
+      "char_start": 322,
+      "char_end": 367,
+      "sentence": "1934\nEs nombrado Cónsul de Chile en Barcelona"
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_1e74843d516e",
+      "tier": "periodo",
+      "predicate": "desempeñarse como cónsul",
+      "predicate_text": "se desempeñaba como cónsul de Chile",
+      "canonical": "p_1f3e70f3a814",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "de",
+        "entity": "e_65051a2c090a",
+        "as": "Chile"
+       },
+       {
+        "role": "en",
+        "entity": "e_713ef32cd8d1",
+        "as": "Barcelona"
+       }
+      ],
+      "time": {
+       "value": "1934/1936",
+       "kind": "period",
+       "start": "1934-01-01",
+       "end": "1936-12-31",
+       "explicit": false
+      },
+      "stem": "Pablo Neruda y la política",
+      "title": "Pablo Neruda y la política",
+      "part": "presentacion",
+      "unit": 5,
+      "char_start": 1159,
+      "char_end": 1367,
+      "sentence": "En esos años, Neruda se desempeñaba como cónsul de Chile en Barcelona, y mantenía una estrecha relación con el ambiente intelectual español, el que se encontraba fuertente polarizado por la realidad política."
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_d3be22caa5cd",
+      "tier": "periodo",
+      "predicate": "asumir como cónsul",
+      "predicate_text": "Asume como cónsul",
+      "canonical": "p_d950a9c50da3",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "en",
+        "entity": "e_e35022f0e169",
+        "as": "Madrid"
+       }
+      ],
+      "time": {
+       "value": "1935-02-03",
+       "kind": "date",
+       "start": "1935-02-03",
+       "end": "1935-02-03",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda diplomático (1927-1973)",
+      "title": "Pablo Neruda diplomático (1927-1973)",
+      "part": "cronologia",
+      "unit": 41,
+      "char_start": 2145,
+      "char_end": 2191,
+      "sentence": "1935\n3 de febrero. Asume como cónsul en Madrid"
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_2537a56d718c",
+      "tier": "periodo",
+      "predicate": "hacerse cargo",
+      "predicate_text": "se hiciera cargo",
+      "canonical": "p_b81ac7ac1db4",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "de",
+        "literal": "la organización y ejecución del traslado"
+       },
+       {
+        "role": "de",
+        "entity": "e_a09f5463b230",
+        "as": "campos de concentración del sur de Francia"
+       }
+      ],
+      "time": {
+       "value": "1939",
+       "kind": "year",
+       "start": "1939-01-01",
+       "end": "1939-12-31",
+       "explicit": false
+      },
+      "stem": "Los refugiados españoles en Chile (1939)",
+      "title": "Los refugiados españoles en Chile (1939)",
+      "part": "presentacion",
+      "unit": 3,
+      "char_start": 706,
+      "char_end": 959,
+      "sentence": "Para tal efecto, designó cónsul delegado para la inmigración española en París a Pablo Neruda, a fin de que se hiciera cargo de la organización y ejecución del traslado de miles de españoles prisioneros en los campos de concentración del sur de Francia."
+     }
+    ]
+   },
+   {
+    "n": 16,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_c8ce25a5be45",
+      "tier": "periodo",
+      "predicate": "designar",
+      "predicate_text": "designó",
+      "canonical": "p_8f77ae06ca75",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_e76a6a4ae998",
+        "as": "Pedro Aguirre Cerda"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "atributo",
+        "entity": "e_17a614f389fb",
+        "as": "cónsul delegado para la inmigración española"
+       }
+      ],
+      "time": {
+       "value": "1939",
+       "kind": "year",
+       "start": "1939-01-01",
+       "end": "1939-12-31",
+       "explicit": false
+      },
+      "stem": "Los refugiados españoles en Chile (1939)",
+      "title": "Los refugiados españoles en Chile (1939)",
+      "part": "presentacion",
+      "unit": 3,
+      "char_start": 706,
+      "char_end": 959,
+      "sentence": "Para tal efecto, designó cónsul delegado para la inmigración española en París a Pablo Neruda, a fin de que se hiciera cargo de la organización y ejecución del traslado de miles de españoles prisioneros en los campos de concentración del sur de Francia."
+     }
+    ]
+   },
+   {
+    "n": 17,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_6c59cbe5d144",
+      "tier": "periodo",
+      "predicate": "nombrar",
+      "predicate_text": "Es nombrado cónsul para la emigración española",
+      "canonical": "p_aba1c00c537a",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "atributo",
+        "entity": "e_17a614f389fb",
+        "as": "cónsul para la emigración española"
+       },
+       {
+        "role": "en",
+        "entity": "e_ee5a5d36602d",
+        "as": "París"
+       }
+      ],
+      "time": {
+       "value": "1939",
+       "kind": "year",
+       "start": "1939-01-01",
+       "end": "1939-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "cronologia",
+      "unit": 63,
+      "char_start": 9421,
+      "char_end": 10141,
+      "sentence": "1939\nEs nombrado cónsul para la emigración española, con sede en París. De abril a julio realiza las gestiones a favor de los refugiados españoles. Viaja a Francia con escala en Montevideo, donde asiste como delegado de la Alianza de Intelectuales de Chile al Congreso Internacional de las Democracias. Como encargado de le emigración española, Neruda embarca a un grupo de refugiados a bordo del Winnipeg, nave que llega a Chile a fines de ese año. En mayo, la editorial Nascimento publica Las furias y las penas. Se publica la versión rusa de España en el corazón. En Montevideo, AIAPE publica Neruda entre nosotros. Aparecen en París Trois poemes y Chile os acoge, texto dirigido por Neruda a los refugiados españoles"
+     }
+    ]
+   },
+   {
+    "n": 18,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_d543528a66d2",
+      "tier": "periodo",
+      "predicate": "ser cónsul",
+      "predicate_text": "con el cargo de cónsul para la inmigración española",
+      "canonical": "p_1f3e70f3a814",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "para",
+        "literal": "la inmigración española"
+       }
+      ],
+      "time": {
+       "value": "1939",
+       "kind": "year",
+       "start": "1939-01-01",
+       "end": "1939-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda diplomático (1927-1973)",
+      "title": "Pablo Neruda diplomático (1927-1973)",
+      "part": "presentacion",
+      "unit": 21,
+      "char_start": 2257,
+      "char_end": 2338,
+      "sentence": "En 1939, se instaló en París con el cargo de cónsul para la inmigración española."
+     }
+    ]
+   },
+   {
+    "n": 19,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_aa749d5c9230",
+      "tier": "periodo",
+      "predicate": "nombrar",
+      "predicate_text": "es nombrado",
+      "canonical": "p_aba1c00c537a",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "atributo",
+        "literal": "cónsul para la emigración española"
+       },
+       {
+        "role": "en",
+        "entity": "e_ee5a5d36602d",
+        "as": "París"
+       }
+      ],
+      "time": {
+       "value": "1939",
+       "kind": "year",
+       "start": "1939-01-01",
+       "end": "1939-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda diplomático (1927-1973)",
+      "title": "Pablo Neruda diplomático (1927-1973)",
+      "part": "cronologia",
+      "unit": 45,
+      "char_start": 2936,
+      "char_end": 3096,
+      "sentence": "1939\nPablo Neruda es nombrado cónsul para la emigración española, con sede en París. De abril a julio realiza las gestiones en favor de los refugiados españoles"
+     }
+    ]
+   },
+   {
+    "n": 20,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_688bd90f9e70",
+      "tier": "periodo",
+      "predicate": "nombrar cónsul",
+      "predicate_text": "Es nombrado cónsul para la emigración española",
+      "canonical": "p_aba1c00c537a",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "para",
+        "literal": "la emigración española"
+       },
+       {
+        "role": "en",
+        "entity": "e_ee5a5d36602d",
+        "as": "París"
+       }
+      ],
+      "time": {
+       "value": "1939",
+       "kind": "year",
+       "start": "1939-01-01",
+       "end": "1939-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda y la política",
+      "title": "Pablo Neruda y la política",
+      "part": "cronologia",
+      "unit": 17,
+      "char_start": 589,
+      "char_end": 841,
+      "sentence": "1939\nEs nombrado cónsul para la emigración española, con sede en París. De abril a julio realiza las gestiones en favor de los refugiados españoles, a partir de los cuales logra embarcar a bordo del Winnipeg, que llega a Chile antes de fines de ese año"
+     }
+    ]
+   },
+   {
+    "n": 21,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_0dafb26b0dcd",
+      "tier": "periodo",
+      "predicate": "asumir",
+      "predicate_text": "para asumir el cargo de cónsul general de Chile",
+      "canonical": "p_28bb91ab209f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_9b1d8a6dee82",
+        "as": "Cónsul general de Chile"
+       }
+      ],
+      "time": {
+       "value": "1940-08-16",
+       "kind": "date",
+       "start": "1940-08-16",
+       "end": "1940-08-16",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "cronologia",
+      "unit": 64,
+      "char_start": 10143,
+      "char_end": 10510,
+      "sentence": "1940\n2 de enero. Regresa a Chile. Continúa escribiendo el Canto general de Chile, que después se transformaría en el Canto general. Amado Alonso publica Poesía y estilo de Pablo Neruda, editado por Losada. Se publica Veinte poemas de amor y una canción desesperada en esperanto. El 16 de agosto llega a ciudad de México para asumir el cargo de cónsul general de Chile"
+     }
+    ]
+   },
+   {
+    "n": 22,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_3df1a0f6f059",
+      "tier": "periodo",
+      "predicate": "designar",
+      "predicate_text": "Es designado",
+      "canonical": "p_8f77ae06ca75",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "atributo",
+        "literal": "cónsul"
+       },
+       {
+        "role": "en",
+        "entity": "e_afc44ebe4335",
+        "as": "México"
+       }
+      ],
+      "time": {
+       "value": "1940",
+       "kind": "year",
+       "start": "1940-01-01",
+       "end": "1940-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda diplomático (1927-1973)",
+      "title": "Pablo Neruda diplomático (1927-1973)",
+      "part": "cronologia",
+      "unit": 46,
+      "char_start": 3098,
+      "char_end": 3242,
+      "sentence": "1940\n2 de enero. Vuelve a Chile. Continúa escribiendo Canto General de Chile, que después se titula Canto general. Es designado cónsul en México"
+     }
+    ]
+   },
+   {
+    "n": 23,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_0aa74de1d04a",
+      "tier": "periodo",
+      "predicate": "designar",
+      "predicate_text": "Es designado",
+      "canonical": "p_8f77ae06ca75",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_7c06789aa2c8",
+        "as": "gobierno de Salvador Allende"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "atributo",
+        "literal": "cónsul"
+       },
+       {
+        "role": "en",
+        "entity": "e_ee5a5d36602d",
+        "as": "París"
+       }
+      ],
+      "time": {
+       "value": "1970",
+       "kind": "year",
+       "start": "1970-01-01",
+       "end": "1970-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda diplomático (1927-1973)",
+      "title": "Pablo Neruda diplomático (1927-1973)",
+      "part": "cronologia",
+      "unit": 50,
+      "char_start": 3682,
+      "char_end": 3878,
+      "sentence": "1970\nEs designado cónsul en París, por el gobierno de Salvador Allende. Cumple sus labores desde noviembre de ese año a enero de 1973. Mientras está en Francia recibe el Premio Nóbel de Literatura"
+     }
+    ]
+   },
+   {
+    "n": 24,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_d82915e13b96",
+      "tier": "sinfecha",
+      "predicate": "recibir",
+      "predicate_text": "recibe",
+      "canonical": "p_d13ac57f4b47",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_caccfca4715c",
+        "as": "Premio Nóbel de Literatura"
+       }
+      ],
+      "time": {
+       "value": null,
+       "kind": "unknown",
+       "start": null,
+       "end": null,
+       "explicit": false
+      },
+      "stem": "Pablo Neruda diplomático (1927-1973)",
+      "title": "Pablo Neruda diplomático (1927-1973)",
+      "part": "cronologia",
+      "unit": 50,
+      "char_start": 3682,
+      "char_end": 3878,
+      "sentence": "1970\nEs designado cónsul en París, por el gobierno de Salvador Allende. Cumple sus labores desde noviembre de ese año a enero de 1973. Mientras está en Francia recibe el Premio Nóbel de Literatura"
+     }
+    ]
+   },
+   {
+    "n": 25,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_324505e2166c",
+      "tier": "periodo",
+      "predicate": "ingresar",
+      "predicate_text": "Ingresa",
+      "canonical": "p_44105d11d77e",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "en",
+        "entity": "e_e6b5ae498838",
+        "as": "liceo de hombres de Temuco"
+       }
+      ],
+      "time": {
+       "value": "1910",
+       "kind": "year",
+       "start": "1910-01-01",
+       "end": "1910-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "cronologia",
+      "unit": 36,
+      "char_start": 340,
+      "char_end": 763,
+      "sentence": "1910\nIngresa al liceo de hombres de Temuco, donde realiza todos sus estudios hasta terminar el sexto año de humanidades en 1920. Entre los compañeros de esa época figuran Gilberto Concha Riffo (conocido más tarde como el poeta Juvencio Valle) y Diego Muñoz, con quienes mantendrá una relación que se prolonga por toda una vida. Aquí surge también su fascinación por los libros, determinantes en la formación del joven poeta"
+     }
+    ]
+   },
+   {
+    "n": 26,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_33acca336cc4",
+      "tier": "periodo",
+      "predicate": "ingresar",
+      "predicate_text": "ingresa",
+      "canonical": "p_44105d11d77e",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "a",
+        "entity": "e_c505fe8595ee",
+        "as": "Instituto Pedagógico de la Universidad de Chile"
+       }
+      ],
+      "time": {
+       "value": "1920",
+       "kind": "year",
+       "start": "1920-01-01",
+       "end": "1920-12-31",
+       "explicit": true
+      },
+      "stem": "Romeo Murga Sierralta (1904-1925)",
+      "title": "Romeo Murga Sierralta (1904-1925)",
+      "part": "cronologia",
+      "unit": 21,
+      "char_start": 174,
+      "char_end": 326,
+      "sentence": "1920\nRomeo Murga Sierralta se traslada a Santiago donde ingresa al Instituto Pedagógico de la Universidad de Chile. Ese año también ingresa Pablo Neruda"
+     }
+    ]
+   },
+   {
+    "n": 27,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_59edfe50af23",
+      "tier": "periodo",
+      "predicate": "recibir la visita",
+      "predicate_text": "Recibe la visita de Jossie Bliss",
+      "canonical": "p_1606e43f79d4",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "de",
+        "entity": "e_2982039f08a3",
+        "as": "Jossie Bliss"
+       }
+      ],
+      "time": {
+       "value": "1929",
+       "kind": "year",
+       "start": "1929-01-01",
+       "end": "1929-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "cronologia",
+      "unit": 51,
+      "char_start": 6027,
+      "char_end": 6188,
+      "sentence": "1930\nAsume el doble consulado en Java y Singapur. El 6 de diciembre contrae matrimonio con María Antonia Hagenaar Vogelzanz, una joven criolla holandesa-javanesa"
+     }
+    ]
+   },
+   {
+    "n": 28,
+    "own": false,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_f36407f21d88",
+      "tier": "periodo",
+      "predicate": "asumir",
+      "predicate_text": "Asume las funciones de cónsul de Chile",
+      "canonical": "p_28bb91ab209f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "objeto",
+        "literal": "las funciones de cónsul de Chile"
+       },
+       {
+        "role": "en",
+        "entity": "e_68167ec7838c",
+        "as": "Colombo"
+       },
+       {
+        "role": "en",
+        "entity": "e_eb71bd613a79",
+        "as": "Ceilán"
+       }
+      ],
+      "time": {
+       "value": "1929",
+       "kind": "year",
+       "start": "1929-01-01",
+       "end": "1929-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "cronologia",
+      "unit": 51,
+      "char_start": 6027,
+      "char_end": 6188,
+      "sentence": "1930\nAsume el doble consulado en Java y Singapur. El 6 de diciembre contrae matrimonio con María Antonia Hagenaar Vogelzanz, una joven criolla holandesa-javanesa"
+     }
+    ]
+   },
+   {
+    "n": 29,
+    "own": false,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_de4dbe3c6127",
+      "tier": "periodo",
+      "predicate": "asumir el doble consulado",
+      "predicate_text": "Asume el doble consulado",
+      "canonical": "p_d950a9c50da3",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "objeto",
+        "literal": "el doble consulado"
+       },
+       {
+        "role": "en",
+        "entity": "e_df5ff5ccdc5d",
+        "as": "Java"
+       },
+       {
+        "role": "en",
+        "entity": "e_12fbf1e17963",
+        "as": "Singapur"
+       }
+      ],
+      "time": {
+       "value": "1930",
+       "kind": "year",
+       "start": "1930-01-01",
+       "end": "1930-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "cronologia",
+      "unit": 52,
+      "char_start": 6190,
+      "char_end": 6421,
+      "sentence": "1930\nEn la Revista de Occidente de marzo, Nº LXXXI, de Madrid, aparecen \"Galope muerto\", \"Serenata\" y \"Caballo de los sueños\". Se le ofrece un posible traslado a España, el gobierno suspende su cargo y se le ordena regresar a Chile"
+     }
+    ]
+   },
+   {
+    "n": 30,
+    "own": false,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_28c1484b9549",
+      "tier": "periodo",
+      "predicate": "recibir",
+      "predicate_text": "recibió una nueva designación",
+      "canonical": "p_d13ac57f4b47",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "objeto",
+        "literal": "una nueva designación"
+       },
+       {
+        "role": "en",
+        "entity": "e_afc44ebe4335",
+        "as": "México"
+       }
+      ],
+      "time": {
+       "value": "1940",
+       "kind": "year",
+       "start": "1940-01-01",
+       "end": "1940-12-31",
+       "explicit": false
+      },
+      "stem": "Pablo Neruda diplomático (1927-1973)",
+      "title": "Pablo Neruda diplomático (1927-1973)",
+      "part": "presentacion",
+      "unit": 23,
+      "char_start": 2410,
+      "char_end": 2488,
+      "sentence": "De vuelta en el país, recibió una nueva designación en el consulado de México."
+     }
+    ]
+   },
+   {
+    "n": 31,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_54e877330e1d",
+      "tier": "periodo",
+      "predicate": "nombrar",
+      "predicate_text": "la Universidad de Michoacán lo nombra doctor honoris causa",
+      "canonical": "p_aba1c00c537a",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_2f46b6643dba",
+        "as": "Universidad de Michoacán"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "atributo",
+        "entity": "e_a687f4ac5efc",
+        "as": "Doctor Honoris Causa"
+       }
+      ],
+      "time": {
+       "value": "1941-10",
+       "kind": "date",
+       "start": "1941-10-01",
+       "end": "1941-10-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "cronologia",
+      "unit": 65,
+      "char_start": 10512,
+      "char_end": 10868,
+      "sentence": "1941\nEscribe \"Un canto para Bolívar\", que luego publica la Universidad Nacional Autónoma de México. Realiza un viaje a Guatemala. En octubre, la Universidad de Michoacán lo nombra doctor honoris causa. En diciembre, es agredido por un grupo de fanáticos nazis en Cuernavaca. Por este incidente, recibe la adhesión de numerosos intelectuales de toda América"
+     }
+    ]
+   },
+   {
+    "n": 32,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_c8a7e648c9fa",
+      "tier": "periodo",
+      "predicate": "recibir",
+      "predicate_text": "recibe la adhesión de numerosos intelectuales de toda América",
+      "canonical": "p_d13ac57f4b47",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "objeto",
+        "literal": "la adhesión de numerosos intelectuales de toda América"
+       }
+      ],
+      "time": {
+       "value": "1941",
+       "kind": "year",
+       "start": "1941-01-01",
+       "end": "1941-12-31",
+       "explicit": false
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "cronologia",
+      "unit": 65,
+      "char_start": 10512,
+      "char_end": 10868,
+      "sentence": "1941\nEscribe \"Un canto para Bolívar\", que luego publica la Universidad Nacional Autónoma de México. Realiza un viaje a Guatemala. En octubre, la Universidad de Michoacán lo nombra doctor honoris causa. En diciembre, es agredido por un grupo de fanáticos nazis en Cuernavaca. Por este incidente, recibe la adhesión de numerosos intelectuales de toda América"
+     }
+    ]
+   },
+   {
+    "n": 33,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_cb8817241ac3",
+      "tier": "periodo",
+      "predicate": "recibir",
+      "predicate_text": "Es recibido",
+      "canonical": "p_d13ac57f4b47",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "atributo",
+        "literal": "huésped de honor"
+       },
+       {
+        "role": "en",
+        "entity": "e_4b687b2e29eb",
+        "as": "Arequipa"
+       }
+      ],
+      "time": {
+       "value": "1943-10",
+       "kind": "date",
+       "start": "1943-10-01",
+       "end": "1943-10-31",
+       "explicit": false
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "cronologia",
+      "unit": 67,
+      "char_start": 11260,
+      "char_end": 12350,
+      "sentence": "1943\nLa Sociedad de Amigos de la U.R.S.S., edita en México, \"Nuevo canto de amor a Stalingrado\". Se publica, en una edición privada y fuera de comercio, Canto general de Chile. En Lima, ediciones Horas del Hombre publica Cantos de Pablo Neruda. En Bogotá, Librería Siglo XX edita, Sus mejores versos. En Chile, la editorial Nascimento publica una selección de sus poemas, realizada por Arturo Aldunate Phillips. En el mes de febrero, viaja a Estados Unidos donde asiste a \"La Voz de las Américas\", en Nueva York. Regresa a México y el 27 de agosto, con ocasión de su regreso a Chile, se le ofrece una despedida a la que asisten 2.000 personas. Sale de México el 1 de septiembre y pasa por Panamá y Colombia, allí es huésped de honor del gobierno del presidente López y huésped de honor en Manizales. El 22 de octubre, llega a Lima, desde allí se traslada al Cuzco, donde visita las ruinas de Macchu Picchu. Es recibido como huésped de honor en Arequipa. Llega a Santiago de Chile el 8 de diciembre. Aquí ofrece las conferencias \"Viaje alrededor de mi poesía\" y \"Viaje al corazón de Quevedo\""
+     }
+    ]
+   },
+   {
+    "n": 34,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_dcc584fc5ee7",
+      "tier": "periodo",
+      "predicate": "recibir",
+      "predicate_text": "Recibe",
+      "canonical": "p_d13ac57f4b47",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_bdb365777cc8",
+        "as": "premio Municipal de Poesía"
+       }
+      ],
+      "time": {
+       "value": "1944",
+       "kind": "year",
+       "start": "1944-01-01",
+       "end": "1944-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "cronologia",
+      "unit": 68,
+      "char_start": 12352,
+      "char_end": 12665,
+      "sentence": "1944\nRecibe el premio Municipal de Poesía. Dicta varias conferencias. Se publica en Nueva York, en edición privada, Selected poems, que corresponde a una selección de poemas de Residencia en la tierra. La editorial de Buenos Aires publica, Veinte poemas de amor y una canción desesperada y Residencia en la tierra"
+     }
+    ]
+   },
+   {
+    "n": 35,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_3e33621b5fb5",
+      "tier": "periodo",
+      "predicate": "ingresar",
+      "predicate_text": "ingresa al Partido Comunista de Chile",
+      "canonical": "p_44105d11d77e",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "a",
+        "entity": "e_26984a0f844f",
+        "as": "Partido Comunista de Chile"
+       }
+      ],
+      "time": {
+       "value": "1945-07-08",
+       "kind": "date",
+       "start": "1945-07-08",
+       "end": "1945-07-08",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "cronologia",
+      "unit": 69,
+      "char_start": 12667,
+      "char_end": 14043,
+      "sentence": "1945\n4 de marzo. Es elegido senador de la República por las provincias de Tarapacá y Antofagasta en representación del Partido Comunista. Se publica el folleto Saludo al Norte y a Stalingrado. El 30 de mayo da su primer discurso en el Senado, que luego se edita en Cuatro discursos. El 8 de julio ingresa al Partido Comunista de Chile. El 30 de julio lo recibe la Academia Brasileira de Letras, el discurso de recepción lo efectuó Manuel Bandeira. En agosto ofrece una serie de recitales en Buenos Aires y Montevideo. En septiembre de ese año obtiene el Premio Nacional de Literatura. El 9 de noviembre, el reciente Premio Nacional y Matilde Urrutia viajan a la ciudad de Los Andes para recibir al matrimonio formado por Rafael Alberti y María Teresa León, junto a su pequeña hija Aitana. Los hospedan en su casa de Los Guindos y los acompañan en el homenaje que les rinde la Universidad de Chile, encabezado por el rector Juvenal Hernández, Ángel Cruchaga Santa María y Ricardo A. Latcham. También concurren a la función de gala en el teatro Municipal, que les prepara el Teatro Experimental dirigido por Pedro de la Barra que representa El licenciado Pathelin, en versión de Alberti, con decorados de Camilo Mori y José Venturelli. Realizan una gira por Valparaíso, Concepción y Valdivia. La visita culmina en Temuco, donde amba parejas y Aitiana pasan las fiestas navideñas"
+     },
+     {
+      "id": "s_b2b0fa36f31f",
+      "tier": "periodo",
+      "predicate": "ingresar",
+      "predicate_text": "ingresa al Partido Comunista",
+      "canonical": "p_44105d11d77e",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "a",
+        "entity": "e_26984a0f844f",
+        "as": "Partido Comunista"
+       }
+      ],
+      "time": {
+       "value": "1945-07-08",
+       "kind": "date",
+       "start": "1945-07-08",
+       "end": "1945-07-08",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda y la política",
+      "title": "Pablo Neruda y la política",
+      "part": "cronologia",
+      "unit": 19,
+      "char_start": 979,
+      "char_end": 1148,
+      "sentence": "1945\n4 de marzo. Pablo Neruda es elegido senador de la República por las provincias de Tarapacá y Antofagasta. Meses después, el 8 de julio, ingresa al Partido Comunista"
+     }
+    ]
+   },
+   {
+    "n": 36,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_c542c7f91f47",
+      "tier": "periodo",
+      "predicate": "recibir",
+      "predicate_text": "lo recibe la Academia Brasileira de Letras",
+      "canonical": "p_d13ac57f4b47",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_6ec5e3bead6f",
+        "as": "Academia Brasileira de Letras"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       }
+      ],
+      "time": {
+       "value": "1945-07-30",
+       "kind": "date",
+       "start": "1945-07-30",
+       "end": "1945-07-30",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "cronologia",
+      "unit": 69,
+      "char_start": 12667,
+      "char_end": 14043,
+      "sentence": "1945\n4 de marzo. Es elegido senador de la República por las provincias de Tarapacá y Antofagasta en representación del Partido Comunista. Se publica el folleto Saludo al Norte y a Stalingrado. El 30 de mayo da su primer discurso en el Senado, que luego se edita en Cuatro discursos. El 8 de julio ingresa al Partido Comunista de Chile. El 30 de julio lo recibe la Academia Brasileira de Letras, el discurso de recepción lo efectuó Manuel Bandeira. En agosto ofrece una serie de recitales en Buenos Aires y Montevideo. En septiembre de ese año obtiene el Premio Nacional de Literatura. El 9 de noviembre, el reciente Premio Nacional y Matilde Urrutia viajan a la ciudad de Los Andes para recibir al matrimonio formado por Rafael Alberti y María Teresa León, junto a su pequeña hija Aitana. Los hospedan en su casa de Los Guindos y los acompañan en el homenaje que les rinde la Universidad de Chile, encabezado por el rector Juvenal Hernández, Ángel Cruchaga Santa María y Ricardo A. Latcham. También concurren a la función de gala en el teatro Municipal, que les prepara el Teatro Experimental dirigido por Pedro de la Barra que representa El licenciado Pathelin, en versión de Alberti, con decorados de Camilo Mori y José Venturelli. Realizan una gira por Valparaíso, Concepción y Valdivia. La visita culmina en Temuco, donde amba parejas y Aitiana pasan las fiestas navideñas"
+     }
+    ]
+   },
+   {
+    "n": 37,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_bed550a93090",
+      "tier": "periodo",
+      "predicate": "obtener",
+      "predicate_text": "obtiene el Premio Nacional de Literatura",
+      "canonical": "p_d13ac57f4b47",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_76e093bd7d00",
+        "as": "Premio Nacional de Literatura"
+       }
+      ],
+      "time": {
+       "value": "1945-09",
+       "kind": "year",
+       "start": "1945-09-01",
+       "end": "1945-09-30",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "cronologia",
+      "unit": 69,
+      "char_start": 12667,
+      "char_end": 14043,
+      "sentence": "1945\n4 de marzo. Es elegido senador de la República por las provincias de Tarapacá y Antofagasta en representación del Partido Comunista. Se publica el folleto Saludo al Norte y a Stalingrado. El 30 de mayo da su primer discurso en el Senado, que luego se edita en Cuatro discursos. El 8 de julio ingresa al Partido Comunista de Chile. El 30 de julio lo recibe la Academia Brasileira de Letras, el discurso de recepción lo efectuó Manuel Bandeira. En agosto ofrece una serie de recitales en Buenos Aires y Montevideo. En septiembre de ese año obtiene el Premio Nacional de Literatura. El 9 de noviembre, el reciente Premio Nacional y Matilde Urrutia viajan a la ciudad de Los Andes para recibir al matrimonio formado por Rafael Alberti y María Teresa León, junto a su pequeña hija Aitana. Los hospedan en su casa de Los Guindos y los acompañan en el homenaje que les rinde la Universidad de Chile, encabezado por el rector Juvenal Hernández, Ángel Cruchaga Santa María y Ricardo A. Latcham. También concurren a la función de gala en el teatro Municipal, que les prepara el Teatro Experimental dirigido por Pedro de la Barra que representa El licenciado Pathelin, en versión de Alberti, con decorados de Camilo Mori y José Venturelli. Realizan una gira por Valparaíso, Concepción y Valdivia. La visita culmina en Temuco, donde amba parejas y Aitiana pasan las fiestas navideñas"
+     }
+    ]
+   },
+   {
+    "n": 38,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_77b13f1f9ecf",
+      "tier": "periodo",
+      "predicate": "recibir",
+      "predicate_text": "para recibir al matrimonio formado por Rafael Alberti y María Teresa León, junto a su pequeña hija Aitana",
+      "canonical": "p_d13ac57f4b47",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_35349540088d",
+        "as": "Matilde Urrutia"
+       },
+       {
+        "role": "a",
+        "entity": "e_d03d58cac8dd",
+        "as": "Rafael Alberti"
+       },
+       {
+        "role": "a",
+        "entity": "e_a50e9cd07c39",
+        "as": "María Teresa León"
+       },
+       {
+        "role": "junto a",
+        "entity": "e_fb2b85e53cdb",
+        "as": "Aitana"
+       }
+      ],
+      "time": {
+       "value": "1945-11-09",
+       "kind": "date",
+       "start": "1945-11-09",
+       "end": "1945-11-09",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "cronologia",
+      "unit": 69,
+      "char_start": 12667,
+      "char_end": 14043,
+      "sentence": "1945\n4 de marzo. Es elegido senador de la República por las provincias de Tarapacá y Antofagasta en representación del Partido Comunista. Se publica el folleto Saludo al Norte y a Stalingrado. El 30 de mayo da su primer discurso en el Senado, que luego se edita en Cuatro discursos. El 8 de julio ingresa al Partido Comunista de Chile. El 30 de julio lo recibe la Academia Brasileira de Letras, el discurso de recepción lo efectuó Manuel Bandeira. En agosto ofrece una serie de recitales en Buenos Aires y Montevideo. En septiembre de ese año obtiene el Premio Nacional de Literatura. El 9 de noviembre, el reciente Premio Nacional y Matilde Urrutia viajan a la ciudad de Los Andes para recibir al matrimonio formado por Rafael Alberti y María Teresa León, junto a su pequeña hija Aitana. Los hospedan en su casa de Los Guindos y los acompañan en el homenaje que les rinde la Universidad de Chile, encabezado por el rector Juvenal Hernández, Ángel Cruchaga Santa María y Ricardo A. Latcham. También concurren a la función de gala en el teatro Municipal, que les prepara el Teatro Experimental dirigido por Pedro de la Barra que representa El licenciado Pathelin, en versión de Alberti, con decorados de Camilo Mori y José Venturelli. Realizan una gira por Valparaíso, Concepción y Valdivia. La visita culmina en Temuco, donde amba parejas y Aitiana pasan las fiestas navideñas"
+     }
+    ]
+   },
+   {
+    "n": 39,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_12a6093d1d3f",
+      "tier": "periodo",
+      "predicate": "ingresar",
+      "predicate_text": "ingresó",
+      "canonical": "p_44105d11d77e",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "a",
+        "entity": "e_26984a0f844f",
+        "as": "Partido Comunista"
+       }
+      ],
+      "time": {
+       "value": "1945",
+       "kind": "year",
+       "start": "1945-01-01",
+       "end": "1945-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda y la política",
+      "title": "Pablo Neruda y la política",
+      "part": "presentacion",
+      "unit": 9,
+      "char_start": 1708,
+      "char_end": 2061,
+      "sentence": "Empujado por los sucesos de España, Neruda comenzó un largo camino en la política, que lo llevó no sólo a dotar a su poesía del sentido social presente en muchos de sus textos, sino a asumir tareas en el Senado de la República a partir de 1945, año en que fue elegido senador por Tarapacá y Antofagasta y en el que ingresó al Partido Comunista de Chile."
+     }
+    ]
+   },
+   {
+    "n": 40,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_39bce6def8af",
+      "tier": "periodo",
+      "predicate": "asumir tareas",
+      "predicate_text": "a asumir tareas",
+      "canonical": "p_8e7dc970b37f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "en",
+        "entity": "e_f525983124c4",
+        "as": "Senado de la República"
+       }
+      ],
+      "time": {
+       "value": "1945",
+       "kind": "year",
+       "start": "1945-01-01",
+       "end": "1945-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda y la política",
+      "title": "Pablo Neruda y la política",
+      "part": "presentacion",
+      "unit": 9,
+      "char_start": 1708,
+      "char_end": 2061,
+      "sentence": "Empujado por los sucesos de España, Neruda comenzó un largo camino en la política, que lo llevó no sólo a dotar a su poesía del sentido social presente en muchos de sus textos, sino a asumir tareas en el Senado de la República a partir de 1945, año en que fue elegido senador por Tarapacá y Antofagasta y en el que ingresó al Partido Comunista de Chile."
+     }
+    ]
+   },
+   {
+    "n": 41,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_af2bbe1dc2a0",
+      "tier": "periodo",
+      "predicate": "asumir como jefe nacional de propaganda para la candidatura",
+      "predicate_text": "Asume como jefe nacional de propaganda para la candidatura de Gabriel González Videla",
+      "canonical": "p_b81ac7ac1db4",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "de",
+        "entity": "e_6aff7de8513c",
+        "as": "Gabriel González Videla"
+       }
+      ],
+      "time": {
+       "value": "1946",
+       "kind": "year",
+       "start": "1946-01-01",
+       "end": "1946-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "cronologia",
+      "unit": 70,
+      "char_start": 14045,
+      "char_end": 14581,
+      "sentence": "1946\n18 de enero. El gobierno de México lo condecora con la Orden al Mérito del Águila Azteca. El 29 de marzo ofrece la conferencia: \"Viaje al norte de Chile\". Asume como jefe nacional de propaganda para la candidatura de Gabriel González Videla a la presidencia de la República. En Checoeslovaquia, se edita España en el corazón; en Estados Unidos y en Copenhague Residencia en la tierra; en Brasil Veinte poemas de amor y una canción desesperada. Desde el 28 de diciembre, por una sentencia judicial, su nombre legal será Pablo Neruda"
+     }
+    ]
+   },
+   {
+    "n": 42,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_a4cf1d53e602",
+      "tier": "periodo",
+      "predicate": "recibir",
+      "predicate_text": "recibe el Premio Stalin de la Paz",
+      "canonical": "p_d13ac57f4b47",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_4b91166e7e99",
+        "as": "Premio Stalin de la Paz"
+       }
+      ],
+      "time": {
+       "value": "1953-12-20",
+       "kind": "date",
+       "start": "1953-12-20",
+       "end": "1953-12-20",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "cronologia",
+      "unit": 77,
+      "char_start": 19539,
+      "char_end": 19967,
+      "sentence": "1953\n22 de enero. Regresa a Chile. Trabaja en la organización del Congreso Continental de la Cultura que se realiza en abril, en Santiago. Asisten grandes personalidades como Diego Rivera, Nicolás Guillén y Jorge Amado, entre otros. La editorial Nascimento publica Todo el amor y editorial Austral su Poesía política. El 20 de diciembre recibe el Premio Stalin de la Paz. Comienza la construcción de su nueva casa: \"La Chascona\""
+     }
+    ]
+   },
+   {
+    "n": 43,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_33f688844701",
+      "tier": "periodo",
+      "predicate": "trabajar",
+      "predicate_text": "Trabaja",
+      "canonical": "p_a4adaa626dee",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "en",
+        "literal": "la campaña presidencial"
+       }
+      ],
+      "time": {
+       "value": "1964",
+       "kind": "year",
+       "start": "1964-01-01",
+       "end": "1964-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "cronologia",
+      "unit": 88,
+      "char_start": 25574,
+      "char_end": 26570,
+      "sentence": "1964\nAparece Pablo Neruda, obra del crítico y académico de la lengua, Raúl Silva Castro. La Biblioteca Nacional de Chile conmemora el sexagésimo aniversario del poeta con una serie de actividades, que se inician con una exposición y un ciclo de conferencias. En la inauguración del ciclo, luego de las palabras del director, Guillermo Feliú Cruz, Pablo Neruda interviene con el texto: \"Cómo veo mi propia obra\". Participaron en estas conferencias: Fernando Alegría, Mario Rodríguez, Hernán Loyola, Hugo Montes, Nelson Osorio, Luis Sánchez Latorre, Volodia Teitelboim, Manuel Rojas, Jaime Giordano y Federico Schopf. Las revistas Alerce, Aurora y Mapocho, le dedican números especiales. En julio, la editorial Losada publica Memorial de Isla Negra, edición de cinco tomos con títulos diversos y su traducción de Romeo y Julieta. Trabaja en la campaña presidencial; recorre el país de norte a sur. El 10 de octubre, se estrena, por el Instituto de Teatro de la Universidad de Chile: Romeo y Julieta"
+     }
+    ]
+   },
+   {
+    "n": 44,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_0e6cd4877222",
+      "tier": "periodo",
+      "predicate": "designar",
+      "predicate_text": "el comité central del Partido Comunista lo designa candidato a la Presidencia de la República",
+      "canonical": "p_8f77ae06ca75",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_26984a0f844f",
+        "as": "Partido Comunista de Chile"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "atributo",
+        "literal": "candidato a la Presidencia de la República"
+       }
+      ],
+      "time": {
+       "value": "1969-09-30",
+       "kind": "date",
+       "start": "1969-09-30",
+       "end": "1969-09-30",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "cronologia",
+      "unit": 93,
+      "char_start": 29294,
+      "char_end": 29692,
+      "sentence": "1969\nAparecen sus libros Fin de mundo y Aún. El 30 de septiembre, el comité central del Partido Comunista lo designa candidato a la Presidencia de la República. En tal condición recorre todo el país y participa en numerosas asambleas y concentraciones populares. Posteriormente, retira su candidatura para dar lugar a la designación de Salvador Allende G., como candidato único de la Unidad Popular"
+     }
+    ]
+   },
+   {
+    "n": 45,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_838fb7675499",
+      "tier": "periodo",
+      "predicate": "designar",
+      "predicate_text": "designa a Pablo Neruda candidato a la Presidencia de la República",
+      "canonical": "p_8f77ae06ca75",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_2852abeaf5ad",
+        "as": "Comité Central del Partido Comunista"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "atributo",
+        "literal": "candidato a la Presidencia de la República"
+       }
+      ],
+      "time": {
+       "value": "1969",
+       "kind": "year",
+       "start": "1969-01-01",
+       "end": "1969-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda y la política",
+      "title": "Pablo Neruda y la política",
+      "part": "cronologia",
+      "unit": 27,
+      "char_start": 2170,
+      "char_end": 2498,
+      "sentence": "1969\nEl Comité Central del Partido Comunista designa a Pablo Neruda candidato a la Presidencia de la República. En tal condición recorre todo el país y llega a las conversaciones que materializan la formación de la Unidad Popular. Posteriormente se retira para dar lugar a la designación de Salvador Allende como candidato único"
+     }
+    ]
+   },
+   {
+    "n": 46,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_dbc309892376",
+      "tier": "periodo",
+      "predicate": "retirarse",
+      "predicate_text": "se retira",
+      "canonical": "p_1a593bde3742",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       }
+      ],
+      "time": {
+       "value": "1969",
+       "kind": "year",
+       "start": "1969-01-01",
+       "end": "1969-12-31",
+       "explicit": false
+      },
+      "stem": "Pablo Neruda y la política",
+      "title": "Pablo Neruda y la política",
+      "part": "cronologia",
+      "unit": 27,
+      "char_start": 2170,
+      "char_end": 2498,
+      "sentence": "1969\nEl Comité Central del Partido Comunista designa a Pablo Neruda candidato a la Presidencia de la República. En tal condición recorre todo el país y llega a las conversaciones que materializan la formación de la Unidad Popular. Posteriormente se retira para dar lugar a la designación de Salvador Allende como candidato único"
+     }
+    ]
+   },
+   {
+    "n": 47,
+    "own": false,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_69a599ebfacd",
+      "tier": "periodo",
+      "predicate": "designar",
+      "predicate_text": "Neruda es designado como embajador de Chile ante el gobierno de Francia",
+      "canonical": "p_8f77ae06ca75",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "atributo",
+        "entity": "e_4bfd04483358",
+        "as": "embajador de Chile ante el gobierno de Francia"
+       }
+      ],
+      "time": {
+       "value": "1970",
+       "kind": "year",
+       "start": "1970-01-01",
+       "end": "1970-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "cronologia",
+      "unit": 94,
+      "char_start": 29694,
+      "char_end": 30006,
+      "sentence": "1970\nParticipa activamente en la campaña presidencial de Salvador Allende G.. La editorial Losada publica La espada encendida y Las piedras del cielo. Con el triunfo de la Unidad Popular, Salvador Allende asume la presidencia de la nación y Neruda es designado como embajador de Chile ante el gobierno de Francia"
+     }
+    ]
+   },
+   {
+    "n": 48,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_777586b286fa",
+      "tier": "periodo",
+      "predicate": "asumir",
+      "predicate_text": "asumen",
+      "canonical": "p_28bb91ab209f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_775965691748",
+        "as": "Armando Uribe"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_fdcad0b22db2",
+        "as": "Humberto Díaz-Casanueva"
+       },
+       {
+        "role": "objeto",
+        "literal": "responsabilidades diplomáticas y de gobierno"
+       }
+      ],
+      "time": {
+       "value": "1970",
+       "kind": "year",
+       "start": "1970-01-01",
+       "end": "1970-12-31",
+       "explicit": true
+      },
+      "stem": "Poesía política en Chile",
+      "title": "Poesía política en Chile",
+      "part": "cronologia",
+      "unit": 17,
+      "char_start": 873,
+      "char_end": 1128,
+      "sentence": "1970\nEn las elecciones presidenciales triunfa la Unidad Popular, eligiendo a Salvador Allende como Presidente de la República. Numerosos poetas asumen responsabilidades diplomáticas y de gobierno, como Armando Uribe, Pablo Neruda y Humberto Díaz-Casanueva"
+     }
+    ]
+   },
+   {
+    "n": 49,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_41e69ad53372",
+      "tier": "periodo",
+      "predicate": "recibir",
+      "predicate_text": "El gobierno y el pueblo de Chile lo reciben en un gran acto de masas en el Estadio Nacional de Santiago",
+      "canonical": "p_d13ac57f4b47",
+      "args": [
+       {
+        "role": "sujeto",
+        "literal": "el gobierno"
+       },
+       {
+        "role": "sujeto",
+        "literal": "el pueblo"
+       },
+       {
+        "role": "de",
+        "entity": "e_65051a2c090a",
+        "as": "Chile"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "en",
+        "entity": "e_05430a67b1c9",
+        "as": "Estadio Nacional de Santiago"
+       }
+      ],
+      "time": {
+       "value": "1972-11",
+       "kind": "date",
+       "start": "1972-11-01",
+       "end": "1972-11-30",
+       "explicit": false
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "cronologia",
+      "unit": 96,
+      "char_start": 30182,
+      "char_end": 30619,
+      "sentence": "1972\nViaja a Nueva York invitado por el Pen Club Internacional. Allí pronuncia el discurso inaugural, denunciando en esa oportunidad el bloqueo norteamericano contra Chile. Renuncia a su cargo de embajador en Francia y regresa a Chile en noviembre. El gobierno y el pueblo de Chile lo reciben en un gran acto de masas en el Estadio Nacional de Santiago. La editorial Losada publica Geografía infructuosa. Comienza a redactar sus memorias"
+     }
+    ]
+   },
+   {
+    "n": 50,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_d4bfbcbd6a38",
+      "tier": "periodo",
+      "predicate": "recibir",
+      "predicate_text": "le reciben",
+      "canonical": "p_d13ac57f4b47",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_e9601b223565",
+        "as": "gobierno de Chile"
+       },
+       {
+        "role": "sujeto",
+        "literal": "el pueblo chileno"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "en",
+        "entity": "e_05430a67b1c9",
+        "as": "Estadio Nacional de Santiago"
+       }
+      ],
+      "time": {
+       "value": "1972-11",
+       "kind": "date",
+       "start": "1972-11-01",
+       "end": "1972-11-30",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda diplomático (1927-1973)",
+      "title": "Pablo Neruda diplomático (1927-1973)",
+      "part": "cronologia",
+      "unit": 51,
+      "char_start": 3880,
+      "char_end": 4208,
+      "sentence": "1972\nViaja a Nueva York invitado por el Pen Club Internacional y pronuncia el discurso inaugural, denunciando el bloqueo norteamericano contra Chile. Renuncia a su cargo de embajador en Francia y regresa a Chile en noviembre. El Gobierno y el pueblo chileno le reciben en un gran acto de masas en el Estadio Nacional de Santiago"
+     }
+    ]
+   },
+   {
+    "n": 51,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_b00fded55ee4",
+      "tier": "periodo",
+      "predicate": "recibir",
+      "predicate_text": "le reciben en un gran acto de masas en el Estadio Nacional de Santiago",
+      "canonical": "p_d13ac57f4b47",
+      "args": [
+       {
+        "role": "sujeto",
+        "literal": "El Gobierno"
+       },
+       {
+        "role": "sujeto",
+        "literal": "el pueblo chileno"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "en",
+        "entity": "e_05430a67b1c9",
+        "as": "Estadio Nacional de Santiago"
+       }
+      ],
+      "time": {
+       "value": "1972-11",
+       "kind": "date",
+       "start": "1972-11-01",
+       "end": "1972-11-30",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda y la política",
+      "title": "Pablo Neruda y la política",
+      "part": "cronologia",
+      "unit": 29,
+      "char_start": 2671,
+      "char_end": 2999,
+      "sentence": "1972\nViaja a Nueva York invitado por el Pen Club Internacional y pronuncia el discurso inaugural, denunciando el bloqueo norteamericano contra Chile. Renuncia a su cargo de embajador en Francia y regresa a Chile en noviembre. El Gobierno y el pueblo chileno le reciben en un gran acto de masas en el Estadio Nacional de Santiago"
+     }
+    ]
+   },
+   {
+    "n": 52,
+    "own": false,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_9b719ab1542c",
+      "tier": "periodo",
+      "predicate": "renunciar",
+      "predicate_text": "Renuncia a su cargo de embajador en Francia",
+      "canonical": "p_1a593bde3742",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "a",
+        "entity": "e_4bfd04483358",
+        "as": "embajador de Chile ante el gobierno de Francia"
+       }
+      ],
+      "time": {
+       "value": "1972",
+       "kind": "year",
+       "start": "1972-01-01",
+       "end": "1972-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "cronologia",
+      "unit": 96,
+      "char_start": 30182,
+      "char_end": 30619,
+      "sentence": "1972\nViaja a Nueva York invitado por el Pen Club Internacional. Allí pronuncia el discurso inaugural, denunciando en esa oportunidad el bloqueo norteamericano contra Chile. Renuncia a su cargo de embajador en Francia y regresa a Chile en noviembre. El gobierno y el pueblo de Chile lo reciben en un gran acto de masas en el Estadio Nacional de Santiago. La editorial Losada publica Geografía infructuosa. Comienza a redactar sus memorias"
+     }
+    ]
+   },
+   {
+    "n": 53,
+    "own": false,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_4ca10ef4067c",
+      "tier": "periodo",
+      "predicate": "renunciar el cargo",
+      "predicate_text": "Renuncia",
+      "canonical": "p_1a593bde3742",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "de",
+        "entity": "e_a52fa11e6e12",
+        "as": "Francia"
+       }
+      ],
+      "time": {
+       "value": "1972",
+       "kind": "year",
+       "start": "1972-01-01",
+       "end": "1972-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda diplomático (1927-1973)",
+      "title": "Pablo Neruda diplomático (1927-1973)",
+      "part": "cronologia",
+      "unit": 51,
+      "char_start": 3880,
+      "char_end": 4208,
+      "sentence": "1972\nViaja a Nueva York invitado por el Pen Club Internacional y pronuncia el discurso inaugural, denunciando el bloqueo norteamericano contra Chile. Renuncia a su cargo de embajador en Francia y regresa a Chile en noviembre. El Gobierno y el pueblo chileno le reciben en un gran acto de masas en el Estadio Nacional de Santiago"
+     }
+    ]
+   },
+   {
+    "n": 54,
+    "own": false,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_c5f07d4bb19f",
+      "tier": "periodo",
+      "predicate": "renunciar el cargo",
+      "predicate_text": "Renuncia a su cargo de embajador en Francia",
+      "canonical": "p_1a593bde3742",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "de",
+        "literal": "embajador"
+       },
+       {
+        "role": "en",
+        "entity": "e_a52fa11e6e12",
+        "as": "Francia"
+       }
+      ],
+      "time": {
+       "value": "1972",
+       "kind": "year",
+       "start": "1972-01-01",
+       "end": "1972-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda y la política",
+      "title": "Pablo Neruda y la política",
+      "part": "cronologia",
+      "unit": 29,
+      "char_start": 2671,
+      "char_end": 2999,
+      "sentence": "1972\nViaja a Nueva York invitado por el Pen Club Internacional y pronuncia el discurso inaugural, denunciando el bloqueo norteamericano contra Chile. Renuncia a su cargo de embajador en Francia y regresa a Chile en noviembre. El Gobierno y el pueblo chileno le reciben en un gran acto de masas en el Estadio Nacional de Santiago"
+     }
+    ]
+   },
+   {
+    "n": 55,
+    "own": true,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_28c7161afccc",
+      "tier": "periodo",
+      "predicate": "obtener",
+      "predicate_text": "obtiene",
+      "canonical": "p_d13ac57f4b47",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "objeto",
+        "literal": "el tercer premio"
+       },
+       {
+        "role": "con",
+        "entity": "e_2f764355a491",
+        "as": "Comunión ideal"
+       },
+       {
+        "role": "en",
+        "entity": "e_7ed17a2ce78a",
+        "as": "Juegos Florales del Maule"
+       }
+      ],
+      "time": {
+       "value": "1919",
+       "kind": "year",
+       "start": "1919-01-01",
+       "end": "1919-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "cronologia",
+      "unit": 40,
+      "char_start": 1396,
+      "char_end": 1927,
+      "sentence": "1919\nPublica trece poesías en Corre-Vuela. Colabora en Selva Austral de Temuco. Publica en revistas de Chillán y Valdivia. Bajo el seudónimo de Kundalini participa en los Juegos Florales del Maule, patrocinados por la revista Asteroides de Cauquenes, con su poema \"Comunión ideal\" y obtiene el tercer premio. También envía el poema \"Las emociones eternas\" con el seudónimo, Ricardo de Aramís. A este período corresponden los numerosos escritos que se encuentran en los llamados cuadernos de Temuco, y que contiene más de 200 poemas"
+     }
+    ]
+   },
+   {
+    "n": 56,
+    "own": true,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_9a76f5d626c8",
+      "tier": "periodo",
+      "predicate": "trabajar",
+      "predicate_text": "trabajó en",
+      "canonical": "p_a4adaa626dee",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_e607e325329f",
+        "as": "Carlos George-Nascimento"
+       },
+       {
+        "role": "en",
+        "entity": "e_282035d74272",
+        "as": "Crepusculario"
+       },
+       {
+        "role": "de",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       }
+      ],
+      "time": {
+       "value": "1923",
+       "kind": "year",
+       "start": "1923-01-01",
+       "end": "1923-12-31",
+       "explicit": true
+      },
+      "stem": "Editorial y Librería Nascimento (1875-1986)",
+      "title": "Editorial y Librería Nascimento (1875-1986)",
+      "part": "presentacion",
+      "unit": 13,
+      "char_start": 1879,
+      "char_end": 1936,
+      "sentence": "Luego, en 1923, trabajó en Crepusculario de Pablo Neruda."
+     }
+    ]
+   },
+   {
+    "n": 57,
+    "own": true,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_227552630e91",
+      "tier": "periodo",
+      "predicate": "nombrar miembro",
+      "predicate_text": "Lo nombran miembro del Consejo Mundial de la Paz",
+      "canonical": "p_adf54e7bd612",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "de",
+        "entity": "e_5181d5e78792",
+        "as": "Consejo Mundial de la Paz"
+       }
+      ],
+      "time": {
+       "value": "1949",
+       "kind": "year",
+       "start": "1949-01-01",
+       "end": "1949-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda y la política",
+      "title": "Pablo Neruda y la política",
+      "part": "cronologia",
+      "unit": 21,
+      "char_start": 1356,
+      "char_end": 1587,
+      "sentence": "1949\nSale de Chile cruzando la cordillera por la región austral. Asiste al Primer Congreso Mundial de Partidarios de la Paz, revelando simultáneamente la incógnita sobre su paradero. Lo nombran miembro del Consejo Mundial de la Paz"
+     }
+    ]
+   },
+   {
+    "n": 58,
+    "own": true,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_3a9fd3faaee9",
+      "tier": "periodo",
+      "predicate": "trabajar",
+      "predicate_text": "comienza a trabajar",
+      "canonical": "p_a4adaa626dee",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c4056680bccc",
+        "as": "Vicente Bianchi Alarcón"
+       },
+       {
+        "role": "con",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "sobre",
+        "entity": "e_c9724a69c040",
+        "as": "Música para la Historia de Chile"
+       }
+      ],
+      "time": {
+       "value": "1955",
+       "kind": "year",
+       "start": "1955-01-01",
+       "end": "1955-12-31",
+       "explicit": true
+      },
+      "stem": "Vicente Bianchi Alarcón (1920-2018)",
+      "title": "Vicente Bianchi Alarcón (1920-2018)",
+      "part": "cronologia",
+      "unit": 29,
+      "char_start": 952,
+      "char_end": 1087,
+      "sentence": "1955\nVicente Bianchi comienza a trabajar con Pablo Neruda la Música para la Historia de Chile. Nacen las \"Tonadas de Manuel Rodríguez\"."
+     }
+    ]
+   },
+   {
+    "n": 59,
+    "own": true,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_1ae38cf0f65c",
+      "tier": "periodo",
+      "predicate": "trabajar sobre textos",
+      "predicate_text": "comenzó a trabajar",
+      "canonical": "p_126508757756",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c4056680bccc",
+        "as": "Vicente Bianchi Alarcón"
+       },
+       {
+        "role": "de",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       }
+      ],
+      "time": {
+       "value": "1955/..",
+       "kind": "period",
+       "start": "1955-01-01",
+       "end": null,
+       "explicit": false
+      },
+      "stem": "Vicente Bianchi Alarcón (1920-2018)",
+      "title": "Vicente Bianchi Alarcón (1920-2018)",
+      "part": "presentacion",
+      "unit": 6,
+      "char_start": 637,
+      "char_end": 771,
+      "sentence": "En esa misma época comenzó a trabajar sobre textos del poeta Pablo Neruda, con quien conformó una dupla creativa que duró varios años."
+     }
+    ]
+   },
+   {
+    "n": 60,
+    "own": true,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_52c511e93e44",
+      "tier": "periodo",
+      "predicate": "trabajar en la campaña política",
+      "predicate_text": "Trabaja en la campaña política para la elección presidencial, apoyando al candidato de la izquierda, Salvador Allende G.",
+      "canonical": "p_97c8468f94d7",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "para",
+        "literal": "la elección presidencial"
+       },
+       {
+        "role": "apoyando a",
+        "entity": "e_b9ea386d3944",
+        "as": "Salvador Allende"
+       }
+      ],
+      "time": {
+       "value": "1958",
+       "kind": "year",
+       "start": "1958-01-01",
+       "end": "1958-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "cronologia",
+      "unit": 82,
+      "char_start": 22766,
+      "char_end": 23002,
+      "sentence": "1958\nTrabaja en la campaña política para la elección presidencial, apoyando al candidato de la izquierda, Salvador Allende G. Realiza giras y participa en concentraciones populares. El 18 de agosto, editorial Losada publica Estravagario"
+     }
+    ]
+   },
+   {
+    "n": 61,
+    "own": true,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_be7dd29daafe",
+      "tier": "periodo",
+      "predicate": "trabajar",
+      "predicate_text": "Trabaja en la campaña presidencial de Salvador Allende",
+      "canonical": "p_a4adaa626dee",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "en",
+        "entity": "e_22d21d63146e",
+        "as": "elecciones de 1970"
+       }
+      ],
+      "time": {
+       "value": "1958",
+       "kind": "year",
+       "start": "1958-01-01",
+       "end": "1958-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda y la política",
+      "title": "Pablo Neruda y la política",
+      "part": "cronologia",
+      "unit": 24,
+      "char_start": 1745,
+      "char_end": 1847,
+      "sentence": "1958\nTrabaja en la campaña presidencial de Salvador Allende. Realiza giras y concentraciones populares"
+     }
+    ]
+   },
+   {
+    "n": 62,
+    "own": true,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_2cc14be523b1",
+      "tier": "periodo",
+      "predicate": "nombrar",
+      "predicate_text": "lo nombra miembro académico",
+      "canonical": "p_aba1c00c537a",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "atributo",
+        "literal": "miembro académico"
+       },
+       {
+        "role": "de",
+        "entity": "e_5ddea9c5254d",
+        "as": "Facultad de Filosofía y Educación de la Universidad de Chile"
+       }
+      ],
+      "time": {
+       "value": "1962-03-30",
+       "kind": "date",
+       "start": "1962-03-30",
+       "end": "1962-03-30",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "cronologia",
+      "unit": 86,
+      "char_start": 24449,
+      "char_end": 25069,
+      "sentence": "1962\nEnero. O Cruceiro Internacional, inicia, en una serie que consta de diez números, un homenaje a Neruda: \"Memorias y recuerdos de Pablo Neruda: Las vidas del poeta\". El 30 de marzo, la Facultad de Filosofía y Educación de la Universidad de Chile lo nombra miembro académico. El discurso de recepción lo realiza el poeta Nicanor Parra. Los textos de ambos poetas fueron reunidos en: Discursos, publicados por Editorial Nascimento. Emprende un nuevo viaje y visita la URSS, Bulgaria, Italia y Francia. En septiembre, la editorial Losada publica Plenos poderes. A su regreso a Chile, se instala en su casa de Valparaíso"
+     }
+    ]
+   },
+   {
+    "n": 63,
+    "own": true,
+    "query": 1,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_8b4d3e15ed9c",
+      "tier": "periodo",
+      "predicate": "designar",
+      "predicate_text": "es designado embajador",
+      "canonical": "p_8f77ae06ca75",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "atributo",
+        "literal": "embajador"
+       },
+       {
+        "role": "ante",
+        "entity": "e_a52fa11e6e12",
+        "as": "Francia"
+       }
+      ],
+      "time": {
+       "value": "1970",
+       "kind": "year",
+       "start": "1970-01-01",
+       "end": "1970-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda y la política",
+      "title": "Pablo Neruda y la política",
+      "part": "cronologia",
+      "unit": 28,
+      "char_start": 2500,
+      "char_end": 2669,
+      "sentence": "1970\nParticipa activamente en la campaña presidencial de Salvador Allende. Con el triunfo de la Unidad Popular, Neruda es designado embajador ante el gobierno de Francia"
+     }
+    ]
+   },
+   {
+    "n": 64,
+    "own": true,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_ff1afddeb385",
+      "tier": "periodo",
+      "predicate": "obtener",
+      "predicate_text": "Pablo Neruda obtiene el Premio Nobel de Literatura",
+      "canonical": "p_d13ac57f4b47",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_caccfca4715c",
+        "as": "Premio Nobel de Literatura"
+       }
+      ],
+      "time": {
+       "value": "1971-10-21",
+       "kind": "date",
+       "start": "1971-10-21",
+       "end": "1971-10-21",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "cronologia",
+      "unit": 95,
+      "char_start": 30008,
+      "char_end": 30180,
+      "sentence": "1971\n21 de octubre. Pablo Neruda obtiene el Premio Nobel de Literatura, siendo así el sexto escritor de habla hispana y el tercer latinoamericano que recibe esta distinción"
+     }
+    ]
+   },
+   {
+    "n": 65,
+    "own": true,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_0117ce0ece1c",
+      "tier": "periodo",
+      "predicate": "recibir",
+      "predicate_text": "recibió",
+      "canonical": "p_d13ac57f4b47",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_caccfca4715c",
+        "as": "Premio Nobel de Literatura"
+       }
+      ],
+      "time": {
+       "value": "1971",
+       "kind": "year",
+       "start": "1971-01-01",
+       "end": "1971-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "presentacion",
+      "unit": 30,
+      "char_start": 5748,
+      "char_end": 5965,
+      "sentence": "En 1945 fue galardonado con el Premio Nacional de Literatura y en 1971 recibió el Premio Nobel de Literatura, siendo el sexto escritor de habla hispana y el tercer latinoamericano en recibir tan importante distinción."
+     }
+    ]
+   },
+   {
+    "n": 66,
+    "own": true,
+    "query": 1,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_ac08c7ed6042",
+      "tier": "periodo",
+      "predicate": "presentar su renuncia",
+      "predicate_text": "presenta su renuncia",
+      "canonical": "p_1a593bde3742",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "como",
+        "literal": "embajador"
+       }
+      ],
+      "time": {
+       "value": "1972",
+       "kind": "year",
+       "start": "1972-01-01",
+       "end": "1972-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda diplomático (1927-1973)",
+      "title": "Pablo Neruda diplomático (1927-1973)",
+      "part": "presentacion",
+      "unit": 26,
+      "char_start": 2737,
+      "char_end": 2921,
+      "sentence": "Su último período en el Servicio Exterior de Chile, en calidad de embajador fue en París, desde marzo de 1971 hasta fines de 1972, momento en el que presenta su renuncia como embajador"
+     }
+    ]
+   },
+   {
+    "n": 67,
+    "own": true,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_96cb12194f5b",
+      "tier": "periodo",
+      "predicate": "obtener",
+      "predicate_text": "Obtiene la Beca de la Fundación Guggenheim",
+      "canonical": "p_d13ac57f4b47",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_de3e03b8e042",
+        "as": "Jorge Edwards"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_627dc4c50e3c",
+        "as": "Beca de la Fundación Guggenheim"
+       },
+       {
+        "role": "de",
+        "entity": "e_a612cef95ff5",
+        "as": "Estados Unidos"
+       },
+       {
+        "role": "para",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       }
+      ],
+      "time": {
+       "value": "1979",
+       "kind": "year",
+       "start": "1979-01-01",
+       "end": "1979-12-31",
+       "explicit": true
+      },
+      "stem": "Jorge Edwards (1931-2023)",
+      "title": "Jorge Edwards (1931-2023)",
+      "part": "cronologia",
+      "unit": 50,
+      "char_start": 1691,
+      "char_end": 1800,
+      "sentence": "1979\nObtiene la Beca de la Fundación Guggenheim de Estados Unidos para escribir sobre la vida de Pablo Neruda"
+     }
+    ]
+   },
+   {
+    "n": 68,
+    "own": true,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_653a528de22b",
+      "tier": "sinfecha",
+      "predicate": "nombrar",
+      "predicate_text": "recién nombrado Premio Nobel de Literatura",
+      "canonical": "p_aba1c00c537a",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "atributo",
+        "entity": "e_caccfca4715c",
+        "as": "Premio Nobel de Literatura"
+       }
+      ],
+      "time": {
+       "value": null,
+       "kind": "unknown",
+       "start": null,
+       "end": null,
+       "explicit": false
+      },
+      "stem": "Estadio Nacional (1938-2010)",
+      "title": "Estadio Nacional (1938-2010)",
+      "part": "cronologia",
+      "unit": 36,
+      "char_start": 715,
+      "char_end": 794,
+      "sentence": "1972\nHomenaje al poeta Pablo Neruda, recién nombrado Premio Nobel de Literatura"
+     }
+    ]
+   },
+   {
+    "n": 69,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_e527179d298e",
+      "tier": "periodo",
+      "predicate": "iniciar",
+      "predicate_text": "iniciada",
+      "canonical": "p_931e78502f18",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "objeto",
+        "literal": "su temprana carrera diplomática"
+       }
+      ],
+      "time": {
+       "value": "1927",
+       "kind": "year",
+       "start": "1927-01-01",
+       "end": "1927-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "presentacion",
+      "unit": 17,
+      "char_start": 3250,
+      "char_end": 3548,
+      "sentence": "A la par de estas circunstancias sociales, la introducción de la política en su poesía y vida fue impulsada por su temprana carrera diplomática iniciada en 1927, año en que fue nombrado como Cónsul chileno en Birmania, lo que inauguró sus contactos con el mundo y sus afanes por la justicia social."
+     }
+    ]
+   },
+   {
+    "n": 70,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_76c4f6cf65b8",
+      "tier": "periodo",
+      "predicate": "comenzar",
+      "predicate_text": "comenzó un largo camino en la política",
+      "canonical": "p_931e78502f18",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "objeto",
+        "literal": "un largo camino en la política"
+       }
+      ],
+      "time": {
+       "value": "1936",
+       "kind": "year",
+       "start": "1936-01-01",
+       "end": "1936-12-31",
+       "explicit": false
+      },
+      "stem": "Pablo Neruda y la política",
+      "title": "Pablo Neruda y la política",
+      "part": "presentacion",
+      "unit": 9,
+      "char_start": 1708,
+      "char_end": 2061,
+      "sentence": "Empujado por los sucesos de España, Neruda comenzó un largo camino en la política, que lo llevó no sólo a dotar a su poesía del sentido social presente en muchos de sus textos, sino a asumir tareas en el Senado de la República a partir de 1945, año en que fue elegido senador por Tarapacá y Antofagasta y en el que ingresó al Partido Comunista de Chile."
+     }
+    ]
+   },
+   {
+    "n": 71,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_f540f973711f",
+      "tier": "periodo",
+      "predicate": "regresar",
+      "predicate_text": "Regresa a Chile",
+      "canonical": "p_60ab455fc4e5",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "a",
+        "entity": "e_65051a2c090a",
+        "as": "Chile"
+       }
+      ],
+      "time": {
+       "value": "1940-01-02",
+       "kind": "date",
+       "start": "1940-01-02",
+       "end": "1940-01-02",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "cronologia",
+      "unit": 64,
+      "char_start": 10143,
+      "char_end": 10510,
+      "sentence": "1940\n2 de enero. Regresa a Chile. Continúa escribiendo el Canto general de Chile, que después se transformaría en el Canto general. Amado Alonso publica Poesía y estilo de Pablo Neruda, editado por Losada. Se publica Veinte poemas de amor y una canción desesperada en esperanto. El 16 de agosto llega a ciudad de México para asumir el cargo de cónsul general de Chile"
+     }
+    ]
+   },
+   {
+    "n": 72,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_6bb591dfa776",
+      "tier": "periodo",
+      "predicate": "llegar",
+      "predicate_text": "llega a ciudad de México",
+      "canonical": "p_ec24f23b3aec",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "a",
+        "entity": "e_620d75e6357f",
+        "as": "ciudad de México"
+       }
+      ],
+      "time": {
+       "value": "1940-08-16",
+       "kind": "date",
+       "start": "1940-08-16",
+       "end": "1940-08-16",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "cronologia",
+      "unit": 64,
+      "char_start": 10143,
+      "char_end": 10510,
+      "sentence": "1940\n2 de enero. Regresa a Chile. Continúa escribiendo el Canto general de Chile, que después se transformaría en el Canto general. Amado Alonso publica Poesía y estilo de Pablo Neruda, editado por Losada. Se publica Veinte poemas de amor y una canción desesperada en esperanto. El 16 de agosto llega a ciudad de México para asumir el cargo de cónsul general de Chile"
+     }
+    ]
+   },
+   {
+    "n": 73,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_986da07ca6bf",
+      "tier": "periodo",
+      "predicate": "escribir",
+      "predicate_text": "Continúa escribiendo el Canto general de Chile",
+      "canonical": "p_6aaf02f17df8",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_b6b37a71d798",
+        "as": "Canto general de Chile"
+       }
+      ],
+      "time": {
+       "value": "1940",
+       "kind": "year",
+       "start": "1940-01-01",
+       "end": "1940-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "cronologia",
+      "unit": 64,
+      "char_start": 10143,
+      "char_end": 10510,
+      "sentence": "1940\n2 de enero. Regresa a Chile. Continúa escribiendo el Canto general de Chile, que después se transformaría en el Canto general. Amado Alonso publica Poesía y estilo de Pablo Neruda, editado por Losada. Se publica Veinte poemas de amor y una canción desesperada en esperanto. El 16 de agosto llega a ciudad de México para asumir el cargo de cónsul general de Chile"
+     }
+    ]
+   },
+   {
+    "n": 74,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_1cea3d7079e8",
+      "tier": "periodo",
+      "predicate": "viajar",
+      "predicate_text": "Realiza un viaje a Guatemala",
+      "canonical": "p_3ce867c1d2a0",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "a",
+        "entity": "e_f11f2b644078",
+        "as": "Guatemala"
+       }
+      ],
+      "time": {
+       "value": "1941",
+       "kind": "year",
+       "start": "1941-01-01",
+       "end": "1941-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "cronologia",
+      "unit": 65,
+      "char_start": 10512,
+      "char_end": 10868,
+      "sentence": "1941\nEscribe \"Un canto para Bolívar\", que luego publica la Universidad Nacional Autónoma de México. Realiza un viaje a Guatemala. En octubre, la Universidad de Michoacán lo nombra doctor honoris causa. En diciembre, es agredido por un grupo de fanáticos nazis en Cuernavaca. Por este incidente, recibe la adhesión de numerosos intelectuales de toda América"
+     }
+    ]
+   },
+   {
+    "n": 75,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_ce22e85dcb5a",
+      "tier": "periodo",
+      "predicate": "escribir",
+      "predicate_text": "Escribe \"Un canto para Bolívar\"",
+      "canonical": "p_6aaf02f17df8",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_34e06b8e10c9",
+        "as": "Un canto para Bolívar"
+       }
+      ],
+      "time": {
+       "value": "1941",
+       "kind": "year",
+       "start": "1941-01-01",
+       "end": "1941-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "cronologia",
+      "unit": 65,
+      "char_start": 10512,
+      "char_end": 10868,
+      "sentence": "1941\nEscribe \"Un canto para Bolívar\", que luego publica la Universidad Nacional Autónoma de México. Realiza un viaje a Guatemala. En octubre, la Universidad de Michoacán lo nombra doctor honoris causa. En diciembre, es agredido por un grupo de fanáticos nazis en Cuernavaca. Por este incidente, recibe la adhesión de numerosos intelectuales de toda América"
+     }
+    ]
+   },
+   {
+    "n": 76,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_7e2a7099efab",
+      "tier": "periodo",
+      "predicate": "elegir",
+      "predicate_text": "Es elegido senador de la República",
+      "canonical": "p_06e58c40c3f4",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "atributo",
+        "entity": "e_b5a6764d7435",
+        "as": "senador de la República"
+       },
+       {
+        "role": "por",
+        "entity": "e_01a90f1cf8fc",
+        "as": "Tarapacá"
+       },
+       {
+        "role": "por",
+        "entity": "e_c80e8496d266",
+        "as": "Antofagasta"
+       },
+       {
+        "role": "en representación de",
+        "entity": "e_26984a0f844f",
+        "as": "Partido Comunista de Chile"
+       }
+      ],
+      "time": {
+       "value": "1945-03-04",
+       "kind": "date",
+       "start": "1945-03-04",
+       "end": "1945-03-04",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "cronologia",
+      "unit": 69,
+      "char_start": 12667,
+      "char_end": 14043,
+      "sentence": "1945\n4 de marzo. Es elegido senador de la República por las provincias de Tarapacá y Antofagasta en representación del Partido Comunista. Se publica el folleto Saludo al Norte y a Stalingrado. El 30 de mayo da su primer discurso en el Senado, que luego se edita en Cuatro discursos. El 8 de julio ingresa al Partido Comunista de Chile. El 30 de julio lo recibe la Academia Brasileira de Letras, el discurso de recepción lo efectuó Manuel Bandeira. En agosto ofrece una serie de recitales en Buenos Aires y Montevideo. En septiembre de ese año obtiene el Premio Nacional de Literatura. El 9 de noviembre, el reciente Premio Nacional y Matilde Urrutia viajan a la ciudad de Los Andes para recibir al matrimonio formado por Rafael Alberti y María Teresa León, junto a su pequeña hija Aitana. Los hospedan en su casa de Los Guindos y los acompañan en el homenaje que les rinde la Universidad de Chile, encabezado por el rector Juvenal Hernández, Ángel Cruchaga Santa María y Ricardo A. Latcham. También concurren a la función de gala en el teatro Municipal, que les prepara el Teatro Experimental dirigido por Pedro de la Barra que representa El licenciado Pathelin, en versión de Alberti, con decorados de Camilo Mori y José Venturelli. Realizan una gira por Valparaíso, Concepción y Valdivia. La visita culmina en Temuco, donde amba parejas y Aitiana pasan las fiestas navideñas"
+     }
+    ]
+   },
+   {
+    "n": 77,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_e95021bf7e2b",
+      "tier": "periodo",
+      "predicate": "dar",
+      "predicate_text": "da su primer discurso en el Senado",
+      "canonical": "p_08fb52cf0b37",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_f525983124c4",
+        "as": "Senado"
+       }
+      ],
+      "time": {
+       "value": "1945-05-30",
+       "kind": "date",
+       "start": "1945-05-30",
+       "end": "1945-05-30",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "cronologia",
+      "unit": 69,
+      "char_start": 12667,
+      "char_end": 14043,
+      "sentence": "1945\n4 de marzo. Es elegido senador de la República por las provincias de Tarapacá y Antofagasta en representación del Partido Comunista. Se publica el folleto Saludo al Norte y a Stalingrado. El 30 de mayo da su primer discurso en el Senado, que luego se edita en Cuatro discursos. El 8 de julio ingresa al Partido Comunista de Chile. El 30 de julio lo recibe la Academia Brasileira de Letras, el discurso de recepción lo efectuó Manuel Bandeira. En agosto ofrece una serie de recitales en Buenos Aires y Montevideo. En septiembre de ese año obtiene el Premio Nacional de Literatura. El 9 de noviembre, el reciente Premio Nacional y Matilde Urrutia viajan a la ciudad de Los Andes para recibir al matrimonio formado por Rafael Alberti y María Teresa León, junto a su pequeña hija Aitana. Los hospedan en su casa de Los Guindos y los acompañan en el homenaje que les rinde la Universidad de Chile, encabezado por el rector Juvenal Hernández, Ángel Cruchaga Santa María y Ricardo A. Latcham. También concurren a la función de gala en el teatro Municipal, que les prepara el Teatro Experimental dirigido por Pedro de la Barra que representa El licenciado Pathelin, en versión de Alberti, con decorados de Camilo Mori y José Venturelli. Realizan una gira por Valparaíso, Concepción y Valdivia. La visita culmina en Temuco, donde amba parejas y Aitiana pasan las fiestas navideñas"
+     }
+    ]
+   },
+   {
+    "n": 78,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_d12c649aa315",
+      "tier": "periodo",
+      "predicate": "ofrecer",
+      "predicate_text": "ofrece una serie de recitales en Buenos Aires y Montevideo",
+      "canonical": "p_a7cc1a17f2cf",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_f15041a96e7b",
+        "as": "Buenos Aires"
+       },
+       {
+        "role": "en",
+        "entity": "e_7e4320f1dd1d",
+        "as": "Montevideo"
+       }
+      ],
+      "time": {
+       "value": "1945-08",
+       "kind": "year",
+       "start": "1945-08-01",
+       "end": "1945-08-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "cronologia",
+      "unit": 69,
+      "char_start": 12667,
+      "char_end": 14043,
+      "sentence": "1945\n4 de marzo. Es elegido senador de la República por las provincias de Tarapacá y Antofagasta en representación del Partido Comunista. Se publica el folleto Saludo al Norte y a Stalingrado. El 30 de mayo da su primer discurso en el Senado, que luego se edita en Cuatro discursos. El 8 de julio ingresa al Partido Comunista de Chile. El 30 de julio lo recibe la Academia Brasileira de Letras, el discurso de recepción lo efectuó Manuel Bandeira. En agosto ofrece una serie de recitales en Buenos Aires y Montevideo. En septiembre de ese año obtiene el Premio Nacional de Literatura. El 9 de noviembre, el reciente Premio Nacional y Matilde Urrutia viajan a la ciudad de Los Andes para recibir al matrimonio formado por Rafael Alberti y María Teresa León, junto a su pequeña hija Aitana. Los hospedan en su casa de Los Guindos y los acompañan en el homenaje que les rinde la Universidad de Chile, encabezado por el rector Juvenal Hernández, Ángel Cruchaga Santa María y Ricardo A. Latcham. También concurren a la función de gala en el teatro Municipal, que les prepara el Teatro Experimental dirigido por Pedro de la Barra que representa El licenciado Pathelin, en versión de Alberti, con decorados de Camilo Mori y José Venturelli. Realizan una gira por Valparaíso, Concepción y Valdivia. La visita culmina en Temuco, donde amba parejas y Aitiana pasan las fiestas navideñas"
+     }
+    ]
+   },
+   {
+    "n": 79,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_06fcb1d11cea",
+      "tier": "periodo",
+      "predicate": "acompañar",
+      "predicate_text": "los acompañan en el homenaje",
+      "canonical": "p_61aa4274a55d",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_35349540088d",
+        "as": "Matilde Urrutia"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_d03d58cac8dd",
+        "as": "Rafael Alberti"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_a50e9cd07c39",
+        "as": "María Teresa León"
+       },
+       {
+        "role": "en",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       }
+      ],
+      "time": {
+       "value": "1945-11",
+       "kind": "year",
+       "start": "1945-11-01",
+       "end": "1945-11-30",
+       "explicit": false
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "cronologia",
+      "unit": 69,
+      "char_start": 12667,
+      "char_end": 14043,
+      "sentence": "1945\n4 de marzo. Es elegido senador de la República por las provincias de Tarapacá y Antofagasta en representación del Partido Comunista. Se publica el folleto Saludo al Norte y a Stalingrado. El 30 de mayo da su primer discurso en el Senado, que luego se edita en Cuatro discursos. El 8 de julio ingresa al Partido Comunista de Chile. El 30 de julio lo recibe la Academia Brasileira de Letras, el discurso de recepción lo efectuó Manuel Bandeira. En agosto ofrece una serie de recitales en Buenos Aires y Montevideo. En septiembre de ese año obtiene el Premio Nacional de Literatura. El 9 de noviembre, el reciente Premio Nacional y Matilde Urrutia viajan a la ciudad de Los Andes para recibir al matrimonio formado por Rafael Alberti y María Teresa León, junto a su pequeña hija Aitana. Los hospedan en su casa de Los Guindos y los acompañan en el homenaje que les rinde la Universidad de Chile, encabezado por el rector Juvenal Hernández, Ángel Cruchaga Santa María y Ricardo A. Latcham. También concurren a la función de gala en el teatro Municipal, que les prepara el Teatro Experimental dirigido por Pedro de la Barra que representa El licenciado Pathelin, en versión de Alberti, con decorados de Camilo Mori y José Venturelli. Realizan una gira por Valparaíso, Concepción y Valdivia. La visita culmina en Temuco, donde amba parejas y Aitiana pasan las fiestas navideñas"
+     }
+    ]
+   },
+   {
+    "n": 80,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_25798247c9fa",
+      "tier": "periodo",
+      "predicate": "concurrir",
+      "predicate_text": "concurren a la función de gala en el teatro Municipal",
+      "canonical": "p_0317c965acb6",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_35349540088d",
+        "as": "Matilde Urrutia"
+       },
+       {
+        "role": "a",
+        "entity": "e_f35db2a20561",
+        "as": "teatro Municipal"
+       }
+      ],
+      "time": {
+       "value": "1945-11",
+       "kind": "year",
+       "start": "1945-11-01",
+       "end": "1945-11-30",
+       "explicit": false
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "cronologia",
+      "unit": 69,
+      "char_start": 12667,
+      "char_end": 14043,
+      "sentence": "1945\n4 de marzo. Es elegido senador de la República por las provincias de Tarapacá y Antofagasta en representación del Partido Comunista. Se publica el folleto Saludo al Norte y a Stalingrado. El 30 de mayo da su primer discurso en el Senado, que luego se edita en Cuatro discursos. El 8 de julio ingresa al Partido Comunista de Chile. El 30 de julio lo recibe la Academia Brasileira de Letras, el discurso de recepción lo efectuó Manuel Bandeira. En agosto ofrece una serie de recitales en Buenos Aires y Montevideo. En septiembre de ese año obtiene el Premio Nacional de Literatura. El 9 de noviembre, el reciente Premio Nacional y Matilde Urrutia viajan a la ciudad de Los Andes para recibir al matrimonio formado por Rafael Alberti y María Teresa León, junto a su pequeña hija Aitana. Los hospedan en su casa de Los Guindos y los acompañan en el homenaje que les rinde la Universidad de Chile, encabezado por el rector Juvenal Hernández, Ángel Cruchaga Santa María y Ricardo A. Latcham. También concurren a la función de gala en el teatro Municipal, que les prepara el Teatro Experimental dirigido por Pedro de la Barra que representa El licenciado Pathelin, en versión de Alberti, con decorados de Camilo Mori y José Venturelli. Realizan una gira por Valparaíso, Concepción y Valdivia. La visita culmina en Temuco, donde amba parejas y Aitiana pasan las fiestas navideñas"
+     }
+    ]
+   },
+   {
+    "n": 81,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_b957adb5a3d4",
+      "tier": "periodo",
+      "predicate": "hospedar",
+      "predicate_text": "Los hospedan en su casa de Los Guindos",
+      "canonical": "p_5625c36b60a8",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_35349540088d",
+        "as": "Matilde Urrutia"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_d03d58cac8dd",
+        "as": "Rafael Alberti"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_a50e9cd07c39",
+        "as": "María Teresa León"
+       },
+       {
+        "role": "en",
+        "entity": "e_65552f0afde5",
+        "as": "Los Guindos"
+       }
+      ],
+      "time": {
+       "value": "1945-11",
+       "kind": "year",
+       "start": "1945-11-01",
+       "end": "1945-11-30",
+       "explicit": false
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "cronologia",
+      "unit": 69,
+      "char_start": 12667,
+      "char_end": 14043,
+      "sentence": "1945\n4 de marzo. Es elegido senador de la República por las provincias de Tarapacá y Antofagasta en representación del Partido Comunista. Se publica el folleto Saludo al Norte y a Stalingrado. El 30 de mayo da su primer discurso en el Senado, que luego se edita en Cuatro discursos. El 8 de julio ingresa al Partido Comunista de Chile. El 30 de julio lo recibe la Academia Brasileira de Letras, el discurso de recepción lo efectuó Manuel Bandeira. En agosto ofrece una serie de recitales en Buenos Aires y Montevideo. En septiembre de ese año obtiene el Premio Nacional de Literatura. El 9 de noviembre, el reciente Premio Nacional y Matilde Urrutia viajan a la ciudad de Los Andes para recibir al matrimonio formado por Rafael Alberti y María Teresa León, junto a su pequeña hija Aitana. Los hospedan en su casa de Los Guindos y los acompañan en el homenaje que les rinde la Universidad de Chile, encabezado por el rector Juvenal Hernández, Ángel Cruchaga Santa María y Ricardo A. Latcham. También concurren a la función de gala en el teatro Municipal, que les prepara el Teatro Experimental dirigido por Pedro de la Barra que representa El licenciado Pathelin, en versión de Alberti, con decorados de Camilo Mori y José Venturelli. Realizan una gira por Valparaíso, Concepción y Valdivia. La visita culmina en Temuco, donde amba parejas y Aitiana pasan las fiestas navideñas"
+     }
+    ]
+   },
+   {
+    "n": 82,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_e88e0bba78f2",
+      "tier": "periodo",
+      "predicate": "pasar",
+      "predicate_text": "pasan las fiestas navideñas",
+      "canonical": "p_093f4e63f549",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_35349540088d",
+        "as": "Matilde Urrutia"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_d03d58cac8dd",
+        "as": "Rafael Alberti"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_a50e9cd07c39",
+        "as": "María Teresa León"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_fb2b85e53cdb",
+        "as": "Aitana"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_24c422f9d872",
+        "as": "Temuco"
+       }
+      ],
+      "time": {
+       "value": "1945-12",
+       "kind": "year",
+       "start": "1945-12-01",
+       "end": "1945-12-31",
+       "explicit": false
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "cronologia",
+      "unit": 69,
+      "char_start": 12667,
+      "char_end": 14043,
+      "sentence": "1945\n4 de marzo. Es elegido senador de la República por las provincias de Tarapacá y Antofagasta en representación del Partido Comunista. Se publica el folleto Saludo al Norte y a Stalingrado. El 30 de mayo da su primer discurso en el Senado, que luego se edita en Cuatro discursos. El 8 de julio ingresa al Partido Comunista de Chile. El 30 de julio lo recibe la Academia Brasileira de Letras, el discurso de recepción lo efectuó Manuel Bandeira. En agosto ofrece una serie de recitales en Buenos Aires y Montevideo. En septiembre de ese año obtiene el Premio Nacional de Literatura. El 9 de noviembre, el reciente Premio Nacional y Matilde Urrutia viajan a la ciudad de Los Andes para recibir al matrimonio formado por Rafael Alberti y María Teresa León, junto a su pequeña hija Aitana. Los hospedan en su casa de Los Guindos y los acompañan en el homenaje que les rinde la Universidad de Chile, encabezado por el rector Juvenal Hernández, Ángel Cruchaga Santa María y Ricardo A. Latcham. También concurren a la función de gala en el teatro Municipal, que les prepara el Teatro Experimental dirigido por Pedro de la Barra que representa El licenciado Pathelin, en versión de Alberti, con decorados de Camilo Mori y José Venturelli. Realizan una gira por Valparaíso, Concepción y Valdivia. La visita culmina en Temuco, donde amba parejas y Aitiana pasan las fiestas navideñas"
+     }
+    ]
+   },
+   {
+    "n": 83,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_b0c17fe30288",
+      "tier": "periodo",
+      "predicate": "regresar",
+      "predicate_text": "Regresa a Chile",
+      "canonical": "p_60ab455fc4e5",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "a",
+        "entity": "e_65051a2c090a",
+        "as": "Chile"
+       }
+      ],
+      "time": {
+       "value": "1953-01-22",
+       "kind": "date",
+       "start": "1953-01-22",
+       "end": "1953-01-22",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "cronologia",
+      "unit": 77,
+      "char_start": 19539,
+      "char_end": 19967,
+      "sentence": "1953\n22 de enero. Regresa a Chile. Trabaja en la organización del Congreso Continental de la Cultura que se realiza en abril, en Santiago. Asisten grandes personalidades como Diego Rivera, Nicolás Guillén y Jorge Amado, entre otros. La editorial Nascimento publica Todo el amor y editorial Austral su Poesía política. El 20 de diciembre recibe el Premio Stalin de la Paz. Comienza la construcción de su nueva casa: \"La Chascona\""
+     }
+    ]
+   },
+   {
+    "n": 84,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_a2d98e75cba6",
+      "tier": "periodo",
+      "predicate": "comenzar la construcción",
+      "predicate_text": "Comienza la construcción de su nueva casa",
+      "canonical": "p_5ba91ff24aa2",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "de",
+        "entity": "e_cde105563b2d",
+        "as": "La Chascona"
+       }
+      ],
+      "time": {
+       "value": "1953",
+       "kind": "year",
+       "start": "1953-01-01",
+       "end": "1953-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "cronologia",
+      "unit": 77,
+      "char_start": 19539,
+      "char_end": 19967,
+      "sentence": "1953\n22 de enero. Regresa a Chile. Trabaja en la organización del Congreso Continental de la Cultura que se realiza en abril, en Santiago. Asisten grandes personalidades como Diego Rivera, Nicolás Guillén y Jorge Amado, entre otros. La editorial Nascimento publica Todo el amor y editorial Austral su Poesía política. El 20 de diciembre recibe el Premio Stalin de la Paz. Comienza la construcción de su nueva casa: \"La Chascona\""
+     }
+    ]
+   },
+   {
+    "n": 85,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_c53bb45f2516",
+      "tier": "periodo",
+      "predicate": "trabajar en la organización",
+      "predicate_text": "Trabaja en la organización del Congreso Continental de la Cultura",
+      "canonical": "p_0943b965a728",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "de",
+        "entity": "e_e10285c210e8",
+        "as": "Congreso Continental de la Cultura"
+       }
+      ],
+      "time": {
+       "value": "1953",
+       "kind": "year",
+       "start": "1953-01-01",
+       "end": "1953-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "cronologia",
+      "unit": 77,
+      "char_start": 19539,
+      "char_end": 19967,
+      "sentence": "1953\n22 de enero. Regresa a Chile. Trabaja en la organización del Congreso Continental de la Cultura que se realiza en abril, en Santiago. Asisten grandes personalidades como Diego Rivera, Nicolás Guillén y Jorge Amado, entre otros. La editorial Nascimento publica Todo el amor y editorial Austral su Poesía política. El 20 de diciembre recibe el Premio Stalin de la Paz. Comienza la construcción de su nueva casa: \"La Chascona\""
+     }
+    ]
+   },
+   {
+    "n": 86,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_2dae2b4dc9df",
+      "tier": "periodo",
+      "predicate": "dar lugar a la designación",
+      "predicate_text": "para dar lugar a la designación de Salvador Allende G., como candidato único de la Unidad Popular",
+      "canonical": "p_fd16eb4fe309",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "de",
+        "entity": "e_b9ea386d3944",
+        "as": "Salvador Allende"
+       },
+       {
+        "role": "como",
+        "literal": "candidato único"
+       },
+       {
+        "role": "de",
+        "entity": "e_7935af2c34b8",
+        "as": "Unidad Popular"
+       }
+      ],
+      "time": {
+       "value": "1969",
+       "kind": "year",
+       "start": "1969-01-01",
+       "end": "1969-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "cronologia",
+      "unit": 93,
+      "char_start": 29294,
+      "char_end": 29692,
+      "sentence": "1969\nAparecen sus libros Fin de mundo y Aún. El 30 de septiembre, el comité central del Partido Comunista lo designa candidato a la Presidencia de la República. En tal condición recorre todo el país y participa en numerosas asambleas y concentraciones populares. Posteriormente, retira su candidatura para dar lugar a la designación de Salvador Allende G., como candidato único de la Unidad Popular"
+     }
+    ]
+   },
+   {
+    "n": 87,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_4b031c6e408d",
+      "tier": "periodo",
+      "predicate": "retirar",
+      "predicate_text": "retira su candidatura",
+      "canonical": "p_6c43615918f1",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "objeto",
+        "literal": "su candidatura"
+       }
+      ],
+      "time": {
+       "value": "1969",
+       "kind": "year",
+       "start": "1969-01-01",
+       "end": "1969-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "cronologia",
+      "unit": 93,
+      "char_start": 29294,
+      "char_end": 29692,
+      "sentence": "1969\nAparecen sus libros Fin de mundo y Aún. El 30 de septiembre, el comité central del Partido Comunista lo designa candidato a la Presidencia de la República. En tal condición recorre todo el país y participa en numerosas asambleas y concentraciones populares. Posteriormente, retira su candidatura para dar lugar a la designación de Salvador Allende G., como candidato único de la Unidad Popular"
+     }
+    ]
+   },
+   {
+    "n": 88,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_5b1dfc098cc6",
+      "tier": "periodo",
+      "predicate": "participar",
+      "predicate_text": "participa en numerosas asambleas y concentraciones populares",
+      "canonical": "p_0317c965acb6",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "en",
+        "literal": "numerosas asambleas y concentraciones populares"
+       }
+      ],
+      "time": {
+       "value": "1969",
+       "kind": "year",
+       "start": "1969-01-01",
+       "end": "1969-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "cronologia",
+      "unit": 93,
+      "char_start": 29294,
+      "char_end": 29692,
+      "sentence": "1969\nAparecen sus libros Fin de mundo y Aún. El 30 de septiembre, el comité central del Partido Comunista lo designa candidato a la Presidencia de la República. En tal condición recorre todo el país y participa en numerosas asambleas y concentraciones populares. Posteriormente, retira su candidatura para dar lugar a la designación de Salvador Allende G., como candidato único de la Unidad Popular"
+     }
+    ]
+   },
+   {
+    "n": 89,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_ef63abf54128",
+      "tier": "periodo",
+      "predicate": "recorrer",
+      "predicate_text": "recorre todo el país",
+      "canonical": "p_e8bb17c6fb74",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_65051a2c090a",
+        "as": "Chile"
+       }
+      ],
+      "time": {
+       "value": "1969",
+       "kind": "year",
+       "start": "1969-01-01",
+       "end": "1969-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "cronologia",
+      "unit": 93,
+      "char_start": 29294,
+      "char_end": 29692,
+      "sentence": "1969\nAparecen sus libros Fin de mundo y Aún. El 30 de septiembre, el comité central del Partido Comunista lo designa candidato a la Presidencia de la República. En tal condición recorre todo el país y participa en numerosas asambleas y concentraciones populares. Posteriormente, retira su candidatura para dar lugar a la designación de Salvador Allende G., como candidato único de la Unidad Popular"
+     },
+     {
+      "id": "s_b5b198071fd3",
+      "tier": "periodo",
+      "predicate": "recorrer",
+      "predicate_text": "recorre todo el país",
+      "canonical": "p_e8bb17c6fb74",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_65051a2c090a",
+        "as": "Chile"
+       }
+      ],
+      "time": {
+       "value": "1969",
+       "kind": "year",
+       "start": "1969-01-01",
+       "end": "1969-12-31",
+       "explicit": false
+      },
+      "stem": "Pablo Neruda y la política",
+      "title": "Pablo Neruda y la política",
+      "part": "cronologia",
+      "unit": 27,
+      "char_start": 2170,
+      "char_end": 2498,
+      "sentence": "1969\nEl Comité Central del Partido Comunista designa a Pablo Neruda candidato a la Presidencia de la República. En tal condición recorre todo el país y llega a las conversaciones que materializan la formación de la Unidad Popular. Posteriormente se retira para dar lugar a la designación de Salvador Allende como candidato único"
+     }
+    ]
+   },
+   {
+    "n": 90,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_1446dd8069a7",
+      "tier": "periodo",
+      "predicate": "llegar",
+      "predicate_text": "llega a las conversaciones",
+      "canonical": "p_ec24f23b3aec",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "a",
+        "literal": "las conversaciones"
+       }
+      ],
+      "time": {
+       "value": "1969",
+       "kind": "year",
+       "start": "1969-01-01",
+       "end": "1969-12-31",
+       "explicit": false
+      },
+      "stem": "Pablo Neruda y la política",
+      "title": "Pablo Neruda y la política",
+      "part": "cronologia",
+      "unit": 27,
+      "char_start": 2170,
+      "char_end": 2498,
+      "sentence": "1969\nEl Comité Central del Partido Comunista designa a Pablo Neruda candidato a la Presidencia de la República. En tal condición recorre todo el país y llega a las conversaciones que materializan la formación de la Unidad Popular. Posteriormente se retira para dar lugar a la designación de Salvador Allende como candidato único"
+     }
+    ]
+   },
+   {
+    "n": 91,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_f11ccc921997",
+      "tier": "periodo",
+      "predicate": "dar lugar a la designación",
+      "predicate_text": "dar lugar a la designación de Salvador Allende",
+      "canonical": "p_fd16eb4fe309",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "de",
+        "entity": "e_b9ea386d3944",
+        "as": "Salvador Allende"
+       }
+      ],
+      "time": {
+       "value": "1969",
+       "kind": "year",
+       "start": "1969-01-01",
+       "end": "1969-12-31",
+       "explicit": false
+      },
+      "stem": "Pablo Neruda y la política",
+      "title": "Pablo Neruda y la política",
+      "part": "cronologia",
+      "unit": 27,
+      "char_start": 2170,
+      "char_end": 2498,
+      "sentence": "1969\nEl Comité Central del Partido Comunista designa a Pablo Neruda candidato a la Presidencia de la República. En tal condición recorre todo el país y llega a las conversaciones que materializan la formación de la Unidad Popular. Posteriormente se retira para dar lugar a la designación de Salvador Allende como candidato único"
+     }
+    ]
+   },
+   {
+    "n": 92,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_bfa826ce214b",
+      "tier": "periodo",
+      "predicate": "cumplir",
+      "predicate_text": "Cumple",
+      "canonical": "p_08a99d1cf94d",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "objeto",
+        "literal": "sus labores"
+       }
+      ],
+      "time": {
+       "value": "1970-11/1973-01",
+       "kind": "period",
+       "start": "1970-11-01",
+       "end": "1973-01-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda diplomático (1927-1973)",
+      "title": "Pablo Neruda diplomático (1927-1973)",
+      "part": "cronologia",
+      "unit": 50,
+      "char_start": 3682,
+      "char_end": 3878,
+      "sentence": "1970\nEs designado cónsul en París, por el gobierno de Salvador Allende. Cumple sus labores desde noviembre de ese año a enero de 1973. Mientras está en Francia recibe el Premio Nóbel de Literatura"
+     }
+    ]
+   },
+   {
+    "n": 93,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_47c2377b9b48",
+      "tier": "periodo",
+      "predicate": "regresar",
+      "predicate_text": "regresa a Chile en noviembre",
+      "canonical": "p_60ab455fc4e5",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "a",
+        "entity": "e_65051a2c090a",
+        "as": "Chile"
+       }
+      ],
+      "time": {
+       "value": "1972-11",
+       "kind": "date",
+       "start": "1972-11-01",
+       "end": "1972-11-30",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "cronologia",
+      "unit": 96,
+      "char_start": 30182,
+      "char_end": 30619,
+      "sentence": "1972\nViaja a Nueva York invitado por el Pen Club Internacional. Allí pronuncia el discurso inaugural, denunciando en esa oportunidad el bloqueo norteamericano contra Chile. Renuncia a su cargo de embajador en Francia y regresa a Chile en noviembre. El gobierno y el pueblo de Chile lo reciben en un gran acto de masas en el Estadio Nacional de Santiago. La editorial Losada publica Geografía infructuosa. Comienza a redactar sus memorias"
+     },
+     {
+      "id": "s_4a02011f65e8",
+      "tier": "periodo",
+      "predicate": "regresar",
+      "predicate_text": "regresa",
+      "canonical": "p_60ab455fc4e5",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "a",
+        "entity": "e_65051a2c090a",
+        "as": "Chile"
+       }
+      ],
+      "time": {
+       "value": "1972-11",
+       "kind": "date",
+       "start": "1972-11-01",
+       "end": "1972-11-30",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda diplomático (1927-1973)",
+      "title": "Pablo Neruda diplomático (1927-1973)",
+      "part": "cronologia",
+      "unit": 51,
+      "char_start": 3880,
+      "char_end": 4208,
+      "sentence": "1972\nViaja a Nueva York invitado por el Pen Club Internacional y pronuncia el discurso inaugural, denunciando el bloqueo norteamericano contra Chile. Renuncia a su cargo de embajador en Francia y regresa a Chile en noviembre. El Gobierno y el pueblo chileno le reciben en un gran acto de masas en el Estadio Nacional de Santiago"
+     },
+     {
+      "id": "s_7a3781068f82",
+      "tier": "periodo",
+      "predicate": "regresar",
+      "predicate_text": "regresa a Chile",
+      "canonical": "p_60ab455fc4e5",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "a",
+        "entity": "e_65051a2c090a",
+        "as": "Chile"
+       }
+      ],
+      "time": {
+       "value": "1972-11",
+       "kind": "date",
+       "start": "1972-11-01",
+       "end": "1972-11-30",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda y la política",
+      "title": "Pablo Neruda y la política",
+      "part": "cronologia",
+      "unit": 29,
+      "char_start": 2671,
+      "char_end": 2999,
+      "sentence": "1972\nViaja a Nueva York invitado por el Pen Club Internacional y pronuncia el discurso inaugural, denunciando el bloqueo norteamericano contra Chile. Renuncia a su cargo de embajador en Francia y regresa a Chile en noviembre. El Gobierno y el pueblo chileno le reciben en un gran acto de masas en el Estadio Nacional de Santiago"
+     }
+    ]
+   },
+   {
+    "n": 94,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_01115ef7aed5",
+      "tier": "periodo",
+      "predicate": "viajar",
+      "predicate_text": "Viaja a Nueva York invitado por el Pen Club Internacional",
+      "canonical": "p_3ce867c1d2a0",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "a",
+        "entity": "e_6da0b455f128",
+        "as": "Nueva York"
+       }
+      ],
+      "time": {
+       "value": "1972",
+       "kind": "year",
+       "start": "1972-01-01",
+       "end": "1972-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "cronologia",
+      "unit": 96,
+      "char_start": 30182,
+      "char_end": 30619,
+      "sentence": "1972\nViaja a Nueva York invitado por el Pen Club Internacional. Allí pronuncia el discurso inaugural, denunciando en esa oportunidad el bloqueo norteamericano contra Chile. Renuncia a su cargo de embajador en Francia y regresa a Chile en noviembre. El gobierno y el pueblo de Chile lo reciben en un gran acto de masas en el Estadio Nacional de Santiago. La editorial Losada publica Geografía infructuosa. Comienza a redactar sus memorias"
+     },
+     {
+      "id": "s_ad1d02cd4242",
+      "tier": "periodo",
+      "predicate": "viajar",
+      "predicate_text": "Viaja",
+      "canonical": "p_3ce867c1d2a0",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "a",
+        "entity": "e_6da0b455f128",
+        "as": "Nueva York"
+       }
+      ],
+      "time": {
+       "value": "1972",
+       "kind": "year",
+       "start": "1972-01-01",
+       "end": "1972-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda diplomático (1927-1973)",
+      "title": "Pablo Neruda diplomático (1927-1973)",
+      "part": "cronologia",
+      "unit": 51,
+      "char_start": 3880,
+      "char_end": 4208,
+      "sentence": "1972\nViaja a Nueva York invitado por el Pen Club Internacional y pronuncia el discurso inaugural, denunciando el bloqueo norteamericano contra Chile. Renuncia a su cargo de embajador en Francia y regresa a Chile en noviembre. El Gobierno y el pueblo chileno le reciben en un gran acto de masas en el Estadio Nacional de Santiago"
+     }
+    ]
+   },
+   {
+    "n": 95,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_31efc98baf4c",
+      "tier": "periodo",
+      "predicate": "invitar",
+      "predicate_text": "invitado por el Pen Club Internacional",
+      "canonical": "p_2da83d09a491",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_9fb8aab57e70",
+        "as": "Pen Club"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       }
+      ],
+      "time": {
+       "value": "1972",
+       "kind": "year",
+       "start": "1972-01-01",
+       "end": "1972-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "cronologia",
+      "unit": 96,
+      "char_start": 30182,
+      "char_end": 30619,
+      "sentence": "1972\nViaja a Nueva York invitado por el Pen Club Internacional. Allí pronuncia el discurso inaugural, denunciando en esa oportunidad el bloqueo norteamericano contra Chile. Renuncia a su cargo de embajador en Francia y regresa a Chile en noviembre. El gobierno y el pueblo de Chile lo reciben en un gran acto de masas en el Estadio Nacional de Santiago. La editorial Losada publica Geografía infructuosa. Comienza a redactar sus memorias"
+     },
+     {
+      "id": "s_b19fb07415bd",
+      "tier": "periodo",
+      "predicate": "invitar",
+      "predicate_text": "invitado",
+      "canonical": "p_2da83d09a491",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_9fb8aab57e70",
+        "as": "Pen Club Internacional"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       }
+      ],
+      "time": {
+       "value": "1972",
+       "kind": "year",
+       "start": "1972-01-01",
+       "end": "1972-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda diplomático (1927-1973)",
+      "title": "Pablo Neruda diplomático (1927-1973)",
+      "part": "cronologia",
+      "unit": 51,
+      "char_start": 3880,
+      "char_end": 4208,
+      "sentence": "1972\nViaja a Nueva York invitado por el Pen Club Internacional y pronuncia el discurso inaugural, denunciando el bloqueo norteamericano contra Chile. Renuncia a su cargo de embajador en Francia y regresa a Chile en noviembre. El Gobierno y el pueblo chileno le reciben en un gran acto de masas en el Estadio Nacional de Santiago"
+     },
+     {
+      "id": "s_baa2bdb4f1f7",
+      "tier": "periodo",
+      "predicate": "invitar",
+      "predicate_text": "invitado por el Pen Club Internacional",
+      "canonical": "p_2da83d09a491",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_9fb8aab57e70",
+        "as": "Pen Club"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       }
+      ],
+      "time": {
+       "value": "1972",
+       "kind": "year",
+       "start": "1972-01-01",
+       "end": "1972-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda y la política",
+      "title": "Pablo Neruda y la política",
+      "part": "cronologia",
+      "unit": 29,
+      "char_start": 2671,
+      "char_end": 2999,
+      "sentence": "1972\nViaja a Nueva York invitado por el Pen Club Internacional y pronuncia el discurso inaugural, denunciando el bloqueo norteamericano contra Chile. Renuncia a su cargo de embajador en Francia y regresa a Chile en noviembre. El Gobierno y el pueblo chileno le reciben en un gran acto de masas en el Estadio Nacional de Santiago"
+     }
+    ]
+   },
+   {
+    "n": 96,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_6b6e9eb0aef7",
+      "tier": "periodo",
+      "predicate": "pronunciar",
+      "predicate_text": "Allí pronuncia el discurso inaugural",
+      "canonical": "p_32bf74e92a5a",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "objeto",
+        "literal": "el discurso inaugural"
+       }
+      ],
+      "time": {
+       "value": "1972",
+       "kind": "year",
+       "start": "1972-01-01",
+       "end": "1972-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "cronologia",
+      "unit": 96,
+      "char_start": 30182,
+      "char_end": 30619,
+      "sentence": "1972\nViaja a Nueva York invitado por el Pen Club Internacional. Allí pronuncia el discurso inaugural, denunciando en esa oportunidad el bloqueo norteamericano contra Chile. Renuncia a su cargo de embajador en Francia y regresa a Chile en noviembre. El gobierno y el pueblo de Chile lo reciben en un gran acto de masas en el Estadio Nacional de Santiago. La editorial Losada publica Geografía infructuosa. Comienza a redactar sus memorias"
+     },
+     {
+      "id": "s_c41f7c58f227",
+      "tier": "periodo",
+      "predicate": "pronunciar",
+      "predicate_text": "pronuncia",
+      "canonical": "p_32bf74e92a5a",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "objeto",
+        "literal": "el discurso inaugural"
+       }
+      ],
+      "time": {
+       "value": "1972",
+       "kind": "year",
+       "start": "1972-01-01",
+       "end": "1972-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda diplomático (1927-1973)",
+      "title": "Pablo Neruda diplomático (1927-1973)",
+      "part": "cronologia",
+      "unit": 51,
+      "char_start": 3880,
+      "char_end": 4208,
+      "sentence": "1972\nViaja a Nueva York invitado por el Pen Club Internacional y pronuncia el discurso inaugural, denunciando el bloqueo norteamericano contra Chile. Renuncia a su cargo de embajador en Francia y regresa a Chile en noviembre. El Gobierno y el pueblo chileno le reciben en un gran acto de masas en el Estadio Nacional de Santiago"
+     },
+     {
+      "id": "s_8caefc918101",
+      "tier": "periodo",
+      "predicate": "pronunciar",
+      "predicate_text": "pronuncia el discurso inaugural",
+      "canonical": "p_32bf74e92a5a",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "objeto",
+        "literal": "el discurso inaugural"
+       }
+      ],
+      "time": {
+       "value": "1972",
+       "kind": "year",
+       "start": "1972-01-01",
+       "end": "1972-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda y la política",
+      "title": "Pablo Neruda y la política",
+      "part": "cronologia",
+      "unit": 29,
+      "char_start": 2671,
+      "char_end": 2999,
+      "sentence": "1972\nViaja a Nueva York invitado por el Pen Club Internacional y pronuncia el discurso inaugural, denunciando el bloqueo norteamericano contra Chile. Renuncia a su cargo de embajador en Francia y regresa a Chile en noviembre. El Gobierno y el pueblo chileno le reciben en un gran acto de masas en el Estadio Nacional de Santiago"
+     }
+    ]
+   },
+   {
+    "n": 97,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_9df546349483",
+      "tier": "periodo",
+      "predicate": "denunciar el bloqueo",
+      "predicate_text": "denunciando",
+      "canonical": "p_455415181371",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "contra",
+        "entity": "e_65051a2c090a",
+        "as": "Chile"
+       }
+      ],
+      "time": {
+       "value": "1972",
+       "kind": "year",
+       "start": "1972-01-01",
+       "end": "1972-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda diplomático (1927-1973)",
+      "title": "Pablo Neruda diplomático (1927-1973)",
+      "part": "cronologia",
+      "unit": 51,
+      "char_start": 3880,
+      "char_end": 4208,
+      "sentence": "1972\nViaja a Nueva York invitado por el Pen Club Internacional y pronuncia el discurso inaugural, denunciando el bloqueo norteamericano contra Chile. Renuncia a su cargo de embajador en Francia y regresa a Chile en noviembre. El Gobierno y el pueblo chileno le reciben en un gran acto de masas en el Estadio Nacional de Santiago"
+     },
+     {
+      "id": "s_b247e9e5e03a",
+      "tier": "periodo",
+      "predicate": "denunciar el bloqueo",
+      "predicate_text": "denunciando el bloqueo norteamericano contra Chile",
+      "canonical": "p_455415181371",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "contra",
+        "entity": "e_65051a2c090a",
+        "as": "Chile"
+       }
+      ],
+      "time": {
+       "value": "1972",
+       "kind": "year",
+       "start": "1972-01-01",
+       "end": "1972-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda y la política",
+      "title": "Pablo Neruda y la política",
+      "part": "cronologia",
+      "unit": 29,
+      "char_start": 2671,
+      "char_end": 2999,
+      "sentence": "1972\nViaja a Nueva York invitado por el Pen Club Internacional y pronuncia el discurso inaugural, denunciando el bloqueo norteamericano contra Chile. Renuncia a su cargo de embajador en Francia y regresa a Chile en noviembre. El Gobierno y el pueblo chileno le reciben en un gran acto de masas en el Estadio Nacional de Santiago"
+     }
+    ]
+   },
+   {
+    "n": 98,
+    "own": false,
+    "query": 1,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_0c67a8f872c0",
+      "tier": "sinfecha",
+      "predicate": "realizar",
+      "predicate_text": "Realizan una gira por Valparaíso, Concepción y Valdivia",
+      "canonical": "p_42d652e4f94c",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_35349540088d",
+        "as": "Matilde Urrutia"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_336654875ce5",
+        "as": "Valparaíso"
+       },
+       {
+        "role": "por",
+        "entity": "e_b5bc408b341c",
+        "as": "Concepción"
+       },
+       {
+        "role": "por",
+        "entity": "e_06bd86fb8809",
+        "as": "Valdivia"
+       }
+      ],
+      "time": {
+       "value": "1945-11/12",
+       "kind": "period",
+       "start": null,
+       "end": null,
+       "explicit": false
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "cronologia",
+      "unit": 69,
+      "char_start": 12667,
+      "char_end": 14043,
+      "sentence": "1945\n4 de marzo. Es elegido senador de la República por las provincias de Tarapacá y Antofagasta en representación del Partido Comunista. Se publica el folleto Saludo al Norte y a Stalingrado. El 30 de mayo da su primer discurso en el Senado, que luego se edita en Cuatro discursos. El 8 de julio ingresa al Partido Comunista de Chile. El 30 de julio lo recibe la Academia Brasileira de Letras, el discurso de recepción lo efectuó Manuel Bandeira. En agosto ofrece una serie de recitales en Buenos Aires y Montevideo. En septiembre de ese año obtiene el Premio Nacional de Literatura. El 9 de noviembre, el reciente Premio Nacional y Matilde Urrutia viajan a la ciudad de Los Andes para recibir al matrimonio formado por Rafael Alberti y María Teresa León, junto a su pequeña hija Aitana. Los hospedan en su casa de Los Guindos y los acompañan en el homenaje que les rinde la Universidad de Chile, encabezado por el rector Juvenal Hernández, Ángel Cruchaga Santa María y Ricardo A. Latcham. También concurren a la función de gala en el teatro Municipal, que les prepara el Teatro Experimental dirigido por Pedro de la Barra que representa El licenciado Pathelin, en versión de Alberti, con decorados de Camilo Mori y José Venturelli. Realizan una gira por Valparaíso, Concepción y Valdivia. La visita culmina en Temuco, donde amba parejas y Aitiana pasan las fiestas navideñas"
+     }
+    ]
+   }
+  ],
+  "entities": {
+   "e_c6f79bb3d074": {
+    "name": "Pablo Neruda",
+    "type": "PERSON"
+   },
+   "e_ba4ddc4b08fc": {
+    "name": "Birmania",
+    "type": "PLACE"
+   },
+   "e_b8047e7359c9": {
+    "name": "Cónsul chileno en Birmania",
+    "type": "ROLE"
+   },
+   "e_c612992cb70c": {
+    "name": "Rangoon",
+    "type": "PLACE"
+   },
+   "e_c4cba8d59c08": {
+    "name": "Batavia",
+    "type": "PLACE"
+   },
+   "e_df5ff5ccdc5d": {
+    "name": "Java",
+    "type": "PLACE"
+   },
+   "e_6658f18cef1c": {
+    "name": "Elvira Santa Cruz Ossa",
+    "type": "PERSON"
+   },
+   "e_12fbf1e17963": {
+    "name": "Singapur",
+    "type": "PLACE"
+   },
+   "e_f15041a96e7b": {
+    "name": "Buenos Aires",
+    "type": "PLACE"
+   },
+   "e_713ef32cd8d1": {
+    "name": "Barcelona",
+    "type": "PLACE"
+   },
+   "e_65051a2c090a": {
+    "name": "Chile",
+    "type": "PLACE"
+   },
+   "e_e35022f0e169": {
+    "name": "Madrid",
+    "type": "PLACE"
+   },
+   "e_a09f5463b230": {
+    "name": "campos de concentración del sur de Francia",
+    "type": "PLACE"
+   },
+   "e_e76a6a4ae998": {
+    "name": "Pedro Aguirre Cerda",
+    "type": "PERSON"
+   },
+   "e_17a614f389fb": {
+    "name": "cónsul delegado para la inmigración española",
+    "type": "ROLE"
+   },
+   "e_ee5a5d36602d": {
+    "name": "París",
+    "type": "PLACE"
+   },
+   "e_9b1d8a6dee82": {
+    "name": "Cónsul general de Chile",
+    "type": "ROLE"
+   },
+   "e_afc44ebe4335": {
+    "name": "México",
+    "type": "PLACE"
+   },
+   "e_7c06789aa2c8": {
+    "name": "gobierno de Salvador Allende",
+    "type": "EVENT"
+   },
+   "e_caccfca4715c": {
+    "name": "Premio Nobel de Literatura",
+    "type": "OTHER"
+   },
+   "e_e6b5ae498838": {
+    "name": "liceo de hombres de Temuco",
+    "type": "ORG"
+   },
+   "e_c505fe8595ee": {
+    "name": "Instituto Pedagógico de la Universidad de Chile",
+    "type": "ORG"
+   },
+   "e_2982039f08a3": {
+    "name": "Jossie Bliss",
+    "type": "PERSON"
+   },
+   "e_68167ec7838c": {
+    "name": "Colombo",
+    "type": "PLACE"
+   },
+   "e_eb71bd613a79": {
+    "name": "Ceilán",
+    "type": "PLACE"
+   },
+   "e_2f46b6643dba": {
+    "name": "Universidad de Michoacán",
+    "type": "ORG"
+   },
+   "e_a687f4ac5efc": {
+    "name": "Doctor Honoris Causa",
+    "type": "OTHER"
+   },
+   "e_4b687b2e29eb": {
+    "name": "Arequipa",
+    "type": "PLACE"
+   },
+   "e_bdb365777cc8": {
+    "name": "Premio Municipal de Santiago",
+    "type": "OTHER"
+   },
+   "e_26984a0f844f": {
+    "name": "Partido Comunista",
+    "type": "ORG"
+   },
+   "e_6ec5e3bead6f": {
+    "name": "Academia Brasileira de Letras",
+    "type": "ORG"
+   },
+   "e_76e093bd7d00": {
+    "name": "Premio Nacional de Literatura",
+    "type": "OTHER"
+   },
+   "e_35349540088d": {
+    "name": "Matilde Urrutia",
+    "type": "PERSON"
+   },
+   "e_d03d58cac8dd": {
+    "name": "Rafael Alberti",
+    "type": "PERSON"
+   },
+   "e_a50e9cd07c39": {
+    "name": "María Teresa León",
+    "type": "PERSON"
+   },
+   "e_fb2b85e53cdb": {
+    "name": "Aitana",
+    "type": "PERSON"
+   },
+   "e_f525983124c4": {
+    "name": "Senado",
+    "type": "ORG"
+   },
+   "e_6aff7de8513c": {
+    "name": "Gabriel González Videla",
+    "type": "PERSON"
+   },
+   "e_4b91166e7e99": {
+    "name": "Premio Stalin de la Paz",
+    "type": "OTHER"
+   },
+   "e_2852abeaf5ad": {
+    "name": "Comité Central del Partido Comunista",
+    "type": "ORG"
+   },
+   "e_4bfd04483358": {
+    "name": "embajador de Chile ante el gobierno de Francia",
+    "type": "ROLE"
+   },
+   "e_775965691748": {
+    "name": "Armando Uribe",
+    "type": "PERSON"
+   },
+   "e_fdcad0b22db2": {
+    "name": "Humberto Díaz-Casanueva",
+    "type": "PERSON"
+   },
+   "e_05430a67b1c9": {
+    "name": "Estadio Nacional",
+    "type": "PLACE"
+   },
+   "e_e9601b223565": {
+    "name": "Gobierno de Chile",
+    "type": "ORG"
+   },
+   "e_a52fa11e6e12": {
+    "name": "Francia",
+    "type": "PLACE"
+   },
+   "e_2f764355a491": {
+    "name": "Comunión ideal",
+    "type": "WORK"
+   },
+   "e_7ed17a2ce78a": {
+    "name": "Juegos Florales del Maule",
+    "type": "EVENT"
+   },
+   "e_e607e325329f": {
+    "name": "Carlos George Nascimento",
+    "type": "PERSON"
+   },
+   "e_282035d74272": {
+    "name": "Crepusculario",
+    "type": "WORK"
+   },
+   "e_5181d5e78792": {
+    "name": "Consejo Mundial de la Paz",
+    "type": "ORG"
+   },
+   "e_c4056680bccc": {
+    "name": "Vicente Bianchi",
+    "type": "PERSON"
+   },
+   "e_c9724a69c040": {
+    "name": "Música para la Historia de Chile",
+    "type": "WORK"
+   },
+   "e_b9ea386d3944": {
+    "name": "Salvador Allende",
+    "type": "PERSON"
+   },
+   "e_22d21d63146e": {
+    "name": "elecciones presidenciales de 1970",
+    "type": "EVENT"
+   },
+   "e_5ddea9c5254d": {
+    "name": "Facultad de Filosofía y Humanidades de la Universidad de Chile",
+    "type": "ORG"
+   },
+   "e_de3e03b8e042": {
+    "name": "Jorge Edwards",
+    "type": "PERSON"
+   },
+   "e_627dc4c50e3c": {
+    "name": "Beca Guggenheim",
+    "type": "OTHER"
+   },
+   "e_a612cef95ff5": {
+    "name": "Estados Unidos",
+    "type": "PLACE"
+   },
+   "e_620d75e6357f": {
+    "name": "Ciudad de México",
+    "type": "PLACE"
+   },
+   "e_b6b37a71d798": {
+    "name": "Canto general de Chile",
+    "type": "WORK"
+   },
+   "e_f11f2b644078": {
+    "name": "Guatemala",
+    "type": "PLACE"
+   },
+   "e_34e06b8e10c9": {
+    "name": "Un canto para Bolívar",
+    "type": "WORK"
+   },
+   "e_b5a6764d7435": {
+    "name": "Senador de la República",
+    "type": "ROLE"
+   },
+   "e_01a90f1cf8fc": {
+    "name": "Tarapacá",
+    "type": "PLACE"
+   },
+   "e_c80e8496d266": {
+    "name": "Antofagasta",
+    "type": "PLACE"
+   },
+   "e_7e4320f1dd1d": {
+    "name": "Montevideo",
+    "type": "PLACE"
+   },
+   "e_68261cf8ecf9": {
+    "name": "Universidad de Chile",
+    "type": "ORG"
+   },
+   "e_f35db2a20561": {
+    "name": "Teatro Municipal",
+    "type": "ORG"
+   },
+   "e_65552f0afde5": {
+    "name": "Los Guindos",
+    "type": "PLACE"
+   },
+   "e_24c422f9d872": {
+    "name": "Temuco",
+    "type": "PLACE"
+   },
+   "e_cde105563b2d": {
+    "name": "La Chascona",
+    "type": "PLACE"
+   },
+   "e_e10285c210e8": {
+    "name": "Congreso Continental de la Cultura",
+    "type": "EVENT"
+   },
+   "e_7935af2c34b8": {
+    "name": "Unidad Popular",
+    "type": "ORG"
+   },
+   "e_6da0b455f128": {
+    "name": "Nueva York",
+    "type": "PLACE"
+   },
+   "e_9fb8aab57e70": {
+    "name": "Pen Club",
+    "type": "ORG"
+   },
+   "e_336654875ce5": {
+    "name": "Valparaíso",
+    "type": "PLACE"
+   },
+   "e_b5bc408b341c": {
+    "name": "Concepción",
+    "type": "PLACE"
+   },
+   "e_06bd86fb8809": {
+    "name": "Valdivia",
+    "type": "PLACE"
+   }
+  },
+  "focal": [
+   "e_c6f79bb3d074"
+  ],
+  "queries": [
+   {
+    "label": "C1",
+    "ownLevel": 0,
+    "read": 54,
+    "ownRows": 24,
+    "levels": [
+     {
+      "name": "como se planteó",
+      "title": "Pablo Neruda · «recibir» o «ingresar» o «nombrar» o «trabajar» o «estar a cargo» o «asumir» … · oraciones con «consul»",
+      "url": "e=e_c6f79bb3d074&p=p_d13ac57f4b47&p=p_44105d11d77e&p=p_aba1c00c537a&p=p_a4adaa626dee&p=p_b81ac7ac1db4&p=p_28bb91ab209f&p=p_8f77ae06ca75&p=p_1a593bde3742&p=p_1f3e70f3a814&p=p_adf54e7bd612&p=p_1606e43f79d4&p=p_d950a9c50da3&p=p_97c8468f94d7&p=p_126508757756&p=p_8e7dc970b37f&texto=consul",
+      "total": 25,
+      "minisites": 5
+     },
+     {
+      "name": "sin exigir las palabras",
+      "title": "Pablo Neruda · «recibir» o «ingresar» o «nombrar» o «trabajar» o «estar a cargo» o «asumir» …",
+      "url": "e=e_c6f79bb3d074&p=p_d13ac57f4b47&p=p_44105d11d77e&p=p_aba1c00c537a&p=p_a4adaa626dee&p=p_b81ac7ac1db4&p=p_28bb91ab209f&p=p_8f77ae06ca75&p=p_1a593bde3742&p=p_1f3e70f3a814&p=p_adf54e7bd612&p=p_1606e43f79d4&p=p_d950a9c50da3&p=p_97c8468f94d7&p=p_126508757756&p=p_8e7dc970b37f",
+      "total": 70,
+      "minisites": 11
+     },
+     {
+      "name": "todo lo de estas entidades",
+      "title": "Pablo Neruda",
+      "url": "e=e_c6f79bb3d074",
+      "total": 610,
+      "minisites": 91
+     }
+    ]
+   },
+   {
+    "label": "C2",
+    "ownLevel": 1,
+    "read": 44,
+    "ownRows": 14,
+    "levels": [
+     {
+      "name": "como se planteó",
+      "title": "Pablo Neruda · «recibir» o «ingresar» o «nombrar» o «trabajar» o «estar a cargo» o «asumir» … · oraciones con «diplomatico»",
+      "url": "e=e_c6f79bb3d074&p=p_d13ac57f4b47&p=p_44105d11d77e&p=p_aba1c00c537a&p=p_a4adaa626dee&p=p_b81ac7ac1db4&p=p_28bb91ab209f&p=p_8f77ae06ca75&p=p_1a593bde3742&p=p_1f3e70f3a814&p=p_adf54e7bd612&p=p_1606e43f79d4&p=p_d950a9c50da3&p=p_97c8468f94d7&p=p_126508757756&p=p_8e7dc970b37f&texto=diplomatico",
+      "total": 0,
+      "minisites": 0
+     },
+     {
+      "name": "sin exigir las palabras",
+      "title": "Pablo Neruda · «recibir» o «ingresar» o «nombrar» o «trabajar» o «estar a cargo» o «asumir» …",
+      "url": "e=e_c6f79bb3d074&p=p_d13ac57f4b47&p=p_44105d11d77e&p=p_aba1c00c537a&p=p_a4adaa626dee&p=p_b81ac7ac1db4&p=p_28bb91ab209f&p=p_8f77ae06ca75&p=p_1a593bde3742&p=p_1f3e70f3a814&p=p_adf54e7bd612&p=p_1606e43f79d4&p=p_d950a9c50da3&p=p_97c8468f94d7&p=p_126508757756&p=p_8e7dc970b37f",
+      "total": 70,
+      "minisites": 11
+     },
+     {
+      "name": "todo lo de estas entidades",
+      "title": "Pablo Neruda",
+      "url": "e=e_c6f79bb3d074",
+      "total": 610,
+      "minisites": 91
+     }
+    ]
+   }
+  ],
+  "bridges": [],
+  "linked": [
+   {
+    "mention": "Pablo Neruda",
+    "how": "nombre",
+    "candidates": [
+     {
+      "key": "e_c6f79bb3d074",
+      "name": "Pablo Neruda",
+      "type": "PERSON",
+      "statements": 610,
+      "minisites": 92,
+      "years": [
+       1903,
+       1998
+      ],
+      "description": "Poeta chileno (1904-1973), uno de los más fecundos de la literatura chilena y latinoamericana del siglo XX.",
+      "chosen": true
+     },
+     {
+      "key": "e_a466c76209b4",
+      "name": "Premio Iberoamericano de Poesía Pablo Neruda",
+      "type": "OTHER",
+      "statements": 23,
+      "minisites": 15,
+      "years": [
+       1987,
+       2018
+      ],
+      "description": "Premio de poesía chileno entregado a Raúl Zurita en 1988, ocasión de la primera intervención de Las Yeguas del Apocalipsis.",
+      "chosen": false
+     },
+     {
+      "key": "e_f9613ce4df0c",
+      "name": "Orden al Mérito Artístico y Cultural Pablo Neruda",
+      "type": "OTHER",
+      "statements": 4,
+      "minisites": 2,
+      "years": [
+       2005,
+       2006
+      ],
+      "description": "Máxima distinción del Consejo Nacional de la Cultura y las Artes de Chile, recibida por Jodorowsky en 2006.",
+      "chosen": false
+     },
+     {
+      "key": "e_b7205612cd1f",
+      "name": "Pablo Neruda (Raúl Silva Castro)",
+      "type": "WORK",
+      "statements": 1,
+      "minisites": 1,
+      "years": [
+       1964,
+       1964
+      ],
+      "description": "Estudio crítico sobre Neruda publicado en 1964.",
+      "chosen": false
+     }
+    ]
+   }
+  ],
+  "missing": [
+   "cargos diplomáticos"
+  ],
+  "read": {
+   "ambito": "grafo",
+   "menciones": [
+    "Pablo Neruda",
+    "cargos diplomáticos"
+   ],
+   "desde": null,
+   "hasta": null,
+   "tipo": "lista"
+  },
+  "stats": {
+   "seconds": 5.04,
+   "cost": 0.000931,
+   "readRows": 98,
+   "cited": 31,
+   "dropped": 0,
+   "flagged": 0,
+   "calls": [
+    {
+     "step": "leer",
+     "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+     "prompt_tokens": 740,
+     "completion_tokens": 46,
+     "cached_tokens": 640,
+     "reasoning_tokens": 0,
+     "cost": 2.5205599999999998e-05,
+     "seconds": 0.72,
+     "finish": "stop"
+    },
+    {
+     "step": "consultar",
+     "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+     "prompt_tokens": 2345,
+     "completion_tokens": 265,
+     "cached_tokens": 1152,
+     "reasoning_tokens": 0,
+     "cost": 0.00019821088000000005,
+     "seconds": 1.51,
+     "finish": "stop"
+    },
+    {
+     "step": "responder",
+     "model": "zai-org/GLM-5.3-Flash",
+     "prompt_tokens": 6511,
+     "completion_tokens": 405,
+     "cached_tokens": 0,
+     "reasoning_tokens": 0,
+     "cost": 0.0007074900000000001,
+     "seconds": 2.6,
+     "finish": "stop"
+    }
+   ]
+  }
+ },
+ "trace": {
+  "steps": [
+   {
+    "round": 1,
+    "plan": {
+     "consultas": [
+      {
+       "entidades": [
+        {
+         "id": "E1",
+         "rol": null
+        }
+       ],
+       "modo": "todas",
+       "predicados": [
+        "asumir como cónsul",
+        "nombrar",
+        "designar",
+        "ser representante",
+        "estar a cargo",
+        "trabajar",
+        "recibir",
+        "asumir",
+        "ingresar",
+        "retirarse"
+       ],
+       "desde": null,
+       "hasta": null,
+       "palabras": "cónsul",
+       "tipo_participante": null
+      },
+      {
+       "entidades": [
+        {
+         "id": "E1",
+         "rol": null
+        }
+       ],
+       "modo": "todas",
+       "predicados": [
+        "nombrar",
+        "designar",
+        "asumir",
+        "ser representante",
+        "estar a cargo",
+        "trabajar",
+        "recibir",
+        "ingresar",
+        "retirarse"
+       ],
+       "desde": null,
+       "hasta": null,
+       "palabras": "diplomático",
+       "tipo_participante": null
+      }
+     ],
+     "ver_antes": false
+    }
+   }
+  ],
+  "unknown_words": [],
+  "calls": [
+   {
+    "step": "leer",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "sent": "¿Qué cargos diplomáticos tuvo Pablo Neruda?",
+    "got": "{\"ambito\": \"grafo\", \"menciones\": [\"Pablo Neruda\", \"cargos diplomáticos\"], \"desde\": null, \"hasta\": null, \"tipo\": \"lista\"}"
+   },
+   {
+    "step": "consultar",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "sent": "Pregunta: «¿Qué cargos diplomáticos tuvo Pablo Neruda?»\nLeído de la pregunta: tipo «lista»; período: no dice.\n\nEntidades del grafo para «Pablo Neruda»:\n[E1] Pablo Neruda · persona · 610 afirmaciones en 92 minisitios · 1903–1998 · «Poeta chileno (1904-1973), uno de los más fecundos de la literatura chilena y latinoamericana del siglo XX.»\n     perfil: sujeto (433): viajar 42, publicar 21, escribir 20, regresar 19, participar 17, dirigir 13, recibir 10, colaborar 9, presentar 8, pronunciar 8, conocer 6, instalarse 6, morir 6, realizar 6, recorrer 6, asumir 5, ingresar 5, iniciar 5, llegar 5, ofrecer recitales 5, pasar 5, permanecer 5, retirarse 5, casarse 4, enviar 4, prologar 4, salir 4, separarse 4, denunciar el bloqueo 3, firmar 3, fundar 3, nacer 3, vivir 3, acompañar 2, adoptar el seudónimo 2, aparecer 2, asumir como cónsul 2, continuar escribiendo 2, convocar 2, cruzar 2, cumplir 2, dar lugar a la designación 2, dedicar 2, encabezar 2, estar a cargo 2, finalizar la construcción 2, iniciar la construcción 2, integrar 2, invitar 2, obtener el primer premio 2, realizar las gestiones 2, recibir la visita 2, residir 2, ser 2, ser hijo 2, ser representante 2, trabajar 2, traducir 2, visitar 2, abandonar, abocarse, abrir, aceptar, acoger, adherir, adoptar, y 102 más; objeto (75): nombrar 12, designar 11, recibir 5, destituir 4, enviar 4, y 28 más; a (33): conocer 9, otorgar 3, dedicar 2, apoyar, y 18 más; de (29): aprobar el desafuero 2, ordenar la detención 2, publicar 2, y 22 más; con (20): compartir 5, publicar 3, entrar en contacto 2, y 9 más; sobre (5): dictar, escribir textos, hablar, y 2 más; junto a (4): escribir, formar parte, integrarse, y 1 más; entre (2): contribuir, desencadenar; para (2): recibir, ser; como (1); a instancias de (1); por (1); a través de (1); dedicadas a (1); bajo (1); a partir de (1); en honor de (1); de la mano de (1); gracias a la intervención de (1); por gestión de (1)\n     aparece con: Chile 39, Gabriela Mistral 16, París 13, Matilde Urrutia 12, Pablo de Rokha 11, Vicente Huidobro 10, Partido Comunista 10, Francia 9\n[E2] Premio Iberoamericano de Poesía Pablo Neruda · otro · 23 afirmaciones en 15 minisitios · 1987–2018 · «Premio de poesía chileno entregado a Raúl Zurita en 1988, ocasión de la primera intervención de Las Yeguas del Apocalipsis.»\n     perfil: objeto (20): recibir 16, otorgar 2, ganar, instaurar; de (2): formar parte, ser jurado; sujeto (1): recaer\n     aparece con: Raúl Zurita 4, Gonzalo Millán 2, Teresa Calderón 2, Carmen Berenguer 2, Tomás Harris 2, Malú Urriola 2, Nicanor Parra 2, Premio Alerce 1\n[E3] Orden al Mérito Artístico y Cultural Pablo Neruda · otro · 4 afirmaciones en 2 minisitios · 2005–2006 · «Máxima distinción del Consejo Nacional de la Cultura y las Artes de Chile, recibida por Jodorowsky en 2006.»\n[E4] Pablo Neruda (Raúl Silva Castro) · obra · 1 afirmaciones en 1 minisitios · 1964–1964 · «Estudio crítico sobre Neruda publicado en 1964.»\n\nSin entidad en el grafo: «cargos diplomáticos».",
+    "got": "{\n  \"consultas\": [\n    {\n      \"entidades\": [{\"id\": \"E1\", \"rol\": null}],\n      \"modo\": \"todas\",\n      \"predicados\": [\"asumir como cónsul\", \"nombrar\", \"designar\", \"ser representante\", \"estar a cargo\", \"trabajar\", \"recibir\", \"asumir\", \"ingresar\", \"retirarse\"],\n      \"desde\": null,\n      \"hasta\": null,\n      \"palabras\": \"cónsul\",\n      \"tipo_participante\": null\n    },\n    {\n      \"entidades\": [{\"id\": \"E1\", \"rol\": null}],\n      \"modo\": \"todas\",\n      \"predicados\": [\"nombrar\", \"designar\", \"asumir\", \"ser representante\", \"estar a cargo\", \"trabajar\", \"recibir\", \"ingresar\", \"retirarse\"],\n      \"desde\": null,\n      \"hasta\": null,\n      \"palabras\": \"diplomático\",\n      \"tipo_participante\": null\n    }\n  ],\n  \"ver_antes\": false\n}"
+   },
+   {
+    "step": "responder",
+    "model": "zai-org/GLM-5.3-Flash",
+    "sent": "Pregunta: «¿Qué cargos diplomáticos tuvo Pablo Neruda?»\n\n[C1] Consulta 1: Pablo Neruda · «recibir» o «ingresar» o «nombrar» o «trabajar» o «estar a cargo» o «asumir» … · oraciones con «consul». La base de datos cuenta 25 afirmaciones de 5 minisitios, entre 1927 y 1970.\nEn ellas participan, en cualquier rol y además de lo consultado, estas entidades distintas: 12 lugares, 3 cargos, 2 personas, 1 acontecimientos, 1 otras (no todas son lo que se pregunta). Las más frecuentes, con su número de afirmaciones: Barcelona (4), París (4), cónsul delegado para la inmigración española (2), Chile (2), Cónsul chileno en Birmania (2), Birmania (2), Batavia (2), Rangoon (2), Java (2), Singapur (1), Elvira Santa Cruz Ossa (1), gobierno de Salvador Allende (1), Cónsul general de Chile (1), campos de concentración del sur de Francia (1), México (1).\n[1] nombrar {objeto: Pablo Neruda, atributo: «cónsul ad honorem», en: Birmania}, 1927 — «Generación literaria de 1920»\n[2] nombrar {objeto: Pablo Neruda, atributo: Cónsul chileno en Birmania}, 1927 — «Pablo Neruda (1904-1973)»\n[3] designar {objeto: Pablo Neruda, atributo: Cónsul chileno en Birmania}, 1927 — «Pablo Neruda (1904-1973)»\n[4] designar {objeto: Pablo Neruda, atributo: «cónsul», en: Rangoon, en: Birmania}, 1927 — «Pablo Neruda diplomático (1927-1973)»\n[5] designar {objeto: Pablo Neruda, atributo: «cónsul Ad Honorem», en: Rangoon}, 1927 — «Pablo Neruda diplomático (1927-1973)»\n[6] nombrar {objeto: Pablo Neruda, atributo: «cónsul», en: Batavia, en: Java}, 1930 ×2 — «Pablo Neruda diplomático (1927-1973)»\n[7] recibir la visita {sujeto: Pablo Neruda, de: Elvira Santa Cruz Ossa}, 1931 — «Pablo Neruda diplomático (1927-1973)»\n[8] designar {objeto: Pablo Neruda, atributo: «cónsul», en: Singapur}, 1931 — «Pablo Neruda diplomático (1927-1973)»\n[9] asumir {sujeto: Pablo Neruda, como: «cónsul», de: Buenos Aires}, 25 ago 1933 — «Pablo Neruda diplomático (1927-1973)»\n[10] nombrar {objeto: Pablo Neruda, atributo: «cónsul», en: Barcelona}, 5 may 1934 — «Pablo Neruda diplomático (1927-1973)»\n[11] asumir {sujeto: Pablo Neruda, como: «cónsul», en: Barcelona}, 1934 — «Pablo Neruda diplomático (1927-1973)»\n[12] nombrar cónsul {objeto: Pablo Neruda, de: Chile, en: Barcelona}, 1934 — «Pablo Neruda y la política»\n[13] desempeñarse como cónsul {sujeto: Pablo Neruda, de: Chile, en: Barcelona}, 1934–1936 — «Pablo Neruda y la política»\n[14] asumir como cónsul {sujeto: Pablo Neruda, en: Madrid}, 3 feb 1935 — «Pablo Neruda diplomático (1927-1973)»\n[15] hacerse cargo {sujeto: Pablo Neruda, de: «la organización y ejecución del traslado», de: campos de concentración del sur de Francia}, 1939 — «Los refugiados españoles en Chile (1939)»\n[16] designar {sujeto: Pedro Aguirre Cerda, objeto: Pablo Neruda, atributo: cónsul delegado para la inmigración española}, 1939 — «Los refugiados españoles en Chile (1939)»\n[17] nombrar {objeto: Pablo Neruda, atributo: cónsul delegado para la inmigración española, en: París}, 1939 — «Pablo Neruda (1904-1973)»\n[18] ser cónsul {sujeto: Pablo Neruda, para: «la inmigración española»}, 1939 — «Pablo Neruda diplomático (1927-1973)»\n[19] nombrar {objeto: Pablo Neruda, atributo: «cónsul para la emigración española», en: París}, 1939 — «Pablo Neruda diplomático (1927-1973)»\n[20] nombrar cónsul {objeto: Pablo Neruda, para: «la emigración española», en: París}, 1939 — «Pablo Neruda y la política»\n[21] asumir {sujeto: Pablo Neruda, objeto: Cónsul general de Chile}, 16 ago 1940 — «Pablo Neruda (1904-1973)»\n[22] designar {objeto: Pablo Neruda, atributo: «cónsul», en: México}, 1940 — «Pablo Neruda diplomático (1927-1973)»\n[23] designar {sujeto: gobierno de Salvador Allende, objeto: Pablo Neruda, atributo: «cónsul», en: París}, 1970 — «Pablo Neruda diplomático (1927-1973)»\n[24] recibir {sujeto: Pablo Neruda, objeto: Premio Nobel de Literatura} — «Pablo Neruda diplomático (1927-1973)»\nOtras afirmaciones de las mismas entidades, como contexto (30 de 610):\n[25] ingresar {sujeto: Pablo Neruda, en: liceo de hombres de Temuco}, 1910 — «Pablo Neruda (1904-1973)»\n[26] ingresar {sujeto: Pablo Neruda, a: Instituto Pedagógico de la Universidad de Chile}, 1920 — «Romeo Murga Sierralta (1904-1925)»\n[27] recibir la visita {sujeto: Pablo Neruda, de: Jossie Bliss}, 1929 — «Pablo Neruda (1904-1973)»\n[28] asumir {sujeto: Pablo Neruda, objeto: «las funciones de cónsul de Chile», en: Colombo, en: Ceilán}, 1929 — «Pablo Neruda (1904-1973)»\n[29] asumir el doble consulado {sujeto: Pablo Neruda, objeto: «el doble consulado», en: Java, en: Singapur}, 1930 — «Pablo Neruda (1904-1973)»\n[30] recibir {sujeto: Pablo Neruda, objeto: «una nueva designación», en: México}, 1940 — «Pablo Neruda diplomático (1927-1973)»\n[31] nombrar {sujeto: Universidad de Michoacán, objeto: Pablo Neruda, atributo: Doctor Honoris Causa}, oct 1941 — «Pablo Neruda (1904-1973)»\n[32] recibir {sujeto: Pablo Neruda, objeto: «la adhesión de numerosos intelectuales de toda América»}, 1941 — «Pablo Neruda (1904-1973)»\n[33] recibir {objeto: Pablo Neruda, atributo: «huésped de honor», en: Arequipa}, oct 1943 — «Pablo Neruda (1904-1973)»\n[34] recibir {sujeto: Pablo Neruda, objeto: Premio Municipal de Santiago}, 1944 — «Pablo Neruda (1904-1973)»\n[35] ingresar {sujeto: Pablo Neruda, a: Partido Comunista}, 8 jul 1945 ×2 — «Pablo Neruda (1904-1973)» · «Pablo Neruda y la política»\n[36] recibir {sujeto: Academia Brasileira de Letras, objeto: Pablo Neruda}, 30 jul 1945 — «Pablo Neruda (1904-1973)»\n[37] obtener {sujeto: Pablo Neruda, objeto: Premio Nacional de Literatura}, sep 1945 — «Pablo Neruda (1904-1973)»\n[38] recibir {sujeto: Pablo Neruda, sujeto: Matilde Urrutia, a: Rafael Alberti, a: María Teresa León, junto a: Aitana}, 9 nov 1945 — «Pablo Neruda (1904-1973)»\n[39] ingresar {sujeto: Pablo Neruda, a: Partido Comunista}, 1945 — «Pablo Neruda y la política»\n[40] asumir tareas {sujeto: Pablo Neruda, en: Senado}, 1945 — «Pablo Neruda y la política»\n[41] asumir como jefe nacional de propaganda para la candidatura {sujeto: Pablo Neruda, de: Gabriel González Videla}, 1946 — «Pablo Neruda (1904-1973)»\n[42] recibir {sujeto: Pablo Neruda, objeto: Premio Stalin de la Paz}, 20 dic 1953 — «Pablo Neruda (1904-1973)»\n[43] trabajar {sujeto: Pablo Neruda, en: «la campaña presidencial»}, 1964 — «Pablo Neruda (1904-1973)»\n[44] designar {sujeto: Partido Comunista, objeto: Pablo Neruda, atributo: «candidato a la Presidencia de la República»}, 30 sep 1969 — «Pablo Neruda (1904-1973)»\n[45] designar {sujeto: Comité Central del Partido Comunista, objeto: Pablo Neruda, atributo: «candidato a la Presidencia de la República»}, 1969 — «Pablo Neruda y la política»\n[46] retirarse {sujeto: Pablo Neruda}, 1969 — «Pablo Neruda y la política»\n[47] designar {objeto: Pablo Neruda, atributo: embajador de Chile ante el gobierno de Francia}, 1970 — «Pablo Neruda (1904-1973)»\n[48] asumir {sujeto: Armando Uribe, sujeto: Pablo Neruda, sujeto: Humberto Díaz-Casanueva, objeto: «responsabilidades diplomáticas y de gobierno»}, 1970 — «Poesía política en Chile»\n[49] recibir {sujeto: «el gobierno», sujeto: «el pueblo», de: Chile, objeto: Pablo Neruda, en: Estadio Nacional}, nov 1972 — «Pablo Neruda (1904-1973)»\n[50] recibir {sujeto: Gobierno de Chile, sujeto: «el pueblo chileno», objeto: Pablo Neruda, en: Estadio Nacional}, nov 1972 — «Pablo Neruda diplomático (1927-1973)»\n[51] recibir {sujeto: «El Gobierno», sujeto: «el pueblo chileno», objeto: Pablo Neruda, en: Estadio Nacional}, nov 1972 — «Pablo Neruda y la política»\n[52] renunciar {sujeto: Pablo Neruda, a: embajador de Chile ante el gobierno de Francia}, 1972 — «Pablo Neruda (1904-1973)»\n[53] renunciar el cargo {sujeto: Pablo Neruda, de: Francia}, 1972 — «Pablo Neruda diplomático (1927-1973)»\n[54] renunciar el cargo {sujeto: Pablo Neruda, de: «embajador», en: Francia}, 1972 — «Pablo Neruda y la política»\n\nConsulta 2, tal como se planteó (Pablo Neruda · «recibir» o «ingresar» o «nombrar» o «trabajar» o «estar a cargo» o «asumir» … · oraciones con «diplomatico»): ninguna afirmación. Se amplió:\n[C2] Consulta 2: Pablo Neruda · «recibir» o «ingresar» o «nombrar» o «trabajar» o «estar a cargo» o «asumir» …. La base de datos cuenta 70 afirmaciones de 11 minisitios, entre 1910 y 1979.\nEn ellas participan, en cualquier rol y además de lo consultado, estas entidades distintas: 18 lugares, 14 personas, 10 organizaciones, 6 otras, 4 cargos, 3 acontecimientos, 3 obras (no todas son lo que se pregunta). Las más frecuentes, con su número de afirmaciones: Partido Comunista (4), Barcelona (4), Premio Nobel de Literatura (4), París (4), Estadio Nacional (3), Chile (3), Francia (3), Java (3), Singapur (2), cónsul delegado para la inmigración española (2), embajador de Chile ante el gobierno de Francia (2), México (2), Cónsul chileno en Birmania (2), Birmania (2), Vicente Bianchi (2).\n[55] obtener {sujeto: Pablo Neruda, objeto: «el tercer premio», con: Comunión ideal, en: Juegos Florales del Maule}, 1919 — «Pablo Neruda (1904-1973)»\n[56] trabajar {sujeto: Carlos George Nascimento, en: Crepusculario, de: Pablo Neruda}, 1923 — «Editorial y Librería Nascimento (1875-1986)»\n[57] nombrar miembro {objeto: Pablo Neruda, de: Consejo Mundial de la Paz}, 1949 — «Pablo Neruda y la política»\n[58] trabajar {sujeto: Vicente Bianchi, con: Pablo Neruda, sobre: Música para la Historia de Chile}, 1955 — «Vicente Bianchi Alarcón (1920-2018)»\n[59] trabajar sobre textos {sujeto: Vicente Bianchi, de: Pablo Neruda}, desde 1955 — «Vicente Bianchi Alarcón (1920-2018)»\n[60] trabajar en la campaña política {sujeto: Pablo Neruda, para: «la elección presidencial», apoyando a: Salvador Allende}, 1958 — «Pablo Neruda (1904-1973)»\n[61] trabajar {sujeto: Pablo Neruda, en: elecciones presidenciales de 1970}, 1958 — «Pablo Neruda y la política»\n[62] nombrar {objeto: Pablo Neruda, atributo: «miembro académico», de: Facultad de Filosofía y Humanidades de la Universidad de Chile}, 30 mar 1962 — «Pablo Neruda (1904-1973)»\n[63] designar {objeto: Pablo Neruda, atributo: «embajador», ante: Francia}, 1970 — «Pablo Neruda y la política»\n[64] obtener {sujeto: Pablo Neruda, objeto: Premio Nobel de Literatura}, 21 oct 1971 — «Pablo Neruda (1904-1973)»\n[65] recibir {sujeto: Pablo Neruda, objeto: Premio Nobel de Literatura}, 1971 — «Pablo Neruda (1904-1973)»\n[66] presentar su renuncia {sujeto: Pablo Neruda, como: «embajador»}, 1972 — «Pablo Neruda diplomático (1927-1973)»\n[67] obtener {sujeto: Jorge Edwards, objeto: Beca Guggenheim, de: Estados Unidos, para: Pablo Neruda}, 1979 — «Jorge Edwards (1931-2023)»\n[68] nombrar {objeto: Pablo Neruda, atributo: Premio Nobel de Literatura} — «Estadio Nacional (1938-2010)»\nOtras afirmaciones de las mismas entidades, como contexto (30 de 610):\n[69] iniciar {sujeto: Pablo Neruda, objeto: «su temprana carrera diplomática»}, 1927 — «Pablo Neruda (1904-1973)»\n[70] comenzar {sujeto: Pablo Neruda, objeto: «un largo camino en la política»}, 1936 — «Pablo Neruda y la política»\n[71] regresar {sujeto: Pablo Neruda, a: Chile}, 2 ene 1940 — «Pablo Neruda (1904-1973)»\n[72] llegar {sujeto: Pablo Neruda, a: Ciudad de México}, 16 ago 1940 — «Pablo Neruda (1904-1973)»\n[73] escribir {sujeto: Pablo Neruda, objeto: Canto general de Chile}, 1940 — «Pablo Neruda (1904-1973)»\n[74] viajar {sujeto: Pablo Neruda, a: Guatemala}, 1941 — «Pablo Neruda (1904-1973)»\n[75] escribir {sujeto: Pablo Neruda, objeto: Un canto para Bolívar}, 1941 — «Pablo Neruda (1904-1973)»\n[76] elegir {objeto: Pablo Neruda, atributo: Senador de la República, por: Tarapacá, por: Antofagasta, en representación de: Partido Comunista}, 4 mar 1945 — «Pablo Neruda (1904-1973)»\n[77] dar {sujeto: Pablo Neruda, objeto: Senado}, 30 may 1945 — «Pablo Neruda (1904-1973)»\n[78] ofrecer {sujeto: Pablo Neruda, objeto: Buenos Aires, en: Montevideo}, ago 1945 — «Pablo Neruda (1904-1973)»\n[79] acompañar {sujeto: Pablo Neruda, sujeto: Matilde Urrutia, objeto: Rafael Alberti, objeto: María Teresa León, en: Universidad de Chile}, nov 1945 — «Pablo Neruda (1904-1973)»\n[80] concurrir {sujeto: Pablo Neruda, sujeto: Matilde Urrutia, a: Teatro Municipal}, nov 1945 — «Pablo Neruda (1904-1973)»\n[81] hospedar {sujeto: Pablo Neruda, sujeto: Matilde Urrutia, objeto: Rafael Alberti, objeto: María Teresa León, en: Los Guindos}, nov 1945 — «Pablo Neruda (1904-1973)»\n[82] pasar {sujeto: Pablo Neruda, sujeto: Matilde Urrutia, sujeto: Rafael Alberti, sujeto: María Teresa León, sujeto: Aitana, objeto: Temuco}, dic 1945 — «Pablo Neruda (1904-1973)»\n[83] regresar {sujeto: Pablo Neruda, a: Chile}, 22 ene 1953 — «Pablo Neruda (1904-1973)»\n[84] comenzar la construcción {sujeto: Pablo Neruda, de: La Chascona}, 1953 — «Pablo Neruda (1904-1973)»\n[85] trabajar en la organización {sujeto: Pablo Neruda, de: Congreso Continental de la Cultura}, 1953 — «Pablo Neruda (1904-1973)»\n[86] dar lugar a la designación {sujeto: Pablo Neruda, de: Salvador Allende, como: «candidato único», de: Unidad Popular}, 1969 — «Pablo Neruda (1904-1973)»\n[87] retirar {sujeto: Pablo Neruda, objeto: «su candidatura»}, 1969 — «Pablo Neruda (1904-1973)»\n[88] participar {sujeto: Pablo Neruda, en: «numerosas asambleas y concentraciones populares»}, 1969 — «Pablo Neruda (1904-1973)»\n[89] recorrer {sujeto: Pablo Neruda, objeto: Chile}, 1969 ×2 — «Pablo Neruda (1904-1973)» · «Pablo Neruda y la política»\n[90] llegar {sujeto: Pablo Neruda, a: «las conversaciones»}, 1969 — «Pablo Neruda y la política»\n[91] dar lugar a la designación {sujeto: Pablo Neruda, de: Salvador Allende}, 1969 — «Pablo Neruda y la política»\n[92] cumplir {sujeto: Pablo Neruda, objeto: «sus labores»}, nov 1970–ene 1973 — «Pablo Neruda diplomático (1927-1973)»\n[93] regresar {sujeto: Pablo Neruda, a: Chile}, nov 1972 ×3 — «Pablo Neruda (1904-1973)» · «Pablo Neruda diplomático (1927-1973)» · «Pablo Neruda y la política»\n[94] viajar {sujeto: Pablo Neruda, a: Nueva York}, 1972 ×2 — «Pablo Neruda (1904-1973)» · «Pablo Neruda diplomático (1927-1973)»\n[95] invitar {sujeto: Pen Club, objeto: Pablo Neruda}, 1972 ×3 — «Pablo Neruda (1904-1973)» · «Pablo Neruda diplomático (1927-1973)» · «Pablo Neruda y la política»\n[96] pronunciar {sujeto: Pablo Neruda, objeto: «el discurso inaugural»}, 1972 ×3 — «Pablo Neruda (1904-1973)» · «Pablo Neruda diplomático (1927-1973)» · «Pablo Neruda y la política»\n[97] denunciar el bloqueo {sujeto: Pablo Neruda, contra: Chile}, 1972 ×2 — «Pablo Neruda diplomático (1927-1973)» · «Pablo Neruda y la política»\n[98] realizar {sujeto: Pablo Neruda, sujeto: Matilde Urrutia, objeto: Valparaíso, por: Concepción, por: Valdivia}, nov 1945–12 — «Pablo Neruda (1904-1973)»",
+    "got": "{\"respuesta\": \"Pablo Neruda inició su carrera diplomática en 1927, cuando fue nombrado cónsul ad honorem y luego Cónsul chileno en Birmania, en Rangoon [1][2][3][4][5]. En 1930 fue nombrado cónsul en Batavia, en Java, donde asumió un doble consulado junto con Singapur, y en 1931 fue designado cónsul en Singapur [6][8][29]. En 1929 había asumido las funciones de cónsul de Chile en Colombo, Ceilán [28]. Asumió como cónsul en Buenos Aires el 25 de agosto de 1933 [9]. El 5 de mayo de 1934 fue nombrado cónsul en Barcelona, cargo que desempeñó hasta 1936 [10][11][12][13], y el 3 de febrero de 1935 asumió como cónsul en Madrid [14]. En 1939, Pedro Aguirre Cerda lo designó cónsul delegado para la inmigración española en París, donde se hizo cargo de la organización y ejecución del traslado de los campos de concentración del sur de Francia [15][16][17][18][19][20]. El 16 de agosto de 1940 asumió como Cónsul general de Chile y fue designado cónsul en México [21][22][30]. En 1970, el gobierno de Salvador Allende lo designó cónsul en París y embajador de Chile ante el gobierno de Francia, cargo del que renunció en 1972 [23][47][63][52][53][54][66].\", \"en_grafo\": true}"
+   }
+  ],
+  "setup": "2026-11-30|deepseek-ai/DeepSeek-V4.1-Flash-1017|deepseek-ai/DeepSeek-V4.1-Flash-1017|zai-org/GLM-5.3-Flash"
+ }
+}

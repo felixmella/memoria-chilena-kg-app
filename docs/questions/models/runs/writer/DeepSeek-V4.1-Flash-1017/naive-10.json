@@ -1,0 +1,112 @@
+{
+ "id": "naive-10",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "El pueblo mapuche fue convertido en una población sometida a través del sistema de encomienda en el siglo XVI [1] y presentó una encarnizada resistencia a la dominación española [4]. Desarrolló tácticas de combate propias y sacó partido de su entorno natural durante la Guerra de Arauco (1550-1656) [12][13]. Destruyó las primeras ciudades del sur [10][11] y se alzó en 1598 [23], expulsando a los castellanos de su territorio entre 1598 y 1602 [25]. En 1640 España reconoció el Bío-Bío como límite norte de su territorio [39]. Las relaciones fronterizas lo transformaron en una de las etnias más poderosas y celosamente independientes de Sudamérica desde 1656 [46]. En el siglo XIX resistió la presión de Chile y Argentina [51] y participó en la revolución de 1851 y 1859 [59]. El Estado consideró prioridad la ocupación y colonización de su territorio entre 1851 y 1861 [61]. La ley indígena de 1927 planteó dividirlo [98] y permitió su subdivisión [99]. Desde 1968 comenzaron las tomas de terreno [109]. El grafo registra 213 afirmaciones de 38 minisitios sobre el pueblo mapuche entre 1500 y 2002 [C1].",
+ "sentences": [
+  {
+   "text": "El pueblo mapuche fue convertido en una población sometida a través del sistema de encomienda en el siglo XVI [1] y presentó una encarnizada resistencia a la dominación española [4].",
+   "cites": [
+    1,
+    4
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Desarrolló tácticas de combate propias y sacó partido de su entorno natural durante la Guerra de Arauco (1550-1656) [12][13].",
+   "cites": [
+    12,
+    13
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Destruyó las primeras ciudades del sur [10][11] y se alzó en 1598 [23], expulsando a los castellanos de su territorio entre 1598 y 1602 [25].",
+   "cites": [
+    10,
+    11,
+    23,
+    25
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1640 España reconoció el Bío-Bío como límite norte de su territorio [39].",
+   "cites": [
+    39
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Las relaciones fronterizas lo transformaron en una de las etnias más poderosas y celosamente independientes de Sudamérica desde 1656 [46].",
+   "cites": [
+    46
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En el siglo XIX resistió la presión de Chile y Argentina [51] y participó en la revolución de 1851 y 1859 [59].",
+   "cites": [
+    51,
+    59
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "El Estado consideró prioridad la ocupación y colonización de su territorio entre 1851 y 1861 [61].",
+   "cites": [
+    61
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "La ley indígena de 1927 planteó dividirlo [98] y permitió su subdivisión [99].",
+   "cites": [
+    98,
+    99
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Desde 1968 comenzaron las tomas de terreno [109].",
+   "cites": [
+    109
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "El grafo registra 213 afirmaciones de 38 minisitios sobre el pueblo mapuche entre 1500 y 2002 [C1].",
+   "cites": [],
+   "queries": [
+    "C1"
+   ],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 120,
+  "cited": 16,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [
+  "dividirlo"
+ ],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 2.33,
+ "cost": 0.00069440056,
+ "calls": 1,
+ "tokens_in": 7059,
+ "tokens_out": 340,
+ "reasoning": 0
+}

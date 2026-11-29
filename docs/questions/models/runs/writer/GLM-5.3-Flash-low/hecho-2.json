@@ -1,0 +1,45 @@
+{
+ "id": "hecho-2",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "La Universidad de Chile fue creada por la Ley Orgánica que crea la Universidad de Chile el 19 de noviembre de 1842 [5][6][8], durante el gobierno de Manuel Bulnes [4]. Comenzó a funcionar e inauguró sus actividades en 1843, bajo la rectoría de Andrés Bello [10][13][14], quien también es señalado como su fundador [1].",
+ "sentences": [
+  {
+   "text": "La Universidad de Chile fue creada por la Ley Orgánica que crea la Universidad de Chile el 19 de noviembre de 1842 [5][6][8], durante el gobierno de Manuel Bulnes [4].",
+   "cites": [
+    5,
+    6,
+    8,
+    4
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Comenzó a funcionar e inauguró sus actividades en 1843, bajo la rectoría de Andrés Bello [10][13][14], quien también es señalado como su fundador [1].",
+   "cites": [
+    10,
+    13,
+    14,
+    1
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 42,
+  "cited": 8,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 1.4,
+ "cost": 0.00010512600000000001,
+ "calls": 1,
+ "tokens_in": 3279,
+ "tokens_out": 104,
+ "reasoning": 0
+}

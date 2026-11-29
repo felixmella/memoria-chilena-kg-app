@@ -1,0 +1,3431 @@
+{
+ "question": "¿Dónde estudió quien fundó la Sociedad de Fomento Fabril?",
+ "graph": "corpus-final",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "writer": "zai-org/GLM-5.3-Flash",
+ "calls": [
+  {
+   "step": "leer",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "prompt_tokens": 694,
+   "completion_tokens": 45,
+   "cached": 640,
+   "cost": 2.0403600000000002e-05,
+   "seconds": 1.09,
+   "user": "¿Dónde estudió quien fundó la Sociedad de Fomento Fabril?",
+   "raw": "{\"ambito\": \"grafo\", \"menciones\": [\"Sociedad de Fomento Fabril\"], \"desde\": null, \"hasta\": null, \"tipo\": \"hecho\"}"
+  },
+  {
+   "step": "consultar",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "prompt_tokens": 1558,
+   "completion_tokens": 77,
+   "cached": 1536,
+   "cost": 2.930984e-05,
+   "seconds": 0.71,
+   "user": "Pregunta: «¿Dónde estudió quien fundó la Sociedad de Fomento Fabril?»\nLeído de la pregunta: tipo «hecho»; período: no dice.\n\nEntidades del grafo para «Sociedad de Fomento Fabril»:\n[E1] Sociedad de Fomento Fabril · organización · 11 afirmaciones en 9 minisitios · 1882–1887 · «Gremio industrial chileno, organizado en 1883 por la Sociedad Nacional de Agricultura por encargo del gobierno.»\n     perfil: sujeto (5): fundar 3, auspiciar la creación, proponer la creación; objeto (4): fundar 3, organizar; de (2): nombrar presidente, tomar fuerza tras la creación\n     aparece con: Escuela de Dibujo Industrial 3, Escuela Profesional de Niñas 2, Vicente Pérez Rosales 2, Sociedad Nacional de Agricultura 1, Estado 1\n[E2] Escuela Nocturna de la Sociedad de Fomento Fabril · organización · 3 afirmaciones en 1 minisitios · 1907–1907 · «Escuela donde Nicanor González Méndez impartía el taller al que ingresó Dorlhiac.»\n     perfil: en (2): impartir, ingresar; a (1): ingresar\n     aparece con: Carlos Dorlhiac Sabourin 2, Nicanor González Méndez 1",
+   "raw": "{\"consultas\": [{\"entidades\": [{\"id\": \"E1\", \"rol\": null}], \"modo\": \"todas\", \"predicados\": [\"fundar\"], \"desde\": null, \"hasta\": null, \"palabras\": \"\", \"tipo_participante\": null}], \"ver_antes\": true}"
+  },
+  {
+   "step": "consultar",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "prompt_tokens": 1828,
+   "completion_tokens": 103,
+   "cached": 1792,
+   "cost": 3.907848e-05,
+   "seconds": 1.54,
+   "user": "Pregunta: «¿Dónde estudió quien fundó la Sociedad de Fomento Fabril?»\nLeído de la pregunta: tipo «hecho»; período: no dice.\n\nEntidades del grafo para «Sociedad de Fomento Fabril»:\n[E1] Sociedad de Fomento Fabril · organización · 11 afirmaciones en 9 minisitios · 1882–1887 · «Gremio industrial chileno, organizado en 1883 por la Sociedad Nacional de Agricultura por encargo del gobierno.»\n     perfil: sujeto (5): fundar 3, auspiciar la creación, proponer la creación; objeto (4): fundar 3, organizar; de (2): nombrar presidente, tomar fuerza tras la creación\n     aparece con: Escuela de Dibujo Industrial 3, Escuela Profesional de Niñas 2, Vicente Pérez Rosales 2, Sociedad Nacional de Agricultura 1, Estado 1\n[E2] Escuela Nocturna de la Sociedad de Fomento Fabril · organización · 3 afirmaciones en 1 minisitios · 1907–1907 · «Escuela donde Nicanor González Méndez impartía el taller al que ingresó Dorlhiac.»\n     perfil: en (2): impartir, ingresar; a (1): ingresar\n     aparece con: Carlos Dorlhiac Sabourin 2, Nicanor González Méndez 1\n\nResultado de tus consultas anteriores (puedes usar estas entidades en las siguientes):\n- Sociedad de Fomento Fabril · «fundar»: 6 afirmaciones.\n  formar {sujeto: Vicente Pérez Rosales [E3], objeto: Sociedad de Fomento Fabril [E1]}, 1882\n  fundar {objeto: Sociedad de Fomento Fabril [E1]}, 1883\n  fundar {objeto: Sociedad de Fomento Fabril [E1]}, 1883\n  crear {sujeto: Sociedad de Fomento Fabril [E1], objeto: Escuela de Dibujo Industrial [E4]}, 1886\n  fundar {sujeto: Sociedad de Fomento Fabril [E1], objeto: Escuela de Dibujo Industrial [E4]}, 1886\n  fundar {objeto: Escuela Profesional de Niñas [E5], sujeto: Estado [E6], sujeto: Sociedad de Fomento Fabril [E1]}, 1887\nAhora devuelve solo las consultas que faltan, con \"ver_antes\": false si ya no necesitas ver más.",
+   "raw": "{\"consultas\": [{\"entidades\": [{\"id\": \"E3\", \"rol\": null}], \"modo\": \"cualquiera\", \"predicados\": [\"estudiar\", \"formarse\", \"educarse\", \"asistir\", \"ingresar\", \"cursar\"], \"desde\": null, \"hasta\": null, \"palabras\": \"\", \"tipo_participante\": null}], \"ver_antes\": false}"
+  },
+  {
+   "step": "responder",
+   "model": "zai-org/GLM-5.3-Flash",
+   "prompt_tokens": 3620,
+   "completion_tokens": 239,
+   "cached": 0,
+   "cost": 0.0003975,
+   "seconds": 1.75,
+   "user": "Pregunta: «¿Dónde estudió quien fundó la Sociedad de Fomento Fabril?»\n\nConsulta 1: Sociedad de Fomento Fabril · «fundar».\n[1] formar {sujeto: Vicente Pérez Rosales, objeto: Sociedad de Fomento Fabril}, 1882 — «Vicente Pérez Rosales (1807-1886)»\n[2] fundar {objeto: Sociedad de Fomento Fabril}, 1883 ×2 — «Arquitectura Industrial en Santiago del Centenario» · «La propiedad industrial en Chile»\n[3] crear {sujeto: Sociedad de Fomento Fabril, objeto: Escuela de Dibujo Industrial}, 1886 — «Desarrollo del afiche en Chile (1905-1973)»\n[4] fundar {sujeto: Sociedad de Fomento Fabril, objeto: Escuela de Dibujo Industrial}, 1886 — «La ilustración editorial en Chile (1812-1920)»\n[5] fundar {objeto: Escuela Profesional de Niñas, sujeto: Estado, sujeto: Sociedad de Fomento Fabril}, 1887 — «Trabajo femenino industrial (1890-1920)»\nOtras afirmaciones de las mismas entidades, como contexto (5 de 11):\n[6] organizar {sujeto: Sociedad Nacional de Agricultura, objeto: Sociedad de Fomento Fabril}, 1883 — «Sociedad Nacional de Agricultura en el siglo XIX»\n[7] tomar fuerza tras la creación {sujeto: «El paradigma industrializador», de: Sociedad de Fomento Fabril}, desde 1883 — «Inicios de la industria en Chile (1860-1930)»\n[8] nombrar presidente {objeto: Vicente Pérez Rosales, de: Sociedad de Fomento Fabril}, 1885 — «Vicente Pérez Rosales (1807-1886)»\n[9] auspiciar la creación {sujeto: Sociedad de Fomento Fabril, de: Escuela de Dibujo Industrial}, 1886 — «La Escuela de Artes Aplicadas»\n[10] proponer la organización {sujeto: Sociedad de Fomento Fabril, de: Escuela Profesional de Niñas}, 1887 — «Trabajo femenino industrial (1890-1920)»\n\nConsulta 2: Vicente Pérez Rosales · «participar» o «ingresar» o «estudiar» o «formarse» o «educarse».\n[11] ingresar {sujeto: Vicente Pérez Rosales, a: «la academia de instrucción militar»}, abr 1818 — «Vicente Pérez Rosales (1807-1886)»\n[12] cursar estudios en la academia {sujeto: Vicente Pérez Rosales, de: Manuel Silvela y García de Aragón}, 1825 — «Vicente Pérez Rosales (1807-1886)»\n[13] formarse {sujeto: Vicente Pérez Rosales, en: «Ciencias y Humanidades»}, 1825 — «Vicente Pérez Rosales (1807-1886)»\n[14] educarse {sujeto: Vicente Pérez Rosales, en: París, en: Liceo Hispanoamericano}, 1825 — «Vicente Pérez Rosales (1807-1886)»\n[15] recibir formación {sujeto: Vicente Pérez Rosales, en: «matemáticas», en: «gramática», en: «ciencias», en: «historia», en: «derecho», en: «literatura»}, 1825–1829 — «Vicente Pérez Rosales (1807-1886)»\n[16] educarse {sujeto: Vicente Pérez Rosales, en: París}, 1825–1830 — «Vicente Pérez Rosales (1807-1886)»\n[17] participar {sujeto: Vicente Pérez Rosales, en: «el movimiento militar»}, 1859 — «Vicente Pérez Rosales (1807-1886)»\n[18] incorporarse {sujeto: Vicente Pérez Rosales, a: «la vida política»}, 1859–1861 — «Vicente Pérez Rosales (1807-1886)»\n[19] participar {sujeto: Vicente Pérez Rosales, en: Revista Chilena, con: Sueños que parecen verdades y verdades que parecen sueños}, 1875 — «Vicente Pérez Rosales (1807-1886)»\n[20] participar {sujeto: Vicente Pérez Rosales, como: «escolta militar», en: «el proceso y fusilamiento», de: Luis Carrera, de: Juan José Carrera} — «Vicente Pérez Rosales (1807-1886)»\nOtras afirmaciones de las mismas entidades, como contexto (30 de 174):\n[21] realizar {sujeto: Vicente Pérez Rosales, objeto: «sus estudios de educación primaria», en: Mendoza}, abr 1818 — «Vicente Pérez Rosales (1807-1886)»\n[22] enviar {sujeto: María Mercedes Rosales y Larraín, objeto: Vicente Pérez Rosales, a: Valparaíso, por: Lord Spencer}, 1820 — «Vicente Pérez Rosales (1807-1886)»\n[23] abandonar {sujeto: Lord Spencer, objeto: Vicente Pérez Rosales, en: Río de Janeiro}, 1820–1822 — «Vicente Pérez Rosales (1807-1886)»\n[24] retornar {sujeto: Vicente Pérez Rosales, a: Chile, con: María Graham, con: Doris}, 1822 — «Vicente Pérez Rosales (1807-1886)»\n[25] acompañar {sujeto: María Graham, objeto: Vicente Pérez Rosales, en: Doris}, 1822 — «Vicente Pérez Rosales (1807-1886)»\n[26] llegar {sujeto: Vicente Pérez Rosales, a: París}, 1825 — «Vicente Pérez Rosales (1807-1886)»\n[27] emprender viaje {sujeto: Vicente Pérez Rosales, a: Europa}, 1825 — «Vicente Pérez Rosales (1807-1886)»\n[28] aprender {sujeto: Vicente Pérez Rosales, objeto: «francés», objeto: «inglés»}, 1825–1829 — «Vicente Pérez Rosales (1807-1886)»\n[29] recorrer {sujeto: Vicente Pérez Rosales, objeto: Europa}, 1825–1830 — «Vicente Pérez Rosales (1807-1886)»\n[30] generar {sujeto: Vicente Pérez Rosales, objeto: «importantes contactos», con: «políticos, diplomáticos e intelectuales»}, 1825–1830 — «Vicente Pérez Rosales (1807-1886)»\n[31] llegar {sujeto: Vicente Pérez Rosales, a: Valparaíso}, 1830 — «Vicente Pérez Rosales (1807-1886)»\n[32] retornar {sujeto: Vicente Pérez Rosales, a: Chile, en: Carlos Alfonso}, 1830 — «Vicente Pérez Rosales (1807-1886)»\n[33] hacer paradas {sujeto: Vicente Pérez Rosales, en: Santa Cruz de Tenerife, en: islas Malvinas}, 1830 — «Vicente Pérez Rosales (1807-1886)»\n[34] incursionar {sujeto: Vicente Pérez Rosales, en: «la minería», en: El Sauce}, 1831 — «Vicente Pérez Rosales (1807-1886)»\n[35] instalar {sujeto: Vicente Pérez Rosales, objeto: «una fábrica de aguardiente», en: San Fernando}, 1831 — «Vicente Pérez Rosales (1807-1886)»\n[36] ejercer {sujeto: Vicente Pérez Rosales, objeto: «tendero», objeto: «médico yerbatero», objeto: «reportero de prensa»}, 1831 — «Vicente Pérez Rosales (1807-1886)»\n[37] dedicarse {sujeto: Vicente Pérez Rosales, a: «la ganadería», a: «arrieraje», entre: «la zona central chilena», entre: Argentina}, 1831 — «Vicente Pérez Rosales (1807-1886)»\n[38] iniciar {sujeto: Vicente Pérez Rosales, objeto: «algunos negocios en la agricultura»}, 1831 — «Vicente Pérez Rosales (1807-1886)»\n[39] unirse al movimiento evolucionario {sujeto: Vicente Pérez Rosales, de: Juan Antonio Rodríguez, en: Mendoza}, 1831 — «Vicente Pérez Rosales (1807-1886)»\n[40] viajar {sujeto: Vicente Pérez Rosales, a: Estados Unidos}, 1848–1850 — «Viajeros chilenos a Europa y Estados Unidos»\n[41] llegar {sujeto: Vicente Pérez Rosales, a: California}, 1848–1850 — «Viajeros chilenos a Europa y Estados Unidos»\n[42] recorrer {sujeto: Vicente Pérez Rosales, objeto: California}, 1848–1850 — «Vicente Pérez Rosales (1807-1886)»\n[43] no tener éxito {sujeto: Vicente Pérez Rosales, como: «empresario en la extracción de oro», en: California}, 1848–1850 — «Vicente Pérez Rosales (1807-1886)»\n[44] dedicarse {sujeto: Vicente Pérez Rosales, a: «el comercio», a: «el negocio hotelero y de restaurantes»}, 1848–1850 — «Vicente Pérez Rosales (1807-1886)»\n[45] comparar {sujeto: Vicente Pérez Rosales, objeto: «la cultura norteamericana», con: «la sudamericana», con: «la chilena»}, 1848–1850 — «Vicente Pérez Rosales (1807-1886)»\n[46] formar {sujeto: Vicente Pérez Rosales, objeto: «un fuerte sentimiento nacionalista»}, 1848–1850 — «Vicente Pérez Rosales (1807-1886)»\n[47] instalarse {sujeto: Vicente Pérez Rosales, en: Corral}, 1850 — «Vicente Pérez Rosales (1807-1886)»\n[48] fundar {sujeto: Vicente Pérez Rosales, objeto: Puerto Montt, objeto: Puerto Varas}, 1850–1856 — «Vicente Pérez Rosales (1807-1886)»\n[49] fundar {sujeto: Vicente Pérez Rosales, objeto: Puerto Montt, en: Melipulli}, 12 feb 1853 ×2 — «Puerto Montt 1853-2002»\n[50] sufrir {sujeto: Vicente Pérez Rosales, objeto: «un derrame cerebral»}, 1885 ×2 — «Vicente Pérez Rosales (1807-1886)»",
+   "raw": "{\"respuesta\": \"La Sociedad de Fomento Fabril fue formada por Vicente Pérez Rosales en 1882 [1], aunque otro minisitio fecha su fundación en 1883 sin señalar quién la hizo [2]. Sobre su formación, Pérez Rosales realizó sus estudios de educación primaria en Mendoza en 1818 [21], ingresó a la academia de instrucción militar en abril de 1818 [11] y, tras viajar a Europa en 1825 [27], se educó en París, en el Liceo Hispanoamericano, donde cursó estudios en la academia de Manuel Silvela y García de Aragón y se formó en Ciencias y Humanidades, recibiendo formación en matemáticas, gramática, ciencias, historia, derecho y literatura entre 1825 y 1829 [12][13][14][15][16].\", \"en_grafo\": true}"
+  }
+ ],
+ "steps": [
+  {
+   "round": 1,
+   "plan": {
+    "consultas": [
+     {
+      "entidades": [
+       {
+        "id": "E1",
+        "rol": null
+       }
+      ],
+      "modo": "todas",
+      "predicados": [
+       "fundar"
+      ],
+      "desde": null,
+      "hasta": null,
+      "palabras": "",
+      "tipo_participante": null
+     }
+    ],
+    "ver_antes": true
+   },
+   "queries": [
+    {
+     "levels": [
+      {
+       "name": "como se planteó",
+       "title": "Sociedad de Fomento Fabril · «fundar»",
+       "url": "/explorar?e=e_048f46aca338&p=p_8aec4aa679d2",
+       "total": 6,
+       "minisites": 6,
+       "years": [
+        1882,
+        1887
+       ],
+       "top_entities": [
+        {
+         "key": "e_739dc9e57776",
+         "name": "Escuela de Dibujo Industrial",
+         "type": "ORG",
+         "n": 2
+        },
+        {
+         "key": "e_5596f9aea8df",
+         "name": "Escuela Profesional de Niñas",
+         "type": "ORG",
+         "n": 1
+        },
+        {
+         "key": "e_b42a57e9ca2a",
+         "name": "Vicente Pérez Rosales",
+         "type": "PERSON",
+         "n": 1
+        },
+        {
+         "key": "e_d0fe885324c3",
+         "name": "Estado",
+         "type": "ORG",
+         "n": 1
+        }
+       ],
+       "distinct": {
+        "ORG": 3,
+        "PERSON": 1
+       },
+       "bridges": null
+      },
+      {
+       "name": "todo lo de estas entidades",
+       "title": "Sociedad de Fomento Fabril",
+       "url": "/explorar?e=e_048f46aca338",
+       "total": 11,
+       "minisites": 9,
+       "years": [
+        1882,
+        1887
+       ],
+       "top_entities": [
+        {
+         "key": "e_739dc9e57776",
+         "name": "Escuela de Dibujo Industrial",
+         "type": "ORG",
+         "n": 3
+        },
+        {
+         "key": "e_5596f9aea8df",
+         "name": "Escuela Profesional de Niñas",
+         "type": "ORG",
+         "n": 2
+        },
+        {
+         "key": "e_b42a57e9ca2a",
+         "name": "Vicente Pérez Rosales",
+         "type": "PERSON",
+         "n": 2
+        },
+        {
+         "key": "e_46d7cda012df",
+         "name": "Sociedad Nacional de Agricultura",
+         "type": "ORG",
+         "n": 1
+        },
+        {
+         "key": "e_d0fe885324c3",
+         "name": "Estado",
+         "type": "ORG",
+         "n": 1
+        }
+       ],
+       "distinct": {
+        "ORG": 4,
+        "PERSON": 1
+       },
+       "bridges": null
+      }
+     ],
+     "unresolved": [],
+     "found": 11
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "plan": {
+    "consultas": [
+     {
+      "entidades": [
+       {
+        "id": "E3",
+        "rol": null
+       }
+      ],
+      "modo": "cualquiera",
+      "predicados": [
+       "estudiar",
+       "formarse",
+       "educarse",
+       "asistir",
+       "ingresar",
+       "cursar"
+      ],
+      "desde": null,
+      "hasta": null,
+      "palabras": "",
+      "tipo_participante": null
+     }
+    ],
+    "ver_antes": false
+   },
+   "queries": [
+    {
+     "levels": [
+      {
+       "name": "como se planteó",
+       "title": "Vicente Pérez Rosales · «participar» o «ingresar» o «estudiar» o «formarse» o «educarse»",
+       "url": "/explorar?e=e_b42a57e9ca2a&p=p_0317c965acb6&p=p_44105d11d77e&p=p_1d4d6c819a82&p=p_553efa70caa7&p=p_2aaadf357a42",
+       "total": 10,
+       "minisites": 1,
+       "years": [
+        1818,
+        1875
+       ],
+       "top_entities": [
+        {
+         "key": "e_ee5a5d36602d",
+         "name": "París",
+         "type": "PLACE",
+         "n": 2
+        },
+        {
+         "key": "e_106f613f0299",
+         "name": "Juan José Carrera",
+         "type": "PERSON",
+         "n": 1
+        },
+        {
+         "key": "e_2bafe7e3f57e",
+         "name": "Sueños que parecen verdades y verdades que parecen sueños",
+         "type": "WORK",
+         "n": 1
+        },
+        {
+         "key": "e_8e14a03cdc52",
+         "name": "Liceo Hispanoamericano",
+         "type": "ORG",
+         "n": 1
+        },
+        {
+         "key": "e_e26e020f7568",
+         "name": "Luis Carrera",
+         "type": "PERSON",
+         "n": 1
+        },
+        {
+         "key": "e_ef19420fb916",
+         "name": "Revista Chilena",
+         "type": "WORK",
+         "n": 1
+        },
+        {
+         "key": "e_f9273fe4f79c",
+         "name": "Manuel Silvela y García de Aragón",
+         "type": "PERSON",
+         "n": 1
+        }
+       ],
+       "distinct": {
+        "PERSON": 3,
+        "WORK": 2,
+        "PLACE": 1,
+        "ORG": 1
+       },
+       "bridges": null
+      },
+      {
+       "name": "todo lo de estas entidades",
+       "title": "Vicente Pérez Rosales",
+       "url": "/explorar?e=e_b42a57e9ca2a",
+       "total": 174,
+       "minisites": 12,
+       "years": [
+        1807,
+        1949
+       ],
+       "top_entities": [
+        {
+         "key": "e_65051a2c090a",
+         "name": "Chile",
+         "type": "PLACE",
+         "n": 13
+        },
+        {
+         "key": "e_a3b3382c53b6",
+         "name": "California",
+         "type": "PLACE",
+         "n": 8
+        },
+        {
+         "key": "e_dd87a1fb33e0",
+         "name": "Llanquihue",
+         "type": "PLACE",
+         "n": 8
+        },
+        {
+         "key": "e_8633e642593d",
+         "name": "agente oficial de colonización",
+         "type": "ROLE",
+         "n": 6
+        },
+        {
+         "key": "e_ef19420fb916",
+         "name": "Revista Chilena",
+         "type": "WORK",
+         "n": 6
+        },
+        {
+         "key": "e_302ccda3d8af",
+         "name": "Recuerdos del pasado",
+         "type": "WORK",
+         "n": 5
+        },
+        {
+         "key": "e_336654875ce5",
+         "name": "Valparaíso",
+         "type": "PLACE",
+         "n": 5
+        },
+        {
+         "key": "e_f94f8f8021fb",
+         "name": "Alemania",
+         "type": "PLACE",
+         "n": 5
+        },
+        {
+         "key": "e_1620be1fa312",
+         "name": "María Graham",
+         "type": "PERSON",
+         "n": 4
+        },
+        {
+         "key": "e_d0fe885324c3",
+         "name": "Estado",
+         "type": "ORG",
+         "n": 4
+        },
+        {
+         "key": "e_d53393506e5d",
+         "name": "Puerto Montt",
+         "type": "PLACE",
+         "n": 4
+        },
+        {
+         "key": "e_dc38989a7ac1",
+         "name": "Lord Spencer",
+         "type": "PERSON",
+         "n": 4
+        },
+        {
+         "key": "e_0248e52bda4d",
+         "name": "Europa",
+         "type": "PLACE",
+         "n": 3
+        },
+        {
+         "key": "e_036852caf08b",
+         "name": "César del Solar",
+         "type": "PERSON",
+         "n": 3
+        },
+        {
+         "key": "e_1032fac9389a",
+         "name": "Ruperto del Solar",
+         "type": "PERSON",
+         "n": 3
+        }
+       ],
+       "distinct": {
+        "PERSON": 40,
+        "PLACE": 38,
+        "WORK": 21,
+        "ORG": 7,
+        "OTHER": 7,
+        "ROLE": 5,
+        "EVENT": 3
+       },
+       "bridges": null
+      }
+     ],
+     "unresolved": [],
+     "found": 174
+    }
+   ]
+  }
+ ],
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "Sociedad de Fomento Fabril"
+  ],
+  "desde": null,
+  "hasta": null,
+  "tipo": "hecho"
+ },
+ "linked": [
+  {
+   "mention": "Sociedad de Fomento Fabril",
+   "how": "nombre",
+   "candidates": [
+    {
+     "handle": "E1",
+     "key": "e_048f46aca338",
+     "name": "Sociedad de Fomento Fabril",
+     "type": "ORG",
+     "statements": 11,
+     "minisites": 9,
+     "years": [
+      1882,
+      1887
+     ],
+     "description": "Gremio industrial chileno, organizado en 1883 por la Sociedad Nacional de Agricultura por encargo del gobierno."
+    },
+    {
+     "handle": "E2",
+     "key": "e_240887f32d6e",
+     "name": "Escuela Nocturna de la Sociedad de Fomento Fabril",
+     "type": "ORG",
+     "statements": 3,
+     "minisites": 1,
+     "years": [
+      1907,
+      1907
+     ],
+     "description": "Escuela donde Nicanor González Méndez impartía el taller al que ingresó Dorlhiac."
+    }
+   ]
+  }
+ ],
+ "missing": [],
+ "handles": {
+  "E1": "e_048f46aca338",
+  "E2": "e_240887f32d6e",
+  "E3": "e_b42a57e9ca2a",
+  "E4": "e_739dc9e57776",
+  "E5": "e_5596f9aea8df",
+  "E6": "e_d0fe885324c3"
+ },
+ "read_rows": 50,
+ "queries": [
+  {
+   "label": "C1",
+   "own_level": 0,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Sociedad de Fomento Fabril · «fundar»",
+     "url": "/explorar?e=e_048f46aca338&p=p_8aec4aa679d2",
+     "total": 6,
+     "minisites": 6,
+     "years": [
+      1882,
+      1887
+     ],
+     "top_entities": [
+      {
+       "key": "e_739dc9e57776",
+       "name": "Escuela de Dibujo Industrial",
+       "type": "ORG",
+       "n": 2
+      },
+      {
+       "key": "e_5596f9aea8df",
+       "name": "Escuela Profesional de Niñas",
+       "type": "ORG",
+       "n": 1
+      },
+      {
+       "key": "e_b42a57e9ca2a",
+       "name": "Vicente Pérez Rosales",
+       "type": "PERSON",
+       "n": 1
+      },
+      {
+       "key": "e_d0fe885324c3",
+       "name": "Estado",
+       "type": "ORG",
+       "n": 1
+      }
+     ],
+     "distinct": {
+      "ORG": 3,
+      "PERSON": 1
+     },
+     "bridges": null
+    },
+    {
+     "name": "todo lo de estas entidades",
+     "title": "Sociedad de Fomento Fabril",
+     "url": "/explorar?e=e_048f46aca338",
+     "total": 11,
+     "minisites": 9,
+     "years": [
+      1882,
+      1887
+     ],
+     "top_entities": [
+      {
+       "key": "e_739dc9e57776",
+       "name": "Escuela de Dibujo Industrial",
+       "type": "ORG",
+       "n": 3
+      },
+      {
+       "key": "e_5596f9aea8df",
+       "name": "Escuela Profesional de Niñas",
+       "type": "ORG",
+       "n": 2
+      },
+      {
+       "key": "e_b42a57e9ca2a",
+       "name": "Vicente Pérez Rosales",
+       "type": "PERSON",
+       "n": 2
+      },
+      {
+       "key": "e_46d7cda012df",
+       "name": "Sociedad Nacional de Agricultura",
+       "type": "ORG",
+       "n": 1
+      },
+      {
+       "key": "e_d0fe885324c3",
+       "name": "Estado",
+       "type": "ORG",
+       "n": 1
+      }
+     ],
+     "distinct": {
+      "ORG": 4,
+      "PERSON": 1
+     },
+     "bridges": null
+    }
+   ],
+   "read": 10,
+   "own_rows": 5,
+   "entities": [
+    "e_048f46aca338"
+   ]
+  },
+  {
+   "label": "C2",
+   "own_level": 0,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Vicente Pérez Rosales · «participar» o «ingresar» o «estudiar» o «formarse» o «educarse»",
+     "url": "/explorar?e=e_b42a57e9ca2a&p=p_0317c965acb6&p=p_44105d11d77e&p=p_1d4d6c819a82&p=p_553efa70caa7&p=p_2aaadf357a42",
+     "total": 10,
+     "minisites": 1,
+     "years": [
+      1818,
+      1875
+     ],
+     "top_entities": [
+      {
+       "key": "e_ee5a5d36602d",
+       "name": "París",
+       "type": "PLACE",
+       "n": 2
+      },
+      {
+       "key": "e_106f613f0299",
+       "name": "Juan José Carrera",
+       "type": "PERSON",
+       "n": 1
+      },
+      {
+       "key": "e_2bafe7e3f57e",
+       "name": "Sueños que parecen verdades y verdades que parecen sueños",
+       "type": "WORK",
+       "n": 1
+      },
+      {
+       "key": "e_8e14a03cdc52",
+       "name": "Liceo Hispanoamericano",
+       "type": "ORG",
+       "n": 1
+      },
+      {
+       "key": "e_e26e020f7568",
+       "name": "Luis Carrera",
+       "type": "PERSON",
+       "n": 1
+      },
+      {
+       "key": "e_ef19420fb916",
+       "name": "Revista Chilena",
+       "type": "WORK",
+       "n": 1
+      },
+      {
+       "key": "e_f9273fe4f79c",
+       "name": "Manuel Silvela y García de Aragón",
+       "type": "PERSON",
+       "n": 1
+      }
+     ],
+     "distinct": {
+      "PERSON": 3,
+      "WORK": 2,
+      "PLACE": 1,
+      "ORG": 1
+     },
+     "bridges": null
+    },
+    {
+     "name": "todo lo de estas entidades",
+     "title": "Vicente Pérez Rosales",
+     "url": "/explorar?e=e_b42a57e9ca2a",
+     "total": 174,
+     "minisites": 12,
+     "years": [
+      1807,
+      1949
+     ],
+     "top_entities": [
+      {
+       "key": "e_65051a2c090a",
+       "name": "Chile",
+       "type": "PLACE",
+       "n": 13
+      },
+      {
+       "key": "e_a3b3382c53b6",
+       "name": "California",
+       "type": "PLACE",
+       "n": 8
+      },
+      {
+       "key": "e_dd87a1fb33e0",
+       "name": "Llanquihue",
+       "type": "PLACE",
+       "n": 8
+      },
+      {
+       "key": "e_8633e642593d",
+       "name": "agente oficial de colonización",
+       "type": "ROLE",
+       "n": 6
+      },
+      {
+       "key": "e_ef19420fb916",
+       "name": "Revista Chilena",
+       "type": "WORK",
+       "n": 6
+      },
+      {
+       "key": "e_302ccda3d8af",
+       "name": "Recuerdos del pasado",
+       "type": "WORK",
+       "n": 5
+      },
+      {
+       "key": "e_336654875ce5",
+       "name": "Valparaíso",
+       "type": "PLACE",
+       "n": 5
+      },
+      {
+       "key": "e_f94f8f8021fb",
+       "name": "Alemania",
+       "type": "PLACE",
+       "n": 5
+      },
+      {
+       "key": "e_1620be1fa312",
+       "name": "María Graham",
+       "type": "PERSON",
+       "n": 4
+      },
+      {
+       "key": "e_d0fe885324c3",
+       "name": "Estado",
+       "type": "ORG",
+       "n": 4
+      },
+      {
+       "key": "e_d53393506e5d",
+       "name": "Puerto Montt",
+       "type": "PLACE",
+       "n": 4
+      },
+      {
+       "key": "e_dc38989a7ac1",
+       "name": "Lord Spencer",
+       "type": "PERSON",
+       "n": 4
+      },
+      {
+       "key": "e_0248e52bda4d",
+       "name": "Europa",
+       "type": "PLACE",
+       "n": 3
+      },
+      {
+       "key": "e_036852caf08b",
+       "name": "César del Solar",
+       "type": "PERSON",
+       "n": 3
+      },
+      {
+       "key": "e_1032fac9389a",
+       "name": "Ruperto del Solar",
+       "type": "PERSON",
+       "n": 3
+      }
+     ],
+     "distinct": {
+      "PERSON": 40,
+      "PLACE": 38,
+      "WORK": 21,
+      "ORG": 7,
+      "OTHER": 7,
+      "ROLE": 5,
+      "EVENT": 3
+     },
+     "bridges": null
+    }
+   ],
+   "read": 40,
+   "own_rows": 10,
+   "entities": [
+    "e_b42a57e9ca2a"
+   ]
+  }
+ ],
+ "context": "Pregunta: «¿Dónde estudió quien fundó la Sociedad de Fomento Fabril?»\n\nConsulta 1: Sociedad de Fomento Fabril · «fundar».\n[1] formar {sujeto: Vicente Pérez Rosales, objeto: Sociedad de Fomento Fabril}, 1882 — «Vicente Pérez Rosales (1807-1886)»\n[2] fundar {objeto: Sociedad de Fomento Fabril}, 1883 ×2 — «Arquitectura Industrial en Santiago del Centenario» · «La propiedad industrial en Chile»\n[3] crear {sujeto: Sociedad de Fomento Fabril, objeto: Escuela de Dibujo Industrial}, 1886 — «Desarrollo del afiche en Chile (1905-1973)»\n[4] fundar {sujeto: Sociedad de Fomento Fabril, objeto: Escuela de Dibujo Industrial}, 1886 — «La ilustración editorial en Chile (1812-1920)»\n[5] fundar {objeto: Escuela Profesional de Niñas, sujeto: Estado, sujeto: Sociedad de Fomento Fabril}, 1887 — «Trabajo femenino industrial (1890-1920)»\nOtras afirmaciones de las mismas entidades, como contexto (5 de 11):\n[6] organizar {sujeto: Sociedad Nacional de Agricultura, objeto: Sociedad de Fomento Fabril}, 1883 — «Sociedad Nacional de Agricultura en el siglo XIX»\n[7] tomar fuerza tras la creación {sujeto: «El paradigma industrializador», de: Sociedad de Fomento Fabril}, desde 1883 — «Inicios de la industria en Chile (1860-1930)»\n[8] nombrar presidente {objeto: Vicente Pérez Rosales, de: Sociedad de Fomento Fabril}, 1885 — «Vicente Pérez Rosales (1807-1886)»\n[9] auspiciar la creación {sujeto: Sociedad de Fomento Fabril, de: Escuela de Dibujo Industrial}, 1886 — «La Escuela de Artes Aplicadas»\n[10] proponer la organización {sujeto: Sociedad de Fomento Fabril, de: Escuela Profesional de Niñas}, 1887 — «Trabajo femenino industrial (1890-1920)»\n\nConsulta 2: Vicente Pérez Rosales · «participar» o «ingresar» o «estudiar» o «formarse» o «educarse».\n[11] ingresar {sujeto: Vicente Pérez Rosales, a: «la academia de instrucción militar»}, abr 1818 — «Vicente Pérez Rosales (1807-1886)»\n[12] cursar estudios en la academia {sujeto: Vicente Pérez Rosales, de: Manuel Silvela y García de Aragón}, 1825 — «Vicente Pérez Rosales (1807-1886)»\n[13] formarse {sujeto: Vicente Pérez Rosales, en: «Ciencias y Humanidades»}, 1825 — «Vicente Pérez Rosales (1807-1886)»\n[14] educarse {sujeto: Vicente Pérez Rosales, en: París, en: Liceo Hispanoamericano}, 1825 — «Vicente Pérez Rosales (1807-1886)»\n[15] recibir formación {sujeto: Vicente Pérez Rosales, en: «matemáticas», en: «gramática», en: «ciencias», en: «historia», en: «derecho», en: «literatura»}, 1825–1829 — «Vicente Pérez Rosales (1807-1886)»\n[16] educarse {sujeto: Vicente Pérez Rosales, en: París}, 1825–1830 — «Vicente Pérez Rosales (1807-1886)»\n[17] participar {sujeto: Vicente Pérez Rosales, en: «el movimiento militar»}, 1859 — «Vicente Pérez Rosales (1807-1886)»\n[18] incorporarse {sujeto: Vicente Pérez Rosales, a: «la vida política»}, 1859–1861 — «Vicente Pérez Rosales (1807-1886)»\n[19] participar {sujeto: Vicente Pérez Rosales, en: Revista Chilena, con: Sueños que parecen verdades y verdades que parecen sueños}, 1875 — «Vicente Pérez Rosales (1807-1886)»\n[20] participar {sujeto: Vicente Pérez Rosales, como: «escolta militar», en: «el proceso y fusilamiento», de: Luis Carrera, de: Juan José Carrera} — «Vicente Pérez Rosales (1807-1886)»\nOtras afirmaciones de las mismas entidades, como contexto (30 de 174):\n[21] realizar {sujeto: Vicente Pérez Rosales, objeto: «sus estudios de educación primaria», en: Mendoza}, abr 1818 — «Vicente Pérez Rosales (1807-1886)»\n[22] enviar {sujeto: María Mercedes Rosales y Larraín, objeto: Vicente Pérez Rosales, a: Valparaíso, por: Lord Spencer}, 1820 — «Vicente Pérez Rosales (1807-1886)»\n[23] abandonar {sujeto: Lord Spencer, objeto: Vicente Pérez Rosales, en: Río de Janeiro}, 1820–1822 — «Vicente Pérez Rosales (1807-1886)»\n[24] retornar {sujeto: Vicente Pérez Rosales, a: Chile, con: María Graham, con: Doris}, 1822 — «Vicente Pérez Rosales (1807-1886)»\n[25] acompañar {sujeto: María Graham, objeto: Vicente Pérez Rosales, en: Doris}, 1822 — «Vicente Pérez Rosales (1807-1886)»\n[26] llegar {sujeto: Vicente Pérez Rosales, a: París}, 1825 — «Vicente Pérez Rosales (1807-1886)»\n[27] emprender viaje {sujeto: Vicente Pérez Rosales, a: Europa}, 1825 — «Vicente Pérez Rosales (1807-1886)»\n[28] aprender {sujeto: Vicente Pérez Rosales, objeto: «francés», objeto: «inglés»}, 1825–1829 — «Vicente Pérez Rosales (1807-1886)»\n[29] recorrer {sujeto: Vicente Pérez Rosales, objeto: Europa}, 1825–1830 — «Vicente Pérez Rosales (1807-1886)»\n[30] generar {sujeto: Vicente Pérez Rosales, objeto: «importantes contactos», con: «políticos, diplomáticos e intelectuales»}, 1825–1830 — «Vicente Pérez Rosales (1807-1886)»\n[31] llegar {sujeto: Vicente Pérez Rosales, a: Valparaíso}, 1830 — «Vicente Pérez Rosales (1807-1886)»\n[32] retornar {sujeto: Vicente Pérez Rosales, a: Chile, en: Carlos Alfonso}, 1830 — «Vicente Pérez Rosales (1807-1886)»\n[33] hacer paradas {sujeto: Vicente Pérez Rosales, en: Santa Cruz de Tenerife, en: islas Malvinas}, 1830 — «Vicente Pérez Rosales (1807-1886)»\n[34] incursionar {sujeto: Vicente Pérez Rosales, en: «la minería», en: El Sauce}, 1831 — «Vicente Pérez Rosales (1807-1886)»\n[35] instalar {sujeto: Vicente Pérez Rosales, objeto: «una fábrica de aguardiente», en: San Fernando}, 1831 — «Vicente Pérez Rosales (1807-1886)»\n[36] ejercer {sujeto: Vicente Pérez Rosales, objeto: «tendero», objeto: «médico yerbatero», objeto: «reportero de prensa»}, 1831 — «Vicente Pérez Rosales (1807-1886)»\n[37] dedicarse {sujeto: Vicente Pérez Rosales, a: «la ganadería», a: «arrieraje», entre: «la zona central chilena», entre: Argentina}, 1831 — «Vicente Pérez Rosales (1807-1886)»\n[38] iniciar {sujeto: Vicente Pérez Rosales, objeto: «algunos negocios en la agricultura»}, 1831 — «Vicente Pérez Rosales (1807-1886)»\n[39] unirse al movimiento evolucionario {sujeto: Vicente Pérez Rosales, de: Juan Antonio Rodríguez, en: Mendoza}, 1831 — «Vicente Pérez Rosales (1807-1886)»\n[40] viajar {sujeto: Vicente Pérez Rosales, a: Estados Unidos}, 1848–1850 — «Viajeros chilenos a Europa y Estados Unidos»\n[41] llegar {sujeto: Vicente Pérez Rosales, a: California}, 1848–1850 — «Viajeros chilenos a Europa y Estados Unidos»\n[42] recorrer {sujeto: Vicente Pérez Rosales, objeto: California}, 1848–1850 — «Vicente Pérez Rosales (1807-1886)»\n[43] no tener éxito {sujeto: Vicente Pérez Rosales, como: «empresario en la extracción de oro», en: California}, 1848–1850 — «Vicente Pérez Rosales (1807-1886)»\n[44] dedicarse {sujeto: Vicente Pérez Rosales, a: «el comercio», a: «el negocio hotelero y de restaurantes»}, 1848–1850 — «Vicente Pérez Rosales (1807-1886)»\n[45] comparar {sujeto: Vicente Pérez Rosales, objeto: «la cultura norteamericana», con: «la sudamericana», con: «la chilena»}, 1848–1850 — «Vicente Pérez Rosales (1807-1886)»\n[46] formar {sujeto: Vicente Pérez Rosales, objeto: «un fuerte sentimiento nacionalista»}, 1848–1850 — «Vicente Pérez Rosales (1807-1886)»\n[47] instalarse {sujeto: Vicente Pérez Rosales, en: Corral}, 1850 — «Vicente Pérez Rosales (1807-1886)»\n[48] fundar {sujeto: Vicente Pérez Rosales, objeto: Puerto Montt, objeto: Puerto Varas}, 1850–1856 — «Vicente Pérez Rosales (1807-1886)»\n[49] fundar {sujeto: Vicente Pérez Rosales, objeto: Puerto Montt, en: Melipulli}, 12 feb 1853 ×2 — «Puerto Montt 1853-2002»\n[50] sufrir {sujeto: Vicente Pérez Rosales, objeto: «un derrame cerebral»}, 1885 ×2 — «Vicente Pérez Rosales (1807-1886)»",
+ "answer": "La Sociedad de Fomento Fabril fue formada por Vicente Pérez Rosales en 1882 [1], aunque otro minisitio fecha su fundación en 1883 sin señalar quién la hizo [2]. Sobre su formación, Pérez Rosales realizó sus estudios de educación primaria en Mendoza en 1818 [21], ingresó a la academia de instrucción militar en abril de 1818 [11] y, tras viajar a Europa en 1825 [27], se educó en París, en el Liceo Hispanoamericano, donde cursó estudios en la academia de Manuel Silvela y García de Aragón y se formó en Ciencias y Humanidades, recibiendo formación en matemáticas, gramática, ciencias, historia, derecho y literatura entre 1825 y 1829 [12][13][14][15][16].",
+ "in_graph": true,
+ "check": {
+  "text": "La Sociedad de Fomento Fabril fue formada por Vicente Pérez Rosales en 1882 [1], aunque otro minisitio fecha su fundación en 1883 sin señalar quién la hizo [2]. Sobre su formación, Pérez Rosales realizó sus estudios de educación primaria en Mendoza en 1818 [21], ingresó a la academia de instrucción militar en abril de 1818 [11] y, tras viajar a Europa en 1825 [27], se educó en París, en el Liceo Hispanoamericano, donde cursó estudios en la academia de Manuel Silvela y García de Aragón y se formó en Ciencias y Humanidades, recibiendo formación en matemáticas, gramática, ciencias, historia, derecho y literatura entre 1825 y 1829 [12][13][14][15][16].",
+  "sentences": [
+   {
+    "text": "La Sociedad de Fomento Fabril fue formada por Vicente Pérez Rosales en 1882 [1], aunque otro minisitio fecha su fundación en 1883 sin señalar quién la hizo [2].",
+    "cites": [
+     1,
+     2
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "Sobre su formación, Pérez Rosales realizó sus estudios de educación primaria en Mendoza en 1818 [21], ingresó a la academia de instrucción militar en abril de 1818 [11] y, tras viajar a Europa en 1825 [27], se educó en París, en el Liceo Hispanoamericano, donde cursó estudios en la academia de Manuel Silvela y García de Aragón y se formó en Ciencias y Humanidades, recibiendo formación en matemáticas, gramática, ciencias, historia, derecho y literatura entre 1825 y 1829 [12][13][14][15][16].",
+    "cites": [
+     21,
+     11,
+     27,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "queries": [],
+    "flags": []
+   }
+  ],
+  "cited": [
+   1,
+   2,
+   21,
+   11,
+   27,
+   12,
+   13,
+   14,
+   15,
+   16
+  ],
+  "queries_cited": [],
+  "dropped": [],
+  "unsupported": 0,
+  "unknown_words": []
+ },
+ "rows": [
+  {
+   "n": 1,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_c0bc05aaf608"
+   ],
+   "notation": "formar {sujeto: Vicente Pérez Rosales, objeto: Sociedad de Fomento Fabril}, 1882",
+   "sources": [
+    "Vicente Pérez Rosales (1807-1886)"
+   ],
+   "sentences": [
+    "1882\nEl diario La Época publica entre abril y julio, en forma de folletín, Recuerdos del Pasado, 1814-1860. Ese mismo año aparece esta obra editada en forma de libro. Fue parte del equipo técnico que formó la Sociedad de Fomento Fabril."
+   ],
+   "statement": {
+    "id": "s_c0bc05aaf608",
+    "tier": "periodo",
+    "predicate": "formar",
+    "predicate_text": "Fue parte del equipo técnico que formó",
+    "canonical": "p_8aec4aa679d2",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_b42a57e9ca2a",
+      "as": "Vicente Pérez Rosales"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_048f46aca338",
+      "as": "Sociedad de Fomento Fabril"
+     }
+    ],
+    "time": {
+     "value": "1882",
+     "kind": "year",
+     "start": "1882-01-01",
+     "end": "1882-12-31",
+     "explicit": true
+    },
+    "stem": "Vicente Pérez Rosales (1807-1886)",
+    "title": "Vicente Pérez Rosales (1807-1886)",
+    "part": "cronologia",
+    "unit": 63,
+    "char_start": 8678,
+    "char_end": 8914,
+    "sentence": "1882\nEl diario La Época publica entre abril y julio, en forma de folletín, Recuerdos del Pasado, 1814-1860. Ese mismo año aparece esta obra editada en forma de libro. Fue parte del equipo técnico que formó la Sociedad de Fomento Fabril.",
+    "level": 0
+   }
+  },
+  {
+   "n": 2,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_0ef72e00e633",
+    "s_9b7e61970d5c"
+   ],
+   "notation": "fundar {objeto: Sociedad de Fomento Fabril}, 1883",
+   "sources": [
+    "Arquitectura Industrial en Santiago del Centenario",
+    "La propiedad industrial en Chile"
+   ],
+   "sentences": [
+    "1883\nSe funda la Sociedad de Fomento Fabril (SOFOFA).",
+    "1883\nSe funda la Sociedad de Fomento Fabril"
+   ],
+   "statement": {
+    "id": "s_0ef72e00e633",
+    "tier": "periodo",
+    "predicate": "fundar",
+    "predicate_text": "Se funda",
+    "canonical": "p_8aec4aa679d2",
+    "args": [
+     {
+      "role": "objeto",
+      "entity": "e_048f46aca338",
+      "as": "Sociedad de Fomento Fabril"
+     }
+    ],
+    "time": {
+     "value": "1883",
+     "kind": "year",
+     "start": "1883-01-01",
+     "end": "1883-12-31",
+     "explicit": true
+    },
+    "stem": "Arquitectura Industrial en Santiago del Centenario",
+    "title": "Arquitectura Industrial en Santiago del Centenario",
+    "part": "cronologia",
+    "unit": 26,
+    "char_start": 479,
+    "char_end": 532,
+    "sentence": "1883\nSe funda la Sociedad de Fomento Fabril (SOFOFA).",
+    "level": 0
+   }
+  },
+  {
+   "n": 3,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_fad0c868e1af"
+   ],
+   "notation": "crear {sujeto: Sociedad de Fomento Fabril, objeto: Escuela de Dibujo Industrial}, 1886",
+   "sources": [
+    "Desarrollo del afiche en Chile (1905-1973)"
+   ],
+   "sentences": [
+    "1886\nCreación de la Escuela de Dibujo Industrial por la Sociedad de Fomento Fabril."
+   ],
+   "statement": {
+    "id": "s_fad0c868e1af",
+    "tier": "periodo",
+    "predicate": "crear",
+    "predicate_text": "",
+    "canonical": "p_8aec4aa679d2",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_048f46aca338",
+      "as": "Sociedad de Fomento Fabril"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_739dc9e57776",
+      "as": "Escuela de Dibujo Industrial"
+     }
+    ],
+    "time": {
+     "value": "1886",
+     "kind": "year",
+     "start": "1886-01-01",
+     "end": "1886-12-31",
+     "explicit": true
+    },
+    "stem": "Desarrollo del afiche en Chile (1905-1973)",
+    "title": "Desarrollo del afiche en Chile (1905-1973)",
+    "part": "cronologia",
+    "unit": 20,
+    "char_start": 0,
+    "char_end": 83,
+    "sentence": "1886\nCreación de la Escuela de Dibujo Industrial por la Sociedad de Fomento Fabril.",
+    "level": 0
+   }
+  },
+  {
+   "n": 4,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_f4f16544555b"
+   ],
+   "notation": "fundar {sujeto: Sociedad de Fomento Fabril, objeto: Escuela de Dibujo Industrial}, 1886",
+   "sources": [
+    "La ilustración editorial en Chile (1812-1920)"
+   ],
+   "sentences": [
+    "1886\nFundación de la Escuela de Dibujo Industria, por la Sociedad de Fomento Fabril."
+   ],
+   "statement": {
+    "id": "s_f4f16544555b",
+    "tier": "periodo",
+    "predicate": "fundar",
+    "predicate_text": "",
+    "canonical": "p_8aec4aa679d2",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_048f46aca338",
+      "as": "Sociedad de Fomento Fabril"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_739dc9e57776",
+      "as": "Escuela de Dibujo Industria"
+     }
+    ],
+    "time": {
+     "value": "1886",
+     "kind": "year",
+     "start": "1886-01-01",
+     "end": "1886-12-31",
+     "explicit": true
+    },
+    "stem": "La ilustración editorial en Chile (1812-1920)",
+    "title": "La ilustración editorial en Chile (1812-1920)",
+    "part": "cronologia",
+    "unit": 34,
+    "char_start": 1085,
+    "char_end": 1169,
+    "sentence": "1886\nFundación de la Escuela de Dibujo Industria, por la Sociedad de Fomento Fabril.",
+    "level": 0
+   }
+  },
+  {
+   "n": 5,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_e0b0eb019967"
+   ],
+   "notation": "fundar {objeto: Escuela Profesional de Niñas, sujeto: Estado, sujeto: Sociedad de Fomento Fabril}, 1887",
+   "sources": [
+    "Trabajo femenino industrial (1890-1920)"
+   ],
+   "sentences": [
+    "1887\nSe funda la Escuela Profesional de Niñas patrocinada por el Estado y la Sociedad de Fomento Fabril, SOFOFA"
+   ],
+   "statement": {
+    "id": "s_e0b0eb019967",
+    "tier": "periodo",
+    "predicate": "fundar",
+    "predicate_text": "Se funda",
+    "canonical": "p_8aec4aa679d2",
+    "args": [
+     {
+      "role": "objeto",
+      "entity": "e_5596f9aea8df",
+      "as": "Escuela Profesional de Niñas"
+     },
+     {
+      "role": "sujeto",
+      "entity": "e_d0fe885324c3",
+      "as": "Estado"
+     },
+     {
+      "role": "sujeto",
+      "entity": "e_048f46aca338",
+      "as": "Sociedad de Fomento Fabril"
+     }
+    ],
+    "time": {
+     "value": "1887",
+     "kind": "year",
+     "start": "1887-01-01",
+     "end": "1887-12-31",
+     "explicit": true
+    },
+    "stem": "Trabajo femenino industrial (1890-1920)",
+    "title": "Trabajo femenino industrial (1890-1920)",
+    "part": "cronologia",
+    "unit": 10,
+    "char_start": 0,
+    "char_end": 111,
+    "sentence": "1887\nSe funda la Escuela Profesional de Niñas patrocinada por el Estado y la Sociedad de Fomento Fabril, SOFOFA",
+    "level": 0
+   }
+  },
+  {
+   "n": 6,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_d1833a7d239e"
+   ],
+   "notation": "organizar {sujeto: Sociedad Nacional de Agricultura, objeto: Sociedad de Fomento Fabril}, 1883",
+   "sources": [
+    "Sociedad Nacional de Agricultura en el siglo XIX"
+   ],
+   "sentences": [
+    "1883\nPor especial encargo del gobierno, la Sociedad Nacional de Agricultura organiza su homóloga en el sector industrial que llevará por nombre Sociedad de Fomento Fabril."
+   ],
+   "statement": {
+    "id": "s_d1833a7d239e",
+    "tier": "periodo",
+    "predicate": "organizar",
+    "predicate_text": "organiza",
+    "canonical": "p_1f8dc2506796",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_46d7cda012df",
+      "as": "Sociedad Nacional de Agricultura"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_048f46aca338",
+      "as": "Sociedad de Fomento Fabril"
+     }
+    ],
+    "time": {
+     "value": "1883",
+     "kind": "year",
+     "start": "1883-01-01",
+     "end": "1883-12-31",
+     "explicit": true
+    },
+    "stem": "Sociedad Nacional de Agricultura en el siglo XIX",
+    "title": "Sociedad Nacional de Agricultura en el siglo XIX",
+    "part": "cronologia",
+    "unit": 30,
+    "char_start": 1126,
+    "char_end": 1297,
+    "sentence": "1883\nPor especial encargo del gobierno, la Sociedad Nacional de Agricultura organiza su homóloga en el sector industrial que llevará por nombre Sociedad de Fomento Fabril.",
+    "level": 1
+   }
+  },
+  {
+   "n": 7,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_19477adf73f3"
+   ],
+   "notation": "tomar fuerza tras la creación {sujeto: «El paradigma industrializador», de: Sociedad de Fomento Fabril}, desde 1883",
+   "sources": [
+    "Inicios de la industria en Chile (1860-1930)"
+   ],
+   "sentences": [
+    "El paradigma industrializador tomó fuerza tras la creación de la Sociedad de Fomento Fabril en 1883, aunque no logró imponerse hasta que las grandes crisis económicas de la segunda y tercera década del siglo XX obligaron al Estado a replantear las políticas económicas."
+   ],
+   "statement": {
+    "id": "s_19477adf73f3",
+    "tier": "periodo",
+    "predicate": "tomar fuerza tras la creación",
+    "predicate_text": "tomó fuerza",
+    "canonical": "p_63577407af25",
+    "args": [
+     {
+      "role": "sujeto",
+      "literal": "El paradigma industrializador"
+     },
+     {
+      "role": "de",
+      "entity": "e_048f46aca338",
+      "as": "Sociedad de Fomento Fabril"
+     }
+    ],
+    "time": {
+     "value": "1883/..",
+     "kind": "period",
+     "start": "1883-01-01",
+     "end": null,
+     "explicit": false
+    },
+    "stem": "Inicios de la industria en Chile (1860-1930)",
+    "title": "Inicios de la industria en Chile (1860-1930)",
+    "part": "presentacion",
+    "unit": 12,
+    "char_start": 2468,
+    "char_end": 2737,
+    "sentence": "El paradigma industrializador tomó fuerza tras la creación de la Sociedad de Fomento Fabril en 1883, aunque no logró imponerse hasta que las grandes crisis económicas de la segunda y tercera década del siglo XX obligaron al Estado a replantear las políticas económicas.",
+    "level": 1
+   }
+  },
+  {
+   "n": 8,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_ec9f2747dded"
+   ],
+   "notation": "nombrar presidente {objeto: Vicente Pérez Rosales, de: Sociedad de Fomento Fabril}, 1885",
+   "sources": [
+    "Vicente Pérez Rosales (1807-1886)"
+   ],
+   "sentences": [
+    "1885\nVicente Pérez Rosales es nombrado presidente de la Sociedad de Fomento Fabril. Fallece su esposa y él sufre un derrame cerebral que lo deja con secuelas"
+   ],
+   "statement": {
+    "id": "s_ec9f2747dded",
+    "tier": "periodo",
+    "predicate": "nombrar presidente",
+    "predicate_text": "es nombrado presidente",
+    "canonical": "p_100b3c609895",
+    "args": [
+     {
+      "role": "objeto",
+      "entity": "e_b42a57e9ca2a",
+      "as": "Vicente Pérez Rosales"
+     },
+     {
+      "role": "de",
+      "entity": "e_048f46aca338",
+      "as": "Sociedad de Fomento Fabril"
+     }
+    ],
+    "time": {
+     "value": "1885",
+     "kind": "year",
+     "start": "1885-01-01",
+     "end": "1885-12-31",
+     "explicit": true
+    },
+    "stem": "Vicente Pérez Rosales (1807-1886)",
+    "title": "Vicente Pérez Rosales (1807-1886)",
+    "part": "cronologia",
+    "unit": 64,
+    "char_start": 8916,
+    "char_end": 9073,
+    "sentence": "1885\nVicente Pérez Rosales es nombrado presidente de la Sociedad de Fomento Fabril. Fallece su esposa y él sufre un derrame cerebral que lo deja con secuelas",
+    "level": 1
+   }
+  },
+  {
+   "n": 9,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_a00405d0f673"
+   ],
+   "notation": "auspiciar la creación {sujeto: Sociedad de Fomento Fabril, de: Escuela de Dibujo Industrial}, 1886",
+   "sources": [
+    "La Escuela de Artes Aplicadas"
+   ],
+   "sentences": [
+    "1886\nLa Sociedad de Fomento Fabril auspicia la creación de una Escuela de Dibujo para obreros especializados."
+   ],
+   "statement": {
+    "id": "s_a00405d0f673",
+    "tier": "periodo",
+    "predicate": "auspiciar la creación",
+    "predicate_text": "auspicia la creación de una Escuela de Dibujo para obreros especializados",
+    "canonical": "p_b4eef4ccb057",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_048f46aca338",
+      "as": "Sociedad de Fomento Fabril"
+     },
+     {
+      "role": "de",
+      "entity": "e_739dc9e57776",
+      "as": "Escuela de Dibujo para obreros especializados"
+     }
+    ],
+    "time": {
+     "value": "1886",
+     "kind": "year",
+     "start": "1886-01-01",
+     "end": "1886-12-31",
+     "explicit": true
+    },
+    "stem": "La Escuela de Artes Aplicadas",
+    "title": "La Escuela de Artes Aplicadas",
+    "part": "cronologia",
+    "unit": 15,
+    "char_start": 0,
+    "char_end": 109,
+    "sentence": "1886\nLa Sociedad de Fomento Fabril auspicia la creación de una Escuela de Dibujo para obreros especializados.",
+    "level": 1
+   }
+  },
+  {
+   "n": 10,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_349bfe5661a1"
+   ],
+   "notation": "proponer la organización {sujeto: Sociedad de Fomento Fabril, de: Escuela Profesional de Niñas}, 1887",
+   "sources": [
+    "Trabajo femenino industrial (1890-1920)"
+   ],
+   "sentences": [
+    "Desde el ámbito privado, una de las iniciativas que promovió tempranamente la incorporación de las mujeres a la actividad industrial, fue la organización de la Escuela Profesional de Niñas propuesta por la Sociedad de Fomento Fabril (SOFOFA), en 1887."
+   ],
+   "statement": {
+    "id": "s_349bfe5661a1",
+    "tier": "periodo",
+    "predicate": "proponer la organización",
+    "predicate_text": "propuesta",
+    "canonical": "p_f70445e0f798",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_048f46aca338",
+      "as": "Sociedad de Fomento Fabril"
+     },
+     {
+      "role": "de",
+      "entity": "e_5596f9aea8df",
+      "as": "Escuela Profesional de Niñas"
+     }
+    ],
+    "time": {
+     "value": "1887",
+     "kind": "year",
+     "start": "1887-01-01",
+     "end": "1887-12-31",
+     "explicit": true
+    },
+    "stem": "Trabajo femenino industrial (1890-1920)",
+    "title": "Trabajo femenino industrial (1890-1920)",
+    "part": "presentacion",
+    "unit": 7,
+    "char_start": 1231,
+    "char_end": 1482,
+    "sentence": "Desde el ámbito privado, una de las iniciativas que promovió tempranamente la incorporación de las mujeres a la actividad industrial, fue la organización de la Escuela Profesional de Niñas propuesta por la Sociedad de Fomento Fabril (SOFOFA), en 1887.",
+    "level": 1
+   }
+  },
+  {
+   "n": 11,
+   "query": 1,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_93eeba20a084"
+   ],
+   "notation": "ingresar {sujeto: Vicente Pérez Rosales, a: «la academia de instrucción militar»}, abr 1818",
+   "sources": [
+    "Vicente Pérez Rosales (1807-1886)"
+   ],
+   "sentences": [
+    "1818\nAbril. Vicente Pérez Rosales realiza sus estudios de educación primaria en Mendoza e ingresa a la academia de instrucción militar. Participó como escolta militar en el proceso y fusilamiento de los hermanos Luis y Juan José Carrera."
+   ],
+   "statement": {
+    "id": "s_93eeba20a084",
+    "tier": "periodo",
+    "predicate": "ingresar",
+    "predicate_text": "ingresa",
+    "canonical": "p_44105d11d77e",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_b42a57e9ca2a",
+      "as": "Vicente Pérez Rosales"
+     },
+     {
+      "role": "a",
+      "literal": "la academia de instrucción militar"
+     }
+    ],
+    "time": {
+     "value": "1818-04",
+     "kind": "date",
+     "start": "1818-04-01",
+     "end": "1818-04-30",
+     "explicit": true
+    },
+    "stem": "Vicente Pérez Rosales (1807-1886)",
+    "title": "Vicente Pérez Rosales (1807-1886)",
+    "part": "cronologia",
+    "unit": 31,
+    "char_start": 844,
+    "char_end": 1081,
+    "sentence": "1818\nAbril. Vicente Pérez Rosales realiza sus estudios de educación primaria en Mendoza e ingresa a la academia de instrucción militar. Participó como escolta militar en el proceso y fusilamiento de los hermanos Luis y Juan José Carrera.",
+    "level": 0
+   }
+  },
+  {
+   "n": 12,
+   "query": 1,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_5c2ab0aa352f"
+   ],
+   "notation": "cursar estudios en la academia {sujeto: Vicente Pérez Rosales, de: Manuel Silvela y García de Aragón}, 1825",
+   "sources": [
+    "Vicente Pérez Rosales (1807-1886)"
+   ],
+   "sentences": [
+    "Con lo anterior, su viaje europeo se retrasó unos años y recién en 1825 llegó a París, donde cursó estudios en la academia de Manuel Silvela y García de Aragón (1781-1832), escritor, abogado e intelectual español de tendencia liberal exiliado en Francia y que abrió dos establecimientos en ese país -el \"Colegio Silvela\" en Bordeaux y el \"Liceo Hispanoamericano\" en Paris- para educar a jóvenes originarios de España y América."
+   ],
+   "statement": {
+    "id": "s_5c2ab0aa352f",
+    "tier": "periodo",
+    "predicate": "cursar estudios en la academia",
+    "predicate_text": "cursó estudios",
+    "canonical": "p_1d4d6c819a82",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_b42a57e9ca2a",
+      "as": "Vicente Pérez Rosales"
+     },
+     {
+      "role": "de",
+      "entity": "e_f9273fe4f79c",
+      "as": "Manuel Silvela y García de Aragón"
+     }
+    ],
+    "time": {
+     "value": "1825",
+     "kind": "year",
+     "start": "1825-01-01",
+     "end": "1825-12-31",
+     "explicit": true
+    },
+    "stem": "Vicente Pérez Rosales (1807-1886)",
+    "title": "Vicente Pérez Rosales (1807-1886)",
+    "part": "presentacion",
+    "unit": 6,
+    "char_start": 1201,
+    "char_end": 1628,
+    "sentence": "Con lo anterior, su viaje europeo se retrasó unos años y recién en 1825 llegó a París, donde cursó estudios en la academia de Manuel Silvela y García de Aragón (1781-1832), escritor, abogado e intelectual español de tendencia liberal exiliado en Francia y que abrió dos establecimientos en ese país -el \"Colegio Silvela\" en Bordeaux y el \"Liceo Hispanoamericano\" en Paris- para educar a jóvenes originarios de España y América.",
+    "level": 0
+   }
+  },
+  {
+   "n": 13,
+   "query": 1,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_1b5097d7af43"
+   ],
+   "notation": "formarse {sujeto: Vicente Pérez Rosales, en: «Ciencias y Humanidades»}, 1825",
+   "sources": [
+    "Vicente Pérez Rosales (1807-1886)"
+   ],
+   "sentences": [
+    "1825\nVicente Pérez Rosales emprende viaje a Europa para educarse en París en el Liceo Hispanoamericano de Manuel Silvela y García de Aragón, donde se forma en Ciencias y Humanidades."
+   ],
+   "statement": {
+    "id": "s_1b5097d7af43",
+    "tier": "periodo",
+    "predicate": "formarse",
+    "predicate_text": "se forma",
+    "canonical": "p_553efa70caa7",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_b42a57e9ca2a",
+      "as": "Vicente Pérez Rosales"
+     },
+     {
+      "role": "en",
+      "literal": "Ciencias y Humanidades"
+     }
+    ],
+    "time": {
+     "value": "1825",
+     "kind": "year",
+     "start": "1825-01-01",
+     "end": "1825-12-31",
+     "explicit": true
+    },
+    "stem": "Vicente Pérez Rosales (1807-1886)",
+    "title": "Vicente Pérez Rosales (1807-1886)",
+    "part": "cronologia",
+    "unit": 35,
+    "char_start": 1681,
+    "char_end": 1863,
+    "sentence": "1825\nVicente Pérez Rosales emprende viaje a Europa para educarse en París en el Liceo Hispanoamericano de Manuel Silvela y García de Aragón, donde se forma en Ciencias y Humanidades.",
+    "level": 0
+   }
+  },
+  {
+   "n": 14,
+   "query": 1,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_2693bd647ca5"
+   ],
+   "notation": "educarse {sujeto: Vicente Pérez Rosales, en: París, en: Liceo Hispanoamericano}, 1825",
+   "sources": [
+    "Vicente Pérez Rosales (1807-1886)"
+   ],
+   "sentences": [
+    "1825\nVicente Pérez Rosales emprende viaje a Europa para educarse en París en el Liceo Hispanoamericano de Manuel Silvela y García de Aragón, donde se forma en Ciencias y Humanidades."
+   ],
+   "statement": {
+    "id": "s_2693bd647ca5",
+    "tier": "periodo",
+    "predicate": "educarse",
+    "predicate_text": "para educarse",
+    "canonical": "p_2aaadf357a42",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_b42a57e9ca2a",
+      "as": "Vicente Pérez Rosales"
+     },
+     {
+      "role": "en",
+      "entity": "e_ee5a5d36602d",
+      "as": "París"
+     },
+     {
+      "role": "en",
+      "entity": "e_8e14a03cdc52",
+      "as": "Liceo Hispanoamericano"
+     }
+    ],
+    "time": {
+     "value": "1825",
+     "kind": "year",
+     "start": "1825-01-01",
+     "end": "1825-12-31",
+     "explicit": true
+    },
+    "stem": "Vicente Pérez Rosales (1807-1886)",
+    "title": "Vicente Pérez Rosales (1807-1886)",
+    "part": "cronologia",
+    "unit": 35,
+    "char_start": 1681,
+    "char_end": 1863,
+    "sentence": "1825\nVicente Pérez Rosales emprende viaje a Europa para educarse en París en el Liceo Hispanoamericano de Manuel Silvela y García de Aragón, donde se forma en Ciencias y Humanidades.",
+    "level": 0
+   }
+  },
+  {
+   "n": 15,
+   "query": 1,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_15f39c7f0a04"
+   ],
+   "notation": "recibir formación {sujeto: Vicente Pérez Rosales, en: «matemáticas», en: «gramática», en: «ciencias», en: «historia», en: «derecho», en: «literatura»}, 1825–1829",
+   "sources": [
+    "Vicente Pérez Rosales (1807-1886)"
+   ],
+   "sentences": [
+    "Allí recibió formación en materias como matemáticas, gramática, ciencias, historia, derecho, literatura y aprendió francés e inglés."
+   ],
+   "statement": {
+    "id": "s_15f39c7f0a04",
+    "tier": "periodo",
+    "predicate": "recibir formación",
+    "predicate_text": "recibió formación",
+    "canonical": "p_1d4d6c819a82",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_b42a57e9ca2a",
+      "as": "Vicente Pérez Rosales"
+     },
+     {
+      "role": "en",
+      "literal": "matemáticas"
+     },
+     {
+      "role": "en",
+      "literal": "gramática"
+     },
+     {
+      "role": "en",
+      "literal": "ciencias"
+     },
+     {
+      "role": "en",
+      "literal": "historia"
+     },
+     {
+      "role": "en",
+      "literal": "derecho"
+     },
+     {
+      "role": "en",
+      "literal": "literatura"
+     }
+    ],
+    "time": {
+     "value": "1825/1829",
+     "kind": "period",
+     "start": "1825-01-01",
+     "end": "1829-12-31",
+     "explicit": false
+    },
+    "stem": "Vicente Pérez Rosales (1807-1886)",
+    "title": "Vicente Pérez Rosales (1807-1886)",
+    "part": "presentacion",
+    "unit": 7,
+    "char_start": 1629,
+    "char_end": 1761,
+    "sentence": "Allí recibió formación en materias como matemáticas, gramática, ciencias, historia, derecho, literatura y aprendió francés e inglés.",
+    "level": 0
+   }
+  },
+  {
+   "n": 16,
+   "query": 1,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_a1ebda95e648"
+   ],
+   "notation": "educarse {sujeto: Vicente Pérez Rosales, en: París}, 1825–1830",
+   "sources": [
+    "Vicente Pérez Rosales (1807-1886)"
+   ],
+   "sentences": [
+    "1830\nVicente Pérez Rosales retorna a Chile en el buque Carlos Alfonso, luego de educarse en Paris y recorrer varias ciudades de Europa, donde generó importantes contactos con políticos, diplomáticos e intelectuales. Hace paradas en Santa Cruz de Tenerife y las Islas Malvinas, antes de llegar a Valparaíso."
+   ],
+   "statement": {
+    "id": "s_a1ebda95e648",
+    "tier": "periodo",
+    "predicate": "educarse",
+    "predicate_text": "luego de educarse en Paris",
+    "canonical": "p_2aaadf357a42",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_b42a57e9ca2a",
+      "as": "Vicente Pérez Rosales"
+     },
+     {
+      "role": "en",
+      "entity": "e_ee5a5d36602d",
+      "as": "París"
+     }
+    ],
+    "time": {
+     "value": "1825/1830",
+     "kind": "period",
+     "start": "1825-01-01",
+     "end": "1830-12-31",
+     "explicit": false
+    },
+    "stem": "Vicente Pérez Rosales (1807-1886)",
+    "title": "Vicente Pérez Rosales (1807-1886)",
+    "part": "cronologia",
+    "unit": 36,
+    "char_start": 1865,
+    "char_end": 2171,
+    "sentence": "1830\nVicente Pérez Rosales retorna a Chile en el buque Carlos Alfonso, luego de educarse en Paris y recorrer varias ciudades de Europa, donde generó importantes contactos con políticos, diplomáticos e intelectuales. Hace paradas en Santa Cruz de Tenerife y las Islas Malvinas, antes de llegar a Valparaíso.",
+    "level": 0
+   }
+  },
+  {
+   "n": 17,
+   "query": 1,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_e8d138d060e2"
+   ],
+   "notation": "participar {sujeto: Vicente Pérez Rosales, en: «el movimiento militar»}, 1859",
+   "sources": [
+    "Vicente Pérez Rosales (1807-1886)"
+   ],
+   "sentences": [
+    "1859\nVicente Pérez Rosales es llamado por el gobierno de Montt y vuelve a Chile en el barco Granada. Es nombrado Intendente de Concepción y participa en el movimiento militar que controló un levantamiento liberal y mapuche en Ngülumapu o la Araucanía. Publica en Chile y por primera vez en español su trabajo Ensayo sobre Chile."
+   ],
+   "statement": {
+    "id": "s_e8d138d060e2",
+    "tier": "periodo",
+    "predicate": "participar",
+    "predicate_text": "participa en",
+    "canonical": "p_0317c965acb6",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_b42a57e9ca2a",
+      "as": "Vicente Pérez Rosales"
+     },
+     {
+      "role": "en",
+      "literal": "el movimiento militar"
+     }
+    ],
+    "time": {
+     "value": "1859",
+     "kind": "year",
+     "start": "1859-01-01",
+     "end": "1859-12-31",
+     "explicit": true
+    },
+    "stem": "Vicente Pérez Rosales (1807-1886)",
+    "title": "Vicente Pérez Rosales (1807-1886)",
+    "part": "cronologia",
+    "unit": 54,
+    "char_start": 6891,
+    "char_end": 7219,
+    "sentence": "1859\nVicente Pérez Rosales es llamado por el gobierno de Montt y vuelve a Chile en el barco Granada. Es nombrado Intendente de Concepción y participa en el movimiento militar que controló un levantamiento liberal y mapuche en Ngülumapu o la Araucanía. Publica en Chile y por primera vez en español su trabajo Ensayo sobre Chile.",
+    "level": 0
+   }
+  },
+  {
+   "n": 18,
+   "query": 1,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_c327cb17dc90"
+   ],
+   "notation": "incorporarse {sujeto: Vicente Pérez Rosales, a: «la vida política»}, 1859–1861",
+   "sources": [
+    "Vicente Pérez Rosales (1807-1886)"
+   ],
+   "sentences": [
+    "Más tarde, se incorporó a la vida política, primero como líder del movimiento en apoyo a las políticas de Montt y Antonio Varas (1817-1886) en el bando denominado monttvarista, proceso que dividió al conservadurismo y permitió la formación del Partido Nacional."
+   ],
+   "statement": {
+    "id": "s_c327cb17dc90",
+    "tier": "periodo",
+    "predicate": "incorporarse",
+    "predicate_text": "se incorporó",
+    "canonical": "p_44105d11d77e",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_b42a57e9ca2a",
+      "as": "Vicente Pérez Rosales"
+     },
+     {
+      "role": "a",
+      "literal": "la vida política"
+     }
+    ],
+    "time": {
+     "value": "1859/1861",
+     "kind": "period",
+     "start": "1859-01-01",
+     "end": "1861-12-31",
+     "explicit": false
+    },
+    "stem": "Vicente Pérez Rosales (1807-1886)",
+    "title": "Vicente Pérez Rosales (1807-1886)",
+    "part": "presentacion",
+    "unit": 20,
+    "char_start": 4779,
+    "char_end": 5040,
+    "sentence": "Más tarde, se incorporó a la vida política, primero como líder del movimiento en apoyo a las políticas de Montt y Antonio Varas (1817-1886) en el bando denominado monttvarista, proceso que dividió al conservadurismo y permitió la formación del Partido Nacional.",
+    "level": 0
+   }
+  },
+  {
+   "n": 19,
+   "query": 1,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_7bb41788b60f"
+   ],
+   "notation": "participar {sujeto: Vicente Pérez Rosales, en: Revista Chilena, con: Sueños que parecen verdades y verdades que parecen sueños}, 1875",
+   "sources": [
+    "Vicente Pérez Rosales (1807-1886)"
+   ],
+   "sentences": [
+    "1875\nVicente Pérez Rosales comienza a participar de manera activa en la Revista Chilena, con su sección \"Sueños que parecen verdades y verdades que parecen sueños\". Publica también \"Cartilla del opositor de la moda\"."
+   ],
+   "statement": {
+    "id": "s_7bb41788b60f",
+    "tier": "periodo",
+    "predicate": "participar",
+    "predicate_text": "comienza a participar",
+    "canonical": "p_0317c965acb6",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_b42a57e9ca2a",
+      "as": "Vicente Pérez Rosales"
+     },
+     {
+      "role": "en",
+      "entity": "e_ef19420fb916",
+      "as": "Revista Chilena"
+     },
+     {
+      "role": "con",
+      "entity": "e_2bafe7e3f57e",
+      "as": "Sueños que parecen verdades y verdades que parecen sueños"
+     }
+    ],
+    "time": {
+     "value": "1875",
+     "kind": "year",
+     "start": "1875-01-01",
+     "end": "1875-12-31",
+     "explicit": true
+    },
+    "stem": "Vicente Pérez Rosales (1807-1886)",
+    "title": "Vicente Pérez Rosales (1807-1886)",
+    "part": "cronologia",
+    "unit": 58,
+    "char_start": 7861,
+    "char_end": 8077,
+    "sentence": "1875\nVicente Pérez Rosales comienza a participar de manera activa en la Revista Chilena, con su sección \"Sueños que parecen verdades y verdades que parecen sueños\". Publica también \"Cartilla del opositor de la moda\".",
+    "level": 0
+   }
+  },
+  {
+   "n": 20,
+   "query": 1,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_317d4b5899b5"
+   ],
+   "notation": "participar {sujeto: Vicente Pérez Rosales, como: «escolta militar», en: «el proceso y fusilamiento», de: Luis Carrera, de: Juan José Carrera}",
+   "sources": [
+    "Vicente Pérez Rosales (1807-1886)"
+   ],
+   "sentences": [
+    "1818\nAbril. Vicente Pérez Rosales realiza sus estudios de educación primaria en Mendoza e ingresa a la academia de instrucción militar. Participó como escolta militar en el proceso y fusilamiento de los hermanos Luis y Juan José Carrera."
+   ],
+   "statement": {
+    "id": "s_317d4b5899b5",
+    "tier": "sinfecha",
+    "predicate": "participar",
+    "predicate_text": "Participó",
+    "canonical": "p_0317c965acb6",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_b42a57e9ca2a",
+      "as": "Vicente Pérez Rosales"
+     },
+     {
+      "role": "como",
+      "literal": "escolta militar"
+     },
+     {
+      "role": "en",
+      "literal": "el proceso y fusilamiento"
+     },
+     {
+      "role": "de",
+      "entity": "e_e26e020f7568",
+      "as": "Luis Carrera"
+     },
+     {
+      "role": "de",
+      "entity": "e_106f613f0299",
+      "as": "Juan José Carrera"
+     }
+    ],
+    "time": {
+     "value": null,
+     "kind": "unknown",
+     "start": null,
+     "end": null,
+     "explicit": false
+    },
+    "stem": "Vicente Pérez Rosales (1807-1886)",
+    "title": "Vicente Pérez Rosales (1807-1886)",
+    "part": "cronologia",
+    "unit": 31,
+    "char_start": 844,
+    "char_end": 1081,
+    "sentence": "1818\nAbril. Vicente Pérez Rosales realiza sus estudios de educación primaria en Mendoza e ingresa a la academia de instrucción militar. Participó como escolta militar en el proceso y fusilamiento de los hermanos Luis y Juan José Carrera.",
+    "level": 0
+   }
+  },
+  {
+   "n": 21,
+   "query": 1,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_9a85d702defb"
+   ],
+   "notation": "realizar {sujeto: Vicente Pérez Rosales, objeto: «sus estudios de educación primaria», en: Mendoza}, abr 1818",
+   "sources": [
+    "Vicente Pérez Rosales (1807-1886)"
+   ],
+   "sentences": [
+    "1818\nAbril. Vicente Pérez Rosales realiza sus estudios de educación primaria en Mendoza e ingresa a la academia de instrucción militar. Participó como escolta militar en el proceso y fusilamiento de los hermanos Luis y Juan José Carrera."
+   ],
+   "statement": {
+    "id": "s_9a85d702defb",
+    "tier": "periodo",
+    "predicate": "realizar",
+    "predicate_text": "realiza",
+    "canonical": "p_42d652e4f94c",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_b42a57e9ca2a",
+      "as": "Vicente Pérez Rosales"
+     },
+     {
+      "role": "objeto",
+      "literal": "sus estudios de educación primaria"
+     },
+     {
+      "role": "en",
+      "entity": "e_29567f99f2b5",
+      "as": "Mendoza"
+     }
+    ],
+    "time": {
+     "value": "1818-04",
+     "kind": "date",
+     "start": "1818-04-01",
+     "end": "1818-04-30",
+     "explicit": true
+    },
+    "stem": "Vicente Pérez Rosales (1807-1886)",
+    "title": "Vicente Pérez Rosales (1807-1886)",
+    "part": "cronologia",
+    "unit": 31,
+    "char_start": 844,
+    "char_end": 1081,
+    "sentence": "1818\nAbril. Vicente Pérez Rosales realiza sus estudios de educación primaria en Mendoza e ingresa a la academia de instrucción militar. Participó como escolta militar en el proceso y fusilamiento de los hermanos Luis y Juan José Carrera.",
+    "level": 1
+   }
+  },
+  {
+   "n": 22,
+   "query": 1,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_0a1af4597ac6"
+   ],
+   "notation": "enviar {sujeto: María Mercedes Rosales y Larraín, objeto: Vicente Pérez Rosales, a: Valparaíso, por: Lord Spencer}, 1820",
+   "sources": [
+    "Vicente Pérez Rosales (1807-1886)"
+   ],
+   "sentences": [
+    "De retorno a Chile en 1820, Vicente Pérez Rosales fue enviado a Valparaíso por su madre, bajo la custodia de Lord Spencer, el capitán del HMS Owen Glendower y amigo de la familia, para que obtuviera experiencia en trabajos portuarios y marítimos, para luego ir a estudiar a Francia."
+   ],
+   "statement": {
+    "id": "s_0a1af4597ac6",
+    "tier": "periodo",
+    "predicate": "enviar",
+    "predicate_text": "fue enviado",
+    "canonical": "p_cb1982d30639",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_4677b745b792",
+      "as": "María Mercedes Rosales y Larraín"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_b42a57e9ca2a",
+      "as": "Vicente Pérez Rosales"
+     },
+     {
+      "role": "a",
+      "entity": "e_336654875ce5",
+      "as": "Valparaíso"
+     },
+     {
+      "role": "por",
+      "entity": "e_dc38989a7ac1",
+      "as": "Lord Spencer"
+     }
+    ],
+    "time": {
+     "value": "1820",
+     "kind": "year",
+     "start": "1820-01-01",
+     "end": "1820-12-31",
+     "explicit": true
+    },
+    "stem": "Vicente Pérez Rosales (1807-1886)",
+    "title": "Vicente Pérez Rosales (1807-1886)",
+    "part": "presentacion",
+    "unit": 3,
+    "char_start": 567,
+    "char_end": 849,
+    "sentence": "De retorno a Chile en 1820, Vicente Pérez Rosales fue enviado a Valparaíso por su madre, bajo la custodia de Lord Spencer, el capitán del HMS Owen Glendower y amigo de la familia, para que obtuviera experiencia en trabajos portuarios y marítimos, para luego ir a estudiar a Francia.",
+    "level": 1
+   }
+  },
+  {
+   "n": 23,
+   "query": 1,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_8225ae9e437c"
+   ],
+   "notation": "abandonar {sujeto: Lord Spencer, objeto: Vicente Pérez Rosales, en: Río de Janeiro}, 1820–1822",
+   "sources": [
+    "Vicente Pérez Rosales (1807-1886)"
+   ],
+   "sentences": [
+    "Sin embargo, el capitán de la nave inglesa lo abandonó en el puerto de Río de Janeiro, donde estuvo dos años."
+   ],
+   "statement": {
+    "id": "s_8225ae9e437c",
+    "tier": "periodo",
+    "predicate": "abandonar",
+    "predicate_text": "abandonó",
+    "canonical": "p_1f4dd6f47846",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_dc38989a7ac1",
+      "as": "Lord Spencer"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_b42a57e9ca2a",
+      "as": "Vicente Pérez Rosales"
+     },
+     {
+      "role": "en",
+      "entity": "e_0ed595d01d2f",
+      "as": "Río de Janeiro"
+     }
+    ],
+    "time": {
+     "value": "1820/1822",
+     "kind": "period",
+     "start": "1820-01-01",
+     "end": "1822-12-31",
+     "explicit": false
+    },
+    "stem": "Vicente Pérez Rosales (1807-1886)",
+    "title": "Vicente Pérez Rosales (1807-1886)",
+    "part": "presentacion",
+    "unit": 4,
+    "char_start": 850,
+    "char_end": 959,
+    "sentence": "Sin embargo, el capitán de la nave inglesa lo abandonó en el puerto de Río de Janeiro, donde estuvo dos años.",
+    "level": 1
+   }
+  },
+  {
+   "n": 24,
+   "query": 1,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_06dab8f6a901"
+   ],
+   "notation": "retornar {sujeto: Vicente Pérez Rosales, a: Chile, con: María Graham, con: Doris}, 1822",
+   "sources": [
+    "Vicente Pérez Rosales (1807-1886)"
+   ],
+   "sentences": [
+    "Con el auxilio de un cónsul británico, un chileno avecindado en Brasil y la viajera y escritora británica María Graham (1785-1842), quien lo acompañó y cuidó en su regreso a Chile a bordo del barco HMS Doris, pudo retornar al país en 1822."
+   ],
+   "statement": {
+    "id": "s_06dab8f6a901",
+    "tier": "periodo",
+    "predicate": "retornar",
+    "predicate_text": "pudo retornar",
+    "canonical": "p_60ab455fc4e5",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_b42a57e9ca2a",
+      "as": "Vicente Pérez Rosales"
+     },
+     {
+      "role": "a",
+      "entity": "e_65051a2c090a",
+      "as": "Chile"
+     },
+     {
+      "role": "con",
+      "entity": "e_1620be1fa312",
+      "as": "María Graham"
+     },
+     {
+      "role": "con",
+      "entity": "e_930b15f859e3",
+      "as": "HMS Doris"
+     }
+    ],
+    "time": {
+     "value": "1822",
+     "kind": "year",
+     "start": "1822-01-01",
+     "end": "1822-12-31",
+     "explicit": true
+    },
+    "stem": "Vicente Pérez Rosales (1807-1886)",
+    "title": "Vicente Pérez Rosales (1807-1886)",
+    "part": "presentacion",
+    "unit": 5,
+    "char_start": 960,
+    "char_end": 1199,
+    "sentence": "Con el auxilio de un cónsul británico, un chileno avecindado en Brasil y la viajera y escritora británica María Graham (1785-1842), quien lo acompañó y cuidó en su regreso a Chile a bordo del barco HMS Doris, pudo retornar al país en 1822.",
+    "level": 1
+   }
+  },
+  {
+   "n": 25,
+   "query": 1,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_cec8624edd02"
+   ],
+   "notation": "acompañar {sujeto: María Graham, objeto: Vicente Pérez Rosales, en: Doris}, 1822",
+   "sources": [
+    "Vicente Pérez Rosales (1807-1886)"
+   ],
+   "sentences": [
+    "Con el auxilio de un cónsul británico, un chileno avecindado en Brasil y la viajera y escritora británica María Graham (1785-1842), quien lo acompañó y cuidó en su regreso a Chile a bordo del barco HMS Doris, pudo retornar al país en 1822."
+   ],
+   "statement": {
+    "id": "s_cec8624edd02",
+    "tier": "periodo",
+    "predicate": "acompañar",
+    "predicate_text": "lo acompañó y cuidó",
+    "canonical": "p_61aa4274a55d",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_1620be1fa312",
+      "as": "María Graham"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_b42a57e9ca2a",
+      "as": "Vicente Pérez Rosales"
+     },
+     {
+      "role": "en",
+      "entity": "e_930b15f859e3",
+      "as": "HMS Doris"
+     }
+    ],
+    "time": {
+     "value": "1822",
+     "kind": "year",
+     "start": "1822-01-01",
+     "end": "1822-12-31",
+     "explicit": false
+    },
+    "stem": "Vicente Pérez Rosales (1807-1886)",
+    "title": "Vicente Pérez Rosales (1807-1886)",
+    "part": "presentacion",
+    "unit": 5,
+    "char_start": 960,
+    "char_end": 1199,
+    "sentence": "Con el auxilio de un cónsul británico, un chileno avecindado en Brasil y la viajera y escritora británica María Graham (1785-1842), quien lo acompañó y cuidó en su regreso a Chile a bordo del barco HMS Doris, pudo retornar al país en 1822.",
+    "level": 1
+   }
+  },
+  {
+   "n": 26,
+   "query": 1,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_01bfc467fdb3"
+   ],
+   "notation": "llegar {sujeto: Vicente Pérez Rosales, a: París}, 1825",
+   "sources": [
+    "Vicente Pérez Rosales (1807-1886)"
+   ],
+   "sentences": [
+    "Con lo anterior, su viaje europeo se retrasó unos años y recién en 1825 llegó a París, donde cursó estudios en la academia de Manuel Silvela y García de Aragón (1781-1832), escritor, abogado e intelectual español de tendencia liberal exiliado en Francia y que abrió dos establecimientos en ese país -el \"Colegio Silvela\" en Bordeaux y el \"Liceo Hispanoamericano\" en Paris- para educar a jóvenes originarios de España y América."
+   ],
+   "statement": {
+    "id": "s_01bfc467fdb3",
+    "tier": "periodo",
+    "predicate": "llegar",
+    "predicate_text": "llegó",
+    "canonical": "p_ec24f23b3aec",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_b42a57e9ca2a",
+      "as": "Vicente Pérez Rosales"
+     },
+     {
+      "role": "a",
+      "entity": "e_ee5a5d36602d",
+      "as": "París"
+     }
+    ],
+    "time": {
+     "value": "1825",
+     "kind": "year",
+     "start": "1825-01-01",
+     "end": "1825-12-31",
+     "explicit": true
+    },
+    "stem": "Vicente Pérez Rosales (1807-1886)",
+    "title": "Vicente Pérez Rosales (1807-1886)",
+    "part": "presentacion",
+    "unit": 6,
+    "char_start": 1201,
+    "char_end": 1628,
+    "sentence": "Con lo anterior, su viaje europeo se retrasó unos años y recién en 1825 llegó a París, donde cursó estudios en la academia de Manuel Silvela y García de Aragón (1781-1832), escritor, abogado e intelectual español de tendencia liberal exiliado en Francia y que abrió dos establecimientos en ese país -el \"Colegio Silvela\" en Bordeaux y el \"Liceo Hispanoamericano\" en Paris- para educar a jóvenes originarios de España y América.",
+    "level": 1
+   }
+  },
+  {
+   "n": 27,
+   "query": 1,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_b4994f614696"
+   ],
+   "notation": "emprender viaje {sujeto: Vicente Pérez Rosales, a: Europa}, 1825",
+   "sources": [
+    "Vicente Pérez Rosales (1807-1886)"
+   ],
+   "sentences": [
+    "1825\nVicente Pérez Rosales emprende viaje a Europa para educarse en París en el Liceo Hispanoamericano de Manuel Silvela y García de Aragón, donde se forma en Ciencias y Humanidades."
+   ],
+   "statement": {
+    "id": "s_b4994f614696",
+    "tier": "periodo",
+    "predicate": "emprender viaje",
+    "predicate_text": "emprende viaje",
+    "canonical": "p_02a95105360d",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_b42a57e9ca2a",
+      "as": "Vicente Pérez Rosales"
+     },
+     {
+      "role": "a",
+      "entity": "e_0248e52bda4d",
+      "as": "Europa"
+     }
+    ],
+    "time": {
+     "value": "1825",
+     "kind": "year",
+     "start": "1825-01-01",
+     "end": "1825-12-31",
+     "explicit": true
+    },
+    "stem": "Vicente Pérez Rosales (1807-1886)",
+    "title": "Vicente Pérez Rosales (1807-1886)",
+    "part": "cronologia",
+    "unit": 35,
+    "char_start": 1681,
+    "char_end": 1863,
+    "sentence": "1825\nVicente Pérez Rosales emprende viaje a Europa para educarse en París en el Liceo Hispanoamericano de Manuel Silvela y García de Aragón, donde se forma en Ciencias y Humanidades.",
+    "level": 1
+   }
+  },
+  {
+   "n": 28,
+   "query": 1,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_ac8a4bc8a6cc"
+   ],
+   "notation": "aprender {sujeto: Vicente Pérez Rosales, objeto: «francés», objeto: «inglés»}, 1825–1829",
+   "sources": [
+    "Vicente Pérez Rosales (1807-1886)"
+   ],
+   "sentences": [
+    "Allí recibió formación en materias como matemáticas, gramática, ciencias, historia, derecho, literatura y aprendió francés e inglés."
+   ],
+   "statement": {
+    "id": "s_ac8a4bc8a6cc",
+    "tier": "periodo",
+    "predicate": "aprender",
+    "predicate_text": "aprendió",
+    "canonical": "p_3fcde0df1563",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_b42a57e9ca2a",
+      "as": "Vicente Pérez Rosales"
+     },
+     {
+      "role": "objeto",
+      "literal": "francés"
+     },
+     {
+      "role": "objeto",
+      "literal": "inglés"
+     }
+    ],
+    "time": {
+     "value": "1825/1829",
+     "kind": "period",
+     "start": "1825-01-01",
+     "end": "1829-12-31",
+     "explicit": false
+    },
+    "stem": "Vicente Pérez Rosales (1807-1886)",
+    "title": "Vicente Pérez Rosales (1807-1886)",
+    "part": "presentacion",
+    "unit": 7,
+    "char_start": 1629,
+    "char_end": 1761,
+    "sentence": "Allí recibió formación en materias como matemáticas, gramática, ciencias, historia, derecho, literatura y aprendió francés e inglés.",
+    "level": 1
+   }
+  },
+  {
+   "n": 29,
+   "query": 1,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_3e2810c3157a"
+   ],
+   "notation": "recorrer {sujeto: Vicente Pérez Rosales, objeto: Europa}, 1825–1830",
+   "sources": [
+    "Vicente Pérez Rosales (1807-1886)"
+   ],
+   "sentences": [
+    "1830\nVicente Pérez Rosales retorna a Chile en el buque Carlos Alfonso, luego de educarse en Paris y recorrer varias ciudades de Europa, donde generó importantes contactos con políticos, diplomáticos e intelectuales. Hace paradas en Santa Cruz de Tenerife y las Islas Malvinas, antes de llegar a Valparaíso."
+   ],
+   "statement": {
+    "id": "s_3e2810c3157a",
+    "tier": "periodo",
+    "predicate": "recorrer",
+    "predicate_text": "recorrer varias ciudades de Europa",
+    "canonical": "p_e8bb17c6fb74",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_b42a57e9ca2a",
+      "as": "Vicente Pérez Rosales"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_0248e52bda4d",
+      "as": "Europa"
+     }
+    ],
+    "time": {
+     "value": "1825/1830",
+     "kind": "period",
+     "start": "1825-01-01",
+     "end": "1830-12-31",
+     "explicit": false
+    },
+    "stem": "Vicente Pérez Rosales (1807-1886)",
+    "title": "Vicente Pérez Rosales (1807-1886)",
+    "part": "cronologia",
+    "unit": 36,
+    "char_start": 1865,
+    "char_end": 2171,
+    "sentence": "1830\nVicente Pérez Rosales retorna a Chile en el buque Carlos Alfonso, luego de educarse en Paris y recorrer varias ciudades de Europa, donde generó importantes contactos con políticos, diplomáticos e intelectuales. Hace paradas en Santa Cruz de Tenerife y las Islas Malvinas, antes de llegar a Valparaíso.",
+    "level": 1
+   }
+  },
+  {
+   "n": 30,
+   "query": 1,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_4fa319be287c"
+   ],
+   "notation": "generar {sujeto: Vicente Pérez Rosales, objeto: «importantes contactos», con: «políticos, diplomáticos e intelectuales»}, 1825–1830",
+   "sources": [
+    "Vicente Pérez Rosales (1807-1886)"
+   ],
+   "sentences": [
+    "1830\nVicente Pérez Rosales retorna a Chile en el buque Carlos Alfonso, luego de educarse en Paris y recorrer varias ciudades de Europa, donde generó importantes contactos con políticos, diplomáticos e intelectuales. Hace paradas en Santa Cruz de Tenerife y las Islas Malvinas, antes de llegar a Valparaíso."
+   ],
+   "statement": {
+    "id": "s_4fa319be287c",
+    "tier": "periodo",
+    "predicate": "generar",
+    "predicate_text": "generó importantes contactos",
+    "canonical": "p_d458b7543e5d",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_b42a57e9ca2a",
+      "as": "Vicente Pérez Rosales"
+     },
+     {
+      "role": "objeto",
+      "literal": "importantes contactos"
+     },
+     {
+      "role": "con",
+      "literal": "políticos, diplomáticos e intelectuales"
+     }
+    ],
+    "time": {
+     "value": "1825/1830",
+     "kind": "period",
+     "start": "1825-01-01",
+     "end": "1830-12-31",
+     "explicit": false
+    },
+    "stem": "Vicente Pérez Rosales (1807-1886)",
+    "title": "Vicente Pérez Rosales (1807-1886)",
+    "part": "cronologia",
+    "unit": 36,
+    "char_start": 1865,
+    "char_end": 2171,
+    "sentence": "1830\nVicente Pérez Rosales retorna a Chile en el buque Carlos Alfonso, luego de educarse en Paris y recorrer varias ciudades de Europa, donde generó importantes contactos con políticos, diplomáticos e intelectuales. Hace paradas en Santa Cruz de Tenerife y las Islas Malvinas, antes de llegar a Valparaíso.",
+    "level": 1
+   }
+  },
+  {
+   "n": 31,
+   "query": 1,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_385d0d6ada63"
+   ],
+   "notation": "llegar {sujeto: Vicente Pérez Rosales, a: Valparaíso}, 1830",
+   "sources": [
+    "Vicente Pérez Rosales (1807-1886)"
+   ],
+   "sentences": [
+    "1830\nVicente Pérez Rosales retorna a Chile en el buque Carlos Alfonso, luego de educarse en Paris y recorrer varias ciudades de Europa, donde generó importantes contactos con políticos, diplomáticos e intelectuales. Hace paradas en Santa Cruz de Tenerife y las Islas Malvinas, antes de llegar a Valparaíso."
+   ],
+   "statement": {
+    "id": "s_385d0d6ada63",
+    "tier": "periodo",
+    "predicate": "llegar",
+    "predicate_text": "antes de llegar a Valparaíso",
+    "canonical": "p_ec24f23b3aec",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_b42a57e9ca2a",
+      "as": "Vicente Pérez Rosales"
+     },
+     {
+      "role": "a",
+      "entity": "e_336654875ce5",
+      "as": "Valparaíso"
+     }
+    ],
+    "time": {
+     "value": "1830",
+     "kind": "year",
+     "start": "1830-01-01",
+     "end": "1830-12-31",
+     "explicit": true
+    },
+    "stem": "Vicente Pérez Rosales (1807-1886)",
+    "title": "Vicente Pérez Rosales (1807-1886)",
+    "part": "cronologia",
+    "unit": 36,
+    "char_start": 1865,
+    "char_end": 2171,
+    "sentence": "1830\nVicente Pérez Rosales retorna a Chile en el buque Carlos Alfonso, luego de educarse en Paris y recorrer varias ciudades de Europa, donde generó importantes contactos con políticos, diplomáticos e intelectuales. Hace paradas en Santa Cruz de Tenerife y las Islas Malvinas, antes de llegar a Valparaíso.",
+    "level": 1
+   }
+  },
+  {
+   "n": 32,
+   "query": 1,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_429f1ebdff3c"
+   ],
+   "notation": "retornar {sujeto: Vicente Pérez Rosales, a: Chile, en: Carlos Alfonso}, 1830",
+   "sources": [
+    "Vicente Pérez Rosales (1807-1886)"
+   ],
+   "sentences": [
+    "1830\nVicente Pérez Rosales retorna a Chile en el buque Carlos Alfonso, luego de educarse en Paris y recorrer varias ciudades de Europa, donde generó importantes contactos con políticos, diplomáticos e intelectuales. Hace paradas en Santa Cruz de Tenerife y las Islas Malvinas, antes de llegar a Valparaíso."
+   ],
+   "statement": {
+    "id": "s_429f1ebdff3c",
+    "tier": "periodo",
+    "predicate": "retornar",
+    "predicate_text": "retorna a Chile",
+    "canonical": "p_60ab455fc4e5",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_b42a57e9ca2a",
+      "as": "Vicente Pérez Rosales"
+     },
+     {
+      "role": "a",
+      "entity": "e_65051a2c090a",
+      "as": "Chile"
+     },
+     {
+      "role": "en",
+      "entity": "e_1431243276db",
+      "as": "Carlos Alfonso"
+     }
+    ],
+    "time": {
+     "value": "1830",
+     "kind": "year",
+     "start": "1830-01-01",
+     "end": "1830-12-31",
+     "explicit": true
+    },
+    "stem": "Vicente Pérez Rosales (1807-1886)",
+    "title": "Vicente Pérez Rosales (1807-1886)",
+    "part": "cronologia",
+    "unit": 36,
+    "char_start": 1865,
+    "char_end": 2171,
+    "sentence": "1830\nVicente Pérez Rosales retorna a Chile en el buque Carlos Alfonso, luego de educarse en Paris y recorrer varias ciudades de Europa, donde generó importantes contactos con políticos, diplomáticos e intelectuales. Hace paradas en Santa Cruz de Tenerife y las Islas Malvinas, antes de llegar a Valparaíso.",
+    "level": 1
+   }
+  },
+  {
+   "n": 33,
+   "query": 1,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_7d52419f26de"
+   ],
+   "notation": "hacer paradas {sujeto: Vicente Pérez Rosales, en: Santa Cruz de Tenerife, en: islas Malvinas}, 1830",
+   "sources": [
+    "Vicente Pérez Rosales (1807-1886)"
+   ],
+   "sentences": [
+    "1830\nVicente Pérez Rosales retorna a Chile en el buque Carlos Alfonso, luego de educarse en Paris y recorrer varias ciudades de Europa, donde generó importantes contactos con políticos, diplomáticos e intelectuales. Hace paradas en Santa Cruz de Tenerife y las Islas Malvinas, antes de llegar a Valparaíso."
+   ],
+   "statement": {
+    "id": "s_7d52419f26de",
+    "tier": "periodo",
+    "predicate": "hacer paradas",
+    "predicate_text": "Hace paradas",
+    "canonical": "p_563c7f75a367",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_b42a57e9ca2a",
+      "as": "Vicente Pérez Rosales"
+     },
+     {
+      "role": "en",
+      "entity": "e_a184dc409f48",
+      "as": "Santa Cruz de Tenerife"
+     },
+     {
+      "role": "en",
+      "entity": "e_cdf9611ebee8",
+      "as": "Islas Malvinas"
+     }
+    ],
+    "time": {
+     "value": "1830",
+     "kind": "year",
+     "start": "1830-01-01",
+     "end": "1830-12-31",
+     "explicit": true
+    },
+    "stem": "Vicente Pérez Rosales (1807-1886)",
+    "title": "Vicente Pérez Rosales (1807-1886)",
+    "part": "cronologia",
+    "unit": 36,
+    "char_start": 1865,
+    "char_end": 2171,
+    "sentence": "1830\nVicente Pérez Rosales retorna a Chile en el buque Carlos Alfonso, luego de educarse en Paris y recorrer varias ciudades de Europa, donde generó importantes contactos con políticos, diplomáticos e intelectuales. Hace paradas en Santa Cruz de Tenerife y las Islas Malvinas, antes de llegar a Valparaíso.",
+    "level": 1
+   }
+  },
+  {
+   "n": 34,
+   "query": 1,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_6ea1e8951483"
+   ],
+   "notation": "incursionar {sujeto: Vicente Pérez Rosales, en: «la minería», en: El Sauce}, 1831",
+   "sources": [
+    "Vicente Pérez Rosales (1807-1886)"
+   ],
+   "sentences": [
+    "1831\nVicente Pérez Rosales inicia algunos negocios en la agricultura. Luego instala una fábrica de aguardiente en San Fernando y ejerce otros oficios como tendero, médico yerbatero y reportero de prensa. Incursiona por primera vez en la minería en El Sauce, cerca de Llay Llay. Tras fracasar, se dedica a la ganadería y arrieraje entre la zona central chilena y algunas provincias argentinas. Se une al movimiento evolucionario de Juan Antonio Rodríguez en Mendoza."
+   ],
+   "statement": {
+    "id": "s_6ea1e8951483",
+    "tier": "periodo",
+    "predicate": "incursionar",
+    "predicate_text": "Incursiona por primera vez en la minería",
+    "canonical": "p_0e4492d78c08",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_b42a57e9ca2a",
+      "as": "Vicente Pérez Rosales"
+     },
+     {
+      "role": "en",
+      "literal": "la minería"
+     },
+     {
+      "role": "en",
+      "entity": "e_beb6b6a2cca5",
+      "as": "El Sauce"
+     }
+    ],
+    "time": {
+     "value": "1831",
+     "kind": "year",
+     "start": "1831-01-01",
+     "end": "1831-12-31",
+     "explicit": true
+    },
+    "stem": "Vicente Pérez Rosales (1807-1886)",
+    "title": "Vicente Pérez Rosales (1807-1886)",
+    "part": "cronologia",
+    "unit": 37,
+    "char_start": 2173,
+    "char_end": 2638,
+    "sentence": "1831\nVicente Pérez Rosales inicia algunos negocios en la agricultura. Luego instala una fábrica de aguardiente en San Fernando y ejerce otros oficios como tendero, médico yerbatero y reportero de prensa. Incursiona por primera vez en la minería en El Sauce, cerca de Llay Llay. Tras fracasar, se dedica a la ganadería y arrieraje entre la zona central chilena y algunas provincias argentinas. Se une al movimiento evolucionario de Juan Antonio Rodríguez en Mendoza.",
+    "level": 1
+   }
+  },
+  {
+   "n": 35,
+   "query": 1,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_6fe3cc76ae05"
+   ],
+   "notation": "instalar {sujeto: Vicente Pérez Rosales, objeto: «una fábrica de aguardiente», en: San Fernando}, 1831",
+   "sources": [
+    "Vicente Pérez Rosales (1807-1886)"
+   ],
+   "sentences": [
+    "1831\nVicente Pérez Rosales inicia algunos negocios en la agricultura. Luego instala una fábrica de aguardiente en San Fernando y ejerce otros oficios como tendero, médico yerbatero y reportero de prensa. Incursiona por primera vez en la minería en El Sauce, cerca de Llay Llay. Tras fracasar, se dedica a la ganadería y arrieraje entre la zona central chilena y algunas provincias argentinas. Se une al movimiento evolucionario de Juan Antonio Rodríguez en Mendoza."
+   ],
+   "statement": {
+    "id": "s_6fe3cc76ae05",
+    "tier": "periodo",
+    "predicate": "instalar",
+    "predicate_text": "instala una fábrica de aguardiente",
+    "canonical": "p_f930579f5e6e",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_b42a57e9ca2a",
+      "as": "Vicente Pérez Rosales"
+     },
+     {
+      "role": "objeto",
+      "literal": "una fábrica de aguardiente"
+     },
+     {
+      "role": "en",
+      "entity": "e_4ad312ecc9b1",
+      "as": "San Fernando"
+     }
+    ],
+    "time": {
+     "value": "1831",
+     "kind": "year",
+     "start": "1831-01-01",
+     "end": "1831-12-31",
+     "explicit": true
+    },
+    "stem": "Vicente Pérez Rosales (1807-1886)",
+    "title": "Vicente Pérez Rosales (1807-1886)",
+    "part": "cronologia",
+    "unit": 37,
+    "char_start": 2173,
+    "char_end": 2638,
+    "sentence": "1831\nVicente Pérez Rosales inicia algunos negocios en la agricultura. Luego instala una fábrica de aguardiente en San Fernando y ejerce otros oficios como tendero, médico yerbatero y reportero de prensa. Incursiona por primera vez en la minería en El Sauce, cerca de Llay Llay. Tras fracasar, se dedica a la ganadería y arrieraje entre la zona central chilena y algunas provincias argentinas. Se une al movimiento evolucionario de Juan Antonio Rodríguez en Mendoza.",
+    "level": 1
+   }
+  },
+  {
+   "n": 36,
+   "query": 1,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_79cd71905039"
+   ],
+   "notation": "ejercer {sujeto: Vicente Pérez Rosales, objeto: «tendero», objeto: «médico yerbatero», objeto: «reportero de prensa»}, 1831",
+   "sources": [
+    "Vicente Pérez Rosales (1807-1886)"
+   ],
+   "sentences": [
+    "1831\nVicente Pérez Rosales inicia algunos negocios en la agricultura. Luego instala una fábrica de aguardiente en San Fernando y ejerce otros oficios como tendero, médico yerbatero y reportero de prensa. Incursiona por primera vez en la minería en El Sauce, cerca de Llay Llay. Tras fracasar, se dedica a la ganadería y arrieraje entre la zona central chilena y algunas provincias argentinas. Se une al movimiento evolucionario de Juan Antonio Rodríguez en Mendoza."
+   ],
+   "statement": {
+    "id": "s_79cd71905039",
+    "tier": "periodo",
+    "predicate": "ejercer",
+    "predicate_text": "ejerce otros oficios",
+    "canonical": "p_a8d15d3097c4",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_b42a57e9ca2a",
+      "as": "Vicente Pérez Rosales"
+     },
+     {
+      "role": "objeto",
+      "literal": "tendero"
+     },
+     {
+      "role": "objeto",
+      "literal": "médico yerbatero"
+     },
+     {
+      "role": "objeto",
+      "literal": "reportero de prensa"
+     }
+    ],
+    "time": {
+     "value": "1831",
+     "kind": "year",
+     "start": "1831-01-01",
+     "end": "1831-12-31",
+     "explicit": true
+    },
+    "stem": "Vicente Pérez Rosales (1807-1886)",
+    "title": "Vicente Pérez Rosales (1807-1886)",
+    "part": "cronologia",
+    "unit": 37,
+    "char_start": 2173,
+    "char_end": 2638,
+    "sentence": "1831\nVicente Pérez Rosales inicia algunos negocios en la agricultura. Luego instala una fábrica de aguardiente en San Fernando y ejerce otros oficios como tendero, médico yerbatero y reportero de prensa. Incursiona por primera vez en la minería en El Sauce, cerca de Llay Llay. Tras fracasar, se dedica a la ganadería y arrieraje entre la zona central chilena y algunas provincias argentinas. Se une al movimiento evolucionario de Juan Antonio Rodríguez en Mendoza.",
+    "level": 1
+   }
+  },
+  {
+   "n": 37,
+   "query": 1,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_cac06713d11f"
+   ],
+   "notation": "dedicarse {sujeto: Vicente Pérez Rosales, a: «la ganadería», a: «arrieraje», entre: «la zona central chilena», entre: Argentina}, 1831",
+   "sources": [
+    "Vicente Pérez Rosales (1807-1886)"
+   ],
+   "sentences": [
+    "1831\nVicente Pérez Rosales inicia algunos negocios en la agricultura. Luego instala una fábrica de aguardiente en San Fernando y ejerce otros oficios como tendero, médico yerbatero y reportero de prensa. Incursiona por primera vez en la minería en El Sauce, cerca de Llay Llay. Tras fracasar, se dedica a la ganadería y arrieraje entre la zona central chilena y algunas provincias argentinas. Se une al movimiento evolucionario de Juan Antonio Rodríguez en Mendoza."
+   ],
+   "statement": {
+    "id": "s_cac06713d11f",
+    "tier": "periodo",
+    "predicate": "dedicarse",
+    "predicate_text": "se dedica a la ganadería y arrieraje",
+    "canonical": "p_a8d15d3097c4",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_b42a57e9ca2a",
+      "as": "Vicente Pérez Rosales"
+     },
+     {
+      "role": "a",
+      "literal": "la ganadería"
+     },
+     {
+      "role": "a",
+      "literal": "arrieraje"
+     },
+     {
+      "role": "entre",
+      "literal": "la zona central chilena"
+     },
+     {
+      "role": "entre",
+      "entity": "e_05621e536d5a",
+      "as": "Argentina"
+     }
+    ],
+    "time": {
+     "value": "1831",
+     "kind": "year",
+     "start": "1831-01-01",
+     "end": "1831-12-31",
+     "explicit": true
+    },
+    "stem": "Vicente Pérez Rosales (1807-1886)",
+    "title": "Vicente Pérez Rosales (1807-1886)",
+    "part": "cronologia",
+    "unit": 37,
+    "char_start": 2173,
+    "char_end": 2638,
+    "sentence": "1831\nVicente Pérez Rosales inicia algunos negocios en la agricultura. Luego instala una fábrica de aguardiente en San Fernando y ejerce otros oficios como tendero, médico yerbatero y reportero de prensa. Incursiona por primera vez en la minería en El Sauce, cerca de Llay Llay. Tras fracasar, se dedica a la ganadería y arrieraje entre la zona central chilena y algunas provincias argentinas. Se une al movimiento evolucionario de Juan Antonio Rodríguez en Mendoza.",
+    "level": 1
+   }
+  },
+  {
+   "n": 38,
+   "query": 1,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_d8b4e57661a0"
+   ],
+   "notation": "iniciar {sujeto: Vicente Pérez Rosales, objeto: «algunos negocios en la agricultura»}, 1831",
+   "sources": [
+    "Vicente Pérez Rosales (1807-1886)"
+   ],
+   "sentences": [
+    "1831\nVicente Pérez Rosales inicia algunos negocios en la agricultura. Luego instala una fábrica de aguardiente en San Fernando y ejerce otros oficios como tendero, médico yerbatero y reportero de prensa. Incursiona por primera vez en la minería en El Sauce, cerca de Llay Llay. Tras fracasar, se dedica a la ganadería y arrieraje entre la zona central chilena y algunas provincias argentinas. Se une al movimiento evolucionario de Juan Antonio Rodríguez en Mendoza."
+   ],
+   "statement": {
+    "id": "s_d8b4e57661a0",
+    "tier": "periodo",
+    "predicate": "iniciar",
+    "predicate_text": "inicia algunos negocios en la agricultura",
+    "canonical": "p_931e78502f18",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_b42a57e9ca2a",
+      "as": "Vicente Pérez Rosales"
+     },
+     {
+      "role": "objeto",
+      "literal": "algunos negocios en la agricultura"
+     }
+    ],
+    "time": {
+     "value": "1831",
+     "kind": "year",
+     "start": "1831-01-01",
+     "end": "1831-12-31",
+     "explicit": true
+    },
+    "stem": "Vicente Pérez Rosales (1807-1886)",
+    "title": "Vicente Pérez Rosales (1807-1886)",
+    "part": "cronologia",
+    "unit": 37,
+    "char_start": 2173,
+    "char_end": 2638,
+    "sentence": "1831\nVicente Pérez Rosales inicia algunos negocios en la agricultura. Luego instala una fábrica de aguardiente en San Fernando y ejerce otros oficios como tendero, médico yerbatero y reportero de prensa. Incursiona por primera vez en la minería en El Sauce, cerca de Llay Llay. Tras fracasar, se dedica a la ganadería y arrieraje entre la zona central chilena y algunas provincias argentinas. Se une al movimiento evolucionario de Juan Antonio Rodríguez en Mendoza.",
+    "level": 1
+   }
+  },
+  {
+   "n": 39,
+   "query": 1,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_e179c7de59f5"
+   ],
+   "notation": "unirse al movimiento evolucionario {sujeto: Vicente Pérez Rosales, de: Juan Antonio Rodríguez, en: Mendoza}, 1831",
+   "sources": [
+    "Vicente Pérez Rosales (1807-1886)"
+   ],
+   "sentences": [
+    "1831\nVicente Pérez Rosales inicia algunos negocios en la agricultura. Luego instala una fábrica de aguardiente en San Fernando y ejerce otros oficios como tendero, médico yerbatero y reportero de prensa. Incursiona por primera vez en la minería en El Sauce, cerca de Llay Llay. Tras fracasar, se dedica a la ganadería y arrieraje entre la zona central chilena y algunas provincias argentinas. Se une al movimiento evolucionario de Juan Antonio Rodríguez en Mendoza."
+   ],
+   "statement": {
+    "id": "s_e179c7de59f5",
+    "tier": "periodo",
+    "predicate": "unirse al movimiento evolucionario",
+    "predicate_text": "Se une al movimiento evolucionario",
+    "canonical": "p_21b4c58fac74",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_b42a57e9ca2a",
+      "as": "Vicente Pérez Rosales"
+     },
+     {
+      "role": "de",
+      "entity": "e_0852761f90bd",
+      "as": "Juan Antonio Rodríguez"
+     },
+     {
+      "role": "en",
+      "entity": "e_29567f99f2b5",
+      "as": "Mendoza"
+     }
+    ],
+    "time": {
+     "value": "1831",
+     "kind": "year",
+     "start": "1831-01-01",
+     "end": "1831-12-31",
+     "explicit": true
+    },
+    "stem": "Vicente Pérez Rosales (1807-1886)",
+    "title": "Vicente Pérez Rosales (1807-1886)",
+    "part": "cronologia",
+    "unit": 37,
+    "char_start": 2173,
+    "char_end": 2638,
+    "sentence": "1831\nVicente Pérez Rosales inicia algunos negocios en la agricultura. Luego instala una fábrica de aguardiente en San Fernando y ejerce otros oficios como tendero, médico yerbatero y reportero de prensa. Incursiona por primera vez en la minería en El Sauce, cerca de Llay Llay. Tras fracasar, se dedica a la ganadería y arrieraje entre la zona central chilena y algunas provincias argentinas. Se une al movimiento evolucionario de Juan Antonio Rodríguez en Mendoza.",
+    "level": 1
+   }
+  },
+  {
+   "n": 40,
+   "query": 1,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_0910d917d806"
+   ],
+   "notation": "viajar {sujeto: Vicente Pérez Rosales, a: Estados Unidos}, 1848–1850",
+   "sources": [
+    "Viajeros chilenos a Europa y Estados Unidos"
+   ],
+   "sentences": [
+    "Otro chileno que viajó a Estados Unidos fue Vicente Pérez Rosales, quien llegó a la costa oeste motivado por la fiebre del oro, recorrido narrado en Diario de mi viaje a California."
+   ],
+   "statement": {
+    "id": "s_0910d917d806",
+    "tier": "periodo",
+    "predicate": "viajar",
+    "predicate_text": "viajó",
+    "canonical": "p_3ce867c1d2a0",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_b42a57e9ca2a",
+      "as": "Vicente Pérez Rosales"
+     },
+     {
+      "role": "a",
+      "entity": "e_a612cef95ff5",
+      "as": "EE.UU."
+     }
+    ],
+    "time": {
+     "value": "1848/1850",
+     "kind": "period",
+     "start": "1848-01-01",
+     "end": "1850-12-31",
+     "explicit": false
+    },
+    "stem": "Viajeros chilenos a Europa y Estados Unidos",
+    "title": "Viajeros chilenos a Europa y Estados Unidos",
+    "part": "presentacion",
+    "unit": 23,
+    "char_start": 3468,
+    "char_end": 3649,
+    "sentence": "Otro chileno que viajó a Estados Unidos fue Vicente Pérez Rosales, quien llegó a la costa oeste motivado por la fiebre del oro, recorrido narrado en Diario de mi viaje a California.",
+    "level": 1
+   }
+  },
+  {
+   "n": 41,
+   "query": 1,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_7121e433c0e9"
+   ],
+   "notation": "llegar {sujeto: Vicente Pérez Rosales, a: California}, 1848–1850",
+   "sources": [
+    "Viajeros chilenos a Europa y Estados Unidos"
+   ],
+   "sentences": [
+    "Otro chileno que viajó a Estados Unidos fue Vicente Pérez Rosales, quien llegó a la costa oeste motivado por la fiebre del oro, recorrido narrado en Diario de mi viaje a California."
+   ],
+   "statement": {
+    "id": "s_7121e433c0e9",
+    "tier": "periodo",
+    "predicate": "llegar",
+    "predicate_text": "llegó",
+    "canonical": "p_ec24f23b3aec",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_b42a57e9ca2a",
+      "as": "Vicente Pérez Rosales"
+     },
+     {
+      "role": "a",
+      "entity": "e_a3b3382c53b6",
+      "as": "California"
+     }
+    ],
+    "time": {
+     "value": "1848/1850",
+     "kind": "period",
+     "start": "1848-01-01",
+     "end": "1850-12-31",
+     "explicit": false
+    },
+    "stem": "Viajeros chilenos a Europa y Estados Unidos",
+    "title": "Viajeros chilenos a Europa y Estados Unidos",
+    "part": "presentacion",
+    "unit": 23,
+    "char_start": 3468,
+    "char_end": 3649,
+    "sentence": "Otro chileno que viajó a Estados Unidos fue Vicente Pérez Rosales, quien llegó a la costa oeste motivado por la fiebre del oro, recorrido narrado en Diario de mi viaje a California.",
+    "level": 1
+   }
+  },
+  {
+   "n": 42,
+   "query": 1,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_6aa4aa4afbb7"
+   ],
+   "notation": "recorrer {sujeto: Vicente Pérez Rosales, objeto: California}, 1848–1850",
+   "sources": [
+    "Vicente Pérez Rosales (1807-1886)"
+   ],
+   "sentences": [
+    "Tras no tener éxito como empresario en la extracción de oro en California, se dedicó nuevamente al comercio, al negocio hotelero y de restaurantes, y luego a recorrer el estado, viaje turístico y formativo donde pudo comparar la cultura norteamericana con la sudamericana, en especial con la chilena, lo que le ayudó a formar un fuerte sentimiento nacionalista."
+   ],
+   "statement": {
+    "id": "s_6aa4aa4afbb7",
+    "tier": "periodo",
+    "predicate": "recorrer",
+    "predicate_text": "a recorrer el estado",
+    "canonical": "p_e8bb17c6fb74",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_b42a57e9ca2a",
+      "as": "Vicente Pérez Rosales"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_a3b3382c53b6",
+      "as": "California"
+     }
+    ],
+    "time": {
+     "value": "1848/1850",
+     "kind": "period",
+     "start": "1848-01-01",
+     "end": "1850-12-31",
+     "explicit": false
+    },
+    "stem": "Vicente Pérez Rosales (1807-1886)",
+    "title": "Vicente Pérez Rosales (1807-1886)",
+    "part": "presentacion",
+    "unit": 12,
+    "char_start": 2662,
+    "char_end": 3023,
+    "sentence": "Tras no tener éxito como empresario en la extracción de oro en California, se dedicó nuevamente al comercio, al negocio hotelero y de restaurantes, y luego a recorrer el estado, viaje turístico y formativo donde pudo comparar la cultura norteamericana con la sudamericana, en especial con la chilena, lo que le ayudó a formar un fuerte sentimiento nacionalista.",
+    "level": 1
+   }
+  },
+  {
+   "n": 43,
+   "query": 1,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_7bd375b047d3"
+   ],
+   "notation": "no tener éxito {sujeto: Vicente Pérez Rosales, como: «empresario en la extracción de oro», en: California}, 1848–1850",
+   "sources": [
+    "Vicente Pérez Rosales (1807-1886)"
+   ],
+   "sentences": [
+    "Tras no tener éxito como empresario en la extracción de oro en California, se dedicó nuevamente al comercio, al negocio hotelero y de restaurantes, y luego a recorrer el estado, viaje turístico y formativo donde pudo comparar la cultura norteamericana con la sudamericana, en especial con la chilena, lo que le ayudó a formar un fuerte sentimiento nacionalista."
+   ],
+   "statement": {
+    "id": "s_7bd375b047d3",
+    "tier": "periodo",
+    "predicate": "no tener éxito",
+    "predicate_text": "Tras no tener éxito como empresario en la extracción de oro en California",
+    "canonical": "p_aed108f6eaaf",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_b42a57e9ca2a",
+      "as": "Vicente Pérez Rosales"
+     },
+     {
+      "role": "como",
+      "literal": "empresario en la extracción de oro"
+     },
+     {
+      "role": "en",
+      "entity": "e_a3b3382c53b6",
+      "as": "California"
+     }
+    ],
+    "time": {
+     "value": "1848/1850",
+     "kind": "period",
+     "start": "1848-01-01",
+     "end": "1850-12-31",
+     "explicit": false
+    },
+    "stem": "Vicente Pérez Rosales (1807-1886)",
+    "title": "Vicente Pérez Rosales (1807-1886)",
+    "part": "presentacion",
+    "unit": 12,
+    "char_start": 2662,
+    "char_end": 3023,
+    "sentence": "Tras no tener éxito como empresario en la extracción de oro en California, se dedicó nuevamente al comercio, al negocio hotelero y de restaurantes, y luego a recorrer el estado, viaje turístico y formativo donde pudo comparar la cultura norteamericana con la sudamericana, en especial con la chilena, lo que le ayudó a formar un fuerte sentimiento nacionalista.",
+    "level": 1
+   }
+  },
+  {
+   "n": 44,
+   "query": 1,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_a290c43e12b5"
+   ],
+   "notation": "dedicarse {sujeto: Vicente Pérez Rosales, a: «el comercio», a: «el negocio hotelero y de restaurantes»}, 1848–1850",
+   "sources": [
+    "Vicente Pérez Rosales (1807-1886)"
+   ],
+   "sentences": [
+    "Tras no tener éxito como empresario en la extracción de oro en California, se dedicó nuevamente al comercio, al negocio hotelero y de restaurantes, y luego a recorrer el estado, viaje turístico y formativo donde pudo comparar la cultura norteamericana con la sudamericana, en especial con la chilena, lo que le ayudó a formar un fuerte sentimiento nacionalista."
+   ],
+   "statement": {
+    "id": "s_a290c43e12b5",
+    "tier": "periodo",
+    "predicate": "dedicarse",
+    "predicate_text": "se dedicó nuevamente al comercio, al negocio hotelero y de restaurantes",
+    "canonical": "p_a8d15d3097c4",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_b42a57e9ca2a",
+      "as": "Vicente Pérez Rosales"
+     },
+     {
+      "role": "a",
+      "literal": "el comercio"
+     },
+     {
+      "role": "a",
+      "literal": "el negocio hotelero y de restaurantes"
+     }
+    ],
+    "time": {
+     "value": "1848/1850",
+     "kind": "period",
+     "start": "1848-01-01",
+     "end": "1850-12-31",
+     "explicit": false
+    },
+    "stem": "Vicente Pérez Rosales (1807-1886)",
+    "title": "Vicente Pérez Rosales (1807-1886)",
+    "part": "presentacion",
+    "unit": 12,
+    "char_start": 2662,
+    "char_end": 3023,
+    "sentence": "Tras no tener éxito como empresario en la extracción de oro en California, se dedicó nuevamente al comercio, al negocio hotelero y de restaurantes, y luego a recorrer el estado, viaje turístico y formativo donde pudo comparar la cultura norteamericana con la sudamericana, en especial con la chilena, lo que le ayudó a formar un fuerte sentimiento nacionalista.",
+    "level": 1
+   }
+  },
+  {
+   "n": 45,
+   "query": 1,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_d84a0e8e35b6"
+   ],
+   "notation": "comparar {sujeto: Vicente Pérez Rosales, objeto: «la cultura norteamericana», con: «la sudamericana», con: «la chilena»}, 1848–1850",
+   "sources": [
+    "Vicente Pérez Rosales (1807-1886)"
+   ],
+   "sentences": [
+    "Tras no tener éxito como empresario en la extracción de oro en California, se dedicó nuevamente al comercio, al negocio hotelero y de restaurantes, y luego a recorrer el estado, viaje turístico y formativo donde pudo comparar la cultura norteamericana con la sudamericana, en especial con la chilena, lo que le ayudó a formar un fuerte sentimiento nacionalista."
+   ],
+   "statement": {
+    "id": "s_d84a0e8e35b6",
+    "tier": "periodo",
+    "predicate": "comparar",
+    "predicate_text": "pudo comparar la cultura norteamericana con la sudamericana",
+    "canonical": "p_2137b039747e",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_b42a57e9ca2a",
+      "as": "Vicente Pérez Rosales"
+     },
+     {
+      "role": "objeto",
+      "literal": "la cultura norteamericana"
+     },
+     {
+      "role": "con",
+      "literal": "la sudamericana"
+     },
+     {
+      "role": "con",
+      "literal": "la chilena"
+     }
+    ],
+    "time": {
+     "value": "1848/1850",
+     "kind": "period",
+     "start": "1848-01-01",
+     "end": "1850-12-31",
+     "explicit": false
+    },
+    "stem": "Vicente Pérez Rosales (1807-1886)",
+    "title": "Vicente Pérez Rosales (1807-1886)",
+    "part": "presentacion",
+    "unit": 12,
+    "char_start": 2662,
+    "char_end": 3023,
+    "sentence": "Tras no tener éxito como empresario en la extracción de oro en California, se dedicó nuevamente al comercio, al negocio hotelero y de restaurantes, y luego a recorrer el estado, viaje turístico y formativo donde pudo comparar la cultura norteamericana con la sudamericana, en especial con la chilena, lo que le ayudó a formar un fuerte sentimiento nacionalista.",
+    "level": 1
+   }
+  },
+  {
+   "n": 46,
+   "query": 1,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_eeb6a155355e"
+   ],
+   "notation": "formar {sujeto: Vicente Pérez Rosales, objeto: «un fuerte sentimiento nacionalista»}, 1848–1850",
+   "sources": [
+    "Vicente Pérez Rosales (1807-1886)"
+   ],
+   "sentences": [
+    "Tras no tener éxito como empresario en la extracción de oro en California, se dedicó nuevamente al comercio, al negocio hotelero y de restaurantes, y luego a recorrer el estado, viaje turístico y formativo donde pudo comparar la cultura norteamericana con la sudamericana, en especial con la chilena, lo que le ayudó a formar un fuerte sentimiento nacionalista."
+   ],
+   "statement": {
+    "id": "s_eeb6a155355e",
+    "tier": "periodo",
+    "predicate": "formar",
+    "predicate_text": "lo que le ayudó a formar un fuerte sentimiento nacionalista",
+    "canonical": "p_8aec4aa679d2",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_b42a57e9ca2a",
+      "as": "Vicente Pérez Rosales"
+     },
+     {
+      "role": "objeto",
+      "literal": "un fuerte sentimiento nacionalista"
+     }
+    ],
+    "time": {
+     "value": "1848/1850",
+     "kind": "period",
+     "start": "1848-01-01",
+     "end": "1850-12-31",
+     "explicit": false
+    },
+    "stem": "Vicente Pérez Rosales (1807-1886)",
+    "title": "Vicente Pérez Rosales (1807-1886)",
+    "part": "presentacion",
+    "unit": 12,
+    "char_start": 2662,
+    "char_end": 3023,
+    "sentence": "Tras no tener éxito como empresario en la extracción de oro en California, se dedicó nuevamente al comercio, al negocio hotelero y de restaurantes, y luego a recorrer el estado, viaje turístico y formativo donde pudo comparar la cultura norteamericana con la sudamericana, en especial con la chilena, lo que le ayudó a formar un fuerte sentimiento nacionalista.",
+    "level": 1
+   }
+  },
+  {
+   "n": 47,
+   "query": 1,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_1676e67bf6dd"
+   ],
+   "notation": "instalarse {sujeto: Vicente Pérez Rosales, en: Corral}, 1850",
+   "sources": [
+    "Vicente Pérez Rosales (1807-1886)"
+   ],
+   "sentences": [
+    "1850\nVicente Pérez Rosales vuelve a Chile luego de su viaje a California y se instala en Corral. Se publica en la Revista de Santiago la primera versión del Diario de viaje a California, en formato de artículos, bajo el título \"Algo sobre California\"."
+   ],
+   "statement": {
+    "id": "s_1676e67bf6dd",
+    "tier": "periodo",
+    "predicate": "instalarse",
+    "predicate_text": "se instala en Corral",
+    "canonical": "p_3000a0f0f5a5",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_b42a57e9ca2a",
+      "as": "Vicente Pérez Rosales"
+     },
+     {
+      "role": "en",
+      "entity": "e_82a805ce8a75",
+      "as": "Corral"
+     }
+    ],
+    "time": {
+     "value": "1850",
+     "kind": "year",
+     "start": "1850-01-01",
+     "end": "1850-12-31",
+     "explicit": true
+    },
+    "stem": "Vicente Pérez Rosales (1807-1886)",
+    "title": "Vicente Pérez Rosales (1807-1886)",
+    "part": "cronologia",
+    "unit": 45,
+    "char_start": 4371,
+    "char_end": 4622,
+    "sentence": "1850\nVicente Pérez Rosales vuelve a Chile luego de su viaje a California y se instala en Corral. Se publica en la Revista de Santiago la primera versión del Diario de viaje a California, en formato de artículos, bajo el título \"Algo sobre California\".",
+    "level": 1
+   }
+  },
+  {
+   "n": 48,
+   "query": 1,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_abe667c0ae22"
+   ],
+   "notation": "fundar {sujeto: Vicente Pérez Rosales, objeto: Puerto Montt, objeto: Puerto Varas}, 1850–1856",
+   "sources": [
+    "Vicente Pérez Rosales (1807-1886)"
+   ],
+   "sentences": [
+    "Además, fundó las localidades de Puerto Montt y Puerto Varas, fue intendente de Llanquihue -provincia creada por el propio Pérez Riosales- y de Concepción."
+   ],
+   "statement": {
+    "id": "s_abe667c0ae22",
+    "tier": "periodo",
+    "predicate": "fundar",
+    "predicate_text": "fundó",
+    "canonical": "p_8aec4aa679d2",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_b42a57e9ca2a",
+      "as": "Vicente Pérez Rosales"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_d53393506e5d",
+      "as": "Puerto Montt"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_25dcb465767a",
+      "as": "Puerto Varas"
+     }
+    ],
+    "time": {
+     "value": "1850/1856",
+     "kind": "period",
+     "start": "1850-01-01",
+     "end": "1856-12-31",
+     "explicit": false
+    },
+    "stem": "Vicente Pérez Rosales (1807-1886)",
+    "title": "Vicente Pérez Rosales (1807-1886)",
+    "part": "presentacion",
+    "unit": 16,
+    "char_start": 3897,
+    "char_end": 4052,
+    "sentence": "Además, fundó las localidades de Puerto Montt y Puerto Varas, fue intendente de Llanquihue -provincia creada por el propio Pérez Riosales- y de Concepción.",
+    "level": 1
+   }
+  },
+  {
+   "n": 49,
+   "query": 1,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_2b8be2100c7d",
+    "s_5b372ed31e17"
+   ],
+   "notation": "fundar {sujeto: Vicente Pérez Rosales, objeto: Puerto Montt, en: Melipulli}, 12 feb 1853",
+   "sources": [
+    "Puerto Montt 1853-2002"
+   ],
+   "sentences": [
+    "El 12 de febrero de 1853, Vicente Pérez Rosales (1807-1886) fundó, en la ribera norte del seno de Reloncaví, precisamente en la playa de la localidad de Melipulli, la villa de Puerto Montt como puerto de entrada y vía de comunicaciones hacia la impenetrable y prístina región del lago Llanquihue, centro de la colonización alemana.",
+    "1853\n12 de febrero. Vicente Pérez Rosales funda en la localidad y puerto de Melipulli la Villa de Puerto Montt."
+   ],
+   "statement": {
+    "id": "s_2b8be2100c7d",
+    "tier": "periodo",
+    "predicate": "fundar",
+    "predicate_text": "fundó",
+    "canonical": "p_8aec4aa679d2",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_b42a57e9ca2a",
+      "as": "Vicente Pérez Rosales"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_d53393506e5d",
+      "as": "Puerto Montt"
+     },
+     {
+      "role": "en",
+      "entity": "e_1f626a703101",
+      "as": "Melipulli"
+     }
+    ],
+    "time": {
+     "value": "1853-02-12",
+     "kind": "date",
+     "start": "1853-02-12",
+     "end": "1853-02-12",
+     "explicit": true
+    },
+    "stem": "Puerto Montt 1853-2002",
+    "title": "Puerto Montt 1853-2002",
+    "part": "presentacion",
+    "unit": 0,
+    "char_start": 0,
+    "char_end": 331,
+    "sentence": "El 12 de febrero de 1853, Vicente Pérez Rosales (1807-1886) fundó, en la ribera norte del seno de Reloncaví, precisamente en la playa de la localidad de Melipulli, la villa de Puerto Montt como puerto de entrada y vía de comunicaciones hacia la impenetrable y prístina región del lago Llanquihue, centro de la colonización alemana.",
+    "level": 1
+   }
+  },
+  {
+   "n": 50,
+   "query": 1,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_9dee409b9682",
+    "s_6c28cb900580"
+   ],
+   "notation": "sufrir {sujeto: Vicente Pérez Rosales, objeto: «un derrame cerebral»}, 1885",
+   "sources": [
+    "Vicente Pérez Rosales (1807-1886)"
+   ],
+   "sentences": [
+    "1885\nVicente Pérez Rosales es nombrado presidente de la Sociedad de Fomento Fabril. Fallece su esposa y él sufre un derrame cerebral que lo deja con secuelas",
+    "1886\n6 de septiembre. Vicente Pérez Rosales fallece a los setenta y nueve años como consecuencia de las secuelas de un derrame cerebral sufrido el año anterior."
+   ],
+   "statement": {
+    "id": "s_9dee409b9682",
+    "tier": "periodo",
+    "predicate": "sufrir",
+    "predicate_text": "sufre un derrame cerebral",
+    "canonical": "p_a4c5c14e266b",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_b42a57e9ca2a",
+      "as": "Vicente Pérez Rosales"
+     },
+     {
+      "role": "objeto",
+      "literal": "un derrame cerebral"
+     }
+    ],
+    "time": {
+     "value": "1885",
+     "kind": "year",
+     "start": "1885-01-01",
+     "end": "1885-12-31",
+     "explicit": true
+    },
+    "stem": "Vicente Pérez Rosales (1807-1886)",
+    "title": "Vicente Pérez Rosales (1807-1886)",
+    "part": "cronologia",
+    "unit": 64,
+    "char_start": 8916,
+    "char_end": 9073,
+    "sentence": "1885\nVicente Pérez Rosales es nombrado presidente de la Sociedad de Fomento Fabril. Fallece su esposa y él sufre un derrame cerebral que lo deja con secuelas",
+    "level": 1
+   }
+  }
+ ],
+ "seconds": 5.26,
+ "cost": 0.00048629192000000003,
+ "id": "salto-2",
+ "kind": "dos pasos"
+}

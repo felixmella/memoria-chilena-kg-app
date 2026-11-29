@@ -1,0 +1,114 @@
+{
+ "id": "naive-2",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "Pablo Neruda nació en Parral el 12 de julio de 1904, hijo de Rosa Basoalto de Reyes y José del Carmen Reyes Morales [5][6]. Fue uno de los poetas más fecundos de la literatura chilena, latinoamericana y mundial del siglo XX [8]. Realizó sus estudios en el liceo de hombres de Temuco [12], publicó «Entusiasmo y perseverancia» en el diario La Mañana de Temuco en 1917 [17] y adoptó el seudónimo de Pablo Neruda en octubre de 1920 [22]. Publicó Crepusculario en 1923 [31] y dirigió la revista Caballo de bastos en 1925 [32]. Como diplomático, fue nombrado cónsul en Batavia, Java, en 1930 [38], se casó con María Antonia Hagenaar Vogelzanz el 6 de diciembre de 1930 [35] y se trasladó como cónsul de Chile a Madrid en 1935 [43]. Dirigió la Alianza de Intelectuales de Chile en 1937 [45] y gestionó la ayuda a los refugiados españoles en 1939 [47]. Ingresó al Partido Comunista el 8 de julio de 1945 [58], fue exiliado por el gobierno de Gabriel González Videla en 1949 [60] y escribió el Canto General [64]. Se separó de Delia del Carril en 1955 [70] y concluyó la construcción de La Chascona ese año [71]. En 1970 fue precandidato presidencial del Partido Comunista [88] y participó en la campaña de Salvador Allende [86]. Murió en Santiago, en la Clínica Santa María, el 23 de septiembre de 1973 [97].",
+ "sentences": [
+  {
+   "text": "Pablo Neruda nació en Parral el 12 de julio de 1904, hijo de Rosa Basoalto de Reyes y José del Carmen Reyes Morales [5][6].",
+   "cites": [
+    5,
+    6
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Fue uno de los poetas más fecundos de la literatura chilena, latinoamericana y mundial del siglo XX [8].",
+   "cites": [
+    8
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Realizó sus estudios en el liceo de hombres de Temuco [12], publicó «Entusiasmo y perseverancia» en el diario La Mañana de Temuco en 1917 [17] y adoptó el seudónimo de Pablo Neruda en octubre de 1920 [22].",
+   "cites": [
+    12,
+    17,
+    22
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Publicó Crepusculario en 1923 [31] y dirigió la revista Caballo de bastos en 1925 [32].",
+   "cites": [
+    31,
+    32
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Como diplomático, fue nombrado cónsul en Batavia, Java, en 1930 [38], se casó con María Antonia Hagenaar Vogelzanz el 6 de diciembre de 1930 [35] y se trasladó como cónsul de Chile a Madrid en 1935 [43].",
+   "cites": [
+    38,
+    35,
+    43
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Dirigió la Alianza de Intelectuales de Chile en 1937 [45] y gestionó la ayuda a los refugiados españoles en 1939 [47].",
+   "cites": [
+    45,
+    47
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Ingresó al Partido Comunista el 8 de julio de 1945 [58], fue exiliado por el gobierno de Gabriel González Videla en 1949 [60] y escribió el Canto General [64].",
+   "cites": [
+    58,
+    60,
+    64
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Se separó de Delia del Carril en 1955 [70] y concluyó la construcción de La Chascona ese año [71].",
+   "cites": [
+    70,
+    71
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1970 fue precandidato presidencial del Partido Comunista [88] y participó en la campaña de Salvador Allende [86].",
+   "cites": [
+    88,
+    86
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Murió en Santiago, en la Clínica Santa María, el 23 de septiembre de 1973 [97].",
+   "cites": [
+    97
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 120,
+  "cited": 21,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 2.72,
+ "cost": 0.0007884000000000001,
+ "calls": 1,
+ "tokens_in": 7290,
+ "tokens_out": 441,
+ "reasoning": 10
+}

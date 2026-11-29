@@ -1,0 +1,263 @@
+{
+ "id": "salto-1",
+ "kind": "modelo",
+ "plans": [
+  {
+   "consultas": [
+    {
+     "entidades": [
+      {
+       "id": "E1",
+       "rol": null
+      },
+      {
+       "id": "E2",
+       "rol": null
+      },
+      {
+       "id": "E3",
+       "rol": null
+      }
+     ],
+     "modo": "cualquiera",
+     "predicados": [
+      "escribir"
+     ],
+     "desde": null,
+     "hasta": null,
+     "palabras": "",
+     "tipo_participante": null
+    }
+   ],
+   "ver_antes": true
+  },
+  {
+   "consultas": [
+    {
+     "entidades": [
+      {
+       "id": "E4",
+       "rol": "sujeto"
+      }
+     ],
+     "modo": "cualquiera",
+     "predicados": [
+      "escribir"
+     ],
+     "desde": null,
+     "hasta": null,
+     "palabras": "",
+     "tipo_participante": "WORK"
+    }
+   ],
+   "ver_antes": false
+  }
+ ],
+ "failed": null,
+ "queries": [
+  {
+   "label": "C1",
+   "ownLevel": 0,
+   "read": 15,
+   "ownRows": 1,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Martín Rivas o Martín Rivas o Martín Rivas · «escribir»",
+     "url": "e=e_91b1381b7705&e=e_89e71923c13e&e=e_3a4117ca56f3&modo=cualquiera&p=p_6aaf02f17df8",
+     "total": 1,
+     "minisites": 1
+    },
+    {
+     "name": "todo lo de estas entidades",
+     "title": "Martín Rivas o Martín Rivas o Martín Rivas",
+     "url": "e=e_91b1381b7705&e=e_89e71923c13e&e=e_3a4117ca56f3&modo=cualquiera",
+     "total": 17,
+     "minisites": 9
+    }
+   ]
+  },
+  {
+   "label": "C2",
+   "ownLevel": 0,
+   "read": 31,
+   "ownRows": 1,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Alberto Blest Gana (sujeto) · «escribir» o «escribir textos» · con obra",
+     "url": "e=e_a4b2be75f45f~sujeto&p=p_6aaf02f17df8&p=p_1030bf936d7b&tipo=WORK",
+     "total": 2,
+     "minisites": 1
+    },
+    {
+     "name": "sin fijar los roles",
+     "title": "Alberto Blest Gana · «escribir» o «escribir textos» · con obra",
+     "url": "e=e_a4b2be75f45f&p=p_6aaf02f17df8&p=p_1030bf936d7b&tipo=WORK",
+     "total": 2,
+     "minisites": 1
+    },
+    {
+     "name": "todo lo de estas entidades",
+     "title": "Alberto Blest Gana",
+     "url": "e=e_a4b2be75f45f",
+     "total": 109,
+     "minisites": 21
+    }
+   ]
+  }
+ ],
+ "read": [
+  [
+   "s_bda64cd4abbd"
+  ],
+  [
+   "s_4838b97de0fb"
+  ],
+  [
+   "s_a0fd3f623700"
+  ],
+  [
+   "s_04d02e2b67af"
+  ],
+  [
+   "s_8e32a3fab4e5",
+   "s_50362408239c"
+  ],
+  [
+   "s_31a5cf6499e7"
+  ],
+  [
+   "s_87835ab3379f"
+  ],
+  [
+   "s_beeb70da43e0",
+   "s_4c9355fb235c"
+  ],
+  [
+   "s_421e832cc9d3"
+  ],
+  [
+   "s_9e4149c5fab6"
+  ],
+  [
+   "s_a23fa95ed05a"
+  ],
+  [
+   "s_252098d06549"
+  ],
+  [
+   "s_a690f03748d0"
+  ],
+  [
+   "s_6910ee5e1096"
+  ],
+  [
+   "s_01cd84fb36da"
+  ],
+  [
+   "s_793466c467da"
+  ],
+  [
+   "s_8a1a0126b2da"
+  ],
+  [
+   "s_bafff8f9757f"
+  ],
+  [
+   "s_5e49a0eb20b2"
+  ],
+  [
+   "s_b05fffa7359e",
+   "s_2d85be2e90c3"
+  ],
+  [
+   "s_7ee1d8f17bdb"
+  ],
+  [
+   "s_5f637e1ca29f"
+  ],
+  [
+   "s_e63d1bd5e58b"
+  ],
+  [
+   "s_5a3e34271484"
+  ],
+  [
+   "s_f1b13caa2406"
+  ],
+  [
+   "s_64faecaf60cc"
+  ],
+  [
+   "s_b0b63c0da178"
+  ],
+  [
+   "s_4658ded68c71"
+  ],
+  [
+   "s_ad1d6fa14d09"
+  ],
+  [
+   "s_2ac16ab9b908"
+  ],
+  [
+   "s_b2906d504bb8"
+  ],
+  [
+   "s_b69d9ea5f312"
+  ],
+  [
+   "s_2a88c9d4a357"
+  ],
+  [
+   "s_e2237cf52582"
+  ],
+  [
+   "s_e1f1cad29221"
+  ],
+  [
+   "s_0d90e6ace7ea",
+   "s_68e7ff1d1ca6"
+  ],
+  [
+   "s_4377271faa07",
+   "s_2cacbf780e68"
+  ],
+  [
+   "s_472a6590043f"
+  ],
+  [
+   "s_d28724b3a035"
+  ],
+  [
+   "s_c18a57e2706f",
+   "s_f034465caf18"
+  ],
+  [
+   "s_547a4f1852c1",
+   "s_557060938bb1",
+   "s_7c824fe233d1"
+  ],
+  [
+   "s_9f5860a18c58"
+  ],
+  [
+   "s_034b8bb536ce"
+  ],
+  [
+   "s_88c659419cf1"
+  ],
+  [
+   "s_729bd6221c42"
+  ],
+  [
+   "s_e1af368c98ff"
+  ]
+ ],
+ "own": 2,
+ "seconds": 4.23,
+ "cost": 0.000246580000896,
+ "calls": 2,
+ "tokens_out": 165
+}

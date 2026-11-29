@@ -1,0 +1,1564 @@
+{
+ "id": "agr-2",
+ "espera": "si",
+ "answer": {
+  "id": "a_83b82937439b",
+  "graph": "corpus-final",
+  "question": "¿Quiénes recibieron el Premio Nacional de Literatura en la década de 1950?",
+  "asked_at": "2026-11-29T23:04:46+00:00",
+  "kind": "modelo",
+  "inGraph": true,
+  "text": "En la década de 1950 recibieron el Premio Nacional de Literatura: José Santos González Vera en 1950 [1][2]; Gabriela Mistral en 1951, en Chile [3][4]; Fernando Santiván en 1952 [5]; Daniel de la Vega en 1953 [6]; Víctor Domingo Silva en 1954 [7]; Francisco Antonio Encina en 1955 [8][9]; Max Jara en 1956, otorgado por un jurado que incluyó a Eduardo Barrios y Pablo Neruda [10][11]; Manuel Rojas en 1957 [12]; Diego Dublé Urrutia en 1958 [13][14]; y Alone en 1959 [15]. El premio suscitó una controversia en 1950, cuando se conminó a González Vera a renunciar a él [16][17].",
+  "sentences": [
+   {
+    "text": "En la década de 1950 recibieron el Premio Nacional de Literatura: José Santos González Vera en 1950 [1][2]; Gabriela Mistral en 1951, en Chile [3][4]; Fernando Santiván en 1952 [5]; Daniel de la Vega en 1953 [6]; Víctor Domingo Silva en 1954 [7]; Francisco Antonio Encina en 1955 [8][9]; Max Jara en 1956, otorgado por un jurado que incluyó a Eduardo Barrios y Pablo Neruda [10][11]; Manuel Rojas en 1957 [12]; Diego Dublé Urrutia en 1958 [13][14]; y Alone en 1959 [15].",
+    "cites": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "El premio suscitó una controversia en 1950, cuando se conminó a González Vera a renunciar a él [16][17].",
+    "cites": [
+     16,
+     17
+    ],
+    "queries": [],
+    "flags": []
+   }
+  ],
+  "rows": [
+   {
+    "n": 1,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_ce44881e3cc9",
+      "tier": "periodo",
+      "predicate": "galardonar",
+      "predicate_text": "fue galardonado con",
+      "canonical": "p_e61cc93c729e",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_db16096bcda0",
+        "as": "José Santos González Vera"
+       },
+       {
+        "role": "con",
+        "entity": "e_76e093bd7d00",
+        "as": "Premio Nacional de Literatura"
+       }
+      ],
+      "time": {
+       "value": "1950",
+       "kind": "year",
+       "start": "1950-01-01",
+       "end": "1950-12-31",
+       "explicit": true
+      },
+      "stem": "José Santos González Vera (1897-1970)",
+      "title": "José Santos González Vera (1897-1970)",
+      "part": "presentacion",
+      "unit": 0,
+      "char_start": 0,
+      "char_end": 88,
+      "sentence": "En 1950, José Santos González Vera fue galardonado con el Premio Nacional de Literatura."
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_1084c30465ee",
+      "tier": "periodo",
+      "predicate": "recibir",
+      "predicate_text": "recibir",
+      "canonical": "p_d13ac57f4b47",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_db16096bcda0",
+        "as": "José Santos González Vera"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_76e093bd7d00",
+        "as": "Premio Nacional de Literatura"
+       }
+      ],
+      "time": {
+       "value": "1950",
+       "kind": "year",
+       "start": "1950-01-01",
+       "end": "1950-12-31",
+       "explicit": false
+      },
+      "stem": "José Santos González Vera (1897-1970)",
+      "title": "José Santos González Vera (1897-1970)",
+      "part": "presentacion",
+      "unit": 15,
+      "char_start": 2445,
+      "char_end": 2592,
+      "sentence": "También tuvo guiños humorísticos para sus lectores: \"Quise ser consecuente con mis ideas humanitarias y ofrecer al posible lector escritos breves\"."
+     },
+     {
+      "id": "s_4bfbae943e72",
+      "tier": "periodo",
+      "predicate": "recibir",
+      "predicate_text": "recibe",
+      "canonical": "p_d13ac57f4b47",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_db16096bcda0",
+        "as": "José Santos González Vera"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_76e093bd7d00",
+        "as": "Premio Nacional de Literatura"
+       }
+      ],
+      "time": {
+       "value": "1950",
+       "kind": "year",
+       "start": "1950-01-01",
+       "end": "1950-12-31",
+       "explicit": true
+      },
+      "stem": "José Santos González Vera (1897-1970)",
+      "title": "José Santos González Vera (1897-1970)",
+      "part": "cronologia",
+      "unit": 29,
+      "char_start": 1015,
+      "char_end": 1085,
+      "sentence": "1950\nJosé Santos González Vera recibe el Premio Nacional de Literatura"
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_62d5848a280b",
+      "tier": "periodo",
+      "predicate": "otorgar",
+      "predicate_text": "se le otorgó",
+      "canonical": "p_10a906fe81e5",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_76e093bd7d00",
+        "as": "Premio Nacional de Literatura"
+       },
+       {
+        "role": "a",
+        "entity": "e_0aaf67b5ace7",
+        "as": "Gabriela Mistral"
+       },
+       {
+        "role": "en",
+        "entity": "e_65051a2c090a",
+        "as": "Chile"
+       }
+      ],
+      "time": {
+       "value": "1951",
+       "kind": "year",
+       "start": "1951-01-01",
+       "end": "1951-12-31",
+       "explicit": true
+      },
+      "stem": "Gabriela Mistral (1889-1957)",
+      "title": "Gabriela Mistral (1889-1957)",
+      "part": "presentacion",
+      "unit": 33,
+      "char_start": 6943,
+      "char_end": 7064,
+      "sentence": "Años después de este reconocimiento de carácter mundial, en 1951, se le otorgó en Chile el Premio Nacional de Literatura."
+     },
+     {
+      "id": "s_be0cfb41a912",
+      "tier": "periodo",
+      "predicate": "otorgar",
+      "predicate_text": "se le otorga",
+      "canonical": "p_10a906fe81e5",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_76e093bd7d00",
+        "as": "Premio Nacional de Literatura"
+       },
+       {
+        "role": "a",
+        "entity": "e_0aaf67b5ace7",
+        "as": "Gabriela Mistral"
+       },
+       {
+        "role": "en",
+        "entity": "e_65051a2c090a",
+        "as": "Chile"
+       }
+      ],
+      "time": {
+       "value": "1951",
+       "kind": "year",
+       "start": "1951-01-01",
+       "end": "1951-12-31",
+       "explicit": true
+      },
+      "stem": "Gabriela Mistral (1889-1957)",
+      "title": "Gabriela Mistral (1889-1957)",
+      "part": "cronologia",
+      "unit": 104,
+      "char_start": 11060,
+      "char_end": 11173,
+      "sentence": "1951\nEn Chile, se le otorga el Premio Nacional de Literatura a Gabriela Mistral, quien reside en Rapallo, Italia."
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_59ad1cc44f17",
+      "tier": "periodo",
+      "predicate": "entregar",
+      "predicate_text": "entregado",
+      "canonical": "p_10a906fe81e5",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_76e093bd7d00",
+        "as": "Premio Nacional de Literatura"
+       },
+       {
+        "role": "a",
+        "entity": "e_0aaf67b5ace7",
+        "as": "Gabriela Mistral"
+       }
+      ],
+      "time": {
+       "value": "1951",
+       "kind": "year",
+       "start": "1951-01-01",
+       "end": "1951-12-31",
+       "explicit": true
+      },
+      "stem": "Marcela Paz (1902-1985)",
+      "title": "Marcela Paz (1902-1985)",
+      "part": "presentacion",
+      "unit": 15,
+      "char_start": 2519,
+      "char_end": 2722,
+      "sentence": "El Premio Nacional de Literatura le fue otorgado el 11 de agosto 1982, transformándose así en la tercera mujer en recibir este galardón, antes entregado a Gabriela Mistral en 1951 y Marta Brunet en 1961."
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_d578b14fa01b",
+      "tier": "periodo",
+      "predicate": "recibir",
+      "predicate_text": "recibió",
+      "canonical": "p_d13ac57f4b47",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_efba7a0ac184",
+        "as": "Fernando Santiván"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_76e093bd7d00",
+        "as": "Premio Nacional de Literatura"
+       }
+      ],
+      "time": {
+       "value": "1952",
+       "kind": "year",
+       "start": "1952-01-01",
+       "end": "1952-12-31",
+       "explicit": true
+      },
+      "stem": "Fernando Santiván (1886-1973)",
+      "title": "Fernando Santiván (1886-1973)",
+      "part": "presentacion",
+      "unit": 18,
+      "char_start": 2612,
+      "char_end": 2667,
+      "sentence": "Así, en 1952, recibió el Premio Nacional de Literatura."
+     },
+     {
+      "id": "s_699b8d770d37",
+      "tier": "periodo",
+      "predicate": "recibir",
+      "predicate_text": "recibe",
+      "canonical": "p_d13ac57f4b47",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_efba7a0ac184",
+        "as": "Fernando Santiván"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_76e093bd7d00",
+        "as": "Premio Nacional de Literatura"
+       }
+      ],
+      "time": {
+       "value": "1952",
+       "kind": "year",
+       "start": "1952-01-01",
+       "end": "1952-12-31",
+       "explicit": true
+      },
+      "stem": "Fernando Santiván (1886-1973)",
+      "title": "Fernando Santiván (1886-1973)",
+      "part": "cronologia",
+      "unit": 33,
+      "char_start": 594,
+      "char_end": 656,
+      "sentence": "1952\nFernando Santiván recibe el Premio Nacional de Literatura"
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_7a7ac33599b6",
+      "tier": "periodo",
+      "predicate": "obtener",
+      "predicate_text": "obtuvo",
+      "canonical": "p_d13ac57f4b47",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_3367232c7064",
+        "as": "Daniel de la Vega"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_76e093bd7d00",
+        "as": "Premio Nacional de Literatura"
+       }
+      ],
+      "time": {
+       "value": "1953",
+       "kind": "year",
+       "start": "1953-01-01",
+       "end": "1953-12-31",
+       "explicit": true
+      },
+      "stem": "Daniel de la Vega (1892-1971)",
+      "title": "Daniel de la Vega (1892-1971)",
+      "part": "presentacion",
+      "unit": 17,
+      "char_start": 1996,
+      "char_end": 2160,
+      "sentence": "En 1941 obtuvo el Premio Atenea; en 1953 el Premio Nacional de Literatura y en 1962, el Premio Nacional de Periodismo y el Premio Nacional de Artes, mención Teatro."
+     },
+     {
+      "id": "s_250c9e85c4d0",
+      "tier": "periodo",
+      "predicate": "obtener",
+      "predicate_text": "obtiene",
+      "canonical": "p_d13ac57f4b47",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_3367232c7064",
+        "as": "Daniel de la Vega"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_76e093bd7d00",
+        "as": "Premio Nacional de Literatura"
+       }
+      ],
+      "time": {
+       "value": "1953",
+       "kind": "year",
+       "start": "1953-01-01",
+       "end": "1953-12-31",
+       "explicit": true
+      },
+      "stem": "Daniel de la Vega (1892-1971)",
+      "title": "Daniel de la Vega (1892-1971)",
+      "part": "cronologia",
+      "unit": 26,
+      "char_start": 428,
+      "char_end": 491,
+      "sentence": "1953\nDaniel de la Vega obtiene el Premio Nacional de Literatura"
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_b2d6f38acf25",
+      "tier": "periodo",
+      "predicate": "recibir",
+      "predicate_text": "recibe",
+      "canonical": "p_d13ac57f4b47",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_6130b34a89cd",
+        "as": "Víctor Domingo Silva"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_76e093bd7d00",
+        "as": "Premio Nacional de Literatura"
+       }
+      ],
+      "time": {
+       "value": "1954",
+       "kind": "year",
+       "start": "1954-01-01",
+       "end": "1954-12-31",
+       "explicit": true
+      },
+      "stem": "Escritores del Norte",
+      "title": "Escritores del Norte",
+      "part": "cronologia",
+      "unit": 17,
+      "char_start": 575,
+      "char_end": 640,
+      "sentence": "1954\nVíctor Domingo Silva recibe el Premio Nacional de Literatura"
+     },
+     {
+      "id": "s_5711928edcd8",
+      "tier": "periodo",
+      "predicate": "recibir",
+      "predicate_text": "Recibió",
+      "canonical": "p_d13ac57f4b47",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_6130b34a89cd",
+        "as": "Víctor Domingo Silva"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_76e093bd7d00",
+        "as": "Premio Nacional de Literatura"
+       }
+      ],
+      "time": {
+       "value": "1954",
+       "kind": "year",
+       "start": "1954-01-01",
+       "end": "1954-12-31",
+       "explicit": true
+      },
+      "stem": "Víctor Domingo Silva (1882-1960)",
+      "title": "Víctor Domingo Silva (1882-1960)",
+      "part": "presentacion",
+      "unit": 17,
+      "char_start": 2907,
+      "char_end": 3002,
+      "sentence": "Recibió el Premio Nacional de Literatura en el año 1954 y el Premio Nacional de Teatro en 1959."
+     },
+     {
+      "id": "s_a3f333f4b162",
+      "tier": "periodo",
+      "predicate": "recibir",
+      "predicate_text": "recibe",
+      "canonical": "p_d13ac57f4b47",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_6130b34a89cd",
+        "as": "Víctor Domingo Silva"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_76e093bd7d00",
+        "as": "Premio Nacional de Literatura"
+       }
+      ],
+      "time": {
+       "value": "1954",
+       "kind": "year",
+       "start": "1954-01-01",
+       "end": "1954-12-31",
+       "explicit": true
+      },
+      "stem": "Víctor Domingo Silva (1882-1960)",
+      "title": "Víctor Domingo Silva (1882-1960)",
+      "part": "cronologia",
+      "unit": 28,
+      "char_start": 638,
+      "char_end": 703,
+      "sentence": "1954\nVíctor Domingo Silva recibe el Premio Nacional de Literatura"
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_6ecf5daf6b75",
+      "tier": "periodo",
+      "predicate": "obtener",
+      "predicate_text": "obteniendo",
+      "canonical": "p_d13ac57f4b47",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_2d36298b7854",
+        "as": "Francisco Antonio Encina"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_76e093bd7d00",
+        "as": "Premio Nacional de Literatura"
+       }
+      ],
+      "time": {
+       "value": "1955",
+       "kind": "year",
+       "start": "1955-01-01",
+       "end": "1955-12-31",
+       "explicit": true
+      },
+      "stem": "Francisco Encina Armanet (1874-1965)",
+      "title": "Francisco Encina Armanet (1874-1965)",
+      "part": "presentacion",
+      "unit": 1,
+      "char_start": 94,
+      "char_end": 255,
+      "sentence": "Calificado de falsificador y plagiario, su monumental Historia de Chile se constituyó en un éxito de ventas, obteniendo el Premio Nacional de Literatura en 1955."
+     },
+     {
+      "id": "s_78a96760e2e6",
+      "tier": "periodo",
+      "predicate": "obtener",
+      "predicate_text": "obtiene",
+      "canonical": "p_d13ac57f4b47",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_2d36298b7854",
+        "as": "Francisco Antonio Encina"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_76e093bd7d00",
+        "as": "Premio Nacional de Literatura"
+       }
+      ],
+      "time": {
+       "value": "1955",
+       "kind": "year",
+       "start": "1955-01-01",
+       "end": "1955-12-31",
+       "explicit": true
+      },
+      "stem": "Francisco Encina Armanet (1874-1965)",
+      "title": "Francisco Encina Armanet (1874-1965)",
+      "part": "cronologia",
+      "unit": 31,
+      "char_start": 793,
+      "char_end": 863,
+      "sentence": "1955\nFrancisco Antonio Encina obtiene el Premio Nacional de Literatura"
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_977552ce2afa",
+      "tier": "periodo",
+      "predicate": "galardonar",
+      "predicate_text": "fue galardonado con el Premio Nacional de Literatura",
+      "canonical": "p_e61cc93c729e",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_2d36298b7854",
+        "as": "Francisco Antonio Encina"
+       },
+       {
+        "role": "con",
+        "entity": "e_76e093bd7d00",
+        "as": "Premio Nacional de Literatura"
+       }
+      ],
+      "time": {
+       "value": "1955",
+       "kind": "year",
+       "start": "1955-01-01",
+       "end": "1955-12-31",
+       "explicit": true
+      },
+      "stem": "Francisco Encina Armanet (1874-1965)",
+      "title": "Francisco Encina Armanet (1874-1965)",
+      "part": "presentacion",
+      "unit": 14,
+      "char_start": 2200,
+      "char_end": 2288,
+      "sentence": "El éxito final vino en 1955 cuando fue galardonado con el Premio Nacional de Literatura."
+     },
+     {
+      "id": "s_d7c348bff009",
+      "tier": "periodo",
+      "predicate": "galardonar",
+      "predicate_text": "fue galardonado",
+      "canonical": "p_e61cc93c729e",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_2d36298b7854",
+        "as": "Francisco Antonio Encina"
+       },
+       {
+        "role": "con",
+        "entity": "e_76e093bd7d00",
+        "as": "Premio Nacional de Literatura"
+       }
+      ],
+      "time": {
+       "value": "1955",
+       "kind": "year",
+       "start": "1955-01-01",
+       "end": "1955-12-31",
+       "explicit": true
+      },
+      "stem": "Premio Nacional de Historia",
+      "title": "Premio Nacional de Historia",
+      "part": "presentacion",
+      "unit": 2,
+      "char_start": 422,
+      "char_end": 707,
+      "sentence": "Desde que en 1942 se creó el Premio Nacional de Literatura, al que luego se agregaron los de Arte, Periodismo y Ciencia, los historiadores habían quedado marginados del reconocimiento oficial, a excepción de Francisco Antonio Encina, quien fue galardonado en 1955 con el de Literatura."
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_e4d22a5a3b05",
+      "tier": "periodo",
+      "predicate": "otorgar",
+      "predicate_text": "decidió otorgarle",
+      "canonical": "p_10a906fe81e5",
+      "args": [
+       {
+        "role": "sujeto",
+        "literal": "un jurado"
+       },
+       {
+        "role": "por",
+        "entity": "e_41a1870e6461",
+        "as": "Eduardo Barrios"
+       },
+       {
+        "role": "por",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_76e093bd7d00",
+        "as": "Premio Nacional de Literatura"
+       },
+       {
+        "role": "a",
+        "entity": "e_d12a06068790",
+        "as": "Maximiliano Jara Troncoso"
+       }
+      ],
+      "time": {
+       "value": "1956",
+       "kind": "year",
+       "start": "1956-01-01",
+       "end": "1956-12-31",
+       "explicit": true
+      },
+      "stem": "Max Jara (1886-1965)",
+      "title": "Max Jara (1886-1965)",
+      "part": "presentacion",
+      "unit": 17,
+      "char_start": 2922,
+      "char_end": 3121,
+      "sentence": "En 1916 su labor poética fue recogida en la antología Selva lírica; y en 1956, un jurado compuesto por Eduardo Barrios y Pablo Neruda, entre otros, decidió otorgarle el Premio Nacional de Literatura."
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_9ed500954ad7",
+      "tier": "periodo",
+      "predicate": "recibir",
+      "predicate_text": "recibe",
+      "canonical": "p_d13ac57f4b47",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_d12a06068790",
+        "as": "Maximiliano Jara Troncoso"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_76e093bd7d00",
+        "as": "Premio Nacional de Literatura"
+       }
+      ],
+      "time": {
+       "value": "1956",
+       "kind": "year",
+       "start": "1956-01-01",
+       "end": "1956-12-31",
+       "explicit": true
+      },
+      "stem": "Max Jara (1886-1965)",
+      "title": "Max Jara (1886-1965)",
+      "part": "cronologia",
+      "unit": 27,
+      "char_start": 819,
+      "char_end": 872,
+      "sentence": "1956\nMax Jara recibe el Premio Nacional de Literatura"
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_49f3e08610ea",
+      "tier": "periodo",
+      "predicate": "recibir",
+      "predicate_text": "Recibió",
+      "canonical": "p_d13ac57f4b47",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_6002c1475940",
+        "as": "Manuel Rojas Sepúlveda"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_76e093bd7d00",
+        "as": "Premio Nacional de Literatura"
+       }
+      ],
+      "time": {
+       "value": "1957",
+       "kind": "year",
+       "start": "1957-01-01",
+       "end": "1957-12-31",
+       "explicit": true
+      },
+      "stem": "Manuel Rojas (1896-1973)",
+      "title": "Manuel Rojas (1896-1973)",
+      "part": "presentacion",
+      "unit": 13,
+      "char_start": 3157,
+      "char_end": 3206,
+      "sentence": "Recibió el Premio Nacional de Literatura en 1957."
+     },
+     {
+      "id": "s_07c4b87f73a2",
+      "tier": "periodo",
+      "predicate": "recibir",
+      "predicate_text": "recibe",
+      "canonical": "p_d13ac57f4b47",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_6002c1475940",
+        "as": "Manuel Rojas Sepúlveda"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_76e093bd7d00",
+        "as": "Premio Nacional de Literatura"
+       }
+      ],
+      "time": {
+       "value": "1957",
+       "kind": "year",
+       "start": "1957-01-01",
+       "end": "1957-12-31",
+       "explicit": true
+      },
+      "stem": "Manuel Rojas (1896-1973)",
+      "title": "Manuel Rojas (1896-1973)",
+      "part": "cronologia",
+      "unit": 25,
+      "char_start": 1484,
+      "char_end": 1541,
+      "sentence": "1957\nManuel Rojas recibe el Premio Nacional de Literatura"
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_750b4b3b21a2",
+      "tier": "periodo",
+      "predicate": "otorgar",
+      "predicate_text": "se le otorgó",
+      "canonical": "p_10a906fe81e5",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_76e093bd7d00",
+        "as": "Premio Nacional de Literatura"
+       },
+       {
+        "role": "a",
+        "entity": "e_8458ce52ddb6",
+        "as": "Diego Dublé Urrutia"
+       }
+      ],
+      "time": {
+       "value": "1958",
+       "kind": "year",
+       "start": "1958-01-01",
+       "end": "1958-12-31",
+       "explicit": true
+      },
+      "stem": "Diego Dublé Urrutia (1877-1967)",
+      "title": "Diego Dublé Urrutia (1877-1967)",
+      "part": "presentacion",
+      "unit": 26,
+      "char_start": 3324,
+      "char_end": 3407,
+      "sentence": "Por su destacada trayectoria en 1958 se le otorgó el Premio Nacional de Literatura."
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_20aac65aec2c",
+      "tier": "periodo",
+      "predicate": "recibir",
+      "predicate_text": "recibe",
+      "canonical": "p_d13ac57f4b47",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_8458ce52ddb6",
+        "as": "Diego Dublé Urrutia"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_76e093bd7d00",
+        "as": "Premio Nacional de Literatura"
+       }
+      ],
+      "time": {
+       "value": "1958",
+       "kind": "year",
+       "start": "1958-01-01",
+       "end": "1958-12-31",
+       "explicit": true
+      },
+      "stem": "Diego Dublé Urrutia (1877-1967)",
+      "title": "Diego Dublé Urrutia (1877-1967)",
+      "part": "cronologia",
+      "unit": 37,
+      "char_start": 634,
+      "char_end": 698,
+      "sentence": "1958\nDiego Dublé Urrutia recibe el Premio Nacional de Literatura"
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_6432c0a3b02b",
+      "tier": "periodo",
+      "predicate": "galardonar",
+      "predicate_text": "fue galardonada",
+      "canonical": "p_e61cc93c729e",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_561dc3257d3e",
+        "as": "Hernán Díaz Arrieta"
+       },
+       {
+        "role": "con",
+        "entity": "e_76e093bd7d00",
+        "as": "Premio Nacional de Literatura"
+       }
+      ],
+      "time": {
+       "value": "1959",
+       "kind": "year",
+       "start": "1959-01-01",
+       "end": "1959-12-31",
+       "explicit": true
+      },
+      "stem": "Hernán Díaz Arrieta (Alone) (1891-1984)",
+      "title": "Hernán Díaz Arrieta (Alone) (1891-1984)",
+      "part": "presentacion",
+      "unit": 8,
+      "char_start": 1697,
+      "char_end": 1795,
+      "sentence": "Su actividad como crítico y prosista fue galardonada en 1959 con el Premio Nacional de Literatura."
+     },
+     {
+      "id": "s_418070bc9ef7",
+      "tier": "periodo",
+      "predicate": "galardonar",
+      "predicate_text": "Es galardonado con",
+      "canonical": "p_e61cc93c729e",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_561dc3257d3e",
+        "as": "Hernán Díaz Arrieta"
+       },
+       {
+        "role": "con",
+        "entity": "e_76e093bd7d00",
+        "as": "Premio Nacional de Literatura"
+       }
+      ],
+      "time": {
+       "value": "1959",
+       "kind": "year",
+       "start": "1959-01-01",
+       "end": "1959-12-31",
+       "explicit": true
+      },
+      "stem": "Hernán Díaz Arrieta (Alone) (1891-1984)",
+      "title": "Hernán Díaz Arrieta (Alone) (1891-1984)",
+      "part": "cronologia",
+      "unit": 22,
+      "char_start": 749,
+      "char_end": 805,
+      "sentence": "1959\nEs galardonado con el Premio Nacional de Literatura"
+     }
+    ]
+   },
+   {
+    "n": 16,
+    "own": false,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_a0088fe74687",
+      "tier": "periodo",
+      "predicate": "conminar a renunciar",
+      "predicate_text": "conminara a renunciar",
+      "canonical": "p_9975cabdb76b",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_db16096bcda0",
+        "as": "José Santos González Vera"
+       },
+       {
+        "role": "a",
+        "entity": "e_76e093bd7d00",
+        "as": "Premio Nacional de Literatura"
+       }
+      ],
+      "time": {
+       "value": "1950",
+       "kind": "year",
+       "start": "1950-01-01",
+       "end": "1950-12-31",
+       "explicit": false
+      },
+      "stem": "José Santos González Vera (1897-1970)",
+      "title": "José Santos González Vera (1897-1970)",
+      "part": "presentacion",
+      "unit": 2,
+      "char_start": 156,
+      "char_end": 351,
+      "sentence": "En ese momento, la designación del premio suscitó una controversia: algunos escritores consideraron que su obra era intrascendente y no faltó quien lo conminara a renunciar a este reconocimiento."
+     }
+    ]
+   },
+   {
+    "n": 17,
+    "own": false,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_f36c1a0f6ba2",
+      "tier": "periodo",
+      "predicate": "suscitar",
+      "predicate_text": "suscitó",
+      "canonical": "p_0ff9c1b950df",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_76e093bd7d00",
+        "as": "Premio Nacional de Literatura"
+       },
+       {
+        "role": "objeto",
+        "literal": "una controversia"
+       }
+      ],
+      "time": {
+       "value": "1950",
+       "kind": "year",
+       "start": "1950-01-01",
+       "end": "1950-12-31",
+       "explicit": false
+      },
+      "stem": "José Santos González Vera (1897-1970)",
+      "title": "José Santos González Vera (1897-1970)",
+      "part": "presentacion",
+      "unit": 2,
+      "char_start": 156,
+      "char_end": 351,
+      "sentence": "En ese momento, la designación del premio suscitó una controversia: algunos escritores consideraron que su obra era intrascendente y no faltó quien lo conminara a renunciar a este reconocimiento."
+     }
+    ]
+   },
+   {
+    "n": 18,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_1a22acf2b868",
+      "tier": "periodo",
+      "predicate": "tener sus orígenes",
+      "predicate_text": "tuvo sus orígenes",
+      "canonical": "p_e7eb0f6673ba",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_76e093bd7d00",
+        "as": "Premio Nacional de Literatura"
+       },
+       {
+        "role": "en",
+        "entity": "e_281f2518ee50",
+        "as": "Sociedad de Escritores"
+       }
+      ],
+      "time": {
+       "value": "1940/..",
+       "kind": "period",
+       "start": "1940-01-01",
+       "end": null,
+       "explicit": false
+      },
+      "stem": "Premio Nacional de Literatura",
+      "title": "Premio Nacional de Literatura",
+      "part": "presentacion",
+      "unit": 0,
+      "char_start": 0,
+      "char_end": 170,
+      "sentence": "El Premio Nacional de Literatura tuvo sus orígenes en la preocupación nacida en la Sociedad de Escritores por la orfandad social en la que vivían los escritores chilenos."
+     }
+    ]
+   },
+   {
+    "n": 19,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_6d9f363640d5",
+      "tier": "periodo",
+      "predicate": "ser",
+      "predicate_text": "han sido",
+      "canonical": "p_605d3374e661",
+      "args": [
+       {
+        "role": "de",
+        "entity": "e_281f2518ee50",
+        "as": "Sociedad de Escritores de Chile"
+       },
+       {
+        "role": "atributo",
+        "literal": "destacados escritores"
+       },
+       {
+        "role": "atributo",
+        "entity": "e_76e093bd7d00",
+        "as": "Premio Nacional de Literatura"
+       }
+      ],
+      "time": {
+       "value": "1931/..",
+       "kind": "period",
+       "start": "1931-01-01",
+       "end": null,
+       "explicit": false
+      },
+      "stem": "Sociedad de Escritores de Chile",
+      "title": "Sociedad de Escritores de Chile",
+      "part": "presentacion",
+      "unit": 4,
+      "char_start": 933,
+      "char_end": 1205,
+      "sentence": "Desde su fundación los presidentes de la SECH han sido, en su mayoría, destacados escritores y Premios Nacionales de Literatura, cuya presencia y trabajo ha enaltecido la imagen de la institución, que ha desarrollado una constante labor en la edición de libros y revistas."
+     }
+    ]
+   },
+   {
+    "n": 20,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_8912ba756de1",
+      "tier": "periodo",
+      "predicate": "no conceder",
+      "predicate_text": "nunca le fue concedido",
+      "canonical": "p_a0f84cb186be",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_76e093bd7d00",
+        "as": "Premio Nacional de Literatura"
+       },
+       {
+        "role": "a",
+        "entity": "e_e445d4da5e8a",
+        "as": "Alberto Romero"
+       }
+      ],
+      "time": {
+       "value": "1942/1981",
+       "kind": "period",
+       "start": "1942-01-01",
+       "end": "1981-12-31",
+       "explicit": false
+      },
+      "stem": "Alberto Romero (1896-1981)",
+      "title": "Alberto Romero (1896-1981)",
+      "part": "presentacion",
+      "unit": 12,
+      "char_start": 2067,
+      "char_end": 2171,
+      "sentence": "Paradójicamente, el premio nunca le fue concedido, a pesar de haber sido uno de sus primeros candidatos."
+     }
+    ]
+   },
+   {
+    "n": 21,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_fcd18bf5c41e",
+      "tier": "periodo",
+      "predicate": "no obtener",
+      "predicate_text": "sin haber obtenido",
+      "canonical": "p_76655050f2d0",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_68fc1f49b5c4",
+        "as": "María Luisa Bombal"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_76e093bd7d00",
+        "as": "Premio Nacional de Literatura"
+       }
+      ],
+      "time": {
+       "value": "1910/1980",
+       "kind": "period",
+       "start": "1910-01-01",
+       "end": "1980-12-31",
+       "explicit": false
+      },
+      "stem": "María Luisa Bombal (1910-1980)",
+      "title": "María Luisa Bombal (1910-1980)",
+      "part": "presentacion",
+      "unit": 15,
+      "char_start": 2323,
+      "char_end": 2522,
+      "sentence": "En Chile, las penas y el alcohol debilitaron su salud; murió el 6 de mayo de 1980, en completa soledad, en una sala común de un hospital público y sin haber obtenido el Premio Nacional de Literatura."
+     }
+    ]
+   },
+   {
+    "n": 22,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_f2ab7f6c31fc",
+      "tier": "periodo",
+      "predicate": "postular",
+      "predicate_text": "fue postulado",
+      "canonical": "p_0c52500c9291",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_f3de8e131e38",
+        "as": "Daniel Belmar"
+       },
+       {
+        "role": "para",
+        "entity": "e_76e093bd7d00",
+        "as": "Premio Nacional de Literatura"
+       }
+      ],
+      "time": {
+       "value": "1906/1991",
+       "kind": "period",
+       "start": "1906-01-01",
+       "end": "1991-12-31",
+       "explicit": false
+      },
+      "stem": "Daniel Belmar (1906-1991)",
+      "title": "Daniel Belmar (1906-1991)",
+      "part": "presentacion",
+      "unit": 22,
+      "char_start": 2855,
+      "char_end": 2934,
+      "sentence": "Daniel Belmar fue postulado varias veces para el Premio Nacional de Literatura."
+     }
+    ]
+   }
+  ],
+  "entities": {
+   "e_db16096bcda0": {
+    "name": "José Santos González Vera",
+    "type": "PERSON"
+   },
+   "e_76e093bd7d00": {
+    "name": "Premio Nacional de Literatura",
+    "type": "OTHER"
+   },
+   "e_0aaf67b5ace7": {
+    "name": "Gabriela Mistral",
+    "type": "PERSON"
+   },
+   "e_65051a2c090a": {
+    "name": "Chile",
+    "type": "PLACE"
+   },
+   "e_efba7a0ac184": {
+    "name": "Fernando Santiván",
+    "type": "PERSON"
+   },
+   "e_3367232c7064": {
+    "name": "Daniel de la Vega",
+    "type": "PERSON"
+   },
+   "e_6130b34a89cd": {
+    "name": "Víctor Domingo Silva",
+    "type": "PERSON"
+   },
+   "e_2d36298b7854": {
+    "name": "Francisco Antonio Encina",
+    "type": "PERSON"
+   },
+   "e_41a1870e6461": {
+    "name": "Eduardo Barrios",
+    "type": "PERSON"
+   },
+   "e_c6f79bb3d074": {
+    "name": "Pablo Neruda",
+    "type": "PERSON"
+   },
+   "e_d12a06068790": {
+    "name": "Max Jara",
+    "type": "PERSON"
+   },
+   "e_6002c1475940": {
+    "name": "Manuel Rojas",
+    "type": "PERSON"
+   },
+   "e_8458ce52ddb6": {
+    "name": "Diego Dublé Urrutia",
+    "type": "PERSON"
+   },
+   "e_561dc3257d3e": {
+    "name": "Alone",
+    "type": "PERSON"
+   },
+   "e_281f2518ee50": {
+    "name": "Sociedad de Escritores de Chile",
+    "type": "ORG"
+   },
+   "e_e445d4da5e8a": {
+    "name": "Alberto Romero",
+    "type": "PERSON"
+   },
+   "e_68fc1f49b5c4": {
+    "name": "María Luisa Bombal",
+    "type": "PERSON"
+   },
+   "e_f3de8e131e38": {
+    "name": "Daniel Belmar",
+    "type": "PERSON"
+   }
+  },
+  "focal": [
+   "e_76e093bd7d00"
+  ],
+  "queries": [
+   {
+    "label": "C1",
+    "ownLevel": 0,
+    "read": 22,
+    "ownRows": 15,
+    "levels": [
+     {
+      "name": "como se planteó",
+      "title": "Premio Nacional de Literatura · «recibir» o «otorgar» o «ganar» o «reconocer» o «galardonar» o «distinguir» … · con persona · 1950–1959",
+      "url": "e=e_76e093bd7d00&desde=1950&hasta=1959&p=p_d13ac57f4b47&p=p_10a906fe81e5&p=p_4863fcc050b4&p=p_72bca990e9f9&p=p_e61cc93c729e&p=p_a1611eb790b2&p=p_5760f54a3000&p=p_27985a7d0ec8&p=p_75cf764a25d2&tipo=PERSON",
+      "total": 25,
+      "minisites": 13
+     },
+     {
+      "name": "todo lo de estas entidades",
+      "title": "Premio Nacional de Literatura · 1950–1959",
+      "url": "e=e_76e093bd7d00&desde=1950&hasta=1959",
+      "total": 32,
+      "minisites": 18
+     }
+    ]
+   }
+  ],
+  "bridges": [],
+  "linked": [
+   {
+    "mention": "Premio Nacional de Literatura",
+    "how": "nombre",
+    "candidates": [
+     {
+      "key": "e_76e093bd7d00",
+      "name": "Premio Nacional de Literatura",
+      "type": "OTHER",
+      "statements": 196,
+      "minisites": 80,
+      "years": [
+       1906,
+       2026
+      ],
+      "description": "Distinción chilena otorgada a Víctor Domingo Silva, Salvador Reyes, Sady Zañartu y Braulio Arenas, entre otros.",
+      "chosen": true
+     },
+     {
+      "key": "e_5b958e337d46",
+      "name": "Premio Nacional de Literatura y Periodismo",
+      "type": "OTHER",
+      "statements": 1,
+      "minisites": 1,
+      "years": null,
+      "description": "",
+      "chosen": false
+     },
+     {
+      "key": "e_4b6368606a0a",
+      "name": "Escritores chilenos laureados con el premio nacional de literatura",
+      "type": "WORK",
+      "statements": 1,
+      "minisites": 1,
+      "years": [
+       1979,
+       1979
+      ],
+      "description": "Obra de Merino Reyes publicada en 1979.",
+      "chosen": false
+     }
+    ]
+   }
+  ],
+  "missing": [],
+  "read": {
+   "ambito": "grafo",
+   "menciones": [
+    "Premio Nacional de Literatura"
+   ],
+   "desde": 1950,
+   "hasta": 1959,
+   "tipo": "lista"
+  },
+  "stats": {
+   "seconds": 3.31,
+   "cost": 0.000187,
+   "readRows": 22,
+   "cited": 17,
+   "dropped": 0,
+   "flagged": 0,
+   "calls": [
+    {
+     "step": "leer",
+     "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+     "prompt_tokens": 749,
+     "completion_tokens": 44,
+     "cached_tokens": 640,
+     "reasoning_tokens": 0,
+     "cost": 2.5499599999999996e-05,
+     "seconds": 0.61,
+     "finish": "stop"
+    },
+    {
+     "step": "consultar",
+     "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+     "prompt_tokens": 1804,
+     "completion_tokens": 130,
+     "cached_tokens": 1792,
+     "reasoning_tokens": 0,
+     "cost": 4.4664480000000004e-05,
+     "seconds": 1.2,
+     "finish": "stop"
+    },
+    {
+     "step": "responder",
+     "model": "zai-org/GLM-5.3-Flash",
+     "prompt_tokens": 2354,
+     "completion_tokens": 206,
+     "cached_tokens": 2176,
+     "reasoning_tokens": 0,
+     "cost": 0.000116988,
+     "seconds": 1.49,
+     "finish": "stop"
+    }
+   ]
+  }
+ },
+ "trace": {
+  "steps": [
+   {
+    "round": 1,
+    "plan": {
+     "consultas": [
+      {
+       "entidades": [
+        {
+         "id": "E1",
+         "rol": null
+        }
+       ],
+       "modo": "todas",
+       "predicados": [
+        "recibir",
+        "otorgar",
+        "galardonar",
+        "reconocer",
+        "distinguir",
+        "ser recompensado",
+        "ganar"
+       ],
+       "desde": 1950,
+       "hasta": 1959,
+       "palabras": "",
+       "tipo_participante": "PERSON"
+      }
+     ],
+     "ver_antes": false
+    }
+   }
+  ],
+  "unknown_words": [
+   "conmino"
+  ],
+  "calls": [
+   {
+    "step": "leer",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "sent": "¿Quiénes recibieron el Premio Nacional de Literatura en la década de 1950?",
+    "got": "{\"ambito\": \"grafo\", \"menciones\": [\"Premio Nacional de Literatura\"], \"desde\": 1950, \"hasta\": 1959, \"tipo\": \"lista\"}"
+   },
+   {
+    "step": "consultar",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "sent": "Pregunta: «¿Quiénes recibieron el Premio Nacional de Literatura en la década de 1950?»\nLeído de la pregunta: tipo «lista»; período: 1950–1959.\n\nEntidades del grafo para «Premio Nacional de Literatura»:\n[E1] Premio Nacional de Literatura · otro · 196 afirmaciones en 80 minisitios · 1906–2026 · «Distinción chilena otorgada a Víctor Domingo Silva, Salvador Reyes, Sady Zañartu y Braulio Arenas, entre otros.»\n     perfil: objeto (133): recibir 88, otorgar 25, fundar 5, instaurar 2, ampliar, celebrar, comenzar a ser entregado, concretar, disponer otorgar, ganar, institucionalizar, intentar establecer, no conceder, no obtener, oficializar, poder declarar desierto, promulgar; con (32): galardonar 20, reconocer 8, distinguir 3, ser recompensado; de (9): hacerse merecedor 3, dejar constancia de la institucionalización, donar el dinero, gestionar la creación, impulsar la implementación, perder el derecho a participar, y 1 más; sujeto (9): provocar 2, consistir, constar, corresponder, esperar, y 3 más; a (7): ser candidato 2, obligar a dimitir, postular, presentar, proponer, y 1 más; para (2): postular 2; atributo (2): ser 2; como (1): integrar; para crear (1): ordenar elaborar un proyecto de ley\n     aparece con: Augusto D'Halmar 6, ley número 7368 5, Óscar Hahn 5, Manuel Silva Acevedo 4, Francisco Antonio Encina 4, Isabel Allende 4, Enrique Campos Menéndez 4, José Miguel Varas 4\n[E2] Premio Nacional de Literatura y Periodismo · otro · 1 afirmaciones en 1 minisitios\n     perfil: atributo (1): ser\n     aparece con: Joaquín Edwards Bello 1\n[E3] Escritores chilenos laureados con el premio nacional de literatura · obra · 1 afirmaciones en 1 minisitios · 1979–1979 · «Obra de Merino Reyes publicada en 1979.»",
+    "got": "{\n  \"consultas\": [\n    {\n      \"entidades\": [{\"id\": \"E1\", \"rol\": null}],\n      \"modo\": \"todas\",\n      \"predicados\": [\"recibir\", \"otorgar\", \"galardonar\", \"reconocer\", \"distinguir\", \"ser recompensado\", \"ganar\"],\n      \"desde\": 1950,\n      \"hasta\": 1959,\n      \"palabras\": \"\",\n      \"tipo_participante\": \"PERSON\"\n    }\n  ],\n  \"ver_antes\": false\n}"
+   },
+   {
+    "step": "responder",
+    "model": "zai-org/GLM-5.3-Flash",
+    "sent": "Pregunta: «¿Quiénes recibieron el Premio Nacional de Literatura en la década de 1950?»\n\n[C1] Consulta 1: Premio Nacional de Literatura · «recibir» o «otorgar» o «ganar» o «reconocer» o «galardonar» o «distinguir» … · con persona · 1950–1959. La base de datos cuenta 25 afirmaciones de 13 minisitios, entre 1950 y 1959.\nEn ellas participan, en cualquier rol y además de lo consultado, estas entidades distintas: 12 personas, 1 lugares (no todas son lo que se pregunta). Las más frecuentes, con su número de afirmaciones: Francisco Antonio Encina (4), Gabriela Mistral (3), Víctor Domingo Silva (3), José Santos González Vera (3), Daniel de la Vega (2), Alone (2), Manuel Rojas (2), Chile (2), Diego Dublé Urrutia (2), Max Jara (2), Fernando Santiván (2), Eduardo Barrios (1), Pablo Neruda (1).\n[1] galardonar {objeto: José Santos González Vera, con: Premio Nacional de Literatura}, 1950 — «José Santos González Vera (1897-1970)»\n[2] recibir {sujeto: José Santos González Vera, objeto: Premio Nacional de Literatura}, 1950 ×2 — «José Santos González Vera (1897-1970)»\n[3] otorgar {objeto: Premio Nacional de Literatura, a: Gabriela Mistral, en: Chile}, 1951 ×2 — «Gabriela Mistral (1889-1957)»\n[4] entregar {objeto: Premio Nacional de Literatura, a: Gabriela Mistral}, 1951 — «Marcela Paz (1902-1985)»\n[5] recibir {sujeto: Fernando Santiván, objeto: Premio Nacional de Literatura}, 1952 ×2 — «Fernando Santiván (1886-1973)»\n[6] obtener {sujeto: Daniel de la Vega, objeto: Premio Nacional de Literatura}, 1953 ×2 — «Daniel de la Vega (1892-1971)»\n[7] recibir {sujeto: Víctor Domingo Silva, objeto: Premio Nacional de Literatura}, 1954 ×3 — «Escritores del Norte» · «Víctor Domingo Silva (1882-1960)»\n[8] obtener {sujeto: Francisco Antonio Encina, objeto: Premio Nacional de Literatura}, 1955 ×2 — «Francisco Encina Armanet (1874-1965)»\n[9] galardonar {objeto: Francisco Antonio Encina, con: Premio Nacional de Literatura}, 1955 ×2 — «Francisco Encina Armanet (1874-1965)» · «Premio Nacional de Historia»\n[10] otorgar {sujeto: «un jurado», por: Eduardo Barrios, por: Pablo Neruda, objeto: Premio Nacional de Literatura, a: Max Jara}, 1956 — «Max Jara (1886-1965)»\n[11] recibir {sujeto: Max Jara, objeto: Premio Nacional de Literatura}, 1956 — «Max Jara (1886-1965)»\n[12] recibir {sujeto: Manuel Rojas, objeto: Premio Nacional de Literatura}, 1957 ×2 — «Manuel Rojas (1896-1973)»\n[13] otorgar {objeto: Premio Nacional de Literatura, a: Diego Dublé Urrutia}, 1958 — «Diego Dublé Urrutia (1877-1967)»\n[14] recibir {sujeto: Diego Dublé Urrutia, objeto: Premio Nacional de Literatura}, 1958 — «Diego Dublé Urrutia (1877-1967)»\n[15] galardonar {objeto: Alone, con: Premio Nacional de Literatura}, 1959 ×2 — «Hernán Díaz Arrieta (Alone) (1891-1984)»\nOtras afirmaciones de las mismas entidades, como contexto (7 de 32):\n[16] conminar a renunciar {objeto: José Santos González Vera, a: Premio Nacional de Literatura}, 1950 — «José Santos González Vera (1897-1970)»\n[17] suscitar {sujeto: Premio Nacional de Literatura, objeto: «una controversia»}, 1950 — «José Santos González Vera (1897-1970)»\n[18] tener sus orígenes {sujeto: Premio Nacional de Literatura, en: Sociedad de Escritores de Chile}, desde 1940 — «Premio Nacional de Literatura»\n[19] ser {de: Sociedad de Escritores de Chile, atributo: «destacados escritores», atributo: Premio Nacional de Literatura}, desde 1931 — «Sociedad de Escritores de Chile»\n[20] no conceder {objeto: Premio Nacional de Literatura, a: Alberto Romero}, 1942–1981 — «Alberto Romero (1896-1981)»\n[21] no obtener {sujeto: María Luisa Bombal, objeto: Premio Nacional de Literatura}, 1910–1980 — «María Luisa Bombal (1910-1980)»\n[22] postular {objeto: Daniel Belmar, para: Premio Nacional de Literatura}, 1906–1991 — «Daniel Belmar (1906-1991)»",
+    "got": "{\"respuesta\": \"En la década de 1950 recibieron el Premio Nacional de Literatura: José Santos González Vera en 1950 [1][2]; Gabriela Mistral en 1951, en Chile [3][4]; Fernando Santiván en 1952 [5]; Daniel de la Vega en 1953 [6]; Víctor Domingo Silva en 1954 [7]; Francisco Antonio Encina en 1955 [8][9]; Max Jara en 1956, otorgado por un jurado que incluyó a Eduardo Barrios y Pablo Neruda [10][11]; Manuel Rojas en 1957 [12]; Diego Dublé Urrutia en 1958 [13][14]; y Alone en 1959 [15]. El premio suscitó una controversia en 1950, cuando se conminó a González Vera a renunciar a él [16][17].\", \"en_grafo\": true}"
+   }
+  ],
+  "setup": "2026-11-30|deepseek-ai/DeepSeek-V4.1-Flash-1017|deepseek-ai/DeepSeek-V4.1-Flash-1017|zai-org/GLM-5.3-Flash"
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "id": "naive-1",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "Salvador Allende fue médico, socialista y masón [4], nacido en Santiago en 1908 en el seno de una familia de la alta clase media de Valparaíso [2][3]. Se tituló de médico cirujano en la Universidad de Chile en 1932 y se dedicó a la medicina social [7][8][10]. Participó en la fundación del Partido Socialista en 1933 y fue su primer secretario regional [11][12]. Fue diputado por Valparaíso y Quillota en 1937 [14] y ministro de Salubridad, Previsión y Asistencia Social en el gobierno de Pedro Aguirre Cerda en 1939 [16]. Fue senador entre 1945 y 1970 [20][22] y candidato a Presidente de la República en 1952, 1958 y 1964 [23][28][31]. En 1970, por la Unidad Popular, obtuvo la primera mayoría relativa con el 36% de los votos y fue ratificado por el Congreso como Presidente de la República [43][45][46]. Así se convirtió en el primer mandatario socialista elegido democráticamente en el mundo [64]. Gobernó entre 1970 y 1973 intentando transitar al socialismo por la vía democrática [85][88]. El 11 de septiembre de 1973 un golpe de Estado lo derrocó; resistió en La Moneda y se suicidó ese mismo día [104][106][108][109].",
+ "sentences": [
+  {
+   "text": "Salvador Allende fue médico, socialista y masón [4], nacido en Santiago en 1908 en el seno de una familia de la alta clase media de Valparaíso [2][3].",
+   "cites": [
+    4,
+    2,
+    3
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Se tituló de médico cirujano en la Universidad de Chile en 1932 y se dedicó a la medicina social [7][8][10].",
+   "cites": [
+    7,
+    8,
+    10
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Participó en la fundación del Partido Socialista en 1933 y fue su primer secretario regional [11][12].",
+   "cites": [
+    11,
+    12
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Fue diputado por Valparaíso y Quillota en 1937 [14] y ministro de Salubridad, Previsión y Asistencia Social en el gobierno de Pedro Aguirre Cerda en 1939 [16].",
+   "cites": [
+    14,
+    16
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Fue senador entre 1945 y 1970 [20][22] y candidato a Presidente de la República en 1952, 1958 y 1964 [23][28][31].",
+   "cites": [
+    20,
+    22,
+    23,
+    28,
+    31
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1970, por la Unidad Popular, obtuvo la primera mayoría relativa con el 36% de los votos y fue ratificado por el Congreso como Presidente de la República [43][45][46].",
+   "cites": [
+    43,
+    45,
+    46
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Así se convirtió en el primer mandatario socialista elegido democráticamente en el mundo [64].",
+   "cites": [
+    64
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Gobernó entre 1970 y 1973 intentando transitar al socialismo por la vía democrática [85][88].",
+   "cites": [
+    85,
+    88
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "El 11 de septiembre de 1973 un golpe de Estado lo derrocó; resistió en La Moneda y se suicidó ese mismo día [104][106][108][109].",
+   "cites": [
+    104,
+    106,
+    108,
+    109
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 120,
+  "cited": 25,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 10.21,
+ "cost": 0.0049987124999999995,
+ "calls": 1,
+ "tokens_in": 7741,
+ "tokens_out": 358,
+ "reasoning": 0
+}

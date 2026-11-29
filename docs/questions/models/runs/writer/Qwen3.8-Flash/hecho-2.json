@@ -1,0 +1,63 @@
+{
+ "id": "hecho-2",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "La Universidad de Chile fue creada por la Ley Orgánica el 19 de noviembre de 1842 [5][6][8]. Otras fuentes sitúan su creación o fundación en 1842 [7] o en el siglo XIX [1][2]. La institución comenzó a funcionar en 1843 [13][14], año en que también se registra su inauguración [10] y fundación [9]. Andrés Bello figura como fundador en el siglo XIX [1], y el gobierno de Manuel Bulnes la fundó junto a la Escuela de Artes y Oficios entre 1841 y 1851 [4].",
+ "sentences": [
+  {
+   "text": "La Universidad de Chile fue creada por la Ley Orgánica el 19 de noviembre de 1842 [5][6][8].",
+   "cites": [
+    5,
+    6,
+    8
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Otras fuentes sitúan su creación o fundación en 1842 [7] o en el siglo XIX [1][2].",
+   "cites": [
+    7,
+    1,
+    2
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "La institución comenzó a funcionar en 1843 [13][14], año en que también se registra su inauguración [10] y fundación [9].",
+   "cites": [
+    13,
+    14,
+    10,
+    9
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Andrés Bello figura como fundador en el siglo XIX [1], y el gobierno de Manuel Bulnes la fundó junto a la Escuela de Artes y Oficios entre 1841 y 1851 [4].",
+   "cites": [
+    1,
+    4
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 42,
+  "cited": 11,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 2.71,
+ "cost": 0.00035199939987711994,
+ "calls": 1,
+ "tokens_in": 3467,
+ "tokens_out": 161,
+ "reasoning": 0
+}

@@ -1,0 +1,104 @@
+{
+ "id": "vida-3",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "Pablo Neruda desempeñó diversos cargos diplomáticos. En 1927 fue nombrado cónsul ad honorem y cónsul chileno en Birmania, específicamente en Rangoon [1][2][3][4][5]. Posteriormente, fue nombrado cónsul en Batavia, Java, en 1930 [6], y en Singapur en 1931 [7], llegando a asumir el doble consulado en Java y Singapur [20]. En 1933 asumió como cónsul de Buenos Aires [31] y en 1934 fue nombrado cónsul de Chile en Barcelona [8][9][10][33]. El 3 de febrero de 1935 asumió como cónsul en Madrid [11][34]. En 1939, fue designado por Pedro Aguirre Cerda como cónsul delegado para la inmigración española en París [13][14][15][16][17], cargo desde el cual se hizo cargo de la organización y ejecución del traslado de campos de concentración del sur de Francia [12]. En 1940 fue designado cónsul en México [18], donde asumió como Cónsul general de Chile el 16 de agosto [42]. Finalmente, en 1970 fue designado cónsul en París por el gobierno de Salvador Allende [19] y embajador de Chile ante el gobierno de Francia [27][28].",
+ "sentences": [
+  {
+   "text": "Pablo Neruda desempeñó diversos cargos diplomáticos.",
+   "cites": [],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1927 fue nombrado cónsul ad honorem y cónsul chileno en Birmania, específicamente en Rangoon [1][2][3][4][5].",
+   "cites": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Posteriormente, fue nombrado cónsul en Batavia, Java, en 1930 [6], y en Singapur en 1931 [7], llegando a asumir el doble consulado en Java y Singapur [20].",
+   "cites": [
+    6,
+    7,
+    20
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1933 asumió como cónsul de Buenos Aires [31] y en 1934 fue nombrado cónsul de Chile en Barcelona [8][9][10][33].",
+   "cites": [
+    31,
+    8,
+    9,
+    10,
+    33
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "El 3 de febrero de 1935 asumió como cónsul en Madrid [11][34].",
+   "cites": [
+    11,
+    34
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1939, fue designado por Pedro Aguirre Cerda como cónsul delegado para la inmigración española en París [13][14][15][16][17], cargo desde el cual se hizo cargo de la organización y ejecución del traslado de campos de concentración del sur de Francia [12].",
+   "cites": [
+    13,
+    14,
+    15,
+    16,
+    17,
+    12
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1940 fue designado cónsul en México [18], donde asumió como Cónsul general de Chile el 16 de agosto [42].",
+   "cites": [
+    18,
+    42
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Finalmente, en 1970 fue designado cónsul en París por el gobierno de Salvador Allende [19] y embajador de Chile ante el gobierno de Francia [27][28].",
+   "cites": [
+    19,
+    27,
+    28
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 49,
+  "cited": 26,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 8.18,
+ "cost": 0.0003932500003968,
+ "calls": 1,
+ "tokens_in": 3541,
+ "tokens_out": 336,
+ "reasoning": 0
+}

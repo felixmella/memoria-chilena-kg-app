@@ -1,0 +1,90 @@
+{
+ "id": "naive-1",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "Salvador Allende nació en Santiago el 26 de junio de 1908, en el seno de una familia de la alta clase media de Valparaíso [2][3]. Fue médico cirujano titulado en la Universidad de Chile en 1932, socialista y masón [4][7][8]. Participó en la fundación del Partido Socialista en 1933 y fue su líder [12][63]. Ejerció como diputado, senador y Ministro de Salubridad, Previsión y Asistencia Social [14][16][20]. Se convirtió en el primer mandatario socialista elegido democráticamente en el mundo al ganar las elecciones de 1970 [43][64]. Durante su gobierno (1970-1973) impulsó la nacionalización del cobre y la reforma agraria [72][95]. Murió el 11 de septiembre de 1973 durante el golpe de Estado, tras resistir en La Moneda [106][108].",
+ "sentences": [
+  {
+   "text": "Salvador Allende nació en Santiago el 26 de junio de 1908, en el seno de una familia de la alta clase media de Valparaíso [2][3].",
+   "cites": [
+    2,
+    3
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Fue médico cirujano titulado en la Universidad de Chile en 1932, socialista y masón [4][7][8].",
+   "cites": [
+    4,
+    7,
+    8
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Participó en la fundación del Partido Socialista en 1933 y fue su líder [12][63].",
+   "cites": [
+    12,
+    63
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Ejerció como diputado, senador y Ministro de Salubridad, Previsión y Asistencia Social [14][16][20].",
+   "cites": [
+    14,
+    16,
+    20
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Se convirtió en el primer mandatario socialista elegido democráticamente en el mundo al ganar las elecciones de 1970 [43][64].",
+   "cites": [
+    43,
+    64
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Durante su gobierno (1970-1973) impulsó la nacionalización del cobre y la reforma agraria [72][95].",
+   "cites": [
+    72,
+    95
+   ],
+   "queries": [],
+   "flags": [
+    "año 1973"
+   ]
+  },
+  {
+   "text": "Murió el 11 de septiembre de 1973 durante el golpe de Estado, tras resistir en La Moneda [106][108].",
+   "cites": [
+    106,
+    108
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 120,
+  "cited": 16,
+  "dropped": 0,
+  "flagged": 1
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 4.02,
+ "cost": 0.00092781639987712,
+ "calls": 1,
+ "tokens_in": 8272,
+ "tokens_out": 247,
+ "reasoning": 0
+}

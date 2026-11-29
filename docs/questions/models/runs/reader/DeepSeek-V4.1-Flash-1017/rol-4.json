@@ -1,0 +1,15 @@
+{
+ "id": "rol-4",
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "ministro del Interior"
+  ],
+  "desde": null,
+  "hasta": null,
+  "tipo": "lista"
+ },
+ "seconds": 0.6,
+ "cost": 2.30496e-05,
+ "calls": 1
+}

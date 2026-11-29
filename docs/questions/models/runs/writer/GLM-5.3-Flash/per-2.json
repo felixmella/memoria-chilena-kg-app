@@ -1,0 +1,54 @@
+{
+ "id": "per-2",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "En la década de 1920 se fundaron, entre otras, las siguientes revistas: Claridad, fundada en octubre de 1920 por Alberto Rojas Jiménez, Raúl Silva Castro y Rafael Yépez [3]; la revista Babel, fundada en Buenos Aires en abril de 1921 [9]; Chile Magazine, fundada en 1921 [12]; Nuevos Rumbos, fundada por Carlos Sepúlveda Leyton desde 1921 [14]; Los Sports, fundada en 1923 [23]; la revista Nguillatun, publicada en Valparaíso por Neftalí Agrella y Pablo Garrido el 6 de diciembre de 1924 [27]; Ariel, fundada en 1925 por Rosamel del Valle, Juan Florit, Gerardo Moraga Bustamante y Homero Arce [38]; Match, fundada por Enrique Bunster Tagle en 1928 [57] (también se registra su fundación en 1925–1929 [39]); la revista Germinal, fundada por Roque Esteban Scarpa en 1926 [45]; la revista Letras, creada en 1928 por un comité editorial [58]; la Revista de Educación, creada por Tomás Lago en 1928 [60] y también registrada como fundada por él en 1929 [70]; Acronal, fundada por Pablo Garrido y Atilio Macchiavello Varas en Antofagasta en 1928–1929 [62]; la revista Gong, fundada en Valparaíso por Oreste Plath con Jacobo Danke en 1929 [67]; y la Revista Musical, creada en 1929 por los Centros de Alumnos del Conservatorio Nacional de Música [69]. El grafo registra 74 afirmaciones de 36 minisitios sobre publicaciones de revistas en ese período [C1].",
+ "sentences": [
+  {
+   "text": "En la década de 1920 se fundaron, entre otras, las siguientes revistas: Claridad, fundada en octubre de 1920 por Alberto Rojas Jiménez, Raúl Silva Castro y Rafael Yépez [3]; la revista Babel, fundada en Buenos Aires en abril de 1921 [9]; Chile Magazine, fundada en 1921 [12]; Nuevos Rumbos, fundada por Carlos Sepúlveda Leyton desde 1921 [14]; Los Sports, fundada en 1923 [23]; la revista Nguillatun, publicada en Valparaíso por Neftalí Agrella y Pablo Garrido el 6 de diciembre de 1924 [27]; Ariel, fundada en 1925 por Rosamel del Valle, Juan Florit, Gerardo Moraga Bustamante y Homero Arce [38]; Match, fundada por Enrique Bunster Tagle en 1928 [57] (también se registra su fundación en 1925–1929 [39]); la revista Germinal, fundada por Roque Esteban Scarpa en 1926 [45]; la revista Letras, creada en 1928 por un comité editorial [58]; la Revista de Educación, creada por Tomás Lago en 1928 [60] y también registrada como fundada por él en 1929 [70]; Acronal, fundada por Pablo Garrido y Atilio Macchiavello Varas en Antofagasta en 1928–1929 [62]; la revista Gong, fundada en Valparaíso por Oreste Plath con Jacobo Danke en 1929 [67]; y la Revista Musical, creada en 1929 por los Centros de Alumnos del Conservatorio Nacional de Música [69].",
+   "cites": [
+    3,
+    9,
+    12,
+    14,
+    23,
+    27,
+    38,
+    57,
+    39,
+    45,
+    58,
+    60,
+    70,
+    62,
+    67,
+    69
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "El grafo registra 74 afirmaciones de 36 minisitios sobre publicaciones de revistas en ese período [C1].",
+   "cites": [],
+   "queries": [
+    "C1"
+   ],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 72,
+  "cited": 16,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 2.99,
+ "cost": 0.0005774700000000001,
+ "calls": 1,
+ "tokens_in": 4923,
+ "tokens_out": 448,
+ "reasoning": 14
+}

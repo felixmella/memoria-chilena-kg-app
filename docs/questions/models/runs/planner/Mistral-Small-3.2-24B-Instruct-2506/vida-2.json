@@ -1,0 +1,246 @@
+{
+ "id": "vida-2",
+ "kind": "modelo",
+ "plans": [
+  {
+   "consultas": [
+    {
+     "entidades": [
+      {
+       "id": "E1",
+       "rol": null
+      }
+     ],
+     "modo": "cualquiera",
+     "predicados": [],
+     "desde": null,
+     "hasta": null,
+     "palabras": "",
+     "tipo_participante": null
+    }
+   ],
+   "ver_antes": false
+  }
+ ],
+ "failed": null,
+ "queries": [
+  {
+   "label": "C1",
+   "ownLevel": 0,
+   "read": 65,
+   "ownRows": 65,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Elena Caffarena",
+     "url": "e=e_b8f1ddf8b440",
+     "total": 66,
+     "minisites": 5
+    }
+   ]
+  }
+ ],
+ "read": [
+  [
+   "s_49a335828b6c"
+  ],
+  [
+   "s_61c614666507"
+  ],
+  [
+   "s_957e256c91e2"
+  ],
+  [
+   "s_ec4cfaecd04b"
+  ],
+  [
+   "s_8229272d4426",
+   "s_6546bff65122"
+  ],
+  [
+   "s_a99faea22ad0"
+  ],
+  [
+   "s_b7d00587c71f"
+  ],
+  [
+   "s_84a12286041e"
+  ],
+  [
+   "s_df0825b21a83"
+  ],
+  [
+   "s_3e887318218a"
+  ],
+  [
+   "s_98bbbb0cc033"
+  ],
+  [
+   "s_3d8529e052bf"
+  ],
+  [
+   "s_0f54448cfe8c"
+  ],
+  [
+   "s_b4fa2f3e9116"
+  ],
+  [
+   "s_7579596e795a"
+  ],
+  [
+   "s_30cc1d20848e"
+  ],
+  [
+   "s_588a8d9a8da3"
+  ],
+  [
+   "s_4cbce0f01e06"
+  ],
+  [
+   "s_6b94bcfa45a5"
+  ],
+  [
+   "s_7070dffc845b"
+  ],
+  [
+   "s_04212c3c06b3"
+  ],
+  [
+   "s_858065989655"
+  ],
+  [
+   "s_4d4e7688a816"
+  ],
+  [
+   "s_911ad08b2238"
+  ],
+  [
+   "s_b8f89a45ba57"
+  ],
+  [
+   "s_e32f019b2534"
+  ],
+  [
+   "s_8f44da4e5b33"
+  ],
+  [
+   "s_61043af6eb87"
+  ],
+  [
+   "s_fb6f66deab8c"
+  ],
+  [
+   "s_21c8a54ca35f"
+  ],
+  [
+   "s_3af32a6169c2"
+  ],
+  [
+   "s_75433ee4e109"
+  ],
+  [
+   "s_6a97dc6fefd3"
+  ],
+  [
+   "s_1f9203ef6a29"
+  ],
+  [
+   "s_704ac327caae"
+  ],
+  [
+   "s_1916361d8f6b"
+  ],
+  [
+   "s_701bc370d7b7"
+  ],
+  [
+   "s_8b11a3355289"
+  ],
+  [
+   "s_d6218dfc2972"
+  ],
+  [
+   "s_dc70da9c378f"
+  ],
+  [
+   "s_613bdb2eaac8"
+  ],
+  [
+   "s_9ce19695f727"
+  ],
+  [
+   "s_5cb4c3fdfd4e"
+  ],
+  [
+   "s_6953fcf65ae6"
+  ],
+  [
+   "s_7493895caabb"
+  ],
+  [
+   "s_ddbc445ca6ae"
+  ],
+  [
+   "s_f29ba15ee583"
+  ],
+  [
+   "s_97ec3789f5b4"
+  ],
+  [
+   "s_e8754d7563b6"
+  ],
+  [
+   "s_ed3faadf5482"
+  ],
+  [
+   "s_7b52581e296b"
+  ],
+  [
+   "s_31a33501e500"
+  ],
+  [
+   "s_b6be0a9d9653"
+  ],
+  [
+   "s_a3cde1238d67"
+  ],
+  [
+   "s_d4fc629f1bda"
+  ],
+  [
+   "s_d991471becff"
+  ],
+  [
+   "s_024d764c34ad"
+  ],
+  [
+   "s_968c4ba161ae"
+  ],
+  [
+   "s_f0fb57672449"
+  ],
+  [
+   "s_6c33bab67ca1"
+  ],
+  [
+   "s_7655e03c6212"
+  ],
+  [
+   "s_f44ad88fa946"
+  ],
+  [
+   "s_e07bdf1c0f0a"
+  ],
+  [
+   "s_401ce884d712"
+  ],
+  [
+   "s_c841bc9e30dd"
+  ]
+ ],
+ "own": 65,
+ "seconds": 3.93,
+ "cost": 0.00013979999999999998,
+ "calls": 1,
+ "tokens_out": 96
+}

@@ -1,0 +1,82 @@
+{
+ "id": "per-1",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "En 1891 ocurrió en Chile la Guerra Civil de 1891 [90][92][94]. El conflicto comenzó cuando el Congreso Nacional declaró la destitución del Presidente de la República el 1 de enero [2], y la Armada se sublevó contra José Manuel Balmaceda el 7 de enero, dando comienzo a la guerra [6][8][10]. Tras la Batalla de Pozo Almonte (7 de marzo) [20], las batallas de Concón (22 de agosto) [42] y Placilla (28 de agosto) [43], Balmaceda reconoció su derrota, entregó el mando a Manuel Baquedano y se asiló en la embajada de Argentina el 29 de agosto [47][49][50][51], donde se suicidó el 19 de septiembre [62][64]. Jorge Montt, que presidía la Junta de Gobierno [59], asumió como Presidente de la República el 26 de septiembre [65][113]. Ese año también se dictó la Ley de Comuna Autónoma (22 de diciembre) [76][89], ocurrió la Masacre de Lo Cañas (20 de agosto) [39] y se creó la Unión de Tipógrafos, primera asociación anarquista de Chile [91][112].",
+ "sentences": [
+  {
+   "text": "En 1891 ocurrió en Chile la Guerra Civil de 1891 [90][92][94].",
+   "cites": [
+    90,
+    92,
+    94
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "El conflicto comenzó cuando el Congreso Nacional declaró la destitución del Presidente de la República el 1 de enero [2], y la Armada se sublevó contra José Manuel Balmaceda el 7 de enero, dando comienzo a la guerra [6][8][10].",
+   "cites": [
+    2,
+    6,
+    8,
+    10
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Tras la Batalla de Pozo Almonte (7 de marzo) [20], las batallas de Concón (22 de agosto) [42] y Placilla (28 de agosto) [43], Balmaceda reconoció su derrota, entregó el mando a Manuel Baquedano y se asiló en la embajada de Argentina el 29 de agosto [47][49][50][51], donde se suicidó el 19 de septiembre [62][64].",
+   "cites": [
+    20,
+    42,
+    43,
+    47,
+    49,
+    50,
+    51,
+    62,
+    64
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Jorge Montt, que presidía la Junta de Gobierno [59], asumió como Presidente de la República el 26 de septiembre [65][113].",
+   "cites": [
+    59,
+    65,
+    113
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Ese año también se dictó la Ley de Comuna Autónoma (22 de diciembre) [76][89], ocurrió la Masacre de Lo Cañas (20 de agosto) [39] y se creó la Unión de Tipógrafos, primera asociación anarquista de Chile [91][112].",
+   "cites": [
+    76,
+    89,
+    39,
+    91,
+    112
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 120,
+  "cited": 24,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 2.04,
+ "cost": 0.000234336,
+ "calls": 1,
+ "tokens_in": 7120,
+ "tokens_out": 304,
+ "reasoning": 0
+}

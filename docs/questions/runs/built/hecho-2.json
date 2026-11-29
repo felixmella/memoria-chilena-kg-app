@@ -1,0 +1,2819 @@
+{
+ "id": "hecho-2",
+ "espera": "si",
+ "answer": {
+  "id": "a_3f7836b4dcb2",
+  "graph": "corpus-final",
+  "question": "¿Cuándo se fundó la Universidad de Chile?",
+  "asked_at": "2026-11-29T23:03:57+00:00",
+  "kind": "modelo",
+  "inGraph": true,
+  "text": "La Universidad de Chile fue creada por la Ley Orgánica que crea la Universidad de Chile el 19 de noviembre de 1842 [5][6][8]. Fue fundada e inaugurada en 1843 [9][10], año en que comenzó a funcionar bajo la rectoría de Andrés Bello [13][14]. El grafo también registra su fundación en el siglo XIX, atribuida a Andrés Bello [1][2], y durante el gobierno de Manuel Bulnes (1841-1851) [4].",
+  "sentences": [
+   {
+    "text": "La Universidad de Chile fue creada por la Ley Orgánica que crea la Universidad de Chile el 19 de noviembre de 1842 [5][6][8].",
+    "cites": [
+     5,
+     6,
+     8
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "Fue fundada e inaugurada en 1843 [9][10], año en que comenzó a funcionar bajo la rectoría de Andrés Bello [13][14].",
+    "cites": [
+     9,
+     10,
+     13,
+     14
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "El grafo también registra su fundación en el siglo XIX, atribuida a Andrés Bello [1][2], y durante el gobierno de Manuel Bulnes (1841-1851) [4].",
+    "cites": [
+     1,
+     2,
+     4
+    ],
+    "queries": [],
+    "flags": []
+   }
+  ],
+  "rows": [
+   {
+    "n": 1,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_ecaaf7ee4d81",
+      "tier": "periodo",
+      "predicate": "fundar",
+      "predicate_text": "la fundación de la Universidad de Chile",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_70c9fae341c2",
+        "as": "Andrés Bello"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       }
+      ],
+      "time": {
+       "value": "XIX",
+       "kind": "century",
+       "start": "1800-01-01",
+       "end": "1899-12-31",
+       "explicit": false
+      },
+      "stem": "Intelectuales liberales del siglo XIX",
+      "title": "Intelectuales liberales del siglo XIX",
+      "part": "presentacion",
+      "unit": 6,
+      "char_start": 1360,
+      "char_end": 1545,
+      "sentence": "Su influencia se expandió a todos los campos de la cultura, pero su mayor legado al país fue, sin lugar a dudas, la fundación de la Universidad de Chile y la redacción del Código Civil."
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_8908447e17fb",
+      "tier": "periodo",
+      "predicate": "fundar",
+      "predicate_text": "la fundación de instituciones clave en el desarrollo de la cultura nacional -como la Universidad de Chile-",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       }
+      ],
+      "time": {
+       "value": "XIX",
+       "kind": "century",
+       "start": "1800-01-01",
+       "end": "1899-12-31",
+       "explicit": true
+      },
+      "stem": "La lengua española en Chile",
+      "title": "La lengua española en Chile",
+      "part": "presentacion",
+      "unit": 7,
+      "char_start": 1940,
+      "char_end": 2409,
+      "sentence": "Hacia mediados del siglo XIX, el creciente arraigo de la imprenta, la incipiente articulación de un sistema de instrucción pública y la fundación de instituciones clave en el desarrollo de la cultura nacional -como la Universidad de Chile- generaron un contexto propicio para la fijación de una norma estándar, es decir, de una variedad de lengua convencional, entendida por todos los hablantes de la comunidad, utilizada en el ámbito público y en la enseñanza escolar."
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_09412d4e1aa8",
+      "tier": "periodo",
+      "predicate": "crear",
+      "predicate_text": "se crearon",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_269be7624a2c",
+        "as": "Escuela Normal de Preceptores"
+       }
+      ],
+      "time": {
+       "value": "1840/1849",
+       "kind": "period",
+       "start": "1840-01-01",
+       "end": "1849-12-31",
+       "explicit": true
+      },
+      "stem": "Ortografía en Chile (1823-1927)",
+      "title": "Ortografía en Chile (1823-1927)",
+      "part": "presentacion",
+      "unit": 7,
+      "char_start": 1449,
+      "char_end": 1635,
+      "sentence": "Esta idea de reforma tuvo resonancia hacia la década de 1840, en un periodo en el que se crearon diferentes instituciones como la Universidad de Chile y la Escuela Normal de Preceptores."
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_6809b179e06e",
+      "tier": "periodo",
+      "predicate": "fundar",
+      "predicate_text": "fundación",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_aca5e96702b9",
+        "as": "gobierno de Manuel Bulnes Prieto"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_51a6634af5f6",
+        "as": "Escuela de Artes y Oficios"
+       }
+      ],
+      "time": {
+       "value": "1841/1851",
+       "kind": "period",
+       "start": "1841-01-01",
+       "end": "1851-12-31",
+       "explicit": false
+      },
+      "stem": "Manuel Bulnes Prieto (1799-1866)",
+      "title": "Manuel Bulnes Prieto (1799-1866)",
+      "part": "presentacion",
+      "unit": 14,
+      "char_start": 2111,
+      "char_end": 2500,
+      "sentence": "Su gobierno, estuvo marcado por la política de expansión territorial; el comienzo de la colonización del sur; el reconocimiento de Chile como país independiente por parte de España y el fuerte impulso en el ámbito educacional gracias a la contratación de intelectuales extranjeros y a la fundación de instituciones como la Universidad de Chile y la Escuela de Artes y Oficios, entre otras."
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_df032cc5b438",
+      "tier": "periodo",
+      "predicate": "crear",
+      "predicate_text": "crea",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_873c7f306f09",
+        "as": "Ley Orgánica de la Universidad de Chile"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       }
+      ],
+      "time": {
+       "value": "1842-11-19",
+       "kind": "date",
+       "start": "1842-11-19",
+       "end": "1842-11-19",
+       "explicit": true
+      },
+      "stem": "Arquitectura en Chile durante el siglo XIX",
+      "title": "Arquitectura en Chile durante el siglo XIX",
+      "part": "cronologia",
+      "unit": 25,
+      "char_start": 209,
+      "char_end": 468,
+      "sentence": "1842\n19 de noviembre. Se aprueba la Ley Orgánica que crea la Universidad de Chile. Junto con su fundación, se crean las Facultades de Ciencias Físicas y Matemáticas; de Medicina; y la Facultad de Humanidades, que se convierte en superintendencia de educación."
+     },
+     {
+      "id": "s_742ebc699984",
+      "tier": "periodo",
+      "predicate": "crear",
+      "predicate_text": "crea",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_873c7f306f09",
+        "as": "Ley Orgánica"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       }
+      ],
+      "time": {
+       "value": "1842-11-19",
+       "kind": "date",
+       "start": "1842-11-19",
+       "end": "1842-11-19",
+       "explicit": true
+      },
+      "stem": "El Instituto Nacional",
+      "title": "El Instituto Nacional",
+      "part": "cronologia",
+      "unit": 20,
+      "char_start": 567,
+      "char_end": 826,
+      "sentence": "1842\n19 de noviembre. Se aprueba la Ley Orgánica que crea la Universidad de Chile. Junto con su fundación, se crean las Facultades de Ciencias Físicas y Matemáticas; de Medicina; y la Facultad de Humanidades, que se convierte en superintendencia de educación."
+     },
+     {
+      "id": "s_cce7207d4079",
+      "tier": "periodo",
+      "predicate": "crear",
+      "predicate_text": "crea",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_873c7f306f09",
+        "as": "Ley Orgánica que crea la Universidad de Chile"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       }
+      ],
+      "time": {
+       "value": "1842-11-19",
+       "kind": "date",
+       "start": "1842-11-19",
+       "end": "1842-11-19",
+       "explicit": true
+      },
+      "stem": "La Revista de Ciencias i Letras (1857)",
+      "title": "La Revista de Ciencias i Letras (1857)",
+      "part": "cronologia",
+      "unit": 18,
+      "char_start": 376,
+      "char_end": 635,
+      "sentence": "1842\n19 de noviembre. Se aprueba la Ley Orgánica que crea la Universidad de Chile. Junto con su fundación, se crean las Facultades de Ciencias Físicas y Matemáticas; de Medicina; y la Facultad de Humanidades, que se convierte en superintendencia de educación."
+     },
+     {
+      "id": "s_5bdec496062d",
+      "tier": "periodo",
+      "predicate": "crear",
+      "predicate_text": "crea",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_873c7f306f09",
+        "as": "Ley Orgánica de la Universidad de Chile"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       }
+      ],
+      "time": {
+       "value": "1842-11-19",
+       "kind": "date",
+       "start": "1842-11-19",
+       "end": "1842-11-19",
+       "explicit": true
+      },
+      "stem": "Manuales de urbanidad y buenas maneras",
+      "title": "Manuales de urbanidad y buenas maneras",
+      "part": "cronologia",
+      "unit": 25,
+      "char_start": 627,
+      "char_end": 886,
+      "sentence": "1842\n19 de noviembre. Se aprueba la Ley Orgánica que crea la Universidad de Chile. Junto con su fundación, se crean las Facultades de Ciencias Físicas y Matemáticas; de Medicina; y la Facultad de Humanidades, que se convierte en superintendencia de educación."
+     },
+     {
+      "id": "s_3bb0d5a6257c",
+      "tier": "periodo",
+      "predicate": "crear",
+      "predicate_text": "crea",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_873c7f306f09",
+        "as": "Ley Orgánica"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       }
+      ],
+      "time": {
+       "value": "1842-11-19",
+       "kind": "date",
+       "start": "1842-11-19",
+       "end": "1842-11-19",
+       "explicit": true
+      },
+      "stem": "Movimiento Literario de 1842",
+      "title": "Movimiento Literario de 1842",
+      "part": "cronologia",
+      "unit": 29,
+      "char_start": 1763,
+      "char_end": 2022,
+      "sentence": "1842\n19 de noviembre. Se aprueba la Ley Orgánica que crea la Universidad de Chile. Junto con su fundación, se crean las Facultades de Ciencias Físicas y Matemáticas; de Medicina; y la Facultad de Humanidades, que se convierte en superintendencia de educación."
+     },
+     {
+      "id": "s_fd3781c1bbc0",
+      "tier": "periodo",
+      "predicate": "crear",
+      "predicate_text": "crea",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_873c7f306f09",
+        "as": "Ley Orgánica que crea la Universidad de Chile"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       }
+      ],
+      "time": {
+       "value": "1842-11-19",
+       "kind": "date",
+       "start": "1842-11-19",
+       "end": "1842-11-19",
+       "explicit": true
+      },
+      "stem": "Mujeres y profesiones universitarias (1900-1950)",
+      "title": "Mujeres y profesiones universitarias (1900-1950)",
+      "part": "cronologia",
+      "unit": 11,
+      "char_start": 0,
+      "char_end": 259,
+      "sentence": "1842\n19 de noviembre. Se aprueba la Ley Orgánica que crea la Universidad de Chile. Junto con su fundación, se crean las Facultades de Ciencias Físicas y Matemáticas; de Medicina; y la Facultad de Humanidades, que se convierte en superintendencia de educación."
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_d7bbbbc26235",
+      "tier": "periodo",
+      "predicate": "crear",
+      "predicate_text": "se crean",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       }
+      ],
+      "time": {
+       "value": "1842-11-19",
+       "kind": "date",
+       "start": "1842-11-19",
+       "end": "1842-11-19",
+       "explicit": true
+      },
+      "stem": "Inicios de la instrucción primaria en Chile (1840-1920)",
+      "title": "Inicios de la instrucción primaria en Chile (1840-1920)",
+      "part": "cronologia",
+      "unit": 26,
+      "char_start": 526,
+      "char_end": 785,
+      "sentence": "1842\n19 de noviembre. Se aprueba la Ley Orgánica que crea la Universidad de Chile. Junto con su fundación, se crean las Facultades de Ciencias Físicas y Matemáticas; de Medicina; y la Facultad de Humanidades, que se convierte en superintendencia de educación."
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_3b7a3bdccc75",
+      "tier": "periodo",
+      "predicate": "crear",
+      "predicate_text": "la creación de la Universidad de Chile",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       }
+      ],
+      "time": {
+       "value": "1842",
+       "kind": "year",
+       "start": "1842-01-01",
+       "end": "1842-12-31",
+       "explicit": false
+      },
+      "stem": "El Museo de Ambas Américas (1842)",
+      "title": "El Museo de Ambas Américas (1842)",
+      "part": "presentacion",
+      "unit": 3,
+      "char_start": 501,
+      "char_end": 826,
+      "sentence": "Junto con la creación de la Universidad de Chile, uno de los hitos más significativos de ese año fue la cristalización de un movimiento literario que terminaría adquiriendo un carácter fundacional, no solo en lo que respecta a la producción intelectual criolla, sino también a la vinculación de esta con el discurso político."
+     },
+     {
+      "id": "s_18f37e077957",
+      "tier": "periodo",
+      "predicate": "crear",
+      "predicate_text": "crea",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       }
+      ],
+      "time": {
+       "value": "1842",
+       "kind": "year",
+       "start": "1842-01-01",
+       "end": "1842-12-31",
+       "explicit": true
+      },
+      "stem": "Manuel Bulnes Prieto (1799-1866)",
+      "title": "Manuel Bulnes Prieto (1799-1866)",
+      "part": "cronologia",
+      "unit": 32,
+      "char_start": 1110,
+      "char_end": 1369,
+      "sentence": "1842\n19 de noviembre. Se aprueba la Ley Orgánica que crea la Universidad de Chile. Junto con su fundación, se crean las Facultades de Ciencias Físicas y Matemáticas; de Medicina; y la Facultad de Humanidades, que se convierte en superintendencia de educación."
+     },
+     {
+      "id": "s_dd08ba2fb960",
+      "tier": "periodo",
+      "predicate": "crear",
+      "predicate_text": "",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       }
+      ],
+      "time": {
+       "value": "1842",
+       "kind": "year",
+       "start": "1842-01-01",
+       "end": "1842-12-31",
+       "explicit": true
+      },
+      "stem": "Mujeres y profesiones universitarias (1900-1950)",
+      "title": "Mujeres y profesiones universitarias (1900-1950)",
+      "part": "presentacion",
+      "unit": 0,
+      "char_start": 0,
+      "char_end": 168,
+      "sentence": "La creación de la Universidad de Chile en 1842 es un hito fundamental en la historia de la educación decimonónica y en el nacimiento de la clase profesional en el país."
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_0294cdd140d3",
+      "tier": "periodo",
+      "predicate": "crear",
+      "predicate_text": "que crea",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_873c7f306f09",
+        "as": "Ley Orgánica que crea la Universidad de Chile"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       }
+      ],
+      "time": {
+       "value": "1842",
+       "kind": "year",
+       "start": "1842-01-01",
+       "end": "1842-12-31",
+       "explicit": false
+      },
+      "stem": "El Semanario de Santiago (1842-1843)",
+      "title": "El Semanario de Santiago (1842-1843)",
+      "part": "cronologia",
+      "unit": 33,
+      "char_start": 2201,
+      "char_end": 2460,
+      "sentence": "1842\n19 de noviembre. Se aprueba la Ley Orgánica que crea la Universidad de Chile. Junto con su fundación, se crean las Facultades de Ciencias Físicas y Matemáticas; de Medicina; y la Facultad de Humanidades, que se convierte en superintendencia de educación."
+     },
+     {
+      "id": "s_c46d9071f3c1",
+      "tier": "periodo",
+      "predicate": "crear",
+      "predicate_text": "crea",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_873c7f306f09",
+        "as": "Ley Orgánica de la Universidad de Chile"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       }
+      ],
+      "time": {
+       "value": "1842",
+       "kind": "year",
+       "start": "1842-01-01",
+       "end": "1842-12-31",
+       "explicit": false
+      },
+      "stem": "Inicios y desarrollo del pensamiento pedagógico en Chile",
+      "title": "Inicios y desarrollo del pensamiento pedagógico en Chile",
+      "part": "cronologia",
+      "unit": 28,
+      "char_start": 653,
+      "char_end": 912,
+      "sentence": "1842\n19 de noviembre. Se aprueba la Ley Orgánica que crea la Universidad de Chile. Junto con su fundación, se crean las Facultades de Ciencias Físicas y Matemáticas; de Medicina; y la Facultad de Humanidades, que se convierte en superintendencia de educación."
+     },
+     {
+      "id": "s_36a30fc6afb2",
+      "tier": "periodo",
+      "predicate": "crear",
+      "predicate_text": "crea",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_873c7f306f09",
+        "as": "Ley Orgánica que crea la Universidad de Chile"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       }
+      ],
+      "time": {
+       "value": "1842",
+       "kind": "year",
+       "start": "1842-01-01",
+       "end": "1842-12-31",
+       "explicit": true
+      },
+      "stem": "La ingeniería en el siglo XIX",
+      "title": "La ingeniería en el siglo XIX",
+      "part": "cronologia",
+      "unit": 17,
+      "char_start": 67,
+      "char_end": 326,
+      "sentence": "1842\n19 de noviembre. Se aprueba la Ley Orgánica que crea la Universidad de Chile. Junto con su fundación, se crean las Facultades de Ciencias Físicas y Matemáticas; de Medicina; y la Facultad de Humanidades, que se convierte en superintendencia de educación."
+     },
+     {
+      "id": "s_5a5496bf6c86",
+      "tier": "periodo",
+      "predicate": "crear",
+      "predicate_text": "crea",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_873c7f306f09",
+        "as": "Ley Orgánica"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       }
+      ],
+      "time": {
+       "value": "1842",
+       "kind": "year",
+       "start": "1842-01-01",
+       "end": "1842-12-31",
+       "explicit": true
+      },
+      "stem": "Memorias de formación de la nación (1810-1879)",
+      "title": "Memorias de formación de la nación (1810-1879)",
+      "part": "cronologia",
+      "unit": 25,
+      "char_start": 1067,
+      "char_end": 1326,
+      "sentence": "1842\n19 de noviembre. Se aprueba la Ley Orgánica que crea la Universidad de Chile. Junto con su fundación, se crean las Facultades de Ciencias Físicas y Matemáticas; de Medicina; y la Facultad de Humanidades, que se convierte en superintendencia de educación."
+     },
+     {
+      "id": "s_c2826d5cf00b",
+      "tier": "periodo",
+      "predicate": "crear",
+      "predicate_text": "crea",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_873c7f306f09",
+        "as": "Ley Orgánica"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       }
+      ],
+      "time": {
+       "value": "1842",
+       "kind": "year",
+       "start": "1842-01-01",
+       "end": "1842-12-31",
+       "explicit": true
+      },
+      "stem": "Universidad de Chile (1842-1990)",
+      "title": "Universidad de Chile (1842-1990)",
+      "part": "cronologia",
+      "unit": 21,
+      "char_start": 0,
+      "char_end": 259,
+      "sentence": "1842\n19 de noviembre. Se aprueba la Ley Orgánica que crea la Universidad de Chile. Junto con su fundación, se crean las Facultades de Ciencias Físicas y Matemáticas; de Medicina; y la Facultad de Humanidades, que se convierte en superintendencia de educación."
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_489d1e40a8e2",
+      "tier": "periodo",
+      "predicate": "fundar",
+      "predicate_text": "",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       }
+      ],
+      "time": {
+       "value": "1843",
+       "kind": "year",
+       "start": "1843-01-01",
+       "end": "1843-12-31",
+       "explicit": true
+      },
+      "stem": "El Museo de Ambas Américas (1842)",
+      "title": "El Museo de Ambas Américas (1842)",
+      "part": "cronologia",
+      "unit": 26,
+      "char_start": 1201,
+      "char_end": 1275,
+      "sentence": "1843\nFundación de la Universidad de Chile. Andrés Bello asume como rector."
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_27a8f05154a4",
+      "tier": "periodo",
+      "predicate": "inaugurar",
+      "predicate_text": "se inaugura",
+      "canonical": "p_ca20a3c62a13",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       }
+      ],
+      "time": {
+       "value": "1843",
+       "kind": "year",
+       "start": "1843-01-01",
+       "end": "1843-12-31",
+       "explicit": false
+      },
+      "stem": "El Semanario de Santiago (1842-1843)",
+      "title": "El Semanario de Santiago (1842-1843)",
+      "part": "cronologia",
+      "unit": 34,
+      "char_start": 2462,
+      "char_end": 2613,
+      "sentence": "1843\nJosé Victorino Lastarria participa del claustro de profesores con que se inaugura la Universidad de Chile. Es elegido diputado por Elqui y Parral."
+     },
+     {
+      "id": "s_edd2e05ed8b3",
+      "tier": "periodo",
+      "predicate": "inaugurar",
+      "predicate_text": "se inaugura",
+      "canonical": "p_ca20a3c62a13",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       }
+      ],
+      "time": {
+       "value": "1843",
+       "kind": "year",
+       "start": "1843-01-01",
+       "end": "1843-12-31",
+       "explicit": true
+      },
+      "stem": "José Victorino Lastarria (1817-1888)",
+      "title": "José Victorino Lastarria (1817-1888)",
+      "part": "cronologia",
+      "unit": 29,
+      "char_start": 436,
+      "char_end": 617,
+      "sentence": "1843\nParticipa del claustro de profesores con que se inaugura la Universidad de Chile. Es elegido diputado por Elqui y Parral. Funda el semanario El Crepúsculo y publica El Mendigo."
+     },
+     {
+      "id": "s_20408b7b5062",
+      "tier": "periodo",
+      "predicate": "inaugurar",
+      "predicate_text": "inaugurada",
+      "canonical": "p_ca20a3c62a13",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       }
+      ],
+      "time": {
+       "value": "1843",
+       "kind": "year",
+       "start": "1843-01-01",
+       "end": "1843-12-31",
+       "explicit": true
+      },
+      "stem": "Universidad de Chile (1842-1990)",
+      "title": "Universidad de Chile (1842-1990)",
+      "part": "presentacion",
+      "unit": 3,
+      "char_start": 463,
+      "char_end": 612,
+      "sentence": "La Universidad de San Felipe, se transformó en la Universidad de Chile, inaugurada en 1843 y cuyo primer rector fue el sabio venezolano Andrés Bello."
+     },
+     {
+      "id": "s_0479535c01d6",
+      "tier": "periodo",
+      "predicate": "inaugurar",
+      "predicate_text": "",
+      "canonical": "p_ca20a3c62a13",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       }
+      ],
+      "time": {
+       "value": "1843",
+       "kind": "year",
+       "start": "1843-01-01",
+       "end": "1843-12-31",
+       "explicit": true
+      },
+      "stem": "Universidad de Chile (1842-1990)",
+      "title": "Universidad de Chile (1842-1990)",
+      "part": "cronologia",
+      "unit": 22,
+      "char_start": 261,
+      "char_end": 337,
+      "sentence": "1843\nInauguración de la Universidad de Chile. Andrés Bello asume como rector"
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_9ccafef3e1aa",
+      "tier": "sinfecha",
+      "predicate": "fundar",
+      "predicate_text": "La pronta fundación del Instituto Nacional y la Universidad de Chile",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_e49fbc1d0dc7",
+        "as": "Instituto Nacional"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       }
+      ],
+      "time": {
+       "value": null,
+       "kind": "unknown",
+       "start": null,
+       "end": null,
+       "explicit": false
+      },
+      "stem": "La educación primaria y secundaria femenina en Chile (1813-1920)",
+      "title": "La educación primaria y secundaria femenina en Chile (1813-1920)",
+      "part": "presentacion",
+      "unit": 1,
+      "char_start": 181,
+      "char_end": 355,
+      "sentence": "La pronta fundación del Instituto Nacional y la Universidad de Chile, y la voluntad política del gobierno por masificar la educación elemental fue un reflejo de este interés."
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_f0849c1478e9",
+      "tier": "sinfecha",
+      "predicate": "crear",
+      "predicate_text": "la Universidad de Chile",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       }
+      ],
+      "time": {
+       "value": null,
+       "kind": "unknown",
+       "start": null,
+       "end": null,
+       "explicit": false
+      },
+      "stem": "La educación técnica en Chile",
+      "title": "La educación técnica en Chile",
+      "part": "presentacion",
+      "unit": 1,
+      "char_start": 211,
+      "char_end": 411,
+      "sentence": "En este sentido, junto con la creación del Instituto Nacional, la Universidad de Chile y de una red de establecimientos de educación primaria, se comprendió la necesidad de impartir enseñanza técnica."
+     },
+     {
+      "id": "s_6b8103f61610",
+      "tier": "sinfecha",
+      "predicate": "crear",
+      "predicate_text": "la creación de la Universidad de Chile",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       }
+      ],
+      "time": {
+       "value": null,
+       "kind": "unknown",
+       "start": null,
+       "end": null,
+       "explicit": false
+      },
+      "stem": "La salud pública en Chile (1910-1950)",
+      "title": "La salud pública en Chile (1910-1950)",
+      "part": "presentacion",
+      "unit": 12,
+      "char_start": 2257,
+      "char_end": 2508,
+      "sentence": "Con la creación de la Universidad de Chile se produjo un creciente aumento de los médicos en el país y de su prestigio, además de la modernización de esa profesión al asumir y practicar los postulados científicos y positivistas provenientes de Europa."
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "own": false,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_943aac45c80b",
+      "tier": "periodo",
+      "predicate": "empezar a funcionar",
+      "predicate_text": "Empieza a funcionar",
+      "canonical": "p_40adb0d29d42",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       },
+       {
+        "role": "bajo la rectoría de",
+        "entity": "e_70c9fae341c2",
+        "as": "Andrés Bello"
+       }
+      ],
+      "time": {
+       "value": "1843",
+       "kind": "year",
+       "start": "1843-01-01",
+       "end": "1843-12-31",
+       "explicit": true
+      },
+      "stem": "El Semanario de Santiago (1842-1843)",
+      "title": "El Semanario de Santiago (1842-1843)",
+      "part": "cronologia",
+      "unit": 35,
+      "char_start": 2615,
+      "char_end": 2697,
+      "sentence": "1843\nEmpieza a funcionar la Universidad de Chile bajo la rectoría de Andrés Bello."
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "own": false,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_07c57c59fe63",
+      "tier": "periodo",
+      "predicate": "comenzar a funcionar",
+      "predicate_text": "Comienza a funcionar",
+      "canonical": "p_40adb0d29d42",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       }
+      ],
+      "time": {
+       "value": "1843",
+       "kind": "year",
+       "start": "1843-01-01",
+       "end": "1843-12-31",
+       "explicit": true
+      },
+      "stem": "Primeras universidades en Chile (1622-1843)",
+      "title": "Primeras universidades en Chile (1622-1843)",
+      "part": "cronologia",
+      "unit": 13,
+      "char_start": 408,
+      "char_end": 565,
+      "sentence": "1623\nPrevia autorización del Papa Inocencio XI, se funda la segunda universidad chilena, el Convictorio San Francisco Javier, a cargo de la Compañía de Jesús"
+     },
+     {
+      "id": "s_df5cd4eca2f0",
+      "tier": "periodo",
+      "predicate": "comenzar a funcionar",
+      "predicate_text": "Comienza a funcionar",
+      "canonical": "p_40adb0d29d42",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       }
+      ],
+      "time": {
+       "value": "1843",
+       "kind": "year",
+       "start": "1843-01-01",
+       "end": "1843-12-31",
+       "explicit": true
+      },
+      "stem": "Primeras universidades en Chile (1622-1843)",
+      "title": "Primeras universidades en Chile (1622-1843)",
+      "part": "cronologia",
+      "unit": 24,
+      "char_start": 2005,
+      "char_end": 2054,
+      "sentence": "1843\nComienza a funcionar la Universidad de Chile"
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_1a23b06b7f39",
+      "tier": "periodo",
+      "predicate": "inaugurar",
+      "predicate_text": "Con sus planteamientos inaugura la polémica historiográfica",
+      "canonical": "p_ca20a3c62a13",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_d64758a0ab47",
+        "as": "José Victorino Lastarria"
+       },
+       {
+        "role": "objeto",
+        "literal": "la polémica historiográfica"
+       },
+       {
+        "role": "en",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       },
+       {
+        "role": "sobre",
+        "entity": "e_113a1a6e1c9e",
+        "as": "Claudio Gay Mouret"
+       },
+       {
+        "role": "sobre",
+        "entity": "e_70c9fae341c2",
+        "as": "Andrés Bello"
+       }
+      ],
+      "time": {
+       "value": "1844-09-22",
+       "kind": "date",
+       "start": "1844-09-22",
+       "end": "1844-09-22",
+       "explicit": true
+      },
+      "stem": "Claudio Gay Mouret (1800-1873)",
+      "title": "Claudio Gay Mouret (1800-1873)",
+      "part": "cronologia",
+      "unit": 38,
+      "char_start": 3098,
+      "char_end": 3499,
+      "sentence": "1844\n22 de septiembre. José Victorino Lastarria presenta la primera memoria de la Facultad de Filosofía y Humanidades de la Universidad de Chile, bajo el título Investigaciones sobre la influencia social de la Conquista y del sistema colonial de los españoles en Chile. Con sus planteamientos inaugura la polémica historiográfica en la Universidad sobre la obra de Gay y las opiniones de Andrés Bello."
+     }
+    ]
+   },
+   {
+    "n": 16,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_be023ab19ae1",
+      "tier": "periodo",
+      "predicate": "crear",
+      "predicate_text": "Se crea",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_86086dc1e9ff",
+        "as": "Academia de Pintura"
+       },
+       {
+        "role": "en",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       }
+      ],
+      "time": {
+       "value": "1859",
+       "kind": "year",
+       "start": "1859-01-01",
+       "end": "1859-12-31",
+       "explicit": true
+      },
+      "stem": "Academia de Pintura (1849-)",
+      "title": "Academia de Pintura (1849-)",
+      "part": "cronologia",
+      "unit": 24,
+      "char_start": 564,
+      "char_end": 706,
+      "sentence": "1859\nSe crea la Sección de Bellas Artes, que reúne a las academias de pintura, escultura y arquitectura, en el seno de la Universidad de Chile"
+     }
+    ]
+   },
+   {
+    "n": 17,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_6c685977dd8c",
+      "tier": "periodo",
+      "predicate": "crear",
+      "predicate_text": "crea",
+      "canonical": "p_b8bf7a39635c",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_456d79a8eaa8",
+        "as": "cátedra de Enfermedades Mentales y de Higiene"
+       },
+       {
+        "role": "a cargo de",
+        "entity": "e_c99c21495c8e",
+        "as": "Ramón Elguero"
+       }
+      ],
+      "time": {
+       "value": "1869",
+       "kind": "year",
+       "start": "1869-01-01",
+       "end": "1869-12-31",
+       "explicit": true
+      },
+      "stem": "La Casa de Orates de Santiago (1852-1891)",
+      "title": "La Casa de Orates de Santiago (1852-1891)",
+      "part": "cronologia",
+      "unit": 17,
+      "char_start": 420,
+      "char_end": 533,
+      "sentence": "1869\nLa Universidad de Chile crea la cátedra de Enfermedades Mentales y de Higiene, a cargo de José Ramón Elguero"
+     }
+    ]
+   },
+   {
+    "n": 18,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_f24d8cebe28b",
+      "tier": "periodo",
+      "predicate": "fundar",
+      "predicate_text": "Se funda",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_485ee027f696",
+        "as": "Ateneo"
+       },
+       {
+        "role": "en",
+        "entity": "e_6e4a5777d55e",
+        "as": "Santiago"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_43b8c2da5db2",
+        "as": "Club del Progreso"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       }
+      ],
+      "time": {
+       "value": "1890",
+       "kind": "year",
+       "start": "1890-01-01",
+       "end": "1890-12-31",
+       "explicit": true
+      },
+      "stem": "La construcción social de lo masculino en Chile (1850-1950)",
+      "title": "La construcción social de lo masculino en Chile (1850-1950)",
+      "part": "cronologia",
+      "unit": 21,
+      "char_start": 979,
+      "char_end": 1167,
+      "sentence": "1890\nSe funda en Santiago el Ateneo, asociación representativa de los hombres de sectores medios, gracias a la acción del Club del Progreso y al apoyo posterior de la Universidad de Chile."
+     }
+    ]
+   },
+   {
+    "n": 19,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_d693bf0002a5",
+      "tier": "periodo",
+      "predicate": "crear",
+      "predicate_text": "crea el Instituto Sismológico",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_ed16cde0b2f4",
+        "as": "Instituto Sismológico"
+       }
+      ],
+      "time": {
+       "value": "1908",
+       "kind": "year",
+       "start": "1908-01-01",
+       "end": "1908-12-31",
+       "explicit": true
+      },
+      "stem": "El desarrollo de la geología en Chile",
+      "title": "El desarrollo de la geología en Chile",
+      "part": "cronologia",
+      "unit": 19,
+      "char_start": 236,
+      "char_end": 356,
+      "sentence": "1908\nLa Universidad de Chile crea el Instituto Sismológico, dependiente de la Facultad de Ciencias Físicas y Matemáticas"
+     }
+    ]
+   },
+   {
+    "n": 20,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_c6738445f6cb",
+      "tier": "periodo",
+      "predicate": "crear",
+      "predicate_text": "crea",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_3cd272f8c89d",
+        "as": "Federación de Estudiantes de la Universidad de Chile"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_af93f21d391c",
+        "as": "Salón de Primavera"
+       },
+       {
+        "role": "en",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       },
+       {
+        "role": "en protesta a",
+        "entity": "e_b446a9b8106c",
+        "as": "Salón de Artes de 1918"
+       }
+      ],
+      "time": {
+       "value": "1918",
+       "kind": "year",
+       "start": "1918-01-01",
+       "end": "1918-12-31",
+       "explicit": true
+      },
+      "stem": "Camilo Mori (1896-1973)",
+      "title": "Camilo Mori (1896-1973)",
+      "part": "cronologia",
+      "unit": 29,
+      "char_start": 325,
+      "char_end": 518,
+      "sentence": "1918\nLa Federación de Estudiantes de la Universidad de Chile crea el \"Salón de Primavera\" en la casa central de la institución en protesta al Salón de Artes de 1918 del Consejo de Bellas Artes."
+     }
+    ]
+   },
+   {
+    "n": 21,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_407696ef8ec0",
+      "tier": "periodo",
+      "predicate": "inaugurar",
+      "predicate_text": "inaugura",
+      "canonical": "p_ca20a3c62a13",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_7c6aba91be4e",
+        "as": "ciclo de cursos breves de divulgación científica"
+       }
+      ],
+      "time": {
+       "value": "1929-08-06",
+       "kind": "date",
+       "start": "1929-08-06",
+       "end": "1929-08-06",
+       "explicit": true
+      },
+      "stem": "Publicaciones de divulgación científica (1909-1962)",
+      "title": "Publicaciones de divulgación científica (1909-1962)",
+      "part": "cronologia",
+      "unit": 22,
+      "char_start": 249,
+      "char_end": 347,
+      "sentence": "1929\n6 de agosto. La Universidad de Chile inaugura un ciclo de cursos sobre divulgación científica"
+     }
+    ]
+   },
+   {
+    "n": 22,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_c8365ada824e",
+      "tier": "periodo",
+      "predicate": "crear",
+      "predicate_text": "",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_7025640a6fe7",
+        "as": "Escuela de Artes Aplicadas"
+       },
+       {
+        "role": "de",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       }
+      ],
+      "time": {
+       "value": "1929",
+       "kind": "year",
+       "start": "1929-01-01",
+       "end": "1929-12-31",
+       "explicit": true
+      },
+      "stem": "Desarrollo del afiche en Chile (1905-1973)",
+      "title": "Desarrollo del afiche en Chile (1905-1973)",
+      "part": "cronologia",
+      "unit": 30,
+      "char_start": 848,
+      "char_end": 935,
+      "sentence": "1929\nCreación de la Escuela de Artes Aplicadas, dependiente de la Universidad de Chile."
+     }
+    ]
+   },
+   {
+    "n": 23,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_8fcf7b891245",
+      "tier": "periodo",
+      "predicate": "fundar",
+      "predicate_text": "se fundó",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_cc050626b4c1",
+        "as": "Instituto de Ciencias de Chile"
+       },
+       {
+        "role": "en",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       }
+      ],
+      "time": {
+       "value": "1930",
+       "kind": "year",
+       "start": "1930-01-01",
+       "end": "1930-12-31",
+       "explicit": true
+      },
+      "stem": "Las Ciencias Exactas en Chile (1930 - 2010)",
+      "title": "Las Ciencias Exactas en Chile (1930 - 2010)",
+      "part": "presentacion",
+      "unit": 11,
+      "char_start": 1835,
+      "char_end": 2115,
+      "sentence": "En esta misma dirección, en 1930 se fundó el Instituto de Ciencias de Chile, dependiente de la Universidad de Chile, y conformado por tres Academias: una de Ciencias Económicas y Sociales, otra de Matemáticas y Ciencias Naturales, y una tercera de Historia, Filosofía y Filología."
+     }
+    ]
+   },
+   {
+    "n": 24,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_8672de36b662",
+      "tier": "periodo",
+      "predicate": "formar",
+      "predicate_text": "Se forman los primeros cursos especiales",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "objeto",
+        "literal": "los primeros cursos especiales"
+       },
+       {
+        "role": "para",
+        "literal": "la formación de profesores de filosofía"
+       },
+       {
+        "role": "en",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       }
+      ],
+      "time": {
+       "value": "1935",
+       "kind": "year",
+       "start": "1935-01-01",
+       "end": "1935-12-31",
+       "explicit": true
+      },
+      "stem": "Inicios y desarrollo formal de la Filosofía en Chile",
+      "title": "Inicios y desarrollo formal de la Filosofía en Chile",
+      "part": "cronologia",
+      "unit": 20,
+      "char_start": 1222,
+      "char_end": 1381,
+      "sentence": "1935\nSe forman los primeros cursos especiales para la formación de profesores de filosofía en la Universidad de Chile. Proyecto impulsado por Pedro León Loyola"
+     }
+    ]
+   },
+   {
+    "n": 25,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_7853df938700",
+      "tier": "periodo",
+      "predicate": "inaugurar",
+      "predicate_text": "Inauguración",
+      "canonical": "p_ca20a3c62a13",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_dc1b15d5389f",
+        "as": "Escuela de Verano"
+       },
+       {
+        "role": "en",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       }
+      ],
+      "time": {
+       "value": "1936-01-05",
+       "kind": "date",
+       "start": "1936-01-05",
+       "end": "1936-01-05",
+       "explicit": true
+      },
+      "stem": "Estudios de folclor, cultura popular y patrimonio cultural inmaterial (1909-2003)",
+      "title": "Estudios de folclor, cultura popular y patrimonio cultural inmaterial (1909-2003)",
+      "part": "cronologia",
+      "unit": 21,
+      "char_start": 110,
+      "char_end": 326,
+      "sentence": "1936\n5 de enero. Inauguración de la Escuela de Verano en la Universidad de Chile, origen de las Escuelas de Temporada que se organizaron posteriormente, instancias que propiciaron la difusión y enseñanza del folclor."
+     }
+    ]
+   },
+   {
+    "n": 26,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_5a4799120244",
+      "tier": "periodo",
+      "predicate": "crear",
+      "predicate_text": "se creó",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_d4a49c57aa1a",
+        "as": "Conservatorio de Música"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_dd4394e06422",
+        "as": "Escuela de Ballet"
+       },
+       {
+        "role": "a través de",
+        "entity": "e_97f5517c4594",
+        "as": "Ministerio de Educación"
+       },
+       {
+        "role": "a través de",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       }
+      ],
+      "time": {
+       "value": "1938/1941",
+       "kind": "period",
+       "start": "1938-01-01",
+       "end": "1941-12-31",
+       "explicit": false
+      },
+      "stem": "Dramaturgia chilena (1900-1950)",
+      "title": "Dramaturgia chilena (1900-1950)",
+      "part": "presentacion",
+      "unit": 18,
+      "char_start": 2425,
+      "char_end": 2571,
+      "sentence": "En el ámbito cultural, a través del Ministerio de Educación y la Universidad de Chile, se creó un Conservatorio de Música y una Escuela de Ballet."
+     }
+    ]
+   },
+   {
+    "n": 27,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_76a69052631e",
+      "tier": "periodo",
+      "predicate": "crear",
+      "predicate_text": "crea",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_6a68e6a4afc2",
+        "as": "gobierno de Juan Antonio Ríos"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_5d0f2c14ad90",
+        "as": "Consejo de Acción Cultural"
+       },
+       {
+        "role": "de",
+        "entity": "e_dc62a0da57c7",
+        "as": "Dirección General de Informaciones y Cultura"
+       },
+       {
+        "role": "de",
+        "entity": "e_54487470ff39",
+        "as": "Dirección General de Bibliotecas"
+       },
+       {
+        "role": "de",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       }
+      ],
+      "time": {
+       "value": "1943",
+       "kind": "year",
+       "start": "1943-01-01",
+       "end": "1943-12-31",
+       "explicit": true
+      },
+      "stem": "Dirección General de Informaciones y Cultura (DIC) (1941-1947)",
+      "title": "Dirección General de Informaciones y Cultura (DIC) (1941-1947)",
+      "part": "cronologia",
+      "unit": 22,
+      "char_start": 309,
+      "char_end": 509,
+      "sentence": "1943\nEl gobierno de Juan Antonio Ríos crea el Consejo de Acción Cultural, coordinador de la Dirección General de Informaciones y Cultura, la Dirección General de Bibliotecas y la Universidad de Chile."
+     }
+    ]
+   },
+   {
+    "n": 28,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_a4a58880de68",
+      "tier": "periodo",
+      "predicate": "fundar",
+      "predicate_text": "Fundación oficial del",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_1c24f51bfc10",
+        "as": "Museo de Arte Popular Americano"
+       }
+      ],
+      "time": {
+       "value": "1944",
+       "kind": "year",
+       "start": "1944-01-01",
+       "end": "1944-12-31",
+       "explicit": true
+      },
+      "stem": "Tomás Lago Pinto (1903-1975)",
+      "title": "Tomás Lago Pinto (1903-1975)",
+      "part": "cronologia",
+      "unit": 31,
+      "char_start": 1614,
+      "char_end": 1807,
+      "sentence": "1944\nFundación oficial del Museo de Arte Popular Americano por el Consejo de la Universidad de Chile. Queda instalado en el Castillo Hidalgo, Cerro Santa Lucía, con Tomás Lago como su director."
+     }
+    ]
+   },
+   {
+    "n": 29,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_0604d243669d",
+      "tier": "periodo",
+      "predicate": "formar",
+      "predicate_text": "para formar",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_23bbf32932d2",
+        "as": "Ballet Nacional Chileno"
+       }
+      ],
+      "time": {
+       "value": "1945",
+       "kind": "year",
+       "start": "1945-01-01",
+       "end": "1945-12-31",
+       "explicit": false
+      },
+      "stem": "La danza en Chile",
+      "title": "La danza en Chile",
+      "part": "presentacion",
+      "unit": 15,
+      "char_start": 2472,
+      "char_end": 2699,
+      "sentence": "Estos tres bailarines, que fueron contratados luego por la Universidad de Chile para formar el primer conjunto estable nacional, el Ballet Nacional Chileno, traían una visión nueva de la danza, alejada de los patrones clásicos."
+     }
+    ]
+   },
+   {
+    "n": 30,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_14c38e717695",
+      "tier": "periodo",
+      "predicate": "crear",
+      "predicate_text": "Crea el Laboratorio de Bioquímica",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_e8bae69ce0ae",
+        "as": "Osvaldo Cori Moully"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_6ed074b3fbce",
+        "as": "Laboratorio de Bioquímica"
+       },
+       {
+        "role": "en",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       }
+      ],
+      "time": {
+       "value": "1956",
+       "kind": "year",
+       "start": "1956-01-01",
+       "end": "1956-12-31",
+       "explicit": true
+      },
+      "stem": "Osvaldo Cori Moully (1921-1987)",
+      "title": "Osvaldo Cori Moully (1921-1987)",
+      "part": "cronologia",
+      "unit": 25,
+      "char_start": 854,
+      "char_end": 957,
+      "sentence": "1956\nCrea el Laboratorio de Bioquímica en la Facultad de Química y Farmacia de la Universidad de Chile."
+     }
+    ]
+   },
+   {
+    "n": 31,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_c6a93632f8eb",
+      "tier": "periodo",
+      "predicate": "crear",
+      "predicate_text": "",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_63cd5ab35b69",
+        "as": "Departamento de Cine Experimental"
+       },
+       {
+        "role": "en",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       }
+      ],
+      "time": {
+       "value": "1957",
+       "kind": "year",
+       "start": "1957-01-01",
+       "end": "1957-12-31",
+       "explicit": true
+      },
+      "stem": "El Cine Documental en Chile (1896-1965)",
+      "title": "El Cine Documental en Chile (1896-1965)",
+      "part": "cronologia",
+      "unit": 28,
+      "char_start": 556,
+      "char_end": 634,
+      "sentence": "1957\nCreación del Departamento de Cine Experimental de la Universidad de Chile"
+     }
+    ]
+   },
+   {
+    "n": 32,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_5956ce0f3330",
+      "tier": "periodo",
+      "predicate": "crear",
+      "predicate_text": "crea",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_281f2518ee50",
+        "as": "Sociedad de Escritores de Chile"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_66ef47ca60ac",
+        "as": "Ediciones Alerce"
+       },
+       {
+        "role": "con",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       }
+      ],
+      "time": {
+       "value": "1958",
+       "kind": "year",
+       "start": "1958-01-01",
+       "end": "1958-12-31",
+       "explicit": true
+      },
+      "stem": "Sociedad de Escritores de Chile",
+      "title": "Sociedad de Escritores de Chile",
+      "part": "cronologia",
+      "unit": 20,
+      "char_start": 480,
+      "char_end": 555,
+      "sentence": "1958\nEn conjunto con la Universidad de Chile la SECh crea Ediciones Alerce."
+     }
+    ]
+   },
+   {
+    "n": 33,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_21f819607217",
+      "tier": "periodo",
+      "predicate": "inaugurar",
+      "predicate_text": "se inaugura",
+      "canonical": "p_ca20a3c62a13",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_262f9654a150",
+        "as": "El Rostro de Chile"
+       },
+       {
+        "role": "en",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       }
+      ],
+      "time": {
+       "value": "1960-10",
+       "kind": "date",
+       "start": "1960-10-01",
+       "end": "1960-10-31",
+       "explicit": true
+      },
+      "stem": "Antonio Quintana (1904-1972)",
+      "title": "Antonio Quintana (1904-1972)",
+      "part": "cronologia",
+      "unit": 20,
+      "char_start": 918,
+      "char_end": 1144,
+      "sentence": "1960\nSe publica el libro de poemas de Pablo Neruda Las piedras de Chile, con fotografías de Antonio Quintana. En octubre se inaugura en la Universidad de Chile, la exposición Rostro de Chile, de la cual fue uno de los gestores"
+     }
+    ]
+   },
+   {
+    "n": 34,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_0bbd15fa7f5d",
+      "tier": "periodo",
+      "predicate": "formar",
+      "predicate_text": "formó",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_670314d148a0",
+        "as": "Mario Orellana Rodríguez"
+       },
+       {
+        "role": "junto a",
+        "entity": "e_68434bfe5605",
+        "as": "Grete Mostny"
+       },
+       {
+        "role": "junto a",
+        "entity": "e_6136ff426201",
+        "as": "Bernardo Berdichewski"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_1fadb82bfa5a",
+        "as": "Licenciatura en Arqueología"
+       },
+       {
+        "role": "en",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       }
+      ],
+      "time": {
+       "value": "1968",
+       "kind": "year",
+       "start": "1968-01-01",
+       "end": "1968-12-31",
+       "explicit": true
+      },
+      "stem": "Mario Orellana Rodríguez (1930-)",
+      "title": "Mario Orellana Rodríguez (1930-)",
+      "part": "presentacion",
+      "unit": 11,
+      "char_start": 1230,
+      "char_end": 1371,
+      "sentence": "Cinco años más tarde, en 1968, junto a Grete Mostny y Bernardo Berdichewski, formó la Licenciatura en Arqueología en la Universidad de Chile."
+     },
+     {
+      "id": "s_ed0051dd8d04",
+      "tier": "periodo",
+      "predicate": "formar",
+      "predicate_text": "Forma",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_670314d148a0",
+        "as": "Mario Orellana Rodríguez"
+       },
+       {
+        "role": "junto a",
+        "entity": "e_68434bfe5605",
+        "as": "Grete Mostny"
+       },
+       {
+        "role": "junto a",
+        "entity": "e_6136ff426201",
+        "as": "Bernardo Berdichewski"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_1fadb82bfa5a",
+        "as": "Licenciatura en Arqueología"
+       },
+       {
+        "role": "en",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       }
+      ],
+      "time": {
+       "value": "1968",
+       "kind": "year",
+       "start": "1968-01-01",
+       "end": "1968-12-31",
+       "explicit": true
+      },
+      "stem": "Mario Orellana Rodríguez (1930-)",
+      "title": "Mario Orellana Rodríguez (1930-)",
+      "part": "cronologia",
+      "unit": 27,
+      "char_start": 202,
+      "char_end": 302,
+      "sentence": "1968\nForma, junto a Motsny y Berdichewsky, la Licenciatura de Arqueología en la Universidad de Chile"
+     }
+    ]
+   },
+   {
+    "n": 35,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_5c3220891845",
+      "tier": "periodo",
+      "predicate": "fundar",
+      "predicate_text": "fundó",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_670314d148a0",
+        "as": "Mario Orellana Rodríguez"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_1fadb82bfa5a",
+        "as": "Licenciatura en Arqueología"
+       },
+       {
+        "role": "en",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       }
+      ],
+      "time": {
+       "value": "1968",
+       "kind": "year",
+       "start": "1968-01-01",
+       "end": "1968-12-31",
+       "explicit": false
+      },
+      "stem": "Mario Orellana Rodríguez (1930-)",
+      "title": "Mario Orellana Rodríguez (1930-)",
+      "part": "presentacion",
+      "unit": 18,
+      "char_start": 2528,
+      "char_end": 2649,
+      "sentence": "Desde que fundó la Licenciatura en la Universidad de Chile, Mario Orellana instruyó a varias generaciones de arqueólogos."
+     }
+    ]
+   },
+   {
+    "n": 36,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_13bbcca1fc25",
+      "tier": "periodo",
+      "predicate": "crear",
+      "predicate_text": "se crea",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_d14af9a06424",
+        "as": "Profesor de Estado en Educación Básica"
+       },
+       {
+        "role": "en",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       }
+      ],
+      "time": {
+       "value": "1969",
+       "kind": "year",
+       "start": "1969-01-01",
+       "end": "1969-12-31",
+       "explicit": true
+      },
+      "stem": "Historia del profesorado en Chile (1842-1981)",
+      "title": "Historia del profesorado en Chile (1842-1981)",
+      "part": "cronologia",
+      "unit": 36,
+      "char_start": 2011,
+      "char_end": 2115,
+      "sentence": "1969\nPor decreto, se crea el título de Profesor de Estado en Educación Básica en la Universidad de Chile"
+     },
+     {
+      "id": "s_03523e36e36d",
+      "tier": "periodo",
+      "predicate": "crear",
+      "predicate_text": "se crea",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_d14af9a06424",
+        "as": "Profesor de Estado en Educación Básica"
+       },
+       {
+        "role": "en",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       }
+      ],
+      "time": {
+       "value": "1969",
+       "kind": "year",
+       "start": "1969-01-01",
+       "end": "1969-12-31",
+       "explicit": true
+      },
+      "stem": "Historia del profesorado en Chile (1842-1981)",
+      "title": "Historia del profesorado en Chile (1842-1981)",
+      "part": "cronologia",
+      "unit": 37,
+      "char_start": 2117,
+      "char_end": 2163,
+      "sentence": "1974\nOctubre. Se crea el Colegio de Profesores"
+     }
+    ]
+   },
+   {
+    "n": 37,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_f9e79aa39251",
+      "tier": "periodo",
+      "predicate": "inaugurar",
+      "predicate_text": "Inaugura",
+      "canonical": "p_ca20a3c62a13",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_670314d148a0",
+        "as": "Mario Orellana Rodríguez"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_ef653d73cd2b",
+        "as": "Departamento de Antropología"
+       },
+       {
+        "role": "de",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       }
+      ],
+      "time": {
+       "value": "1970",
+       "kind": "year",
+       "start": "1970-01-01",
+       "end": "1970-12-31",
+       "explicit": true
+      },
+      "stem": "Mario Orellana Rodríguez (1930-)",
+      "title": "Mario Orellana Rodríguez (1930-)",
+      "part": "cronologia",
+      "unit": 28,
+      "char_start": 304,
+      "char_end": 376,
+      "sentence": "1970\nInaugura el Departamento de Antropología de la Universidad de Chile"
+     }
+    ]
+   },
+   {
+    "n": 38,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_2e4c2dfd9a81",
+      "tier": "periodo",
+      "predicate": "crear un curso para aprender",
+      "predicate_text": "creó",
+      "canonical": "p_6afcf21b1940",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_fdd1229120eb",
+        "as": "Juan Uribe Echevarría"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_17f2bb935a49",
+        "as": "guitarrón"
+       },
+       {
+        "role": "en",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       }
+      ],
+      "time": {
+       "value": "1972",
+       "kind": "year",
+       "start": "1972-01-01",
+       "end": "1972-12-31",
+       "explicit": true
+      },
+      "stem": "El oficio del guitarronero",
+      "title": "El oficio del guitarronero",
+      "part": "cronologia",
+      "unit": 49,
+      "char_start": 3069,
+      "char_end": 3264,
+      "sentence": "1972\nJuan Uribe Echevarría creó un curso para aprender el guitarrón en la Universidad de Chile. El profesor fue el pircano Santos Rubio y sus alumnos fueron tres cantores a lo divino de Santiago."
+     }
+    ]
+   },
+   {
+    "n": 39,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_cef7941bbc82",
+      "tier": "periodo",
+      "predicate": "fundar",
+      "predicate_text": "se fundó",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_350b57563b48",
+        "as": "Sociedad Chilena de Autores e Intérpretes Musicales (SCD)"
+       },
+       {
+        "role": "bajo el alero de",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       }
+      ],
+      "time": {
+       "value": "1987",
+       "kind": "year",
+       "start": "1987-01-01",
+       "end": "1987-12-31",
+       "explicit": true
+      },
+      "stem": "Los sellos discográficos en Chile (1906-1987)",
+      "title": "Los sellos discográficos en Chile (1906-1987)",
+      "part": "presentacion",
+      "unit": 12,
+      "char_start": 2448,
+      "char_end": 2795,
+      "sentence": "Con la apertura cultural que comenzó a experimentarse en el país a fines de la dictadura de Augusto Pinochet, se fundó en 1987, bajo el alero de la Universidad de Chile, la Sociedad Chilena de Autores e Intérpretes Musicales (SCD) como un organismo que busca la promoción, difusión y protección de la actividad musical creada y producida en Chile."
+     }
+    ]
+   },
+   {
+    "n": 40,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_bb6b2680ceaa",
+      "tier": "periodo",
+      "predicate": "fundar",
+      "predicate_text": "Se funda",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_506da60f9b36",
+        "as": "Revista de historia indígena"
+       },
+       {
+        "role": "de",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       }
+      ],
+      "time": {
+       "value": "1991",
+       "kind": "year",
+       "start": "1991-01-01",
+       "end": "1991-12-31",
+       "explicit": true
+      },
+      "stem": "Revistas de Historia en Chile (1900 - 1980)",
+      "title": "Revistas de Historia en Chile (1900 - 1980)",
+      "part": "cronologia",
+      "unit": 20,
+      "char_start": 791,
+      "char_end": 863,
+      "sentence": "1991\nSe funda la Revista de historia indígena de la Universidad de Chile"
+     }
+    ]
+   },
+   {
+    "n": 41,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_b2d96d6a40f5",
+      "tier": "periodo",
+      "predicate": "inaugurar",
+      "predicate_text": "se inaugura",
+      "canonical": "p_ca20a3c62a13",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_11fa9565b456",
+        "as": "Biblioteca Nacional Folclórica de Chile"
+       },
+       {
+        "role": "en",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       }
+      ],
+      "time": {
+       "value": "1996",
+       "kind": "year",
+       "start": "1996-01-01",
+       "end": "1996-12-31",
+       "explicit": false
+      },
+      "stem": "Oreste Plath (1907-1996)",
+      "title": "Oreste Plath (1907-1996)",
+      "part": "cronologia",
+      "unit": 39,
+      "char_start": 2165,
+      "char_end": 2365,
+      "sentence": "1996\nOreste Plath fallece en Santiago. Tras su muerte, se inaugura la primera Biblioteca Nacional Folclórica de Chile, en la casa central de la Universidad de Chile y se crea la Fundación Oreste Plath"
+     }
+    ]
+   },
+   {
+    "n": 42,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_6aca288d9cc0",
+      "tier": "sinfecha",
+      "predicate": "crear",
+      "predicate_text": "creando",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_68261cf8ecf9",
+        "as": "Universidad de Chile"
+       },
+       {
+        "role": "objeto",
+        "literal": "nuevas facultades"
+       }
+      ],
+      "time": {
+       "value": null,
+       "kind": "unknown",
+       "start": null,
+       "end": null,
+       "explicit": false
+      },
+      "stem": "Universidad de Chile (1842-1990)",
+      "title": "Universidad de Chile (1842-1990)",
+      "part": "presentacion",
+      "unit": 5,
+      "char_start": 767,
+      "char_end": 961,
+      "sentence": "Durante los primeros años, la Universidad de Chile fue expandiendo sus planes de estudio y creando nuevas facultades, consolidándose como la principal institución de educación superior del país."
+     }
+    ]
+   }
+  ],
+  "entities": {
+   "e_70c9fae341c2": {
+    "name": "Andrés Bello",
+    "type": "PERSON"
+   },
+   "e_68261cf8ecf9": {
+    "name": "Universidad de Chile",
+    "type": "ORG"
+   },
+   "e_269be7624a2c": {
+    "name": "Escuela Normal de Preceptores",
+    "type": "ORG"
+   },
+   "e_aca5e96702b9": {
+    "name": "gobierno de Manuel Bulnes",
+    "type": "EVENT"
+   },
+   "e_51a6634af5f6": {
+    "name": "Escuela de Artes y Oficios",
+    "type": "ORG"
+   },
+   "e_873c7f306f09": {
+    "name": "Ley Orgánica que crea la Universidad de Chile",
+    "type": "EVENT"
+   },
+   "e_e49fbc1d0dc7": {
+    "name": "Instituto Nacional",
+    "type": "ORG"
+   },
+   "e_d64758a0ab47": {
+    "name": "José Victorino Lastarria",
+    "type": "PERSON"
+   },
+   "e_113a1a6e1c9e": {
+    "name": "Claudio Gay",
+    "type": "PERSON"
+   },
+   "e_86086dc1e9ff": {
+    "name": "Escuela de Bellas Artes",
+    "type": "ORG"
+   },
+   "e_456d79a8eaa8": {
+    "name": "cátedra de Enfermedades Mentales y de Higiene",
+    "type": "ROLE"
+   },
+   "e_c99c21495c8e": {
+    "name": "Ramón Elguero",
+    "type": "PERSON"
+   },
+   "e_485ee027f696": {
+    "name": "Ateneo de Santiago",
+    "type": "ORG"
+   },
+   "e_6e4a5777d55e": {
+    "name": "Santiago",
+    "type": "PLACE"
+   },
+   "e_43b8c2da5db2": {
+    "name": "Club del Progreso",
+    "type": "ORG"
+   },
+   "e_ed16cde0b2f4": {
+    "name": "Instituto Sismológico",
+    "type": "ORG"
+   },
+   "e_3cd272f8c89d": {
+    "name": "Federación de Estudiantes de la Universidad de Chile",
+    "type": "ORG"
+   },
+   "e_af93f21d391c": {
+    "name": "Salón de Primavera",
+    "type": "EVENT"
+   },
+   "e_b446a9b8106c": {
+    "name": "Salón de Artes de 1918",
+    "type": "EVENT"
+   },
+   "e_7c6aba91be4e": {
+    "name": "ciclo de cursos breves de divulgación científica",
+    "type": "EVENT"
+   },
+   "e_7025640a6fe7": {
+    "name": "Escuela de Artes Aplicadas",
+    "type": "ORG"
+   },
+   "e_cc050626b4c1": {
+    "name": "Instituto de Ciencias de Chile",
+    "type": "ORG"
+   },
+   "e_dc1b15d5389f": {
+    "name": "Escuelas de Temporada",
+    "type": "ORG"
+   },
+   "e_d4a49c57aa1a": {
+    "name": "Conservatorio Nacional de Música",
+    "type": "ORG"
+   },
+   "e_dd4394e06422": {
+    "name": "Escuela de Ballet",
+    "type": "ORG"
+   },
+   "e_97f5517c4594": {
+    "name": "Ministerio de Educación",
+    "type": "ORG"
+   },
+   "e_6a68e6a4afc2": {
+    "name": "gobierno de Juan Antonio Ríos",
+    "type": "EVENT"
+   },
+   "e_5d0f2c14ad90": {
+    "name": "Consejo de Acción Cultural",
+    "type": "ORG"
+   },
+   "e_dc62a0da57c7": {
+    "name": "Dirección General de Informaciones y Cultura",
+    "type": "ORG"
+   },
+   "e_54487470ff39": {
+    "name": "Dirección General de Bibliotecas",
+    "type": "ORG"
+   },
+   "e_1c24f51bfc10": {
+    "name": "Museo de Arte Popular Americano",
+    "type": "ORG"
+   },
+   "e_23bbf32932d2": {
+    "name": "Ballet Nacional Chileno",
+    "type": "ORG"
+   },
+   "e_e8bae69ce0ae": {
+    "name": "Osvaldo Cori Moully",
+    "type": "PERSON"
+   },
+   "e_6ed074b3fbce": {
+    "name": "Laboratorio de Bioquímica",
+    "type": "ORG"
+   },
+   "e_63cd5ab35b69": {
+    "name": "Centro de Cine Experimental",
+    "type": "ORG"
+   },
+   "e_281f2518ee50": {
+    "name": "Sociedad de Escritores de Chile",
+    "type": "ORG"
+   },
+   "e_66ef47ca60ac": {
+    "name": "Ediciones Alerce",
+    "type": "ORG"
+   },
+   "e_262f9654a150": {
+    "name": "El Rostro de Chile",
+    "type": "EVENT"
+   },
+   "e_670314d148a0": {
+    "name": "Mario Orellana Rodríguez",
+    "type": "PERSON"
+   },
+   "e_68434bfe5605": {
+    "name": "Grete Mostny",
+    "type": "PERSON"
+   },
+   "e_6136ff426201": {
+    "name": "Bernardo Berdichewski",
+    "type": "PERSON"
+   },
+   "e_1fadb82bfa5a": {
+    "name": "Licenciatura en Arqueología",
+    "type": "ORG"
+   },
+   "e_d14af9a06424": {
+    "name": "Profesor de Estado en Educación Básica",
+    "type": "OTHER"
+   },
+   "e_ef653d73cd2b": {
+    "name": "Departamento de Antropología",
+    "type": "ORG"
+   },
+   "e_fdd1229120eb": {
+    "name": "Juan Uribe Echevarría",
+    "type": "PERSON"
+   },
+   "e_17f2bb935a49": {
+    "name": "guitarrón",
+    "type": "OTHER"
+   },
+   "e_350b57563b48": {
+    "name": "Sociedad Chilena de Autores e Intérpretes Musicales (SCD)",
+    "type": "ORG"
+   },
+   "e_506da60f9b36": {
+    "name": "Revista de historia indígena",
+    "type": "WORK"
+   },
+   "e_11fa9565b456": {
+    "name": "Biblioteca Nacional Folclórica de Chile",
+    "type": "ORG"
+   }
+  },
+  "focal": [
+   "e_68261cf8ecf9"
+  ],
+  "queries": [
+   {
+    "label": "C1",
+    "ownLevel": 0,
+    "read": 42,
+    "ownRows": 12,
+    "levels": [
+     {
+      "name": "como se planteó",
+      "title": "Universidad de Chile (objeto) · «fundar» o «inaugurar» o «entrar en funcionamiento» o «crear» o «crear un curso para aprender»",
+      "url": "e=e_68261cf8ecf9~objeto&p=p_8aec4aa679d2&p=p_ca20a3c62a13&p=p_40adb0d29d42&p=p_b8bf7a39635c&p=p_6afcf21b1940",
+      "total": 27,
+      "minisites": 21
+     },
+     {
+      "name": "sin fijar los roles",
+      "title": "Universidad de Chile · «fundar» o «inaugurar» o «entrar en funcionamiento» o «crear» o «crear un curso para aprender»",
+      "url": "e=e_68261cf8ecf9&p=p_8aec4aa679d2&p=p_ca20a3c62a13&p=p_40adb0d29d42&p=p_b8bf7a39635c&p=p_6afcf21b1940",
+      "total": 63,
+      "minisites": 49
+     },
+     {
+      "name": "todo lo de estas entidades",
+      "title": "Universidad de Chile",
+      "url": "e=e_68261cf8ecf9",
+      "total": 514,
+      "minisites": 235
+     }
+    ]
+   }
+  ],
+  "bridges": [],
+  "linked": [
+   {
+    "mention": "Universidad de Chile",
+    "how": "nombre",
+    "candidates": [
+     {
+      "key": "e_68261cf8ecf9",
+      "name": "Universidad de Chile",
+      "type": "ORG",
+      "statements": 514,
+      "minisites": 235,
+      "years": [
+       1814,
+       2010
+      ],
+      "description": "Universidad chilena que lideró publicaciones de difusión de la ciencia y organizó en 1929 un ciclo de cursos de divulgación científica.",
+      "chosen": true
+     },
+     {
+      "key": "e_3cd272f8c89d",
+      "name": "Federación de Estudiantes de la Universidad de Chile",
+      "type": "ORG",
+      "statements": 147,
+      "minisites": 35,
+      "years": [
+       1900,
+       2005
+      ],
+      "description": "Organización estudiantil chilena fundada en 1906, principal ámbito de la organización política juvenil de vanguardia.",
+      "chosen": false
+     },
+     {
+      "key": "e_c505fe8595ee",
+      "name": "Instituto Pedagógico de la Universidad de Chile",
+      "type": "ORG",
+      "statements": 114,
+      "minisites": 51,
+      "years": [
+       1869,
+       1989
+      ],
+      "description": "Institución de la Universidad de Chile donde se formó el Grupo América y donde Cuevas se graduó como profesor de Filosofía.",
+      "chosen": false
+     },
+     {
+      "key": "e_5ddea9c5254d",
+      "name": "Facultad de Filosofía y Humanidades de la Universidad de Chile",
+      "type": "ORG",
+      "statements": 62,
+      "minisites": 39,
+      "years": [
+       1843,
+       2006
+      ],
+      "description": "Facultad de la Universidad de Chile donde Labarca obtuvo una plaza de profesora extraordinaria en 1922.",
+      "chosen": false
+     }
+    ]
+   }
+  ],
+  "missing": [],
+  "read": {
+   "ambito": "grafo",
+   "menciones": [
+    "Universidad de Chile"
+   ],
+   "desde": null,
+   "hasta": null,
+   "tipo": "hecho"
+  },
+  "stats": {
+   "seconds": 2.73,
+   "cost": 0.000178,
+   "readRows": 42,
+   "cited": 10,
+   "dropped": 0,
+   "flagged": 0,
+   "calls": [
+    {
+     "step": "leer",
+     "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+     "prompt_tokens": 741,
+     "completion_tokens": 40,
+     "cached_tokens": 640,
+     "reasoning_tokens": 0,
+     "cost": 2.35396e-05,
+     "seconds": 0.67,
+     "finish": "stop"
+    },
+    {
+     "step": "consultar",
+     "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+     "prompt_tokens": 2750,
+     "completion_tokens": 95,
+     "cached_tokens": 2688,
+     "reasoning_tokens": 0,
+     "cost": 4.190872e-05,
+     "seconds": 0.81,
+     "finish": "stop"
+    },
+    {
+     "step": "responder",
+     "model": "zai-org/GLM-5.3-Flash",
+     "prompt_tokens": 3279,
+     "completion_tokens": 129,
+     "cached_tokens": 3072,
+     "reasoning_tokens": 0,
+     "cost": 0.00011262600000000002,
+     "seconds": 1.14,
+     "finish": "stop"
+    }
+   ]
+  }
+ },
+ "trace": {
+  "steps": [
+   {
+    "round": 1,
+    "plan": {
+     "consultas": [
+      {
+       "entidades": [
+        {
+         "id": "E1",
+         "rol": "objeto"
+        }
+       ],
+       "modo": "todas",
+       "predicados": [
+        "fundar",
+        "crear",
+        "inaugurar",
+        "entrar en funcionamiento"
+       ],
+       "desde": null,
+       "hasta": null,
+       "palabras": "",
+       "tipo_participante": null
+      }
+     ],
+     "ver_antes": false
+    }
+   }
+  ],
+  "unknown_words": [],
+  "calls": [
+   {
+    "step": "leer",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "sent": "¿Cuándo se fundó la Universidad de Chile?",
+    "got": "{\"ambito\": \"grafo\", \"menciones\": [\"Universidad de Chile\"], \"desde\": null, \"hasta\": null, \"tipo\": \"hecho\"}"
+   },
+   {
+    "step": "consultar",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "sent": "Pregunta: «¿Cuándo se fundó la Universidad de Chile?»\nLeído de la pregunta: tipo «hecho»; período: no dice.\n\nEntidades del grafo para «Universidad de Chile»:\n[E1] Universidad de Chile · organización · 514 afirmaciones en 235 minisitios · 1814–2010 · «Universidad chilena que lideró publicaciones de difusión de la ciencia y organizó en 1929 un ciclo de cursos de divulgación científica.»\n     perfil: en (208): estudiar 41, desempeñarse 14, fundar 13, titularse 13, ingresar 10, recibirse 9, presentar 7, ingresar a estudiar 6, iniciar 5, realizar 5, recibir 5, egresar 4, inaugurar 4, continuar 3, dictar 3, enseñar 3, asumir 2, concluir 2, desempeñar 2, dirigir 2, iniciar sus estudios 2, participar 2, pronunciar 2, reemplazar 2, seguir 2, terminar 2, acompañar, ascender, ayudar a organizar, cambiarse, combinar, comenzar a dar clases, comenzar la persecución abierta, contratar, convertirse, crear un curso para aprender, dedicarse, desarrollar las primeras actividades culturales, despedir, y 30 más; de (124): egresar 13, nombrar 7, recibirse 7, desempeñarse 5, elegir 5, recibir 5, fundar 4, pasar a depender 4, ser rector 4, titularse 4, nombrar miembro 3, retirarse 3, designar 2, iniciar la construcción 2, no titularse 2, y 50 más; sujeto (71): fundar 5, contratar 3, entrar en funcionamiento 3, iniciar 3, perder 3, realizar 3, encabezar 2, y 42 más; a (41): ingresar 19, ingresar a estudiar 3, retirarse 3, vincularse 3, integrarse 2, y 11 más; objeto (37): fundar 23, inaugurar 4, encabezar 2, concluir, y 7 más; por (6): cambiar, estar compuesto, llevar a cabo, y 3 más; para (3): diseñar, encargarse, realizar; con (3): fundar, publicar, surgir; al amparo de (2): comenzar a dar clases, desempeñarse; entre (2): desarrollarse, producir; como (2): escribir, trabajar; bajo el alero de (2): fundar, grabar; a través de (2): fundar, intervenir; atributo (2): nacer, nombrar; ante (1); bajo la supervisión de (1); al alero de (1); en representación de (1); por parte de (1); bajo (1); desde (1); durante (1); al interior de (1)\n     aparece con: Gabriel Salazar 11, Andrés Bello 11, Ley Orgánica que crea la Universidad de Chile 11, Roque Esteban Scarpa 10, Mario Orellana Rodríguez 9, Ignacio Domeyko 8, Amanda Labarca 7, Valentín Letelier 7\n[E2] Federación de Estudiantes de la Universidad de Chile · organización · 147 afirmaciones en 35 minisitios · 1900–2005 · «Organización estudiantil chilena fundada en 1906, principal ámbito de la organización política juvenil de vanguardia.»\n     perfil: de (55): elegir 7, asaltar 5, ser órgano 5, destruir 4, asumir la presidencia 2, formar parte 2, obtener el primer premio 2, ser presidente 2, agudizarse la oposición, asaltar el local de reunión, convertirse en las primeras mujeres, culminar la refundación, dar cuenta de las actividades estudiantiles, derrotar, destruir el material, destruir la sede, entrar, establecer la necesidad, funcionar como espacio para dar cuenta de las actividades, fundar, ganar el concurso, imponer la disolución, informar la constitución, no significar la clausura, realizar, realizar una ceremonia de conmemoración, recibir, reflejarse, representar la pervivencia, retomar, separarse, ser, ser publicación, ser revista; sujeto (46): realizar 7, participar 3, mantener 2, presentar 2, acusar, apoyar, caracterizarse, celebrar, compartir, consolidar, criticar, dar cuenta, decidir tomar posesión, dedicar, defender, denunciar, desafiar, dividirse, encabezar las protestas estudiantiles contra la imposición, encauzar, y 16 más; objeto (27): fundar 10, asaltar 2, democratizar 2, destruir 2, disolver 2, proscribir 2, reemplazar 2, atacar, encabezar, y 3 más; a (6): acercarse, dirigirse, entrar, incitar, y 2 más; en (3): participar, reelegir, velar; al alero de (2): aparecer, hacer sus primeras armas; ante (2): elegir, representar; sobre (2): publicar, reducir; a través de (1): asumir; organizado por (1): ganar; desde (1): pronunciar; como (1): servir de cobertura y apoyo\n     aparece con: revista Claridad 11, Julio Barrenechea 5, revista Juventud 5, José Domingo Gómez Rojas 4, Elena Caffarena 4, gobierno de Juan Luis Sanfuentes 4, monumento a los hermanos Amunátegui 4, Primera Convención de Estudiantes 4\n[E3] Instituto Pedagógico de la Universidad de Chile · organización · 114 afirmaciones en 51 minisitios · 1869–1989 · «Institución de la Universidad de Chile donde se formó el Grupo América y donde Cuevas se graduó como profesor de Filosofía.»\n[E4] Facultad de Filosofía y Humanidades de la Universidad de Chile · organización · 62 afirmaciones en 39 minisitios · 1843–2006 · «Facultad de la Universidad de Chile donde Labarca obtuvo una plaza de profesora extraordinaria en 1922.»",
+    "got": "{\"consultas\": [{\"entidades\": [{\"id\": \"E1\", \"rol\": \"objeto\"}], \"modo\": \"todas\", \"predicados\": [\"fundar\", \"crear\", \"inaugurar\", \"entrar en funcionamiento\"], \"desde\": null, \"hasta\": null, \"palabras\": \"\", \"tipo_participante\": null}], \"ver_antes\": false}"
+   },
+   {
+    "step": "responder",
+    "model": "zai-org/GLM-5.3-Flash",
+    "sent": "Pregunta: «¿Cuándo se fundó la Universidad de Chile?»\n\nConsulta 1: Universidad de Chile (objeto) · «fundar» o «inaugurar» o «entrar en funcionamiento» o «crear» o «crear un curso para aprender».\n[1] fundar {sujeto: Andrés Bello, objeto: Universidad de Chile}, s. XIX — «Intelectuales liberales del siglo XIX»\n[2] fundar {objeto: Universidad de Chile}, s. XIX — «La lengua española en Chile»\n[3] crear {objeto: Universidad de Chile, objeto: Escuela Normal de Preceptores}, 1840–1849 — «Ortografía en Chile (1823-1927)»\n[4] fundar {sujeto: gobierno de Manuel Bulnes, objeto: Universidad de Chile, objeto: Escuela de Artes y Oficios}, 1841–1851 — «Manuel Bulnes Prieto (1799-1866)»\n[5] crear {sujeto: Ley Orgánica que crea la Universidad de Chile, objeto: Universidad de Chile}, 19 nov 1842 ×6 — «Arquitectura en Chile durante el siglo XIX» · «El Instituto Nacional» · «La Revista de Ciencias i Letras (1857)» …\n[6] crear {objeto: Universidad de Chile}, 19 nov 1842 — «Inicios de la instrucción primaria en Chile (1840-1920)»\n[7] crear {objeto: Universidad de Chile}, 1842 ×3 — «El Museo de Ambas Américas (1842)» · «Manuel Bulnes Prieto (1799-1866)» · «Mujeres y profesiones universitarias (1900-1950)»\n[8] crear {sujeto: Ley Orgánica que crea la Universidad de Chile, objeto: Universidad de Chile}, 1842 ×5 — «El Semanario de Santiago (1842-1843)» · «Inicios y desarrollo del pensamiento pedagógico en Chile» · «La ingeniería en el siglo XIX» …\n[9] fundar {objeto: Universidad de Chile}, 1843 — «El Museo de Ambas Américas (1842)»\n[10] inaugurar {objeto: Universidad de Chile}, 1843 ×4 — «El Semanario de Santiago (1842-1843)» · «José Victorino Lastarria (1817-1888)» · «Universidad de Chile (1842-1990)»\n[11] fundar {objeto: Instituto Nacional, objeto: Universidad de Chile} — «La educación primaria y secundaria femenina en Chile (1813-1920)»\n[12] crear {objeto: Universidad de Chile} ×2 — «La educación técnica en Chile» · «La salud pública en Chile (1910-1950)»\nOtras afirmaciones de las mismas entidades, como contexto (30 de 514):\n[13] empezar a funcionar {sujeto: Universidad de Chile, bajo la rectoría de: Andrés Bello}, 1843 — «El Semanario de Santiago (1842-1843)»\n[14] comenzar a funcionar {sujeto: Universidad de Chile}, 1843 ×2 — «Primeras universidades en Chile (1622-1843)»\n[15] inaugurar {sujeto: José Victorino Lastarria, objeto: «la polémica historiográfica», en: Universidad de Chile, sobre: Claudio Gay, sobre: Andrés Bello}, 22 sep 1844 — «Claudio Gay Mouret (1800-1873)»\n[16] crear {objeto: Escuela de Bellas Artes, en: Universidad de Chile}, 1859 — «Academia de Pintura (1849-)»\n[17] crear {sujeto: Universidad de Chile, objeto: cátedra de Enfermedades Mentales y de Higiene, a cargo de: Ramón Elguero}, 1869 — «La Casa de Orates de Santiago (1852-1891)»\n[18] fundar {objeto: Ateneo de Santiago, en: Santiago, sujeto: Club del Progreso, sujeto: Universidad de Chile}, 1890 — «La construcción social de lo masculino en Chile (1850-1950)»\n[19] crear {sujeto: Universidad de Chile, objeto: Instituto Sismológico}, 1908 — «El desarrollo de la geología en Chile»\n[20] crear {sujeto: Federación de Estudiantes de la Universidad de Chile, objeto: Salón de Primavera, en: Universidad de Chile, en protesta a: Salón de Artes de 1918}, 1918 — «Camilo Mori (1896-1973)»\n[21] inaugurar {sujeto: Universidad de Chile, objeto: ciclo de cursos breves de divulgación científica}, 6 ago 1929 — «Publicaciones de divulgación científica (1909-1962)»\n[22] crear {objeto: Escuela de Artes Aplicadas, de: Universidad de Chile}, 1929 — «Desarrollo del afiche en Chile (1905-1973)»\n[23] fundar {objeto: Instituto de Ciencias de Chile, en: Universidad de Chile}, 1930 — «Las Ciencias Exactas en Chile (1930 - 2010)»\n[24] formar {objeto: «los primeros cursos especiales», para: «la formación de profesores de filosofía», en: Universidad de Chile}, 1935 — «Inicios y desarrollo formal de la Filosofía en Chile»\n[25] inaugurar {objeto: Escuelas de Temporada, en: Universidad de Chile}, 5 ene 1936 — «Estudios de folclor, cultura popular y patrimonio cultural inmaterial (1909-2003)»\n[26] crear {objeto: Conservatorio Nacional de Música, objeto: Escuela de Ballet, a través de: Ministerio de Educación, a través de: Universidad de Chile}, 1938–1941 — «Dramaturgia chilena (1900-1950)»\n[27] crear {sujeto: gobierno de Juan Antonio Ríos, objeto: Consejo de Acción Cultural, de: Dirección General de Informaciones y Cultura, de: Dirección General de Bibliotecas, de: Universidad de Chile}, 1943 — «Dirección General de Informaciones y Cultura (DIC) (1941-1947)»\n[28] fundar {sujeto: Universidad de Chile, objeto: Museo de Arte Popular Americano}, 1944 — «Tomás Lago Pinto (1903-1975)»\n[29] formar {sujeto: Universidad de Chile, objeto: Ballet Nacional Chileno}, 1945 — «La danza en Chile»\n[30] crear {sujeto: Osvaldo Cori Moully, objeto: Laboratorio de Bioquímica, en: Universidad de Chile}, 1956 — «Osvaldo Cori Moully (1921-1987)»\n[31] crear {objeto: Centro de Cine Experimental, en: Universidad de Chile}, 1957 — «El Cine Documental en Chile (1896-1965)»\n[32] crear {sujeto: Sociedad de Escritores de Chile, objeto: Ediciones Alerce, con: Universidad de Chile}, 1958 — «Sociedad de Escritores de Chile»\n[33] inaugurar {objeto: El Rostro de Chile, en: Universidad de Chile}, oct 1960 — «Antonio Quintana (1904-1972)»\n[34] formar {sujeto: Mario Orellana Rodríguez, junto a: Grete Mostny, junto a: Bernardo Berdichewski, objeto: Licenciatura en Arqueología, en: Universidad de Chile}, 1968 ×2 — «Mario Orellana Rodríguez (1930-)»\n[35] fundar {sujeto: Mario Orellana Rodríguez, objeto: Licenciatura en Arqueología, en: Universidad de Chile}, 1968 — «Mario Orellana Rodríguez (1930-)»\n[36] crear {objeto: Profesor de Estado en Educación Básica, en: Universidad de Chile}, 1969 ×2 — «Historia del profesorado en Chile (1842-1981)»\n[37] inaugurar {sujeto: Mario Orellana Rodríguez, objeto: Departamento de Antropología, de: Universidad de Chile}, 1970 — «Mario Orellana Rodríguez (1930-)»\n[38] crear un curso para aprender {sujeto: Juan Uribe Echevarría, objeto: guitarrón, en: Universidad de Chile}, 1972 — «El oficio del guitarronero»\n[39] fundar {objeto: Sociedad Chilena de Autores e Intérpretes Musicales (SCD), bajo el alero de: Universidad de Chile}, 1987 — «Los sellos discográficos en Chile (1906-1987)»\n[40] fundar {objeto: Revista de historia indígena, de: Universidad de Chile}, 1991 — «Revistas de Historia en Chile (1900 - 1980)»\n[41] inaugurar {objeto: Biblioteca Nacional Folclórica de Chile, en: Universidad de Chile}, 1996 — «Oreste Plath (1907-1996)»\n[42] crear {sujeto: Universidad de Chile, objeto: «nuevas facultades»} — «Universidad de Chile (1842-1990)»",
+    "got": "{\"respuesta\": \"La Universidad de Chile fue creada por la Ley Orgánica que crea la Universidad de Chile el 19 de noviembre de 1842 [5][6][8]. Fue fundada e inaugurada en 1843 [9][10], año en que comenzó a funcionar bajo la rectoría de Andrés Bello [13][14]. El grafo también registra su fundación en el siglo XIX, atribuida a Andrés Bello [1][2], y durante el gobierno de Manuel Bulnes (1841-1851) [4].\", \"en_grafo\": true}"
+   }
+  ],
+  "setup": "2026-11-30|deepseek-ai/DeepSeek-V4.1-Flash-1017|deepseek-ai/DeepSeek-V4.1-Flash-1017|zai-org/GLM-5.3-Flash"
+ }
+}

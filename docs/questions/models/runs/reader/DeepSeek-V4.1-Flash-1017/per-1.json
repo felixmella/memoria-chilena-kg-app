@@ -1,0 +1,13 @@
+{
+ "id": "per-1",
+ "read": {
+  "ambito": "grafo",
+  "menciones": [],
+  "desde": 1891,
+  "hasta": 1891,
+  "tipo": "periodo"
+ },
+ "seconds": 0.54,
+ "cost": 2.31476e-05,
+ "calls": 1
+}

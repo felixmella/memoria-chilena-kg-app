@@ -1,0 +1,465 @@
+{
+ "id": "salto-2",
+ "kind": "modelo",
+ "plans": [
+  {
+   "consultas": [
+    {
+     "entidades": [
+      {
+       "id": "E1",
+       "rol": null
+      }
+     ],
+     "modo": "todas",
+     "predicados": [
+      "fundar",
+      "organizar",
+      "proponer la creación",
+      "auspiciar la creación"
+     ],
+     "desde": null,
+     "hasta": null,
+     "palabras": "",
+     "tipo_participante": null
+    }
+   ],
+   "ver_antes": true
+  },
+  {
+   "consultas": [
+    {
+     "entidades": [
+      {
+       "id": "E3",
+       "rol": null
+      }
+     ],
+     "modo": "cualquiera",
+     "predicados": [],
+     "desde": null,
+     "hasta": null,
+     "palabras": "",
+     "tipo_participante": null
+    }
+   ],
+   "ver_antes": false
+  }
+ ],
+ "failed": null,
+ "queries": [
+  {
+   "label": "C1",
+   "ownLevel": 0,
+   "read": 10,
+   "ownRows": 8,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Sociedad de Fomento Fabril · «fundar» o «organizar» o «proponer la creación» o «auspiciar la creación»",
+     "url": "e=e_048f46aca338&p=p_8aec4aa679d2&p=p_1f8dc2506796&p=p_f70445e0f798&p=p_b4eef4ccb057",
+     "total": 9,
+     "minisites": 8
+    },
+    {
+     "name": "todo lo de estas entidades",
+     "title": "Sociedad de Fomento Fabril",
+     "url": "e=e_048f46aca338",
+     "total": 11,
+     "minisites": 9
+    }
+   ]
+  },
+  {
+   "label": "C2",
+   "ownLevel": 0,
+   "read": 110,
+   "ownRows": 164,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Vicente Pérez Rosales",
+     "url": "e=e_b42a57e9ca2a",
+     "total": 174,
+     "minisites": 12
+    }
+   ]
+  }
+ ],
+ "read": [
+  [
+   "s_c0bc05aaf608"
+  ],
+  [
+   "s_0ef72e00e633",
+   "s_9b7e61970d5c"
+  ],
+  [
+   "s_d1833a7d239e"
+  ],
+  [
+   "s_fad0c868e1af"
+  ],
+  [
+   "s_a00405d0f673"
+  ],
+  [
+   "s_f4f16544555b"
+  ],
+  [
+   "s_349bfe5661a1"
+  ],
+  [
+   "s_e0b0eb019967"
+  ],
+  [
+   "s_19477adf73f3"
+  ],
+  [
+   "s_ec9f2747dded"
+  ],
+  [
+   "s_ade77f0ec482",
+   "s_9f3462f5c3af"
+  ],
+  [
+   "s_c9a893785996"
+  ],
+  [
+   "s_d5d7d098c402"
+  ],
+  [
+   "s_5a4e78153424"
+  ],
+  [
+   "s_6f28c3f99d9f"
+  ],
+  [
+   "s_83b77153d5db"
+  ],
+  [
+   "s_93eeba20a084"
+  ],
+  [
+   "s_9a85d702defb"
+  ],
+  [
+   "s_0a1af4597ac6"
+  ],
+  [
+   "s_8225ae9e437c"
+  ],
+  [
+   "s_27da225dc1ed"
+  ],
+  [
+   "s_06dab8f6a901"
+  ],
+  [
+   "s_cec8624edd02"
+  ],
+  [
+   "s_7fc1cfc8e519"
+  ],
+  [
+   "s_01bfc467fdb3"
+  ],
+  [
+   "s_5c2ab0aa352f"
+  ],
+  [
+   "s_1b5097d7af43"
+  ],
+  [
+   "s_2693bd647ca5"
+  ],
+  [
+   "s_b4994f614696"
+  ],
+  [
+   "s_15f39c7f0a04"
+  ],
+  [
+   "s_ac8a4bc8a6cc"
+  ],
+  [
+   "s_91bd44b28ddd"
+  ],
+  [
+   "s_966ec04e417c"
+  ],
+  [
+   "s_3e2810c3157a"
+  ],
+  [
+   "s_4fa319be287c"
+  ],
+  [
+   "s_a1ebda95e648"
+  ],
+  [
+   "s_5e41a749e081"
+  ],
+  [
+   "s_385d0d6ada63"
+  ],
+  [
+   "s_429f1ebdff3c"
+  ],
+  [
+   "s_7d52419f26de"
+  ],
+  [
+   "s_6ea1e8951483"
+  ],
+  [
+   "s_6fe3cc76ae05"
+  ],
+  [
+   "s_79cd71905039"
+  ],
+  [
+   "s_cac06713d11f"
+  ],
+  [
+   "s_d8b4e57661a0"
+  ],
+  [
+   "s_e179c7de59f5"
+  ],
+  [
+   "s_827183a0234c"
+  ],
+  [
+   "s_1bb22173fd1b"
+  ],
+  [
+   "s_8e9b9279fb70"
+  ],
+  [
+   "s_92c0fab82e80"
+  ],
+  [
+   "s_a602ac34df2a"
+  ],
+  [
+   "s_590d45d588e7"
+  ],
+  [
+   "s_971708e139f8"
+  ],
+  [
+   "s_79db8858c795"
+  ],
+  [
+   "s_105c1f6d954c"
+  ],
+  [
+   "s_da5d1f84996a",
+   "s_ddd43b09abc5"
+  ],
+  [
+   "s_5b78ce54e52b"
+  ],
+  [
+   "s_81f8bcf5840a"
+  ],
+  [
+   "s_8697a9557d9d"
+  ],
+  [
+   "s_8add11d5af0a"
+  ],
+  [
+   "s_c8953c4386c1"
+  ],
+  [
+   "s_630b05a8759a",
+   "s_5a2a999fa851"
+  ],
+  [
+   "s_0910d917d806"
+  ],
+  [
+   "s_7121e433c0e9"
+  ],
+  [
+   "s_6aa4aa4afbb7"
+  ],
+  [
+   "s_7bd375b047d3"
+  ],
+  [
+   "s_a290c43e12b5"
+  ],
+  [
+   "s_d84a0e8e35b6"
+  ],
+  [
+   "s_eeb6a155355e"
+  ],
+  [
+   "s_b93c6593bc73",
+   "s_f3d0c7da6016"
+  ],
+  [
+   "s_1676e67bf6dd"
+  ],
+  [
+   "s_abe667c0ae22"
+  ],
+  [
+   "s_dea2f3bd9dbf"
+  ],
+  [
+   "s_69db94dbe143"
+  ],
+  [
+   "s_7089fe15f838"
+  ],
+  [
+   "s_1a59f007f061"
+  ],
+  [
+   "s_1f0a6ec233d1"
+  ],
+  [
+   "s_5d5e388f978f"
+  ],
+  [
+   "s_b4d697d15853"
+  ],
+  [
+   "s_b888af23c76c"
+  ],
+  [
+   "s_4732e09ff130"
+  ],
+  [
+   "s_92181522b3fd",
+   "s_44be0c615d80"
+  ],
+  [
+   "s_269dc5a74993"
+  ],
+  [
+   "s_2b8be2100c7d",
+   "s_5b372ed31e17"
+  ],
+  [
+   "s_622b4bb63f49",
+   "s_c865d2e20cad"
+  ],
+  [
+   "s_2f029fb8ce3f"
+  ],
+  [
+   "s_46e9d08c67b6"
+  ],
+  [
+   "s_114d8f958d1a"
+  ],
+  [
+   "s_232d4819cd14"
+  ],
+  [
+   "s_5becddd30675"
+  ],
+  [
+   "s_6c7e9539d771"
+  ],
+  [
+   "s_ff512c091a63"
+  ],
+  [
+   "s_d9a6e821e718"
+  ],
+  [
+   "s_adce930254b4"
+  ],
+  [
+   "s_57ceb6d057a2"
+  ],
+  [
+   "s_36de4c7c0a5b"
+  ],
+  [
+   "s_9084d39eed0c"
+  ],
+  [
+   "s_7bb41788b60f"
+  ],
+  [
+   "s_fc5ccd31b0c4"
+  ],
+  [
+   "s_070c5f87091e"
+  ],
+  [
+   "s_9504f6e52d7d"
+  ],
+  [
+   "s_af190d52bbc6"
+  ],
+  [
+   "s_851cce59efc9"
+  ],
+  [
+   "s_d4739bc5e2ff"
+  ],
+  [
+   "s_fbd53a17bf60"
+  ],
+  [
+   "s_06849cf230bd"
+  ],
+  [
+   "s_a28b88679756"
+  ],
+  [
+   "s_9dee409b9682",
+   "s_6c28cb900580"
+  ],
+  [
+   "s_fbde9e11205d"
+  ],
+  [
+   "s_13893e8e64e6"
+  ],
+  [
+   "s_4d3d20b65445"
+  ],
+  [
+   "s_8e6154db44dd"
+  ],
+  [
+   "s_dbb7622d5adc"
+  ],
+  [
+   "s_1f661cf31880"
+  ],
+  [
+   "s_4ccad6b1ca4b"
+  ],
+  [
+   "s_b2c254e8f5d8"
+  ],
+  [
+   "s_8be437483b9c"
+  ],
+  [
+   "s_b5ccfae07b2a"
+  ],
+  [
+   "s_5f830649a383"
+  ],
+  [
+   "s_317d4b5899b5"
+  ]
+ ],
+ "own": 118,
+ "seconds": 1.73,
+ "cost": 0.00014598472,
+ "calls": 2,
+ "tokens_out": 172
+}

@@ -1,0 +1,63 @@
+{
+ "id": "rel-2",
+ "kind": "modelo",
+ "plans": [
+  {
+   "consultas": [
+    {
+     "entidades": [
+      {
+       "id": "E1",
+       "rol": null
+      },
+      {
+       "id": "E5",
+       "rol": null
+      }
+     ],
+     "modo": "todas",
+     "predicados": [],
+     "desde": null,
+     "hasta": null,
+     "palabras": "",
+     "tipo_participante": null
+    }
+   ],
+   "ver_antes": false
+  }
+ ],
+ "failed": null,
+ "queries": [
+  {
+   "label": "C1",
+   "ownLevel": 0,
+   "read": 3,
+   "ownRows": 3,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Pablo Neruda y Winnipeg",
+     "url": "e=e_c6f79bb3d074&e=e_405a55357e1e",
+     "total": 3,
+     "minisites": 3
+    }
+   ]
+  }
+ ],
+ "read": [
+  [
+   "s_9a1e2f87f8f8"
+  ],
+  [
+   "s_7715cf7f4bd1"
+  ],
+  [
+   "s_5ed8041de566"
+  ]
+ ],
+ "own": 3,
+ "seconds": 1.85,
+ "cost": 0.00025500939987712,
+ "calls": 1,
+ "tokens_out": 126
+}

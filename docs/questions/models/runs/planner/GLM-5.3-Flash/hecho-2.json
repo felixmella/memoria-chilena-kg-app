@@ -1,0 +1,212 @@
+{
+ "id": "hecho-2",
+ "kind": "modelo",
+ "plans": [
+  {
+   "consultas": [
+    {
+     "entidades": [
+      {
+       "id": "E1",
+       "rol": "objeto"
+      }
+     ],
+     "modo": "cualquiera",
+     "predicados": [
+      "fundar",
+      "crear",
+      "inaugurar",
+      "nacer"
+     ],
+     "desde": null,
+     "hasta": null,
+     "palabras": "",
+     "tipo_participante": null
+    }
+   ],
+   "ver_antes": false
+  }
+ ],
+ "failed": null,
+ "queries": [
+  {
+   "label": "C1",
+   "ownLevel": 0,
+   "read": 42,
+   "ownRows": 12,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Universidad de Chile (objeto) · «fundar» o «nacer» o «inaugurar» o «crear» o «crear un curso para aprender»",
+     "url": "e=e_68261cf8ecf9~objeto&p=p_8aec4aa679d2&p=p_d351fa946f89&p=p_ca20a3c62a13&p=p_b8bf7a39635c&p=p_6afcf21b1940",
+     "total": 27,
+     "minisites": 21
+    },
+    {
+     "name": "sin fijar los roles",
+     "title": "Universidad de Chile · «fundar» o «nacer» o «inaugurar» o «crear» o «crear un curso para aprender»",
+     "url": "e=e_68261cf8ecf9&p=p_8aec4aa679d2&p=p_d351fa946f89&p=p_ca20a3c62a13&p=p_b8bf7a39635c&p=p_6afcf21b1940",
+     "total": 62,
+     "minisites": 50
+    },
+    {
+     "name": "todo lo de estas entidades",
+     "title": "Universidad de Chile",
+     "url": "e=e_68261cf8ecf9",
+     "total": 514,
+     "minisites": 235
+    }
+   ]
+  }
+ ],
+ "read": [
+  [
+   "s_ecaaf7ee4d81"
+  ],
+  [
+   "s_8908447e17fb"
+  ],
+  [
+   "s_09412d4e1aa8"
+  ],
+  [
+   "s_6809b179e06e"
+  ],
+  [
+   "s_df032cc5b438",
+   "s_742ebc699984",
+   "s_cce7207d4079",
+   "s_5bdec496062d",
+   "s_3bb0d5a6257c",
+   "s_fd3781c1bbc0"
+  ],
+  [
+   "s_d7bbbbc26235"
+  ],
+  [
+   "s_3b7a3bdccc75",
+   "s_18f37e077957",
+   "s_dd08ba2fb960"
+  ],
+  [
+   "s_0294cdd140d3",
+   "s_c46d9071f3c1",
+   "s_36a30fc6afb2",
+   "s_5a5496bf6c86",
+   "s_c2826d5cf00b"
+  ],
+  [
+   "s_489d1e40a8e2"
+  ],
+  [
+   "s_27a8f05154a4",
+   "s_edd2e05ed8b3",
+   "s_20408b7b5062",
+   "s_0479535c01d6"
+  ],
+  [
+   "s_9ccafef3e1aa"
+  ],
+  [
+   "s_f0849c1478e9",
+   "s_6b8103f61610"
+  ],
+  [
+   "s_1a23b06b7f39"
+  ],
+  [
+   "s_be023ab19ae1"
+  ],
+  [
+   "s_6c685977dd8c"
+  ],
+  [
+   "s_f24d8cebe28b"
+  ],
+  [
+   "s_d693bf0002a5"
+  ],
+  [
+   "s_c6738445f6cb"
+  ],
+  [
+   "s_407696ef8ec0"
+  ],
+  [
+   "s_c8365ada824e"
+  ],
+  [
+   "s_8fcf7b891245"
+  ],
+  [
+   "s_8672de36b662"
+  ],
+  [
+   "s_7853df938700"
+  ],
+  [
+   "s_5a4799120244"
+  ],
+  [
+   "s_76a69052631e"
+  ],
+  [
+   "s_a4a58880de68"
+  ],
+  [
+   "s_0604d243669d"
+  ],
+  [
+   "s_c5c8674107ad"
+  ],
+  [
+   "s_7b121607d98e"
+  ],
+  [
+   "s_14c38e717695"
+  ],
+  [
+   "s_c6a93632f8eb"
+  ],
+  [
+   "s_5956ce0f3330"
+  ],
+  [
+   "s_21f819607217"
+  ],
+  [
+   "s_0bbd15fa7f5d",
+   "s_ed0051dd8d04"
+  ],
+  [
+   "s_5c3220891845"
+  ],
+  [
+   "s_13bbcca1fc25",
+   "s_03523e36e36d"
+  ],
+  [
+   "s_f9e79aa39251"
+  ],
+  [
+   "s_2e4c2dfd9a81"
+  ],
+  [
+   "s_cef7941bbc82"
+  ],
+  [
+   "s_bb6b2680ceaa"
+  ],
+  [
+   "s_b2d96d6a40f5"
+  ],
+  [
+   "s_6aca288d9cc0"
+  ]
+ ],
+ "own": 12,
+ "seconds": 0.94,
+ "cost": 0.0002634,
+ "calls": 1,
+ "tokens_out": 86
+}

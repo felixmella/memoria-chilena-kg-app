@@ -1,0 +1,69 @@
+{
+ "id": "amb-2",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "Salvador Allende fue elegido Presidente de la República en 1970 [7][9]. El 4 de septiembre de 1970, la Unidad Popular lo erigió como presidente [1] y el MIR registró su elección [2]. El 24 de octubre de 1970, el Congreso Nacional lo eligió con 153 votos contra 35 de Jorge Alessandri [3]. Dos días después, el 26 de octubre, el Congreso ratificó su nombramiento [4]. Finalmente, fue investido el 3 de noviembre de 1970 [5] y asumió el cargo el 4 de noviembre [35][36].",
+ "sentences": [
+  {
+   "text": "Salvador Allende fue elegido Presidente de la República en 1970 [7][9].",
+   "cites": [
+    7,
+    9
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "El 4 de septiembre de 1970, la Unidad Popular lo erigió como presidente [1] y el MIR registró su elección [2].",
+   "cites": [
+    1,
+    2
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "El 24 de octubre de 1970, el Congreso Nacional lo eligió con 153 votos contra 35 de Jorge Alessandri [3].",
+   "cites": [
+    3
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Dos días después, el 26 de octubre, el Congreso ratificó su nombramiento [4].",
+   "cites": [
+    4
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Finalmente, fue investido el 3 de noviembre de 1970 [5] y asumió el cargo el 4 de noviembre [35][36].",
+   "cites": [
+    5,
+    35,
+    36
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 40,
+  "cited": 9,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [
+  "investido"
+ ],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 4.54,
+ "cost": 0.00036305139987711995,
+ "calls": 1,
+ "tokens_in": 3531,
+ "tokens_out": 171,
+ "reasoning": 0
+}

@@ -1,0 +1,1064 @@
+{
+ "question": "¿Qué consecuencias tuvo el terremoto de Chillán de 1939?",
+ "graph": "corpus-final",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "writer": "zai-org/GLM-5.3-Flash",
+ "calls": [
+  {
+   "step": "leer",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "prompt_tokens": 692,
+   "completion_tokens": 46,
+   "cached": 640,
+   "cost": 2.05016e-05,
+   "seconds": 0.7,
+   "user": "¿Qué consecuencias tuvo el terremoto de Chillán de 1939?",
+   "raw": "{\"ambito\": \"grafo\", \"menciones\": [\"terremoto de Chillán\"], \"desde\": 1939, \"hasta\": 1939, \"tipo\": \"hecho\"}"
+  },
+  {
+   "step": "consultar",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "prompt_tokens": 1493,
+   "completion_tokens": 78,
+   "cached": 1408,
+   "cost": 3.540152e-05,
+   "seconds": 0.72,
+   "user": "Pregunta: «¿Qué consecuencias tuvo el terremoto de Chillán de 1939?»\nLeído de la pregunta: tipo «hecho»; período: 1939–1939.\n\nEntidades del grafo para «terremoto de Chillán»:\n[E1] terremoto de Chillán · acontecimiento · 14 afirmaciones en 8 minisitios · 1938–1939 · «Sismo de 1939 que motivó planes de reconstrucción y fomento financiados con recursos destinados a la deuda.»\n     perfil: sujeto (9): asolar, azotar las provincias, castigar, dejar, destruir, no afectar los edificios, obligar, ocurrir, originarse; de (2): constituirse en el principal medio informativo, socorrer; objeto (2): enfrentar, sufrir; tras (1): implementar\n     aparece con: Chillán 4, gobierno de Pedro Aguirre Cerda 1, Universidad de Concepción 1, Ariostazo 1, Segunda Guerra Mundial 1, placa de Nazca 1, Pedro Aguirre Cerda 1, Linares 1",
+   "raw": "{\"consultas\": [{\"entidades\": [{\"id\": \"E1\", \"rol\": null}], \"modo\": \"todas\", \"predicados\": [], \"desde\": 1939, \"hasta\": 1939, \"palabras\": \"\", \"tipo_participante\": null}], \"ver_antes\": false}"
+  },
+  {
+   "step": "responder",
+   "model": "zai-org/GLM-5.3-Flash",
+   "prompt_tokens": 1774,
+   "completion_tokens": 179,
+   "cached": 0,
+   "cost": 0.00021336,
+   "seconds": 1.47,
+   "user": "Pregunta: «¿Qué consecuencias tuvo el terremoto de Chillán de 1939?»\n\nConsulta 1: terremoto de Chillán · 1939.\n[1] sufrir {sujeto: Chillán, objeto: terremoto de Chillán}, 24 ene 1939 — «Chillán (1580-1939)»\n[2] ocurrir {sujeto: terremoto de Chillán}, 24 ene 1939 — «Pedro Aguirre Cerda (1879-1941)»\n[3] castigar {sujeto: terremoto de Chillán, objeto: Chillán}, ene 1939 — «Chillán (1580-1939)»\n[4] dejar {sujeto: terremoto de Chillán, objeto: Chillán, atributo: «en el suelo»}, ene 1939 — «Chillán (1580-1939)»\n[5] azotar las provincias {sujeto: terremoto de Chillán, de: Linares, atributo: «al Sur»}, 1939 — «Concepción y Talcahuano en el siglo XX»\n[6] socorrer {sujeto: gobierno de Pedro Aguirre Cerda, objeto: «los damnificados», de: terremoto de Chillán}, 1939 — «Corporación de Fomento a la Producción (1939-1952)»\n[7] afectar {sujeto: terremoto de Chillán, objeto: ciudad de Concepción}, 1939 — «El Barrio Universitario de Concepción (1918-1970)»\n[8] no afectar los edificios {sujeto: terremoto de Chillán, de: Universidad de Concepción}, 1939 — «El Barrio Universitario de Concepción (1918-1970)»\n[9] constituirse en el principal medio informativo {sujeto: «la radio», de: terremoto de Chillán, de: Segunda Guerra Mundial}, 1939 — «La Radio en Chile (1922-2000)»\n[10] implementar {objeto: «los planes de reconstrucción y fomento», tras: terremoto de Chillán}, 1939 — «La deuda pública externa de Chile (1810-2004)»\n[11] originarse {sujeto: terremoto de Chillán, atributo: «a 80-100 km de profundidad», en: placa de Nazca}, 1939 — «Los terremotos en Chile (1570-2010)»\n[12] azotar {sujeto: terremoto de Chillán, objeto: Chillán, objeto: «toda la región circundante»}, 1939 — «Los terremotos en Chile (1570-2010)»\n[13] obligar {sujeto: terremoto de Chillán, a: «una mejor planificación y organización en las labores de rescate y reconstrucción», a: «las autoridades», a: «la población en general»}, 1939 — «Los terremotos en Chile (1570-2010)»\n[14] enfrentar {sujeto: Pedro Aguirre Cerda, objeto: terremoto de Chillán, objeto: Ariostazo}, 1938–1939 — «Pedro Aguirre Cerda (1879-1941)»",
+   "raw": "{\"respuesta\": \"El terremoto de Chillán, ocurrido el 24 de enero de 1939 [1][2], dejó a Chillán en el suelo [4] y azotó toda la región circundante [12], incluida la ciudad de Concepción [7], aunque no afectó los edificios de la Universidad de Concepción [8]. El gobierno de Pedro Aguirre Cerda socorrió a los damnificados [6] e implementó planes de reconstrucción y fomento tras el sismo [10]. Además, obligó a las autoridades y a la población a una mejor planificación en las labores de rescate y reconstrucción [13], y la radio se constituyó en el principal medio informativo sobre el terremoto [9].\", \"en_grafo\": true}"
+  }
+ ],
+ "steps": [
+  {
+   "round": 1,
+   "plan": {
+    "consultas": [
+     {
+      "entidades": [
+       {
+        "id": "E1",
+        "rol": null
+       }
+      ],
+      "modo": "todas",
+      "predicados": [],
+      "desde": 1939,
+      "hasta": 1939,
+      "palabras": "",
+      "tipo_participante": null
+     }
+    ],
+    "ver_antes": false
+   },
+   "queries": [
+    {
+     "levels": [
+      {
+       "name": "como se planteó",
+       "title": "terremoto de Chillán · 1939",
+       "url": "/explorar?e=e_011c242cb707&desde=1939&hasta=1939",
+       "total": 14,
+       "minisites": 8,
+       "years": [
+        1939,
+        1939
+       ],
+       "top_entities": [
+        {
+         "key": "e_20a31cab44ca",
+         "name": "Chillán",
+         "type": "PLACE",
+         "n": 4
+        },
+        {
+         "key": "e_37f619265c71",
+         "name": "gobierno de Pedro Aguirre Cerda",
+         "type": "EVENT",
+         "n": 1
+        },
+        {
+         "key": "e_52c25c0fd4a3",
+         "name": "Universidad de Concepción",
+         "type": "ORG",
+         "n": 1
+        },
+        {
+         "key": "e_5dfcaf209bcf",
+         "name": "Ariostazo",
+         "type": "EVENT",
+         "n": 1
+        },
+        {
+         "key": "e_6457cec2ea99",
+         "name": "Segunda Guerra Mundial",
+         "type": "EVENT",
+         "n": 1
+        },
+        {
+         "key": "e_cc8079cbe82c",
+         "name": "placa de Nazca",
+         "type": "OTHER",
+         "n": 1
+        },
+        {
+         "key": "e_e76a6a4ae998",
+         "name": "Pedro Aguirre Cerda",
+         "type": "PERSON",
+         "n": 1
+        },
+        {
+         "key": "e_ebb81660a8e2",
+         "name": "Linares",
+         "type": "PLACE",
+         "n": 1
+        },
+        {
+         "key": "e_f38e648a94e9",
+         "name": "ciudad de Concepción",
+         "type": "PLACE",
+         "n": 1
+        }
+       ],
+       "distinct": {
+        "EVENT": 3,
+        "PLACE": 3,
+        "PERSON": 1,
+        "OTHER": 1,
+        "ORG": 1
+       },
+       "bridges": null
+      }
+     ],
+     "unresolved": [],
+     "found": 14
+    }
+   ]
+  }
+ ],
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "terremoto de Chillán"
+  ],
+  "desde": 1939,
+  "hasta": 1939,
+  "tipo": "hecho"
+ },
+ "linked": [
+  {
+   "mention": "terremoto de Chillán",
+   "how": "nombre",
+   "candidates": [
+    {
+     "handle": "E1",
+     "key": "e_011c242cb707",
+     "name": "terremoto de Chillán",
+     "type": "EVENT",
+     "statements": 14,
+     "minisites": 8,
+     "years": [
+      1938,
+      1939
+     ],
+     "description": "Sismo de 1939 que motivó planes de reconstrucción y fomento financiados con recursos destinados a la deuda."
+    }
+   ]
+  }
+ ],
+ "missing": [],
+ "handles": {
+  "E1": "e_011c242cb707"
+ },
+ "read_rows": 14,
+ "queries": [
+  {
+   "label": "C1",
+   "own_level": 0,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "terremoto de Chillán · 1939",
+     "url": "/explorar?e=e_011c242cb707&desde=1939&hasta=1939",
+     "total": 14,
+     "minisites": 8,
+     "years": [
+      1939,
+      1939
+     ],
+     "top_entities": [
+      {
+       "key": "e_20a31cab44ca",
+       "name": "Chillán",
+       "type": "PLACE",
+       "n": 4
+      },
+      {
+       "key": "e_37f619265c71",
+       "name": "gobierno de Pedro Aguirre Cerda",
+       "type": "EVENT",
+       "n": 1
+      },
+      {
+       "key": "e_52c25c0fd4a3",
+       "name": "Universidad de Concepción",
+       "type": "ORG",
+       "n": 1
+      },
+      {
+       "key": "e_5dfcaf209bcf",
+       "name": "Ariostazo",
+       "type": "EVENT",
+       "n": 1
+      },
+      {
+       "key": "e_6457cec2ea99",
+       "name": "Segunda Guerra Mundial",
+       "type": "EVENT",
+       "n": 1
+      },
+      {
+       "key": "e_cc8079cbe82c",
+       "name": "placa de Nazca",
+       "type": "OTHER",
+       "n": 1
+      },
+      {
+       "key": "e_e76a6a4ae998",
+       "name": "Pedro Aguirre Cerda",
+       "type": "PERSON",
+       "n": 1
+      },
+      {
+       "key": "e_ebb81660a8e2",
+       "name": "Linares",
+       "type": "PLACE",
+       "n": 1
+      },
+      {
+       "key": "e_f38e648a94e9",
+       "name": "ciudad de Concepción",
+       "type": "PLACE",
+       "n": 1
+      }
+     ],
+     "distinct": {
+      "EVENT": 3,
+      "PLACE": 3,
+      "PERSON": 1,
+      "OTHER": 1,
+      "ORG": 1
+     },
+     "bridges": null
+    }
+   ],
+   "read": 14,
+   "own_rows": 14,
+   "entities": [
+    "e_011c242cb707"
+   ]
+  }
+ ],
+ "context": "Pregunta: «¿Qué consecuencias tuvo el terremoto de Chillán de 1939?»\n\nConsulta 1: terremoto de Chillán · 1939.\n[1] sufrir {sujeto: Chillán, objeto: terremoto de Chillán}, 24 ene 1939 — «Chillán (1580-1939)»\n[2] ocurrir {sujeto: terremoto de Chillán}, 24 ene 1939 — «Pedro Aguirre Cerda (1879-1941)»\n[3] castigar {sujeto: terremoto de Chillán, objeto: Chillán}, ene 1939 — «Chillán (1580-1939)»\n[4] dejar {sujeto: terremoto de Chillán, objeto: Chillán, atributo: «en el suelo»}, ene 1939 — «Chillán (1580-1939)»\n[5] azotar las provincias {sujeto: terremoto de Chillán, de: Linares, atributo: «al Sur»}, 1939 — «Concepción y Talcahuano en el siglo XX»\n[6] socorrer {sujeto: gobierno de Pedro Aguirre Cerda, objeto: «los damnificados», de: terremoto de Chillán}, 1939 — «Corporación de Fomento a la Producción (1939-1952)»\n[7] afectar {sujeto: terremoto de Chillán, objeto: ciudad de Concepción}, 1939 — «El Barrio Universitario de Concepción (1918-1970)»\n[8] no afectar los edificios {sujeto: terremoto de Chillán, de: Universidad de Concepción}, 1939 — «El Barrio Universitario de Concepción (1918-1970)»\n[9] constituirse en el principal medio informativo {sujeto: «la radio», de: terremoto de Chillán, de: Segunda Guerra Mundial}, 1939 — «La Radio en Chile (1922-2000)»\n[10] implementar {objeto: «los planes de reconstrucción y fomento», tras: terremoto de Chillán}, 1939 — «La deuda pública externa de Chile (1810-2004)»\n[11] originarse {sujeto: terremoto de Chillán, atributo: «a 80-100 km de profundidad», en: placa de Nazca}, 1939 — «Los terremotos en Chile (1570-2010)»\n[12] azotar {sujeto: terremoto de Chillán, objeto: Chillán, objeto: «toda la región circundante»}, 1939 — «Los terremotos en Chile (1570-2010)»\n[13] obligar {sujeto: terremoto de Chillán, a: «una mejor planificación y organización en las labores de rescate y reconstrucción», a: «las autoridades», a: «la población en general»}, 1939 — «Los terremotos en Chile (1570-2010)»\n[14] enfrentar {sujeto: Pedro Aguirre Cerda, objeto: terremoto de Chillán, objeto: Ariostazo}, 1938–1939 — «Pedro Aguirre Cerda (1879-1941)»",
+ "answer": "El terremoto de Chillán, ocurrido el 24 de enero de 1939 [1][2], dejó a Chillán en el suelo [4] y azotó toda la región circundante [12], incluida la ciudad de Concepción [7], aunque no afectó los edificios de la Universidad de Concepción [8]. El gobierno de Pedro Aguirre Cerda socorrió a los damnificados [6] e implementó planes de reconstrucción y fomento tras el sismo [10]. Además, obligó a las autoridades y a la población a una mejor planificación en las labores de rescate y reconstrucción [13], y la radio se constituyó en el principal medio informativo sobre el terremoto [9].",
+ "in_graph": true,
+ "check": {
+  "text": "El terremoto de Chillán, ocurrido el 24 de enero de 1939 [1][2], dejó a Chillán en el suelo [4] y azotó toda la región circundante [12], incluida la ciudad de Concepción [7], aunque no afectó los edificios de la Universidad de Concepción [8]. El gobierno de Pedro Aguirre Cerda socorrió a los damnificados [6] e implementó planes de reconstrucción y fomento tras el sismo [10]. Además, obligó a las autoridades y a la población a una mejor planificación en las labores de rescate y reconstrucción [13], y la radio se constituyó en el principal medio informativo sobre el terremoto [9].",
+  "sentences": [
+   {
+    "text": "El terremoto de Chillán, ocurrido el 24 de enero de 1939 [1][2], dejó a Chillán en el suelo [4] y azotó toda la región circundante [12], incluida la ciudad de Concepción [7], aunque no afectó los edificios de la Universidad de Concepción [8].",
+    "cites": [
+     1,
+     2,
+     4,
+     12,
+     7,
+     8
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "El gobierno de Pedro Aguirre Cerda socorrió a los damnificados [6] e implementó planes de reconstrucción y fomento tras el sismo [10].",
+    "cites": [
+     6,
+     10
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "Además, obligó a las autoridades y a la población a una mejor planificación en las labores de rescate y reconstrucción [13], y la radio se constituyó en el principal medio informativo sobre el terremoto [9].",
+    "cites": [
+     13,
+     9
+    ],
+    "queries": [],
+    "flags": []
+   }
+  ],
+  "cited": [
+   1,
+   2,
+   4,
+   12,
+   7,
+   8,
+   6,
+   10,
+   13,
+   9
+  ],
+  "queries_cited": [],
+  "dropped": [],
+  "unsupported": 0,
+  "unknown_words": [
+   "socorrio"
+  ]
+ },
+ "rows": [
+  {
+   "n": 1,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_1b7f65354a42"
+   ],
+   "notation": "sufrir {sujeto: Chillán, objeto: terremoto de Chillán}, 24 ene 1939",
+   "sources": [
+    "Chillán (1580-1939)"
+   ],
+   "sentences": [
+    "1939\n24 de enero. Cerca de las 11:20 de la noche la ciudad de Chillán sufre uno de los peores terremotos de su historia. Según el Registro Civil de Chillán, la ciudad tiene un total de 2.717 defunciones declaradas"
+   ],
+   "statement": {
+    "id": "s_1b7f65354a42",
+    "tier": "periodo",
+    "predicate": "sufrir",
+    "predicate_text": "la ciudad de Chillán sufre uno de los peores terremotos de su historia",
+    "canonical": "p_a4c5c14e266b",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_20a31cab44ca",
+      "as": "Chillán"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_011c242cb707",
+      "as": "terremoto de Chillán de 1939"
+     }
+    ],
+    "time": {
+     "value": "1939-01-24",
+     "kind": "date",
+     "start": "1939-01-24",
+     "end": "1939-01-24",
+     "explicit": true
+    },
+    "stem": "Chillán (1580-1939)",
+    "title": "Chillán (1580-1939)",
+    "part": "cronologia",
+    "unit": 33,
+    "char_start": 2205,
+    "char_end": 2418,
+    "sentence": "1939\n24 de enero. Cerca de las 11:20 de la noche la ciudad de Chillán sufre uno de los peores terremotos de su historia. Según el Registro Civil de Chillán, la ciudad tiene un total de 2.717 defunciones declaradas",
+    "level": 0
+   }
+  },
+  {
+   "n": 2,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_283c46a90ea0"
+   ],
+   "notation": "ocurrir {sujeto: terremoto de Chillán}, 24 ene 1939",
+   "sources": [
+    "Pedro Aguirre Cerda (1879-1941)"
+   ],
+   "sentences": [
+    "1939\n24 de enero. Terremoto de Chillán."
+   ],
+   "statement": {
+    "id": "s_283c46a90ea0",
+    "tier": "periodo",
+    "predicate": "ocurrir",
+    "predicate_text": "",
+    "canonical": "p_93aaffb160b8",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_011c242cb707",
+      "as": "terremoto de Chillán"
+     }
+    ],
+    "time": {
+     "value": "1939-01-24",
+     "kind": "date",
+     "start": "1939-01-24",
+     "end": "1939-01-24",
+     "explicit": true
+    },
+    "stem": "Pedro Aguirre Cerda (1879-1941)",
+    "title": "Pedro Aguirre Cerda (1879-1941)",
+    "part": "cronologia",
+    "unit": 31,
+    "char_start": 830,
+    "char_end": 869,
+    "sentence": "1939\n24 de enero. Terremoto de Chillán.",
+    "level": 0
+   }
+  },
+  {
+   "n": 3,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_092c982bcb0d"
+   ],
+   "notation": "castigar {sujeto: terremoto de Chillán, objeto: Chillán}, ene 1939",
+   "sources": [
+    "Chillán (1580-1939)"
+   ],
+   "sentences": [
+    "La última catástrofe que castigó a la ciudad se registró en enero de 1939, cuando otro terremoto volvió a dejarla en el suelo, obligando a reconstruirla prácticamente desde cero."
+   ],
+   "statement": {
+    "id": "s_092c982bcb0d",
+    "tier": "periodo",
+    "predicate": "castigar",
+    "predicate_text": "castigó",
+    "canonical": "p_53ee47cf48cf",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_011c242cb707",
+      "as": "terremoto de Chillán de 1939"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_20a31cab44ca",
+      "as": "Chillán"
+     }
+    ],
+    "time": {
+     "value": "1939-01",
+     "kind": "date",
+     "start": "1939-01-01",
+     "end": "1939-01-31",
+     "explicit": true
+    },
+    "stem": "Chillán (1580-1939)",
+    "title": "Chillán (1580-1939)",
+    "part": "presentacion",
+    "unit": 10,
+    "char_start": 2480,
+    "char_end": 2658,
+    "sentence": "La última catástrofe que castigó a la ciudad se registró en enero de 1939, cuando otro terremoto volvió a dejarla en el suelo, obligando a reconstruirla prácticamente desde cero.",
+    "level": 0
+   }
+  },
+  {
+   "n": 4,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_743a192d02ba"
+   ],
+   "notation": "dejar {sujeto: terremoto de Chillán, objeto: Chillán, atributo: «en el suelo»}, ene 1939",
+   "sources": [
+    "Chillán (1580-1939)"
+   ],
+   "sentences": [
+    "La última catástrofe que castigó a la ciudad se registró en enero de 1939, cuando otro terremoto volvió a dejarla en el suelo, obligando a reconstruirla prácticamente desde cero."
+   ],
+   "statement": {
+    "id": "s_743a192d02ba",
+    "tier": "periodo",
+    "predicate": "dejar",
+    "predicate_text": "volvió a dejarla en el suelo",
+    "canonical": "p_e05ccb484845",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_011c242cb707",
+      "as": "terremoto de Chillán de 1939"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_20a31cab44ca",
+      "as": "Chillán"
+     },
+     {
+      "role": "atributo",
+      "literal": "en el suelo"
+     }
+    ],
+    "time": {
+     "value": "1939-01",
+     "kind": "date",
+     "start": "1939-01-01",
+     "end": "1939-01-31",
+     "explicit": true
+    },
+    "stem": "Chillán (1580-1939)",
+    "title": "Chillán (1580-1939)",
+    "part": "presentacion",
+    "unit": 10,
+    "char_start": 2480,
+    "char_end": 2658,
+    "sentence": "La última catástrofe que castigó a la ciudad se registró en enero de 1939, cuando otro terremoto volvió a dejarla en el suelo, obligando a reconstruirla prácticamente desde cero.",
+    "level": 0
+   }
+  },
+  {
+   "n": 5,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_484ba0bcb3ab"
+   ],
+   "notation": "azotar las provincias {sujeto: terremoto de Chillán, de: Linares, atributo: «al Sur»}, 1939",
+   "sources": [
+    "Concepción y Talcahuano en el siglo XX"
+   ],
+   "sentences": [
+    "1939\nUn violento terremoto azota las provincias de Chile de Linares al Sur"
+   ],
+   "statement": {
+    "id": "s_484ba0bcb3ab",
+    "tier": "periodo",
+    "predicate": "azotar las provincias",
+    "predicate_text": "azota",
+    "canonical": "p_f88022bbe593",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_011c242cb707",
+      "as": "terremoto de 1939"
+     },
+     {
+      "role": "de",
+      "entity": "e_ebb81660a8e2",
+      "as": "Linares"
+     },
+     {
+      "role": "atributo",
+      "literal": "al Sur"
+     }
+    ],
+    "time": {
+     "value": "1939",
+     "kind": "year",
+     "start": "1939-01-01",
+     "end": "1939-12-31",
+     "explicit": true
+    },
+    "stem": "Concepción y Talcahuano en el siglo XX",
+    "title": "Concepción y Talcahuano en el siglo XX",
+    "part": "cronologia",
+    "unit": 21,
+    "char_start": 348,
+    "char_end": 422,
+    "sentence": "1939\nUn violento terremoto azota las provincias de Chile de Linares al Sur",
+    "level": 0
+   }
+  },
+  {
+   "n": 6,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_5b6335cc5c50"
+   ],
+   "notation": "socorrer {sujeto: gobierno de Pedro Aguirre Cerda, objeto: «los damnificados», de: terremoto de Chillán}, 1939",
+   "sources": [
+    "Corporación de Fomento a la Producción (1939-1952)"
+   ],
+   "sentences": [
+    "Su fundación, en abril de 1939, estuvo relacionada con las iniciativas del gobierno de Pedro Aguirre Cerda para socorrer a los damnificados del terremoto de Chillán y el fomento de la infraestructura productiva."
+   ],
+   "statement": {
+    "id": "s_5b6335cc5c50",
+    "tier": "periodo",
+    "predicate": "socorrer",
+    "predicate_text": "estuvo relacionada",
+    "canonical": "p_ddbb35e36a73",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_37f619265c71",
+      "as": "gobierno de Pedro Aguirre Cerda"
+     },
+     {
+      "role": "objeto",
+      "literal": "los damnificados"
+     },
+     {
+      "role": "de",
+      "entity": "e_011c242cb707",
+      "as": "terremoto de Chillán"
+     }
+    ],
+    "time": {
+     "value": "1939",
+     "kind": "year",
+     "start": "1939-01-01",
+     "end": "1939-12-31",
+     "explicit": false
+    },
+    "stem": "Corporación de Fomento a la Producción (1939-1952)",
+    "title": "Corporación de Fomento a la Producción (1939-1952)",
+    "part": "presentacion",
+    "unit": 1,
+    "char_start": 451,
+    "char_end": 662,
+    "sentence": "Su fundación, en abril de 1939, estuvo relacionada con las iniciativas del gobierno de Pedro Aguirre Cerda para socorrer a los damnificados del terremoto de Chillán y el fomento de la infraestructura productiva.",
+    "level": 0
+   }
+  },
+  {
+   "n": 7,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_9d8c4479bb15"
+   ],
+   "notation": "afectar {sujeto: terremoto de Chillán, objeto: ciudad de Concepción}, 1939",
+   "sources": [
+    "El Barrio Universitario de Concepción (1918-1970)"
+   ],
+   "sentences": [
+    "1939\nUn terremoto afecta gravemente a la ciudad de Concepción, no así a los edificios de la Universidad"
+   ],
+   "statement": {
+    "id": "s_9d8c4479bb15",
+    "tier": "periodo",
+    "predicate": "afectar",
+    "predicate_text": "afecta gravemente",
+    "canonical": "p_86e1bae9cc45",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_011c242cb707",
+      "as": "terremoto de 1939"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_f38e648a94e9",
+      "as": "ciudad de Concepción"
+     }
+    ],
+    "time": {
+     "value": "1939",
+     "kind": "year",
+     "start": "1939-01-01",
+     "end": "1939-12-31",
+     "explicit": true
+    },
+    "stem": "El Barrio Universitario de Concepción (1918-1970)",
+    "title": "El Barrio Universitario de Concepción (1918-1970)",
+    "part": "cronologia",
+    "unit": 28,
+    "char_start": 731,
+    "char_end": 834,
+    "sentence": "1939\nUn terremoto afecta gravemente a la ciudad de Concepción, no así a los edificios de la Universidad",
+    "level": 0
+   }
+  },
+  {
+   "n": 8,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_d51247fc57b1"
+   ],
+   "notation": "no afectar los edificios {sujeto: terremoto de Chillán, de: Universidad de Concepción}, 1939",
+   "sources": [
+    "El Barrio Universitario de Concepción (1918-1970)"
+   ],
+   "sentences": [
+    "1939\nUn terremoto afecta gravemente a la ciudad de Concepción, no así a los edificios de la Universidad"
+   ],
+   "statement": {
+    "id": "s_d51247fc57b1",
+    "tier": "periodo",
+    "predicate": "no afectar los edificios",
+    "predicate_text": "no así a los edificios",
+    "canonical": "p_a579e3a9fa95",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_011c242cb707",
+      "as": "terremoto de 1939"
+     },
+     {
+      "role": "de",
+      "entity": "e_52c25c0fd4a3",
+      "as": "Universidad de Concepción"
+     }
+    ],
+    "time": {
+     "value": "1939",
+     "kind": "year",
+     "start": "1939-01-01",
+     "end": "1939-12-31",
+     "explicit": true
+    },
+    "stem": "El Barrio Universitario de Concepción (1918-1970)",
+    "title": "El Barrio Universitario de Concepción (1918-1970)",
+    "part": "cronologia",
+    "unit": 28,
+    "char_start": 731,
+    "char_end": 834,
+    "sentence": "1939\nUn terremoto afecta gravemente a la ciudad de Concepción, no así a los edificios de la Universidad",
+    "level": 0
+   }
+  },
+  {
+   "n": 9,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_e63647179113"
+   ],
+   "notation": "constituirse en el principal medio informativo {sujeto: «la radio», de: terremoto de Chillán, de: Segunda Guerra Mundial}, 1939",
+   "sources": [
+    "La Radio en Chile (1922-2000)"
+   ],
+   "sentences": [
+    "En 1939, la radio manifestó su importancia más allá de lo musical, al constituirse en el principal medio informativo del terremoto de Chillán y, a nivel mundial, de lo que estaba sucediendo en la 2ª Guerra Mundial."
+   ],
+   "statement": {
+    "id": "s_e63647179113",
+    "tier": "periodo",
+    "predicate": "constituirse en el principal medio informativo",
+    "predicate_text": "constituirse",
+    "canonical": "p_3c052bb3b827",
+    "args": [
+     {
+      "role": "sujeto",
+      "literal": "la radio"
+     },
+     {
+      "role": "de",
+      "entity": "e_011c242cb707",
+      "as": "terremoto de Chillán"
+     },
+     {
+      "role": "de",
+      "entity": "e_6457cec2ea99",
+      "as": "2ª Guerra Mundial"
+     }
+    ],
+    "time": {
+     "value": "1939",
+     "kind": "year",
+     "start": "1939-01-01",
+     "end": "1939-12-31",
+     "explicit": true
+    },
+    "stem": "La Radio en Chile (1922-2000)",
+    "title": "La Radio en Chile (1922-2000)",
+    "part": "presentacion",
+    "unit": 5,
+    "char_start": 1052,
+    "char_end": 1266,
+    "sentence": "En 1939, la radio manifestó su importancia más allá de lo musical, al constituirse en el principal medio informativo del terremoto de Chillán y, a nivel mundial, de lo que estaba sucediendo en la 2ª Guerra Mundial.",
+    "level": 0
+   }
+  },
+  {
+   "n": 10,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_3ec00a985339"
+   ],
+   "notation": "implementar {objeto: «los planes de reconstrucción y fomento», tras: terremoto de Chillán}, 1939",
+   "sources": [
+    "La deuda pública externa de Chile (1810-2004)"
+   ],
+   "sentences": [
+    "Sin embargo, este servicio de la deuda fue suspendido entre 1939 y 1945 al destinarse los recursos para financiar los planes de reconstrucción y fomento implementados tras el terremoto de Chillán."
+   ],
+   "statement": {
+    "id": "s_3ec00a985339",
+    "tier": "periodo",
+    "predicate": "implementar",
+    "predicate_text": "implementados tras el terremoto de Chillán",
+    "canonical": "p_2bef16237f37",
+    "args": [
+     {
+      "role": "objeto",
+      "literal": "los planes de reconstrucción y fomento"
+     },
+     {
+      "role": "tras",
+      "entity": "e_011c242cb707",
+      "as": "terremoto de Chillán"
+     }
+    ],
+    "time": {
+     "value": "1939",
+     "kind": "year",
+     "start": "1939-01-01",
+     "end": "1939-12-31",
+     "explicit": false
+    },
+    "stem": "La deuda pública externa de Chile (1810-2004)",
+    "title": "La deuda pública externa de Chile (1810-2004)",
+    "part": "presentacion",
+    "unit": 13,
+    "char_start": 2352,
+    "char_end": 2548,
+    "sentence": "Sin embargo, este servicio de la deuda fue suspendido entre 1939 y 1945 al destinarse los recursos para financiar los planes de reconstrucción y fomento implementados tras el terremoto de Chillán.",
+    "level": 0
+   }
+  },
+  {
+   "n": 11,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_9c05cba3539b"
+   ],
+   "notation": "originarse {sujeto: terremoto de Chillán, atributo: «a 80-100 km de profundidad», en: placa de Nazca}, 1939",
+   "sources": [
+    "Los terremotos en Chile (1570-2010)"
+   ],
+   "sentences": [
+    "En 1939, la ciudad de Chillán y toda la región circundante fueron azotadas por un nuevo sismo originado a 80-100 km de profundidad, no en el contacto entre placas como ocurre con la mayoría de estos eventos, sino que en el interior de la placa subductante (de Nazca)."
+   ],
+   "statement": {
+    "id": "s_9c05cba3539b",
+    "tier": "periodo",
+    "predicate": "originarse",
+    "predicate_text": "originado",
+    "canonical": "p_e7eb0f6673ba",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_011c242cb707",
+      "as": "terremoto de 1939"
+     },
+     {
+      "role": "atributo",
+      "literal": "a 80-100 km de profundidad"
+     },
+     {
+      "role": "en",
+      "entity": "e_cc8079cbe82c",
+      "as": "placa de Nazca"
+     }
+    ],
+    "time": {
+     "value": "1939",
+     "kind": "year",
+     "start": "1939-01-01",
+     "end": "1939-12-31",
+     "explicit": true
+    },
+    "stem": "Los terremotos en Chile (1570-2010)",
+    "title": "Los terremotos en Chile (1570-2010)",
+    "part": "presentacion",
+    "unit": 23,
+    "char_start": 3543,
+    "char_end": 3810,
+    "sentence": "En 1939, la ciudad de Chillán y toda la región circundante fueron azotadas por un nuevo sismo originado a 80-100 km de profundidad, no en el contacto entre placas como ocurre con la mayoría de estos eventos, sino que en el interior de la placa subductante (de Nazca).",
+    "level": 0
+   }
+  },
+  {
+   "n": 12,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_df8a28bdf1ad"
+   ],
+   "notation": "azotar {sujeto: terremoto de Chillán, objeto: Chillán, objeto: «toda la región circundante»}, 1939",
+   "sources": [
+    "Los terremotos en Chile (1570-2010)"
+   ],
+   "sentences": [
+    "En 1939, la ciudad de Chillán y toda la región circundante fueron azotadas por un nuevo sismo originado a 80-100 km de profundidad, no en el contacto entre placas como ocurre con la mayoría de estos eventos, sino que en el interior de la placa subductante (de Nazca)."
+   ],
+   "statement": {
+    "id": "s_df8a28bdf1ad",
+    "tier": "periodo",
+    "predicate": "azotar",
+    "predicate_text": "fueron azotadas",
+    "canonical": "p_16f382e9d621",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_011c242cb707",
+      "as": "terremoto de 1939"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_20a31cab44ca",
+      "as": "Chillán"
+     },
+     {
+      "role": "objeto",
+      "literal": "toda la región circundante"
+     }
+    ],
+    "time": {
+     "value": "1939",
+     "kind": "year",
+     "start": "1939-01-01",
+     "end": "1939-12-31",
+     "explicit": true
+    },
+    "stem": "Los terremotos en Chile (1570-2010)",
+    "title": "Los terremotos en Chile (1570-2010)",
+    "part": "presentacion",
+    "unit": 23,
+    "char_start": 3543,
+    "char_end": 3810,
+    "sentence": "En 1939, la ciudad de Chillán y toda la región circundante fueron azotadas por un nuevo sismo originado a 80-100 km de profundidad, no en el contacto entre placas como ocurre con la mayoría de estos eventos, sino que en el interior de la placa subductante (de Nazca).",
+    "level": 0
+   }
+  },
+  {
+   "n": 13,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_cfdd73c901a0"
+   ],
+   "notation": "obligar {sujeto: terremoto de Chillán, a: «una mejor planificación y organización en las labores de rescate y reconstrucción», a: «las autoridades», a: «la población en general»}, 1939",
+   "sources": [
+    "Los terremotos en Chile (1570-2010)"
+   ],
+   "sentences": [
+    "La destrucción fue tal que obligó, tanto a las autoridades como a la población en general, a una mejor planificación y organización en las labores de rescate y reconstrucción."
+   ],
+   "statement": {
+    "id": "s_cfdd73c901a0",
+    "tier": "periodo",
+    "predicate": "obligar",
+    "predicate_text": "obligó",
+    "canonical": "p_c78de088844a",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_011c242cb707",
+      "as": "terremoto de 1939"
+     },
+     {
+      "role": "a",
+      "literal": "una mejor planificación y organización en las labores de rescate y reconstrucción"
+     },
+     {
+      "role": "a",
+      "literal": "las autoridades"
+     },
+     {
+      "role": "a",
+      "literal": "la población en general"
+     }
+    ],
+    "time": {
+     "value": "1939",
+     "kind": "year",
+     "start": "1939-01-01",
+     "end": "1939-12-31",
+     "explicit": false
+    },
+    "stem": "Los terremotos en Chile (1570-2010)",
+    "title": "Los terremotos en Chile (1570-2010)",
+    "part": "presentacion",
+    "unit": 24,
+    "char_start": 3811,
+    "char_end": 3986,
+    "sentence": "La destrucción fue tal que obligó, tanto a las autoridades como a la población en general, a una mejor planificación y organización en las labores de rescate y reconstrucción.",
+    "level": 0
+   }
+  },
+  {
+   "n": 14,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_cd966c822ec5"
+   ],
+   "notation": "enfrentar {sujeto: Pedro Aguirre Cerda, objeto: terremoto de Chillán, objeto: Ariostazo}, 1938–1939",
+   "sources": [
+    "Pedro Aguirre Cerda (1879-1941)"
+   ],
+   "sentences": [
+    "Antes de cumplir un año de gobierno debió enfrentar el terremoto de Chillán y el llamado \"Ariostazo\"."
+   ],
+   "statement": {
+    "id": "s_cd966c822ec5",
+    "tier": "amplio",
+    "predicate": "enfrentar",
+    "predicate_text": "debió enfrentar",
+    "canonical": "p_399ae37e928f",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_011c242cb707",
+      "as": "terremoto de Chillán"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_5dfcaf209bcf",
+      "as": "Ariostazo"
+     }
+    ],
+    "time": {
+     "value": "1938/1939",
+     "kind": "period",
+     "start": "1938-01-01",
+     "end": "1939-12-31",
+     "explicit": false
+    },
+    "stem": "Pedro Aguirre Cerda (1879-1941)",
+    "title": "Pedro Aguirre Cerda (1879-1941)",
+    "part": "presentacion",
+    "unit": 8,
+    "char_start": 1376,
+    "char_end": 1477,
+    "sentence": "Antes de cumplir un año de gobierno debió enfrentar el terremoto de Chillán y el llamado \"Ariostazo\".",
+    "level": 0
+   }
+  }
+ ],
+ "seconds": 2.96,
+ "cost": 0.00026926312,
+ "id": "causa-2",
+ "kind": "consecuencias"
+}

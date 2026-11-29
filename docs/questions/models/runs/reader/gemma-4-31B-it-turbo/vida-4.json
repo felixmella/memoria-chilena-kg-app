@@ -1,0 +1,15 @@
+{
+ "id": "vida-4",
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "Diego Portales"
+  ],
+  "desde": null,
+  "hasta": null,
+  "tipo": "vida"
+ },
+ "seconds": 1.31,
+ "cost": 8.16e-05,
+ "calls": 1
+}

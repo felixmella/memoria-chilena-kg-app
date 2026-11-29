@@ -1,0 +1,150 @@
+{
+ "id": "naive-10",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "El pueblo mapuche fue descrito en el siglo XVI como una población sometida a través del sistema de encomienda [1], que enfrentó la dominación española con una encarnizada resistencia [4] y una militarización de su sociedad [3]. En mayo de 1536 fueron amistosos en el valle de Aconcagua [7], aunque ese mismo año se enfrentaron a Gómez de Alvarado en la batalla de Reinogüelén [8]. Entre 1544 y 1598 destruyeron La Serena [9] y las primeras ciudades del sur [11], incluyendo Concepción en 1555 [15].\n\nEn 1598 se alzaron [23], destruyeron ciudades españolas al sur del Bío-Bío [24] y expulsaron a los castellanos de su territorio [25]. Posteriormente, se aliaron con corsarios holandeses [26] y en 1641 realizaron el Parlamento de Quilín con españoles [40]. Desde 1656, las relaciones fronterizas los transformaron en una de las etnias más poderosas y celosamente independientes de Sudamérica [46].\n\nDurante el siglo XIX resistieron la presión de Chile y Argentina [51]. Entre 1848 y 1883 sufrieron la usurpación de sus tierras mediante fraudes [57] y conflictos con colonos [58]. El Estado priorizó su ocupación y colonización [61], aplicando el concepto de \"pacificación\" que implicó guerra directa [66]. Realizaron su último levantamiento en 1880 [75] y atacaron la línea del Malleco en mayo de 1881 [78].\n\nEn el siglo XX, fueron objeto de estudios de campo [89] y trabajos de Martín Gusinde sobre su antigüedad, medicina e higiene [93][95]. La ley indígena de 1927 planteó la división del pueblo mapuche [98]. Desde 1968 comenzaron tomas de terreno [109] y, a partir de 1990, surgió un nuevo conflicto con empresas forestales [113].",
+ "sentences": [
+  {
+   "text": "El pueblo mapuche fue descrito en el siglo XVI como una población sometida a través del sistema de encomienda [1], que enfrentó la dominación española con una encarnizada resistencia [4] y una militarización de su sociedad [3].",
+   "cites": [
+    1,
+    4,
+    3
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En mayo de 1536 fueron amistosos en el valle de Aconcagua [7], aunque ese mismo año se enfrentaron a Gómez de Alvarado en la batalla de Reinogüelén [8].",
+   "cites": [
+    7,
+    8
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Entre 1544 y 1598 destruyeron La Serena [9] y las primeras ciudades del sur [11], incluyendo Concepción en 1555 [15].",
+   "cites": [
+    9,
+    11,
+    15
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1598 se alzaron [23], destruyeron ciudades españolas al sur del Bío-Bío [24] y expulsaron a los castellanos de su territorio [25].",
+   "cites": [
+    23,
+    24,
+    25
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Posteriormente, se aliaron con corsarios holandeses [26] y en 1641 realizaron el Parlamento de Quilín con españoles [40].",
+   "cites": [
+    26,
+    40
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Desde 1656, las relaciones fronterizas los transformaron en una de las etnias más poderosas y celosamente independientes de Sudamérica [46].",
+   "cites": [
+    46
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Durante el siglo XIX resistieron la presión de Chile y Argentina [51].",
+   "cites": [
+    51
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Entre 1848 y 1883 sufrieron la usurpación de sus tierras mediante fraudes [57] y conflictos con colonos [58].",
+   "cites": [
+    57,
+    58
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "El Estado priorizó su ocupación y colonización [61], aplicando el concepto de \"pacificación\" que implicó guerra directa [66].",
+   "cites": [
+    61,
+    66
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Realizaron su último levantamiento en 1880 [75] y atacaron la línea del Malleco en mayo de 1881 [78].",
+   "cites": [
+    75,
+    78
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En el siglo XX, fueron objeto de estudios de campo [89] y trabajos de Martín Gusinde sobre su antigüedad, medicina e higiene [93][95].",
+   "cites": [
+    89,
+    93,
+    95
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "La ley indígena de 1927 planteó la división del pueblo mapuche [98].",
+   "cites": [
+    98
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Desde 1968 comenzaron tomas de terreno [109] y, a partir de 1990, surgió un nuevo conflicto con empresas forestales [113].",
+   "cites": [
+    109,
+    113
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 120,
+  "cited": 27,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [
+  "expulsaron",
+  "priorizo"
+ ],
+ "rewritten": {
+  "first": "El pueblo mapuche fue descrito en el siglo XVI como una población sometida a través del sistema de encomienda [1], que enfrentó la dominación española con una encarnizada resistencia [4] y una militarización de su sociedad [3]. En mayo de 1536 fueron amistosos en el valle de Aconcagua [7], aunque ese mismo año se enfrentaron a Gómez de Alvarado en la batalla de Reinogüelén [8]. Entre 1544 y 1598 destruyeron La Serena [9] y las primeras ciudades del sur [11], incluyendo Concepción en 1555 [15].\n\nEn 1598 se alzaron [23], destruyeron ciudades españolas al sur del Bío-Bío [24] y expulsaron a los castellanos de su territorio [25]. Posteriormente, se aliaron con corsarios holandeses [26] y en 1641 realizaron el Parlamento de Quilín con españoles [40]. Desde 1656, las relaciones fronterizas los transformaron en una de las etnias más poderosas y celosamente independientes de Sudamérica [46].\n\nDurante el siglo XIX resistieron la presión de Chile y Argentina [51]. Entre 1848 y 1883 sufrieron la usurpación de sus tierras mediante fraudes [57] y conflictos con colonos [58]. El Estado priorizó su ocupación y colonización [61], aplicando el concepto de \"pacificación\" que implicó guerra directa [66]. Realizaron su último levantamiento en 1880 [75] y atacaron la línea del Malleco en mayo de 1881 [78].\n\nEn el siglo XX, fueron objeto de estudios de campo [89] y trabajos de Martín Gusinde sobre su antigüedad, medicina e higiene [93][95]. La ley indígena de 1927 planteó la división del pueblo mapuche [98]. Desde 1968 comenzaron tomas de terreno [109] y, a partir de 1990, surgió un nuevo conflicto con empresas forestales [113].",
+  "unknown": [
+   "expulsaron",
+   "priorizo"
+  ]
+ },
+ "failed": null,
+ "seconds": 13.440000000000001,
+ "cost": 0.0015911200003968001,
+ "calls": 2,
+ "tokens_in": 14720,
+ "tokens_out": 900,
+ "reasoning": 0
+}

@@ -1,0 +1,15 @@
+{
+ "id": "amb-2",
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "Allende"
+  ],
+  "desde": null,
+  "hasta": null,
+  "tipo": "hecho"
+ },
+ "seconds": 0.55,
+ "cost": 2.2853599999999997e-05,
+ "calls": 1
+}

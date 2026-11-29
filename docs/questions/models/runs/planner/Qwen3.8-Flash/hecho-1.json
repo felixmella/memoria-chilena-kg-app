@@ -1,0 +1,163 @@
+{
+ "id": "hecho-1",
+ "kind": "modelo",
+ "plans": [
+  {
+   "consultas": [
+    {
+     "entidades": [
+      {
+       "id": "E1",
+       "rol": "sujeto"
+      }
+     ],
+     "modo": "todas",
+     "predicados": [
+      "nacer"
+     ],
+     "desde": null,
+     "hasta": null,
+     "palabras": "",
+     "tipo_participante": "PLACE"
+    }
+   ],
+   "ver_antes": false
+  }
+ ],
+ "failed": null,
+ "queries": [
+  {
+   "label": "C1",
+   "ownLevel": 0,
+   "read": 32,
+   "ownRows": 2,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Gabriela Mistral (sujeto) · «nacer» · con lugar",
+     "url": "e=e_0aaf67b5ace7~sujeto&p=p_d351fa946f89&tipo=PLACE",
+     "total": 2,
+     "minisites": 1
+    },
+    {
+     "name": "sin fijar los roles",
+     "title": "Gabriela Mistral · «nacer» · con lugar",
+     "url": "e=e_0aaf67b5ace7&p=p_d351fa946f89&tipo=PLACE",
+     "total": 2,
+     "minisites": 1
+    },
+    {
+     "name": "todo lo de estas entidades",
+     "title": "Gabriela Mistral",
+     "url": "e=e_0aaf67b5ace7",
+     "total": 249,
+     "minisites": 52
+    }
+   ]
+  }
+ ],
+ "read": [
+  [
+   "s_b322292ddd85"
+  ],
+  [
+   "s_424cb5e41c2b"
+  ],
+  [
+   "s_fa5b9788da7c"
+  ],
+  [
+   "s_43d81874f455"
+  ],
+  [
+   "s_c4404600f19b"
+  ],
+  [
+   "s_e3de178a3acb"
+  ],
+  [
+   "s_f8d5ec9d78c2"
+  ],
+  [
+   "s_63c656c56f40"
+  ],
+  [
+   "s_888f5d2f900f"
+  ],
+  [
+   "s_e10e6f5bc103"
+  ],
+  [
+   "s_6406c1dd8492"
+  ],
+  [
+   "s_97ee9682f34c"
+  ],
+  [
+   "s_8031394d2dd3"
+  ],
+  [
+   "s_e74b747d0fc5"
+  ],
+  [
+   "s_a7c00f5b3532"
+  ],
+  [
+   "s_dfe6694b3a28"
+  ],
+  [
+   "s_e18fa29470fa"
+  ],
+  [
+   "s_2bf0d3b8f911"
+  ],
+  [
+   "s_6ac10c9b0f8e"
+  ],
+  [
+   "s_92c8db2f5402"
+  ],
+  [
+   "s_b5e3b13635cb"
+  ],
+  [
+   "s_b6fdea9612dd"
+  ],
+  [
+   "s_dcdd714af712"
+  ],
+  [
+   "s_47687cb623cc"
+  ],
+  [
+   "s_f22536cc8834"
+  ],
+  [
+   "s_6f629bb70681"
+  ],
+  [
+   "s_62d5848a280b",
+   "s_be0cfb41a912"
+  ],
+  [
+   "s_c98a58122603"
+  ],
+  [
+   "s_74b71d303c02"
+  ],
+  [
+   "s_36fb1175f820"
+  ],
+  [
+   "s_8577eac90ef4"
+  ],
+  [
+   "s_d32fe15ef75e"
+  ]
+ ],
+ "own": 2,
+ "seconds": 1.9,
+ "cost": 0.00021531439987712003,
+ "calls": 1,
+ "tokens_out": 120
+}

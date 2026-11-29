@@ -1,0 +1,59 @@
+{
+ "id": "causa-1",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "La Guerra Civil de 1891 estalló durante el gobierno de José Manuel Balmaceda [5], tras la sublevación de la Armada [7], que dio comienzo al conflicto el 7 de enero de 1891 [14]. Entre sus causas se señala el conflicto entre los poderes ejecutivo y legislativo [3], así como una pugna constante entre ambos poderes [4]. También se indica que los mecanismos de intervención electoral y la obstrucción de proyectos de ley decantaron en la guerra [19], y que la defensa de las prerrogativas presidenciales, junto a otros factores políticos y económicos, la desencadenó [9]. El gobierno de Balmaceda derivó en la Guerra Civil [10].",
+ "sentences": [
+  {
+   "text": "La Guerra Civil de 1891 estalló durante el gobierno de José Manuel Balmaceda [5], tras la sublevación de la Armada [7], que dio comienzo al conflicto el 7 de enero de 1891 [14].",
+   "cites": [
+    5,
+    7,
+    14
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Entre sus causas se señala el conflicto entre los poderes ejecutivo y legislativo [3], así como una pugna constante entre ambos poderes [4].",
+   "cites": [
+    3,
+    4
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "También se indica que los mecanismos de intervención electoral y la obstrucción de proyectos de ley decantaron en la guerra [19], y que la defensa de las prerrogativas presidenciales, junto a otros factores políticos y económicos, la desencadenó [9].",
+   "cites": [
+    19,
+    9
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "El gobierno de Balmaceda derivó en la Guerra Civil [10].",
+   "cites": [
+    10
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 41,
+  "cited": 8,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 1.47,
+ "cost": 0.00026721856000000004,
+ "calls": 1,
+ "tokens_in": 3174,
+ "tokens_out": 182,
+ "reasoning": 0
+}

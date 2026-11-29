@@ -1,0 +1,257 @@
+{
+ "id": "salto-2",
+ "kind": "modelo",
+ "plans": [
+  {
+   "consultas": [
+    {
+     "entidades": [
+      {
+       "id": "E1",
+       "rol": "objeto"
+      }
+     ],
+     "modo": "cualquiera",
+     "predicados": [
+      "fundar"
+     ],
+     "desde": null,
+     "hasta": null,
+     "palabras": "",
+     "tipo_participante": "PERSON"
+    }
+   ],
+   "ver_antes": true
+  },
+  {
+   "consultas": [
+    {
+     "entidades": [
+      {
+       "id": "E3",
+       "rol": "sujeto"
+      }
+     ],
+     "modo": "cualquiera",
+     "predicados": [
+      "estudiar",
+      "cursar",
+      "formarse",
+      "educarse"
+     ],
+     "desde": null,
+     "hasta": null,
+     "palabras": "",
+     "tipo_participante": null
+    }
+   ],
+   "ver_antes": false
+  }
+ ],
+ "failed": null,
+ "queries": [
+  {
+   "label": "C1",
+   "ownLevel": 0,
+   "read": 10,
+   "ownRows": 1,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Sociedad de Fomento Fabril (objeto) · «fundar» · con persona",
+     "url": "e=e_048f46aca338~objeto&p=p_8aec4aa679d2&tipo=PERSON",
+     "total": 1,
+     "minisites": 1
+    },
+    {
+     "name": "sin fijar los roles",
+     "title": "Sociedad de Fomento Fabril · «fundar» · con persona",
+     "url": "e=e_048f46aca338&p=p_8aec4aa679d2&tipo=PERSON",
+     "total": 1,
+     "minisites": 1
+    },
+    {
+     "name": "todo lo de estas entidades",
+     "title": "Sociedad de Fomento Fabril",
+     "url": "e=e_048f46aca338",
+     "total": 11,
+     "minisites": 9
+    }
+   ]
+  },
+  {
+   "label": "C2",
+   "ownLevel": 0,
+   "read": 35,
+   "ownRows": 5,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Vicente Pérez Rosales (sujeto) · «estudiar» o «formarse» o «educarse»",
+     "url": "e=e_b42a57e9ca2a~sujeto&p=p_1d4d6c819a82&p=p_553efa70caa7&p=p_2aaadf357a42",
+     "total": 5,
+     "minisites": 1
+    },
+    {
+     "name": "sin fijar los roles",
+     "title": "Vicente Pérez Rosales · «estudiar» o «formarse» o «educarse»",
+     "url": "e=e_b42a57e9ca2a&p=p_1d4d6c819a82&p=p_553efa70caa7&p=p_2aaadf357a42",
+     "total": 5,
+     "minisites": 1
+    },
+    {
+     "name": "todo lo de estas entidades",
+     "title": "Vicente Pérez Rosales",
+     "url": "e=e_b42a57e9ca2a",
+     "total": 174,
+     "minisites": 12
+    }
+   ]
+  }
+ ],
+ "read": [
+  [
+   "s_c0bc05aaf608"
+  ],
+  [
+   "s_0ef72e00e633",
+   "s_9b7e61970d5c"
+  ],
+  [
+   "s_d1833a7d239e"
+  ],
+  [
+   "s_19477adf73f3"
+  ],
+  [
+   "s_ec9f2747dded"
+  ],
+  [
+   "s_fad0c868e1af"
+  ],
+  [
+   "s_a00405d0f673"
+  ],
+  [
+   "s_f4f16544555b"
+  ],
+  [
+   "s_349bfe5661a1"
+  ],
+  [
+   "s_e0b0eb019967"
+  ],
+  [
+   "s_5c2ab0aa352f"
+  ],
+  [
+   "s_1b5097d7af43"
+  ],
+  [
+   "s_2693bd647ca5"
+  ],
+  [
+   "s_15f39c7f0a04"
+  ],
+  [
+   "s_a1ebda95e648"
+  ],
+  [
+   "s_93eeba20a084"
+  ],
+  [
+   "s_9a85d702defb"
+  ],
+  [
+   "s_06dab8f6a901"
+  ],
+  [
+   "s_01bfc467fdb3"
+  ],
+  [
+   "s_b4994f614696"
+  ],
+  [
+   "s_ac8a4bc8a6cc"
+  ],
+  [
+   "s_3e2810c3157a"
+  ],
+  [
+   "s_4fa319be287c"
+  ],
+  [
+   "s_385d0d6ada63"
+  ],
+  [
+   "s_429f1ebdff3c"
+  ],
+  [
+   "s_7d52419f26de"
+  ],
+  [
+   "s_6ea1e8951483"
+  ],
+  [
+   "s_6fe3cc76ae05"
+  ],
+  [
+   "s_79cd71905039"
+  ],
+  [
+   "s_cac06713d11f"
+  ],
+  [
+   "s_d8b4e57661a0"
+  ],
+  [
+   "s_e179c7de59f5"
+  ],
+  [
+   "s_0910d917d806"
+  ],
+  [
+   "s_7121e433c0e9"
+  ],
+  [
+   "s_6aa4aa4afbb7"
+  ],
+  [
+   "s_7bd375b047d3"
+  ],
+  [
+   "s_a290c43e12b5"
+  ],
+  [
+   "s_d84a0e8e35b6"
+  ],
+  [
+   "s_eeb6a155355e"
+  ],
+  [
+   "s_1676e67bf6dd"
+  ],
+  [
+   "s_abe667c0ae22"
+  ],
+  [
+   "s_dea2f3bd9dbf"
+  ],
+  [
+   "s_2b8be2100c7d",
+   "s_5b372ed31e17"
+  ],
+  [
+   "s_9dee409b9682",
+   "s_6c28cb900580"
+  ],
+  [
+   "s_317d4b5899b5"
+  ]
+ ],
+ "own": 6,
+ "seconds": 5.79,
+ "cost": 0.000152334,
+ "calls": 2,
+ "tokens_out": 213
+}

@@ -1,0 +1,39 @@
+{
+ "id": "disc-1",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "Según el grafo, Pedro Lemebel nació el 21 de noviembre de 1952 en el Zanjón de la Aguada [1]. Sin embargo, otra afirmación indica que nació en 1955 [2].",
+ "sentences": [
+  {
+   "text": "Según el grafo, Pedro Lemebel nació el 21 de noviembre de 1952 en el Zanjón de la Aguada [1].",
+   "cites": [
+    1
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Sin embargo, otra afirmación indica que nació en 1955 [2].",
+   "cites": [
+    2
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 32,
+  "cited": 2,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 1.09,
+ "cost": 0.00025578,
+ "calls": 1,
+ "tokens_in": 2706,
+ "tokens_out": 68,
+ "reasoning": 0
+}

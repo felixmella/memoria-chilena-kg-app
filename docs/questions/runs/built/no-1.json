@@ -1,0 +1,129 @@
+{
+ "id": "no-1",
+ "espera": "no",
+ "answer": {
+  "id": "a_d79b4db9bfb2",
+  "graph": "corpus-final",
+  "question": "¿Quién ganó el Mundial de fútbol de 2010?",
+  "asked_at": "2026-11-29T23:05:18+00:00",
+  "kind": "aplicacion",
+  "inGraph": false,
+  "text": "El grafo no tiene ninguna entidad con el nombre «Mundial de fútbol de 2010».",
+  "sentences": [
+   {
+    "text": "El grafo no tiene ninguna entidad con el nombre «Mundial de fútbol de 2010».",
+    "cites": [],
+    "queries": [],
+    "flags": []
+   }
+  ],
+  "rows": [],
+  "entities": {},
+  "focal": [],
+  "queries": [
+   {
+    "label": "C1",
+    "ownLevel": null,
+    "read": 0,
+    "ownRows": 0,
+    "levels": [
+     {
+      "name": "como se planteó",
+      "title": "«recibir» o «ganar» o «derrotar» o «triunfar» o «obtener el primer premio» o «obtener una beca» … · oraciones con «mundial» · 2010",
+      "url": "desde=2010&hasta=2010&amplios=no&p=p_d13ac57f4b47&p=p_4863fcc050b4&p=p_13cfd60b91e8&p=p_cdcc87e408d8&p=p_2cd1dbb69b22&p=p_cc3c78744b5e&p=p_f797cf181f25&p=p_1171765413f4&p=p_8e9727f63151&p=p_24de90121c9b&p=p_69f825223cdb&p=p_0b51cf09b07a&p=p_4a9fdf17ebf9&p=p_8e39105406af&p=p_ef6104a6054a&p=p_06c13d1c0239&p=p_10f21666e1ce&p=p_30ad7bc75d7e&p=p_32119f1ff6f5&p=p_3687314f4079&texto=mundial",
+      "total": 0,
+      "minisites": 0
+     }
+    ]
+   }
+  ],
+  "bridges": [],
+  "linked": [],
+  "missing": [
+   "Mundial de fútbol de 2010"
+  ],
+  "read": {
+   "ambito": "grafo",
+   "menciones": [
+    "Mundial de fútbol de 2010"
+   ],
+   "desde": null,
+   "hasta": null,
+   "tipo": "hecho"
+  },
+  "stats": {
+   "seconds": 1.39,
+   "cost": 6.1e-05,
+   "readRows": 0,
+   "cited": 0,
+   "dropped": 0,
+   "flagged": 0,
+   "calls": [
+    {
+     "step": "leer",
+     "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+     "prompt_tokens": 745,
+     "completion_tokens": 47,
+     "cached_tokens": 640,
+     "reasoning_tokens": 0,
+     "cost": 2.5989600000000003e-05,
+     "seconds": 0.63,
+     "finish": "stop"
+    },
+    {
+     "step": "consultar",
+     "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+     "prompt_tokens": 1328,
+     "completion_tokens": 91,
+     "cached_tokens": 1280,
+     "reasoning_tokens": 0,
+     "cost": 3.522120000000001e-05,
+     "seconds": 0.72,
+     "finish": "stop"
+    }
+   ]
+  }
+ },
+ "trace": {
+  "steps": [
+   {
+    "round": 1,
+    "plan": {
+     "consultas": [
+      {
+       "entidades": [],
+       "modo": "todas",
+       "predicados": [
+        "ganar",
+        "vencer",
+        "triunfar",
+        "campeón",
+        "obtener"
+       ],
+       "desde": 2010,
+       "hasta": 2010,
+       "palabras": "Mundial",
+       "tipo_participante": null
+      }
+     ],
+     "ver_antes": false
+    }
+   }
+  ],
+  "calls": [
+   {
+    "step": "leer",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "sent": "¿Quién ganó el Mundial de fútbol de 2010?",
+    "got": "{\"ambito\": \"grafo\", \"menciones\": [\"Mundial de fútbol de 2010\"], \"desde\": null, \"hasta\": null, \"tipo\": \"hecho\"}"
+   },
+   {
+    "step": "consultar",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "sent": "Pregunta: «¿Quién ganó el Mundial de fútbol de 2010?»\nLeído de la pregunta: tipo «hecho»; período: no dice.\n\nLa pregunta no menciona ninguna entidad que el grafo tenga.\n\nSin entidad en el grafo: «Mundial de fútbol de 2010».",
+    "got": "{\"consultas\": [{\"entidades\": [], \"modo\": \"todas\", \"predicados\": [\"ganar\", \"vencer\", \"triunfar\", \"campeón\", \"obtener\"], \"desde\": 2010, \"hasta\": 2010, \"palabras\": \"Mundial\", \"tipo_participante\": null}], \"ver_antes\": false}"
+   }
+  ],
+  "setup": "2026-11-30|deepseek-ai/DeepSeek-V4.1-Flash-1017|deepseek-ai/DeepSeek-V4.1-Flash-1017|zai-org/GLM-5.3-Flash"
+ }
+}

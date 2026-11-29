@@ -1,0 +1,32 @@
+{
+ "id": "disc-1",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "El grafo registra dos versiones del año de nacimiento de Pedro Lemebel: una lo sitúa el 21 de noviembre de 1952, en el Zanjón de la Aguada [1], y otra en 1955 [2].",
+ "sentences": [
+  {
+   "text": "El grafo registra dos versiones del año de nacimiento de Pedro Lemebel: una lo sitúa el 21 de noviembre de 1952, en el Zanjón de la Aguada [1], y otra en 1955 [2].",
+   "cites": [
+    1,
+    2
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 32,
+  "cited": 2,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 1.88,
+ "cost": 0.00114927000192,
+ "calls": 1,
+ "tokens_in": 2668,
+ "tokens_out": 65,
+ "reasoning": 0
+}

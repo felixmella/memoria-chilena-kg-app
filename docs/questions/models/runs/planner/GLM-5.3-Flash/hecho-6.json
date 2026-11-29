@@ -1,0 +1,190 @@
+{
+ "id": "hecho-6",
+ "kind": "modelo",
+ "plans": [
+  {
+   "consultas": [
+    {
+     "entidades": [
+      {
+       "id": "E1",
+       "rol": null
+      }
+     ],
+     "modo": "cualquiera",
+     "predicados": [
+      "recibir",
+      "ganar",
+      "otorgar"
+     ],
+     "desde": null,
+     "hasta": null,
+     "palabras": "premio",
+     "tipo_participante": null
+    }
+   ],
+   "ver_antes": false
+  }
+ ],
+ "failed": null,
+ "queries": [
+  {
+   "label": "C1",
+   "ownLevel": 0,
+   "read": 40,
+   "ownRows": 10,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Gabriela Mistral · «recibir» o «otorgar» o «ganar» o «recibir el premio» o «recibir la invitación» o «recibir la noticia» … · oraciones con «premio»",
+     "url": "e=e_0aaf67b5ace7&p=p_d13ac57f4b47&p=p_10a906fe81e5&p=p_4863fcc050b4&p=p_d01d3adef3c7&p=p_81df04aa453d&p=p_3cf8cecbbde6&p=p_cbec76efeb34&texto=premio",
+     "total": 12,
+     "minisites": 5
+    },
+    {
+     "name": "sin exigir las palabras",
+     "title": "Gabriela Mistral · «recibir» o «otorgar» o «ganar» o «recibir el premio» o «recibir la invitación» o «recibir la noticia» …",
+     "url": "e=e_0aaf67b5ace7&p=p_d13ac57f4b47&p=p_10a906fe81e5&p=p_4863fcc050b4&p=p_d01d3adef3c7&p=p_81df04aa453d&p=p_3cf8cecbbde6&p=p_cbec76efeb34",
+     "total": 24,
+     "minisites": 7
+    },
+    {
+     "name": "todo lo de estas entidades",
+     "title": "Gabriela Mistral",
+     "url": "e=e_0aaf67b5ace7",
+     "total": 249,
+     "minisites": 52
+    }
+   ]
+  }
+ ],
+ "read": [
+  [
+   "s_06422baeb7f1"
+  ],
+  [
+   "s_7b7e537b45de"
+  ],
+  [
+   "s_164ab3c253d9"
+  ],
+  [
+   "s_559be6fbd728"
+  ],
+  [
+   "s_61c2f785b4ed",
+   "s_3a77514ba167"
+  ],
+  [
+   "s_625f88c69aff"
+  ],
+  [
+   "s_e3ed7a88329a"
+  ],
+  [
+   "s_e8562afe7d65"
+  ],
+  [
+   "s_62d5848a280b",
+   "s_be0cfb41a912"
+  ],
+  [
+   "s_59ad1cc44f17"
+  ],
+  [
+   "s_63c656c56f40"
+  ],
+  [
+   "s_c45583aeea16"
+  ],
+  [
+   "s_707e10d4c689"
+  ],
+  [
+   "s_25075ff706b7"
+  ],
+  [
+   "s_6406c1dd8492"
+  ],
+  [
+   "s_f7cadd5b65e3"
+  ],
+  [
+   "s_41253b2bed84"
+  ],
+  [
+   "s_b3dd6033a2e1"
+  ],
+  [
+   "s_a236f311daa8"
+  ],
+  [
+   "s_ebacfa41994b"
+  ],
+  [
+   "s_3a566ed15813"
+  ],
+  [
+   "s_ec8ce150f405"
+  ],
+  [
+   "s_888f5d2f900f"
+  ],
+  [
+   "s_1b963f058d88"
+  ],
+  [
+   "s_242a99213e88"
+  ],
+  [
+   "s_baef4317b60b"
+  ],
+  [
+   "s_fe4a93666a4a"
+  ],
+  [
+   "s_0395c49255f6"
+  ],
+  [
+   "s_a54adb95d03e"
+  ],
+  [
+   "s_b9a0e7e25807"
+  ],
+  [
+   "s_13064986c6f0"
+  ],
+  [
+   "s_7862946fc266"
+  ],
+  [
+   "s_3ba1c1d63868"
+  ],
+  [
+   "s_2f54bf9dbe33"
+  ],
+  [
+   "s_c610d55c8faf"
+  ],
+  [
+   "s_3b1f5b4a22fc"
+  ],
+  [
+   "s_c98a58122603"
+  ],
+  [
+   "s_1f9b1cefa9b8"
+  ],
+  [
+   "s_658fffd21d2c"
+  ],
+  [
+   "s_645ec54b9a6f"
+  ]
+ ],
+ "own": 10,
+ "seconds": 0.93,
+ "cost": 0.00021150000000000002,
+ "calls": 1,
+ "tokens_out": 69
+}

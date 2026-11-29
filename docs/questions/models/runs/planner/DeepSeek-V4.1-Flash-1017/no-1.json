@@ -1,0 +1,157 @@
+{
+ "id": "no-1",
+ "kind": "modelo",
+ "plans": [
+  {
+   "consultas": [
+    {
+     "entidades": [
+      {
+       "id": "E1",
+       "rol": null
+      }
+     ],
+     "modo": "todas",
+     "predicados": [
+      "obtener el primer premio",
+      "derrotar",
+      "ganar",
+      "vencer",
+      "consagrarse",
+      "campeón"
+     ],
+     "desde": null,
+     "hasta": null,
+     "palabras": "",
+     "tipo_participante": null
+    }
+   ],
+   "ver_antes": false
+  }
+ ],
+ "failed": null,
+ "queries": [
+  {
+   "label": "C1",
+   "ownLevel": 0,
+   "read": 31,
+   "ownRows": 2,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Campeonato Mundial de Fútbol de 1962 · «derrotar» o «obtener el primer premio»",
+     "url": "e=e_ffbd06c877b0&p=p_13cfd60b91e8&p=p_2cd1dbb69b22",
+     "total": 2,
+     "minisites": 1
+    },
+    {
+     "name": "todo lo de estas entidades",
+     "title": "Campeonato Mundial de Fútbol de 1962",
+     "url": "e=e_ffbd06c877b0",
+     "total": 31,
+     "minisites": 10
+    }
+   ]
+  }
+ ],
+ "read": [
+  [
+   "s_ef4b4f529406"
+  ],
+  [
+   "s_86d0db2ca573"
+  ],
+  [
+   "s_7240c16cd8a9"
+  ],
+  [
+   "s_9342257c0be0"
+  ],
+  [
+   "s_d54f22d7c2ae"
+  ],
+  [
+   "s_c594499408c4"
+  ],
+  [
+   "s_00692ce7e2c2"
+  ],
+  [
+   "s_183d02992c9d"
+  ],
+  [
+   "s_22e284e3261d"
+  ],
+  [
+   "s_4c2b8e02e8c7"
+  ],
+  [
+   "s_80fc99d81b7e"
+  ],
+  [
+   "s_37c965f7f876"
+  ],
+  [
+   "s_101abb2215c3"
+  ],
+  [
+   "s_18b2cb3f7627"
+  ],
+  [
+   "s_8a748e607350"
+  ],
+  [
+   "s_b627284903f6"
+  ],
+  [
+   "s_fba0c016e946"
+  ],
+  [
+   "s_4b62389f47c5"
+  ],
+  [
+   "s_50a417483f49"
+  ],
+  [
+   "s_15731e2c9e28"
+  ],
+  [
+   "s_117d1403e9b3"
+  ],
+  [
+   "s_3ece7418cc75"
+  ],
+  [
+   "s_5a1f03883be5"
+  ],
+  [
+   "s_cb802fe24790"
+  ],
+  [
+   "s_1ae7774ecf03"
+  ],
+  [
+   "s_3a3a8ea6fad8"
+  ],
+  [
+   "s_baf17da53ee5"
+  ],
+  [
+   "s_967f060e0e5b"
+  ],
+  [
+   "s_aaebfd370505"
+  ],
+  [
+   "s_1c82bac98e18"
+  ],
+  [
+   "s_1b25cbcfba8e"
+  ]
+ ],
+ "own": 2,
+ "seconds": 0.92,
+ "cost": 9.795688e-05,
+ "calls": 1,
+ "tokens_out": 106
+}

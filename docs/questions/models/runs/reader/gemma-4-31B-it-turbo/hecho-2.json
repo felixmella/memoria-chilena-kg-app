@@ -1,0 +1,15 @@
+{
+ "id": "hecho-2",
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "Universidad de Chile"
+  ],
+  "desde": null,
+  "hasta": null,
+  "tipo": "hecho"
+ },
+ "seconds": 0.78,
+ "cost": 4.8780000268799994e-05,
+ "calls": 1
+}

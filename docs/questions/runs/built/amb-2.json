@@ -1,0 +1,2271 @@
+{
+ "id": "amb-2",
+ "espera": "si",
+ "answer": {
+  "id": "a_7eeaa20a516f",
+  "graph": "corpus-final",
+  "question": "¿Cuándo fue elegido presidente Allende?",
+  "asked_at": "2026-11-29T23:05:10+00:00",
+  "kind": "modelo",
+  "inGraph": true,
+  "text": "Salvador Allende fue elegido Presidente de la República en 1970 [4][5][7]. Obtuvo la primera mayoría relativa en la elección presidencial del 4 de septiembre de 1970, con el 36,3% de los votos [16][17][30]. Como ningún candidato tenía mayoría, el Congreso Nacional lo eligió presidente el 24 de octubre de 1970, con 153 votos contra 35, frente a Jorge Alessandri Rodríguez [3]. Asumió como presidente de la República el 4 de noviembre de 1970 [9][18][19] y ejerció el cargo entre 1970 y 1973 [10].",
+  "sentences": [
+   {
+    "text": "Salvador Allende fue elegido Presidente de la República en 1970 [4][5][7].",
+    "cites": [
+     4,
+     5,
+     7
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "Obtuvo la primera mayoría relativa en la elección presidencial del 4 de septiembre de 1970, con el 36,3% de los votos [16][17][30].",
+    "cites": [
+     16,
+     17,
+     30
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "Como ningún candidato tenía mayoría, el Congreso Nacional lo eligió presidente el 24 de octubre de 1970, con 153 votos contra 35, frente a Jorge Alessandri Rodríguez [3].",
+    "cites": [
+     3
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "Asumió como presidente de la República el 4 de noviembre de 1970 [9][18][19] y ejerció el cargo entre 1970 y 1973 [10].",
+    "cites": [
+     9,
+     18,
+     19,
+     10
+    ],
+    "queries": [],
+    "flags": []
+   }
+  ],
+  "rows": [
+   {
+    "n": 1,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_496bf5f4f69a",
+      "tier": "periodo",
+      "predicate": "erigir presidente",
+      "predicate_text": "erigiendo como presidente a",
+      "canonical": "p_06e58c40c3f4",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_7935af2c34b8",
+        "as": "Unidad Popular"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_b9ea386d3944",
+        "as": "Salvador Allende Gossens"
+       },
+       {
+        "role": "atributo",
+        "literal": "presidente"
+       }
+      ],
+      "time": {
+       "value": "1970-09-04",
+       "kind": "date",
+       "start": "1970-09-04",
+       "end": "1970-09-04",
+       "explicit": true
+      },
+      "stem": "Editora Nacional Quimantú (1971-1973)",
+      "title": "Editora Nacional Quimantú (1971-1973)",
+      "part": "presentacion",
+      "unit": 0,
+      "char_start": 0,
+      "char_end": 180,
+      "sentence": "El 4 de septiembre de 1970, las fuerzas políticas de la Unidad Popular alcanzaron el poder por la vía democrática, erigiendo como presidente a Salvador Allende Gossens (1908-1973)."
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_ccfbd2753579",
+      "tier": "periodo",
+      "predicate": "elegir",
+      "predicate_text": "la elección de",
+      "canonical": "p_06e58c40c3f4",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_b9ea386d3944",
+        "as": "Salvador Allende"
+       },
+       {
+        "role": "atributo",
+        "literal": "Presidente de la República"
+       }
+      ],
+      "time": {
+       "value": "1970-09-04",
+       "kind": "date",
+       "start": "1970-09-04",
+       "end": "1970-09-04",
+       "explicit": true
+      },
+      "stem": "El Movimiento de Izquierda Revolucionaria (MIR, 1965-1990)",
+      "title": "El Movimiento de Izquierda Revolucionaria (MIR, 1965-1990)",
+      "part": "cronologia",
+      "unit": 24,
+      "char_start": 588,
+      "char_end": 766,
+      "sentence": "1970\nSeptiembre. Tregua en la táctica de las acciones de propaganda armada a partir de la elección de Salvador Allende como Presidente de la República el 4 de septiembre de 1970."
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_eb2be0afd79d",
+      "tier": "periodo",
+      "predicate": "elegir",
+      "predicate_text": "fue elegido Presidente",
+      "canonical": "p_06e58c40c3f4",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_b9ea386d3944",
+        "as": "Salvador Allende"
+       },
+       {
+        "role": "atributo",
+        "entity": "e_7bf30d359d51",
+        "as": "Presidencia de la República"
+       },
+       {
+        "role": "en",
+        "entity": "e_8dbe30fe6339",
+        "as": "Congreso Pleno"
+       },
+       {
+        "role": "con",
+        "literal": "153 votos"
+       },
+       {
+        "role": "contra",
+        "literal": "35"
+       },
+       {
+        "role": "por",
+        "entity": "e_08eea14137ec",
+        "as": "Jorge Alessandri"
+       }
+      ],
+      "time": {
+       "value": "1970-10-24",
+       "kind": "date",
+       "start": "1970-10-24",
+       "end": "1970-10-24",
+       "explicit": true
+      },
+      "stem": "Salvador Allende Gossens (1908-1973)",
+      "title": "Salvador Allende Gossens (1908-1973)",
+      "part": "presentacion",
+      "unit": 14,
+      "char_start": 1748,
+      "char_end": 1950,
+      "sentence": "El 24 de octubre de ese año \"en el Congreso Pleno Salvador Allende fue elegido Presidente con 153 votos contra 35 por Jorge Alessandri\" (Fermandois, Joaquín. La Revolución inconclusa, CEP, 2013, p.252)."
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_0163749edcb4",
+      "tier": "periodo",
+      "predicate": "elegir presidente",
+      "predicate_text": "es elegido presidente",
+      "canonical": "p_06e58c40c3f4",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_b9ea386d3944",
+        "as": "Salvador Allende Gossens"
+       },
+       {
+        "role": "de",
+        "entity": "e_65051a2c090a",
+        "as": "Chile"
+       }
+      ],
+      "time": {
+       "value": "1970",
+       "kind": "year",
+       "start": "1970-01-01",
+       "end": "1970-12-31",
+       "explicit": true
+      },
+      "stem": "Desarrollo del afiche en Chile (1905-1973)",
+      "title": "Desarrollo del afiche en Chile (1905-1973)",
+      "part": "cronologia",
+      "unit": 40,
+      "char_start": 1655,
+      "char_end": 1716,
+      "sentence": "1970\nSalvador Allende Gossens es elegido presidente de Chile."
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_630daa330519",
+      "tier": "periodo",
+      "predicate": "elegir",
+      "predicate_text": "sale electo como Presidente de la República",
+      "canonical": "p_06e58c40c3f4",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_b9ea386d3944",
+        "as": "Salvador Allende"
+       },
+       {
+        "role": "atributo",
+        "entity": "e_d367939eea12",
+        "as": "Presidencia de la República"
+       }
+      ],
+      "time": {
+       "value": "1970",
+       "kind": "year",
+       "start": "1970-01-01",
+       "end": "1970-12-31",
+       "explicit": true
+      },
+      "stem": "Eduardo Frei Montalva (1911-1982)",
+      "title": "Eduardo Frei Montalva (1911-1982)",
+      "part": "cronologia",
+      "unit": 47,
+      "char_start": 4630,
+      "char_end": 4831,
+      "sentence": "1970\nLa Pontificia Universidad Católica de Chile le entrega el título Doctor Honoris Causa. Este mismo año termina su período presidencial y sale electo como Presidente de la República Salvador Allende"
+     },
+     {
+      "id": "s_e9fa284bf010",
+      "tier": "periodo",
+      "predicate": "elegir",
+      "predicate_text": "es elegido",
+      "canonical": "p_06e58c40c3f4",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_b9ea386d3944",
+        "as": "Salvador Allende"
+       },
+       {
+        "role": "atributo",
+        "entity": "e_d367939eea12",
+        "as": "Presidente de la República"
+       }
+      ],
+      "time": {
+       "value": "1970",
+       "kind": "year",
+       "start": "1970-01-01",
+       "end": "1970-12-31",
+       "explicit": true
+      },
+      "stem": "El impacto de la Guerra Fría en Chile",
+      "title": "El impacto de la Guerra Fría en Chile",
+      "part": "cronologia",
+      "unit": 30,
+      "char_start": 2336,
+      "char_end": 2472,
+      "sentence": "1970\nSalvador Allende es elegido Presidente de la República, quien gobernaría en base al modelo socialista por los tres años siguientes."
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_88a78dbe1307",
+      "tier": "periodo",
+      "predicate": "elegir",
+      "predicate_text": "elección",
+      "canonical": "p_06e58c40c3f4",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_b9ea386d3944",
+        "as": "Salvador Allende"
+       },
+       {
+        "role": "atributo",
+        "literal": "presidente de Chile"
+       }
+      ],
+      "time": {
+       "value": "1970",
+       "kind": "year",
+       "start": "1970-01-01",
+       "end": "1970-12-31",
+       "explicit": false
+      },
+      "stem": "José Domingo Gómez Rojas (1896-1920)",
+      "title": "José Domingo Gómez Rojas (1896-1920)",
+      "part": "presentacion",
+      "unit": 29,
+      "char_start": 7368,
+      "char_end": 7945,
+      "sentence": "Con motivo de la conmemoración de los cincuenta años de su fallecimiento, en 1970, la figura de Gómez Rojas fue nuevamente recuperada, en este caso, por escritores militantes de partidos políticos de izquierda o de una filiación general con las ideas del socialismo, que recordaron al autor estableciendo una relación entre su figura como \"mártir del movimiento social\" y la significación de la elección de Salvador Allende (1908-1973) como presidente de Chile, la que representaba para ellos el triunfo de los ideales sociales que Gómez Rojas encarnó en vida y tras su muerte."
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_60b36133df73",
+      "tier": "periodo",
+      "predicate": "elegir",
+      "predicate_text": "es electo",
+      "canonical": "p_06e58c40c3f4",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_b9ea386d3944",
+        "as": "Salvador Allende"
+       },
+       {
+        "role": "atributo",
+        "entity": "e_7bf30d359d51",
+        "as": "presidente de la República"
+       }
+      ],
+      "time": {
+       "value": "1970",
+       "kind": "year",
+       "start": "1970-01-01",
+       "end": "1970-12-31",
+       "explicit": true
+      },
+      "stem": "Los Centros de Madres en Chile (1930-1989)",
+      "title": "Los Centros de Madres en Chile (1930-1989)",
+      "part": "cronologia",
+      "unit": 33,
+      "char_start": 1260,
+      "char_end": 1327,
+      "sentence": "1970\nSalvador Allende Gossens es electo Presidente de la República."
+     },
+     {
+      "id": "s_07e142d0697a",
+      "tier": "periodo",
+      "predicate": "elegir",
+      "predicate_text": "es elegido",
+      "canonical": "p_06e58c40c3f4",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_b9ea386d3944",
+        "as": "Salvador Allende"
+       },
+       {
+        "role": "atributo",
+        "entity": "e_7bf30d359d51",
+        "as": "Presidencia de Chile"
+       }
+      ],
+      "time": {
+       "value": "1970",
+       "kind": "year",
+       "start": "1970-01-01",
+       "end": "1970-12-31",
+       "explicit": true
+      },
+      "stem": "Pintura y artes visuales en la segunda mitad del siglo XX",
+      "title": "Pintura y artes visuales en la segunda mitad del siglo XX",
+      "part": "cronologia",
+      "unit": 21,
+      "char_start": 1067,
+      "char_end": 1119,
+      "sentence": "1970\nSalvador Allende es elegido Presidente de Chile"
+     },
+     {
+      "id": "s_e950e1818cde",
+      "tier": "periodo",
+      "predicate": "elegir",
+      "predicate_text": "es elegido Presidente de Chile",
+      "canonical": "p_06e58c40c3f4",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_b9ea386d3944",
+        "as": "Salvador Allende Gossens"
+       },
+       {
+        "role": "atributo",
+        "entity": "e_7bf30d359d51",
+        "as": "Presidente de la República"
+       }
+      ],
+      "time": {
+       "value": "1970",
+       "kind": "year",
+       "start": "1970-01-01",
+       "end": "1970-12-31",
+       "explicit": true
+      },
+      "stem": "Presidentes de Chile (1810-2010)",
+      "title": "Presidentes de Chile (1810-2010)",
+      "part": "cronologia",
+      "unit": 52,
+      "char_start": 2583,
+      "char_end": 2643,
+      "sentence": "1970\nSalvador Allende Gossens es elegido Presidente de Chile"
+     },
+     {
+      "id": "s_8afc57a83b53",
+      "tier": "periodo",
+      "predicate": "elegir",
+      "predicate_text": "es elegido",
+      "canonical": "p_06e58c40c3f4",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_b9ea386d3944",
+        "as": "Salvador Allende"
+       },
+       {
+        "role": "atributo",
+        "entity": "e_7bf30d359d51",
+        "as": "Presidencia de la República"
+       }
+      ],
+      "time": {
+       "value": "1970",
+       "kind": "year",
+       "start": "1970-01-01",
+       "end": "1970-12-31",
+       "explicit": true
+      },
+      "stem": "Salvador Allende Gossens (1908-1973)",
+      "title": "Salvador Allende Gossens (1908-1973)",
+      "part": "cronologia",
+      "unit": 38,
+      "char_start": 597,
+      "char_end": 649,
+      "sentence": "1970\nSalvador Allende es elegido Presidente de Chile"
+     },
+     {
+      "id": "s_ff5253ec0558",
+      "tier": "periodo",
+      "predicate": "elegir",
+      "predicate_text": "la elección de Salvador Allende",
+      "canonical": "p_06e58c40c3f4",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_b9ea386d3944",
+        "as": "Salvador Allende"
+       },
+       {
+        "role": "atributo",
+        "entity": "e_7bf30d359d51",
+        "as": "Presidencia de Chile"
+       }
+      ],
+      "time": {
+       "value": "1970",
+       "kind": "year",
+       "start": "1970-01-01",
+       "end": "1970-12-31",
+       "explicit": false
+      },
+      "stem": "Pintura y artes visuales en la segunda mitad del siglo XX",
+      "title": "Pintura y artes visuales en la segunda mitad del siglo XX",
+      "part": "presentacion",
+      "unit": 6,
+      "char_start": 2179,
+      "char_end": 2339,
+      "sentence": "Tendencia que llegaría a su apogeo en la década de 1970 con la elección de Salvador Allende, primero, y el golpe de Estado de 1973 y sus consecuencias, después."
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_ef4bf37cf342",
+      "tier": "periodo",
+      "predicate": "elegir",
+      "predicate_text": "eligiendo a Salvador Allende como Presidente de la República",
+      "canonical": "p_06e58c40c3f4",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_b9ea386d3944",
+        "as": "Salvador Allende"
+       },
+       {
+        "role": "atributo",
+        "literal": "Presidente de la República"
+       }
+      ],
+      "time": {
+       "value": "1970",
+       "kind": "year",
+       "start": "1970-01-01",
+       "end": "1970-12-31",
+       "explicit": true
+      },
+      "stem": "Poesía política en Chile",
+      "title": "Poesía política en Chile",
+      "part": "cronologia",
+      "unit": 17,
+      "char_start": 873,
+      "char_end": 1128,
+      "sentence": "1970\nEn las elecciones presidenciales triunfa la Unidad Popular, eligiendo a Salvador Allende como Presidente de la República. Numerosos poetas asumen responsabilidades diplomáticas y de gobierno, como Armando Uribe, Pablo Neruda y Humberto Díaz-Casanueva"
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "own": false,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_9b904a17b8c1",
+      "tier": "periodo",
+      "predicate": "asumir",
+      "predicate_text": "asume",
+      "canonical": "p_28bb91ab209f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_b9ea386d3944",
+        "as": "Salvador Allende Gossens"
+       },
+       {
+        "role": "como",
+        "literal": "presidente de la República"
+       }
+      ],
+      "time": {
+       "value": "1970-11-04",
+       "kind": "date",
+       "start": "1970-11-04",
+       "end": "1970-11-04",
+       "explicit": true
+      },
+      "stem": "Brigadas Ramona Parra (BRP)",
+      "title": "Brigadas Ramona Parra (BRP)",
+      "part": "cronologia",
+      "unit": 21,
+      "char_start": 593,
+      "char_end": 674,
+      "sentence": "1970\nnoviembre 4. Salvador Allende Gossens asume como presidente de la República."
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "own": false,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_5c41bf8c6004",
+      "tier": "periodo",
+      "predicate": "ser presidente",
+      "predicate_text": "fue el presidente",
+      "canonical": "p_aa9174127190",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_b9ea386d3944",
+        "as": "Salvador Allende"
+       },
+       {
+        "role": "atributo",
+        "entity": "e_7bf30d359d51",
+        "as": "Presidencia de la República"
+       }
+      ],
+      "time": {
+       "value": "1970/1973",
+       "kind": "period",
+       "start": "1970-01-01",
+       "end": "1973-12-31",
+       "explicit": false
+      },
+      "stem": "Salvador Allende Gossens (1908-1973)",
+      "title": "Salvador Allende Gossens (1908-1973)",
+      "part": "presentacion",
+      "unit": 0,
+      "char_start": 0,
+      "char_end": 103,
+      "sentence": "Salvador Allende fue el presidente que intentó instaurar el socialismo en Chile por la vía democrática."
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_f0bc099cb15d",
+      "tier": "periodo",
+      "predicate": "elegir",
+      "predicate_text": "fue elegido diputado",
+      "canonical": "p_06e58c40c3f4",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_b9ea386d3944",
+        "as": "Salvador Allende"
+       },
+       {
+        "role": "atributo",
+        "literal": "diputado"
+       },
+       {
+        "role": "por",
+        "entity": "e_336654875ce5",
+        "as": "Valparaíso"
+       },
+       {
+        "role": "por",
+        "entity": "e_7c4cda3d4aba",
+        "as": "Quillota"
+       }
+      ],
+      "time": {
+       "value": "1937",
+       "kind": "year",
+       "start": "1937-01-01",
+       "end": "1937-12-31",
+       "explicit": false
+      },
+      "stem": "Salvador Allende Gossens (1908-1973)",
+      "title": "Salvador Allende Gossens (1908-1973)",
+      "part": "presentacion",
+      "unit": 7,
+      "char_start": 887,
+      "char_end": 959,
+      "sentence": "Antes de cumplir 30 años fue elegido diputado por Valparaíso y Quillota."
+     },
+     {
+      "id": "s_4f0b9502d9ee",
+      "tier": "periodo",
+      "predicate": "elegir",
+      "predicate_text": "Es elegido",
+      "canonical": "p_06e58c40c3f4",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_b9ea386d3944",
+        "as": "Salvador Allende"
+       },
+       {
+        "role": "atributo",
+        "literal": "diputado"
+       },
+       {
+        "role": "por",
+        "entity": "e_336654875ce5",
+        "as": "Valparaíso"
+       },
+       {
+        "role": "por",
+        "entity": "e_7c4cda3d4aba",
+        "as": "Quillota"
+       }
+      ],
+      "time": {
+       "value": "1937",
+       "kind": "year",
+       "start": "1937-01-01",
+       "end": "1937-12-31",
+       "explicit": true
+      },
+      "stem": "Salvador Allende Gossens (1908-1973)",
+      "title": "Salvador Allende Gossens (1908-1973)",
+      "part": "cronologia",
+      "unit": 31,
+      "char_start": 196,
+      "char_end": 246,
+      "sentence": "1937\nEs elegido diputado por Valparaíso y Quillota"
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_8bd43def711f",
+      "tier": "periodo",
+      "predicate": "elegir",
+      "predicate_text": "fue elegido senador",
+      "canonical": "p_06e58c40c3f4",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_b9ea386d3944",
+        "as": "Salvador Allende"
+       },
+       {
+        "role": "atributo",
+        "literal": "senador"
+       }
+      ],
+      "time": {
+       "value": "1945",
+       "kind": "year",
+       "start": "1945-01-01",
+       "end": "1945-12-31",
+       "explicit": true
+      },
+      "stem": "Salvador Allende Gossens (1908-1973)",
+      "title": "Salvador Allende Gossens (1908-1973)",
+      "part": "presentacion",
+      "unit": 9,
+      "char_start": 1125,
+      "char_end": 1191,
+      "sentence": "En 1945 fue elegido senador y se mantuvo en este cargo hasta 1970."
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_cf016fb32e5c",
+      "tier": "periodo",
+      "predicate": "elegir",
+      "predicate_text": "Es elegido",
+      "canonical": "p_06e58c40c3f4",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_b9ea386d3944",
+        "as": "Salvador Allende"
+       },
+       {
+        "role": "atributo",
+        "literal": "Senador"
+       },
+       {
+        "role": "por",
+        "entity": "e_025ac6d42333",
+        "as": "Valdivia"
+       },
+       {
+        "role": "por",
+        "entity": "e_dd87a1fb33e0",
+        "as": "Llanquihue"
+       },
+       {
+        "role": "por",
+        "entity": "e_bd47705b6cd3",
+        "as": "Chiloé"
+       },
+       {
+        "role": "por",
+        "entity": "e_e7a471584989",
+        "as": "Aysén"
+       },
+       {
+        "role": "por",
+        "entity": "e_ff95f6095047",
+        "as": "Magallanes"
+       }
+      ],
+      "time": {
+       "value": "1945",
+       "kind": "year",
+       "start": "1945-01-01",
+       "end": "1945-12-31",
+       "explicit": true
+      },
+      "stem": "Salvador Allende Gossens (1908-1973)",
+      "title": "Salvador Allende Gossens (1908-1973)",
+      "part": "cronologia",
+      "unit": 33,
+      "char_start": 359,
+      "char_end": 435,
+      "sentence": "1945\nEs elegido Senador por Valdivia, Llanquihue, Chiloé, Aysén y Magallanes"
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_87af39416491",
+      "tier": "periodo",
+      "predicate": "elegir",
+      "predicate_text": "Es elegido",
+      "canonical": "p_06e58c40c3f4",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_b9ea386d3944",
+        "as": "Salvador Allende"
+       },
+       {
+        "role": "atributo",
+        "literal": "Senador"
+       },
+       {
+        "role": "por",
+        "entity": "e_cc70597e0d8a",
+        "as": "Aconcagua"
+       },
+       {
+        "role": "por",
+        "entity": "e_336654875ce5",
+        "as": "Valparaíso"
+       }
+      ],
+      "time": {
+       "value": "1961",
+       "kind": "year",
+       "start": "1961-01-01",
+       "end": "1961-12-31",
+       "explicit": true
+      },
+      "stem": "Salvador Allende Gossens (1908-1973)",
+      "title": "Salvador Allende Gossens (1908-1973)",
+      "part": "cronologia",
+      "unit": 36,
+      "char_start": 509,
+      "char_end": 559,
+      "sentence": "1961\nEs elegido Senador por Aconcagua y Valparaíso"
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_d0d4ba8fa38d",
+      "tier": "periodo",
+      "predicate": "asumir",
+      "predicate_text": "Asume como jefe de radio de la campaña presidencial",
+      "canonical": "p_28bb91ab209f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_b53173b25d63",
+        "as": "Alfonso Alcalde"
+       },
+       {
+        "role": "atributo",
+        "literal": "jefe de radio de la campaña presidencial"
+       },
+       {
+        "role": "de",
+        "entity": "e_b9ea386d3944",
+        "as": "Salvador Allende"
+       }
+      ],
+      "time": {
+       "value": "1964",
+       "kind": "year",
+       "start": "1964-01-01",
+       "end": "1964-12-31",
+       "explicit": true
+      },
+      "stem": "Alfonso Alcalde (1921-1992)",
+      "title": "Alfonso Alcalde (1921-1992)",
+      "part": "cronologia",
+      "unit": 34,
+      "char_start": 2136,
+      "char_end": 2290,
+      "sentence": "1964\nAsume como jefe de radio de la campaña presidencial del Dr. Salvador Allende. Conoce a Ceidy Uschinsky, con quien se casará luego y tendrá dos hijos."
+     }
+    ]
+   },
+   {
+    "n": 16,
+    "own": false,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_92867058ac02",
+      "tier": "periodo",
+      "predicate": "obtener",
+      "predicate_text": "obtiene",
+      "canonical": "p_d13ac57f4b47",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_b9ea386d3944",
+        "as": "Salvador Allende Gossens"
+       },
+       {
+        "role": "objeto",
+        "literal": "la primera mayoría relativa"
+       },
+       {
+        "role": "en",
+        "entity": "e_22d21d63146e",
+        "as": "elecciones presidenciales de 1970"
+       }
+      ],
+      "time": {
+       "value": "1970-09-04",
+       "kind": "date",
+       "start": "1970-09-04",
+       "end": "1970-09-04",
+       "explicit": true
+      },
+      "stem": "Brigadas Ramona Parra (BRP)",
+      "title": "Brigadas Ramona Parra (BRP)",
+      "part": "cronologia",
+      "unit": 20,
+      "char_start": 470,
+      "char_end": 591,
+      "sentence": "1970\nseptiembre 4. Salvador Allende Gossens obtiene la primera mayoría relativa (36,3%) en las elecciones presidenciales."
+     }
+    ]
+   },
+   {
+    "n": 17,
+    "own": false,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_cce9c71f5a3a",
+      "tier": "periodo",
+      "predicate": "obtener",
+      "predicate_text": "obtiene",
+      "canonical": "p_d13ac57f4b47",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_b9ea386d3944",
+        "as": "Salvador Allende Gossens"
+       },
+       {
+        "role": "objeto",
+        "literal": "la primera mayoría relativa (36,3 por ciento)"
+       },
+       {
+        "role": "en",
+        "literal": "la elección presidencial"
+       }
+      ],
+      "time": {
+       "value": "1970-09-04",
+       "kind": "date",
+       "start": "1970-09-04",
+       "end": "1970-09-04",
+       "explicit": true
+      },
+      "stem": "El gobierno de la Unidad Popular (1970-1973)",
+      "title": "El gobierno de la Unidad Popular (1970-1973)",
+      "part": "cronologia",
+      "unit": 23,
+      "char_start": 412,
+      "char_end": 532,
+      "sentence": "1970\n4 de septiembre. Salvador Allende obtiene la primera mayoría relativa (36,3 por ciento) en la elección presidencial"
+     }
+    ]
+   },
+   {
+    "n": 18,
+    "own": false,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_129f755fd104",
+      "tier": "periodo",
+      "predicate": "asumir",
+      "predicate_text": "asume",
+      "canonical": "p_28bb91ab209f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_b9ea386d3944",
+        "as": "Salvador Allende Gossens"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_d367939eea12",
+        "as": "Presidencia de la República"
+       }
+      ],
+      "time": {
+       "value": "1970-11-04",
+       "kind": "date",
+       "start": "1970-11-04",
+       "end": "1970-11-04",
+       "explicit": true
+      },
+      "stem": "Editora Nacional Quimantú (1971-1973)",
+      "title": "Editora Nacional Quimantú (1971-1973)",
+      "part": "cronologia",
+      "unit": 22,
+      "char_start": 692,
+      "char_end": 767,
+      "sentence": "1970\n4 de noviembre. Salvador Allende asume la Presidencia de la República."
+     }
+    ]
+   },
+   {
+    "n": 19,
+    "own": false,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_a6301a4fd527",
+      "tier": "periodo",
+      "predicate": "asumir la Presidencia",
+      "predicate_text": "asume",
+      "canonical": "p_d7ebcd784635",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_b9ea386d3944",
+        "as": "Salvador Allende Gossens"
+       },
+       {
+        "role": "atributo",
+        "literal": "la Presidencia de la República"
+       }
+      ],
+      "time": {
+       "value": "1970-11-04",
+       "kind": "date",
+       "start": "1970-11-04",
+       "end": "1970-11-04",
+       "explicit": true
+      },
+      "stem": "El gobierno de la Unidad Popular (1970-1973)",
+      "title": "El gobierno de la Unidad Popular (1970-1973)",
+      "part": "cronologia",
+      "unit": 25,
+      "char_start": 692,
+      "char_end": 767,
+      "sentence": "1970\n4 de noviembre. Salvador Allende asume la Presidencia de la República."
+     }
+    ]
+   },
+   {
+    "n": 20,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_2516b6540980",
+      "tier": "periodo",
+      "predicate": "triunfar",
+      "predicate_text": "tras el triunfo de",
+      "canonical": "p_cdcc87e408d8",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_b9ea386d3944",
+        "as": "Salvador Allende"
+       }
+      ],
+      "time": {
+       "value": "1970",
+       "kind": "year",
+       "start": "1970-01-01",
+       "end": "1970-12-31",
+       "explicit": false
+      },
+      "stem": "El Diario Ilustrado (1902-1970)",
+      "title": "El Diario Ilustrado (1902-1970)",
+      "part": "presentacion",
+      "unit": 23,
+      "char_start": 4289,
+      "char_end": 4471,
+      "sentence": "Bajo la dirección de Alejo Lira Infante, y luego de apoyar la candidatura de Jorge Alessandri, El Diario Ilustrado cerró el 23 de octubre de 1970 tras el triunfo de Salvador Allende."
+     },
+     {
+      "id": "s_6b840fb75f2f",
+      "tier": "periodo",
+      "predicate": "triunfar",
+      "predicate_text": "Triunfa",
+      "canonical": "p_cdcc87e408d8",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_b9ea386d3944",
+        "as": "Salvador Allende Gossens"
+       }
+      ],
+      "time": {
+       "value": "1970",
+       "kind": "year",
+       "start": "1970-01-01",
+       "end": "1970-12-31",
+       "explicit": true
+      },
+      "stem": "El Partido Socialista de Chile (1932-2010)",
+      "title": "El Partido Socialista de Chile (1932-2010)",
+      "part": "cronologia",
+      "unit": 38,
+      "char_start": 2938,
+      "char_end": 3099,
+      "sentence": "1970\nTriunfa la candidatura presidencial de Salvador Allende, quien gobierna en a la doctrina de la \"vía democrática al socialismo\" por los tres años siguientes."
+     }
+    ]
+   },
+   {
+    "n": 21,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_6b9a7b4e7c95",
+      "tier": "periodo",
+      "predicate": "obtener el triunfo",
+      "predicate_text": "hasta obtener el triunfo de éste",
+      "canonical": "p_cdcc87e408d8",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_b9ea386d3944",
+        "as": "Salvador Allende"
+       }
+      ],
+      "time": {
+       "value": "1970",
+       "kind": "year",
+       "start": "1970-01-01",
+       "end": "1970-12-31",
+       "explicit": true
+      },
+      "stem": "El Partido Comunista de Chile (1922-1990)",
+      "title": "El Partido Comunista de Chile (1922-1990)",
+      "part": "presentacion",
+      "unit": 10,
+      "char_start": 1729,
+      "char_end": 1953,
+      "sentence": "Con el Partido Socialista establecieron una alianza con un discurso popular, democrático y antiimperialista, que se expresó con fuerza en las cuatro candidaturas de Salvador Allende, hasta obtener el triunfo de éste en 1970."
+     }
+    ]
+   },
+   {
+    "n": 22,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_e24889af61b1",
+      "tier": "periodo",
+      "predicate": "triunfar",
+      "predicate_text": "",
+      "canonical": "p_cdcc87e408d8",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_b9ea386d3944",
+        "as": "Salvador Allende"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_7935af2c34b8",
+        "as": "Unidad Popular"
+       }
+      ],
+      "time": {
+       "value": "1970",
+       "kind": "year",
+       "start": "1970-01-01",
+       "end": "1970-12-31",
+       "explicit": true
+      },
+      "stem": "El Partido Comunista de Chile (1922-1990)",
+      "title": "El Partido Comunista de Chile (1922-1990)",
+      "part": "cronologia",
+      "unit": 25,
+      "char_start": 1296,
+      "char_end": 1364,
+      "sentence": "1970\nTriunfo presidencial de Salvador Allende y de la Unidad Popular"
+     }
+    ]
+   },
+   {
+    "n": 23,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_5360d6f3fa48",
+      "tier": "periodo",
+      "predicate": "ganar",
+      "predicate_text": "ganar",
+      "canonical": "p_13cfd60b91e8",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_0713f80711c8",
+        "as": "Partido Socialista de Chile"
+       },
+       {
+        "role": "objeto",
+        "literal": "su primera elección presidencial"
+       },
+       {
+        "role": "a través de",
+        "entity": "e_b9ea386d3944",
+        "as": "Salvador Allende Gossens"
+       }
+      ],
+      "time": {
+       "value": "1970",
+       "kind": "year",
+       "start": "1970-01-01",
+       "end": "1970-12-31",
+       "explicit": true
+      },
+      "stem": "El Partido Socialista de Chile (1932-2010)",
+      "title": "El Partido Socialista de Chile (1932-2010)",
+      "part": "presentacion",
+      "unit": 19,
+      "char_start": 5938,
+      "char_end": 6239,
+      "sentence": "Ese camino electoral los llevó en 1970 a ganar su primera elección presidencial a través del candidato Salvador Allende Gossens (1908-1973), antiguo ministro del Frente Popular, líder del partido y principal figura política de la coalición formada para esa elección, la Unidad Popular (UP, 1969-1973)."
+     }
+    ]
+   },
+   {
+    "n": 24,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_df73dda11e17",
+      "tier": "periodo",
+      "predicate": "ganar",
+      "predicate_text": "gana",
+      "canonical": "p_4863fcc050b4",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_b9ea386d3944",
+        "as": "Salvador Allende"
+       },
+       {
+        "role": "objeto",
+        "literal": "las elecciones presidenciales"
+       }
+      ],
+      "time": {
+       "value": "1970",
+       "kind": "year",
+       "start": "1970-01-01",
+       "end": "1970-12-31",
+       "explicit": true
+      },
+      "stem": "Elecciones, sufragio y democracia en Chile (1810-2012)",
+      "title": "Elecciones, sufragio y democracia en Chile (1810-2012)",
+      "part": "cronologia",
+      "unit": 46,
+      "char_start": 2070,
+      "char_end": 2126,
+      "sentence": "1970\nSalvador Allende gana las elecciones presidenciales"
+     }
+    ]
+   },
+   {
+    "n": 25,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_dcec5ecb2bda",
+      "tier": "periodo",
+      "predicate": "triunfar en la elección presidencial",
+      "predicate_text": "del triunfo presidencial",
+      "canonical": "p_ef6104a6054a",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_b9ea386d3944",
+        "as": "Salvador Allende"
+       }
+      ],
+      "time": {
+       "value": "1970",
+       "kind": "year",
+       "start": "1970-01-01",
+       "end": "1970-12-31",
+       "explicit": false
+      },
+      "stem": "Estadio Nacional (1938-2010)",
+      "title": "Estadio Nacional (1938-2010)",
+      "part": "presentacion",
+      "unit": 15,
+      "char_start": 1768,
+      "char_end": 1976,
+      "sentence": "En 1968, se celebró el paso de la Reina Isabel de Inglaterra por Chile, y tuvo lugar una multitudinaria celebración de los partidarios de la Unidad Popular, luego del triunfo presidencial de Salvador Allende."
+     }
+    ]
+   },
+   {
+    "n": 26,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_73be1aa5e0c9",
+      "tier": "periodo",
+      "predicate": "ganar",
+      "predicate_text": "El triunfo del candidato de la Unidad Popular",
+      "canonical": "p_56ec734b1228",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_b9ea386d3944",
+        "as": "Salvador Allende"
+       }
+      ],
+      "time": {
+       "value": "1970",
+       "kind": "year",
+       "start": "1970-01-01",
+       "end": "1970-12-31",
+       "explicit": false
+      },
+      "stem": "La nacionalización de la gran minería del cobre (1964-1971)",
+      "title": "La nacionalización de la gran minería del cobre (1964-1971)",
+      "part": "presentacion",
+      "unit": 9,
+      "char_start": 2049,
+      "char_end": 2200,
+      "sentence": "El triunfo del candidato de la Unidad Popular puso en marcha un inmediato proceso hacia la nacionalización y estatización de la gran minería del cobre."
+     }
+    ]
+   },
+   {
+    "n": 27,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_32a9de131dd1",
+      "tier": "periodo",
+      "predicate": "asumir",
+      "predicate_text": "Salvador Allende asume la presidencia de la nación",
+      "canonical": "p_28bb91ab209f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_b9ea386d3944",
+        "as": "Salvador Allende"
+       },
+       {
+        "role": "objeto",
+        "literal": "la presidencia de la nación"
+       }
+      ],
+      "time": {
+       "value": "1970",
+       "kind": "year",
+       "start": "1970-01-01",
+       "end": "1970-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "cronologia",
+      "unit": 94,
+      "char_start": 29694,
+      "char_end": 30006,
+      "sentence": "1970\nParticipa activamente en la campaña presidencial de Salvador Allende G.. La editorial Losada publica La espada encendida y Las piedras del cielo. Con el triunfo de la Unidad Popular, Salvador Allende asume la presidencia de la nación y Neruda es designado como embajador de Chile ante el gobierno de Francia"
+     }
+    ]
+   },
+   {
+    "n": 28,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_0ec3733e8a91",
+      "tier": "periodo",
+      "predicate": "obtener",
+      "predicate_text": "obtuvo",
+      "canonical": "p_4863fcc050b4",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_b9ea386d3944",
+        "as": "Salvador Allende"
+       },
+       {
+        "role": "objeto",
+        "literal": "la mayoría de los votos"
+       }
+      ],
+      "time": {
+       "value": "1970",
+       "kind": "year",
+       "start": "1970-01-01",
+       "end": "1970-12-31",
+       "explicit": false
+      },
+      "stem": "Patricio Aylwin Azócar (1918-2016)",
+      "title": "Patricio Aylwin Azócar (1918-2016)",
+      "part": "presentacion",
+      "unit": 7,
+      "char_start": 1299,
+      "char_end": 1527,
+      "sentence": "Las Cámaras consintieron en otorgar la presidencia a Salvador Allende, quien obtuvo la mayoría de los votos a cambio de un pacto de garantías democráticas que establecía una serie de condiciones al Gobierno de la Unidad Popular."
+     }
+    ]
+   },
+   {
+    "n": 29,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_c774d9df2eb5",
+      "tier": "periodo",
+      "predicate": "vencer",
+      "predicate_text": "venció",
+      "canonical": "p_13cfd60b91e8",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_b9ea386d3944",
+        "as": "Salvador Allende"
+       }
+      ],
+      "time": {
+       "value": "1970",
+       "kind": "year",
+       "start": "1970-01-01",
+       "end": "1970-12-31",
+       "explicit": true
+      },
+      "stem": "Salvador Allende Gossens (1908-1973)",
+      "title": "Salvador Allende Gossens (1908-1973)",
+      "part": "presentacion",
+      "unit": 11,
+      "char_start": 1369,
+      "char_end": 1544,
+      "sentence": "Fue en la última postulación, la de 1970, en la que Allende venció democráticamente y llegó a La Moneda apoyado por una agrupación de partidos de izquierda, la Unidad Popular."
+     }
+    ]
+   },
+   {
+    "n": 30,
+    "own": false,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_ff4f357ff50c",
+      "tier": "periodo",
+      "predicate": "obtener",
+      "predicate_text": "obtuvo",
+      "canonical": "p_4863fcc050b4",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_b9ea386d3944",
+        "as": "Salvador Allende"
+       },
+       {
+        "role": "objeto",
+        "literal": "la mayoría"
+       },
+       {
+        "role": "con",
+        "literal": "el 36% de los votos"
+       }
+      ],
+      "time": {
+       "value": "1970",
+       "kind": "year",
+       "start": "1970-01-01",
+       "end": "1970-12-31",
+       "explicit": false
+      },
+      "stem": "Salvador Allende Gossens (1908-1973)",
+      "title": "Salvador Allende Gossens (1908-1973)",
+      "part": "presentacion",
+      "unit": 12,
+      "char_start": 1545,
+      "char_end": 1673,
+      "sentence": "En esas elecciones, Salvador Allende obtuvo la mayoría con el 36% de los votos y le siguió Alessandri con el 34,9% de los votos."
+     }
+    ]
+   },
+   {
+    "n": 31,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_2406768d25f0",
+      "tier": "periodo",
+      "predicate": "asumir",
+      "predicate_text": "asume la Presidencia de la República",
+      "canonical": "p_28bb91ab209f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_b9ea386d3944",
+        "as": "Salvador Allende"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_7bf30d359d51",
+        "as": "Presidencia de la República"
+       }
+      ],
+      "time": {
+       "value": "1970",
+       "kind": "year",
+       "start": "1970-01-01",
+       "end": "1970-12-31",
+       "explicit": true
+      },
+      "stem": "Sindicatos Campesinos (1967-1973)",
+      "title": "Sindicatos Campesinos (1967-1973)",
+      "part": "cronologia",
+      "unit": 35,
+      "char_start": 2042,
+      "char_end": 2265,
+      "sentence": "1970\nSalvador Allende asume la Presidencia de la República y nombra como ministro de Agricultura a Jacques Chonchol, ex militante democratacristiano e impulsor de la Reforma Agraria desde INDAP durante el gobierno anterior."
+     }
+    ]
+   },
+   {
+    "n": 32,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_7d6fa0db8e13",
+      "tier": "periodo",
+      "predicate": "recibir",
+      "predicate_text": "recibe",
+      "canonical": "p_d13ac57f4b47",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_934fe567b2e3",
+        "as": "Carlos Hermosilla Álvarez"
+       },
+       {
+        "role": "objeto",
+        "literal": "la distinción \"Artista del Pueblo\""
+       },
+       {
+        "role": "de",
+        "entity": "e_b9ea386d3944",
+        "as": "Salvador Allende"
+       }
+      ],
+      "time": {
+       "value": "1972",
+       "kind": "year",
+       "start": "1972-01-01",
+       "end": "1972-12-31",
+       "explicit": true
+      },
+      "stem": "Grabado Chileno Contemporáneo",
+      "title": "Grabado Chileno Contemporáneo",
+      "part": "cronologia",
+      "unit": 35,
+      "char_start": 1747,
+      "char_end": 1841,
+      "sentence": "1972\nCarlos Hermosilla recibe la distinción \"Artista del Pueblo\" de manos de Salvador Allende."
+     }
+    ]
+   },
+   {
+    "n": 33,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_e0b16334437d",
+      "tier": "periodo",
+      "predicate": "ser ministro",
+      "predicate_text": "antiguo ministro del Frente Popular",
+      "canonical": "p_a8d15d3097c4",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_b9ea386d3944",
+        "as": "Salvador Allende Gossens"
+       },
+       {
+        "role": "de",
+        "entity": "e_fefa0102d749",
+        "as": "Frente Popular"
+       }
+      ],
+      "time": {
+       "value": "1936/1941",
+       "kind": "period",
+       "start": "1936-01-01",
+       "end": "1941-12-31",
+       "explicit": false
+      },
+      "stem": "El Partido Socialista de Chile (1932-2010)",
+      "title": "El Partido Socialista de Chile (1932-2010)",
+      "part": "presentacion",
+      "unit": 19,
+      "char_start": 5938,
+      "char_end": 6239,
+      "sentence": "Ese camino electoral los llevó en 1970 a ganar su primera elección presidencial a través del candidato Salvador Allende Gossens (1908-1973), antiguo ministro del Frente Popular, líder del partido y principal figura política de la coalición formada para esa elección, la Unidad Popular (UP, 1969-1973)."
+     }
+    ]
+   },
+   {
+    "n": 34,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_c8b1dcf23e12",
+      "tier": "periodo",
+      "predicate": "ser líder",
+      "predicate_text": "líder del partido",
+      "canonical": "p_b81ac7ac1db4",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_b9ea386d3944",
+        "as": "Salvador Allende Gossens"
+       },
+       {
+        "role": "de",
+        "entity": "e_0713f80711c8",
+        "as": "Partido Socialista de Chile"
+       }
+      ],
+      "time": {
+       "value": "1970",
+       "kind": "year",
+       "start": "1970-01-01",
+       "end": "1970-12-31",
+       "explicit": false
+      },
+      "stem": "El Partido Socialista de Chile (1932-2010)",
+      "title": "El Partido Socialista de Chile (1932-2010)",
+      "part": "presentacion",
+      "unit": 19,
+      "char_start": 5938,
+      "char_end": 6239,
+      "sentence": "Ese camino electoral los llevó en 1970 a ganar su primera elección presidencial a través del candidato Salvador Allende Gossens (1908-1973), antiguo ministro del Frente Popular, líder del partido y principal figura política de la coalición formada para esa elección, la Unidad Popular (UP, 1969-1973)."
+     }
+    ]
+   },
+   {
+    "n": 35,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_759384191fd6",
+      "tier": "periodo",
+      "predicate": "participar en la campaña presidencial",
+      "predicate_text": "Participa activamente en la campaña presidencial de Salvador Allende G.",
+      "canonical": "p_7a260a9b53c3",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "de",
+        "entity": "e_b9ea386d3944",
+        "as": "Salvador Allende"
+       }
+      ],
+      "time": {
+       "value": "1970",
+       "kind": "year",
+       "start": "1970-01-01",
+       "end": "1970-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "cronologia",
+      "unit": 94,
+      "char_start": 29694,
+      "char_end": 30006,
+      "sentence": "1970\nParticipa activamente en la campaña presidencial de Salvador Allende G.. La editorial Losada publica La espada encendida y Las piedras del cielo. Con el triunfo de la Unidad Popular, Salvador Allende asume la presidencia de la nación y Neruda es designado como embajador de Chile ante el gobierno de Francia"
+     }
+    ]
+   },
+   {
+    "n": 36,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_2f4402075d41",
+      "tier": "periodo",
+      "predicate": "ratificar el triunfo presidencial",
+      "predicate_text": "Ratifica",
+      "canonical": "p_56ac8f79b4a4",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_9e2cb8e17e8b",
+        "as": "Patricio Aylwin Azócar"
+       },
+       {
+        "role": "de",
+        "entity": "e_b9ea386d3944",
+        "as": "Salvador Allende"
+       },
+       {
+        "role": "junto a",
+        "literal": "los demás dirigentes"
+       },
+       {
+        "role": "de",
+        "entity": "e_0a352762872a",
+        "as": "Partido Demócrata Cristiano"
+       }
+      ],
+      "time": {
+       "value": "1970",
+       "kind": "year",
+       "start": "1970-01-01",
+       "end": "1970-12-31",
+       "explicit": true
+      },
+      "stem": "Patricio Aylwin Azócar (1918-2016)",
+      "title": "Patricio Aylwin Azócar (1918-2016)",
+      "part": "cronologia",
+      "unit": 39,
+      "char_start": 983,
+      "char_end": 1139,
+      "sentence": "1970\nRatifica, junto a los demás dirigentes del PDC, el triunfo presidencial del socialista, Salvador Allende, exigiendo un pacto de garantías democráticas."
+     }
+    ]
+   },
+   {
+    "n": 37,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_d9a9bbf42141",
+      "tier": "periodo",
+      "predicate": "gobernar",
+      "predicate_text": "gobierna",
+      "canonical": "p_48f2ac597857",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_b9ea386d3944",
+        "as": "Salvador Allende Gossens"
+       },
+       {
+        "role": "a",
+        "literal": "la doctrina de la \"vía democrática al socialismo\""
+       }
+      ],
+      "time": {
+       "value": "1970/1973",
+       "kind": "period",
+       "start": "1970-01-01",
+       "end": "1973-12-31",
+       "explicit": false
+      },
+      "stem": "El Partido Socialista de Chile (1932-2010)",
+      "title": "El Partido Socialista de Chile (1932-2010)",
+      "part": "cronologia",
+      "unit": 38,
+      "char_start": 2938,
+      "char_end": 3099,
+      "sentence": "1970\nTriunfa la candidatura presidencial de Salvador Allende, quien gobierna en a la doctrina de la \"vía democrática al socialismo\" por los tres años siguientes."
+     }
+    ]
+   },
+   {
+    "n": 38,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_6a4eeb1830e4",
+      "tier": "periodo",
+      "predicate": "gobernar",
+      "predicate_text": "gobernaría",
+      "canonical": "p_48f2ac597857",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_b9ea386d3944",
+        "as": "Salvador Allende"
+       },
+       {
+        "role": "en base a",
+        "literal": "el modelo socialista"
+       }
+      ],
+      "time": {
+       "value": "1970/1973",
+       "kind": "period",
+       "start": "1970-01-01",
+       "end": "1973-12-31",
+       "explicit": false
+      },
+      "stem": "El impacto de la Guerra Fría en Chile",
+      "title": "El impacto de la Guerra Fría en Chile",
+      "part": "cronologia",
+      "unit": 30,
+      "char_start": 2336,
+      "char_end": 2472,
+      "sentence": "1970\nSalvador Allende es elegido Presidente de la República, quien gobernaría en base al modelo socialista por los tres años siguientes."
+     }
+    ]
+   }
+  ],
+  "entities": {
+   "e_7935af2c34b8": {
+    "name": "Unidad Popular",
+    "type": "ORG"
+   },
+   "e_b9ea386d3944": {
+    "name": "Salvador Allende",
+    "type": "PERSON"
+   },
+   "e_7bf30d359d51": {
+    "name": "Presidente de la República",
+    "type": "ROLE"
+   },
+   "e_8dbe30fe6339": {
+    "name": "Congreso Nacional",
+    "type": "ORG"
+   },
+   "e_08eea14137ec": {
+    "name": "Jorge Alessandri Rodríguez",
+    "type": "PERSON"
+   },
+   "e_65051a2c090a": {
+    "name": "Chile",
+    "type": "PLACE"
+   },
+   "e_d367939eea12": {
+    "name": "Presidente de la República",
+    "type": "ROLE"
+   },
+   "e_336654875ce5": {
+    "name": "Valparaíso",
+    "type": "PLACE"
+   },
+   "e_7c4cda3d4aba": {
+    "name": "Quillota",
+    "type": "PLACE"
+   },
+   "e_025ac6d42333": {
+    "name": "Valdivia",
+    "type": "PLACE"
+   },
+   "e_dd87a1fb33e0": {
+    "name": "Llanquihue",
+    "type": "PLACE"
+   },
+   "e_bd47705b6cd3": {
+    "name": "Chiloé",
+    "type": "PLACE"
+   },
+   "e_e7a471584989": {
+    "name": "Aysén",
+    "type": "PLACE"
+   },
+   "e_ff95f6095047": {
+    "name": "Magallanes",
+    "type": "PLACE"
+   },
+   "e_cc70597e0d8a": {
+    "name": "Aconcagua",
+    "type": "PLACE"
+   },
+   "e_b53173b25d63": {
+    "name": "Alfonso Alcalde",
+    "type": "PERSON"
+   },
+   "e_22d21d63146e": {
+    "name": "elecciones presidenciales de 1970",
+    "type": "EVENT"
+   },
+   "e_0713f80711c8": {
+    "name": "Partido Socialista",
+    "type": "ORG"
+   },
+   "e_934fe567b2e3": {
+    "name": "Carlos Hermosilla Álvarez",
+    "type": "PERSON"
+   },
+   "e_fefa0102d749": {
+    "name": "Frente Popular",
+    "type": "ORG"
+   },
+   "e_c6f79bb3d074": {
+    "name": "Pablo Neruda",
+    "type": "PERSON"
+   },
+   "e_9e2cb8e17e8b": {
+    "name": "Patricio Aylwin",
+    "type": "PERSON"
+   },
+   "e_0a352762872a": {
+    "name": "Democracia Cristiana",
+    "type": "ORG"
+   }
+  },
+  "focal": [
+   "e_b9ea386d3944"
+  ],
+  "queries": [
+   {
+    "label": "C1",
+    "ownLevel": 0,
+    "read": 38,
+    "ownRows": 8,
+    "levels": [
+     {
+      "name": "como se planteó",
+      "title": "Salvador Allende (objeto) · «recibir» o «elegir» o «asumir» o «ganar» o «derrotar» o «ser presidente» … · oraciones con «presidente»",
+      "url": "e=e_b9ea386d3944~objeto&p=p_d13ac57f4b47&p=p_06e58c40c3f4&p=p_28bb91ab209f&p=p_4863fcc050b4&p=p_13cfd60b91e8&p=p_aa9174127190&p=p_d7ebcd784635&p=p_cdcc87e408d8&p=p_ef6104a6054a&p=p_56ec734b1228&texto=presidente",
+      "total": 12,
+      "minisites": 11
+     },
+     {
+      "name": "sin fijar los roles",
+      "title": "Salvador Allende · «recibir» o «elegir» o «asumir» o «ganar» o «derrotar» o «ser presidente» … · oraciones con «presidente»",
+      "url": "e=e_b9ea386d3944&p=p_d13ac57f4b47&p=p_06e58c40c3f4&p=p_28bb91ab209f&p=p_4863fcc050b4&p=p_13cfd60b91e8&p=p_aa9174127190&p=p_d7ebcd784635&p=p_cdcc87e408d8&p=p_ef6104a6054a&p=p_56ec734b1228&texto=presidente",
+      "total": 14,
+      "minisites": 12
+     },
+     {
+      "name": "sin exigir las palabras",
+      "title": "Salvador Allende · «recibir» o «elegir» o «asumir» o «ganar» o «derrotar» o «ser presidente» …",
+      "url": "e=e_b9ea386d3944&p=p_d13ac57f4b47&p=p_06e58c40c3f4&p=p_28bb91ab209f&p=p_4863fcc050b4&p=p_13cfd60b91e8&p=p_aa9174127190&p=p_d7ebcd784635&p=p_cdcc87e408d8&p=p_ef6104a6054a&p=p_56ec734b1228",
+      "total": 39,
+      "minisites": 24
+     },
+     {
+      "name": "todo lo de estas entidades",
+      "title": "Salvador Allende",
+      "url": "e=e_b9ea386d3944",
+      "total": 151,
+      "minisites": 53
+     }
+    ]
+   }
+  ],
+  "bridges": [],
+  "linked": [
+   {
+    "mention": "Allende",
+    "how": "nombre",
+    "candidates": [
+     {
+      "key": "e_b9ea386d3944",
+      "name": "Salvador Allende",
+      "type": "PERSON",
+      "statements": 151,
+      "minisites": 53,
+      "years": [
+       1893,
+       1973
+      ],
+      "description": "Político chileno (1908-1973), elegido presidente en 1970, año de la conmemoración de los cincuenta años de la muerte de Gómez Rojas.",
+      "chosen": true
+     },
+     {
+      "key": "e_9d4979b3a802",
+      "name": "Juan Rafael Allende",
+      "type": "PERSON",
+      "statements": 101,
+      "minisites": 8,
+      "years": [
+       1848,
+       1909
+      ],
+      "description": "Escritor, periodista satírico y dramaturgo chileno (1848-1909), conocido por sus periódicos humorísticos y sainetes anticlericales.",
+      "chosen": false
+     },
+     {
+      "key": "e_c89cd109b027",
+      "name": "Pedro Humberto Allende",
+      "type": "PERSON",
+      "statements": 75,
+      "minisites": 5,
+      "years": [
+       1885,
+       1959
+      ],
+      "description": "Compositor chileno (1885-1959), pionero del nacionalismo musical y primer músico en recibir el Premio Nacional de Arte.",
+      "chosen": false
+     },
+     {
+      "key": "e_43f5fd16c2aa",
+      "name": "Isabel Allende",
+      "type": "PERSON",
+      "statements": 63,
+      "minisites": 6,
+      "years": [
+       1940,
+       2011
+      ],
+      "description": "Escritora chilena nacida en Lima en 1942, autora de La casa de los espíritus, Premio Nacional de Literatura 2010.",
+      "chosen": false
+     }
+    ]
+   },
+   {
+    "mention": "presidente",
+    "how": "nombre",
+    "candidates": [
+     {
+      "key": "e_7bf30d359d51",
+      "name": "Presidente de la República",
+      "type": "ROLE",
+      "statements": 114,
+      "minisites": 28,
+      "years": [
+       1810,
+       2010
+      ],
+      "description": "Cargo de jefe de Estado de Chile; el Instituto Nacional cuenta con el mayor número de presidentes entre sus exalumnos.",
+      "chosen": false
+     },
+     {
+      "key": "e_d367939eea12",
+      "name": "Presidente de la República",
+      "type": "ROLE",
+      "statements": 76,
+      "minisites": 26,
+      "years": [
+       1826,
+       2010
+      ],
+      "description": "Cargo que en 1840 otorgó la prórroga de concesión para usar una lancha cisterna en Valparaíso.",
+      "chosen": false
+     },
+     {
+      "key": "e_cfb65a64d272",
+      "name": "José Manuel Balmaceda",
+      "type": "PERSON",
+      "statements": 151,
+      "minisites": 48,
+      "years": [
+       1840,
+       1925
+      ],
+      "description": "Político chileno que lanzó su candidatura presidencial en el Teatro Circo Nacional en 1886; presidente de la República 1886-1891.",
+      "chosen": false
+     },
+     {
+      "key": "e_b89ebb6265ec",
+      "name": "Manuel Bulnes",
+      "type": "PERSON",
+      "statements": 98,
+      "minisites": 27,
+      "years": [
+       1799,
+       1866
+      ],
+      "description": "Presidente de Chile que entregó a Isidora Zegers su nombramiento como Presidenta de la Academia Superior de Música.",
+      "chosen": false
+     }
+    ]
+   }
+  ],
+  "missing": [],
+  "read": {
+   "ambito": "grafo",
+   "menciones": [
+    "Allende",
+    "presidente"
+   ],
+   "desde": null,
+   "hasta": null,
+   "tipo": "hecho"
+  },
+  "stats": {
+   "seconds": 3.19,
+   "cost": 0.000476,
+   "readRows": 38,
+   "cited": 11,
+   "dropped": 0,
+   "flagged": 0,
+   "calls": [
+    {
+     "step": "leer",
+     "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+     "prompt_tokens": 740,
+     "completion_tokens": 42,
+     "cached_tokens": 640,
+     "reasoning_tokens": 0,
+     "cost": 2.4029599999999994e-05,
+     "seconds": 0.69,
+     "finish": "stop"
+    },
+    {
+     "step": "consultar",
+     "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+     "prompt_tokens": 3209,
+     "completion_tokens": 91,
+     "cached_tokens": 2304,
+     "reasoning_tokens": 0,
+     "cost": 0.00012221776,
+     "seconds": 1.0,
+     "finish": "stop"
+    },
+    {
+     "step": "responder",
+     "model": "zai-org/GLM-5.3-Flash",
+     "prompt_tokens": 3114,
+     "completion_tokens": 165,
+     "cached_tokens": 0,
+     "reasoning_tokens": 0,
+     "cost": 0.00032975999999999996,
+     "seconds": 1.4,
+     "finish": "stop"
+    }
+   ]
+  }
+ },
+ "trace": {
+  "steps": [
+   {
+    "round": 1,
+    "plan": {
+     "consultas": [
+      {
+       "entidades": [
+        {
+         "id": "E1",
+         "rol": "objeto"
+        }
+       ],
+       "modo": "todas",
+       "predicados": [
+        "elegir",
+        "asumir",
+        "asumir la presidencia",
+        "ser presidente",
+        "triunfar",
+        "ganar"
+       ],
+       "desde": null,
+       "hasta": null,
+       "palabras": "presidente",
+       "tipo_participante": null
+      }
+     ],
+     "ver_antes": false
+    }
+   }
+  ],
+  "unknown_words": [],
+  "calls": [
+   {
+    "step": "leer",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "sent": "¿Cuándo fue elegido presidente Allende?",
+    "got": "{\"ambito\": \"grafo\", \"menciones\": [\"Allende\", \"presidente\"], \"desde\": null, \"hasta\": null, \"tipo\": \"hecho\"}"
+   },
+   {
+    "step": "consultar",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "sent": "Pregunta: «¿Cuándo fue elegido presidente Allende?»\nLeído de la pregunta: tipo «hecho»; período: no dice.\n\nEntidades del grafo para «Allende»:\n[E1] Salvador Allende · persona · 151 afirmaciones en 53 minisitios · 1893–1973 · «Político chileno (1908-1973), elegido presidente en 1970, año de la conmemoración de los cincuenta años de la muerte de Gómez Rojas.»\n     perfil: sujeto (82): nombrar 5, asumir 4, ser candidato 4, triunfar 4, ganar 3, morir 3, pronunciar 3, desempeñarse 2, designar 2, gobernar 2, llegar 2, nacer 2, participar en la fundación 2, proponer 2, publicar 2, recibir 2, titularse 2, visitar 2, advertir, arribar, asumir la presidencia, convertirse, derrotar, dirigir sus últimas palabras, dirigirse, encabezar, enviar, estar a cargo, firmar, fundar, ganar, incorporar, ingresar, integrar, intentar, intentar establecer, mostrar, no obtener, permanecer en tal cargo, pertenecer, poner en marcha el proceso, poseer la convicción, presentar, realizar, recoger, resistir, ser, ser presidente, ser representante, ser secretario, señalar, y 1 más; objeto (28): elegir 18, derrocar 4, nombrar 2, apoyar, investir, ratificar, retratar; de (25): derrocar el gobierno 3, dar lugar a la designación 2, participar en la campaña presidencial 2, presentar 2, apoyar, apoyar la candidatura, asumir, cerrar tras el triunfo, y 12 más; a (6): elaborar consignas alusivas, intervenir, otorgar la presidencia, y 3 más; a través de (1): derrotar; entre (1): entrampar; en contra de (1): fotografiar; bajo las presidencias de (1): llevar a cabo; apoyando la candidatura de (1): pintar; con (1): profundizar; contra (1): protestar; detrás de (1): salir; por sobre (1): tener como objetivo; apoyando a (1): trabajar en la campaña presidencial\n     aparece con: Presidente de la República 15, golpe de Estado de 1973 7, Partido Socialista 6, Unidad Popular 5, Pablo Neruda 5, Valparaíso 4, Eduardo Frei Montalva 4, Jorge Alessandri Rodríguez 3\n[E2] Juan Rafael Allende · persona · 101 afirmaciones en 8 minisitios · 1848–1909 · «Escritor, periodista satírico y dramaturgo chileno (1848-1909), conocido por sus periódicos humorísticos y sainetes anticlericales.»\n     perfil: sujeto (90): publicar 19, fundar 13, escribir 4, nacer 3, convencerse de la posición 2, criticar 2, iniciarse 2, morir 2, salvarse 2, ser crítico 2, ser hijo 2, abandonar el país, abordar, alejarse, asumir, cambiar de opinión, casarse, colaborar, comenzar su carrera, completar, componer, convertirse en partidario, dejar de publicar, destacar, educarse, entusiasmarse, escapar, estrenar, exiliarse, formar parte, hacer escarnio, ilustrar, iniciar la publicación, instalarse, integrar, mantener, participar, perder interés, postular, realizar, rechazar la candidatura, regresar, reincorporarse, rescatar, ser, ser autor, ser crítico del autoritarismo, vivir; objeto (7): rescatar 2, capturar, condenar a muerte, conducir, obligar, y 1 más; de (2): ser hijo 2; con (1): colaborar; a (1): dar\n     aparece con: José Manuel Balmaceda 11, Santiago 6, El Padre Padilla 6, El Padre Cobos 4, Partido Demócrata 4, El Poncio Pilatos 4, Celia Serión 3, El General Pililo 3\n[E3] Pedro Humberto Allende · persona · 75 afirmaciones en 5 minisitios · 1885–1959 · «Compositor chileno (1885-1959), pionero del nacionalismo musical y primer músico en recibir el Premio Nacional de Arte.»\n[E4] Isabel Allende · persona · 63 afirmaciones en 6 minisitios · 1940–2011 · «Escritora chilena nacida en Lima en 1942, autora de La casa de los espíritus, Premio Nacional de Literatura 2010.»\n\nEntidades del grafo para «presidente»:\n[E5] Presidente de la República · cargo · 114 afirmaciones en 28 minisitios · 1810–2010 · «Cargo de jefe de Estado de Chile; el Instituto Nacional cuenta con el mayor número de presidentes entre sus exalumnos.»\n     perfil: atributo (57): elegir 34, asumir 9, nombrar 3, reelegir 3, ser 2, advertir, designar, investir, proclamar, ratificar, ser presidente; objeto (32): asumir 24, convertir, dejar, desempeñarse, elegir, entregar, facultar, poder ser reelecto, tener entre sus exalumnos al mayor número; a (9): ser candidato 5, presentarse 2, otorgar, transferir el poder; como (7): asumir 5, acelerar la elección, no recibir; de (7): asumir la presidencia 5, extender, reducir; sujeto (2): encabezar, iniciar\n     aparece con: Salvador Allende 15, Patricio Aylwin 8, Manuel Bulnes 8, José Joaquín Pérez 6, José Manuel Balmaceda 6, Carlos Ibáñez del Campo 5, Augusto Pinochet 5, Congreso Nacional 4\n[E6] Presidente de la República · cargo · 76 afirmaciones en 26 minisitios · 1826–2010 · «Cargo que en 1840 otorgó la prórroga de concesión para usar una lancha cisterna en Valparaíso.»\n     perfil: atributo (28): elegir 13, asumir 6, reelegir 3, nombrar 2, ser 2, designar, resultar electo; objeto (19): asumir 12, reasumir 2, dejar, entregar, obtener, ocupar, terminar; a (8): retirarse 2, elegir, llegar, nominar candidato, regresar, restar atribuciones, ser candidato; de (7): obtener la presidencia 3, asumir la presidencia 2, reducir, retirarse; sujeto (7): elegir 2, conciliar, designar, encabezar, encargar, otorgar; como (2): asumir, asumir la presidencia; en (2): morir, ser la primera mujer chilena en asumir; por (1): encaminarse; bajo el título de (1): gobernar; desde (1): intentar llevar a cabo\n     aparece con: Arturo Alessandri Palma 7, José Joaquín Prieto 7, Jorge Montt 5, Juan Antonio Ríos 5, Jorge Alessandri Rodríguez 4, Pedro Montt 4, Eduardo Frei Montalva 4, Domingo Santa María 4\n[E7] José Manuel Balmaceda · persona · 151 afirmaciones en 48 minisitios · 1840–1925 · «Político chileno que lanzó su candidatura presidencial en el Teatro Circo Nacional en 1886; presidente de la República 1886-1891.»\n[E8] Manuel Bulnes · persona · 98 afirmaciones en 27 minisitios · 1799–1866 · «Presidente de Chile que entregó a Isidora Zegers su nombramiento como Presidenta de la Academia Superior de Música.»",
+    "got": "{\"consultas\":[{\"entidades\":[{\"id\":\"E1\",\"rol\":\"objeto\"}],\"modo\":\"todas\",\"predicados\":[\"elegir\",\"asumir\",\"asumir la presidencia\",\"ser presidente\",\"triunfar\",\"ganar\"],\"desde\":null,\"hasta\":null,\"palabras\":\"presidente\",\"tipo_participante\":null}],\"ver_antes\":false}"
+   },
+   {
+    "step": "responder",
+    "model": "zai-org/GLM-5.3-Flash",
+    "sent": "Pregunta: «¿Cuándo fue elegido presidente Allende?»\n\nConsulta 1: Salvador Allende (objeto) · «recibir» o «elegir» o «asumir» o «ganar» o «derrotar» o «ser presidente» … · oraciones con «presidente».\n[1] erigir presidente {sujeto: Unidad Popular, objeto: Salvador Allende, atributo: «presidente»}, 4 sep 1970 — «Editora Nacional Quimantú (1971-1973)»\n[2] elegir {objeto: Salvador Allende, atributo: «Presidente de la República»}, 4 sep 1970 — «El Movimiento de Izquierda Revolucionaria (MIR, 1965-1990)»\n[3] elegir {objeto: Salvador Allende, atributo: Presidente de la República, en: Congreso Nacional, con: «153 votos», contra: «35», por: Jorge Alessandri Rodríguez}, 24 oct 1970 — «Salvador Allende Gossens (1908-1973)»\n[4] elegir presidente {objeto: Salvador Allende, de: Chile}, 1970 — «Desarrollo del afiche en Chile (1905-1973)»\n[5] elegir {objeto: Salvador Allende, atributo: Presidente de la República}, 1970 ×2 — «Eduardo Frei Montalva (1911-1982)» · «El impacto de la Guerra Fría en Chile»\n[6] elegir {objeto: Salvador Allende, atributo: «presidente de Chile»}, 1970 — «José Domingo Gómez Rojas (1896-1920)»\n[7] elegir {objeto: Salvador Allende, atributo: Presidente de la República}, 1970 ×5 — «Los Centros de Madres en Chile (1930-1989)» · «Pintura y artes visuales en la segunda mitad del siglo XX» · «Presidentes de Chile (1810-2010)» …\n[8] elegir {objeto: Salvador Allende, atributo: «Presidente de la República»}, 1970 — «Poesía política en Chile»\nOtras afirmaciones de las mismas entidades, como contexto (30 de 151):\n[9] asumir {sujeto: Salvador Allende, como: «presidente de la República»}, 4 nov 1970 — «Brigadas Ramona Parra (BRP)»\n[10] ser presidente {sujeto: Salvador Allende, atributo: Presidente de la República}, 1970–1973 — «Salvador Allende Gossens (1908-1973)»\n[11] elegir {objeto: Salvador Allende, atributo: «diputado», por: Valparaíso, por: Quillota}, 1937 ×2 — «Salvador Allende Gossens (1908-1973)»\n[12] elegir {objeto: Salvador Allende, atributo: «senador»}, 1945 — «Salvador Allende Gossens (1908-1973)»\n[13] elegir {objeto: Salvador Allende, atributo: «Senador», por: Valdivia, por: Llanquihue, por: Chiloé, por: Aysén, por: Magallanes}, 1945 — «Salvador Allende Gossens (1908-1973)»\n[14] elegir {objeto: Salvador Allende, atributo: «Senador», por: Aconcagua, por: Valparaíso}, 1961 — «Salvador Allende Gossens (1908-1973)»\n[15] asumir {sujeto: Alfonso Alcalde, atributo: «jefe de radio de la campaña presidencial», de: Salvador Allende}, 1964 — «Alfonso Alcalde (1921-1992)»\n[16] obtener {sujeto: Salvador Allende, objeto: «la primera mayoría relativa», en: elecciones presidenciales de 1970}, 4 sep 1970 — «Brigadas Ramona Parra (BRP)»\n[17] obtener {sujeto: Salvador Allende, objeto: «la primera mayoría relativa (36,3 por ciento)», en: «la elección presidencial»}, 4 sep 1970 — «El gobierno de la Unidad Popular (1970-1973)»\n[18] asumir {sujeto: Salvador Allende, objeto: Presidente de la República}, 4 nov 1970 — «Editora Nacional Quimantú (1971-1973)»\n[19] asumir la Presidencia {sujeto: Salvador Allende, atributo: «la Presidencia de la República»}, 4 nov 1970 — «El gobierno de la Unidad Popular (1970-1973)»\n[20] triunfar {sujeto: Salvador Allende}, 1970 ×2 — «El Diario Ilustrado (1902-1970)» · «El Partido Socialista de Chile (1932-2010)»\n[21] obtener el triunfo {sujeto: Salvador Allende}, 1970 — «El Partido Comunista de Chile (1922-1990)»\n[22] triunfar {sujeto: Salvador Allende, sujeto: Unidad Popular}, 1970 — «El Partido Comunista de Chile (1922-1990)»\n[23] ganar {sujeto: Partido Socialista, objeto: «su primera elección presidencial», a través de: Salvador Allende}, 1970 — «El Partido Socialista de Chile (1932-2010)»\n[24] ganar {sujeto: Salvador Allende, objeto: «las elecciones presidenciales»}, 1970 — «Elecciones, sufragio y democracia en Chile (1810-2012)»\n[25] triunfar en la elección presidencial {sujeto: Salvador Allende}, 1970 — «Estadio Nacional (1938-2010)»\n[26] ganar {sujeto: Salvador Allende}, 1970 — «La nacionalización de la gran minería del cobre (1964-1971)»\n[27] asumir {sujeto: Salvador Allende, objeto: «la presidencia de la nación»}, 1970 — «Pablo Neruda (1904-1973)»\n[28] obtener {sujeto: Salvador Allende, objeto: «la mayoría de los votos»}, 1970 — «Patricio Aylwin Azócar (1918-2016)»\n[29] vencer {sujeto: Salvador Allende}, 1970 — «Salvador Allende Gossens (1908-1973)»\n[30] obtener {sujeto: Salvador Allende, objeto: «la mayoría», con: «el 36% de los votos»}, 1970 — «Salvador Allende Gossens (1908-1973)»\n[31] asumir {sujeto: Salvador Allende, objeto: Presidente de la República}, 1970 — «Sindicatos Campesinos (1967-1973)»\n[32] recibir {sujeto: Carlos Hermosilla Álvarez, objeto: «la distinción \"Artista del Pueblo\"», de: Salvador Allende}, 1972 — «Grabado Chileno Contemporáneo»\n[33] ser ministro {sujeto: Salvador Allende, de: Frente Popular}, 1936–1941 — «El Partido Socialista de Chile (1932-2010)»\n[34] ser líder {sujeto: Salvador Allende, de: Partido Socialista}, 1970 — «El Partido Socialista de Chile (1932-2010)»\n[35] participar en la campaña presidencial {sujeto: Pablo Neruda, de: Salvador Allende}, 1970 — «Pablo Neruda (1904-1973)»\n[36] ratificar el triunfo presidencial {sujeto: Patricio Aylwin, de: Salvador Allende, junto a: «los demás dirigentes», de: Democracia Cristiana}, 1970 — «Patricio Aylwin Azócar (1918-2016)»\n[37] gobernar {sujeto: Salvador Allende, a: «la doctrina de la \"vía democrática al socialismo\"»}, 1970–1973 — «El Partido Socialista de Chile (1932-2010)»\n[38] gobernar {sujeto: Salvador Allende, en base a: «el modelo socialista»}, 1970–1973 — «El impacto de la Guerra Fría en Chile»",
+    "got": "{\"respuesta\": \"Salvador Allende fue elegido Presidente de la República en 1970 [4][5][7]. Obtuvo la primera mayoría relativa en la elección presidencial del 4 de septiembre de 1970, con el 36,3% de los votos [16][17][30]. Como ningún candidato tenía mayoría, el Congreso Nacional lo eligió presidente el 24 de octubre de 1970, con 153 votos contra 35, frente a Jorge Alessandri Rodríguez [3]. Asumió como presidente de la República el 4 de noviembre de 1970 [9][18][19] y ejerció el cargo entre 1970 y 1973 [10].\", \"en_grafo\": true}"
+   }
+  ],
+  "setup": "2026-11-30|deepseek-ai/DeepSeek-V4.1-Flash-1017|deepseek-ai/DeepSeek-V4.1-Flash-1017|zai-org/GLM-5.3-Flash"
+ }
+}

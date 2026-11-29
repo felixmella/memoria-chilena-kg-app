@@ -1,0 +1,1751 @@
+{
+ "id": "hecho-1",
+ "espera": "si",
+ "answer": {
+  "id": "a_e13e233897b2",
+  "graph": "corpus-final",
+  "question": "¿Dónde nació Gabriela Mistral?",
+  "asked_at": "2026-11-29T23:03:55+00:00",
+  "kind": "modelo",
+  "inGraph": true,
+  "text": "Gabriela Mistral nació el 7 de abril de 1889 en Vicuña, en la calle Maipú [1][2].",
+  "sentences": [
+   {
+    "text": "Gabriela Mistral nació el 7 de abril de 1889 en Vicuña, en la calle Maipú [1][2].",
+    "cites": [
+     1,
+     2
+    ],
+    "queries": [],
+    "flags": []
+   }
+  ],
+  "rows": [
+   {
+    "n": 1,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_b322292ddd85",
+      "tier": "periodo",
+      "predicate": "nacer",
+      "predicate_text": "Nació",
+      "canonical": "p_d351fa946f89",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_0aaf67b5ace7",
+        "as": "Gabriela Mistral"
+       },
+       {
+        "role": "en",
+        "entity": "e_389048fb9014",
+        "as": "Vicuña"
+       }
+      ],
+      "time": {
+       "value": "1889-04-07",
+       "kind": "date",
+       "start": "1889-04-07",
+       "end": "1889-04-07",
+       "explicit": true
+      },
+      "stem": "Gabriela Mistral (1889-1957)",
+      "title": "Gabriela Mistral (1889-1957)",
+      "part": "presentacion",
+      "unit": 1,
+      "char_start": 285,
+      "char_end": 395,
+      "sentence": "Nació el 7 de abril de 1889 en Vicuña, ciudad nortina situada en el Valle del Elqui, en la Región de Coquimbo."
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_424cb5e41c2b",
+      "tier": "periodo",
+      "predicate": "nacer",
+      "predicate_text": "",
+      "canonical": "p_d351fa946f89",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_0aaf67b5ace7",
+        "as": "Gabriela Mistral"
+       },
+       {
+        "role": "en",
+        "entity": "e_389048fb9014",
+        "as": "Vicuña"
+       },
+       {
+        "role": "en",
+        "entity": "e_52beb94b36ec",
+        "as": "calle Maipú"
+       }
+      ],
+      "time": {
+       "value": "1889-04-07",
+       "kind": "date",
+       "start": "1889-04-07",
+       "end": "1889-04-07",
+       "explicit": true
+      },
+      "stem": "Gabriela Mistral (1889-1957)",
+      "title": "Gabriela Mistral (1889-1957)",
+      "part": "cronologia",
+      "unit": 39,
+      "char_start": 0,
+      "char_end": 266,
+      "sentence": "1889\n7 de abril. Nace Gabriela Mistral en la ciudad de Vicuña, calle Maipú Nº 759 (hoy conocida como calle Gabriela Mistral). Hija de Juan Jerónimo Godoy Villanueva y Petronila Alcayaga Rojas. Fue bautizada en la parroquia de Vicuña con el nombre de Lucila de María."
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_fa5b9788da7c",
+      "tier": "periodo",
+      "predicate": "desempeñarse",
+      "predicate_text": "se desempeñó",
+      "canonical": "p_a8d15d3097c4",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_0aaf67b5ace7",
+        "as": "Gabriela Mistral"
+       },
+       {
+        "role": "como",
+        "literal": "maestra"
+       },
+       {
+        "role": "en",
+        "entity": "e_20b9ccd84131",
+        "as": "La Cantera"
+       }
+      ],
+      "time": {
+       "value": "1905/1907",
+       "kind": "period",
+       "start": "1905-01-01",
+       "end": "1907-12-31",
+       "explicit": false
+      },
+      "stem": "Gabriela Mistral (1889-1957)",
+      "title": "Gabriela Mistral (1889-1957)",
+      "part": "presentacion",
+      "unit": 7,
+      "char_start": 1428,
+      "char_end": 1852,
+      "sentence": "Según Julio Saavedra Molina (1880-1949), Mistral se desempeñó también como maestra en la localidad de La Cantera hasta 1907 y, en 1910, se trasladó a Santiago en donde -tras aprobar los exámenes especiales en la Escuela Normal de Preceptoras- \"regularizó su magisterio\" (Saavedra Molina, Julio. \"Gabriela Mistral: su vida y su obra\" Anales de la Universidad de Chile. Año 104. Número 63-64, julio-diciembre, 1946, p. 26-27)."
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_43d81874f455",
+      "tier": "periodo",
+      "predicate": "trasladarse",
+      "predicate_text": "se trasladó",
+      "canonical": "p_3ce867c1d2a0",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_0aaf67b5ace7",
+        "as": "Gabriela Mistral"
+       },
+       {
+        "role": "a",
+        "entity": "e_6e4a5777d55e",
+        "as": "Santiago"
+       }
+      ],
+      "time": {
+       "value": "1910",
+       "kind": "year",
+       "start": "1910-01-01",
+       "end": "1910-12-31",
+       "explicit": true
+      },
+      "stem": "Gabriela Mistral (1889-1957)",
+      "title": "Gabriela Mistral (1889-1957)",
+      "part": "presentacion",
+      "unit": 7,
+      "char_start": 1428,
+      "char_end": 1852,
+      "sentence": "Según Julio Saavedra Molina (1880-1949), Mistral se desempeñó también como maestra en la localidad de La Cantera hasta 1907 y, en 1910, se trasladó a Santiago en donde -tras aprobar los exámenes especiales en la Escuela Normal de Preceptoras- \"regularizó su magisterio\" (Saavedra Molina, Julio. \"Gabriela Mistral: su vida y su obra\" Anales de la Universidad de Chile. Año 104. Número 63-64, julio-diciembre, 1946, p. 26-27)."
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_c4404600f19b",
+      "tier": "periodo",
+      "predicate": "aprobar",
+      "predicate_text": "aprobar",
+      "canonical": "p_decfe0955274",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_0aaf67b5ace7",
+        "as": "Gabriela Mistral"
+       },
+       {
+        "role": "objeto",
+        "literal": "los exámenes especiales"
+       },
+       {
+        "role": "en",
+        "entity": "e_c551908ff35b",
+        "as": "Escuela Normal de Preceptoras"
+       }
+      ],
+      "time": {
+       "value": "1910",
+       "kind": "year",
+       "start": "1910-01-01",
+       "end": "1910-12-31",
+       "explicit": false
+      },
+      "stem": "Gabriela Mistral (1889-1957)",
+      "title": "Gabriela Mistral (1889-1957)",
+      "part": "presentacion",
+      "unit": 7,
+      "char_start": 1428,
+      "char_end": 1852,
+      "sentence": "Según Julio Saavedra Molina (1880-1949), Mistral se desempeñó también como maestra en la localidad de La Cantera hasta 1907 y, en 1910, se trasladó a Santiago en donde -tras aprobar los exámenes especiales en la Escuela Normal de Preceptoras- \"regularizó su magisterio\" (Saavedra Molina, Julio. \"Gabriela Mistral: su vida y su obra\" Anales de la Universidad de Chile. Año 104. Número 63-64, julio-diciembre, 1946, p. 26-27)."
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_e3de178a3acb",
+      "tier": "periodo",
+      "predicate": "regularizar",
+      "predicate_text": "regularizó",
+      "canonical": "p_804e3eff0fed",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_0aaf67b5ace7",
+        "as": "Gabriela Mistral"
+       },
+       {
+        "role": "objeto",
+        "literal": "su magisterio"
+       }
+      ],
+      "time": {
+       "value": "1910",
+       "kind": "year",
+       "start": "1910-01-01",
+       "end": "1910-12-31",
+       "explicit": false
+      },
+      "stem": "Gabriela Mistral (1889-1957)",
+      "title": "Gabriela Mistral (1889-1957)",
+      "part": "presentacion",
+      "unit": 7,
+      "char_start": 1428,
+      "char_end": 1852,
+      "sentence": "Según Julio Saavedra Molina (1880-1949), Mistral se desempeñó también como maestra en la localidad de La Cantera hasta 1907 y, en 1910, se trasladó a Santiago en donde -tras aprobar los exámenes especiales en la Escuela Normal de Preceptoras- \"regularizó su magisterio\" (Saavedra Molina, Julio. \"Gabriela Mistral: su vida y su obra\" Anales de la Universidad de Chile. Año 104. Número 63-64, julio-diciembre, 1946, p. 26-27)."
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_f8d5ec9d78c2",
+      "tier": "periodo",
+      "predicate": "componer",
+      "predicate_text": "compuso",
+      "canonical": "p_aab8b9a5945c",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_0aaf67b5ace7",
+        "as": "Gabriela Mistral"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_72452a14edcb",
+        "as": "Sonetos de la Muerte"
+       },
+       {
+        "role": "en",
+        "entity": "e_893677936e2b",
+        "as": "Coquimbito"
+       },
+       {
+        "role": "en",
+        "entity": "e_c6ec6ed2512b",
+        "as": "Los Andes"
+       }
+      ],
+      "time": {
+       "value": "1913/1914",
+       "kind": "period",
+       "start": "1913-01-01",
+       "end": "1914-12-31",
+       "explicit": false
+      },
+      "stem": "Gabriela Mistral (1889-1957)",
+      "title": "Gabriela Mistral (1889-1957)",
+      "part": "presentacion",
+      "unit": 14,
+      "char_start": 3258,
+      "char_end": 3624,
+      "sentence": "Durante su residencia en Coquimbito, Los Andes, compuso los famosos \"Sonetos de la Muerte\", conjunto por el que obtuvo en septiembre de 1914 la más alta distinción en los Juegos Florales de ese año (Decap, Carlos. \"La poesía temprana de Mistral\". En Mistral, Gabriela. Obra reunida. Tomo IV. Poesía. Santiago de Chile: Ediciones Biblioteca Nacional, 2020, p. 22-23)."
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_63c656c56f40",
+      "tier": "periodo",
+      "predicate": "obtener",
+      "predicate_text": "obtuvo",
+      "canonical": "p_d13ac57f4b47",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_0aaf67b5ace7",
+        "as": "Gabriela Mistral"
+       },
+       {
+        "role": "objeto",
+        "literal": "la más alta distinción"
+       },
+       {
+        "role": "en",
+        "entity": "e_1bb28cbafb24",
+        "as": "Juegos Florales"
+       }
+      ],
+      "time": {
+       "value": "1914-09",
+       "kind": "date",
+       "start": "1914-09-01",
+       "end": "1914-09-30",
+       "explicit": true
+      },
+      "stem": "Gabriela Mistral (1889-1957)",
+      "title": "Gabriela Mistral (1889-1957)",
+      "part": "presentacion",
+      "unit": 14,
+      "char_start": 3258,
+      "char_end": 3624,
+      "sentence": "Durante su residencia en Coquimbito, Los Andes, compuso los famosos \"Sonetos de la Muerte\", conjunto por el que obtuvo en septiembre de 1914 la más alta distinción en los Juegos Florales de ese año (Decap, Carlos. \"La poesía temprana de Mistral\". En Mistral, Gabriela. Obra reunida. Tomo IV. Poesía. Santiago de Chile: Ediciones Biblioteca Nacional, 2020, p. 22-23)."
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_888f5d2f900f",
+      "tier": "periodo",
+      "predicate": "alcanzar",
+      "predicate_text": "alcanzó",
+      "canonical": "p_200c777a2613",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_0aaf67b5ace7",
+        "as": "Gabriela Mistral"
+       },
+       {
+        "role": "objeto",
+        "literal": "el primer premio"
+       },
+       {
+        "role": "por",
+        "entity": "e_72452a14edcb",
+        "as": "Los sonetos de la muerte"
+       }
+      ],
+      "time": {
+       "value": "1914",
+       "kind": "year",
+       "start": "1914-01-01",
+       "end": "1914-12-31",
+       "explicit": true
+      },
+      "stem": "Manuel Magallanes Moure (1878-1924)",
+      "title": "Manuel Magallanes Moure (1878-1924)",
+      "part": "presentacion",
+      "unit": 7,
+      "char_start": 1217,
+      "char_end": 1485,
+      "sentence": "Fue invitado a formar parte del proyecto Selva Lírica, una antología que reunió a los mejores poetas del periodo, y en 1914, fue convocado como jurado para el certamen Los Juegos Florales, donde Gabriela Mistral alcanzó el primer premio por \"Los sonetos de la muerte\"."
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_e10e6f5bc103",
+      "tier": "periodo",
+      "predicate": "permanecer",
+      "predicate_text": "permanece",
+      "canonical": "p_85d03774be14",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_0aaf67b5ace7",
+        "as": "Gabriela Mistral"
+       },
+       {
+        "role": "en",
+        "entity": "e_2981930df236",
+        "as": "Liceo de Punta Arenas"
+       }
+      ],
+      "time": {
+       "value": "1918/1919",
+       "kind": "period",
+       "start": "1918-01-01",
+       "end": "1919-12-31",
+       "explicit": true
+      },
+      "stem": "Gabriela Mistral (1889-1957)",
+      "title": "Gabriela Mistral (1889-1957)",
+      "part": "cronologia",
+      "unit": 57,
+      "char_start": 2673,
+      "char_end": 2823,
+      "sentence": "1918\nPedro Aguirre Cerda nombra a Gabriela Mistral profesora de Castellano y Directora del Liceo de Punta Arenas, donde permanece hasta abril de 1919."
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_6406c1dd8492",
+      "tier": "periodo",
+      "predicate": "recibir una invitación",
+      "predicate_text": "recibe una invitación",
+      "canonical": "p_81df04aa453d",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_0aaf67b5ace7",
+        "as": "Gabriela Mistral"
+       },
+       {
+        "role": "de",
+        "entity": "e_810f89429cde",
+        "as": "Julien Luchaire"
+       }
+      ],
+      "time": {
+       "value": "1925-10-13",
+       "kind": "date",
+       "start": "1925-10-13",
+       "end": "1925-10-13",
+       "explicit": true
+      },
+      "stem": "Gabriela Mistral (1889-1957)",
+      "title": "Gabriela Mistral (1889-1957)",
+      "part": "cronologia",
+      "unit": 70,
+      "char_start": 4457,
+      "char_end": 4695,
+      "sentence": "1925\n13 de octubre. Gabriela Mistral recibe una invitación del Director del Instituto Internacional de Cooperación Intelectual de la Sociedad de las Naciones, Julien Luchaire, para sumarse como Jefa de la Sección de Relaciones Literarias."
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_97ee9682f34c",
+      "tier": "periodo",
+      "predicate": "escribir",
+      "predicate_text": "escribe",
+      "canonical": "p_6aaf02f17df8",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_0aaf67b5ace7",
+        "as": "Gabriela Mistral"
+       },
+       {
+        "role": "a",
+        "entity": "e_e76a6a4ae998",
+        "as": "Pedro Aguirre Cerda"
+       }
+      ],
+      "time": {
+       "value": "1926-12",
+       "kind": "date",
+       "start": "1926-12-01",
+       "end": "1926-12-31",
+       "explicit": true
+      },
+      "stem": "Gabriela Mistral (1889-1957)",
+      "title": "Gabriela Mistral (1889-1957)",
+      "part": "cronologia",
+      "unit": 71,
+      "char_start": 4697,
+      "char_end": 4914,
+      "sentence": "1926\nMistral se traslada a vivir a Fontainebleau, Francia. En diciembre escribe a Pedro Aguirre Cerda. Se desempeña como Consejera del Instituto Internacional de Cooperación Intelectual de la Sociedad de las Naciones."
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_8031394d2dd3",
+      "tier": "periodo",
+      "predicate": "desempeñarse como consejera",
+      "predicate_text": "Se desempeña como Consejera",
+      "canonical": "p_a8d15d3097c4",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_0aaf67b5ace7",
+        "as": "Gabriela Mistral"
+       },
+       {
+        "role": "de",
+        "entity": "e_dd37cdb71909",
+        "as": "Instituto Internacional de Cooperación Intelectual"
+       }
+      ],
+      "time": {
+       "value": "1926",
+       "kind": "year",
+       "start": "1926-01-01",
+       "end": "1926-12-31",
+       "explicit": true
+      },
+      "stem": "Gabriela Mistral (1889-1957)",
+      "title": "Gabriela Mistral (1889-1957)",
+      "part": "cronologia",
+      "unit": 71,
+      "char_start": 4697,
+      "char_end": 4914,
+      "sentence": "1926\nMistral se traslada a vivir a Fontainebleau, Francia. En diciembre escribe a Pedro Aguirre Cerda. Se desempeña como Consejera del Instituto Internacional de Cooperación Intelectual de la Sociedad de las Naciones."
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_e74b747d0fc5",
+      "tier": "periodo",
+      "predicate": "trasladarse a vivir",
+      "predicate_text": "se traslada a vivir",
+      "canonical": "p_a8c28ff883d0",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_0aaf67b5ace7",
+        "as": "Gabriela Mistral"
+       },
+       {
+        "role": "a",
+        "entity": "e_472d1f85d120",
+        "as": "Fontainebleau"
+       }
+      ],
+      "time": {
+       "value": "1926",
+       "kind": "year",
+       "start": "1926-01-01",
+       "end": "1926-12-31",
+       "explicit": true
+      },
+      "stem": "Gabriela Mistral (1889-1957)",
+      "title": "Gabriela Mistral (1889-1957)",
+      "part": "cronologia",
+      "unit": 71,
+      "char_start": 4697,
+      "char_end": 4914,
+      "sentence": "1926\nMistral se traslada a vivir a Fontainebleau, Francia. En diciembre escribe a Pedro Aguirre Cerda. Se desempeña como Consejera del Instituto Internacional de Cooperación Intelectual de la Sociedad de las Naciones."
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_a7c00f5b3532",
+      "tier": "periodo",
+      "predicate": "no ejercer",
+      "predicate_text": "no ejerció",
+      "canonical": "p_118253f27be1",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_0aaf67b5ace7",
+        "as": "Gabriela Mistral"
+       },
+       {
+        "role": "objeto",
+        "literal": "cargo"
+       }
+      ],
+      "time": {
+       "value": "1932",
+       "kind": "year",
+       "start": "1932-01-01",
+       "end": "1932-12-31",
+       "explicit": true
+      },
+      "stem": "Gabriela Mistral (1889-1957)",
+      "title": "Gabriela Mistral (1889-1957)",
+      "part": "presentacion",
+      "unit": 20,
+      "char_start": 4660,
+      "char_end": 4840,
+      "sentence": "En 1932 inició su carrera consular en Italia, cargo que no ejerció debido al giro totalitario del país, encabezado por el Partido Nacional Fascista de Benito Mussolini (1883-1945)."
+     }
+    ]
+   },
+   {
+    "n": 16,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_dfe6694b3a28",
+      "tier": "periodo",
+      "predicate": "iniciar",
+      "predicate_text": "inició",
+      "canonical": "p_931e78502f18",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_0aaf67b5ace7",
+        "as": "Gabriela Mistral"
+       },
+       {
+        "role": "objeto",
+        "literal": "su carrera consular"
+       },
+       {
+        "role": "en",
+        "entity": "e_1587550325d9",
+        "as": "Italia"
+       }
+      ],
+      "time": {
+       "value": "1932",
+       "kind": "year",
+       "start": "1932-01-01",
+       "end": "1932-12-31",
+       "explicit": true
+      },
+      "stem": "Gabriela Mistral (1889-1957)",
+      "title": "Gabriela Mistral (1889-1957)",
+      "part": "presentacion",
+      "unit": 20,
+      "char_start": 4660,
+      "char_end": 4840,
+      "sentence": "En 1932 inició su carrera consular en Italia, cargo que no ejerció debido al giro totalitario del país, encabezado por el Partido Nacional Fascista de Benito Mussolini (1883-1945)."
+     }
+    ]
+   },
+   {
+    "n": 17,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_e18fa29470fa",
+      "tier": "periodo",
+      "predicate": "no ejercer",
+      "predicate_text": "no ejerció",
+      "canonical": "p_118253f27be1",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_0aaf67b5ace7",
+        "as": "Gabriela Mistral"
+       },
+       {
+        "role": "objeto",
+        "literal": "sus funciones"
+       },
+       {
+        "role": "en",
+        "entity": "e_44b0edf15e56",
+        "as": "Nápoles"
+       }
+      ],
+      "time": {
+       "value": "1932",
+       "kind": "year",
+       "start": "1932-01-01",
+       "end": "1932-12-31",
+       "explicit": false
+      },
+      "stem": "Gabriela Mistral (1889-1957)",
+      "title": "Gabriela Mistral (1889-1957)",
+      "part": "presentacion",
+      "unit": 21,
+      "char_start": 4841,
+      "char_end": 5035,
+      "sentence": "En palabras de Julio Saavedra Molina respecto de sus labores consulares, \"primero fue designada para Nápoles, donde en definitiva no ejerció sus funciones por no consentirlo las leyes fascistas."
+     }
+    ]
+   },
+   {
+    "n": 18,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_2bf0d3b8f911",
+      "tier": "periodo",
+      "predicate": "pasar",
+      "predicate_text": "Pasó entonces a",
+      "canonical": "p_093f4e63f549",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_0aaf67b5ace7",
+        "as": "Gabriela Mistral"
+       },
+       {
+        "role": "a",
+        "entity": "e_e35022f0e169",
+        "as": "Madrid"
+       }
+      ],
+      "time": {
+       "value": "1933",
+       "kind": "year",
+       "start": "1933-01-01",
+       "end": "1933-12-31",
+       "explicit": false
+      },
+      "stem": "Gabriela Mistral (1889-1957)",
+      "title": "Gabriela Mistral (1889-1957)",
+      "part": "presentacion",
+      "unit": 22,
+      "char_start": 5036,
+      "char_end": 5236,
+      "sentence": "Pasó entonces a Madrid, donde mantuvo un consulado honorario con su propio bolsillo, y sufrió algún mal rato, como consecuencia de unas opiniones vertidas privadamente en carta a un amigo de Santiago."
+     }
+    ]
+   },
+   {
+    "n": 19,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_6ac10c9b0f8e",
+      "tier": "periodo",
+      "predicate": "sufrir",
+      "predicate_text": "sufrió",
+      "canonical": "p_a4c5c14e266b",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_0aaf67b5ace7",
+        "as": "Gabriela Mistral"
+       },
+       {
+        "role": "objeto",
+        "literal": "algún mal rato"
+       },
+       {
+        "role": "por",
+        "literal": "unas opiniones vertidas privadamente en carta a un amigo"
+       }
+      ],
+      "time": {
+       "value": "1933",
+       "kind": "year",
+       "start": "1933-01-01",
+       "end": "1933-12-31",
+       "explicit": false
+      },
+      "stem": "Gabriela Mistral (1889-1957)",
+      "title": "Gabriela Mistral (1889-1957)",
+      "part": "presentacion",
+      "unit": 22,
+      "char_start": 5036,
+      "char_end": 5236,
+      "sentence": "Pasó entonces a Madrid, donde mantuvo un consulado honorario con su propio bolsillo, y sufrió algún mal rato, como consecuencia de unas opiniones vertidas privadamente en carta a un amigo de Santiago."
+     }
+    ]
+   },
+   {
+    "n": 20,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_92c8db2f5402",
+      "tier": "periodo",
+      "predicate": "mantener",
+      "predicate_text": "mantuvo",
+      "canonical": "p_57b5bf939209",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_0aaf67b5ace7",
+        "as": "Gabriela Mistral"
+       },
+       {
+        "role": "objeto",
+        "literal": "un consulado honorario"
+       },
+       {
+        "role": "en",
+        "entity": "e_e35022f0e169",
+        "as": "Madrid"
+       }
+      ],
+      "time": {
+       "value": "1933",
+       "kind": "year",
+       "start": "1933-01-01",
+       "end": "1933-12-31",
+       "explicit": false
+      },
+      "stem": "Gabriela Mistral (1889-1957)",
+      "title": "Gabriela Mistral (1889-1957)",
+      "part": "presentacion",
+      "unit": 22,
+      "char_start": 5036,
+      "char_end": 5236,
+      "sentence": "Pasó entonces a Madrid, donde mantuvo un consulado honorario con su propio bolsillo, y sufrió algún mal rato, como consecuencia de unas opiniones vertidas privadamente en carta a un amigo de Santiago."
+     }
+    ]
+   },
+   {
+    "n": 21,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_b5e3b13635cb",
+      "tier": "periodo",
+      "predicate": "cumplir labores diplomáticas",
+      "predicate_text": "cumplía labores diplomáticas",
+      "canonical": "p_0d2f528e4242",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_0aaf67b5ace7",
+        "as": "Gabriela Mistral"
+       },
+       {
+        "role": "en",
+        "literal": "el consulado chileno"
+       }
+      ],
+      "time": {
+       "value": "1942",
+       "kind": "year",
+       "start": "1942-01-01",
+       "end": "1942-12-31",
+       "explicit": true
+      },
+      "stem": "Gabriela Mistral (1889-1957)",
+      "title": "Gabriela Mistral (1889-1957)",
+      "part": "presentacion",
+      "unit": 29,
+      "char_start": 6147,
+      "char_end": 6429,
+      "sentence": "En 1942, mientras residía en la ciudad de Petrópolis, Brasil, en donde cumplía labores diplomáticas en el consulado chileno, vivió el suicidio de dos de sus amigos, Stefan Zweig (1881-1942) y su esposa Lotte Altmann (1908-1942), ambos judíos que habían huido de la persecución nazi."
+     }
+    ]
+   },
+   {
+    "n": 22,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_b6fdea9612dd",
+      "tier": "periodo",
+      "predicate": "vivir el suicidio",
+      "predicate_text": "vivió el suicidio",
+      "canonical": "p_8fa1c0090f57",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_0aaf67b5ace7",
+        "as": "Gabriela Mistral"
+       },
+       {
+        "role": "de",
+        "entity": "e_a1abdcb5181a",
+        "as": "Stefan Zweig"
+       },
+       {
+        "role": "de",
+        "entity": "e_12e35b8c1b8a",
+        "as": "Lotte Altmann"
+       }
+      ],
+      "time": {
+       "value": "1942",
+       "kind": "year",
+       "start": "1942-01-01",
+       "end": "1942-12-31",
+       "explicit": true
+      },
+      "stem": "Gabriela Mistral (1889-1957)",
+      "title": "Gabriela Mistral (1889-1957)",
+      "part": "presentacion",
+      "unit": 29,
+      "char_start": 6147,
+      "char_end": 6429,
+      "sentence": "En 1942, mientras residía en la ciudad de Petrópolis, Brasil, en donde cumplía labores diplomáticas en el consulado chileno, vivió el suicidio de dos de sus amigos, Stefan Zweig (1881-1942) y su esposa Lotte Altmann (1908-1942), ambos judíos que habían huido de la persecución nazi."
+     }
+    ]
+   },
+   {
+    "n": 23,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_dcdd714af712",
+      "tier": "periodo",
+      "predicate": "residir",
+      "predicate_text": "residía",
+      "canonical": "p_9cf19ded9b2f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_0aaf67b5ace7",
+        "as": "Gabriela Mistral"
+       },
+       {
+        "role": "en",
+        "entity": "e_82ed9b1b12d1",
+        "as": "Petrópolis"
+       }
+      ],
+      "time": {
+       "value": "1942",
+       "kind": "year",
+       "start": "1942-01-01",
+       "end": "1942-12-31",
+       "explicit": true
+      },
+      "stem": "Gabriela Mistral (1889-1957)",
+      "title": "Gabriela Mistral (1889-1957)",
+      "part": "presentacion",
+      "unit": 29,
+      "char_start": 6147,
+      "char_end": 6429,
+      "sentence": "En 1942, mientras residía en la ciudad de Petrópolis, Brasil, en donde cumplía labores diplomáticas en el consulado chileno, vivió el suicidio de dos de sus amigos, Stefan Zweig (1881-1942) y su esposa Lotte Altmann (1908-1942), ambos judíos que habían huido de la persecución nazi."
+     }
+    ]
+   },
+   {
+    "n": 24,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_47687cb623cc",
+      "tier": "periodo",
+      "predicate": "ser cónsul",
+      "predicate_text": "es cónsul",
+      "canonical": "p_1f3e70f3a814",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_0aaf67b5ace7",
+        "as": "Gabriela Mistral"
+       },
+       {
+        "role": "en",
+        "entity": "e_0b385e5251a4",
+        "as": "Veracruz"
+       }
+      ],
+      "time": {
+       "value": "1948",
+       "kind": "year",
+       "start": "1948-01-01",
+       "end": "1948-12-31",
+       "explicit": true
+      },
+      "stem": "Gabriela Mistral (1889-1957)",
+      "title": "Gabriela Mistral (1889-1957)",
+      "part": "cronologia",
+      "unit": 100,
+      "char_start": 10383,
+      "char_end": 10454,
+      "sentence": "1948\nMistral es cónsul en Veracruz, México, en donde vive por dos años."
+     }
+    ]
+   },
+   {
+    "n": 25,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_f22536cc8834",
+      "tier": "periodo",
+      "predicate": "vivir",
+      "predicate_text": "vive",
+      "canonical": "p_a8c28ff883d0",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_0aaf67b5ace7",
+        "as": "Gabriela Mistral"
+       },
+       {
+        "role": "en",
+        "entity": "e_0b385e5251a4",
+        "as": "Veracruz"
+       }
+      ],
+      "time": {
+       "value": "1948/1950",
+       "kind": "period",
+       "start": "1948-01-01",
+       "end": "1950-12-31",
+       "explicit": false
+      },
+      "stem": "Gabriela Mistral (1889-1957)",
+      "title": "Gabriela Mistral (1889-1957)",
+      "part": "cronologia",
+      "unit": 100,
+      "char_start": 10383,
+      "char_end": 10454,
+      "sentence": "1948\nMistral es cónsul en Veracruz, México, en donde vive por dos años."
+     }
+    ]
+   },
+   {
+    "n": 26,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_6f629bb70681",
+      "tier": "periodo",
+      "predicate": "escoger",
+      "predicate_text": "escogidos",
+      "canonical": "p_b38612cb548f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_0aaf67b5ace7",
+        "as": "Gabriela Mistral"
+       },
+       {
+        "role": "objeto",
+        "literal": "una selección de poemas"
+       }
+      ],
+      "time": {
+       "value": "1950",
+       "kind": "year",
+       "start": "1950-01-01",
+       "end": "1950-12-31",
+       "explicit": true
+      },
+      "stem": "Gabriela Mistral (1889-1957)",
+      "title": "Gabriela Mistral (1889-1957)",
+      "part": "cronologia",
+      "unit": 101,
+      "char_start": 10456,
+      "char_end": 10627,
+      "sentence": "1950\nSe publica en Chile el libro Pequeña Antología, una selección de poemas escogidos por Gabriela Mistral e impreso por alumnos de la Escuela Nacional de Artes Gráficas."
+     }
+    ]
+   },
+   {
+    "n": 27,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_62d5848a280b",
+      "tier": "periodo",
+      "predicate": "otorgar",
+      "predicate_text": "se le otorgó",
+      "canonical": "p_10a906fe81e5",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_76e093bd7d00",
+        "as": "Premio Nacional de Literatura"
+       },
+       {
+        "role": "a",
+        "entity": "e_0aaf67b5ace7",
+        "as": "Gabriela Mistral"
+       },
+       {
+        "role": "en",
+        "entity": "e_65051a2c090a",
+        "as": "Chile"
+       }
+      ],
+      "time": {
+       "value": "1951",
+       "kind": "year",
+       "start": "1951-01-01",
+       "end": "1951-12-31",
+       "explicit": true
+      },
+      "stem": "Gabriela Mistral (1889-1957)",
+      "title": "Gabriela Mistral (1889-1957)",
+      "part": "presentacion",
+      "unit": 33,
+      "char_start": 6943,
+      "char_end": 7064,
+      "sentence": "Años después de este reconocimiento de carácter mundial, en 1951, se le otorgó en Chile el Premio Nacional de Literatura."
+     },
+     {
+      "id": "s_be0cfb41a912",
+      "tier": "periodo",
+      "predicate": "otorgar",
+      "predicate_text": "se le otorga",
+      "canonical": "p_10a906fe81e5",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_76e093bd7d00",
+        "as": "Premio Nacional de Literatura"
+       },
+       {
+        "role": "a",
+        "entity": "e_0aaf67b5ace7",
+        "as": "Gabriela Mistral"
+       },
+       {
+        "role": "en",
+        "entity": "e_65051a2c090a",
+        "as": "Chile"
+       }
+      ],
+      "time": {
+       "value": "1951",
+       "kind": "year",
+       "start": "1951-01-01",
+       "end": "1951-12-31",
+       "explicit": true
+      },
+      "stem": "Gabriela Mistral (1889-1957)",
+      "title": "Gabriela Mistral (1889-1957)",
+      "part": "cronologia",
+      "unit": 104,
+      "char_start": 11060,
+      "char_end": 11173,
+      "sentence": "1951\nEn Chile, se le otorga el Premio Nacional de Literatura a Gabriela Mistral, quien reside en Rapallo, Italia."
+     }
+    ]
+   },
+   {
+    "n": 28,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_c98a58122603",
+      "tier": "periodo",
+      "predicate": "residir",
+      "predicate_text": "reside",
+      "canonical": "p_9cf19ded9b2f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_0aaf67b5ace7",
+        "as": "Gabriela Mistral"
+       },
+       {
+        "role": "en",
+        "entity": "e_d0a73e900093",
+        "as": "Rapallo"
+       }
+      ],
+      "time": {
+       "value": "1951",
+       "kind": "year",
+       "start": "1951-01-01",
+       "end": "1951-12-31",
+       "explicit": true
+      },
+      "stem": "Gabriela Mistral (1889-1957)",
+      "title": "Gabriela Mistral (1889-1957)",
+      "part": "cronologia",
+      "unit": 104,
+      "char_start": 11060,
+      "char_end": 11173,
+      "sentence": "1951\nEn Chile, se le otorga el Premio Nacional de Literatura a Gabriela Mistral, quien reside en Rapallo, Italia."
+     }
+    ]
+   },
+   {
+    "n": 29,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_74b71d303c02",
+      "tier": "periodo",
+      "predicate": "participar como delegada",
+      "predicate_text": "Participa",
+      "canonical": "p_0317c965acb6",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_0aaf67b5ace7",
+        "as": "Gabriela Mistral"
+       },
+       {
+        "role": "de",
+        "entity": "e_65051a2c090a",
+        "as": "Chile"
+       },
+       {
+        "role": "en",
+        "entity": "e_f940536ce2d7",
+        "as": "Comisión La Condición Jurídica y Social de la Mujer"
+       }
+      ],
+      "time": {
+       "value": "1953-03-16/1953-04-03",
+       "kind": "period",
+       "start": "1953-03-16",
+       "end": "1953-04-03",
+       "explicit": true
+      },
+      "stem": "Gabriela Mistral (1889-1957)",
+      "title": "Gabriela Mistral (1889-1957)",
+      "part": "cronologia",
+      "unit": 105,
+      "char_start": 11175,
+      "char_end": 11415,
+      "sentence": "1953\nMistral se desempeña como cónsul de Chile en Nueva York. Participa como delegada de Chile en la Asamblea de las Naciones Unidas, Comisión \"La Condición Jurídica y Social de la Mujer\", entre el 16 de marzo al 3 de abril, séptima sesión."
+     }
+    ]
+   },
+   {
+    "n": 30,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_36fb1175f820",
+      "tier": "periodo",
+      "predicate": "desempeñarse",
+      "predicate_text": "se desempeña",
+      "canonical": "p_a8d15d3097c4",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_0aaf67b5ace7",
+        "as": "Gabriela Mistral"
+       },
+       {
+        "role": "atributo",
+        "literal": "cónsul de Chile"
+       },
+       {
+        "role": "en",
+        "entity": "e_6da0b455f128",
+        "as": "Nueva York"
+       }
+      ],
+      "time": {
+       "value": "1953",
+       "kind": "year",
+       "start": "1953-01-01",
+       "end": "1953-12-31",
+       "explicit": true
+      },
+      "stem": "Gabriela Mistral (1889-1957)",
+      "title": "Gabriela Mistral (1889-1957)",
+      "part": "cronologia",
+      "unit": 105,
+      "char_start": 11175,
+      "char_end": 11415,
+      "sentence": "1953\nMistral se desempeña como cónsul de Chile en Nueva York. Participa como delegada de Chile en la Asamblea de las Naciones Unidas, Comisión \"La Condición Jurídica y Social de la Mujer\", entre el 16 de marzo al 3 de abril, séptima sesión."
+     }
+    ]
+   },
+   {
+    "n": 31,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_8577eac90ef4",
+      "tier": "periodo",
+      "predicate": "participar",
+      "predicate_text": "participa",
+      "canonical": "p_0317c965acb6",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_0aaf67b5ace7",
+        "as": "Gabriela Mistral"
+       },
+       {
+        "role": "en",
+        "entity": "e_f940536ce2d7",
+        "as": "Comisión La Condición Jurídica y Social de la Mujer"
+       }
+      ],
+      "time": {
+       "value": "1954-03-22/1954-04-09",
+       "kind": "period",
+       "start": "1954-03-22",
+       "end": "1954-04-09",
+       "explicit": true
+      },
+      "stem": "Gabriela Mistral (1889-1957)",
+      "title": "Gabriela Mistral (1889-1957)",
+      "part": "cronologia",
+      "unit": 107,
+      "char_start": 11503,
+      "char_end": 11695,
+      "sentence": "1954\nDel 22 de marzo al 9 de abril. Mistral participa en la octava sesión de la Comisión \"La Condición Jurídica y Social de la Mujer\", convocada por la Asamblea General de las Naciones Unidas."
+     }
+    ]
+   },
+   {
+    "n": 32,
+    "own": false,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_d32fe15ef75e",
+      "tier": "periodo",
+      "predicate": "asistir a la lectura",
+      "predicate_text": "asiste",
+      "canonical": "p_e263ed8de92f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_0aaf67b5ace7",
+        "as": "Gabriela Mistral"
+       },
+       {
+        "role": "de",
+        "entity": "e_4e77bea0c810",
+        "as": "Mensaje sobre los Derechos Humanos"
+       },
+       {
+        "role": "en",
+        "entity": "e_9b0f673e1940",
+        "as": "Naciones Unidas"
+       }
+      ],
+      "time": {
+       "value": "1955-12-10",
+       "kind": "date",
+       "start": "1955-12-10",
+       "end": "1955-12-10",
+       "explicit": true
+      },
+      "stem": "Gabriela Mistral (1889-1957)",
+      "title": "Gabriela Mistral (1889-1957)",
+      "part": "cronologia",
+      "unit": 109,
+      "char_start": 11889,
+      "char_end": 12045,
+      "sentence": "1955\n10 de diciembre. En Nueva York, Gabriela Mistral asiste a la lectura de su \"Mensaje sobre los Derechos Humanos\" en la gran sala de las Naciones Unidas."
+     }
+    ]
+   }
+  ],
+  "entities": {
+   "e_0aaf67b5ace7": {
+    "name": "Gabriela Mistral",
+    "type": "PERSON"
+   },
+   "e_389048fb9014": {
+    "name": "Vicuña",
+    "type": "PLACE"
+   },
+   "e_52beb94b36ec": {
+    "name": "calle Maipú",
+    "type": "PLACE"
+   },
+   "e_20b9ccd84131": {
+    "name": "La Cantera",
+    "type": "PLACE"
+   },
+   "e_6e4a5777d55e": {
+    "name": "Santiago",
+    "type": "PLACE"
+   },
+   "e_c551908ff35b": {
+    "name": "Escuela Normal de Preceptoras",
+    "type": "ORG"
+   },
+   "e_72452a14edcb": {
+    "name": "Los sonetos de la muerte",
+    "type": "WORK"
+   },
+   "e_893677936e2b": {
+    "name": "Coquimbito",
+    "type": "PLACE"
+   },
+   "e_c6ec6ed2512b": {
+    "name": "Los Andes",
+    "type": "PLACE"
+   },
+   "e_1bb28cbafb24": {
+    "name": "Juegos Florales",
+    "type": "EVENT"
+   },
+   "e_2981930df236": {
+    "name": "Liceo de Niñas de Punta Arenas",
+    "type": "ORG"
+   },
+   "e_810f89429cde": {
+    "name": "Julien Luchaire",
+    "type": "PERSON"
+   },
+   "e_e76a6a4ae998": {
+    "name": "Pedro Aguirre Cerda",
+    "type": "PERSON"
+   },
+   "e_dd37cdb71909": {
+    "name": "Instituto Internacional de Cooperación Intelectual",
+    "type": "ORG"
+   },
+   "e_472d1f85d120": {
+    "name": "Fontainebleau",
+    "type": "PLACE"
+   },
+   "e_1587550325d9": {
+    "name": "Italia",
+    "type": "PLACE"
+   },
+   "e_44b0edf15e56": {
+    "name": "Nápoles",
+    "type": "PLACE"
+   },
+   "e_e35022f0e169": {
+    "name": "Madrid",
+    "type": "PLACE"
+   },
+   "e_a1abdcb5181a": {
+    "name": "Stefan Zweig",
+    "type": "PERSON"
+   },
+   "e_12e35b8c1b8a": {
+    "name": "Lotte Altmann",
+    "type": "PERSON"
+   },
+   "e_82ed9b1b12d1": {
+    "name": "Petrópolis",
+    "type": "PLACE"
+   },
+   "e_0b385e5251a4": {
+    "name": "Veracruz",
+    "type": "PLACE"
+   },
+   "e_76e093bd7d00": {
+    "name": "Premio Nacional de Literatura",
+    "type": "OTHER"
+   },
+   "e_65051a2c090a": {
+    "name": "Chile",
+    "type": "PLACE"
+   },
+   "e_d0a73e900093": {
+    "name": "Rapallo",
+    "type": "PLACE"
+   },
+   "e_f940536ce2d7": {
+    "name": "Comisión La Condición Jurídica y Social de la Mujer",
+    "type": "ORG"
+   },
+   "e_6da0b455f128": {
+    "name": "Nueva York",
+    "type": "PLACE"
+   },
+   "e_4e77bea0c810": {
+    "name": "Mensaje sobre los Derechos Humanos",
+    "type": "WORK"
+   },
+   "e_9b0f673e1940": {
+    "name": "Naciones Unidas",
+    "type": "ORG"
+   }
+  },
+  "focal": [
+   "e_0aaf67b5ace7"
+  ],
+  "queries": [
+   {
+    "label": "C1",
+    "ownLevel": 0,
+    "read": 32,
+    "ownRows": 2,
+    "levels": [
+     {
+      "name": "como se planteó",
+      "title": "Gabriela Mistral · «nacer»",
+      "url": "e=e_0aaf67b5ace7&p=p_d351fa946f89",
+      "total": 2,
+      "minisites": 1
+     },
+     {
+      "name": "todo lo de estas entidades",
+      "title": "Gabriela Mistral",
+      "url": "e=e_0aaf67b5ace7",
+      "total": 249,
+      "minisites": 52
+     }
+    ]
+   }
+  ],
+  "bridges": [],
+  "linked": [
+   {
+    "mention": "Gabriela Mistral",
+    "how": "nombre",
+    "candidates": [
+     {
+      "key": "e_0aaf67b5ace7",
+      "name": "Gabriela Mistral",
+      "type": "PERSON",
+      "statements": 249,
+      "minisites": 52,
+      "years": [
+       1881,
+       2007
+      ],
+      "description": "Poeta chilena, incluida entre los grandes poetas de Selva Lírica, donde aún firmaba como Lucila Godoy.",
+      "chosen": true
+     },
+     {
+      "key": "e_bb14367337e4",
+      "name": "Concurso Gabriela Mistral",
+      "type": "EVENT",
+      "statements": 12,
+      "minisites": 6,
+      "years": [
+       1958,
+       1967
+      ],
+      "description": "Concurso literario de la Municipalidad de Santiago en el que Teófilo Cid obtuvo el primer premio de teatro en 1961.",
+      "chosen": false
+     },
+     {
+      "key": "e_4b82fcd9b956",
+      "name": "Editora Nacional Gabriela Mistral",
+      "type": "ORG",
+      "statements": 9,
+      "minisites": 3,
+      "years": [
+       1973,
+       1974
+      ],
+      "description": "Editorial estatal chilena creada por CORFO a partir de Quimantú, hoy desaparecida.",
+      "chosen": false
+     },
+     {
+      "key": "e_c47fc3e10a4c",
+      "name": "Orden al Mérito Docente y Cultural Gabriela Mistral",
+      "type": "OTHER",
+      "statements": 6,
+      "minisites": 4,
+      "years": [
+       1985,
+       2002
+      ],
+      "description": "Condecoración chilena en el grado de Gran Oficial, otorgada a Teitelboim en 1996.",
+      "chosen": false
+     }
+    ]
+   }
+  ],
+  "missing": [],
+  "read": {
+   "ambito": "grafo",
+   "menciones": [
+    "Gabriela Mistral"
+   ],
+   "desde": null,
+   "hasta": null,
+   "tipo": "hecho"
+  },
+  "stats": {
+   "seconds": 2.27,
+   "cost": 0.000138,
+   "readRows": 32,
+   "cited": 2,
+   "dropped": 0,
+   "flagged": 0,
+   "calls": [
+    {
+     "step": "leer",
+     "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+     "prompt_tokens": 740,
+     "completion_tokens": 41,
+     "cached_tokens": 640,
+     "reasoning_tokens": 0,
+     "cost": 2.3735600000000004e-05,
+     "seconds": 0.65,
+     "finish": "stop"
+    },
+    {
+     "step": "consultar",
+     "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+     "prompt_tokens": 2224,
+     "completion_tokens": 77,
+     "cached_tokens": 2176,
+     "reasoning_tokens": 0,
+     "cost": 3.373944e-05,
+     "seconds": 0.92,
+     "finish": "stop"
+    },
+    {
+     "step": "responder",
+     "model": "zai-org/GLM-5.3-Flash",
+     "prompt_tokens": 2684,
+     "completion_tokens": 47,
+     "cached_tokens": 2432,
+     "reasoning_tokens": 0,
+     "cost": 8.055599999999999e-05,
+     "seconds": 0.63,
+     "finish": "stop"
+    }
+   ]
+  }
+ },
+ "trace": {
+  "steps": [
+   {
+    "round": 1,
+    "plan": {
+     "consultas": [
+      {
+       "entidades": [
+        {
+         "id": "E1",
+         "rol": null
+        }
+       ],
+       "modo": "todas",
+       "predicados": [
+        "nacer"
+       ],
+       "desde": null,
+       "hasta": null,
+       "palabras": "",
+       "tipo_participante": null
+      }
+     ],
+     "ver_antes": false
+    }
+   }
+  ],
+  "unknown_words": [],
+  "calls": [
+   {
+    "step": "leer",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "sent": "¿Dónde nació Gabriela Mistral?",
+    "got": "{\"ambito\": \"grafo\", \"menciones\": [\"Gabriela Mistral\"], \"desde\": null, \"hasta\": null, \"tipo\": \"hecho\"}"
+   },
+   {
+    "step": "consultar",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "sent": "Pregunta: «¿Dónde nació Gabriela Mistral?»\nLeído de la pregunta: tipo «hecho»; período: no dice.\n\nEntidades del grafo para «Gabriela Mistral»:\n[E1] Gabriela Mistral · persona · 249 afirmaciones en 52 minisitios · 1881–2007 · «Poeta chilena, incluida entre los grandes poetas de Selva Lírica, donde aún firmaba como Lucila Godoy.»\n     perfil: sujeto (142): viajar 15, recibir 9, publicar 7, desempeñarse 4, escribir 4, instalarse 4, participar 4, visitar 4, colaborar 3, conocer 3, iniciar 3, no ejercer 3, pronunciar 3, regresar 3, residir 3, vivir 3, aparecer 2, asumir 2, componer 2, dictar 2, establecer lazos de amistad 2, firmar 2, fundar 2, ganar 2, morir 2, nacer 2, pedir el indulto presidencial 2, adherir, adquirir, alcanzar, aprobar, asistir a la lectura, asumir como cónsul, celebrar, comenzar a colaborar, compenetrarse, confesar, criticar, cuidar, dar, desfilar, destacar, ejercer obligaciones diplomáticas, embarcar, enviar, escoger, estar a cargo, estrechar, intentar ingresar, llevar, mantener, pasar, permanecer, publicar un artículo, y 18 más; objeto (40): nombrar 7, designar 4, declarar 3, enviar 3, nombrar director 3, aclamar 2, bautizar 2, nombrar miembro 2, y 14 más; de (25): publicar 4, ser padre 3, imprimir 2, aparecer, conmemorar el cincuentenario, y 14 más; a (21): otorgar 8, conocer 4, aparecer el interés, apoyar, y 7 más; con (11): entrar en contacto 2, reunirse 2, consolidar, y 6 más; sobre (5): escribir, escribir textos, hablar, y 2 más; como (2): firmar, tener; inspiradas en (1): estrenar; a través de (1): producir; entre (1): trabajar como reportero del encuentro; junto a (1): vivir\n     aparece con: Pablo Neruda 16, Chile 11, Premio Nobel de Literatura 9, Nueva York 8, Pedro Aguirre Cerda 8, Manuel Magallanes Moure 7, Vicente Huidobro 5, Los sonetos de la muerte 5\n[E2] Concurso Gabriela Mistral · acontecimiento · 12 afirmaciones en 6 minisitios · 1958–1967 · «Concurso literario de la Municipalidad de Santiago en el que Teófilo Cid obtuvo el primer premio de teatro en 1961.»\n     perfil: en (5): recibir 2, ganar, obtener el primer premio, otorgar el primer premio; con (3): galardonar 3; objeto (2): auspiciar, recibir; de (2): ganar, obtener el primer premio\n     aparece con: Municipalidad de Santiago 5, Jorge Teillier 3, Carlos de Rokha 2, Pavana del gallo y el arlequín 2, Teófilo Cid 2, Memorial y llaves 2, Alicia ya no sueña 2, Los conjuros 2\n[E3] Editora Nacional Gabriela Mistral · organización · 9 afirmaciones en 3 minisitios · 1973–1974 · «Editorial estatal chilena creada por CORFO a partir de Quimantú, hoy desaparecida.»\n[E4] Orden al Mérito Docente y Cultural Gabriela Mistral · otro · 6 afirmaciones en 4 minisitios · 1985–2002 · «Condecoración chilena en el grado de Gran Oficial, otorgada a Teitelboim en 1996.»",
+    "got": "{\"consultas\": [{\"entidades\": [{\"id\": \"E1\", \"rol\": null}], \"modo\": \"todas\", \"predicados\": [\"nacer\"], \"desde\": null, \"hasta\": null, \"palabras\": \"\", \"tipo_participante\": null}], \"ver_antes\": false}"
+   },
+   {
+    "step": "responder",
+    "model": "zai-org/GLM-5.3-Flash",
+    "sent": "Pregunta: «¿Dónde nació Gabriela Mistral?»\n\nConsulta 1: Gabriela Mistral · «nacer».\n[1] nacer {sujeto: Gabriela Mistral, en: Vicuña}, 7 abr 1889 — «Gabriela Mistral (1889-1957)»\n[2] nacer {sujeto: Gabriela Mistral, en: Vicuña, en: calle Maipú}, 7 abr 1889 — «Gabriela Mistral (1889-1957)»\nOtras afirmaciones de las mismas entidades, como contexto (30 de 249):\n[3] desempeñarse {sujeto: Gabriela Mistral, como: «maestra», en: La Cantera}, 1905–1907 — «Gabriela Mistral (1889-1957)»\n[4] trasladarse {sujeto: Gabriela Mistral, a: Santiago}, 1910 — «Gabriela Mistral (1889-1957)»\n[5] aprobar {sujeto: Gabriela Mistral, objeto: «los exámenes especiales», en: Escuela Normal de Preceptoras}, 1910 — «Gabriela Mistral (1889-1957)»\n[6] regularizar {sujeto: Gabriela Mistral, objeto: «su magisterio»}, 1910 — «Gabriela Mistral (1889-1957)»\n[7] componer {sujeto: Gabriela Mistral, objeto: Los sonetos de la muerte, en: Coquimbito, en: Los Andes}, 1913–1914 — «Gabriela Mistral (1889-1957)»\n[8] obtener {sujeto: Gabriela Mistral, objeto: «la más alta distinción», en: Juegos Florales}, sep 1914 — «Gabriela Mistral (1889-1957)»\n[9] alcanzar {sujeto: Gabriela Mistral, objeto: «el primer premio», por: Los sonetos de la muerte}, 1914 — «Manuel Magallanes Moure (1878-1924)»\n[10] permanecer {sujeto: Gabriela Mistral, en: Liceo de Niñas de Punta Arenas}, 1918–1919 — «Gabriela Mistral (1889-1957)»\n[11] recibir una invitación {sujeto: Gabriela Mistral, de: Julien Luchaire}, 13 oct 1925 — «Gabriela Mistral (1889-1957)»\n[12] escribir {sujeto: Gabriela Mistral, a: Pedro Aguirre Cerda}, dic 1926 — «Gabriela Mistral (1889-1957)»\n[13] desempeñarse como consejera {sujeto: Gabriela Mistral, de: Instituto Internacional de Cooperación Intelectual}, 1926 — «Gabriela Mistral (1889-1957)»\n[14] trasladarse a vivir {sujeto: Gabriela Mistral, a: Fontainebleau}, 1926 — «Gabriela Mistral (1889-1957)»\n[15] no ejercer {sujeto: Gabriela Mistral, objeto: «cargo»}, 1932 — «Gabriela Mistral (1889-1957)»\n[16] iniciar {sujeto: Gabriela Mistral, objeto: «su carrera consular», en: Italia}, 1932 — «Gabriela Mistral (1889-1957)»\n[17] no ejercer {sujeto: Gabriela Mistral, objeto: «sus funciones», en: Nápoles}, 1932 — «Gabriela Mistral (1889-1957)»\n[18] pasar {sujeto: Gabriela Mistral, a: Madrid}, 1933 — «Gabriela Mistral (1889-1957)»\n[19] sufrir {sujeto: Gabriela Mistral, objeto: «algún mal rato», por: «unas opiniones vertidas privadamente en carta a un amigo»}, 1933 — «Gabriela Mistral (1889-1957)»\n[20] mantener {sujeto: Gabriela Mistral, objeto: «un consulado honorario», en: Madrid}, 1933 — «Gabriela Mistral (1889-1957)»\n[21] cumplir labores diplomáticas {sujeto: Gabriela Mistral, en: «el consulado chileno»}, 1942 — «Gabriela Mistral (1889-1957)»\n[22] vivir el suicidio {sujeto: Gabriela Mistral, de: Stefan Zweig, de: Lotte Altmann}, 1942 — «Gabriela Mistral (1889-1957)»\n[23] residir {sujeto: Gabriela Mistral, en: Petrópolis}, 1942 — «Gabriela Mistral (1889-1957)»\n[24] ser cónsul {sujeto: Gabriela Mistral, en: Veracruz}, 1948 — «Gabriela Mistral (1889-1957)»\n[25] vivir {sujeto: Gabriela Mistral, en: Veracruz}, 1948–1950 — «Gabriela Mistral (1889-1957)»\n[26] escoger {sujeto: Gabriela Mistral, objeto: «una selección de poemas»}, 1950 — «Gabriela Mistral (1889-1957)»\n[27] otorgar {objeto: Premio Nacional de Literatura, a: Gabriela Mistral, en: Chile}, 1951 ×2 — «Gabriela Mistral (1889-1957)»\n[28] residir {sujeto: Gabriela Mistral, en: Rapallo}, 1951 — «Gabriela Mistral (1889-1957)»\n[29] participar como delegada {sujeto: Gabriela Mistral, de: Chile, en: Comisión La Condición Jurídica y Social de la Mujer}, 16 mar 1953–3 abr 1953 — «Gabriela Mistral (1889-1957)»\n[30] desempeñarse {sujeto: Gabriela Mistral, atributo: «cónsul de Chile», en: Nueva York}, 1953 — «Gabriela Mistral (1889-1957)»\n[31] participar {sujeto: Gabriela Mistral, en: Comisión La Condición Jurídica y Social de la Mujer}, 22 mar 1954–9 abr 1954 — «Gabriela Mistral (1889-1957)»\n[32] asistir a la lectura {sujeto: Gabriela Mistral, de: Mensaje sobre los Derechos Humanos, en: Naciones Unidas}, 10 dic 1955 — «Gabriela Mistral (1889-1957)»",
+    "got": "{\"respuesta\": \"Gabriela Mistral nació el 7 de abril de 1889 en Vicuña, en la calle Maipú [1][2].\", \"en_grafo\": true}"
+   }
+  ],
+  "setup": "2026-11-30|deepseek-ai/DeepSeek-V4.1-Flash-1017|deepseek-ai/DeepSeek-V4.1-Flash-1017|zai-org/GLM-5.3-Flash"
+ }
+}

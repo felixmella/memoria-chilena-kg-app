@@ -1,0 +1,89 @@
+{
+ "id": "naive-2",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "Pablo Neruda nació en Parral el 12 de julio de 1904 [5]. Fue hijo de Rosa Basoalto de Reyes y José del Carmen Reyes Morales [6]. Es considerado uno de los poetas más fecundos de la literatura chilena, latinoamericana y mundial del siglo XX [8]. Ingresó al liceo de hombres de Temuco en 1910 [9] y adoptó el seudónimo de Pablo Neruda en octubre de 1920 [22]. Publicó Crepusculario en 1923 [31] y Canto General en 1940 [53]. Ingresó al Partido Comunista el 8 de julio de 1945 [58]. Fue exiliado por el gobierno de Gabriel González Videla en 1949 [60]. Murió en Santiago, en la Clínica Santa María, el 23 de septiembre de 1973 [97].",
+ "sentences": [
+  {
+   "text": "Pablo Neruda nació en Parral el 12 de julio de 1904 [5].",
+   "cites": [
+    5
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Fue hijo de Rosa Basoalto de Reyes y José del Carmen Reyes Morales [6].",
+   "cites": [
+    6
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Es considerado uno de los poetas más fecundos de la literatura chilena, latinoamericana y mundial del siglo XX [8].",
+   "cites": [
+    8
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Ingresó al liceo de hombres de Temuco en 1910 [9] y adoptó el seudónimo de Pablo Neruda en octubre de 1920 [22].",
+   "cites": [
+    9,
+    22
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Publicó Crepusculario en 1923 [31] y Canto General en 1940 [53].",
+   "cites": [
+    31,
+    53
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Ingresó al Partido Comunista el 8 de julio de 1945 [58].",
+   "cites": [
+    58
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Fue exiliado por el gobierno de Gabriel González Videla en 1949 [60].",
+   "cites": [
+    60
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Murió en Santiago, en la Clínica Santa María, el 23 de septiembre de 1973 [97].",
+   "cites": [
+    97
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 120,
+  "cited": 10,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 2.16,
+ "cost": 0.0006095520000000001,
+ "calls": 1,
+ "tokens_in": 7160,
+ "tokens_out": 216,
+ "reasoning": 0
+}

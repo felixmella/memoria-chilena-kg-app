@@ -1,0 +1,305 @@
+{
+ "id": "per-1",
+ "kind": "modelo",
+ "plans": [
+  {
+   "consultas": [
+    {
+     "entidades": [],
+     "modo": "cualquiera",
+     "predicados": [],
+     "desde": 1891,
+     "hasta": 1891,
+     "palabras": "",
+     "tipo_participante": "EVENT"
+    }
+   ],
+   "ver_antes": false
+  }
+ ],
+ "failed": null,
+ "queries": [
+  {
+   "label": "C1",
+   "ownLevel": 0,
+   "read": 85,
+   "ownRows": 85,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "con acontecimiento · 1891",
+     "url": "desde=1891&hasta=1891&amplios=no&tipo=EVENT",
+     "total": 90,
+     "minisites": 41
+    }
+   ]
+  }
+ ],
+ "read": [
+  [
+   "s_1e7d595590da"
+  ],
+  [
+   "s_ac840f36766a"
+  ],
+  [
+   "s_c9aaa0c6d991"
+  ],
+  [
+   "s_f97b638fddf5"
+  ],
+  [
+   "s_b1ad8d8ca01c"
+  ],
+  [
+   "s_59c9a2cb155d"
+  ],
+  [
+   "s_008e791eaf73"
+  ],
+  [
+   "s_77cf8a537225"
+  ],
+  [
+   "s_d2559e79b252"
+  ],
+  [
+   "s_7943ee0852a5"
+  ],
+  [
+   "s_de7d5339d635"
+  ],
+  [
+   "s_1b163b3608fa"
+  ],
+  [
+   "s_ae0a6cd3902e",
+   "s_d2b1df3242d6",
+   "s_7eb81e979054",
+   "s_bae1eeb08954"
+  ],
+  [
+   "s_164c5291f5a9"
+  ],
+  [
+   "s_2d6fd11679f8"
+  ],
+  [
+   "s_69a09944dd42"
+  ],
+  [
+   "s_978499dca226"
+  ],
+  [
+   "s_c6a414c7f130"
+  ],
+  [
+   "s_d6edc8741d73"
+  ],
+  [
+   "s_ea6515d092bb"
+  ],
+  [
+   "s_f07bd60cbc08"
+  ],
+  [
+   "s_4a1c0aef304b",
+   "s_1662874dc8fa"
+  ],
+  [
+   "s_dcf5467534d2"
+  ],
+  [
+   "s_b51727a0d1d9"
+  ],
+  [
+   "s_0efe5d5864c9"
+  ],
+  [
+   "s_455120105ab6",
+   "s_edebcd962d01"
+  ],
+  [
+   "s_5ece457b5589"
+  ],
+  [
+   "s_6bcf0372191e"
+  ],
+  [
+   "s_68e789c9117c"
+  ],
+  [
+   "s_b1acd5c1c1f5"
+  ],
+  [
+   "s_2f805136b7dc"
+  ],
+  [
+   "s_fa74fa566671"
+  ],
+  [
+   "s_bc41b28d8701"
+  ],
+  [
+   "s_d91f3af8665e"
+  ],
+  [
+   "s_1dab951b40ad"
+  ],
+  [
+   "s_b085278316a6"
+  ],
+  [
+   "s_a72551b19f1c"
+  ],
+  [
+   "s_700efb7a2574"
+  ],
+  [
+   "s_f85942f9efb2"
+  ],
+  [
+   "s_0852002bd74f"
+  ],
+  [
+   "s_494ade6d5d4f"
+  ],
+  [
+   "s_a57512803b83"
+  ],
+  [
+   "s_93eadc2fe6ae"
+  ],
+  [
+   "s_9ffdf92384ba"
+  ],
+  [
+   "s_5dca838c3de9"
+  ],
+  [
+   "s_9173b276367e"
+  ],
+  [
+   "s_fe6b579e060b"
+  ],
+  [
+   "s_55a90ba048c9"
+  ],
+  [
+   "s_0e0bfc7f9cb6"
+  ],
+  [
+   "s_9c6b267075ee"
+  ],
+  [
+   "s_afa33a684f99"
+  ],
+  [
+   "s_d384781217bd"
+  ],
+  [
+   "s_f400952cad1a"
+  ],
+  [
+   "s_602c7018ba07"
+  ],
+  [
+   "s_58e3ad679689"
+  ],
+  [
+   "s_d49ff62b85a6"
+  ],
+  [
+   "s_ce3cf6b5c3e2"
+  ],
+  [
+   "s_253782b6c6bc"
+  ],
+  [
+   "s_3c523a9f0340"
+  ],
+  [
+   "s_7ab5784924f3"
+  ],
+  [
+   "s_08a7c36b3846"
+  ],
+  [
+   "s_81f9ff50089c"
+  ],
+  [
+   "s_4b98a92e1272"
+  ],
+  [
+   "s_141684b52ce6"
+  ],
+  [
+   "s_4c5de7eff1dc"
+  ],
+  [
+   "s_fed06a8cd98d"
+  ],
+  [
+   "s_3c4ffed1d7f4"
+  ],
+  [
+   "s_2a6d09ea0206"
+  ],
+  [
+   "s_bc9a2ad26058"
+  ],
+  [
+   "s_5400efd1cef7"
+  ],
+  [
+   "s_86c2515a8ca3"
+  ],
+  [
+   "s_8c7b1f508b35"
+  ],
+  [
+   "s_56f3a841bc17"
+  ],
+  [
+   "s_f7a8888c5e35"
+  ],
+  [
+   "s_52f41ded28a5"
+  ],
+  [
+   "s_631fac5d0335"
+  ],
+  [
+   "s_7b9112bc99f6"
+  ],
+  [
+   "s_841a821333fc"
+  ],
+  [
+   "s_18e70f6187e5"
+  ],
+  [
+   "s_533914f7eac2"
+  ],
+  [
+   "s_a7b80dc1dbc3"
+  ],
+  [
+   "s_224731d9622c"
+  ],
+  [
+   "s_ebefa6572906"
+  ],
+  [
+   "s_31a83d306a30"
+  ],
+  [
+   "s_b92cfbc3ede8"
+  ]
+ ],
+ "own": 85,
+ "seconds": 0.77,
+ "cost": 0.00013068,
+ "calls": 1,
+ "tokens_out": 63
+}

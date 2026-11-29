@@ -1,0 +1,1138 @@
+{
+ "question": "¿En qué diario se publicó Martín Rivas?",
+ "graph": "corpus-final",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "writer": "zai-org/GLM-5.3-Flash",
+ "calls": [
+  {
+   "step": "leer",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "prompt_tokens": 687,
+   "completion_tokens": 40,
+   "cached": 640,
+   "cost": 1.82476e-05,
+   "seconds": 0.56,
+   "user": "¿En qué diario se publicó Martín Rivas?",
+   "raw": "{\"ambito\": \"grafo\", \"menciones\": [\"Martín Rivas\"], \"desde\": null, \"hasta\": null, \"tipo\": \"hecho\"}"
+  },
+  {
+   "step": "consultar",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "prompt_tokens": 1606,
+   "completion_tokens": 90,
+   "cached": 1536,
+   "cost": 3.783584e-05,
+   "seconds": 0.82,
+   "user": "Pregunta: «¿En qué diario se publicó Martín Rivas?»\nLeído de la pregunta: tipo «hecho»; período: no dice.\n\nEntidades del grafo para «Martín Rivas»:\n[E1] Martín Rivas · obra · 13 afirmaciones en 8 minisitios · 1861–1925 · «Novela de Alberto Blest Gana, representativa de la literatura chilena, publicada por entregas como folletín.»\n     perfil: objeto (6): publicar 5, escribir; sujeto (2): aparecer, representar; de (2): considerar, ser adaptación de la novela; a (1): atribuir; en (1): basar; entre (1): continuar la publicación\n     aparece con: Alberto Blest Gana 8, La Voz de Chile 4, Mariluán 3, La Venganza 3, Martín Rivas 2, Un drama en el campo 1\n[E2] Martín Rivas · obra · 5 afirmaciones en 1 minisitios · 1925–1927 · «Película chilena de 1925, basada en la novela homónima de Blest Gana.»\n     perfil: objeto (4): estrenar 2, basar, rodar; sujeto (1): ser adaptación de la novela\n     aparece con: Martín Rivas 2, Manuel Rodríguez 1, Alberto Blest Gana 1\n[E3] Martín Rivas · obra · 1 afirmaciones en 1 minisitios · 1973–1973 · «Obra de Alberto Blest Gana adaptada por Gertner, estrenada en 1973.»",
+   "raw": "{\"consultas\": [{\"entidades\": [{\"id\": \"E1\", \"rol\": null}], \"modo\": \"todas\", \"predicados\": [\"publicar\", \"aparecer\", \"continuar la publicación\"], \"desde\": null, \"hasta\": null, \"palabras\": \"diario\", \"tipo_participante\": null}], \"ver_antes\": false}"
+  },
+  {
+   "step": "responder",
+   "model": "zai-org/GLM-5.3-Flash",
+   "prompt_tokens": 1609,
+   "completion_tokens": 41,
+   "cached": 0,
+   "cost": 0.00015711,
+   "seconds": 0.72,
+   "user": "Pregunta: «¿En qué diario se publicó Martín Rivas?»\n\nConsulta 1: Martín Rivas · «publicar» o «aparecer» o «continuar la publicación» · oraciones con «diario».\n[1] publicar {sujeto: Alberto Blest Gana, objeto: La Venganza, objeto: Martín Rivas, objeto: Un drama en el campo, objeto: Mariluán, en: La Voz de Chile}, 1862 — «Literatura de folletín»\nOtras afirmaciones de las mismas entidades, como contexto (11 de 13):\n[2] seguir la publicación {sujeto: «el público», objeto: «la publicación de obras», entre: Martín Rivas, de: Alberto Blest Gana}, s. XIX — «Fenómenos editoriales chilenos, siglo XIX y XX»\n[3] publicar {sujeto: Alberto Blest Gana, objeto: Martín Rivas}, 1861 — «Literatura chilena de formación»\n[4] aparecer {sujeto: Martín Rivas, en: La Voz de Chile}, 1862 — «Alberto Blest Gana (1830-1920)»\n[5] publicar {sujeto: Alberto Blest Gana, objeto: La Venganza, objeto: Martín Rivas, objeto: Mariluán, en: La Voz de Chile}, 1862 ×2 — «Alberto Blest Gana (1830-1920)» · «Realismo en Chile (1848-1909)»\n[6] publicar {sujeto: Alberto Blest Gana, objeto: Martín Rivas}, 1862 — «El Criollismo»\n[7] basar {objeto: Martín Rivas, en: Martín Rivas, de: Alberto Blest Gana}, 1925 — «Cine y literatura en Chile»\n[8] basarse en la novela homónima {sujeto: Martín Rivas, de: Martín Rivas} — «Cine y literatura en Chile»\n[9] escribir {sujeto: Alberto Blest Gana, objeto: Martín Rivas} — «Cine y literatura en Chile»\n[10] ser representativo {sujeto: Martín Rivas, de: «la literatura chilena»} — «Fenómenos editoriales chilenos, siglo XIX y XX»\n[11] considerar {objeto: «la aparición», de: Martín Rivas, atributo: «el punto cronológico de la fijación de la óptica realista de herencia balzaciana»} — «Realismo en Chile (1848-1909)»\n[12] atribuir {objeto: «la predominancia de una representación dual del mundo», a: Martín Rivas} — «Romanticismo en Chile (1840-1890)»",
+   "raw": "{\"respuesta\": \"Martín Rivas se publicó en el diario La Voz de Chile en 1862 [1][4][5].\", \"en_grafo\": true}"
+  }
+ ],
+ "steps": [
+  {
+   "round": 1,
+   "plan": {
+    "consultas": [
+     {
+      "entidades": [
+       {
+        "id": "E1",
+        "rol": null
+       }
+      ],
+      "modo": "todas",
+      "predicados": [
+       "publicar",
+       "aparecer",
+       "continuar la publicación"
+      ],
+      "desde": null,
+      "hasta": null,
+      "palabras": "diario",
+      "tipo_participante": null
+     }
+    ],
+    "ver_antes": false
+   },
+   "queries": [
+    {
+     "levels": [
+      {
+       "name": "como se planteó",
+       "title": "Martín Rivas · «publicar» o «aparecer» o «continuar la publicación» · oraciones con «diario»",
+       "url": "/explorar?e=e_91b1381b7705&p=p_6dcdad719fe7&p=p_631d2273f11f&p=p_4ff6dba768eb&texto=diario",
+       "total": 1,
+       "minisites": 1,
+       "years": [
+        1862,
+        1862
+       ],
+       "top_entities": [
+        {
+         "key": "e_3b69e98178b2",
+         "name": "Mariluán",
+         "type": "WORK",
+         "n": 1
+        },
+        {
+         "key": "e_58bb3f93c501",
+         "name": "La Venganza",
+         "type": "WORK",
+         "n": 1
+        },
+        {
+         "key": "e_71ffec9307b5",
+         "name": "Un drama en el campo",
+         "type": "WORK",
+         "n": 1
+        },
+        {
+         "key": "e_a4b2be75f45f",
+         "name": "Alberto Blest Gana",
+         "type": "PERSON",
+         "n": 1
+        },
+        {
+         "key": "e_fca570d601fe",
+         "name": "La Voz de Chile",
+         "type": "WORK",
+         "n": 1
+        }
+       ],
+       "distinct": {
+        "WORK": 4,
+        "PERSON": 1
+       },
+       "bridges": null
+      },
+      {
+       "name": "sin exigir las palabras",
+       "title": "Martín Rivas · «publicar» o «aparecer» o «continuar la publicación»",
+       "url": "/explorar?e=e_91b1381b7705&p=p_6dcdad719fe7&p=p_631d2273f11f&p=p_4ff6dba768eb",
+       "total": 7,
+       "minisites": 6,
+       "years": [
+        1861,
+        1862
+       ],
+       "top_entities": [
+        {
+         "key": "e_a4b2be75f45f",
+         "name": "Alberto Blest Gana",
+         "type": "PERSON",
+         "n": 6
+        },
+        {
+         "key": "e_fca570d601fe",
+         "name": "La Voz de Chile",
+         "type": "WORK",
+         "n": 4
+        },
+        {
+         "key": "e_3b69e98178b2",
+         "name": "Mariluán",
+         "type": "WORK",
+         "n": 3
+        },
+        {
+         "key": "e_58bb3f93c501",
+         "name": "La Venganza",
+         "type": "WORK",
+         "n": 3
+        },
+        {
+         "key": "e_71ffec9307b5",
+         "name": "Un drama en el campo",
+         "type": "WORK",
+         "n": 1
+        }
+       ],
+       "distinct": {
+        "WORK": 4,
+        "PERSON": 1
+       },
+       "bridges": null
+      },
+      {
+       "name": "todo lo de estas entidades",
+       "title": "Martín Rivas",
+       "url": "/explorar?e=e_91b1381b7705",
+       "total": 13,
+       "minisites": 8,
+       "years": [
+        1861,
+        1925
+       ],
+       "top_entities": [
+        {
+         "key": "e_a4b2be75f45f",
+         "name": "Alberto Blest Gana",
+         "type": "PERSON",
+         "n": 8
+        },
+        {
+         "key": "e_fca570d601fe",
+         "name": "La Voz de Chile",
+         "type": "WORK",
+         "n": 4
+        },
+        {
+         "key": "e_3b69e98178b2",
+         "name": "Mariluán",
+         "type": "WORK",
+         "n": 3
+        },
+        {
+         "key": "e_58bb3f93c501",
+         "name": "La Venganza",
+         "type": "WORK",
+         "n": 3
+        },
+        {
+         "key": "e_89e71923c13e",
+         "name": "Martín Rivas",
+         "type": "WORK",
+         "n": 2
+        },
+        {
+         "key": "e_71ffec9307b5",
+         "name": "Un drama en el campo",
+         "type": "WORK",
+         "n": 1
+        }
+       ],
+       "distinct": {
+        "WORK": 5,
+        "PERSON": 1
+       },
+       "bridges": null
+      }
+     ],
+     "unresolved": [],
+     "found": 13
+    }
+   ]
+  }
+ ],
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "Martín Rivas"
+  ],
+  "desde": null,
+  "hasta": null,
+  "tipo": "hecho"
+ },
+ "linked": [
+  {
+   "mention": "Martín Rivas",
+   "how": "nombre",
+   "candidates": [
+    {
+     "handle": "E1",
+     "key": "e_91b1381b7705",
+     "name": "Martín Rivas",
+     "type": "WORK",
+     "statements": 13,
+     "minisites": 8,
+     "years": [
+      1861,
+      1925
+     ],
+     "description": "Novela de Alberto Blest Gana, representativa de la literatura chilena, publicada por entregas como folletín."
+    },
+    {
+     "handle": "E2",
+     "key": "e_89e71923c13e",
+     "name": "Martín Rivas",
+     "type": "WORK",
+     "statements": 5,
+     "minisites": 1,
+     "years": [
+      1925,
+      1927
+     ],
+     "description": "Película chilena de 1925, basada en la novela homónima de Blest Gana."
+    },
+    {
+     "handle": "E3",
+     "key": "e_3a4117ca56f3",
+     "name": "Martín Rivas",
+     "type": "WORK",
+     "statements": 1,
+     "minisites": 1,
+     "years": [
+      1973,
+      1973
+     ],
+     "description": "Obra de Alberto Blest Gana adaptada por Gertner, estrenada en 1973."
+    }
+   ]
+  }
+ ],
+ "missing": [],
+ "handles": {
+  "E1": "e_91b1381b7705",
+  "E2": "e_89e71923c13e",
+  "E3": "e_3a4117ca56f3"
+ },
+ "read_rows": 12,
+ "queries": [
+  {
+   "label": "C1",
+   "own_level": 0,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Martín Rivas · «publicar» o «aparecer» o «continuar la publicación» · oraciones con «diario»",
+     "url": "/explorar?e=e_91b1381b7705&p=p_6dcdad719fe7&p=p_631d2273f11f&p=p_4ff6dba768eb&texto=diario",
+     "total": 1,
+     "minisites": 1,
+     "years": [
+      1862,
+      1862
+     ],
+     "top_entities": [
+      {
+       "key": "e_3b69e98178b2",
+       "name": "Mariluán",
+       "type": "WORK",
+       "n": 1
+      },
+      {
+       "key": "e_58bb3f93c501",
+       "name": "La Venganza",
+       "type": "WORK",
+       "n": 1
+      },
+      {
+       "key": "e_71ffec9307b5",
+       "name": "Un drama en el campo",
+       "type": "WORK",
+       "n": 1
+      },
+      {
+       "key": "e_a4b2be75f45f",
+       "name": "Alberto Blest Gana",
+       "type": "PERSON",
+       "n": 1
+      },
+      {
+       "key": "e_fca570d601fe",
+       "name": "La Voz de Chile",
+       "type": "WORK",
+       "n": 1
+      }
+     ],
+     "distinct": {
+      "WORK": 4,
+      "PERSON": 1
+     },
+     "bridges": null
+    },
+    {
+     "name": "sin exigir las palabras",
+     "title": "Martín Rivas · «publicar» o «aparecer» o «continuar la publicación»",
+     "url": "/explorar?e=e_91b1381b7705&p=p_6dcdad719fe7&p=p_631d2273f11f&p=p_4ff6dba768eb",
+     "total": 7,
+     "minisites": 6,
+     "years": [
+      1861,
+      1862
+     ],
+     "top_entities": [
+      {
+       "key": "e_a4b2be75f45f",
+       "name": "Alberto Blest Gana",
+       "type": "PERSON",
+       "n": 6
+      },
+      {
+       "key": "e_fca570d601fe",
+       "name": "La Voz de Chile",
+       "type": "WORK",
+       "n": 4
+      },
+      {
+       "key": "e_3b69e98178b2",
+       "name": "Mariluán",
+       "type": "WORK",
+       "n": 3
+      },
+      {
+       "key": "e_58bb3f93c501",
+       "name": "La Venganza",
+       "type": "WORK",
+       "n": 3
+      },
+      {
+       "key": "e_71ffec9307b5",
+       "name": "Un drama en el campo",
+       "type": "WORK",
+       "n": 1
+      }
+     ],
+     "distinct": {
+      "WORK": 4,
+      "PERSON": 1
+     },
+     "bridges": null
+    },
+    {
+     "name": "todo lo de estas entidades",
+     "title": "Martín Rivas",
+     "url": "/explorar?e=e_91b1381b7705",
+     "total": 13,
+     "minisites": 8,
+     "years": [
+      1861,
+      1925
+     ],
+     "top_entities": [
+      {
+       "key": "e_a4b2be75f45f",
+       "name": "Alberto Blest Gana",
+       "type": "PERSON",
+       "n": 8
+      },
+      {
+       "key": "e_fca570d601fe",
+       "name": "La Voz de Chile",
+       "type": "WORK",
+       "n": 4
+      },
+      {
+       "key": "e_3b69e98178b2",
+       "name": "Mariluán",
+       "type": "WORK",
+       "n": 3
+      },
+      {
+       "key": "e_58bb3f93c501",
+       "name": "La Venganza",
+       "type": "WORK",
+       "n": 3
+      },
+      {
+       "key": "e_89e71923c13e",
+       "name": "Martín Rivas",
+       "type": "WORK",
+       "n": 2
+      },
+      {
+       "key": "e_71ffec9307b5",
+       "name": "Un drama en el campo",
+       "type": "WORK",
+       "n": 1
+      }
+     ],
+     "distinct": {
+      "WORK": 5,
+      "PERSON": 1
+     },
+     "bridges": null
+    }
+   ],
+   "read": 12,
+   "own_rows": 1,
+   "entities": [
+    "e_91b1381b7705"
+   ]
+  }
+ ],
+ "context": "Pregunta: «¿En qué diario se publicó Martín Rivas?»\n\nConsulta 1: Martín Rivas · «publicar» o «aparecer» o «continuar la publicación» · oraciones con «diario».\n[1] publicar {sujeto: Alberto Blest Gana, objeto: La Venganza, objeto: Martín Rivas, objeto: Un drama en el campo, objeto: Mariluán, en: La Voz de Chile}, 1862 — «Literatura de folletín»\nOtras afirmaciones de las mismas entidades, como contexto (11 de 13):\n[2] seguir la publicación {sujeto: «el público», objeto: «la publicación de obras», entre: Martín Rivas, de: Alberto Blest Gana}, s. XIX — «Fenómenos editoriales chilenos, siglo XIX y XX»\n[3] publicar {sujeto: Alberto Blest Gana, objeto: Martín Rivas}, 1861 — «Literatura chilena de formación»\n[4] aparecer {sujeto: Martín Rivas, en: La Voz de Chile}, 1862 — «Alberto Blest Gana (1830-1920)»\n[5] publicar {sujeto: Alberto Blest Gana, objeto: La Venganza, objeto: Martín Rivas, objeto: Mariluán, en: La Voz de Chile}, 1862 ×2 — «Alberto Blest Gana (1830-1920)» · «Realismo en Chile (1848-1909)»\n[6] publicar {sujeto: Alberto Blest Gana, objeto: Martín Rivas}, 1862 — «El Criollismo»\n[7] basar {objeto: Martín Rivas, en: Martín Rivas, de: Alberto Blest Gana}, 1925 — «Cine y literatura en Chile»\n[8] basarse en la novela homónima {sujeto: Martín Rivas, de: Martín Rivas} — «Cine y literatura en Chile»\n[9] escribir {sujeto: Alberto Blest Gana, objeto: Martín Rivas} — «Cine y literatura en Chile»\n[10] ser representativo {sujeto: Martín Rivas, de: «la literatura chilena»} — «Fenómenos editoriales chilenos, siglo XIX y XX»\n[11] considerar {objeto: «la aparición», de: Martín Rivas, atributo: «el punto cronológico de la fijación de la óptica realista de herencia balzaciana»} — «Realismo en Chile (1848-1909)»\n[12] atribuir {objeto: «la predominancia de una representación dual del mundo», a: Martín Rivas} — «Romanticismo en Chile (1840-1890)»",
+ "answer": "Martín Rivas se publicó en el diario La Voz de Chile en 1862 [1][4][5].",
+ "in_graph": true,
+ "check": {
+  "text": "Martín Rivas se publicó en el diario La Voz de Chile en 1862 [1][4][5].",
+  "sentences": [
+   {
+    "text": "Martín Rivas se publicó en el diario La Voz de Chile en 1862 [1][4][5].",
+    "cites": [
+     1,
+     4,
+     5
+    ],
+    "queries": [],
+    "flags": []
+   }
+  ],
+  "cited": [
+   1,
+   4,
+   5
+  ],
+  "queries_cited": [],
+  "dropped": [],
+  "unsupported": 0,
+  "unknown_words": []
+ },
+ "rows": [
+  {
+   "n": 1,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_87835ab3379f"
+   ],
+   "notation": "publicar {sujeto: Alberto Blest Gana, objeto: La Venganza, objeto: Martín Rivas, objeto: Un drama en el campo, objeto: Mariluán, en: La Voz de Chile}, 1862",
+   "sources": [
+    "Literatura de folletín"
+   ],
+   "sentences": [
+    "1862\nAlberto Blest Gana publica en el diario La voz de Chile, sus novelas La venganza, Martín Rivas, Un drama de campo y Mariluán. Al año siguiente publica en ese diario El ideal de un calavera."
+   ],
+   "statement": {
+    "id": "s_87835ab3379f",
+    "tier": "periodo",
+    "predicate": "publicar",
+    "predicate_text": "publica",
+    "canonical": "p_6dcdad719fe7",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_a4b2be75f45f",
+      "as": "Alberto Blest Gana"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_58bb3f93c501",
+      "as": "La venganza"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_91b1381b7705",
+      "as": "Martín Rivas"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_71ffec9307b5",
+      "as": "Un drama de campo"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_3b69e98178b2",
+      "as": "Mariluán"
+     },
+     {
+      "role": "en",
+      "entity": "e_fca570d601fe",
+      "as": "La voz de Chile"
+     }
+    ],
+    "time": {
+     "value": "1862",
+     "kind": "year",
+     "start": "1862-01-01",
+     "end": "1862-12-31",
+     "explicit": true
+    },
+    "stem": "Literatura de folletín",
+    "title": "Literatura de folletín",
+    "part": "cronologia",
+    "unit": 26,
+    "char_start": 712,
+    "char_end": 906,
+    "sentence": "1862\nAlberto Blest Gana publica en el diario La voz de Chile, sus novelas La venganza, Martín Rivas, Un drama de campo y Mariluán. Al año siguiente publica en ese diario El ideal de un calavera.",
+    "level": 0
+   }
+  },
+  {
+   "n": 2,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_4838b97de0fb"
+   ],
+   "notation": "seguir la publicación {sujeto: «el público», objeto: «la publicación de obras», entre: Martín Rivas, de: Alberto Blest Gana}, s. XIX",
+   "sources": [
+    "Fenómenos editoriales chilenos, siglo XIX y XX"
+   ],
+   "sentences": [
+    "A través de ellos, el público siguió con entusiasmo la publicación de obras que hoy son representativas de la literatura chilena, entre ellas Martín Rivas, de Alberto Blest Gana."
+   ],
+   "statement": {
+    "id": "s_4838b97de0fb",
+    "tier": "periodo",
+    "predicate": "seguir la publicación",
+    "predicate_text": "siguió",
+    "canonical": "p_4ff6dba768eb",
+    "args": [
+     {
+      "role": "sujeto",
+      "literal": "el público"
+     },
+     {
+      "role": "objeto",
+      "literal": "la publicación de obras"
+     },
+     {
+      "role": "entre",
+      "entity": "e_91b1381b7705",
+      "as": "Martín Rivas"
+     },
+     {
+      "role": "de",
+      "entity": "e_a4b2be75f45f",
+      "as": "Alberto Blest Gana"
+     }
+    ],
+    "time": {
+     "value": "XIX",
+     "kind": "century",
+     "start": "1800-01-01",
+     "end": "1899-12-31",
+     "explicit": false
+    },
+    "stem": "Fenómenos editoriales chilenos, siglo XIX y XX",
+    "title": "Fenómenos editoriales chilenos, siglo XIX y XX",
+    "part": "presentacion",
+    "unit": 6,
+    "char_start": 1278,
+    "char_end": 1456,
+    "sentence": "A través de ellos, el público siguió con entusiasmo la publicación de obras que hoy son representativas de la literatura chilena, entre ellas Martín Rivas, de Alberto Blest Gana.",
+    "level": 1
+   }
+  },
+  {
+   "n": 3,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_a0fd3f623700"
+   ],
+   "notation": "publicar {sujeto: Alberto Blest Gana, objeto: Martín Rivas}, 1861",
+   "sources": [
+    "Literatura chilena de formación"
+   ],
+   "sentences": [
+    "1861\nAlberto Blest Gana publica Martín Rivas, una de las más importantes novelas de la literatura chilena."
+   ],
+   "statement": {
+    "id": "s_a0fd3f623700",
+    "tier": "periodo",
+    "predicate": "publicar",
+    "predicate_text": "publica",
+    "canonical": "p_6dcdad719fe7",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_a4b2be75f45f",
+      "as": "Alberto Blest Gana"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_91b1381b7705",
+      "as": "Martín Rivas"
+     }
+    ],
+    "time": {
+     "value": "1861",
+     "kind": "year",
+     "start": "1861-01-01",
+     "end": "1861-12-31",
+     "explicit": true
+    },
+    "stem": "Literatura chilena de formación",
+    "title": "Literatura chilena de formación",
+    "part": "cronologia",
+    "unit": 16,
+    "char_start": 0,
+    "char_end": 106,
+    "sentence": "1861\nAlberto Blest Gana publica Martín Rivas, una de las más importantes novelas de la literatura chilena.",
+    "level": 1
+   }
+  },
+  {
+   "n": 4,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_04d02e2b67af"
+   ],
+   "notation": "aparecer {sujeto: Martín Rivas, en: La Voz de Chile}, 1862",
+   "sources": [
+    "Alberto Blest Gana (1830-1920)"
+   ],
+   "sentences": [
+    "Sin embargo, al año siguiente, el autor continuó con la publicación de folletines: en La Voz de Chile (1862-1864) aparecieron La Venganza (1862), Mariluán (1862), Martín Rivas (1862) y El ideal de un calavera (1863)."
+   ],
+   "statement": {
+    "id": "s_04d02e2b67af",
+    "tier": "periodo",
+    "predicate": "aparecer",
+    "predicate_text": "aparecieron",
+    "canonical": "p_631d2273f11f",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_91b1381b7705",
+      "as": "Martín Rivas"
+     },
+     {
+      "role": "en",
+      "entity": "e_fca570d601fe",
+      "as": "La Voz de Chile"
+     }
+    ],
+    "time": {
+     "value": "1862",
+     "kind": "year",
+     "start": "1862-01-01",
+     "end": "1862-12-31",
+     "explicit": true
+    },
+    "stem": "Alberto Blest Gana (1830-1920)",
+    "title": "Alberto Blest Gana (1830-1920)",
+    "part": "presentacion",
+    "unit": 15,
+    "char_start": 3076,
+    "char_end": 3292,
+    "sentence": "Sin embargo, al año siguiente, el autor continuó con la publicación de folletines: en La Voz de Chile (1862-1864) aparecieron La Venganza (1862), Mariluán (1862), Martín Rivas (1862) y El ideal de un calavera (1863).",
+    "level": 1
+   }
+  },
+  {
+   "n": 5,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_8e32a3fab4e5",
+    "s_50362408239c"
+   ],
+   "notation": "publicar {sujeto: Alberto Blest Gana, objeto: La Venganza, objeto: Martín Rivas, objeto: Mariluán, en: La Voz de Chile}, 1862",
+   "sources": [
+    "Alberto Blest Gana (1830-1920)",
+    "Realismo en Chile (1848-1909)"
+   ],
+   "sentences": [
+    "1862\nAlberto Blest Gana publica La Venganza, Martín Rivas y Mariluán en La Voz de Chile.",
+    "1862\nAlberto Blest Gana publica La Venganza, Martín Rivas y Mariluán en La Voz de Chile."
+   ],
+   "statement": {
+    "id": "s_8e32a3fab4e5",
+    "tier": "periodo",
+    "predicate": "publicar",
+    "predicate_text": "publica",
+    "canonical": "p_6dcdad719fe7",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_a4b2be75f45f",
+      "as": "Alberto Blest Gana"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_58bb3f93c501",
+      "as": "La Venganza"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_91b1381b7705",
+      "as": "Martín Rivas"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_3b69e98178b2",
+      "as": "Mariluán"
+     },
+     {
+      "role": "en",
+      "entity": "e_fca570d601fe",
+      "as": "La Voz de Chile"
+     }
+    ],
+    "time": {
+     "value": "1862",
+     "kind": "year",
+     "start": "1862-01-01",
+     "end": "1862-12-31",
+     "explicit": true
+    },
+    "stem": "Alberto Blest Gana (1830-1920)",
+    "title": "Alberto Blest Gana (1830-1920)",
+    "part": "cronologia",
+    "unit": 44,
+    "char_start": 1520,
+    "char_end": 1608,
+    "sentence": "1862\nAlberto Blest Gana publica La Venganza, Martín Rivas y Mariluán en La Voz de Chile.",
+    "level": 1
+   }
+  },
+  {
+   "n": 6,
+   "query": 0,
+   "level": 1,
+   "own": false,
+   "ids": [
+    "s_31a5cf6499e7"
+   ],
+   "notation": "publicar {sujeto: Alberto Blest Gana, objeto: Martín Rivas}, 1862",
+   "sources": [
+    "El Criollismo"
+   ],
+   "sentences": [
+    "1862\nAlberto Blest Gana publica su obra maestra Martín Rivas. Aparecen en la prensa además, las novelas cortas Mariluán; Un drama en el campo y La venganza, que introducen con fuerza el tema rural en su novelística"
+   ],
+   "statement": {
+    "id": "s_31a5cf6499e7",
+    "tier": "periodo",
+    "predicate": "publicar",
+    "predicate_text": "publica",
+    "canonical": "p_6dcdad719fe7",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_a4b2be75f45f",
+      "as": "Alberto Blest Gana"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_91b1381b7705",
+      "as": "Martín Rivas"
+     }
+    ],
+    "time": {
+     "value": "1862",
+     "kind": "year",
+     "start": "1862-01-01",
+     "end": "1862-12-31",
+     "explicit": true
+    },
+    "stem": "El Criollismo",
+    "title": "El Criollismo",
+    "part": "cronologia",
+    "unit": 13,
+    "char_start": 0,
+    "char_end": 214,
+    "sentence": "1862\nAlberto Blest Gana publica su obra maestra Martín Rivas. Aparecen en la prensa además, las novelas cortas Mariluán; Un drama en el campo y La venganza, que introducen con fuerza el tema rural en su novelística",
+    "level": 1
+   }
+  },
+  {
+   "n": 7,
+   "query": 0,
+   "level": 2,
+   "own": false,
+   "ids": [
+    "s_421e832cc9d3"
+   ],
+   "notation": "basar {objeto: Martín Rivas, en: Martín Rivas, de: Alberto Blest Gana}, 1925",
+   "sources": [
+    "Cine y literatura en Chile"
+   ],
+   "sentences": [
+    "1925\nSe estrena el filme Martín Rivas, basada en la novela homónima de Alberto Blest Gana"
+   ],
+   "statement": {
+    "id": "s_421e832cc9d3",
+    "tier": "periodo",
+    "predicate": "basar",
+    "predicate_text": "basada",
+    "canonical": "p_3f670e53dfa2",
+    "args": [
+     {
+      "role": "objeto",
+      "entity": "e_89e71923c13e",
+      "as": "Martín Rivas"
+     },
+     {
+      "role": "en",
+      "entity": "e_91b1381b7705",
+      "as": "Martín Rivas"
+     },
+     {
+      "role": "de",
+      "entity": "e_a4b2be75f45f",
+      "as": "Alberto Blest Gana"
+     }
+    ],
+    "time": {
+     "value": "1925",
+     "kind": "year",
+     "start": "1925-01-01",
+     "end": "1925-12-31",
+     "explicit": false
+    },
+    "stem": "Cine y literatura en Chile",
+    "title": "Cine y literatura en Chile",
+    "part": "cronologia",
+    "unit": 19,
+    "char_start": 250,
+    "char_end": 339,
+    "sentence": "1925\nSe estrena el filme Martín Rivas, basada en la novela homónima de Alberto Blest Gana",
+    "level": 2
+   }
+  },
+  {
+   "n": 8,
+   "query": 0,
+   "level": 2,
+   "own": false,
+   "ids": [
+    "s_252098d06549"
+   ],
+   "notation": "basarse en la novela homónima {sujeto: Martín Rivas, de: Martín Rivas}",
+   "sources": [
+    "Cine y literatura en Chile"
+   ],
+   "sentences": [
+    "Es así como, a pesar que, las primeras películas nacionales fueron tomas de la vida cotidiana, hacia fines de la década de 1920, se rodaron películas como Manuel Rodríguez, estrenada en 1920, cuyo argumento fue una adaptación de la novela de Alberto Blest Gana, Durante la reconquista, y Martín Rivas (1925), basada en la novela homónima del mismo autor."
+   ],
+   "statement": {
+    "id": "s_252098d06549",
+    "tier": "sinfecha",
+    "predicate": "basarse en la novela homónima",
+    "predicate_text": "basada en la novela homónima",
+    "canonical": "p_a27d042fe912",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_89e71923c13e",
+      "as": "Martín Rivas"
+     },
+     {
+      "role": "de",
+      "entity": "e_91b1381b7705",
+      "as": "Martín Rivas"
+     }
+    ],
+    "time": {
+     "value": null,
+     "kind": "unknown",
+     "start": null,
+     "end": null,
+     "explicit": false
+    },
+    "stem": "Cine y literatura en Chile",
+    "title": "Cine y literatura en Chile",
+    "part": "presentacion",
+    "unit": 2,
+    "char_start": 279,
+    "char_end": 633,
+    "sentence": "Es así como, a pesar que, las primeras películas nacionales fueron tomas de la vida cotidiana, hacia fines de la década de 1920, se rodaron películas como Manuel Rodríguez, estrenada en 1920, cuyo argumento fue una adaptación de la novela de Alberto Blest Gana, Durante la reconquista, y Martín Rivas (1925), basada en la novela homónima del mismo autor.",
+    "level": 2
+   }
+  },
+  {
+   "n": 9,
+   "query": 0,
+   "level": 2,
+   "own": false,
+   "ids": [
+    "s_bda64cd4abbd"
+   ],
+   "notation": "escribir {sujeto: Alberto Blest Gana, objeto: Martín Rivas}",
+   "sources": [
+    "Cine y literatura en Chile"
+   ],
+   "sentences": [
+    "Es así como, a pesar que, las primeras películas nacionales fueron tomas de la vida cotidiana, hacia fines de la década de 1920, se rodaron películas como Manuel Rodríguez, estrenada en 1920, cuyo argumento fue una adaptación de la novela de Alberto Blest Gana, Durante la reconquista, y Martín Rivas (1925), basada en la novela homónima del mismo autor."
+   ],
+   "statement": {
+    "id": "s_bda64cd4abbd",
+    "tier": "sinfecha",
+    "predicate": "escribir",
+    "predicate_text": "la novela homónima del mismo autor",
+    "canonical": "p_6aaf02f17df8",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_a4b2be75f45f",
+      "as": "Alberto Blest Gana"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_91b1381b7705",
+      "as": "Martín Rivas"
+     }
+    ],
+    "time": {
+     "value": null,
+     "kind": "unknown",
+     "start": null,
+     "end": null,
+     "explicit": false
+    },
+    "stem": "Cine y literatura en Chile",
+    "title": "Cine y literatura en Chile",
+    "part": "presentacion",
+    "unit": 2,
+    "char_start": 279,
+    "char_end": 633,
+    "sentence": "Es así como, a pesar que, las primeras películas nacionales fueron tomas de la vida cotidiana, hacia fines de la década de 1920, se rodaron películas como Manuel Rodríguez, estrenada en 1920, cuyo argumento fue una adaptación de la novela de Alberto Blest Gana, Durante la reconquista, y Martín Rivas (1925), basada en la novela homónima del mismo autor.",
+    "level": 2
+   }
+  },
+  {
+   "n": 10,
+   "query": 0,
+   "level": 2,
+   "own": false,
+   "ids": [
+    "s_a690f03748d0"
+   ],
+   "notation": "ser representativo {sujeto: Martín Rivas, de: «la literatura chilena»}",
+   "sources": [
+    "Fenómenos editoriales chilenos, siglo XIX y XX"
+   ],
+   "sentences": [
+    "A través de ellos, el público siguió con entusiasmo la publicación de obras que hoy son representativas de la literatura chilena, entre ellas Martín Rivas, de Alberto Blest Gana."
+   ],
+   "statement": {
+    "id": "s_a690f03748d0",
+    "tier": "sinfecha",
+    "predicate": "ser representativo",
+    "predicate_text": "son representativas",
+    "canonical": "p_7a87257e713e",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_91b1381b7705",
+      "as": "Martín Rivas"
+     },
+     {
+      "role": "de",
+      "literal": "la literatura chilena"
+     }
+    ],
+    "time": {
+     "value": null,
+     "kind": "unknown",
+     "start": null,
+     "end": null,
+     "explicit": false
+    },
+    "stem": "Fenómenos editoriales chilenos, siglo XIX y XX",
+    "title": "Fenómenos editoriales chilenos, siglo XIX y XX",
+    "part": "presentacion",
+    "unit": 6,
+    "char_start": 1278,
+    "char_end": 1456,
+    "sentence": "A través de ellos, el público siguió con entusiasmo la publicación de obras que hoy son representativas de la literatura chilena, entre ellas Martín Rivas, de Alberto Blest Gana.",
+    "level": 2
+   }
+  },
+  {
+   "n": 11,
+   "query": 0,
+   "level": 2,
+   "own": false,
+   "ids": [
+    "s_6910ee5e1096"
+   ],
+   "notation": "considerar {objeto: «la aparición», de: Martín Rivas, atributo: «el punto cronológico de la fijación de la óptica realista de herencia balzaciana»}",
+   "sources": [
+    "Realismo en Chile (1848-1909)"
+   ],
+   "sentences": [
+    "Se ha considerado la aparición de Martín Rivas (1862) de Alberto Blest Gana (1830-1920) como \"el punto cronológico de la fijación de la óptica realista de herencia balzaciana\", hito que daba cuenta de la transición del autor desde su \"formación romántica\" hacia \"la observación directa de la naturaleza y de los incidentes verosímiles de la existencia\", (Varela Jácome, Benito. \"Evolución de la novela Hispanoamericana en el XIX\". En Íñigo-Madrigal, Luis. Historia de la literatura hispanoamericana. Volumen II. Madrid: Cátedra, 2008, p. 108)."
+   ],
+   "statement": {
+    "id": "s_6910ee5e1096",
+    "tier": "sinfecha",
+    "predicate": "considerar",
+    "predicate_text": "Se ha considerado",
+    "canonical": "p_be08e92bb40b",
+    "args": [
+     {
+      "role": "objeto",
+      "literal": "la aparición"
+     },
+     {
+      "role": "de",
+      "entity": "e_91b1381b7705",
+      "as": "Martín Rivas"
+     },
+     {
+      "role": "atributo",
+      "literal": "el punto cronológico de la fijación de la óptica realista de herencia balzaciana"
+     }
+    ],
+    "time": {
+     "value": null,
+     "kind": "unknown",
+     "start": null,
+     "end": null,
+     "explicit": false
+    },
+    "stem": "Realismo en Chile (1848-1909)",
+    "title": "Realismo en Chile (1848-1909)",
+    "part": "presentacion",
+    "unit": 3,
+    "char_start": 728,
+    "char_end": 1271,
+    "sentence": "Se ha considerado la aparición de Martín Rivas (1862) de Alberto Blest Gana (1830-1920) como \"el punto cronológico de la fijación de la óptica realista de herencia balzaciana\", hito que daba cuenta de la transición del autor desde su \"formación romántica\" hacia \"la observación directa de la naturaleza y de los incidentes verosímiles de la existencia\", (Varela Jácome, Benito. \"Evolución de la novela Hispanoamericana en el XIX\". En Íñigo-Madrigal, Luis. Historia de la literatura hispanoamericana. Volumen II. Madrid: Cátedra, 2008, p. 108).",
+    "level": 2
+   }
+  },
+  {
+   "n": 12,
+   "query": 0,
+   "level": 2,
+   "own": false,
+   "ids": [
+    "s_01cd84fb36da"
+   ],
+   "notation": "atribuir {objeto: «la predominancia de una representación dual del mundo», a: Martín Rivas}",
+   "sources": [
+    "Romanticismo en Chile (1840-1890)"
+   ],
+   "sentences": [
+    "En el género de la novela, además, se ha observado la predominancia de una representación dual del mundo, por medio de personajes virtuosos y otros que eran representantes de valores regresivos, aspecto que se ha atribuido, por ejemplo, a Martín Rivas de Alberto Blest Gana (1830-1920)."
+   ],
+   "statement": {
+    "id": "s_01cd84fb36da",
+    "tier": "sinfecha",
+    "predicate": "atribuir",
+    "predicate_text": "se ha atribuido",
+    "canonical": "p_d18aa209d6e4",
+    "args": [
+     {
+      "role": "objeto",
+      "literal": "la predominancia de una representación dual del mundo"
+     },
+     {
+      "role": "a",
+      "entity": "e_91b1381b7705",
+      "as": "Martín Rivas"
+     }
+    ],
+    "time": {
+     "value": null,
+     "kind": "unknown",
+     "start": null,
+     "end": null,
+     "explicit": false
+    },
+    "stem": "Romanticismo en Chile (1840-1890)",
+    "title": "Romanticismo en Chile (1840-1890)",
+    "part": "presentacion",
+    "unit": 14,
+    "char_start": 4929,
+    "char_end": 5215,
+    "sentence": "En el género de la novela, además, se ha observado la predominancia de una representación dual del mundo, por medio de personajes virtuosos y otros que eran representantes de valores regresivos, aspecto que se ha atribuido, por ejemplo, a Martín Rivas de Alberto Blest Gana (1830-1920).",
+    "level": 2
+   }
+  }
+ ],
+ "seconds": 2.19,
+ "cost": 0.00021319343999999998,
+ "id": "hecho-4",
+ "kind": "hecho"
+}

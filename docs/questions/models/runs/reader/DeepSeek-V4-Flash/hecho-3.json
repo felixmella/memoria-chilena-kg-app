@@ -1,0 +1,15 @@
+{
+ "id": "hecho-3",
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "Martín Rivas"
+  ],
+  "desde": null,
+  "hasta": null,
+  "tipo": "hecho"
+ },
+ "seconds": 0.92,
+ "cost": 3.6774000000000004e-05,
+ "calls": 1
+}

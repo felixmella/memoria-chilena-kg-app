@@ -1,0 +1,31 @@
+{
+ "id": "agr-1",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "El grafo registra que 62 personas participaron en afirmaciones relacionadas con recibir, otorgar, ganar, reconocer, galardonar o distinguir el Premio Nacional de Literatura [C1].",
+ "sentences": [
+  {
+   "text": "El grafo registra que 62 personas participaron en afirmaciones relacionadas con recibir, otorgar, ganar, reconocer, galardonar o distinguir el Premio Nacional de Literatura [C1].",
+   "cites": [],
+   "queries": [
+    "C1"
+   ],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 120,
+  "cited": 0,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 1.24,
+ "cost": 0.0006506899999999999,
+ "calls": 1,
+ "tokens_in": 7041,
+ "tokens_out": 50,
+ "reasoning": 0
+}

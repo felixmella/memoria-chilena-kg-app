@@ -1,0 +1,54 @@
+{
+ "id": "causa-1",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "La Guerra Civil de 1891 estalló por un conflicto entre los poderes ejecutivo y legislativo [3][4], que derivó en una pugna constante [4]. El acta de deposición desencadenó el conflicto [1], y la defensa de las prerrogativas presidenciales, junto a otros factores políticos y económicos, lo desencadenaron [9]. Estalló durante el gobierno de José Manuel Balmaceda [5], tras la sublevación de la Armada [7], y el gobierno de Balmaceda derivó en la guerra [10].",
+ "sentences": [
+  {
+   "text": "La Guerra Civil de 1891 estalló por un conflicto entre los poderes ejecutivo y legislativo [3][4], que derivó en una pugna constante [4].",
+   "cites": [
+    3,
+    4,
+    4
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "El acta de deposición desencadenó el conflicto [1], y la defensa de las prerrogativas presidenciales, junto a otros factores políticos y económicos, lo desencadenaron [9].",
+   "cites": [
+    1,
+    9
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Estalló durante el gobierno de José Manuel Balmaceda [5], tras la sublevación de la Armada [7], y el gobierno de Balmaceda derivó en la guerra [10].",
+   "cites": [
+    5,
+    7,
+    10
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 41,
+  "cited": 7,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [
+  "desencadenaron"
+ ],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 1.57,
+ "cost": 0.00032067,
+ "calls": 1,
+ "tokens_in": 3263,
+ "tokens_out": 150,
+ "reasoning": 0
+}

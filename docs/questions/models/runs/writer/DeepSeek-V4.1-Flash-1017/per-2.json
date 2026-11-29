@@ -1,0 +1,167 @@
+{
+ "id": "per-2",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "En la década de 1920 se fundaron o publicaron varias revistas. La revista Claridad fue fundada por Alberto Rojas Jiménez, Raúl Silva Castro y Rafael Yépez en octubre de 1920 [3] y publicada el 13 de noviembre de 1920 [4]. Chile Magazine se fundó en 1921 [12], y Nuevos Rumbos fue fundada por Carlos Sepúlveda Leyton desde 1921 [14]. Los Sports se fundó en 1923 [23] y se publicó en Santiago ese año [26]. La revista Nguillatun fue publicada por Neftalí Agrella y Pablo Garrido en Valparaíso en diciembre de 1924 [27]. Dínamo se publicó en Concepción en 1925 [28][35]. El grupo Ariel publicó Ariel en Santiago en junio de 1925 [30][31], y Rosamel del Valle, Juan Florit, Gerardo Moraga Bustamante y Homero Arce la fundaron en 1925 [38]. Alí Baba se publicó en julio de 1925 [32]. Match fue fundada por Enrique Bunster Tagle entre 1925 y 1929 [39] y en 1928 [57]. La revista Germinal fue fundada por Roque Esteban Scarpa en 1926 [45]. Andarivel se publicó en mayo de 1927 [47][53]. La revista Letras fue creada por «el comité editorial» en 1928 [58]. Acronal fue fundada por Pablo Garrido y Atilio Macchiavello Varas en Antofagasta entre 1928 y 1929 [62]. La revista Gong fue fundada por Oreste Plath en Valparaíso en agosto de 1929 [65] y con Jacobo Danke en 1929 [67]. La Revista de Educación fue creada por Tomás Lago en 1928 [60] y fundada en 1929 [70]. La Revista Musical fue creada por los Centros de Alumnos del Conservatorio Nacional de Música en 1929 [69]. El grafo registra 74 afirmaciones de 36 minisitios sobre este tema [C1].",
+ "sentences": [
+  {
+   "text": "En la década de 1920 se fundaron o publicaron varias revistas.",
+   "cites": [],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "La revista Claridad fue fundada por Alberto Rojas Jiménez, Raúl Silva Castro y Rafael Yépez en octubre de 1920 [3] y publicada el 13 de noviembre de 1920 [4].",
+   "cites": [
+    3,
+    4
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Chile Magazine se fundó en 1921 [12], y Nuevos Rumbos fue fundada por Carlos Sepúlveda Leyton desde 1921 [14].",
+   "cites": [
+    12,
+    14
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Los Sports se fundó en 1923 [23] y se publicó en Santiago ese año [26].",
+   "cites": [
+    23,
+    26
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "La revista Nguillatun fue publicada por Neftalí Agrella y Pablo Garrido en Valparaíso en diciembre de 1924 [27].",
+   "cites": [
+    27
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Dínamo se publicó en Concepción en 1925 [28][35].",
+   "cites": [
+    28,
+    35
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "El grupo Ariel publicó Ariel en Santiago en junio de 1925 [30][31], y Rosamel del Valle, Juan Florit, Gerardo Moraga Bustamante y Homero Arce la fundaron en 1925 [38].",
+   "cites": [
+    30,
+    31,
+    38
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Alí Baba se publicó en julio de 1925 [32].",
+   "cites": [
+    32
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Match fue fundada por Enrique Bunster Tagle entre 1925 y 1929 [39] y en 1928 [57].",
+   "cites": [
+    39,
+    57
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "La revista Germinal fue fundada por Roque Esteban Scarpa en 1926 [45].",
+   "cites": [
+    45
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Andarivel se publicó en mayo de 1927 [47][53].",
+   "cites": [
+    47,
+    53
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "La revista Letras fue creada por «el comité editorial» en 1928 [58].",
+   "cites": [
+    58
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Acronal fue fundada por Pablo Garrido y Atilio Macchiavello Varas en Antofagasta entre 1928 y 1929 [62].",
+   "cites": [
+    62
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "La revista Gong fue fundada por Oreste Plath en Valparaíso en agosto de 1929 [65] y con Jacobo Danke en 1929 [67].",
+   "cites": [
+    65,
+    67
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "La Revista de Educación fue creada por Tomás Lago en 1928 [60] y fundada en 1929 [70].",
+   "cites": [
+    60,
+    70
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "La Revista Musical fue creada por los Centros de Alumnos del Conservatorio Nacional de Música en 1929 [69].",
+   "cites": [
+    69
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "El grafo registra 74 afirmaciones de 36 minisitios sobre este tema [C1].",
+   "cites": [],
+   "queries": [
+    "C1"
+   ],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 72,
+  "cited": 25,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 2.95,
+ "cost": 0.0005192745600000001,
+ "calls": 1,
+ "tokens_in": 4789,
+ "tokens_out": 501,
+ "reasoning": 0
+}

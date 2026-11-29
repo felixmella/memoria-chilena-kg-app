@@ -1,0 +1,90 @@
+{
+ "id": "per-1",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "En 1891 estalló la Guerra Civil de Chile [90][92][94]. El conflicto comenzó cuando la Armada se sublevó contra el presidente José Manuel Balmaceda [6][8][10]. Balmaceda clausuró el Congreso Nacional en febrero [17][18]. Tras las derrotas en las batallas de Concón y Placilla [42][43], Balmaceda renunció, delegó el mando en Manuel Baquedano y se asiló en la legación argentina [44][45][48][50]. Finalmente, se suicidó en septiembre [62][63][64]. Jorge Montt asumió la presidencia [58][65][113] y se dictó la Ley de Comuna Autónoma [76][77][89].",
+ "sentences": [
+  {
+   "text": "En 1891 estalló la Guerra Civil de Chile [90][92][94].",
+   "cites": [
+    90,
+    92,
+    94
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "El conflicto comenzó cuando la Armada se sublevó contra el presidente José Manuel Balmaceda [6][8][10].",
+   "cites": [
+    6,
+    8,
+    10
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Balmaceda clausuró el Congreso Nacional en febrero [17][18].",
+   "cites": [
+    17,
+    18
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Tras las derrotas en las batallas de Concón y Placilla [42][43], Balmaceda renunció, delegó el mando en Manuel Baquedano y se asiló en la legación argentina [44][45][48][50].",
+   "cites": [
+    42,
+    43,
+    44,
+    45,
+    48,
+    50
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Finalmente, se suicidó en septiembre [62][63][64].",
+   "cites": [
+    62,
+    63,
+    64
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Jorge Montt asumió la presidencia [58][65][113] y se dictó la Ley de Comuna Autónoma [76][77][89].",
+   "cites": [
+    58,
+    65,
+    113,
+    76,
+    77,
+    89
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 120,
+  "cited": 23,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [
+  "delego"
+ ],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 2.69,
+ "cost": 0.00085845239987712,
+ "calls": 1,
+ "tokens_in": 7790,
+ "tokens_out": 208,
+ "reasoning": 0
+}

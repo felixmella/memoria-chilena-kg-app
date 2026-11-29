@@ -1,0 +1,116 @@
+{
+ "id": "per-1",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "En 1891 estalló la Guerra Civil de 1891 [90][92][94]. El 1 de enero, el Congreso Nacional declaró la destitución del Presidente de la República [2], y el 7 de enero la Armada se sublevó contra José Manuel Balmaceda, dando comienzo a la guerra [6][8][10]. Balmaceda clausuró el Congreso Nacional el 11 de febrero [17][18]. Ocurrieron la batalla de Concón el 22 de agosto [42], la batalla de Placilla el 28 de agosto [43] y la masacre de Lo Cañas el 20 de agosto [39]. Tras perder en Placilla, Balmaceda reconoció su derrota, dimitió y se asiló en la Legación Argentina el 29 de agosto [44][47][48][49][51]. La Junta de Gobierno de Iquique asumió el control del país el 31 de agosto [55] y Jorge Montt fue nombrado presidente de la República [65][78][113]. Balmaceda se suicidó el 19 de septiembre en la Legación Argentina [62][63][64]. Además se dictó la Ley de Comuna Autónoma [76][89][96] y se fundó la Unión de Tipógrafos, primera asociación anarquista de Chile [91][112]. El grafo registra 407 afirmaciones de 84 minisitios para ese año [C1].",
+ "sentences": [
+  {
+   "text": "En 1891 estalló la Guerra Civil de 1891 [90][92][94].",
+   "cites": [
+    90,
+    92,
+    94
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "El 1 de enero, el Congreso Nacional declaró la destitución del Presidente de la República [2], y el 7 de enero la Armada se sublevó contra José Manuel Balmaceda, dando comienzo a la guerra [6][8][10].",
+   "cites": [
+    2,
+    6,
+    8,
+    10
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Balmaceda clausuró el Congreso Nacional el 11 de febrero [17][18].",
+   "cites": [
+    17,
+    18
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Ocurrieron la batalla de Concón el 22 de agosto [42], la batalla de Placilla el 28 de agosto [43] y la masacre de Lo Cañas el 20 de agosto [39].",
+   "cites": [
+    42,
+    43,
+    39
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Tras perder en Placilla, Balmaceda reconoció su derrota, dimitió y se asiló en la Legación Argentina el 29 de agosto [44][47][48][49][51].",
+   "cites": [
+    44,
+    47,
+    48,
+    49,
+    51
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "La Junta de Gobierno de Iquique asumió el control del país el 31 de agosto [55] y Jorge Montt fue nombrado presidente de la República [65][78][113].",
+   "cites": [
+    55,
+    65,
+    78,
+    113
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Balmaceda se suicidó el 19 de septiembre en la Legación Argentina [62][63][64].",
+   "cites": [
+    62,
+    63,
+    64
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Además se dictó la Ley de Comuna Autónoma [76][89][96] y se fundó la Unión de Tipógrafos, primera asociación anarquista de Chile [91][112].",
+   "cites": [
+    76,
+    89,
+    96,
+    91,
+    112
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "El grafo registra 407 afirmaciones de 84 minisitios para ese año [C1].",
+   "cites": [],
+   "queries": [
+    "C1"
+   ],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 120,
+  "cited": 29,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 9.75,
+ "cost": 0.00414694500192,
+ "calls": 1,
+ "tokens_in": 7114,
+ "tokens_out": 341,
+ "reasoning": 0
+}

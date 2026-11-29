@@ -1,0 +1,65 @@
+{
+ "id": "salto-1",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "El autor de Martín Rivas, Alberto Blest Gana, escribió también obras como La Venganza, Mariluán y Un drama en el campo, publicadas en La Voz de Chile en 1862 [2][4]. Otras novelas suyas son Engaños y desengaños y Los desposados (1855) [16][17][18], El primer amor y La Fascinación (1858) [19][20][22], Juan de Aria (1858) [21], El ideal de un calavera (1863) [26], La Flor de la Higuera (1864) [27], Durante la Reconquista (1897) [29], Los transplantados (1904) [30][31], El loco Estero (1909) [32] y Gladys Fairfield (1912) [33]. También escribió poemas en 1853 [15] y la obra de viajes De Nueva York al Niágara (1867) [28].",
+ "sentences": [
+  {
+   "text": "El autor de Martín Rivas, Alberto Blest Gana, escribió también obras como La Venganza, Mariluán y Un drama en el campo, publicadas en La Voz de Chile en 1862 [2][4].",
+   "cites": [
+    2,
+    4
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Otras novelas suyas son Engaños y desengaños y Los desposados (1855) [16][17][18], El primer amor y La Fascinación (1858) [19][20][22], Juan de Aria (1858) [21], El ideal de un calavera (1863) [26], La Flor de la Higuera (1864) [27], Durante la Reconquista (1897) [29], Los transplantados (1904) [30][31], El loco Estero (1909) [32] y Gladys Fairfield (1912) [33].",
+   "cites": [
+    16,
+    17,
+    18,
+    19,
+    20,
+    22,
+    21,
+    26,
+    27,
+    29,
+    30,
+    31,
+    32,
+    33
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "También escribió poemas en 1853 [15] y la obra de viajes De Nueva York al Niágara (1867) [28].",
+   "cites": [
+    15,
+    28
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 64,
+  "cited": 18,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": {
+  "first": "Alberto Blest Gana, autor de Martín Rivas, escribió otras obras como Engaños y desengaños [16][18], Los desposados [17][18], El primer amor [19][22], La Fascinación [20][22], Juan de Aria [21], Un drama en el campo [24], De los trabajos literarios en Chile [25], El ideal de un calavera [26], La Flor de la Higuera [27], De Nueva York al Niágara [28], Durante la Reconquista [29][34], Los transplantados [30][31], El loco Estero [32] y Gladys Fairfield [33]. También publicó Mariluán y La Venganza en La Voz de Chile [2][4].",
+  "unknown": []
+ },
+ "failed": null,
+ "seconds": 3.8,
+ "cost": 0.0006349319999999999,
+ "calls": 2,
+ "tokens_in": 10098,
+ "tokens_out": 424,
+ "reasoning": 0
+}

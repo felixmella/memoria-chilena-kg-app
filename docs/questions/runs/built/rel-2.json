@@ -1,0 +1,400 @@
+{
+ "id": "rel-2",
+ "espera": "si",
+ "answer": {
+  "id": "a_95b1e93488da",
+  "graph": "corpus-final",
+  "question": "¿Qué tuvo que ver Pablo Neruda con el Winnipeg?",
+  "asked_at": "2026-11-29T23:04:35+00:00",
+  "kind": "modelo",
+  "inGraph": true,
+  "text": "Pablo Neruda embarcó a un grupo de refugiados a bordo del Winnipeg en 1939 [1][2]. Gracias a su intervención, también pudieron embarcarse en ese barco, rumbo a Chile, Mauricio Amster y su esposa, ese mismo año [3].",
+  "sentences": [
+   {
+    "text": "Pablo Neruda embarcó a un grupo de refugiados a bordo del Winnipeg en 1939 [1][2].",
+    "cites": [
+     1,
+     2
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "Gracias a su intervención, también pudieron embarcarse en ese barco, rumbo a Chile, Mauricio Amster y su esposa, ese mismo año [3].",
+    "cites": [
+     3
+    ],
+    "queries": [],
+    "flags": []
+   }
+  ],
+  "rows": [
+   {
+    "n": 1,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_9a1e2f87f8f8",
+      "tier": "periodo",
+      "predicate": "embarcar",
+      "predicate_text": "Neruda embarca a un grupo de refugiados a bordo del Winnipeg",
+      "canonical": "p_cb1982d30639",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "objeto",
+        "literal": "un grupo de refugiados"
+       },
+       {
+        "role": "a bordo de",
+        "entity": "e_405a55357e1e",
+        "as": "Winnipeg"
+       }
+      ],
+      "time": {
+       "value": "1939",
+       "kind": "year",
+       "start": "1939-01-01",
+       "end": "1939-12-31",
+       "explicit": true
+      },
+      "stem": "Pablo Neruda (1904-1973)",
+      "title": "Pablo Neruda (1904-1973)",
+      "part": "cronologia",
+      "unit": 63,
+      "char_start": 9421,
+      "char_end": 10141,
+      "sentence": "1939\nEs nombrado cónsul para la emigración española, con sede en París. De abril a julio realiza las gestiones a favor de los refugiados españoles. Viaja a Francia con escala en Montevideo, donde asiste como delegado de la Alianza de Intelectuales de Chile al Congreso Internacional de las Democracias. Como encargado de le emigración española, Neruda embarca a un grupo de refugiados a bordo del Winnipeg, nave que llega a Chile a fines de ese año. En mayo, la editorial Nascimento publica Las furias y las penas. Se publica la versión rusa de España en el corazón. En Montevideo, AIAPE publica Neruda entre nosotros. Aparecen en París Trois poemes y Chile os acoge, texto dirigido por Neruda a los refugiados españoles"
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_7715cf7f4bd1",
+      "tier": "periodo",
+      "predicate": "embarcar",
+      "predicate_text": "logra embarcar a bordo del Winnipeg",
+      "canonical": "p_3ce867c1d2a0",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "en",
+        "entity": "e_405a55357e1e",
+        "as": "Winnipeg"
+       }
+      ],
+      "time": {
+       "value": "1939",
+       "kind": "year",
+       "start": "1939-01-01",
+       "end": "1939-12-31",
+       "explicit": false
+      },
+      "stem": "Pablo Neruda y la política",
+      "title": "Pablo Neruda y la política",
+      "part": "cronologia",
+      "unit": 17,
+      "char_start": 589,
+      "char_end": 841,
+      "sentence": "1939\nEs nombrado cónsul para la emigración española, con sede en París. De abril a julio realiza las gestiones en favor de los refugiados españoles, a partir de los cuales logra embarcar a bordo del Winnipeg, que llega a Chile antes de fines de ese año"
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_5ed8041de566",
+      "tier": "periodo",
+      "predicate": "embarcarse",
+      "predicate_text": "se embarcan",
+      "canonical": "p_3ce867c1d2a0",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_1c8dc4076109",
+        "as": "Mauricio Amster"
+       },
+       {
+        "role": "sujeto",
+        "literal": "su esposa"
+       },
+       {
+        "role": "en",
+        "entity": "e_405a55357e1e",
+        "as": "Winnipeg"
+       },
+       {
+        "role": "rumbo a",
+        "entity": "e_65051a2c090a",
+        "as": "Chile"
+       },
+       {
+        "role": "gracias a la intervención de",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       }
+      ],
+      "time": {
+       "value": "1939",
+       "kind": "year",
+       "start": "1939-01-01",
+       "end": "1939-12-31",
+       "explicit": false
+      },
+      "stem": "Tipografía en Chile (1776-1954)",
+      "title": "Tipografía en Chile (1776-1954)",
+      "part": "cronologia",
+      "unit": 65,
+      "char_start": 4187,
+      "char_end": 4544,
+      "sentence": "1939\nTras la derrota republicana, en el contexto de la guerra civil española, Amster y su esposa viajan a Francia. Más tarde, gracias a la intervención de Pablo Neruda, se embarcan en el Winnipeg rumbo a Chile. En el trayecto, diseña el folleto Chile os acoge. A su llegada, se incorpora a la revista Qué hubo en la semana, dirigida por Luis Enrique Délano."
+     }
+    ]
+   }
+  ],
+  "entities": {
+   "e_c6f79bb3d074": {
+    "name": "Pablo Neruda",
+    "type": "PERSON"
+   },
+   "e_405a55357e1e": {
+    "name": "Winnipeg",
+    "type": "EVENT"
+   },
+   "e_1c8dc4076109": {
+    "name": "Mauricio Amster",
+    "type": "PERSON"
+   },
+   "e_65051a2c090a": {
+    "name": "Chile",
+    "type": "PLACE"
+   }
+  },
+  "focal": [
+   "e_c6f79bb3d074",
+   "e_405a55357e1e"
+  ],
+  "queries": [
+   {
+    "label": "C1",
+    "ownLevel": 0,
+    "read": 3,
+    "ownRows": 3,
+    "levels": [
+     {
+      "name": "como se planteó",
+      "title": "Pablo Neruda y Winnipeg",
+      "url": "e=e_c6f79bb3d074&e=e_405a55357e1e",
+      "total": 3,
+      "minisites": 3
+     }
+    ]
+   }
+  ],
+  "bridges": [],
+  "linked": [
+   {
+    "mention": "Pablo Neruda",
+    "how": "nombre",
+    "candidates": [
+     {
+      "key": "e_c6f79bb3d074",
+      "name": "Pablo Neruda",
+      "type": "PERSON",
+      "statements": 610,
+      "minisites": 92,
+      "years": [
+       1903,
+       1998
+      ],
+      "description": "Poeta chileno (1904-1973), uno de los más fecundos de la literatura chilena y latinoamericana del siglo XX.",
+      "chosen": true
+     },
+     {
+      "key": "e_a466c76209b4",
+      "name": "Premio Iberoamericano de Poesía Pablo Neruda",
+      "type": "OTHER",
+      "statements": 23,
+      "minisites": 15,
+      "years": [
+       1987,
+       2018
+      ],
+      "description": "Premio de poesía chileno entregado a Raúl Zurita en 1988, ocasión de la primera intervención de Las Yeguas del Apocalipsis.",
+      "chosen": false
+     },
+     {
+      "key": "e_f9613ce4df0c",
+      "name": "Orden al Mérito Artístico y Cultural Pablo Neruda",
+      "type": "OTHER",
+      "statements": 4,
+      "minisites": 2,
+      "years": [
+       2005,
+       2006
+      ],
+      "description": "Máxima distinción del Consejo Nacional de la Cultura y las Artes de Chile, recibida por Jodorowsky en 2006.",
+      "chosen": false
+     },
+     {
+      "key": "e_b7205612cd1f",
+      "name": "Pablo Neruda (Raúl Silva Castro)",
+      "type": "WORK",
+      "statements": 1,
+      "minisites": 1,
+      "years": [
+       1964,
+       1964
+      ],
+      "description": "Estudio crítico sobre Neruda publicado en 1964.",
+      "chosen": false
+     }
+    ]
+   },
+   {
+    "mention": "Winnipeg",
+    "how": "nombre",
+    "candidates": [
+     {
+      "key": "e_405a55357e1e",
+      "name": "Winnipeg",
+      "type": "EVENT",
+      "statements": 20,
+      "minisites": 11,
+      "years": [
+       1930,
+       1939
+      ],
+      "description": "Barco carguero que en 1939 trasladó a más de 2.200 refugiados españoles desde Francia a Chile.",
+      "chosen": true
+     }
+    ]
+   }
+  ],
+  "missing": [],
+  "read": {
+   "ambito": "grafo",
+   "menciones": [
+    "Pablo Neruda",
+    "Winnipeg"
+   ],
+   "desde": null,
+   "hasta": null,
+   "tipo": "relacion"
+  },
+  "stats": {
+   "seconds": 3.09,
+   "cost": 0.000202,
+   "readRows": 3,
+   "cited": 3,
+   "dropped": 0,
+   "flagged": 0,
+   "calls": [
+    {
+     "step": "leer",
+     "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+     "prompt_tokens": 741,
+     "completion_tokens": 45,
+     "cached_tokens": 640,
+     "reasoning_tokens": 0,
+     "cost": 2.50096e-05,
+     "seconds": 0.87,
+     "finish": "stop"
+    },
+    {
+     "step": "consultar",
+     "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+     "prompt_tokens": 2521,
+     "completion_tokens": 86,
+     "cached_tokens": 2432,
+     "reasoning_tokens": 0,
+     "cost": 4.115608000000001e-05,
+     "seconds": 0.99,
+     "finish": "stop"
+    },
+    {
+     "step": "responder",
+     "model": "zai-org/GLM-5.3-Flash",
+     "prompt_tokens": 1250,
+     "completion_tokens": 78,
+     "cached_tokens": 0,
+     "reasoning_tokens": 0,
+     "cost": 0.0001359,
+     "seconds": 1.2,
+     "finish": "stop"
+    }
+   ]
+  }
+ },
+ "trace": {
+  "steps": [
+   {
+    "round": 1,
+    "plan": {
+     "consultas": [
+      {
+       "entidades": [
+        {
+         "id": "E1",
+         "rol": null
+        },
+        {
+         "id": "E5",
+         "rol": null
+        }
+       ],
+       "modo": "todas",
+       "predicados": [],
+       "desde": null,
+       "hasta": null,
+       "palabras": "",
+       "tipo_participante": null
+      }
+     ],
+     "ver_antes": false
+    }
+   }
+  ],
+  "unknown_words": [],
+  "calls": [
+   {
+    "step": "leer",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "sent": "¿Qué tuvo que ver Pablo Neruda con el Winnipeg?",
+    "got": "{\"ambito\": \"grafo\", \"menciones\": [\"Pablo Neruda\", \"Winnipeg\"], \"desde\": null, \"hasta\": null, \"tipo\": \"relacion\"}"
+   },
+   {
+    "step": "consultar",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "sent": "Pregunta: «¿Qué tuvo que ver Pablo Neruda con el Winnipeg?»\nLeído de la pregunta: tipo «relacion»; período: no dice.\n\nEntidades del grafo para «Pablo Neruda»:\n[E1] Pablo Neruda · persona · 610 afirmaciones en 92 minisitios · 1903–1998 · «Poeta chileno (1904-1973), uno de los más fecundos de la literatura chilena y latinoamericana del siglo XX.»\n     perfil: sujeto (433): viajar 42, publicar 21, escribir 20, regresar 19, participar 17, dirigir 13, recibir 10, colaborar 9, presentar 8, pronunciar 8, conocer 6, instalarse 6, morir 6, realizar 6, recorrer 6, asumir 5, ingresar 5, iniciar 5, llegar 5, ofrecer recitales 5, pasar 5, permanecer 5, retirarse 5, casarse 4, enviar 4, prologar 4, salir 4, separarse 4, denunciar el bloqueo 3, firmar 3, fundar 3, nacer 3, vivir 3, acompañar 2, adoptar el seudónimo 2, aparecer 2, asumir como cónsul 2, continuar escribiendo 2, convocar 2, cruzar 2, cumplir 2, dar lugar a la designación 2, dedicar 2, encabezar 2, estar a cargo 2, finalizar la construcción 2, iniciar la construcción 2, integrar 2, invitar 2, obtener el primer premio 2, realizar las gestiones 2, recibir la visita 2, residir 2, ser 2, ser hijo 2, ser representante 2, trabajar 2, traducir 2, visitar 2, abandonar, abocarse, abrir, aceptar, acoger, adherir, adoptar, y 102 más; objeto (75): nombrar 12, designar 11, recibir 5, destituir 4, enviar 4, y 28 más; a (33): conocer 9, otorgar 3, dedicar 2, apoyar, y 18 más; de (29): aprobar el desafuero 2, ordenar la detención 2, publicar 2, y 22 más; con (20): compartir 5, publicar 3, entrar en contacto 2, y 9 más; sobre (5): dictar, escribir textos, hablar, y 2 más; junto a (4): escribir, formar parte, integrarse, y 1 más; entre (2): contribuir, desencadenar; para (2): recibir, ser; como (1); a instancias de (1); por (1); a través de (1); dedicadas a (1); bajo (1); a partir de (1); en honor de (1); de la mano de (1); gracias a la intervención de (1); por gestión de (1)\n     aparece con: Chile 39, Gabriela Mistral 16, París 13, Matilde Urrutia 12, Pablo de Rokha 11, Vicente Huidobro 10, Partido Comunista 10, Francia 9\n[E2] Premio Iberoamericano de Poesía Pablo Neruda · otro · 23 afirmaciones en 15 minisitios · 1987–2018 · «Premio de poesía chileno entregado a Raúl Zurita en 1988, ocasión de la primera intervención de Las Yeguas del Apocalipsis.»\n     perfil: objeto (20): recibir 16, otorgar 2, ganar, instaurar; de (2): formar parte, ser jurado; sujeto (1): recaer\n     aparece con: Raúl Zurita 4, Gonzalo Millán 2, Teresa Calderón 2, Carmen Berenguer 2, Tomás Harris 2, Malú Urriola 2, Nicanor Parra 2, Premio Alerce 1\n[E3] Orden al Mérito Artístico y Cultural Pablo Neruda · otro · 4 afirmaciones en 2 minisitios · 2005–2006 · «Máxima distinción del Consejo Nacional de la Cultura y las Artes de Chile, recibida por Jodorowsky en 2006.»\n[E4] Pablo Neruda (Raúl Silva Castro) · obra · 1 afirmaciones en 1 minisitios · 1964–1964 · «Estudio crítico sobre Neruda publicado en 1964.»\n\nEntidades del grafo para «Winnipeg»:\n[E5] Winnipeg · acontecimiento · 20 afirmaciones en 11 minisitios · 1930–1939 · «Barco carguero que en 1939 trasladó a más de 2.200 refugiados españoles desde Francia a Chile.»\n     perfil: sujeto (10): llegar 5, enviar 2, zarpar 2, dar nuevos bríos; en (6): viajar 3, llegar 2, enviar; a bordo de (2): enviar, salir; de (2): ser, ser parte\n     aparece con: Chile 10, Valparaíso 3, Pablo Neruda 3, José Ricardo Morales 2, Mauricio Amster 2, Guerra Civil Española 1, José Balmes 1, Santiago 1",
+    "got": "{\"consultas\": [{\"entidades\": [{\"id\": \"E1\", \"rol\": null}, {\"id\": \"E5\", \"rol\": null}], \"modo\": \"todas\", \"predicados\": [], \"desde\": null, \"hasta\": null, \"palabras\": \"\", \"tipo_participante\": null}], \"ver_antes\": false}"
+   },
+   {
+    "step": "responder",
+    "model": "zai-org/GLM-5.3-Flash",
+    "sent": "Pregunta: «¿Qué tuvo que ver Pablo Neruda con el Winnipeg?»\n\nConsulta 1: Pablo Neruda y Winnipeg.\n[1] embarcar {sujeto: Pablo Neruda, objeto: «un grupo de refugiados», a bordo de: Winnipeg}, 1939 — «Pablo Neruda (1904-1973)»\n[2] embarcar {sujeto: Pablo Neruda, en: Winnipeg}, 1939 — «Pablo Neruda y la política»\n[3] embarcarse {sujeto: Mauricio Amster, sujeto: «su esposa», en: Winnipeg, rumbo a: Chile, gracias a la intervención de: Pablo Neruda}, 1939 — «Tipografía en Chile (1776-1954)»",
+    "got": "{\"respuesta\": \"Pablo Neruda embarcó a un grupo de refugiados a bordo del Winnipeg en 1939 [1][2]. Gracias a su intervención, también pudieron embarcarse en ese barco, rumbo a Chile, Mauricio Amster y su esposa, ese mismo año [3].\", \"en_grafo\": true}"
+   }
+  ],
+  "setup": "2026-11-30|deepseek-ai/DeepSeek-V4.1-Flash-1017|deepseek-ai/DeepSeek-V4.1-Flash-1017|zai-org/GLM-5.3-Flash"
+ }
+}

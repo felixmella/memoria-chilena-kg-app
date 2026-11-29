@@ -1,0 +1,186 @@
+{
+ "id": "hecho-5",
+ "kind": "modelo",
+ "plans": [
+  {
+   "consultas": [
+    {
+     "entidades": [
+      {
+       "id": "E1",
+       "rol": "sujeto"
+      },
+      {
+       "id": "E2",
+       "rol": "sujeto"
+      }
+     ],
+     "modo": "cualquiera",
+     "predicados": [
+      "morir"
+     ],
+     "desde": null,
+     "hasta": null,
+     "palabras": "",
+     "tipo_participante": null
+    }
+   ],
+   "ver_antes": false
+  }
+ ],
+ "failed": null,
+ "queries": [
+  {
+   "label": "C1",
+   "ownLevel": 0,
+   "read": 37,
+   "ownRows": 7,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "José Manuel Balmaceda (sujeto) o Pedro Balmaceda Toro (sujeto) · «morir»",
+     "url": "e=e_cfb65a64d272~sujeto&e=e_d8b8663d1db7~sujeto&modo=cualquiera&p=p_0bcfdca8d41f",
+     "total": 7,
+     "minisites": 5
+    },
+    {
+     "name": "sin fijar los roles",
+     "title": "José Manuel Balmaceda o Pedro Balmaceda Toro · «morir»",
+     "url": "e=e_cfb65a64d272&e=e_d8b8663d1db7&modo=cualquiera&p=p_0bcfdca8d41f",
+     "total": 7,
+     "minisites": 5
+    },
+    {
+     "name": "todo lo de estas entidades",
+     "title": "José Manuel Balmaceda o Pedro Balmaceda Toro",
+     "url": "e=e_cfb65a64d272&e=e_d8b8663d1db7&modo=cualquiera",
+     "total": 194,
+     "minisites": 50
+    }
+   ]
+  }
+ ],
+ "read": [
+  [
+   "s_98fe3378ae16"
+  ],
+  [
+   "s_22831ff44e85"
+  ],
+  [
+   "s_2262fc0f2ece"
+  ],
+  [
+   "s_205af511bc47"
+  ],
+  [
+   "s_751dc08712f6"
+  ],
+  [
+   "s_76844321eb6c"
+  ],
+  [
+   "s_52f5c5f108ae"
+  ],
+  [
+   "s_9deef760c446"
+  ],
+  [
+   "s_bc59c340c9ea",
+   "s_5ab51754fc4d"
+  ],
+  [
+   "s_d105f9e92c8a"
+  ],
+  [
+   "s_0595fc20aa29"
+  ],
+  [
+   "s_596fd374223c"
+  ],
+  [
+   "s_a6a4f17cc3e2"
+  ],
+  [
+   "s_695ab034c950"
+  ],
+  [
+   "s_22f9e39a63c0"
+  ],
+  [
+   "s_fcdfb4b002ee"
+  ],
+  [
+   "s_7616b420c122"
+  ],
+  [
+   "s_ba01d0bd1726"
+  ],
+  [
+   "s_023ff8b233b1"
+  ],
+  [
+   "s_2ebe3344f6de"
+  ],
+  [
+   "s_616fb948c963"
+  ],
+  [
+   "s_ba50354779a6"
+  ],
+  [
+   "s_a8def6e9db08"
+  ],
+  [
+   "s_79f62a8d0674"
+  ],
+  [
+   "s_cde4ff433bc9"
+  ],
+  [
+   "s_2ad75246e5d3"
+  ],
+  [
+   "s_3a9c53f68bd9",
+   "s_18f4440c9d43"
+  ],
+  [
+   "s_1231fdeea924"
+  ],
+  [
+   "s_69e261381344"
+  ],
+  [
+   "s_e3585b1f050e"
+  ],
+  [
+   "s_f9094aabfc8f"
+  ],
+  [
+   "s_fdf61c493305",
+   "s_c15d12076778"
+  ],
+  [
+   "s_2b85be94fa9d",
+   "s_84a580f19487"
+  ],
+  [
+   "s_ffc81579cad0",
+   "s_6dab2333a9f2"
+  ],
+  [
+   "s_0d7069227883"
+  ],
+  [
+   "s_2758ee5bd8dd"
+  ],
+  [
+   "s_eb562cb751b0"
+  ]
+ ],
+ "own": 7,
+ "seconds": 3.85,
+ "cost": 0.00018419999999999998,
+ "calls": 1,
+ "tokens_out": 111
+}

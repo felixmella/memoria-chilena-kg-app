@@ -1,0 +1,15 @@
+{
+ "id": "naive-8",
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "Valparaíso"
+  ],
+  "desde": null,
+  "hasta": null,
+  "tipo": "vida"
+ },
+ "seconds": 0.69,
+ "cost": 3.4434e-05,
+ "calls": 1
+}

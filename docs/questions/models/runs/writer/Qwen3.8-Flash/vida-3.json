@@ -1,0 +1,97 @@
+{
+ "id": "vida-3",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "Pablo Neruda inició su carrera diplomática en 1927, cuando fue designado cónsul ad honorem en Birmania [1][2][3][4][5]. En 1930 asumió como cónsul en Batavia, Java, y en 1931 en Singapur, llegando a ejercer un doble consulado [6][7][20]. En 1933 fue cónsul en Buenos Aires [31]. En 1934 se desempeñó como cónsul de Chile en Barcelona [8][9][10][33], y en 1935 asumió como cónsul en Madrid [11][34]. En 1939, el presidente Pedro Aguirre Cerda lo designó cónsul delegado para la inmigración española en París [13][14][15][16][17]. En 1940 fue cónsul general en México [18][42]. Finalmente, en 1970, el gobierno de Salvador Allende lo nombró embajador de Chile ante Francia [19][27][28].",
+ "sentences": [
+  {
+   "text": "Pablo Neruda inició su carrera diplomática en 1927, cuando fue designado cónsul ad honorem en Birmania [1][2][3][4][5].",
+   "cites": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1930 asumió como cónsul en Batavia, Java, y en 1931 en Singapur, llegando a ejercer un doble consulado [6][7][20].",
+   "cites": [
+    6,
+    7,
+    20
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1933 fue cónsul en Buenos Aires [31].",
+   "cites": [
+    31
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1934 se desempeñó como cónsul de Chile en Barcelona [8][9][10][33], y en 1935 asumió como cónsul en Madrid [11][34].",
+   "cites": [
+    8,
+    9,
+    10,
+    33,
+    11,
+    34
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1939, el presidente Pedro Aguirre Cerda lo designó cónsul delegado para la inmigración española en París [13][14][15][16][17].",
+   "cites": [
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "En 1940 fue cónsul general en México [18][42].",
+   "cites": [
+    18,
+    42
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Finalmente, en 1970, el gobierno de Salvador Allende lo nombró embajador de Chile ante Francia [19][27][28].",
+   "cites": [
+    19,
+    27,
+    28
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 49,
+  "cited": 25,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 3.8,
+ "cost": 0.00043123939987712,
+ "calls": 1,
+ "tokens_in": 3793,
+ "tokens_out": 272,
+ "reasoning": 0
+}

@@ -1,0 +1,16 @@
+{
+ "id": "rel-1",
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "Gabriela Mistral",
+   "Pedro Aguirre Cerda"
+  ],
+  "desde": null,
+  "hasta": null,
+  "tipo": "relacion"
+ },
+ "seconds": 0.98,
+ "cost": 3.9384e-05,
+ "calls": 1
+}

@@ -1,0 +1,15 @@
+{
+ "id": "naive-9",
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "presidente de Chile"
+  ],
+  "desde": null,
+  "hasta": null,
+  "tipo": "hecho"
+ },
+ "seconds": 1.4,
+ "cost": 5.5060000268799995e-05,
+ "calls": 1
+}

@@ -1,0 +1,865 @@
+{
+ "question": "¿Qué relación hubo entre Gabriela Mistral y Pedro Aguirre Cerda?",
+ "graph": "corpus-final",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "writer": "zai-org/GLM-5.3-Flash",
+ "calls": [
+  {
+   "step": "leer",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "prompt_tokens": 693,
+   "completion_tokens": 50,
+   "cached": 640,
+   "cost": 2.17756e-05,
+   "seconds": 0.69,
+   "user": "¿Qué relación hubo entre Gabriela Mistral y Pedro Aguirre Cerda?",
+   "raw": "{\"ambito\": \"grafo\", \"menciones\": [\"Gabriela Mistral\", \"Pedro Aguirre Cerda\"], \"desde\": null, \"hasta\": null, \"tipo\": \"relacion\"}"
+  },
+  {
+   "step": "consultar",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "prompt_tokens": 3145,
+   "completion_tokens": 105,
+   "cached": 3072,
+   "cost": 4.705568e-05,
+   "seconds": 1.91,
+   "user": "Pregunta: «¿Qué relación hubo entre Gabriela Mistral y Pedro Aguirre Cerda?»\nLeído de la pregunta: tipo «relacion»; período: no dice.\n\nEntidades del grafo para «Gabriela Mistral»:\n[E1] Gabriela Mistral · persona · 249 afirmaciones en 52 minisitios · 1881–2007 · «Poeta chilena, incluida entre los grandes poetas de Selva Lírica, donde aún firmaba como Lucila Godoy.»\n     perfil: sujeto (142): viajar 15, recibir 9, publicar 7, desempeñarse 4, escribir 4, instalarse 4, participar 4, visitar 4, colaborar 3, conocer 3, iniciar 3, no ejercer 3, pronunciar 3, regresar 3, residir 3, vivir 3, aparecer 2, asumir 2, componer 2, dictar 2, establecer lazos de amistad 2, firmar 2, fundar 2, ganar 2, morir 2, nacer 2, pedir el indulto presidencial 2, adherir, adquirir, alcanzar, aprobar, asistir a la lectura, asumir como cónsul, celebrar, comenzar a colaborar, compenetrarse, confesar, criticar, cuidar, dar, desfilar, destacar, ejercer obligaciones diplomáticas, embarcar, enviar, escoger, estar a cargo, estrechar, intentar ingresar, llevar, mantener, pasar, permanecer, publicar un artículo, y 18 más; objeto (40): nombrar 7, designar 4, declarar 3, enviar 3, nombrar director 3, aclamar 2, bautizar 2, nombrar miembro 2, y 14 más; de (25): publicar 4, ser padre 3, imprimir 2, aparecer, conmemorar el cincuentenario, y 14 más; a (21): otorgar 8, conocer 4, aparecer el interés, apoyar, y 7 más; con (11): entrar en contacto 2, reunirse 2, consolidar, y 6 más; sobre (5): escribir, escribir textos, hablar, y 2 más; como (2): firmar, tener; inspiradas en (1): estrenar; a través de (1): producir; entre (1): trabajar como reportero del encuentro; junto a (1): vivir\n     aparece con: Pablo Neruda 16, Chile 11, Premio Nobel de Literatura 9, Nueva York 8, Pedro Aguirre Cerda 8, Manuel Magallanes Moure 7, Vicente Huidobro 5, Los sonetos de la muerte 5\n[E2] Concurso Gabriela Mistral · acontecimiento · 12 afirmaciones en 6 minisitios · 1958–1967 · «Concurso literario de la Municipalidad de Santiago en el que Teófilo Cid obtuvo el primer premio de teatro en 1961.»\n     perfil: en (5): recibir 2, ganar, obtener el primer premio, otorgar el primer premio; con (3): galardonar 3; objeto (2): auspiciar, recibir; de (2): ganar, obtener el primer premio\n     aparece con: Municipalidad de Santiago 5, Jorge Teillier 3, Carlos de Rokha 2, Pavana del gallo y el arlequín 2, Teófilo Cid 2, Memorial y llaves 2, Alicia ya no sueña 2, Los conjuros 2\n[E3] Editora Nacional Gabriela Mistral · organización · 9 afirmaciones en 3 minisitios · 1973–1974 · «Editorial estatal chilena creada por CORFO a partir de Quimantú, hoy desaparecida.»\n[E4] Orden al Mérito Docente y Cultural Gabriela Mistral · otro · 6 afirmaciones en 4 minisitios · 1985–2002 · «Condecoración chilena en el grado de Gran Oficial, otorgada a Teitelboim en 1996.»\n\nEntidades del grafo para «Pedro Aguirre Cerda»:\n[E5] Pedro Aguirre Cerda · persona · 125 afirmaciones en 43 minisitios · 1879–1950 · «Parlamentario chileno que pidió nombrar a Gabriela Mistral directora en Los Andes; luego presidente de Chile.»\n     perfil: sujeto (80): asumir 5, morir 5, desempeñarse 4, encabezar 3, nombrar 3, ser candidato 3, convertirse en Presidente 2, designar 2, exiliarse 2, fundar 2, ganar 2, ingresar 2, iniciar 2, nacer 2, promulgar 2, proponer 2, recibir 2, titularse 2, triunfar 2, apoyar el traslado, asumir la presidencia, comprometer los esfuerzos, consolidarse, convertirse, crear espacios de participación, dar pie atrás, derrotar, egresar, enfrentar, enfrentarse, enseñar, establecer, estudiar, financiar el traslado, gestionar el traslado, impulsar, interesarse, llevar a cabo, nombrar director, ordenar elaborar un proyecto de ley, ordenar redactar, permitir la creación, plantear, promover el otorgamiento, promover la traducción, provocar la reacción, quedar huérfano de padre, regresar, tener como lema, visitar; objeto (20): apoyar 5, elegir 5, nombrar 3, convertir, convertir en Presidente de la República, decidir apoyar, declarar electo, llevar, proclamar, y 1 más; a (8): otorgar 2, adherir, apoyar, conformar el apoyo, y 3 más; de (7): apoyar la candidatura, destacar, destacar las figuras, instalar, y 3 más; durante (2): elegir diputado, obtener mayoría; bajo (1): asumir el Gobierno; en honor a (1): bautizar; a petición de (1): inaugurar; en contra de (1): intentar golpe de estado; a pedido de (1): nombrar director; frente a (1): perder; a partir de (1): suprimir; entre (1): tener\n     aparece con: Frente Popular 16, Gabriela Mistral 8, Chile 6, Carlos Ibáñez del Campo 5, Juan Antonio Ríos 4, Arturo Alessandri Palma 3, Presidente de la República 3, Partido Radical 3\n[E6] gobierno de Pedro Aguirre Cerda · acontecimiento · 18 afirmaciones en 10 minisitios · 1938–1940 · «Gobierno de Chile encabezado por Pedro Aguirre Cerda, durante el cual Juan Antonio Ríos presidió la Caja de Crédito Hipotecario.»\n     perfil: sujeto (10): construir, declarar, desarrollar, fijar el límite urbano, fundar, impulsar, nombrar, ser eje fundamental, ser el primero de tres administraciones sucesivas encabezadas, socorrer; en (4): nombrar 2, contribuir en dar refugio, pasar; durante (2): desempeñarse, ser presidente; objeto (1): asumir; de (1): nombrar; con (1): presentar\n     aparece con: Salvador Allende 2, Ministro de Salubridad, Previsión y Asistencia Social 2, terremoto de Chillán 1, Territorio Chileno Antártico 1, Corporación de Fomento de la Producción 1, cónsul delegado para la inmigración española 1, Lima 1, Chile 1\n[E7] Campaña presidencial de Pedro Aguirre Cerda \"Pan, techo y abrigo\" · acontecimiento · 1 afirmaciones en 1 minisitios · 1938–1938 · «Campaña presidencial de 1938 de Pedro Aguirre Cerda.»",
+   "raw": "{\n  \"consultas\": [\n    {\n      \"entidades\": [\n        {\"id\": \"E1\", \"rol\": null},\n        {\"id\": \"E5\", \"rol\": null}\n      ],\n      \"modo\": \"todas\",\n      \"predicados\": [],\n      \"desde\": null,\n      \"hasta\": null,\n      \"palabras\": \"\",\n      \"tipo_participante\": null\n    }\n  ],\n  \"ver_antes\": false\n}"
+  },
+  {
+   "step": "responder",
+   "model": "zai-org/GLM-5.3-Flash",
+   "prompt_tokens": 1495,
+   "completion_tokens": 184,
+   "cached": 0,
+   "cost": 0.00018974999999999998,
+   "seconds": 1.32,
+   "user": "Pregunta: «¿Qué relación hubo entre Gabriela Mistral y Pedro Aguirre Cerda?»\n\nConsulta 1: Gabriela Mistral y Pedro Aguirre Cerda.\n[1] nombrar {sujeto: Pedro Aguirre Cerda, objeto: Gabriela Mistral, atributo: «profesora de Castellano»}, 1918 — «Gabriela Mistral (1889-1957)»\n[2] nombrar directora {sujeto: Pedro Aguirre Cerda, objeto: Gabriela Mistral, de: Liceo de Niñas de Punta Arenas}, 1918 — «Gabriela Mistral (1889-1957)»\n[3] nombrar directora {sujeto: Luis Orrego Luco, objeto: Gabriela Mistral, de: Los Andes, a pedido de: Pedro Aguirre Cerda}, 1919 — «Luis Orrego Luco (1866-1948)»\n[4] escribir {sujeto: Gabriela Mistral, a: Pedro Aguirre Cerda}, dic 1926 — «Gabriela Mistral (1889-1957)»\n[5] promover la traducción {sujeto: Pedro Aguirre Cerda, sujeto: Adelaida Velasco Galdós, de: Gabriela Mistral}, 1930–1939 — «Gabriela Mistral (1889-1957)»\n[6] designar {sujeto: Pedro Aguirre Cerda, objeto: Gabriela Mistral, atributo: Enviado Extraordinario y Ministro Plenipotenciario, ante: América Central, en: San José de Costa Rica}, 1939 — «Gabriela Mistral (1889-1957)»\n[7] promover el otorgamiento {sujeto: Pedro Aguirre Cerda, de: Premio Nobel de Literatura, a: Gabriela Mistral}, 1939 — «Pedro Aguirre Cerda (1879-1941)»\n[8] unir {sujeto: «una estrecha amistad», objeto: Pedro Aguirre Cerda, con: Gabriela Mistral}, 1939–1941 — «Pedro Aguirre Cerda (1879-1941)»",
+   "raw": "{\"respuesta\": \"Pedro Aguirre Cerda nombró a Gabriela Mistral profesora de Castellano y directora del Liceo de Niñas de Punta Arenas en 1918 [1][2]. En 1926 ella le escribió [4], y entre 1930 y 1939 Aguirre Cerda, junto con Adelaida Velasco Galdós, promovió su traducción [5]. En 1939 la designó Enviado Extraordinario y Ministro Plenipotenciario ante América Central en San José de Costa Rica [6] y promovió el otorgamiento del Premio Nobel de Literatura a Mistral [7]. Una estrecha amistad los unió entre 1939 y 1941 [8].\", \"en_grafo\": true}"
+  }
+ ],
+ "steps": [
+  {
+   "round": 1,
+   "plan": {
+    "consultas": [
+     {
+      "entidades": [
+       {
+        "id": "E1",
+        "rol": null
+       },
+       {
+        "id": "E5",
+        "rol": null
+       }
+      ],
+      "modo": "todas",
+      "predicados": [],
+      "desde": null,
+      "hasta": null,
+      "palabras": "",
+      "tipo_participante": null
+     }
+    ],
+    "ver_antes": false
+   },
+   "queries": [
+    {
+     "levels": [
+      {
+       "name": "como se planteó",
+       "title": "Gabriela Mistral y Pedro Aguirre Cerda",
+       "url": "/explorar?e=e_0aaf67b5ace7&e=e_e76a6a4ae998",
+       "total": 8,
+       "minisites": 3,
+       "years": [
+        1918,
+        1939
+       ],
+       "top_entities": [
+        {
+         "key": "e_1c2ae5b23de8",
+         "name": "Enviado Extraordinario y Ministro Plenipotenciario",
+         "type": "ROLE",
+         "n": 1
+        },
+        {
+         "key": "e_2981930df236",
+         "name": "Liceo de Niñas de Punta Arenas",
+         "type": "ORG",
+         "n": 1
+        },
+        {
+         "key": "e_72a33f363fd6",
+         "name": "Adelaida Velasco Galdós",
+         "type": "PERSON",
+         "n": 1
+        },
+        {
+         "key": "e_9f9b23769eb9",
+         "name": "San José de Costa Rica",
+         "type": "PLACE",
+         "n": 1
+        },
+        {
+         "key": "e_c65b7eca2c28",
+         "name": "América Central",
+         "type": "PLACE",
+         "n": 1
+        },
+        {
+         "key": "e_c6ec6ed2512b",
+         "name": "Los Andes",
+         "type": "PLACE",
+         "n": 1
+        },
+        {
+         "key": "e_caccfca4715c",
+         "name": "Premio Nobel de Literatura",
+         "type": "OTHER",
+         "n": 1
+        },
+        {
+         "key": "e_d57f71d22381",
+         "name": "Luis Orrego Luco",
+         "type": "PERSON",
+         "n": 1
+        }
+       ],
+       "distinct": {
+        "PLACE": 3,
+        "PERSON": 2,
+        "OTHER": 1,
+        "ROLE": 1,
+        "ORG": 1
+       },
+       "bridges": null
+      }
+     ],
+     "unresolved": [],
+     "found": 8
+    }
+   ]
+  }
+ ],
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "Gabriela Mistral",
+   "Pedro Aguirre Cerda"
+  ],
+  "desde": null,
+  "hasta": null,
+  "tipo": "relacion"
+ },
+ "linked": [
+  {
+   "mention": "Gabriela Mistral",
+   "how": "nombre",
+   "candidates": [
+    {
+     "handle": "E1",
+     "key": "e_0aaf67b5ace7",
+     "name": "Gabriela Mistral",
+     "type": "PERSON",
+     "statements": 249,
+     "minisites": 52,
+     "years": [
+      1881,
+      2007
+     ],
+     "description": "Poeta chilena, incluida entre los grandes poetas de Selva Lírica, donde aún firmaba como Lucila Godoy."
+    },
+    {
+     "handle": "E2",
+     "key": "e_bb14367337e4",
+     "name": "Concurso Gabriela Mistral",
+     "type": "EVENT",
+     "statements": 12,
+     "minisites": 6,
+     "years": [
+      1958,
+      1967
+     ],
+     "description": "Concurso literario de la Municipalidad de Santiago en el que Teófilo Cid obtuvo el primer premio de teatro en 1961."
+    },
+    {
+     "handle": "E3",
+     "key": "e_4b82fcd9b956",
+     "name": "Editora Nacional Gabriela Mistral",
+     "type": "ORG",
+     "statements": 9,
+     "minisites": 3,
+     "years": [
+      1973,
+      1974
+     ],
+     "description": "Editorial estatal chilena creada por CORFO a partir de Quimantú, hoy desaparecida."
+    },
+    {
+     "handle": "E4",
+     "key": "e_c47fc3e10a4c",
+     "name": "Orden al Mérito Docente y Cultural Gabriela Mistral",
+     "type": "OTHER",
+     "statements": 6,
+     "minisites": 4,
+     "years": [
+      1985,
+      2002
+     ],
+     "description": "Condecoración chilena en el grado de Gran Oficial, otorgada a Teitelboim en 1996."
+    }
+   ]
+  },
+  {
+   "mention": "Pedro Aguirre Cerda",
+   "how": "nombre",
+   "candidates": [
+    {
+     "handle": "E5",
+     "key": "e_e76a6a4ae998",
+     "name": "Pedro Aguirre Cerda",
+     "type": "PERSON",
+     "statements": 125,
+     "minisites": 43,
+     "years": [
+      1879,
+      1950
+     ],
+     "description": "Parlamentario chileno que pidió nombrar a Gabriela Mistral directora en Los Andes; luego presidente de Chile."
+    },
+    {
+     "handle": "E6",
+     "key": "e_37f619265c71",
+     "name": "gobierno de Pedro Aguirre Cerda",
+     "type": "EVENT",
+     "statements": 18,
+     "minisites": 10,
+     "years": [
+      1938,
+      1940
+     ],
+     "description": "Gobierno de Chile encabezado por Pedro Aguirre Cerda, durante el cual Juan Antonio Ríos presidió la Caja de Crédito Hipotecario."
+    },
+    {
+     "handle": "E7",
+     "key": "e_f379a27821a1",
+     "name": "Campaña presidencial de Pedro Aguirre Cerda \"Pan, techo y abrigo\"",
+     "type": "EVENT",
+     "statements": 1,
+     "minisites": 1,
+     "years": [
+      1938,
+      1938
+     ],
+     "description": "Campaña presidencial de 1938 de Pedro Aguirre Cerda."
+    }
+   ]
+  }
+ ],
+ "missing": [],
+ "handles": {
+  "E1": "e_0aaf67b5ace7",
+  "E2": "e_bb14367337e4",
+  "E3": "e_4b82fcd9b956",
+  "E4": "e_c47fc3e10a4c",
+  "E5": "e_e76a6a4ae998",
+  "E6": "e_37f619265c71",
+  "E7": "e_f379a27821a1"
+ },
+ "read_rows": 8,
+ "queries": [
+  {
+   "label": "C1",
+   "own_level": 0,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Gabriela Mistral y Pedro Aguirre Cerda",
+     "url": "/explorar?e=e_0aaf67b5ace7&e=e_e76a6a4ae998",
+     "total": 8,
+     "minisites": 3,
+     "years": [
+      1918,
+      1939
+     ],
+     "top_entities": [
+      {
+       "key": "e_1c2ae5b23de8",
+       "name": "Enviado Extraordinario y Ministro Plenipotenciario",
+       "type": "ROLE",
+       "n": 1
+      },
+      {
+       "key": "e_2981930df236",
+       "name": "Liceo de Niñas de Punta Arenas",
+       "type": "ORG",
+       "n": 1
+      },
+      {
+       "key": "e_72a33f363fd6",
+       "name": "Adelaida Velasco Galdós",
+       "type": "PERSON",
+       "n": 1
+      },
+      {
+       "key": "e_9f9b23769eb9",
+       "name": "San José de Costa Rica",
+       "type": "PLACE",
+       "n": 1
+      },
+      {
+       "key": "e_c65b7eca2c28",
+       "name": "América Central",
+       "type": "PLACE",
+       "n": 1
+      },
+      {
+       "key": "e_c6ec6ed2512b",
+       "name": "Los Andes",
+       "type": "PLACE",
+       "n": 1
+      },
+      {
+       "key": "e_caccfca4715c",
+       "name": "Premio Nobel de Literatura",
+       "type": "OTHER",
+       "n": 1
+      },
+      {
+       "key": "e_d57f71d22381",
+       "name": "Luis Orrego Luco",
+       "type": "PERSON",
+       "n": 1
+      }
+     ],
+     "distinct": {
+      "PLACE": 3,
+      "PERSON": 2,
+      "OTHER": 1,
+      "ROLE": 1,
+      "ORG": 1
+     },
+     "bridges": null
+    }
+   ],
+   "read": 8,
+   "own_rows": 8,
+   "entities": [
+    "e_0aaf67b5ace7",
+    "e_e76a6a4ae998"
+   ]
+  }
+ ],
+ "context": "Pregunta: «¿Qué relación hubo entre Gabriela Mistral y Pedro Aguirre Cerda?»\n\nConsulta 1: Gabriela Mistral y Pedro Aguirre Cerda.\n[1] nombrar {sujeto: Pedro Aguirre Cerda, objeto: Gabriela Mistral, atributo: «profesora de Castellano»}, 1918 — «Gabriela Mistral (1889-1957)»\n[2] nombrar directora {sujeto: Pedro Aguirre Cerda, objeto: Gabriela Mistral, de: Liceo de Niñas de Punta Arenas}, 1918 — «Gabriela Mistral (1889-1957)»\n[3] nombrar directora {sujeto: Luis Orrego Luco, objeto: Gabriela Mistral, de: Los Andes, a pedido de: Pedro Aguirre Cerda}, 1919 — «Luis Orrego Luco (1866-1948)»\n[4] escribir {sujeto: Gabriela Mistral, a: Pedro Aguirre Cerda}, dic 1926 — «Gabriela Mistral (1889-1957)»\n[5] promover la traducción {sujeto: Pedro Aguirre Cerda, sujeto: Adelaida Velasco Galdós, de: Gabriela Mistral}, 1930–1939 — «Gabriela Mistral (1889-1957)»\n[6] designar {sujeto: Pedro Aguirre Cerda, objeto: Gabriela Mistral, atributo: Enviado Extraordinario y Ministro Plenipotenciario, ante: América Central, en: San José de Costa Rica}, 1939 — «Gabriela Mistral (1889-1957)»\n[7] promover el otorgamiento {sujeto: Pedro Aguirre Cerda, de: Premio Nobel de Literatura, a: Gabriela Mistral}, 1939 — «Pedro Aguirre Cerda (1879-1941)»\n[8] unir {sujeto: «una estrecha amistad», objeto: Pedro Aguirre Cerda, con: Gabriela Mistral}, 1939–1941 — «Pedro Aguirre Cerda (1879-1941)»",
+ "answer": "Pedro Aguirre Cerda nombró a Gabriela Mistral profesora de Castellano y directora del Liceo de Niñas de Punta Arenas en 1918 [1][2]. En 1926 ella le escribió [4], y entre 1930 y 1939 Aguirre Cerda, junto con Adelaida Velasco Galdós, promovió su traducción [5]. En 1939 la designó Enviado Extraordinario y Ministro Plenipotenciario ante América Central en San José de Costa Rica [6] y promovió el otorgamiento del Premio Nobel de Literatura a Mistral [7]. Una estrecha amistad los unió entre 1939 y 1941 [8].",
+ "in_graph": true,
+ "check": {
+  "text": "Pedro Aguirre Cerda nombró a Gabriela Mistral profesora de Castellano y directora del Liceo de Niñas de Punta Arenas en 1918 [1][2]. En 1926 ella le escribió [4], y entre 1930 y 1939 Aguirre Cerda, junto con Adelaida Velasco Galdós, promovió su traducción [5]. En 1939 la designó Enviado Extraordinario y Ministro Plenipotenciario ante América Central en San José de Costa Rica [6] y promovió el otorgamiento del Premio Nobel de Literatura a Mistral [7]. Una estrecha amistad los unió entre 1939 y 1941 [8].",
+  "sentences": [
+   {
+    "text": "Pedro Aguirre Cerda nombró a Gabriela Mistral profesora de Castellano y directora del Liceo de Niñas de Punta Arenas en 1918 [1][2].",
+    "cites": [
+     1,
+     2
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "En 1926 ella le escribió [4], y entre 1930 y 1939 Aguirre Cerda, junto con Adelaida Velasco Galdós, promovió su traducción [5].",
+    "cites": [
+     4,
+     5
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "En 1939 la designó Enviado Extraordinario y Ministro Plenipotenciario ante América Central en San José de Costa Rica [6] y promovió el otorgamiento del Premio Nobel de Literatura a Mistral [7].",
+    "cites": [
+     6,
+     7
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "Una estrecha amistad los unió entre 1939 y 1941 [8].",
+    "cites": [
+     8
+    ],
+    "queries": [],
+    "flags": []
+   }
+  ],
+  "cited": [
+   1,
+   2,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "queries_cited": [],
+  "dropped": [],
+  "unsupported": 0,
+  "unknown_words": []
+ },
+ "rows": [
+  {
+   "n": 1,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_03d6b4663c2b"
+   ],
+   "notation": "nombrar {sujeto: Pedro Aguirre Cerda, objeto: Gabriela Mistral, atributo: «profesora de Castellano»}, 1918",
+   "sources": [
+    "Gabriela Mistral (1889-1957)"
+   ],
+   "sentences": [
+    "1918\nPedro Aguirre Cerda nombra a Gabriela Mistral profesora de Castellano y Directora del Liceo de Punta Arenas, donde permanece hasta abril de 1919."
+   ],
+   "statement": {
+    "id": "s_03d6b4663c2b",
+    "tier": "periodo",
+    "predicate": "nombrar",
+    "predicate_text": "nombra",
+    "canonical": "p_aba1c00c537a",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "atributo",
+      "literal": "profesora de Castellano"
+     }
+    ],
+    "time": {
+     "value": "1918",
+     "kind": "year",
+     "start": "1918-01-01",
+     "end": "1918-12-31",
+     "explicit": true
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "cronologia",
+    "unit": 57,
+    "char_start": 2673,
+    "char_end": 2823,
+    "sentence": "1918\nPedro Aguirre Cerda nombra a Gabriela Mistral profesora de Castellano y Directora del Liceo de Punta Arenas, donde permanece hasta abril de 1919.",
+    "level": 0
+   }
+  },
+  {
+   "n": 2,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_bfa80c30acfd"
+   ],
+   "notation": "nombrar directora {sujeto: Pedro Aguirre Cerda, objeto: Gabriela Mistral, de: Liceo de Niñas de Punta Arenas}, 1918",
+   "sources": [
+    "Gabriela Mistral (1889-1957)"
+   ],
+   "sentences": [
+    "1918\nPedro Aguirre Cerda nombra a Gabriela Mistral profesora de Castellano y Directora del Liceo de Punta Arenas, donde permanece hasta abril de 1919."
+   ],
+   "statement": {
+    "id": "s_bfa80c30acfd",
+    "tier": "periodo",
+    "predicate": "nombrar directora",
+    "predicate_text": "nombra",
+    "canonical": "p_be1528991b78",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "de",
+      "entity": "e_2981930df236",
+      "as": "Liceo de Punta Arenas"
+     }
+    ],
+    "time": {
+     "value": "1918",
+     "kind": "year",
+     "start": "1918-01-01",
+     "end": "1918-12-31",
+     "explicit": true
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "cronologia",
+    "unit": 57,
+    "char_start": 2673,
+    "char_end": 2823,
+    "sentence": "1918\nPedro Aguirre Cerda nombra a Gabriela Mistral profesora de Castellano y Directora del Liceo de Punta Arenas, donde permanece hasta abril de 1919.",
+    "level": 0
+   }
+  },
+  {
+   "n": 3,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_02a9d17833fd"
+   ],
+   "notation": "nombrar directora {sujeto: Luis Orrego Luco, objeto: Gabriela Mistral, de: Los Andes, a pedido de: Pedro Aguirre Cerda}, 1919",
+   "sources": [
+    "Luis Orrego Luco (1866-1948)"
+   ],
+   "sentences": [
+    "1919\nRealiza una gira por el sur del país, para evaluar y remediar las necesidades de esa región. A pedido de su colega parlamentario; Pedro Aguirre Cerda, nombra directora del colegio de la ciudad de Los Andes a la poeta Gabriela Mistral. Su obra más destacada, sin embargo, fue la promulgación de la \"Ley de Instrucción Primaria Obligatoria\""
+   ],
+   "statement": {
+    "id": "s_02a9d17833fd",
+    "tier": "periodo",
+    "predicate": "nombrar directora",
+    "predicate_text": "nombra directora del colegio de la ciudad de Los Andes a la poeta Gabriela Mistral",
+    "canonical": "p_be1528991b78",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_d57f71d22381",
+      "as": "Luis Orrego Luco"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "de",
+      "entity": "e_c6ec6ed2512b",
+      "as": "Los Andes"
+     },
+     {
+      "role": "a pedido de",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     }
+    ],
+    "time": {
+     "value": "1919",
+     "kind": "year",
+     "start": "1919-01-01",
+     "end": "1919-12-31",
+     "explicit": true
+    },
+    "stem": "Luis Orrego Luco (1866-1948)",
+    "title": "Luis Orrego Luco (1866-1948)",
+    "part": "cronologia",
+    "unit": 42,
+    "char_start": 4017,
+    "char_end": 4360,
+    "sentence": "1919\nRealiza una gira por el sur del país, para evaluar y remediar las necesidades de esa región. A pedido de su colega parlamentario; Pedro Aguirre Cerda, nombra directora del colegio de la ciudad de Los Andes a la poeta Gabriela Mistral. Su obra más destacada, sin embargo, fue la promulgación de la \"Ley de Instrucción Primaria Obligatoria\"",
+    "level": 0
+   }
+  },
+  {
+   "n": 4,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_97ee9682f34c"
+   ],
+   "notation": "escribir {sujeto: Gabriela Mistral, a: Pedro Aguirre Cerda}, dic 1926",
+   "sources": [
+    "Gabriela Mistral (1889-1957)"
+   ],
+   "sentences": [
+    "1926\nMistral se traslada a vivir a Fontainebleau, Francia. En diciembre escribe a Pedro Aguirre Cerda. Se desempeña como Consejera del Instituto Internacional de Cooperación Intelectual de la Sociedad de las Naciones."
+   ],
+   "statement": {
+    "id": "s_97ee9682f34c",
+    "tier": "periodo",
+    "predicate": "escribir",
+    "predicate_text": "escribe",
+    "canonical": "p_6aaf02f17df8",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "a",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     }
+    ],
+    "time": {
+     "value": "1926-12",
+     "kind": "date",
+     "start": "1926-12-01",
+     "end": "1926-12-31",
+     "explicit": true
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "cronologia",
+    "unit": 71,
+    "char_start": 4697,
+    "char_end": 4914,
+    "sentence": "1926\nMistral se traslada a vivir a Fontainebleau, Francia. En diciembre escribe a Pedro Aguirre Cerda. Se desempeña como Consejera del Instituto Internacional de Cooperación Intelectual de la Sociedad de las Naciones.",
+    "level": 0
+   }
+  },
+  {
+   "n": 5,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_f907c4de387e"
+   ],
+   "notation": "promover la traducción {sujeto: Pedro Aguirre Cerda, sujeto: Adelaida Velasco Galdós, de: Gabriela Mistral}, 1930–1939",
+   "sources": [
+    "Gabriela Mistral (1889-1957)"
+   ],
+   "sentences": [
+    "Pedro Aguirre Cerda (1879-1941), con quien tuvo una estrecha relación de amistad, y la escritora ecuatoriana Adelaida Velasco Galdós (1894-1967) mostraron interés en respaldar su candidatura promoviendo la traducción de sus obras."
+   ],
+   "statement": {
+    "id": "s_f907c4de387e",
+    "tier": "periodo",
+    "predicate": "promover la traducción",
+    "predicate_text": "promoviendo la traducción de sus obras",
+    "canonical": "p_074624aadf20",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     },
+     {
+      "role": "sujeto",
+      "entity": "e_72a33f363fd6",
+      "as": "Adelaida Velasco Galdós"
+     },
+     {
+      "role": "de",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     }
+    ],
+    "time": {
+     "value": "1930/1939",
+     "kind": "period",
+     "start": "1930-01-01",
+     "end": "1939-12-31",
+     "explicit": false
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "presentacion",
+    "unit": 27,
+    "char_start": 5756,
+    "char_end": 5986,
+    "sentence": "Pedro Aguirre Cerda (1879-1941), con quien tuvo una estrecha relación de amistad, y la escritora ecuatoriana Adelaida Velasco Galdós (1894-1967) mostraron interés en respaldar su candidatura promoviendo la traducción de sus obras.",
+    "level": 0
+   }
+  },
+  {
+   "n": 6,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_1a2581e7c9f9"
+   ],
+   "notation": "designar {sujeto: Pedro Aguirre Cerda, objeto: Gabriela Mistral, atributo: Enviado Extraordinario y Ministro Plenipotenciario, ante: América Central, en: San José de Costa Rica}, 1939",
+   "sources": [
+    "Gabriela Mistral (1889-1957)"
+   ],
+   "sentences": [
+    "1939\nEl Presidente de Chile, don Pedro Aguirre Cerda, la designa \"Enviado Extraordinario y Ministro Plenipotenciario\", ante los gobiernos de América Central, con residencia en San José de Costa Rica, cargo que ella no acepta por razones de salud"
+   ],
+   "statement": {
+    "id": "s_1a2581e7c9f9",
+    "tier": "periodo",
+    "predicate": "designar",
+    "predicate_text": "designa",
+    "canonical": "p_8f77ae06ca75",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     },
+     {
+      "role": "atributo",
+      "entity": "e_1c2ae5b23de8",
+      "as": "Enviado Extraordinario y Ministro Plenipotenciario"
+     },
+     {
+      "role": "ante",
+      "entity": "e_c65b7eca2c28",
+      "as": "América Central"
+     },
+     {
+      "role": "en",
+      "entity": "e_9f9b23769eb9",
+      "as": "San José de Costa Rica"
+     }
+    ],
+    "time": {
+     "value": "1939",
+     "kind": "year",
+     "start": "1939-01-01",
+     "end": "1939-12-31",
+     "explicit": true
+    },
+    "stem": "Gabriela Mistral (1889-1957)",
+    "title": "Gabriela Mistral (1889-1957)",
+    "part": "cronologia",
+    "unit": 89,
+    "char_start": 8716,
+    "char_end": 8961,
+    "sentence": "1939\nEl Presidente de Chile, don Pedro Aguirre Cerda, la designa \"Enviado Extraordinario y Ministro Plenipotenciario\", ante los gobiernos de América Central, con residencia en San José de Costa Rica, cargo que ella no acepta por razones de salud",
+    "level": 0
+   }
+  },
+  {
+   "n": 7,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_13064986c6f0"
+   ],
+   "notation": "promover el otorgamiento {sujeto: Pedro Aguirre Cerda, de: Premio Nobel de Literatura, a: Gabriela Mistral}, 1939",
+   "sources": [
+    "Pedro Aguirre Cerda (1879-1941)"
+   ],
+   "sentences": [
+    "En 1939 promovió el otorgamiento del Premio Nobel de Literatura a Gabriela Mistral, con quien lo unía una estrecha amistad, aunque ésta recién lo obtuvo en 1945."
+   ],
+   "statement": {
+    "id": "s_13064986c6f0",
+    "tier": "periodo",
+    "predicate": "promover el otorgamiento",
+    "predicate_text": "promovió el otorgamiento",
+    "canonical": "p_33e4f14dfdcc",
+    "args": [
+     {
+      "role": "sujeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     },
+     {
+      "role": "de",
+      "entity": "e_caccfca4715c",
+      "as": "Premio Nobel de Literatura"
+     },
+     {
+      "role": "a",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     }
+    ],
+    "time": {
+     "value": "1939",
+     "kind": "year",
+     "start": "1939-01-01",
+     "end": "1939-12-31",
+     "explicit": true
+    },
+    "stem": "Pedro Aguirre Cerda (1879-1941)",
+    "title": "Pedro Aguirre Cerda (1879-1941)",
+    "part": "presentacion",
+    "unit": 15,
+    "char_start": 3488,
+    "char_end": 3649,
+    "sentence": "En 1939 promovió el otorgamiento del Premio Nobel de Literatura a Gabriela Mistral, con quien lo unía una estrecha amistad, aunque ésta recién lo obtuvo en 1945.",
+    "level": 0
+   }
+  },
+  {
+   "n": 8,
+   "query": 0,
+   "level": 0,
+   "own": true,
+   "ids": [
+    "s_7862946fc266"
+   ],
+   "notation": "unir {sujeto: «una estrecha amistad», objeto: Pedro Aguirre Cerda, con: Gabriela Mistral}, 1939–1941",
+   "sources": [
+    "Pedro Aguirre Cerda (1879-1941)"
+   ],
+   "sentences": [
+    "En 1939 promovió el otorgamiento del Premio Nobel de Literatura a Gabriela Mistral, con quien lo unía una estrecha amistad, aunque ésta recién lo obtuvo en 1945."
+   ],
+   "statement": {
+    "id": "s_7862946fc266",
+    "tier": "periodo",
+    "predicate": "unir",
+    "predicate_text": "lo unía una estrecha amistad",
+    "canonical": "p_700a8971de44",
+    "args": [
+     {
+      "role": "sujeto",
+      "literal": "una estrecha amistad"
+     },
+     {
+      "role": "objeto",
+      "entity": "e_e76a6a4ae998",
+      "as": "Pedro Aguirre Cerda"
+     },
+     {
+      "role": "con",
+      "entity": "e_0aaf67b5ace7",
+      "as": "Gabriela Mistral"
+     }
+    ],
+    "time": {
+     "value": "1939/1941",
+     "kind": "period",
+     "start": "1939-01-01",
+     "end": "1941-12-31",
+     "explicit": false
+    },
+    "stem": "Pedro Aguirre Cerda (1879-1941)",
+    "title": "Pedro Aguirre Cerda (1879-1941)",
+    "part": "presentacion",
+    "unit": 15,
+    "char_start": 3488,
+    "char_end": 3649,
+    "sentence": "En 1939 promovió el otorgamiento del Premio Nobel de Literatura a Gabriela Mistral, con quien lo unía una estrecha amistad, aunque ésta recién lo obtuvo en 1945.",
+    "level": 0
+   }
+  }
+ ],
+ "seconds": 4.03,
+ "cost": 0.00025858128,
+ "id": "rel-1",
+ "kind": "dos entidades"
+}

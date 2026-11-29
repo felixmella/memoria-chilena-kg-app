@@ -1,0 +1,15 @@
+{
+ "id": "naive-3",
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "Gabriela Mistral"
+  ],
+  "desde": null,
+  "hasta": null,
+  "tipo": "vida"
+ },
+ "seconds": 0.6,
+ "cost": 2.35396e-05,
+ "calls": 1
+}

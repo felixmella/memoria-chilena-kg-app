@@ -1,0 +1,2964 @@
+{
+ "id": "naive-7",
+ "espera": "si",
+ "answer": {
+  "id": "a_6078ff09d3ca",
+  "graph": "corpus-final",
+  "question": "violeta parra",
+  "asked_at": "2026-11-29T23:05:52+00:00",
+  "kind": "modelo",
+  "inGraph": true,
+  "text": "Violeta Parra nació el 4 de octubre de 1917 en San Carlos, hija de Nicanor Parra Parra y Clarisa Sandoval [2][3]. Vivió su infancia en Chillán (1917–1927) y en 1921 llegó a vivir a Lautaro junto con Nicanor Parra Parra [4][5]. En 1929 compuso sus primeras canciones en guitarra y en 1934 cantó en distintos restaurantes junto a Hilda Parra [7][8]. En 1938 contrajo matrimonio con Luis Cereceda, de quien se separó en 1948 [10][12]. Grabó su primer disco sencillo junto a Hilda Parra en 1949, y en 1953 Radio Chilena la contrató para una serie de programas folclóricos [13][14]. Obtuvo el premio Caupolicán en 1955, año en que recorrió Polonia, la Unión Soviética y Francia y residió en París hasta 1957 [15][16][18]. En 1958 fundó el Museo Nacional del Arte Folclórico Chileno y en 1959 se desarrolló como arpillerista [21][23]. En 1960 conoció y se enamoró de Gilbert Favré, y en 1961 se instaló en París y recorrió Europa [26][27][28][29]. En 1964 expuso sus pinturas, óleos, arpilleras y esculturas en alambre en el Museé Des Arts Décoratifs del Palacio Louvre, en París [30]. De regreso en Chile en 1965, se instaló con una carpa en La Reina, pretendiendo un centro de actividad artística [31][32][33]. Grabó Ultimas composiciones en 1966 y se suicidó el 5 de febrero de 1967 en su carpa de La Reina [38][39][40]. Fue destacada junto a Margot Loyola, Gabriela Pizarro y Héctor Pavez en la Nueva Canción Chilena, e inspiró varios libros biográficos y la obra Violeta se fue a los cielos [48][54][55].",
+  "sentences": [
+   {
+    "text": "Violeta Parra nació el 4 de octubre de 1917 en San Carlos, hija de Nicanor Parra Parra y Clarisa Sandoval [2][3].",
+    "cites": [
+     2,
+     3
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "Vivió su infancia en Chillán (1917–1927) y en 1921 llegó a vivir a Lautaro junto con Nicanor Parra Parra [4][5].",
+    "cites": [
+     4,
+     5
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "En 1929 compuso sus primeras canciones en guitarra y en 1934 cantó en distintos restaurantes junto a Hilda Parra [7][8].",
+    "cites": [
+     7,
+     8
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "En 1938 contrajo matrimonio con Luis Cereceda, de quien se separó en 1948 [10][12].",
+    "cites": [
+     10,
+     12
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "Grabó su primer disco sencillo junto a Hilda Parra en 1949, y en 1953 Radio Chilena la contrató para una serie de programas folclóricos [13][14].",
+    "cites": [
+     13,
+     14
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "Obtuvo el premio Caupolicán en 1955, año en que recorrió Polonia, la Unión Soviética y Francia y residió en París hasta 1957 [15][16][18].",
+    "cites": [
+     15,
+     16,
+     18
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "En 1958 fundó el Museo Nacional del Arte Folclórico Chileno y en 1959 se desarrolló como arpillerista [21][23].",
+    "cites": [
+     21,
+     23
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "En 1960 conoció y se enamoró de Gilbert Favré, y en 1961 se instaló en París y recorrió Europa [26][27][28][29].",
+    "cites": [
+     26,
+     27,
+     28,
+     29
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "En 1964 expuso sus pinturas, óleos, arpilleras y esculturas en alambre en el Museé Des Arts Décoratifs del Palacio Louvre, en París [30].",
+    "cites": [
+     30
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "De regreso en Chile en 1965, se instaló con una carpa en La Reina, pretendiendo un centro de actividad artística [31][32][33].",
+    "cites": [
+     31,
+     32,
+     33
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "Grabó Ultimas composiciones en 1966 y se suicidó el 5 de febrero de 1967 en su carpa de La Reina [38][39][40].",
+    "cites": [
+     38,
+     39,
+     40
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "Fue destacada junto a Margot Loyola, Gabriela Pizarro y Héctor Pavez en la Nueva Canción Chilena, e inspiró varios libros biográficos y la obra Violeta se fue a los cielos [48][54][55].",
+    "cites": [
+     48,
+     54,
+     55
+    ],
+    "queries": [],
+    "flags": []
+   }
+  ],
+  "rows": [
+   {
+    "n": 1,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_19d34d88b8d7",
+      "tier": "periodo",
+      "predicate": "profundizar",
+      "predicate_text": "profundizaron",
+      "canonical": "p_af0ff0eab71d",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_d990c0f63473",
+        "as": "Pablo Garrido"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_b11d950b9cca",
+        "as": "Margot Loyola"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       },
+       {
+        "role": "en",
+        "literal": "los sustratos popular, indígena y africano de las expresiones folclóricas"
+       }
+      ],
+      "time": {
+       "value": "XX",
+       "kind": "century",
+       "start": "1900-01-01",
+       "end": "1999-12-31",
+       "explicit": false
+      },
+      "stem": "Estudios de folclor, cultura popular y patrimonio cultural inmaterial (1909-2003)",
+      "title": "Estudios de folclor, cultura popular y patrimonio cultural inmaterial (1909-2003)",
+      "part": "presentacion",
+      "unit": 8,
+      "char_start": 1989,
+      "char_end": 2501,
+      "sentence": "Al alero de la Universidad de Chile, pero con planteamientos autónomos respecto de los estudios dominantes en esos años, se desarrolló la labor de Pablo Garrido (1905-1982) y Margot Loyola (1918-2015), quienes, junto a la actividad de investigación y difusión realizada por Violeta Parra (1917-1967), profundizaron en los sustratos popular, indígena y africano de las expresiones folclóricas, haciendo énfasis, además, en la necesidad de relacionarse de una forma más cercana con las comunidades en este proceso."
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_2bec39f0fa5b",
+      "tier": "periodo",
+      "predicate": "ser hija",
+      "predicate_text": "",
+      "canonical": "p_112145af82c2",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       },
+       {
+        "role": "de",
+        "entity": "e_7fc5e61860c4",
+        "as": "Nicanor Parra"
+       },
+       {
+        "role": "de",
+        "entity": "e_2f36bb57d2fc",
+        "as": "Clarisa Sandoval"
+       }
+      ],
+      "time": {
+       "value": "1917-10-04",
+       "kind": "date",
+       "start": "1917-10-04",
+       "end": "1917-10-04",
+       "explicit": true
+      },
+      "stem": "Violeta Parra (1917-1967)",
+      "title": "Violeta Parra (1917-1967)",
+      "part": "cronologia",
+      "unit": 18,
+      "char_start": 0,
+      "char_end": 113,
+      "sentence": "1917\n4 de octubre. Nace en San Carlos, provincia de Ñuble Violeta Parra. Hija de Nicanor Parra y Clarisa Sandoval"
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_d089dd1b2219",
+      "tier": "periodo",
+      "predicate": "nacer",
+      "predicate_text": "",
+      "canonical": "p_d351fa946f89",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       },
+       {
+        "role": "en",
+        "entity": "e_c4bba0a03a03",
+        "as": "San Carlos"
+       }
+      ],
+      "time": {
+       "value": "1917-10-04",
+       "kind": "date",
+       "start": "1917-10-04",
+       "end": "1917-10-04",
+       "explicit": true
+      },
+      "stem": "Violeta Parra (1917-1967)",
+      "title": "Violeta Parra (1917-1967)",
+      "part": "cronologia",
+      "unit": 18,
+      "char_start": 0,
+      "char_end": 113,
+      "sentence": "1917\n4 de octubre. Nace en San Carlos, provincia de Ñuble Violeta Parra. Hija de Nicanor Parra y Clarisa Sandoval"
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_993c90b79ce6",
+      "tier": "periodo",
+      "predicate": "vivir la infancia",
+      "predicate_text": "vivió su infancia",
+      "canonical": "p_0253abf25be3",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       },
+       {
+        "role": "en",
+        "entity": "e_20a31cab44ca",
+        "as": "Chillán"
+       }
+      ],
+      "time": {
+       "value": "1917/1927",
+       "kind": "period",
+       "start": "1917-01-01",
+       "end": "1927-12-31",
+       "explicit": false
+      },
+      "stem": "Violeta Parra (1917-1967)",
+      "title": "Violeta Parra (1917-1967)",
+      "part": "presentacion",
+      "unit": 3,
+      "char_start": 431,
+      "char_end": 610,
+      "sentence": "Hija de una familia tradicional del sur de Chile, Violeta vivió su infancia en distintas localidades de la zona de Chillán, sector donde tuvo sus primeras experiencias artísticas."
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_bc951db274ce",
+      "tier": "periodo",
+      "predicate": "llegar a vivir",
+      "predicate_text": "Llega a vivir",
+      "canonical": "p_a8c28ff883d0",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       },
+       {
+        "role": "a",
+        "entity": "e_eaf5eaaa148c",
+        "as": "Lautaro"
+       },
+       {
+        "role": "junto con",
+        "entity": "e_7fc5e61860c4",
+        "as": "Nicanor Parra"
+       }
+      ],
+      "time": {
+       "value": "1921",
+       "kind": "year",
+       "start": "1921-01-01",
+       "end": "1921-12-31",
+       "explicit": true
+      },
+      "stem": "Violeta Parra (1917-1967)",
+      "title": "Violeta Parra (1917-1967)",
+      "part": "cronologia",
+      "unit": 19,
+      "char_start": 115,
+      "char_end": 194,
+      "sentence": "1921\nLlega a vivir a Lautaro, junto con su familia, por el traslado de su padre"
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_68fe5b5fe719",
+      "tier": "periodo",
+      "predicate": "volver",
+      "predicate_text": "vuelve",
+      "canonical": "p_60ab455fc4e5",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       },
+       {
+        "role": "a",
+        "entity": "e_20a31cab44ca",
+        "as": "Chillán"
+       }
+      ],
+      "time": {
+       "value": "1927",
+       "kind": "year",
+       "start": "1927-01-01",
+       "end": "1927-12-31",
+       "explicit": true
+      },
+      "stem": "Violeta Parra (1917-1967)",
+      "title": "Violeta Parra (1917-1967)",
+      "part": "cronologia",
+      "unit": 20,
+      "char_start": 196,
+      "char_end": 228,
+      "sentence": "1927\nLa familia vuelve a Chillán"
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_9e53fcb21023",
+      "tier": "periodo",
+      "predicate": "componer",
+      "predicate_text": "Compone",
+      "canonical": "p_aab8b9a5945c",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       },
+       {
+        "role": "objeto",
+        "literal": "sus primeras canciones en guitarra"
+       }
+      ],
+      "time": {
+       "value": "1929",
+       "kind": "year",
+       "start": "1929-01-01",
+       "end": "1929-12-31",
+       "explicit": true
+      },
+      "stem": "Violeta Parra (1917-1967)",
+      "title": "Violeta Parra (1917-1967)",
+      "part": "cronologia",
+      "unit": 21,
+      "char_start": 230,
+      "char_end": 277,
+      "sentence": "1929\nCompone sus primeras canciones en guitarra"
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_2d1724f755d0",
+      "tier": "periodo",
+      "predicate": "cantar",
+      "predicate_text": "cantar",
+      "canonical": "p_ad900d7b11e9",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       },
+       {
+        "role": "en",
+        "literal": "distintos restaurantes"
+       },
+       {
+        "role": "con",
+        "entity": "e_38b512e33d42",
+        "as": "Hilda Parra"
+       }
+      ],
+      "time": {
+       "value": "1934",
+       "kind": "year",
+       "start": "1934-01-01",
+       "end": "1934-12-31",
+       "explicit": false
+      },
+      "stem": "Violeta Parra (1917-1967)",
+      "title": "Violeta Parra (1917-1967)",
+      "part": "presentacion",
+      "unit": 5,
+      "char_start": 649,
+      "char_end": 762,
+      "sentence": "Ello le permitió en forma precoz, a los 17 años, cantar en distintos restaurantes acompañada de su hermana Hilda."
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_03ce153e0e10",
+      "tier": "periodo",
+      "predicate": "conocer",
+      "predicate_text": "conoció",
+      "canonical": "p_b61e0db66a0a",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       },
+       {
+        "role": "a",
+        "entity": "e_ae67f99bd508",
+        "as": "Luis Cereceda"
+       }
+      ],
+      "time": {
+       "value": "1937",
+       "kind": "year",
+       "start": "1937-01-01",
+       "end": "1937-12-31",
+       "explicit": false
+      },
+      "stem": "Violeta Parra (1917-1967)",
+      "title": "Violeta Parra (1917-1967)",
+      "part": "presentacion",
+      "unit": 6,
+      "char_start": 763,
+      "char_end": 917,
+      "sentence": "Luego de su traslado a Santiago, en aquel mismo ambiente, conoció al ferroviario Luis Cereceda, con quien contrajo matrimonio en 1938 y formó una familia."
+     },
+     {
+      "id": "s_b41a6b833c9f",
+      "tier": "periodo",
+      "predicate": "conocer",
+      "predicate_text": "Conoce",
+      "canonical": "p_b61e0db66a0a",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       },
+       {
+        "role": "a",
+        "entity": "e_ae67f99bd508",
+        "as": "Luis Cereceda"
+       }
+      ],
+      "time": {
+       "value": "1937",
+       "kind": "year",
+       "start": "1937-01-01",
+       "end": "1937-12-31",
+       "explicit": true
+      },
+      "stem": "Violeta Parra (1917-1967)",
+      "title": "Violeta Parra (1917-1967)",
+      "part": "cronologia",
+      "unit": 22,
+      "char_start": 279,
+      "char_end": 366,
+      "sentence": "1937\nConoce a Luis Cereceda, ferroviario, con quien contrae matrimonio al año siguiente"
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_eabc528172a0",
+      "tier": "periodo",
+      "predicate": "contraer matrimonio",
+      "predicate_text": "contrajo matrimonio",
+      "canonical": "p_d370edc07ceb",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       },
+       {
+        "role": "con",
+        "entity": "e_ae67f99bd508",
+        "as": "Luis Cereceda"
+       }
+      ],
+      "time": {
+       "value": "1938",
+       "kind": "year",
+       "start": "1938-01-01",
+       "end": "1938-12-31",
+       "explicit": true
+      },
+      "stem": "Violeta Parra (1917-1967)",
+      "title": "Violeta Parra (1917-1967)",
+      "part": "presentacion",
+      "unit": 6,
+      "char_start": 763,
+      "char_end": 917,
+      "sentence": "Luego de su traslado a Santiago, en aquel mismo ambiente, conoció al ferroviario Luis Cereceda, con quien contrajo matrimonio en 1938 y formó una familia."
+     },
+     {
+      "id": "s_03d905420b00",
+      "tier": "periodo",
+      "predicate": "contraer matrimonio",
+      "predicate_text": "contrae matrimonio",
+      "canonical": "p_d370edc07ceb",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       },
+       {
+        "role": "con",
+        "entity": "e_ae67f99bd508",
+        "as": "Luis Cereceda"
+       }
+      ],
+      "time": {
+       "value": "1938",
+       "kind": "year",
+       "start": "1938-01-01",
+       "end": "1938-12-31",
+       "explicit": false
+      },
+      "stem": "Violeta Parra (1917-1967)",
+      "title": "Violeta Parra (1917-1967)",
+      "part": "cronologia",
+      "unit": 22,
+      "char_start": 279,
+      "char_end": 366,
+      "sentence": "1937\nConoce a Luis Cereceda, ferroviario, con quien contrae matrimonio al año siguiente"
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_6af0d7f26313",
+      "tier": "periodo",
+      "predicate": "terminar el matrimonio",
+      "predicate_text": "terminó",
+      "canonical": "p_b9058dcbd7cb",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       },
+       {
+        "role": "con",
+        "entity": "e_ae67f99bd508",
+        "as": "Luis Cereceda"
+       }
+      ],
+      "time": {
+       "value": "1948",
+       "kind": "year",
+       "start": "1948-01-01",
+       "end": "1948-12-31",
+       "explicit": false
+      },
+      "stem": "Violeta Parra (1917-1967)",
+      "title": "Violeta Parra (1917-1967)",
+      "part": "presentacion",
+      "unit": 7,
+      "char_start": 918,
+      "char_end": 958,
+      "sentence": "Su matrimonio terminó diez años después."
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_3b9d4d88fc66",
+      "tier": "periodo",
+      "predicate": "separarse",
+      "predicate_text": "Se separa",
+      "canonical": "p_a2d60267ce62",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       },
+       {
+        "role": "de",
+        "entity": "e_ae67f99bd508",
+        "as": "Luis Cereceda"
+       }
+      ],
+      "time": {
+       "value": "1948",
+       "kind": "year",
+       "start": "1948-01-01",
+       "end": "1948-12-31",
+       "explicit": true
+      },
+      "stem": "Violeta Parra (1917-1967)",
+      "title": "Violeta Parra (1917-1967)",
+      "part": "cronologia",
+      "unit": 23,
+      "char_start": 368,
+      "char_end": 394,
+      "sentence": "1948\nSe separa de Cereceda"
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_2e5293c6676e",
+      "tier": "periodo",
+      "predicate": "grabar",
+      "predicate_text": "Graba",
+      "canonical": "p_0cdcad9bec14",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       },
+       {
+        "role": "objeto",
+        "literal": "su primer disco sencillo"
+       },
+       {
+        "role": "junto a",
+        "entity": "e_38b512e33d42",
+        "as": "Hilda Parra"
+       }
+      ],
+      "time": {
+       "value": "1949",
+       "kind": "year",
+       "start": "1949-01-01",
+       "end": "1949-12-31",
+       "explicit": true
+      },
+      "stem": "Violeta Parra (1917-1967)",
+      "title": "Violeta Parra (1917-1967)",
+      "part": "cronologia",
+      "unit": 24,
+      "char_start": 396,
+      "char_end": 458,
+      "sentence": "1949\nGraba, junto a su hermana Hilda, su primer disco sencillo"
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_61fa4b87f7b7",
+      "tier": "periodo",
+      "predicate": "contratar",
+      "predicate_text": "Es contratada",
+      "canonical": "p_f30e033a7900",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_479a1c12c61f",
+        "as": "Radio Chilena"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       },
+       {
+        "role": "para",
+        "literal": "una serie de programas folclóricos"
+       }
+      ],
+      "time": {
+       "value": "1953",
+       "kind": "year",
+       "start": "1953-01-01",
+       "end": "1953-12-31",
+       "explicit": true
+      },
+      "stem": "Violeta Parra (1917-1967)",
+      "title": "Violeta Parra (1917-1967)",
+      "part": "cronologia",
+      "unit": 25,
+      "char_start": 460,
+      "char_end": 536,
+      "sentence": "1953\nEs contratada por Radio Chilena para una serie de programas folclóricos"
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_bed419774cea",
+      "tier": "periodo",
+      "predicate": "obtener",
+      "predicate_text": "Obtiene",
+      "canonical": "p_d13ac57f4b47",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_cce762838681",
+        "as": "premio Caupolicán"
+       }
+      ],
+      "time": {
+       "value": "1955",
+       "kind": "year",
+       "start": "1955-01-01",
+       "end": "1955-12-31",
+       "explicit": true
+      },
+      "stem": "Violeta Parra (1917-1967)",
+      "title": "Violeta Parra (1917-1967)",
+      "part": "cronologia",
+      "unit": 26,
+      "char_start": 538,
+      "char_end": 628,
+      "sentence": "1955\nObtiene el premio Caupolicán, otorgado por la Asociación de Cronistas de Espectáculos"
+     }
+    ]
+   },
+   {
+    "n": 16,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_675677529ad9",
+      "tier": "periodo",
+      "predicate": "recorrer",
+      "predicate_text": "Recorre",
+      "canonical": "p_e8bb17c6fb74",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_a0bc6bfaaf4e",
+        "as": "Polonia"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_1072f12dc996",
+        "as": "URSS"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_a52fa11e6e12",
+        "as": "Francia"
+       }
+      ],
+      "time": {
+       "value": "1955",
+       "kind": "year",
+       "start": "1955-01-01",
+       "end": "1955-12-31",
+       "explicit": true
+      },
+      "stem": "Violeta Parra (1917-1967)",
+      "title": "Violeta Parra (1917-1967)",
+      "part": "cronologia",
+      "unit": 27,
+      "char_start": 630,
+      "char_end": 733,
+      "sentence": "1955\nRecorre Polonia, URSS y Francia. Reside en París durante dos años, donde graba sus primeros discos"
+     }
+    ]
+   },
+   {
+    "n": 17,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_5fc183003d65",
+      "tier": "periodo",
+      "predicate": "grabar",
+      "predicate_text": "graba",
+      "canonical": "p_0cdcad9bec14",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       },
+       {
+        "role": "objeto",
+        "literal": "sus primeros discos"
+       }
+      ],
+      "time": {
+       "value": "1955/1957",
+       "kind": "period",
+       "start": "1955-01-01",
+       "end": "1957-12-31",
+       "explicit": false
+      },
+      "stem": "Violeta Parra (1917-1967)",
+      "title": "Violeta Parra (1917-1967)",
+      "part": "cronologia",
+      "unit": 27,
+      "char_start": 630,
+      "char_end": 733,
+      "sentence": "1955\nRecorre Polonia, URSS y Francia. Reside en París durante dos años, donde graba sus primeros discos"
+     }
+    ]
+   },
+   {
+    "n": 18,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_96e2bb1c331e",
+      "tier": "periodo",
+      "predicate": "residir",
+      "predicate_text": "Reside",
+      "canonical": "p_9cf19ded9b2f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       },
+       {
+        "role": "en",
+        "entity": "e_ee5a5d36602d",
+        "as": "París"
+       }
+      ],
+      "time": {
+       "value": "1955/1957",
+       "kind": "period",
+       "start": "1955-01-01",
+       "end": "1957-12-31",
+       "explicit": false
+      },
+      "stem": "Violeta Parra (1917-1967)",
+      "title": "Violeta Parra (1917-1967)",
+      "part": "cronologia",
+      "unit": 27,
+      "char_start": 630,
+      "char_end": 733,
+      "sentence": "1955\nRecorre Polonia, URSS y Francia. Reside en París durante dos años, donde graba sus primeros discos"
+     }
+    ]
+   },
+   {
+    "n": 19,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_48ae9278426e",
+      "tier": "periodo",
+      "predicate": "regresar",
+      "predicate_text": "Regresa",
+      "canonical": "p_60ab455fc4e5",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       },
+       {
+        "role": "a",
+        "literal": "Chile"
+       }
+      ],
+      "time": {
+       "value": "1956",
+       "kind": "year",
+       "start": "1956-01-01",
+       "end": "1956-12-31",
+       "explicit": true
+      },
+      "stem": "Violeta Parra (1917-1967)",
+      "title": "Violeta Parra (1917-1967)",
+      "part": "cronologia",
+      "unit": 28,
+      "char_start": 735,
+      "char_end": 858,
+      "sentence": "1956\nRegresa a Chile y se traslada al año siguiente Concepción. En 1958 funda el Museo Nacional del Arte Folclórico Chileno"
+     }
+    ]
+   },
+   {
+    "n": 20,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_c4e7d81b938a",
+      "tier": "periodo",
+      "predicate": "trasladarse",
+      "predicate_text": "se traslada",
+      "canonical": "p_3ce867c1d2a0",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       },
+       {
+        "role": "a",
+        "entity": "e_b5bc408b341c",
+        "as": "Concepción"
+       }
+      ],
+      "time": {
+       "value": "1957",
+       "kind": "year",
+       "start": "1957-01-01",
+       "end": "1957-12-31",
+       "explicit": false
+      },
+      "stem": "Violeta Parra (1917-1967)",
+      "title": "Violeta Parra (1917-1967)",
+      "part": "cronologia",
+      "unit": 28,
+      "char_start": 735,
+      "char_end": 858,
+      "sentence": "1956\nRegresa a Chile y se traslada al año siguiente Concepción. En 1958 funda el Museo Nacional del Arte Folclórico Chileno"
+     }
+    ]
+   },
+   {
+    "n": 21,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_0f79496efb32",
+      "tier": "periodo",
+      "predicate": "fundar",
+      "predicate_text": "funda",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_6c50a6b438cf",
+        "as": "Museo Nacional del Arte Folclórico Chileno"
+       }
+      ],
+      "time": {
+       "value": "1958",
+       "kind": "year",
+       "start": "1958-01-01",
+       "end": "1958-12-31",
+       "explicit": true
+      },
+      "stem": "Violeta Parra (1917-1967)",
+      "title": "Violeta Parra (1917-1967)",
+      "part": "cronologia",
+      "unit": 28,
+      "char_start": 735,
+      "char_end": 858,
+      "sentence": "1956\nRegresa a Chile y se traslada al año siguiente Concepción. En 1958 funda el Museo Nacional del Arte Folclórico Chileno"
+     }
+    ]
+   },
+   {
+    "n": 22,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_e6db84f6e280",
+      "tier": "periodo",
+      "predicate": "volver",
+      "predicate_text": "Vuelve",
+      "canonical": "p_60ab455fc4e5",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       },
+       {
+        "role": "a",
+        "entity": "e_6e4a5777d55e",
+        "as": "Santiago"
+       }
+      ],
+      "time": {
+       "value": "1958",
+       "kind": "year",
+       "start": "1958-01-01",
+       "end": "1958-12-31",
+       "explicit": true
+      },
+      "stem": "Violeta Parra (1917-1967)",
+      "title": "Violeta Parra (1917-1967)",
+      "part": "cronologia",
+      "unit": 29,
+      "char_start": 860,
+      "char_end": 882,
+      "sentence": "1958\nVuelve a Santiago"
+     }
+    ]
+   },
+   {
+    "n": 23,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_47a5e052f995",
+      "tier": "periodo",
+      "predicate": "desarrollarse",
+      "predicate_text": "aprovecha para desarrollarse",
+      "canonical": "p_7495240a8119",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       },
+       {
+        "role": "como",
+        "literal": "arpillerista"
+       }
+      ],
+      "time": {
+       "value": "1959",
+       "kind": "year",
+       "start": "1959-01-01",
+       "end": "1959-12-31",
+       "explicit": true
+      },
+      "stem": "Violeta Parra (1917-1967)",
+      "title": "Violeta Parra (1917-1967)",
+      "part": "cronologia",
+      "unit": 30,
+      "char_start": 884,
+      "char_end": 1000,
+      "sentence": "1959\nSe enferma y permanece en cama durante varios meses, ocasión que aprovecha para desarrollarse como arpillerista"
+     }
+    ]
+   },
+   {
+    "n": 24,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_57e705217da9",
+      "tier": "periodo",
+      "predicate": "enfermarse",
+      "predicate_text": "Se enferma",
+      "canonical": "p_26aa0ecb84ea",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       }
+      ],
+      "time": {
+       "value": "1959",
+       "kind": "year",
+       "start": "1959-01-01",
+       "end": "1959-12-31",
+       "explicit": true
+      },
+      "stem": "Violeta Parra (1917-1967)",
+      "title": "Violeta Parra (1917-1967)",
+      "part": "cronologia",
+      "unit": 30,
+      "char_start": 884,
+      "char_end": 1000,
+      "sentence": "1959\nSe enferma y permanece en cama durante varios meses, ocasión que aprovecha para desarrollarse como arpillerista"
+     }
+    ]
+   },
+   {
+    "n": 25,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_fabc209c960f",
+      "tier": "periodo",
+      "predicate": "permanecer",
+      "predicate_text": "permanece",
+      "canonical": "p_85d03774be14",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       },
+       {
+        "role": "en",
+        "literal": "cama"
+       }
+      ],
+      "time": {
+       "value": "1959",
+       "kind": "year",
+       "start": "1959-01-01",
+       "end": "1959-12-31",
+       "explicit": true
+      },
+      "stem": "Violeta Parra (1917-1967)",
+      "title": "Violeta Parra (1917-1967)",
+      "part": "cronologia",
+      "unit": 30,
+      "char_start": 884,
+      "char_end": 1000,
+      "sentence": "1959\nSe enferma y permanece en cama durante varios meses, ocasión que aprovecha para desarrollarse como arpillerista"
+     }
+    ]
+   },
+   {
+    "n": 26,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_b7135702f9b7",
+      "tier": "periodo",
+      "predicate": "enamorarse",
+      "predicate_text": "se enamora",
+      "canonical": "p_ddcf70c7c2ba",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       },
+       {
+        "role": "de",
+        "entity": "e_f7680fbf0c87",
+        "as": "Gilbert Favré"
+       }
+      ],
+      "time": {
+       "value": "1960",
+       "kind": "year",
+       "start": "1960-01-01",
+       "end": "1960-12-31",
+       "explicit": true
+      },
+      "stem": "Violeta Parra (1917-1967)",
+      "title": "Violeta Parra (1917-1967)",
+      "part": "cronologia",
+      "unit": 31,
+      "char_start": 1002,
+      "char_end": 1057,
+      "sentence": "1960\nConoce y se enamora del músico suizo Gilbert Favré"
+     }
+    ]
+   },
+   {
+    "n": 27,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_e769777577e1",
+      "tier": "periodo",
+      "predicate": "conocer",
+      "predicate_text": "Conoce",
+      "canonical": "p_b61e0db66a0a",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       },
+       {
+        "role": "a",
+        "entity": "e_f7680fbf0c87",
+        "as": "Gilbert Favré"
+       }
+      ],
+      "time": {
+       "value": "1960",
+       "kind": "year",
+       "start": "1960-01-01",
+       "end": "1960-12-31",
+       "explicit": true
+      },
+      "stem": "Violeta Parra (1917-1967)",
+      "title": "Violeta Parra (1917-1967)",
+      "part": "cronologia",
+      "unit": 31,
+      "char_start": 1002,
+      "char_end": 1057,
+      "sentence": "1960\nConoce y se enamora del músico suizo Gilbert Favré"
+     }
+    ]
+   },
+   {
+    "n": 28,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_63da09171282",
+      "tier": "periodo",
+      "predicate": "instalarse",
+      "predicate_text": "vuelve a instalarse",
+      "canonical": "p_3000a0f0f5a5",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       },
+       {
+        "role": "en",
+        "entity": "e_ee5a5d36602d",
+        "as": "París"
+       }
+      ],
+      "time": {
+       "value": "1961",
+       "kind": "year",
+       "start": "1961-01-01",
+       "end": "1961-12-31",
+       "explicit": true
+      },
+      "stem": "Violeta Parra (1917-1967)",
+      "title": "Violeta Parra (1917-1967)",
+      "part": "cronologia",
+      "unit": 32,
+      "char_start": 1059,
+      "char_end": 1109,
+      "sentence": "1961\nRecorre Europa y vuelve a instalarse en París"
+     }
+    ]
+   },
+   {
+    "n": 29,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_eb36bfd44041",
+      "tier": "periodo",
+      "predicate": "recorrer",
+      "predicate_text": "Recorre",
+      "canonical": "p_e8bb17c6fb74",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_0248e52bda4d",
+        "as": "Europa"
+       }
+      ],
+      "time": {
+       "value": "1961",
+       "kind": "year",
+       "start": "1961-01-01",
+       "end": "1961-12-31",
+       "explicit": true
+      },
+      "stem": "Violeta Parra (1917-1967)",
+      "title": "Violeta Parra (1917-1967)",
+      "part": "cronologia",
+      "unit": 32,
+      "char_start": 1059,
+      "char_end": 1109,
+      "sentence": "1961\nRecorre Europa y vuelve a instalarse en París"
+     }
+    ]
+   },
+   {
+    "n": 30,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_02f51aaa1060",
+      "tier": "periodo",
+      "predicate": "exponer",
+      "predicate_text": "expone",
+      "canonical": "p_a7cc1a17f2cf",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       },
+       {
+        "role": "objeto",
+        "literal": "sus pinturas, óleos, arpilleras y esculturas en alambre"
+       },
+       {
+        "role": "en",
+        "entity": "e_3cc088c81611",
+        "as": "Museé Des Arts Décoratifs"
+       },
+       {
+        "role": "de",
+        "entity": "e_0aa3ad2ace9d",
+        "as": "Palacio Louvre"
+       },
+       {
+        "role": "en",
+        "entity": "e_ee5a5d36602d",
+        "as": "París"
+       }
+      ],
+      "time": {
+       "value": "1964-04-18/1964-05-11",
+       "kind": "period",
+       "start": "1964-04-18",
+       "end": "1964-05-11",
+       "explicit": true
+      },
+      "stem": "Violeta Parra (1917-1967)",
+      "title": "Violeta Parra (1917-1967)",
+      "part": "cronologia",
+      "unit": 33,
+      "char_start": 1111,
+      "char_end": 1281,
+      "sentence": "1964\n18 de abril al 11 de mayo. Violeta Parra expone sus pinturas, óleos, arpilleras y esculturas en alambre en el Museé Des Arts Décoratifs, del Palacio Louvre, en París"
+     }
+    ]
+   },
+   {
+    "n": 31,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_150b4a087f28",
+      "tier": "periodo",
+      "predicate": "regresar",
+      "predicate_text": "Regresa",
+      "canonical": "p_60ab455fc4e5",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       },
+       {
+        "role": "a",
+        "literal": "Chile"
+       }
+      ],
+      "time": {
+       "value": "1965",
+       "kind": "year",
+       "start": "1965-01-01",
+       "end": "1965-12-31",
+       "explicit": true
+      },
+      "stem": "Violeta Parra (1917-1967)",
+      "title": "Violeta Parra (1917-1967)",
+      "part": "cronologia",
+      "unit": 34,
+      "char_start": 1283,
+      "char_end": 1420,
+      "sentence": "1965\nRegresa a Chile y se instala con una carpa en La Reina, el que pretendía fuera un centro de actividad artística. Su proyecto fracasa"
+     }
+    ]
+   },
+   {
+    "n": 32,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_1ddc6ddef6c2",
+      "tier": "periodo",
+      "predicate": "instalarse",
+      "predicate_text": "se instala",
+      "canonical": "p_3000a0f0f5a5",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       },
+       {
+        "role": "con",
+        "literal": "una carpa"
+       },
+       {
+        "role": "en",
+        "entity": "e_d0a9174f8b2d",
+        "as": "La Reina"
+       }
+      ],
+      "time": {
+       "value": "1965",
+       "kind": "year",
+       "start": "1965-01-01",
+       "end": "1965-12-31",
+       "explicit": true
+      },
+      "stem": "Violeta Parra (1917-1967)",
+      "title": "Violeta Parra (1917-1967)",
+      "part": "cronologia",
+      "unit": 34,
+      "char_start": 1283,
+      "char_end": 1420,
+      "sentence": "1965\nRegresa a Chile y se instala con una carpa en La Reina, el que pretendía fuera un centro de actividad artística. Su proyecto fracasa"
+     }
+    ]
+   },
+   {
+    "n": 33,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_25bbf7f3dbce",
+      "tier": "periodo",
+      "predicate": "pretender",
+      "predicate_text": "pretendía",
+      "canonical": "p_0b612ec7b2ac",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       },
+       {
+        "role": "objeto",
+        "literal": "un centro de actividad artística"
+       }
+      ],
+      "time": {
+       "value": "1965",
+       "kind": "year",
+       "start": "1965-01-01",
+       "end": "1965-12-31",
+       "explicit": true
+      },
+      "stem": "Violeta Parra (1917-1967)",
+      "title": "Violeta Parra (1917-1967)",
+      "part": "cronologia",
+      "unit": 34,
+      "char_start": 1283,
+      "char_end": 1420,
+      "sentence": "1965\nRegresa a Chile y se instala con una carpa en La Reina, el que pretendía fuera un centro de actividad artística. Su proyecto fracasa"
+     }
+    ]
+   },
+   {
+    "n": 34,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_21f6ba0fb72c",
+      "tier": "periodo",
+      "predicate": "fracasar",
+      "predicate_text": "fracasa",
+      "canonical": "p_ebca0dc3142a",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       }
+      ],
+      "time": {
+       "value": "1965/..",
+       "kind": "period",
+       "start": "1965-01-01",
+       "end": null,
+       "explicit": false
+      },
+      "stem": "Violeta Parra (1917-1967)",
+      "title": "Violeta Parra (1917-1967)",
+      "part": "cronologia",
+      "unit": 34,
+      "char_start": 1283,
+      "char_end": 1420,
+      "sentence": "1965\nRegresa a Chile y se instala con una carpa en La Reina, el que pretendía fuera un centro de actividad artística. Su proyecto fracasa"
+     }
+    ]
+   },
+   {
+    "n": 35,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_f27ad454ba81",
+      "tier": "periodo",
+      "predicate": "conocer el trabajo",
+      "predicate_text": "conoció",
+      "canonical": "p_7a9ea87f89ed",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_22e84d2cf0c0",
+        "as": "Luis Advis Vitaglich"
+       },
+       {
+        "role": "de",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       }
+      ],
+      "time": {
+       "value": "1966",
+       "kind": "year",
+       "start": "1966-01-01",
+       "end": "1966-12-31",
+       "explicit": true
+      },
+      "stem": "Luis Advis Vitaglich (1935-2004)",
+      "title": "Luis Advis Vitaglich (1935-2004)",
+      "part": "presentacion",
+      "unit": 10,
+      "char_start": 1399,
+      "char_end": 1556,
+      "sentence": "Luego, en 1966, escuchó a Margot Loyola (1918-2015), a través de quien conoció el trabajo de Violeta Parra (1917-1967) y la música de las cantoras populares."
+     }
+    ]
+   },
+   {
+    "n": 36,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_92d6a53ada02",
+      "tier": "periodo",
+      "predicate": "realizar",
+      "predicate_text": "realiza",
+      "canonical": "p_42d652e4f94c",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       },
+       {
+        "role": "objeto",
+        "literal": "actuaciones"
+       },
+       {
+        "role": "con",
+        "entity": "e_f7680fbf0c87",
+        "as": "Gilbert Favré"
+       }
+      ],
+      "time": {
+       "value": "1966",
+       "kind": "year",
+       "start": "1966-01-01",
+       "end": "1966-12-31",
+       "explicit": true
+      },
+      "stem": "Violeta Parra (1917-1967)",
+      "title": "Violeta Parra (1917-1967)",
+      "part": "cronologia",
+      "unit": 35,
+      "char_start": 1422,
+      "char_end": 1486,
+      "sentence": "1966\nViaja a Bolivia donde realiza actuaciones con Gilbert Favré"
+     }
+    ]
+   },
+   {
+    "n": 37,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_f8bcca2b5174",
+      "tier": "periodo",
+      "predicate": "viajar",
+      "predicate_text": "Viaja",
+      "canonical": "p_3ce867c1d2a0",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       },
+       {
+        "role": "a",
+        "entity": "e_acc61e8a37a0",
+        "as": "Bolivia"
+       }
+      ],
+      "time": {
+       "value": "1966",
+       "kind": "year",
+       "start": "1966-01-01",
+       "end": "1966-12-31",
+       "explicit": true
+      },
+      "stem": "Violeta Parra (1917-1967)",
+      "title": "Violeta Parra (1917-1967)",
+      "part": "cronologia",
+      "unit": 35,
+      "char_start": 1422,
+      "char_end": 1486,
+      "sentence": "1966\nViaja a Bolivia donde realiza actuaciones con Gilbert Favré"
+     }
+    ]
+   },
+   {
+    "n": 38,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_f31c2b59f24d",
+      "tier": "periodo",
+      "predicate": "grabar",
+      "predicate_text": "Graba",
+      "canonical": "p_0cdcad9bec14",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_892822d4c61a",
+        "as": "Ultimas composiciones"
+       }
+      ],
+      "time": {
+       "value": "1966",
+       "kind": "year",
+       "start": "1966-01-01",
+       "end": "1966-12-31",
+       "explicit": true
+      },
+      "stem": "Violeta Parra (1917-1967)",
+      "title": "Violeta Parra (1917-1967)",
+      "part": "cronologia",
+      "unit": 36,
+      "char_start": 1488,
+      "char_end": 1555,
+      "sentence": "1966\nGraba su último disco de larga duración, Ultimas composiciones"
+     }
+    ]
+   },
+   {
+    "n": 39,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_bd2aaa60d042",
+      "tier": "periodo",
+      "predicate": "suicidarse",
+      "predicate_text": "la condujo al suicidio",
+      "canonical": "p_0bcfdca8d41f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       }
+      ],
+      "time": {
+       "value": "1967-02-05",
+       "kind": "date",
+       "start": "1967-02-05",
+       "end": "1967-02-05",
+       "explicit": true
+      },
+      "stem": "Violeta Parra (1917-1967)",
+      "title": "Violeta Parra (1917-1967)",
+      "part": "presentacion",
+      "unit": 15,
+      "char_start": 2048,
+      "char_end": 2241,
+      "sentence": "Su intensidad hasta en las cosas más sencillas, sus fracasos amorosos y sus dificultades económicas, generaron en ella una gran depresión que la condujo al suicidio el día 5 de febrero de 1967."
+     }
+    ]
+   },
+   {
+    "n": 40,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_331e9aa28379",
+      "tier": "periodo",
+      "predicate": "suicidarse",
+      "predicate_text": "se suicida",
+      "canonical": "p_0bcfdca8d41f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       },
+       {
+        "role": "en",
+        "literal": "su carpa de La Reina"
+       }
+      ],
+      "time": {
+       "value": "1967-02-05",
+       "kind": "date",
+       "start": "1967-02-05",
+       "end": "1967-02-05",
+       "explicit": true
+      },
+      "stem": "Violeta Parra (1917-1967)",
+      "title": "Violeta Parra (1917-1967)",
+      "part": "cronologia",
+      "unit": 37,
+      "char_start": 1557,
+      "char_end": 1624,
+      "sentence": "1967\n5 de febrero. Violeta Parra se suicida en su carpa de La Reina"
+     }
+    ]
+   },
+   {
+    "n": 41,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_0b9b0a799c57",
+      "tier": "periodo",
+      "predicate": "morir",
+      "predicate_text": "Muere",
+      "canonical": "p_0bcfdca8d41f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       }
+      ],
+      "time": {
+       "value": "1967",
+       "kind": "year",
+       "start": "1967-01-01",
+       "end": "1967-12-31",
+       "explicit": true
+      },
+      "stem": "La Nueva Canción Chilena",
+      "title": "La Nueva Canción Chilena",
+      "part": "cronologia",
+      "unit": 23,
+      "char_start": 329,
+      "char_end": 353,
+      "sentence": "1967\nMuere Violeta Parra"
+     }
+    ]
+   },
+   {
+    "n": 42,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_ed4e08f06c8c",
+      "tier": "periodo",
+      "predicate": "participar",
+      "predicate_text": "participan",
+      "canonical": "p_0317c965acb6",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_d6f26fc84097",
+        "as": "Isabel Parra"
+       },
+       {
+        "role": "en",
+        "literal": "la grabación"
+       }
+      ],
+      "time": {
+       "value": "1967",
+       "kind": "year",
+       "start": "1967-01-01",
+       "end": "1967-12-31",
+       "explicit": true
+      },
+      "stem": "Roberto Parra (1921-1995)",
+      "title": "Roberto Parra (1921-1995)",
+      "part": "cronologia",
+      "unit": 31,
+      "char_start": 1680,
+      "char_end": 1837,
+      "sentence": "1967\nAparece su primer disco, Las cuecas de Roberto Parra, con una serie de \"cuecas choras\" de su autoría. En la grabación participan Violeta e Isabel Parra."
+     }
+    ]
+   },
+   {
+    "n": 43,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_5e7e94befa7b",
+      "tier": "periodo",
+      "predicate": "incluir",
+      "predicate_text": "incluía",
+      "canonical": "p_7e9fa7fa476e",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_83a3de4cc102",
+        "as": "Sabor a mí"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_f5297fe2523b",
+        "as": "La Muerte de Salvador Allende"
+       },
+       {
+        "role": "objeto",
+        "literal": "su retrato"
+       },
+       {
+        "role": "de",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       }
+      ],
+      "time": {
+       "value": "1973-11",
+       "kind": "date",
+       "start": "1973-11-01",
+       "end": "1973-11-30",
+       "explicit": false
+      },
+      "stem": "Cecilia Vicuña (1948-)",
+      "title": "Cecilia Vicuña (1948-)",
+      "part": "presentacion",
+      "unit": 21,
+      "char_start": 3318,
+      "char_end": 3460,
+      "sentence": "Este Sabor a mí era un libro de artista en respuesta al golpe militar e incluía \"La Muerte de Salvador Allende\" y su retrato de Violeta Parra."
+     }
+    ]
+   },
+   {
+    "n": 44,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_7c2e30f97218",
+      "tier": "periodo",
+      "predicate": "publicar",
+      "predicate_text": "se publicaron",
+      "canonical": "p_6dcdad719fe7",
+      "args": [
+       {
+        "role": "objeto",
+        "literal": "algunas ediciones especiales"
+       },
+       {
+        "role": "sobre",
+        "entity": "e_f9a33f8a517c",
+        "as": "Víctor Jara"
+       },
+       {
+        "role": "sobre",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       },
+       {
+        "role": "sobre",
+        "entity": "e_c6f79bb3d074",
+        "as": "Pablo Neruda"
+       },
+       {
+        "role": "sobre",
+        "literal": "la democracia"
+       },
+       {
+        "role": "sobre",
+        "literal": "el medioambiente"
+       },
+       {
+        "role": "sobre",
+        "literal": "la paz"
+       }
+      ],
+      "time": {
+       "value": "1978/1987",
+       "kind": "period",
+       "start": "1978-01-01",
+       "end": "1987-12-31",
+       "explicit": false
+      },
+      "stem": "Revista La Bicicleta (1978-1990)",
+      "title": "Revista La Bicicleta (1978-1990)",
+      "part": "presentacion",
+      "unit": 8,
+      "char_start": 2403,
+      "char_end": 2635,
+      "sentence": "Asimismo se publicaron algunas ediciones especiales sobre cantautores nacionales como Víctor Jara y Violeta Parra, la obra y vida de Pablo Neruda, temáticas sociales como la democracia, el medioambiente y la paz, entre muchas otras."
+     }
+    ]
+   },
+   {
+    "n": 45,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_fc81e2e7baca",
+      "tier": "periodo",
+      "predicate": "contener temas",
+      "predicate_text": "contiene",
+      "canonical": "p_691f67c4d44f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_3aec97c72e27",
+        "as": "Sonia la Única canta a Violeta Parra"
+       },
+       {
+        "role": "de",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       }
+      ],
+      "time": {
+       "value": "1979",
+       "kind": "year",
+       "start": "1979-01-01",
+       "end": "1979-12-31",
+       "explicit": false
+      },
+      "stem": "El jazz en Chile (1920-2002)",
+      "title": "El jazz en Chile (1920-2002)",
+      "part": "cronologia",
+      "unit": 63,
+      "char_start": 5395,
+      "char_end": 5584,
+      "sentence": "1979\nLa cantante Sonia la Única graba el LP Sonia la Única canta a Violeta Parra, el cual contiene temas de Violeta Parra en arreglos de orientación jazzística, escritos por Guillermo Rifo."
+     }
+    ]
+   },
+   {
+    "n": 46,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_327c883522d7",
+      "tier": "periodo",
+      "predicate": "publicar",
+      "predicate_text": "publica",
+      "canonical": "p_6dcdad719fe7",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_165261e21a65",
+        "as": "revista La Bicicleta"
+       },
+       {
+        "role": "objeto",
+        "literal": "tres números especiales"
+       },
+       {
+        "role": "dedicados a",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       }
+      ],
+      "time": {
+       "value": "1982",
+       "kind": "year",
+       "start": "1982-01-01",
+       "end": "1982-12-31",
+       "explicit": true
+      },
+      "stem": "Revista La Bicicleta (1978-1990)",
+      "title": "Revista La Bicicleta (1978-1990)",
+      "part": "cronologia",
+      "unit": 21,
+      "char_start": 1288,
+      "char_end": 1397,
+      "sentence": "1982\nDurante el año La Bicicleta publica tres números especiales dedicados a la vida y obra de Violeta Parra."
+     }
+    ]
+   },
+   {
+    "n": 47,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_36370b63e759",
+      "tier": "sinfecha",
+      "predicate": "conocer",
+      "predicate_text": "es conocida",
+      "canonical": "p_b61e0db66a0a",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_b11d950b9cca",
+        "as": "Margot Loyola"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_eb7010f3b3eb",
+        "as": "Gabriela Pizarro"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_e95329e7cc6f",
+        "as": "Héctor Pavez"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_39fda0145409",
+        "as": "María Ester Grebe"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_d05d14731501",
+        "as": "Rolando Alarcón"
+       },
+       {
+        "role": "objeto",
+        "literal": "esta variable de identidad cultural"
+       }
+      ],
+      "time": {
+       "value": null,
+       "kind": "unknown",
+       "start": null,
+       "end": null,
+       "explicit": true
+      },
+      "stem": "Bailes folclóricos chilenos",
+      "title": "Bailes folclóricos chilenos",
+      "part": "presentacion",
+      "unit": 13,
+      "char_start": 2289,
+      "char_end": 2635,
+      "sentence": "Gracias a la labor de importantes investigadores y recopiladores como: Margot Loyola, Gabriela Pizarro, Héctor Pavez, María Ester Grebe, Violeta Parra, Rolando Alarcón, y muchos más, esta variable de identidad cultural es conocida hoy, a pesar de que muchas de las danzas reconocidamente folclóricas, han perdido total o parcialmente su vigencia."
+     }
+    ]
+   },
+   {
+    "n": 48,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_63132a54a10a",
+      "tier": "sinfecha",
+      "predicate": "destacar",
+      "predicate_text": "destacaron",
+      "canonical": "p_fd2d43a23376",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_b11d950b9cca",
+        "as": "Margot Loyola"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_eb7010f3b3eb",
+        "as": "Gabriela Pizarro"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_e95329e7cc6f",
+        "as": "Héctor Pavez"
+       }
+      ],
+      "time": {
+       "value": null,
+       "kind": "unknown",
+       "start": null,
+       "end": null,
+       "explicit": false
+      },
+      "stem": "La Nueva Canción Chilena",
+      "title": "La Nueva Canción Chilena",
+      "part": "presentacion",
+      "unit": 2,
+      "char_start": 351,
+      "char_end": 566,
+      "sentence": "Sin embargo, sus principales antecedentes lo constituyeron importantes folcloristas, compositores e investigadores nacionales, entre los que destacaron: Violeta Parra, Margot Loyola, Gabriela Pizarro y Héctor Pavez."
+     }
+    ]
+   },
+   {
+    "n": 49,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_29d8dc1eef5d",
+      "tier": "sinfecha",
+      "predicate": "constituir",
+      "predicate_text": "constituían",
+      "canonical": "p_59d81745c701",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_fb441735f1d2",
+        "as": "Nicanor Parra"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       },
+       {
+        "role": "objeto",
+        "literal": "una familia de clase media provinciana"
+       }
+      ],
+      "time": {
+       "value": null,
+       "kind": "unknown",
+       "start": null,
+       "end": null,
+       "explicit": false
+      },
+      "stem": "Nicanor Parra (1914-2018)",
+      "title": "Nicanor Parra (1914-2018)",
+      "part": "presentacion",
+      "unit": 3,
+      "char_start": 383,
+      "char_end": 574,
+      "sentence": "Junto a sus padres y numerosos hermanos -Violeta Parra entre ellos-, constituían una familia de clase media provinciana, sometida a la precariedad económica y continuos cambios de residencia."
+     }
+    ]
+   },
+   {
+    "n": 50,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_393ca2da54ad",
+      "tier": "sinfecha",
+      "predicate": "abordar",
+      "predicate_text": "han abordado",
+      "canonical": "p_e32fef65a493",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_65b790449138",
+        "as": "Mariana Matthews"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_24f2f83a1577",
+        "as": "Angela Riesco"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_21b4cc4b08e0",
+        "as": "Gema Swinburn"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_a21cce716667",
+        "as": "Arturo Gordon"
+       },
+       {
+        "role": "objeto",
+        "literal": "el tema de la Religiosidad Popular"
+       }
+      ],
+      "time": {
+       "value": null,
+       "kind": "unknown",
+       "start": null,
+       "end": null,
+       "explicit": false
+      },
+      "stem": "Religiosidad popular",
+      "title": "Religiosidad popular",
+      "part": "presentacion",
+      "unit": 12,
+      "char_start": 2842,
+      "char_end": 3018,
+      "sentence": "Entre los artistas visuales que han abordado el tema de la Religiosidad Popular, cabe mencionar a Mariana Matthews, Angela Riesco, Gema Swinburn, Violeta Parra y Arturo Gordon."
+     }
+    ]
+   },
+   {
+    "n": 51,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_b6db2fd976d1",
+      "tier": "sinfecha",
+      "predicate": "ser menor",
+      "predicate_text": "Menor que",
+      "canonical": "p_1eb059f13d36",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_814192a1dda1",
+        "as": "Roberto Parra"
+       },
+       {
+        "role": "que",
+        "entity": "e_fb441735f1d2",
+        "as": "Nicanor Parra"
+       },
+       {
+        "role": "que",
+        "entity": "e_38b512e33d42",
+        "as": "Hilda Parra"
+       },
+       {
+        "role": "que",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       },
+       {
+        "role": "que",
+        "entity": "e_ed3825b925d5",
+        "as": "Eduardo Parra"
+       }
+      ],
+      "time": {
+       "value": null,
+       "kind": "unknown",
+       "start": null,
+       "end": null,
+       "explicit": false
+      },
+      "stem": "Roberto Parra (1921-1995)",
+      "title": "Roberto Parra (1921-1995)",
+      "part": "presentacion",
+      "unit": 4,
+      "char_start": 779,
+      "char_end": 958,
+      "sentence": "Menor que Nicanor, Hilda, Violeta y Eduardo; y mayor que Caupolicán, Elba, Lautaro y Óscar, Roberto fue el quinto hijo del matrimonio formado por Nicanor Parra y Clarisa Sandoval."
+     }
+    ]
+   },
+   {
+    "n": 52,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_730b062a52bc",
+      "tier": "sinfecha",
+      "predicate": "iniciarse",
+      "predicate_text": "se inició",
+      "canonical": "p_2421c74488c6",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       },
+       {
+        "role": "en",
+        "literal": "el canto"
+       }
+      ],
+      "time": {
+       "value": null,
+       "kind": "unknown",
+       "start": null,
+       "end": null,
+       "explicit": false
+      },
+      "stem": "Violeta Parra (1917-1967)",
+      "title": "Violeta Parra (1917-1967)",
+      "part": "presentacion",
+      "unit": 4,
+      "char_start": 612,
+      "char_end": 648,
+      "sentence": "Tempranamente se inició en el canto."
+     }
+    ]
+   },
+   {
+    "n": 53,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_4ca179df7c32",
+      "tier": "sinfecha",
+      "predicate": "trasladarse",
+      "predicate_text": "traslado",
+      "canonical": "p_3ce867c1d2a0",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       },
+       {
+        "role": "a",
+        "entity": "e_6e4a5777d55e",
+        "as": "Santiago"
+       }
+      ],
+      "time": {
+       "value": null,
+       "kind": "unknown",
+       "start": null,
+       "end": null,
+       "explicit": false
+      },
+      "stem": "Violeta Parra (1917-1967)",
+      "title": "Violeta Parra (1917-1967)",
+      "part": "presentacion",
+      "unit": 6,
+      "char_start": 763,
+      "char_end": 917,
+      "sentence": "Luego de su traslado a Santiago, en aquel mismo ambiente, conoció al ferroviario Luis Cereceda, con quien contrajo matrimonio en 1938 y formó una familia."
+     }
+    ]
+   },
+   {
+    "n": 54,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_d9da893cfabb",
+      "tier": "sinfecha",
+      "predicate": "inspirar",
+      "predicate_text": "ha inspirado",
+      "canonical": "p_4e81f8d00d80",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       },
+       {
+        "role": "objeto",
+        "literal": "varios libros biográficos"
+       }
+      ],
+      "time": {
+       "value": null,
+       "kind": "unknown",
+       "start": null,
+       "end": null,
+       "explicit": false
+      },
+      "stem": "Violeta Parra (1917-1967)",
+      "title": "Violeta Parra (1917-1967)",
+      "part": "presentacion",
+      "unit": 17,
+      "char_start": 2464,
+      "char_end": 2762,
+      "sentence": "La irreverencia de su discurso y su apasionada defensa de los derechos de los sectores más postergados la han convertido en un referente para diversos movimientos sociales y su vida ha inspirado varios libros biográficos e, incluso, una película, Violeta se fue a los cielos (2011), de Andrés Wood."
+     }
+    ]
+   },
+   {
+    "n": 55,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_dbd258e553ca",
+      "tier": "sinfecha",
+      "predicate": "inspirar",
+      "predicate_text": "ha inspirado",
+      "canonical": "p_4e81f8d00d80",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_5453e9e94781",
+        "as": "Violeta Parra"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_4406e15773f2",
+        "as": "Violeta se fue a los cielos"
+       }
+      ],
+      "time": {
+       "value": null,
+       "kind": "unknown",
+       "start": null,
+       "end": null,
+       "explicit": false
+      },
+      "stem": "Violeta Parra (1917-1967)",
+      "title": "Violeta Parra (1917-1967)",
+      "part": "presentacion",
+      "unit": 17,
+      "char_start": 2464,
+      "char_end": 2762,
+      "sentence": "La irreverencia de su discurso y su apasionada defensa de los derechos de los sectores más postergados la han convertido en un referente para diversos movimientos sociales y su vida ha inspirado varios libros biográficos e, incluso, una película, Violeta se fue a los cielos (2011), de Andrés Wood."
+     }
+    ]
+   }
+  ],
+  "entities": {
+   "e_d990c0f63473": {
+    "name": "Pablo Garrido",
+    "type": "PERSON"
+   },
+   "e_b11d950b9cca": {
+    "name": "Margot Loyola",
+    "type": "PERSON"
+   },
+   "e_5453e9e94781": {
+    "name": "Violeta Parra",
+    "type": "PERSON"
+   },
+   "e_7fc5e61860c4": {
+    "name": "Nicanor Parra Parra",
+    "type": "PERSON"
+   },
+   "e_2f36bb57d2fc": {
+    "name": "Clarisa Sandoval",
+    "type": "PERSON"
+   },
+   "e_c4bba0a03a03": {
+    "name": "San Carlos",
+    "type": "PLACE"
+   },
+   "e_20a31cab44ca": {
+    "name": "Chillán",
+    "type": "PLACE"
+   },
+   "e_eaf5eaaa148c": {
+    "name": "Lautaro",
+    "type": "PLACE"
+   },
+   "e_38b512e33d42": {
+    "name": "Hilda Parra",
+    "type": "PERSON"
+   },
+   "e_ae67f99bd508": {
+    "name": "Luis Cereceda",
+    "type": "PERSON"
+   },
+   "e_479a1c12c61f": {
+    "name": "Radio Chilena",
+    "type": "ORG"
+   },
+   "e_cce762838681": {
+    "name": "premio Caupolicán",
+    "type": "OTHER"
+   },
+   "e_a0bc6bfaaf4e": {
+    "name": "Polonia",
+    "type": "PLACE"
+   },
+   "e_1072f12dc996": {
+    "name": "Unión Soviética",
+    "type": "PLACE"
+   },
+   "e_a52fa11e6e12": {
+    "name": "Francia",
+    "type": "PLACE"
+   },
+   "e_ee5a5d36602d": {
+    "name": "París",
+    "type": "PLACE"
+   },
+   "e_b5bc408b341c": {
+    "name": "Concepción",
+    "type": "PLACE"
+   },
+   "e_6c50a6b438cf": {
+    "name": "Museo Nacional del Arte Folclórico Chileno",
+    "type": "ORG"
+   },
+   "e_6e4a5777d55e": {
+    "name": "Santiago",
+    "type": "PLACE"
+   },
+   "e_f7680fbf0c87": {
+    "name": "Gilbert Favré",
+    "type": "PERSON"
+   },
+   "e_0248e52bda4d": {
+    "name": "Europa",
+    "type": "PLACE"
+   },
+   "e_3cc088c81611": {
+    "name": "Museé Des Arts Décoratifs",
+    "type": "ORG"
+   },
+   "e_0aa3ad2ace9d": {
+    "name": "Palacio Louvre",
+    "type": "PLACE"
+   },
+   "e_d0a9174f8b2d": {
+    "name": "La Reina",
+    "type": "PLACE"
+   },
+   "e_22e84d2cf0c0": {
+    "name": "Luis Advis",
+    "type": "PERSON"
+   },
+   "e_acc61e8a37a0": {
+    "name": "Bolivia",
+    "type": "PLACE"
+   },
+   "e_892822d4c61a": {
+    "name": "Ultimas composiciones",
+    "type": "WORK"
+   },
+   "e_d6f26fc84097": {
+    "name": "Isabel Parra",
+    "type": "PERSON"
+   },
+   "e_83a3de4cc102": {
+    "name": "Sabor a mí",
+    "type": "WORK"
+   },
+   "e_f5297fe2523b": {
+    "name": "La Muerte de Salvador Allende",
+    "type": "WORK"
+   },
+   "e_f9a33f8a517c": {
+    "name": "Víctor Jara",
+    "type": "PERSON"
+   },
+   "e_c6f79bb3d074": {
+    "name": "Pablo Neruda",
+    "type": "PERSON"
+   },
+   "e_3aec97c72e27": {
+    "name": "Sonia la Única canta a Violeta Parra",
+    "type": "WORK"
+   },
+   "e_165261e21a65": {
+    "name": "revista La Bicicleta",
+    "type": "WORK"
+   },
+   "e_eb7010f3b3eb": {
+    "name": "Gabriela Pizarro",
+    "type": "PERSON"
+   },
+   "e_e95329e7cc6f": {
+    "name": "Héctor Pavez",
+    "type": "PERSON"
+   },
+   "e_39fda0145409": {
+    "name": "María Ester Grebe",
+    "type": "PERSON"
+   },
+   "e_d05d14731501": {
+    "name": "Rolando Alarcón",
+    "type": "PERSON"
+   },
+   "e_fb441735f1d2": {
+    "name": "Nicanor Parra",
+    "type": "PERSON"
+   },
+   "e_65b790449138": {
+    "name": "Mariana Matthews",
+    "type": "PERSON"
+   },
+   "e_24f2f83a1577": {
+    "name": "Angela Riesco",
+    "type": "PERSON"
+   },
+   "e_21b4cc4b08e0": {
+    "name": "Gema Swinburn",
+    "type": "PERSON"
+   },
+   "e_a21cce716667": {
+    "name": "Arturo Gordon",
+    "type": "PERSON"
+   },
+   "e_814192a1dda1": {
+    "name": "Roberto Parra",
+    "type": "PERSON"
+   },
+   "e_ed3825b925d5": {
+    "name": "Eduardo Parra",
+    "type": "PERSON"
+   },
+   "e_4406e15773f2": {
+    "name": "Violeta se fue a los cielos",
+    "type": "WORK"
+   }
+  },
+  "focal": [
+   "e_5453e9e94781"
+  ],
+  "queries": [
+   {
+    "label": "C1",
+    "ownLevel": 0,
+    "read": 55,
+    "ownRows": 55,
+    "levels": [
+     {
+      "name": "como se planteó",
+      "title": "Violeta Parra",
+      "url": "e=e_5453e9e94781",
+      "total": 57,
+      "minisites": 11
+     }
+    ]
+   }
+  ],
+  "bridges": [],
+  "linked": [
+   {
+    "mention": "Violeta Parra",
+    "how": "nombre",
+    "candidates": [
+     {
+      "key": "e_5453e9e94781",
+      "name": "Violeta Parra",
+      "type": "PERSON",
+      "statements": 57,
+      "minisites": 11,
+      "years": [
+       1917,
+       1982
+      ],
+      "description": "Investigadora y artista chilena (1917-1967) que profundizó en los sustratos popular, indígena y africano del folclor",
+      "chosen": true
+     },
+     {
+      "key": "e_b319e8412d1c",
+      "name": "Obras de Violeta Parra",
+      "type": "WORK",
+      "statements": 2,
+      "minisites": 1,
+      "years": [
+       1984,
+       1984
+      ],
+      "description": "Disco de Los Jaivas grabado en 1984 para el sello Sony.",
+      "chosen": false
+     },
+     {
+      "key": "e_3aec97c72e27",
+      "name": "Sonia la Única canta a Violeta Parra",
+      "type": "WORK",
+      "statements": 2,
+      "minisites": 1,
+      "years": [
+       1979,
+       1979
+      ],
+      "description": "LP de 1979 con temas de Violeta Parra en arreglos jazzísticos de Guillermo Rifo.",
+      "chosen": false
+     },
+     {
+      "key": "e_ff7a55777168",
+      "name": "Décimas de Violeta Parra",
+      "type": "WORK",
+      "statements": 1,
+      "minisites": 1,
+      "years": [
+       1970,
+       1970
+      ],
+      "description": "Obra de Violeta Parra publicada en 1970 por editorial Pomaire.",
+      "chosen": false
+     }
+    ]
+   }
+  ],
+  "missing": [],
+  "read": {
+   "ambito": "grafo",
+   "menciones": [
+    "Violeta Parra"
+   ],
+   "desde": null,
+   "hasta": null,
+   "tipo": "vida"
+  },
+  "stats": {
+   "seconds": 4.31,
+   "cost": 0.000543,
+   "readRows": 55,
+   "cited": 29,
+   "dropped": 0,
+   "flagged": 0,
+   "calls": [
+    {
+     "step": "leer",
+     "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+     "prompt_tokens": 734,
+     "completion_tokens": 41,
+     "cached_tokens": 640,
+     "reasoning_tokens": 0,
+     "cost": 2.31476e-05,
+     "seconds": 0.56,
+     "finish": "stop"
+    },
+    {
+     "step": "consultar",
+     "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+     "prompt_tokens": 1797,
+     "completion_tokens": 76,
+     "cached_tokens": 1792,
+     "reasoning_tokens": 0,
+     "cost": 2.810248e-05,
+     "seconds": 0.66,
+     "finish": "stop"
+    },
+    {
+     "step": "responder",
+     "model": "zai-org/GLM-5.3-Flash",
+     "prompt_tokens": 3769,
+     "completion_tokens": 510,
+     "cached_tokens": 0,
+     "reasoning_tokens": 0,
+     "cost": 0.00049221,
+     "seconds": 3.06,
+     "finish": "stop"
+    }
+   ]
+  }
+ },
+ "trace": {
+  "steps": [
+   {
+    "round": 1,
+    "plan": {
+     "consultas": [
+      {
+       "entidades": [
+        {
+         "id": "E1",
+         "rol": null
+        }
+       ],
+       "modo": "cualquiera",
+       "predicados": [],
+       "desde": null,
+       "hasta": null,
+       "palabras": "",
+       "tipo_participante": null
+      }
+     ],
+     "ver_antes": false
+    }
+   }
+  ],
+  "unknown_words": [
+   "pretendiendo"
+  ],
+  "calls": [
+   {
+    "step": "leer",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "sent": "violeta parra",
+    "got": "{\"ambito\": \"grafo\", \"menciones\": [\"Violeta Parra\"], \"desde\": null, \"hasta\": null, \"tipo\": \"vida\"}"
+   },
+   {
+    "step": "consultar",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "sent": "Pregunta: «violeta parra»\nLeído de la pregunta: tipo «vida»; período: no dice.\n\nEntidades del grafo para «Violeta Parra»:\n[E1] Violeta Parra · persona · 57 afirmaciones en 11 minisitios · 1917–1982 · «Investigadora y artista chilena (1917-1967) que profundizó en los sustratos popular, indígena y africano del folclor»\n     perfil: sujeto (50): conocer 4, regresar 4, grabar 3, morir 3, viajar 3, casarse 2, inspirar 2, instalarse 2, recorrer 2, abordar, cantar, componer, constituir, desarrollarse, destacar, enamorarse, enfermarse, fracasar, fundar, iniciarse, nacer, participar, permanecer, presentar, pretender, profundizar, realizar, recibir, residir, romper la relación, separarse, ser hijo, transcurrir la infancia, vivir; de (3): conocer el trabajo, contener artículos, incluir; objeto (1): contratar; sobre (1): publicar; dedicados a (1): publicar; que (1): ser el menor\n     aparece con: Luis Cereceda 6, Hilda Parra 3, Margot Loyola 3, París 3, Gilbert Favré 3, Chillán 2, Santiago 2, Nicanor Parra Parra 2\n[E2] Obras de Violeta Parra · obra · 2 afirmaciones en 1 minisitios · 1984–1984 · «Disco de Los Jaivas grabado en 1984 para el sello Sony.»\n     perfil: objeto (2): editar, grabar\n     aparece con: Los Jaivas 1, Sony Music 1\n[E3] Sonia la Única canta a Violeta Parra · obra · 2 afirmaciones en 1 minisitios · 1979–1979 · «LP de 1979 con temas de Violeta Parra en arreglos jazzísticos de Guillermo Rifo.»\n[E4] Décimas de Violeta Parra · obra · 1 afirmaciones en 1 minisitios · 1970–1970 · «Obra de Violeta Parra publicada en 1970 por editorial Pomaire.»",
+    "got": "{\"consultas\": [{\"entidades\": [{\"id\": \"E1\", \"rol\": null}], \"modo\": \"cualquiera\", \"predicados\": [], \"desde\": null, \"hasta\": null, \"palabras\": \"\", \"tipo_participante\": null}], \"ver_antes\": false}"
+   },
+   {
+    "step": "responder",
+    "model": "zai-org/GLM-5.3-Flash",
+    "sent": "Pregunta: «violeta parra»\n\nConsulta 1: Violeta Parra.\n[1] profundizar {sujeto: Pablo Garrido, sujeto: Margot Loyola, sujeto: Violeta Parra, en: «los sustratos popular, indígena y africano de las expresiones folclóricas»}, s. XX — «Estudios de folclor, cultura popular y patrimonio cultural inmaterial (1909-2003)»\n[2] ser hija {sujeto: Violeta Parra, de: Nicanor Parra Parra, de: Clarisa Sandoval}, 4 oct 1917 — «Violeta Parra (1917-1967)»\n[3] nacer {sujeto: Violeta Parra, en: San Carlos}, 4 oct 1917 — «Violeta Parra (1917-1967)»\n[4] vivir la infancia {sujeto: Violeta Parra, en: Chillán}, 1917–1927 — «Violeta Parra (1917-1967)»\n[5] llegar a vivir {sujeto: Violeta Parra, a: Lautaro, junto con: Nicanor Parra Parra}, 1921 — «Violeta Parra (1917-1967)»\n[6] volver {sujeto: Violeta Parra, a: Chillán}, 1927 — «Violeta Parra (1917-1967)»\n[7] componer {sujeto: Violeta Parra, objeto: «sus primeras canciones en guitarra»}, 1929 — «Violeta Parra (1917-1967)»\n[8] cantar {sujeto: Violeta Parra, en: «distintos restaurantes», con: Hilda Parra}, 1934 — «Violeta Parra (1917-1967)»\n[9] conocer {sujeto: Violeta Parra, a: Luis Cereceda}, 1937 ×2 — «Violeta Parra (1917-1967)»\n[10] contraer matrimonio {sujeto: Violeta Parra, con: Luis Cereceda}, 1938 ×2 — «Violeta Parra (1917-1967)»\n[11] terminar el matrimonio {sujeto: Violeta Parra, con: Luis Cereceda}, 1948 — «Violeta Parra (1917-1967)»\n[12] separarse {sujeto: Violeta Parra, de: Luis Cereceda}, 1948 — «Violeta Parra (1917-1967)»\n[13] grabar {sujeto: Violeta Parra, objeto: «su primer disco sencillo», junto a: Hilda Parra}, 1949 — «Violeta Parra (1917-1967)»\n[14] contratar {sujeto: Radio Chilena, objeto: Violeta Parra, para: «una serie de programas folclóricos»}, 1953 — «Violeta Parra (1917-1967)»\n[15] obtener {sujeto: Violeta Parra, objeto: premio Caupolicán}, 1955 — «Violeta Parra (1917-1967)»\n[16] recorrer {sujeto: Violeta Parra, objeto: Polonia, objeto: Unión Soviética, objeto: Francia}, 1955 — «Violeta Parra (1917-1967)»\n[17] grabar {sujeto: Violeta Parra, objeto: «sus primeros discos»}, 1955–1957 — «Violeta Parra (1917-1967)»\n[18] residir {sujeto: Violeta Parra, en: París}, 1955–1957 — «Violeta Parra (1917-1967)»\n[19] regresar {sujeto: Violeta Parra, a: «Chile»}, 1956 — «Violeta Parra (1917-1967)»\n[20] trasladarse {sujeto: Violeta Parra, a: Concepción}, 1957 — «Violeta Parra (1917-1967)»\n[21] fundar {sujeto: Violeta Parra, objeto: Museo Nacional del Arte Folclórico Chileno}, 1958 — «Violeta Parra (1917-1967)»\n[22] volver {sujeto: Violeta Parra, a: Santiago}, 1958 — «Violeta Parra (1917-1967)»\n[23] desarrollarse {sujeto: Violeta Parra, como: «arpillerista»}, 1959 — «Violeta Parra (1917-1967)»\n[24] enfermarse {sujeto: Violeta Parra}, 1959 — «Violeta Parra (1917-1967)»\n[25] permanecer {sujeto: Violeta Parra, en: «cama»}, 1959 — «Violeta Parra (1917-1967)»\n[26] enamorarse {sujeto: Violeta Parra, de: Gilbert Favré}, 1960 — «Violeta Parra (1917-1967)»\n[27] conocer {sujeto: Violeta Parra, a: Gilbert Favré}, 1960 — «Violeta Parra (1917-1967)»\n[28] instalarse {sujeto: Violeta Parra, en: París}, 1961 — «Violeta Parra (1917-1967)»\n[29] recorrer {sujeto: Violeta Parra, objeto: Europa}, 1961 — «Violeta Parra (1917-1967)»\n[30] exponer {sujeto: Violeta Parra, objeto: «sus pinturas, óleos, arpilleras y esculturas en alambre», en: Museé Des Arts Décoratifs, de: Palacio Louvre, en: París}, 18 abr 1964–11 may 1964 — «Violeta Parra (1917-1967)»\n[31] regresar {sujeto: Violeta Parra, a: «Chile»}, 1965 — «Violeta Parra (1917-1967)»\n[32] instalarse {sujeto: Violeta Parra, con: «una carpa», en: La Reina}, 1965 — «Violeta Parra (1917-1967)»\n[33] pretender {sujeto: Violeta Parra, objeto: «un centro de actividad artística»}, 1965 — «Violeta Parra (1917-1967)»\n[34] fracasar {sujeto: Violeta Parra}, desde 1965 — «Violeta Parra (1917-1967)»\n[35] conocer el trabajo {sujeto: Luis Advis, de: Violeta Parra}, 1966 — «Luis Advis Vitaglich (1935-2004)»\n[36] realizar {sujeto: Violeta Parra, objeto: «actuaciones», con: Gilbert Favré}, 1966 — «Violeta Parra (1917-1967)»\n[37] viajar {sujeto: Violeta Parra, a: Bolivia}, 1966 — «Violeta Parra (1917-1967)»\n[38] grabar {sujeto: Violeta Parra, objeto: Ultimas composiciones}, 1966 — «Violeta Parra (1917-1967)»\n[39] suicidarse {sujeto: Violeta Parra}, 5 feb 1967 — «Violeta Parra (1917-1967)»\n[40] suicidarse {sujeto: Violeta Parra, en: «su carpa de La Reina»}, 5 feb 1967 — «Violeta Parra (1917-1967)»\n[41] morir {sujeto: Violeta Parra}, 1967 — «La Nueva Canción Chilena»\n[42] participar {sujeto: Violeta Parra, sujeto: Isabel Parra, en: «la grabación»}, 1967 — «Roberto Parra (1921-1995)»\n[43] incluir {sujeto: Sabor a mí, objeto: La Muerte de Salvador Allende, objeto: «su retrato», de: Violeta Parra}, nov 1973 — «Cecilia Vicuña (1948-)»\n[44] publicar {objeto: «algunas ediciones especiales», sobre: Víctor Jara, sobre: Violeta Parra, sobre: Pablo Neruda, sobre: «la democracia», sobre: «el medioambiente», sobre: «la paz»}, 1978–1987 — «Revista La Bicicleta (1978-1990)»\n[45] contener temas {sujeto: Sonia la Única canta a Violeta Parra, de: Violeta Parra}, 1979 — «El jazz en Chile (1920-2002)»\n[46] publicar {sujeto: revista La Bicicleta, objeto: «tres números especiales», dedicados a: Violeta Parra}, 1982 — «Revista La Bicicleta (1978-1990)»\n[47] conocer {sujeto: Margot Loyola, sujeto: Gabriela Pizarro, sujeto: Héctor Pavez, sujeto: María Ester Grebe, sujeto: Violeta Parra, sujeto: Rolando Alarcón, objeto: «esta variable de identidad cultural»} — «Bailes folclóricos chilenos»\n[48] destacar {sujeto: Violeta Parra, sujeto: Margot Loyola, sujeto: Gabriela Pizarro, sujeto: Héctor Pavez} — «La Nueva Canción Chilena»\n[49] constituir {sujeto: Nicanor Parra, sujeto: Violeta Parra, objeto: «una familia de clase media provinciana»} — «Nicanor Parra (1914-2018)»\n[50] abordar {sujeto: Mariana Matthews, sujeto: Angela Riesco, sujeto: Gema Swinburn, sujeto: Violeta Parra, sujeto: Arturo Gordon, objeto: «el tema de la Religiosidad Popular»} — «Religiosidad popular»\n[51] ser menor {sujeto: Roberto Parra, que: Nicanor Parra, que: Hilda Parra, que: Violeta Parra, que: Eduardo Parra} — «Roberto Parra (1921-1995)»\n[52] iniciarse {sujeto: Violeta Parra, en: «el canto»} — «Violeta Parra (1917-1967)»\n[53] trasladarse {sujeto: Violeta Parra, a: Santiago} — «Violeta Parra (1917-1967)»\n[54] inspirar {sujeto: Violeta Parra, objeto: «varios libros biográficos»} — «Violeta Parra (1917-1967)»\n[55] inspirar {sujeto: Violeta Parra, objeto: Violeta se fue a los cielos} — «Violeta Parra (1917-1967)»",
+    "got": "{\"respuesta\": \"Violeta Parra nació el 4 de octubre de 1917 en San Carlos, hija de Nicanor Parra Parra y Clarisa Sandoval [2][3]. Vivió su infancia en Chillán (1917–1927) y en 1921 llegó a vivir a Lautaro junto con Nicanor Parra Parra [4][5]. En 1929 compuso sus primeras canciones en guitarra y en 1934 cantó en distintos restaurantes junto a Hilda Parra [7][8]. En 1938 contrajo matrimonio con Luis Cereceda, de quien se separó en 1948 [10][12]. Grabó su primer disco sencillo junto a Hilda Parra en 1949, y en 1953 Radio Chilena la contrató para una serie de programas folclóricos [13][14]. Obtuvo el premio Caupolicán en 1955, año en que recorrió Polonia, la Unión Soviética y Francia y residió en París hasta 1957 [15][16][18]. En 1958 fundó el Museo Nacional del Arte Folclórico Chileno y en 1959 se desarrolló como arpillerista [21][23]. En 1960 conoció y se enamoró de Gilbert Favré, y en 1961 se instaló en París y recorrió Europa [26][27][28][29]. En 1964 expuso sus pinturas, óleos, arpilleras y esculturas en alambre en el Museé Des Arts Décoratifs del Palacio Louvre, en París [30]. De regreso en Chile en 1965, se instaló con una carpa en La Reina, pretendiendo un centro de actividad artística [31][32][33]. Grabó Ultimas composiciones en 1966 y se suicidó el 5 de febrero de 1967 en su carpa de La Reina [38][39][40]. Fue destacada junto a Margot Loyola, Gabriela Pizarro y Héctor Pavez en la Nueva Canción Chilena, e inspiró varios libros biográficos y la obra Violeta se fue a los cielos [48][54][55].\", \"en_grafo\": true}"
+   }
+  ],
+  "setup": "2026-11-30|deepseek-ai/DeepSeek-V4.1-Flash-1017|deepseek-ai/DeepSeek-V4.1-Flash-1017|zai-org/GLM-5.3-Flash"
+ }
+}

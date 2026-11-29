@@ -1,0 +1,15 @@
+{
+ "id": "hecho-7",
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "Pedro Aguirre Cerda"
+  ],
+  "desde": null,
+  "hasta": null,
+  "tipo": "hecho"
+ },
+ "seconds": 2.13,
+ "cost": 6.2575e-05,
+ "calls": 1
+}

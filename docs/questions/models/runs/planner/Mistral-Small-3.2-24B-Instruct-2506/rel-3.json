@@ -1,0 +1,53 @@
+{
+ "id": "rel-3",
+ "kind": "aplicacion",
+ "plans": [
+  {
+   "consultas": [
+    {
+     "entidades": [
+      {
+       "id": "E1",
+       "rol": null
+      },
+      {
+       "id": "E5",
+       "rol": null
+      }
+     ],
+     "modo": "todas",
+     "predicados": [],
+     "desde": null,
+     "hasta": null,
+     "palabras": "",
+     "tipo_participante": null
+    }
+   ],
+   "ver_antes": false
+  }
+ ],
+ "failed": null,
+ "queries": [
+  {
+   "label": "C1",
+   "ownLevel": null,
+   "read": 0,
+   "ownRows": 0,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Diego Portales y Víctor Jara",
+     "url": "e=e_12be5ef24594&e=e_f9a33f8a517c",
+     "total": 0,
+     "minisites": 0
+    }
+   ]
+  }
+ ],
+ "read": [],
+ "own": 0,
+ "seconds": 3.52,
+ "cost": 0.00019227499999999997,
+ "calls": 1,
+ "tokens_out": 103
+}

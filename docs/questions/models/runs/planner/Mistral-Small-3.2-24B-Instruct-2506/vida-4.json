@@ -1,0 +1,164 @@
+{
+ "id": "vida-4",
+ "kind": "modelo",
+ "plans": [
+  {
+   "consultas": [
+    {
+     "entidades": [
+      {
+       "id": "E1",
+       "rol": "sujeto"
+      }
+     ],
+     "modo": "todas",
+     "predicados": [
+      "ser ministro de Hacienda",
+      "ser ministro del Interior",
+      "ser ministro de Guerra y Marina"
+     ],
+     "desde": null,
+     "hasta": null,
+     "palabras": "",
+     "tipo_participante": null
+    }
+   ],
+   "ver_antes": false
+  }
+ ],
+ "failed": null,
+ "queries": [
+  {
+   "label": "C1",
+   "ownLevel": 0,
+   "read": 31,
+   "ownRows": 1,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Diego Portales (sujeto) · «ser ministro de Hacienda»",
+     "url": "e=e_12be5ef24594~sujeto&p=p_fb2c54ec8814",
+     "total": 1,
+     "minisites": 1
+    },
+    {
+     "name": "sin fijar los roles",
+     "title": "Diego Portales · «ser ministro de Hacienda»",
+     "url": "e=e_12be5ef24594&p=p_fb2c54ec8814",
+     "total": 1,
+     "minisites": 1
+    },
+    {
+     "name": "todo lo de estas entidades",
+     "title": "Diego Portales",
+     "url": "e=e_12be5ef24594",
+     "total": 99,
+     "minisites": 32
+    }
+   ]
+  }
+ ],
+ "read": [
+  [
+   "s_fdd2403c15a2"
+  ],
+  [
+   "s_35832453fb58"
+  ],
+  [
+   "s_a7c1eff93427"
+  ],
+  [
+   "s_b28f941f8d21"
+  ],
+  [
+   "s_86f7efedc7dc"
+  ],
+  [
+   "s_3f6769166546"
+  ],
+  [
+   "s_28c169513fea"
+  ],
+  [
+   "s_c8dfc9c11526"
+  ],
+  [
+   "s_f63b9230a3b6",
+   "s_15c413bdf52e"
+  ],
+  [
+   "s_3f4784f9b7e5"
+  ],
+  [
+   "s_55b42fff4f4e"
+  ],
+  [
+   "s_968e6221a620"
+  ],
+  [
+   "s_bcc503168635"
+  ],
+  [
+   "s_46a9b7ab11f9"
+  ],
+  [
+   "s_0f36d16fa006"
+  ],
+  [
+   "s_fbb30d27dd7b"
+  ],
+  [
+   "s_a7147fe1b8d2"
+  ],
+  [
+   "s_87f42af37695"
+  ],
+  [
+   "s_34f90ce85c71"
+  ],
+  [
+   "s_6df1bccee5e7"
+  ],
+  [
+   "s_b29b29723756"
+  ],
+  [
+   "s_5a351e1988cc"
+  ],
+  [
+   "s_4199622cfc55"
+  ],
+  [
+   "s_8235865cfaa5"
+  ],
+  [
+   "s_8fddba80003d"
+  ],
+  [
+   "s_b8fa9e871659",
+   "s_ec058bfa921f",
+   "s_6ed50136828d"
+  ],
+  [
+   "s_1da9e4291b04"
+  ],
+  [
+   "s_304c03e2f0b4"
+  ],
+  [
+   "s_d1db8743e199"
+  ],
+  [
+   "s_92f2af55379c"
+  ],
+  [
+   "s_746a7a640e5e"
+  ]
+ ],
+ "own": 1,
+ "seconds": 4.09,
+ "cost": 0.00016580000000000002,
+ "calls": 1,
+ "tokens_out": 112
+}

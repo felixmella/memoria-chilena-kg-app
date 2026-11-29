@@ -1,0 +1,5813 @@
+{
+ "id": "naive-10",
+ "espera": "si",
+ "answer": {
+  "id": "a_b4844100396c",
+  "graph": "corpus-final",
+  "question": "que sabes de los mapuches",
+  "asked_at": "2026-11-29T23:06:01+00:00",
+  "kind": "modelo",
+  "inGraph": true,
+  "text": "El grafo registra 213 afirmaciones sobre el pueblo mapuche, de 38 minisitios, entre 1500 y 2002 [C1]. En el siglo XVI fue sometido mediante el sistema de encomienda y la cristianización forzada [1][2], pero presentó una encarnizada resistencia a la dominación española [4] y se levantó contra los conquistadores en 1562 [16][17]. En 1598, tras el desastre de Curalaba, destruyó las ciudades españolas al sur del Bío-Bío y expulsó a los castellanos de su territorio [22][24][25]; destruyó Concepción en 1555, 1564 y 1655 [15][19][42], y Valdivia en 1599 [27]. El Parlamento de Quilín de 1641 reconoció el Bío-Bío como límite norte de su territorio [39][40]. Desde 1656 fue considerado una de las etnias más poderosas e independientes de Sudamérica [46]. En el siglo XIX resistió la presión de Chile y Argentina [51]; el Estado impulsó la ocupación de la Araucanía [61][64], hubo remates de sus tierras [70][71][73] y su último levantamiento en 1880 [75]. En el siglo XX hubo usurpaciones y estafas de sus territorios [87][88], la ley indígena de 1927 planteó su división [98][99], y desde 1968 comenzaron tomas de terreno [109]; desde 1990 se desencadenó un nuevo conflicto con las empresas forestales [113].",
+  "sentences": [
+   {
+    "text": "El grafo registra 213 afirmaciones sobre el pueblo mapuche, de 38 minisitios, entre 1500 y 2002 [C1].",
+    "cites": [],
+    "queries": [
+     "C1"
+    ],
+    "flags": []
+   },
+   {
+    "text": "En el siglo XVI fue sometido mediante el sistema de encomienda y la cristianización forzada [1][2], pero presentó una encarnizada resistencia a la dominación española [4] y se levantó contra los conquistadores en 1562 [16][17].",
+    "cites": [
+     1,
+     2,
+     4,
+     16,
+     17
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "En 1598, tras el desastre de Curalaba, destruyó las ciudades españolas al sur del Bío-Bío y expulsó a los castellanos de su territorio [22][24][25]; destruyó Concepción en 1555, 1564 y 1655 [15][19][42], y Valdivia en 1599 [27].",
+    "cites": [
+     22,
+     24,
+     25,
+     15,
+     19,
+     42,
+     27
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "El Parlamento de Quilín de 1641 reconoció el Bío-Bío como límite norte de su territorio [39][40].",
+    "cites": [
+     39,
+     40
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "Desde 1656 fue considerado una de las etnias más poderosas e independientes de Sudamérica [46].",
+    "cites": [
+     46
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "En el siglo XIX resistió la presión de Chile y Argentina [51]; el Estado impulsó la ocupación de la Araucanía [61][64], hubo remates de sus tierras [70][71][73] y su último levantamiento en 1880 [75].",
+    "cites": [
+     51,
+     61,
+     64,
+     70,
+     71,
+     73,
+     75
+    ],
+    "queries": [],
+    "flags": []
+   },
+   {
+    "text": "En el siglo XX hubo usurpaciones y estafas de sus territorios [87][88], la ley indígena de 1927 planteó su división [98][99], y desde 1968 comenzaron tomas de terreno [109]; desde 1990 se desencadenó un nuevo conflicto con las empresas forestales [113].",
+    "cites": [
+     87,
+     88,
+     98,
+     99,
+     109,
+     113
+    ],
+    "queries": [],
+    "flags": []
+   }
+  ],
+  "rows": [
+   {
+    "n": 1,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_425aeaed0a33",
+      "tier": "periodo",
+      "predicate": "convertir",
+      "predicate_text": "convirtieron a las etnias nativas en una población sometida",
+      "canonical": "p_142be787c162",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_27377cf6c264",
+        "as": "población mapuche"
+       },
+       {
+        "role": "atributo",
+        "literal": "una población sometida"
+       },
+       {
+        "role": "a través de",
+        "entity": "e_0caeede7e8cb",
+        "as": "sistema de encomienda"
+       }
+      ],
+      "time": {
+       "value": "XVI",
+       "kind": "century",
+       "start": "1500-01-01",
+       "end": "1599-12-31",
+       "explicit": true
+      },
+      "stem": "Cronistas del siglo XVI",
+      "title": "Cronistas del siglo XVI",
+      "part": "presentacion",
+      "unit": 2,
+      "char_start": 401,
+      "char_end": 719,
+      "sentence": "Imbuidos de un sistema de valores señoriales, los españoles rápidamente convirtieron a las etnias nativas en una población sometida a través del sistema de encomienda, que aseguraba el control sobre la mano de obra que requería el trabajo de los lavaderos de oro, sustento económico del país hasta fines del siglo XVI."
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_d0205948b092",
+      "tier": "periodo",
+      "predicate": "garantizar",
+      "predicate_text": "garantizaba la hegemonía cultural hispana",
+      "canonical": "p_7c7b9c95ee32",
+      "args": [
+       {
+        "role": "sujeto",
+        "literal": "la cristianización forzada"
+       },
+       {
+        "role": "de",
+        "entity": "e_27377cf6c264",
+        "as": "población mapuche"
+       },
+       {
+        "role": "objeto",
+        "literal": "la hegemonía cultural hispana"
+       }
+      ],
+      "time": {
+       "value": "XVI",
+       "kind": "century",
+       "start": "1500-01-01",
+       "end": "1599-12-31",
+       "explicit": false
+      },
+      "stem": "Cronistas del siglo XVI",
+      "title": "Cronistas del siglo XVI",
+      "part": "presentacion",
+      "unit": 3,
+      "char_start": 720,
+      "char_end": 888,
+      "sentence": "Asimismo, la cristianización forzada de la población indígena garantizaba la hegemonía cultural hispana en la medida que legitimaba la conquista como empresa religiosa."
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_9f1ca5353115",
+      "tier": "periodo",
+      "predicate": "obligar",
+      "predicate_text": "obligó a una militarización de la sociedad",
+      "canonical": "p_c78de088844a",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_27377cf6c264",
+        "as": "población mapuche"
+       },
+       {
+        "role": "a",
+        "literal": "una militarización de la sociedad"
+       }
+      ],
+      "time": {
+       "value": "XVI",
+       "kind": "century",
+       "start": "1500-01-01",
+       "end": "1599-12-31",
+       "explicit": false
+      },
+      "stem": "Cronistas del siglo XVI",
+      "title": "Cronistas del siglo XVI",
+      "part": "presentacion",
+      "unit": 5,
+      "char_start": 972,
+      "char_end": 1171,
+      "sentence": "La feroz resistencia de la población mapuche en la zona sur del país, obligó a una militarización de la sociedad y a un esfuerzo bélico que consumió rápidamente las arcas del gobierno y los cabildos."
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_e48273e7316b",
+      "tier": "periodo",
+      "predicate": "presentar una resistencia",
+      "predicate_text": "presentaron una encarnizada resistencia",
+      "canonical": "p_a8f6bf3a730d",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       },
+       {
+        "role": "objeto",
+        "literal": "una encarnizada resistencia"
+       },
+       {
+        "role": "a",
+        "literal": "la dominación española"
+       }
+      ],
+      "time": {
+       "value": "XVI",
+       "kind": "century",
+       "start": "1500-01-01",
+       "end": "1599-12-31",
+       "explicit": true
+      },
+      "stem": "El pueblo Mapuche",
+      "title": "El pueblo Mapuche",
+      "part": "presentacion",
+      "unit": 1,
+      "char_start": 300,
+      "char_end": 697,
+      "sentence": "Asentados históricamente entre los ríos Itata y Toltén, en la zona centro-sur del país, y emparentados lingüísticamente con sus vecinos picunches y huilliches, los mapuches presentaron una encarnizada resistencia a la dominación española durante todo el siglo XVI, hasta el punto de expulsar definitivamente a los castellanos de su territorio, luego de la gran rebelión que duró desde 1598 a 1602."
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_429d42cf1dfd",
+      "tier": "periodo",
+      "predicate": "discutir los contenidos doctrinales que debían enseñarse",
+      "predicate_text": "se discutieron",
+      "canonical": "p_1c131218170e",
+      "args": [
+       {
+        "role": "objeto",
+        "literal": "los contenidos doctrinales que debían enseñarse"
+       },
+       {
+        "role": "a",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       },
+       {
+        "role": "objeto",
+        "literal": "la forma en que debía realizarse la prédica"
+       }
+      ],
+      "time": {
+       "value": "XVI",
+       "kind": "century",
+       "start": "1500-01-01",
+       "end": "1599-12-31",
+       "explicit": false
+      },
+      "stem": "Música de las misiones jesuitas de la Araucanía",
+      "title": "Música de las misiones jesuitas de la Araucanía",
+      "part": "presentacion",
+      "unit": 1,
+      "char_start": 134,
+      "char_end": 299,
+      "sentence": "Desde los primeros años de la conquista se discutieron los contenidos doctrinales que debían enseñarse a los indígenas y la forma en que debía realizarse la prédica."
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_e1ff45ed7525",
+      "tier": "periodo",
+      "predicate": "ser la evangelización",
+      "predicate_text": "fue una de las labores más importantes de la Iglesia Católica",
+      "canonical": "p_f1b110c182f1",
+      "args": [
+       {
+        "role": "de",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       },
+       {
+        "role": "atributo",
+        "literal": "una de las labores más importantes"
+       },
+       {
+        "role": "de",
+        "entity": "e_214612aa4d4e",
+        "as": "Iglesia Católica"
+       }
+      ],
+      "time": {
+       "value": "XVI/XVIII",
+       "kind": "period",
+       "start": "1500-01-01",
+       "end": "1799-12-31",
+       "explicit": true
+      },
+      "stem": "Música de las misiones jesuitas de la Araucanía",
+      "title": "Música de las misiones jesuitas de la Araucanía",
+      "part": "presentacion",
+      "unit": 0,
+      "char_start": 0,
+      "char_end": 133,
+      "sentence": "La evangelización de los pueblos indígenas fue una de las labores más importantes de la Iglesia Católica durante el período colonial."
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_cf74b6be686b",
+      "tier": "periodo",
+      "predicate": "ser",
+      "predicate_text": "fueron amistosos",
+      "canonical": "p_605d3374e661",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_27377cf6c264",
+        "as": "mapuche"
+       },
+       {
+        "role": "atributo",
+        "literal": "amistosos"
+       },
+       {
+        "role": "en",
+        "entity": "e_901439b1ccab",
+        "as": "valle de Aconcagua"
+       }
+      ],
+      "time": {
+       "value": "1536-05",
+       "kind": "date",
+       "start": "1536-05-01",
+       "end": "1536-05-31",
+       "explicit": false
+      },
+      "stem": "Diego de Almagro (ca. 1479-1538)",
+      "title": "Diego de Almagro (ca. 1479-1538)",
+      "part": "presentacion",
+      "unit": 11,
+      "char_start": 1778,
+      "char_end": 1911,
+      "sentence": "En el valle de Aconcagua los indígenas fueron amistosos, gracias a la influencia que Gonzalo Calvo Barrientos tenía sobre el cacique."
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_8c5fe1159d21",
+      "tier": "periodo",
+      "predicate": "enfrentarse",
+      "predicate_text": "se enfrentaron",
+      "canonical": "p_24e4513b54ed",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_e54523f2e398",
+        "as": "Gómez de Alvarado"
+       },
+       {
+        "role": "con",
+        "entity": "e_27377cf6c264",
+        "as": "mapuche"
+       },
+       {
+        "role": "en",
+        "entity": "e_6c572aee6462",
+        "as": "batalla de Reinogüelén"
+       }
+      ],
+      "time": {
+       "value": "1536",
+       "kind": "year",
+       "start": "1536-01-01",
+       "end": "1536-12-31",
+       "explicit": false
+      },
+      "stem": "Diego de Almagro (ca. 1479-1538)",
+      "title": "Diego de Almagro (ca. 1479-1538)",
+      "part": "presentacion",
+      "unit": 13,
+      "char_start": 2048,
+      "char_end": 2307,
+      "sentence": "Instalaron allí su campamento base y en el invierno de 1536 Gómez de Alvarado, con cerca de 90 hombres, avanzó por el valle central hasta el río Itata, donde se enfrentaron por primera vez con los mapuche en la batalla que después se conoció como Reinogüelén."
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_69b3ec624f55",
+      "tier": "periodo",
+      "predicate": "destruir",
+      "predicate_text": "es destruida",
+      "canonical": "p_86e1bae9cc45",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_27377cf6c264",
+        "as": "mapuche"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_7a10f790e22c",
+        "as": "La Serena"
+       }
+      ],
+      "time": {
+       "value": "1544/1549",
+       "kind": "period",
+       "start": "1544-01-01",
+       "end": "1549-12-31",
+       "explicit": false
+      },
+      "stem": "Transformación urbana en el Chile colonial (1541-1810)",
+      "title": "Transformación urbana en el Chile colonial (1541-1810)",
+      "part": "cronologia",
+      "unit": 17,
+      "char_start": 43,
+      "char_end": 168,
+      "sentence": "1544\nFundación de La Serena. La ciudad es destruida poco tiempo después por los indígenas y refundada el 26 de agosto de 1549"
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_a3c91ef42d5f",
+      "tier": "periodo",
+      "predicate": "sitiar",
+      "predicate_text": "constantemente sitiadas",
+      "canonical": "p_1eb41e5eeed5",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_27377cf6c264",
+        "as": "mapuches"
+       },
+       {
+        "role": "objeto",
+        "literal": "las primeras ciudades del sur"
+       }
+      ],
+      "time": {
+       "value": "1550/1598",
+       "kind": "period",
+       "start": "1550-01-01",
+       "end": "1598-12-31",
+       "explicit": false
+      },
+      "stem": "La Guerra de Arauco (1550-1656)",
+      "title": "La Guerra de Arauco (1550-1656)",
+      "part": "presentacion",
+      "unit": 5,
+      "char_start": 1129,
+      "char_end": 1279,
+      "sentence": "De tal modo, las primeras ciudades del sur pasaron a ser fortalezas militares mal abastecidas, constantemente sitiadas y destruidas por los indígenas."
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_b5fc3f902479",
+      "tier": "periodo",
+      "predicate": "destruir",
+      "predicate_text": "destruidas",
+      "canonical": "p_86e1bae9cc45",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_27377cf6c264",
+        "as": "mapuches"
+       },
+       {
+        "role": "objeto",
+        "literal": "las primeras ciudades del sur"
+       }
+      ],
+      "time": {
+       "value": "1550/1598",
+       "kind": "period",
+       "start": "1550-01-01",
+       "end": "1598-12-31",
+       "explicit": false
+      },
+      "stem": "La Guerra de Arauco (1550-1656)",
+      "title": "La Guerra de Arauco (1550-1656)",
+      "part": "presentacion",
+      "unit": 5,
+      "char_start": 1129,
+      "char_end": 1279,
+      "sentence": "De tal modo, las primeras ciudades del sur pasaron a ser fortalezas militares mal abastecidas, constantemente sitiadas y destruidas por los indígenas."
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_2793d9b24834",
+      "tier": "periodo",
+      "predicate": "sacar partido",
+      "predicate_text": "sacando partido",
+      "canonical": "p_4e2f1e89f075",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_27377cf6c264",
+        "as": "mapuches"
+       },
+       {
+        "role": "de",
+        "literal": "su entorno natural"
+       }
+      ],
+      "time": {
+       "value": "1550/1656",
+       "kind": "period",
+       "start": "1550-01-01",
+       "end": "1656-12-31",
+       "explicit": false
+      },
+      "stem": "La Guerra de Arauco (1550-1656)",
+      "title": "La Guerra de Arauco (1550-1656)",
+      "part": "presentacion",
+      "unit": 3,
+      "char_start": 754,
+      "char_end": 983,
+      "sentence": "A pesar de las ventajas iniciales de los españoles, como el uso del caballo y de sus armas, los araucanos rápidamente las aprovecharon, sacando partido además, de su entorno natural, desarrollando así tácticas de combate propias."
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_bc8b615c2ef1",
+      "tier": "periodo",
+      "predicate": "desarrollar",
+      "predicate_text": "desarrollando",
+      "canonical": "p_3e027762022f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_27377cf6c264",
+        "as": "mapuches"
+       },
+       {
+        "role": "objeto",
+        "literal": "tácticas de combate propias"
+       }
+      ],
+      "time": {
+       "value": "1550/1656",
+       "kind": "period",
+       "start": "1550-01-01",
+       "end": "1656-12-31",
+       "explicit": false
+      },
+      "stem": "La Guerra de Arauco (1550-1656)",
+      "title": "La Guerra de Arauco (1550-1656)",
+      "part": "presentacion",
+      "unit": 3,
+      "char_start": 754,
+      "char_end": 983,
+      "sentence": "A pesar de las ventajas iniciales de los españoles, como el uso del caballo y de sus armas, los araucanos rápidamente las aprovecharon, sacando partido además, de su entorno natural, desarrollando así tácticas de combate propias."
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_dc3865af6387",
+      "tier": "periodo",
+      "predicate": "aprovechar",
+      "predicate_text": "aprovecharon",
+      "canonical": "p_eaeb206addcb",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_27377cf6c264",
+        "as": "mapuches"
+       },
+       {
+        "role": "objeto",
+        "literal": "las ventajas iniciales"
+       },
+       {
+        "role": "de",
+        "entity": "e_f60faf39201a",
+        "as": "españoles"
+       }
+      ],
+      "time": {
+       "value": "1550/1656",
+       "kind": "period",
+       "start": "1550-01-01",
+       "end": "1656-12-31",
+       "explicit": false
+      },
+      "stem": "La Guerra de Arauco (1550-1656)",
+      "title": "La Guerra de Arauco (1550-1656)",
+      "part": "presentacion",
+      "unit": 3,
+      "char_start": 754,
+      "char_end": 983,
+      "sentence": "A pesar de las ventajas iniciales de los españoles, como el uso del caballo y de sus armas, los araucanos rápidamente las aprovecharon, sacando partido además, de su entorno natural, desarrollando así tácticas de combate propias."
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_3a1969c65c2b",
+      "tier": "periodo",
+      "predicate": "destruir",
+      "predicate_text": "destruyen",
+      "canonical": "p_86e1bae9cc45",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_b5bc408b341c",
+        "as": "Concepción"
+       }
+      ],
+      "time": {
+       "value": "1555-12-12",
+       "kind": "date",
+       "start": "1555-12-12",
+       "end": "1555-12-12",
+       "explicit": true
+      },
+      "stem": "Concepción colonial",
+      "title": "Concepción colonial",
+      "part": "cronologia",
+      "unit": 17,
+      "char_start": 459,
+      "char_end": 524,
+      "sentence": "1555\n12 de Diciembre. Los mapuches destruyen nuevamente la ciudad"
+     }
+    ]
+   },
+   {
+    "n": 16,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_729dfbcc3f03",
+      "tier": "periodo",
+      "predicate": "levantarse",
+      "predicate_text": "",
+      "canonical": "p_2e1b710d6908",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       },
+       {
+        "role": "contra",
+        "literal": "los conquistadores españoles"
+       }
+      ],
+      "time": {
+       "value": "1562",
+       "kind": "year",
+       "start": "1562-01-01",
+       "end": "1562-12-31",
+       "explicit": true
+      },
+      "stem": "El pueblo Mapuche",
+      "title": "El pueblo Mapuche",
+      "part": "cronologia",
+      "unit": 15,
+      "char_start": 0,
+      "char_end": 94,
+      "sentence": "1562\nPrimer levantamiento general del pueblo Mapuche en contra de los conquistadores españoles"
+     }
+    ]
+   },
+   {
+    "n": 17,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_26dcbe2806e7",
+      "tier": "periodo",
+      "predicate": "realizar el primer levantamiento",
+      "predicate_text": "Se realiza",
+      "canonical": "p_8af1982fb441",
+      "args": [
+       {
+        "role": "de",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       }
+      ],
+      "time": {
+       "value": "1562",
+       "kind": "year",
+       "start": "1562-01-01",
+       "end": "1562-12-31",
+       "explicit": true
+      },
+      "stem": "La familia mapuche (1536-1900)",
+      "title": "La familia mapuche (1536-1900)",
+      "part": "cronologia",
+      "unit": 20,
+      "char_start": 76,
+      "char_end": 134,
+      "sentence": "1562\nSe realiza el primer levantamiento del pueblo mapuche"
+     }
+    ]
+   },
+   {
+    "n": 18,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_0d4667087553",
+      "tier": "periodo",
+      "predicate": "sitiar",
+      "predicate_text": "sitian",
+      "canonical": "p_1eb41e5eeed5",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_b5bc408b341c",
+        "as": "Concepción"
+       }
+      ],
+      "time": {
+       "value": "1564-02/1564-04",
+       "kind": "period",
+       "start": "1564-02-01",
+       "end": "1564-04-30",
+       "explicit": true
+      },
+      "stem": "Concepción colonial",
+      "title": "Concepción colonial",
+      "part": "cronologia",
+      "unit": 20,
+      "char_start": 763,
+      "char_end": 856,
+      "sentence": "1564\nEntre febrero y abril los indígenas sitian la ciudad, pero los españoles logran resistir"
+     }
+    ]
+   },
+   {
+    "n": 19,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_c976f7be00ca",
+      "tier": "periodo",
+      "predicate": "destruir",
+      "predicate_text": "es nuevamente destruida",
+      "canonical": "p_86e1bae9cc45",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_27377cf6c264",
+        "as": "mapuches"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_b5bc408b341c",
+        "as": "Concepción"
+       }
+      ],
+      "time": {
+       "value": "1564",
+       "kind": "year",
+       "start": "1564-01-01",
+       "end": "1564-12-31",
+       "explicit": true
+      },
+      "stem": "La Guerra de Arauco (1550-1656)",
+      "title": "La Guerra de Arauco (1550-1656)",
+      "part": "cronologia",
+      "unit": 25,
+      "char_start": 414,
+      "char_end": 467,
+      "sentence": "1564\nConcepción es nuevamente destruida por indígenas"
+     }
+    ]
+   },
+   {
+    "n": 20,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_1b3827bea8bb",
+      "tier": "periodo",
+      "predicate": "especificar las oraciones",
+      "predicate_text": "se especifican",
+      "canonical": "p_4c4a8cc8cb1d",
+      "args": [
+       {
+        "role": "a",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       }
+      ],
+      "time": {
+       "value": "1567",
+       "kind": "year",
+       "start": "1567-01-01",
+       "end": "1567-12-31",
+       "explicit": true
+      },
+      "stem": "Música de las misiones jesuitas de la Araucanía",
+      "title": "Música de las misiones jesuitas de la Araucanía",
+      "part": "cronologia",
+      "unit": 16,
+      "char_start": 129,
+      "char_end": 396,
+      "sentence": "1567\nSe celebra el segundo Concilio de Lima. En lo referente a la evangelización de los pueblos indígenas, se establece la catequesis en lengua nativa, se especifican las oraciones que se deben enseñar a los indígenas y las fiestas religiosas que éstos deben observar"
+     }
+    ]
+   },
+   {
+    "n": 21,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_9cd0ecffbc70",
+      "tier": "periodo",
+      "predicate": "especificar las fiestas religiosas",
+      "predicate_text": "se especifican",
+      "canonical": "p_4c4a8cc8cb1d",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       }
+      ],
+      "time": {
+       "value": "1567",
+       "kind": "year",
+       "start": "1567-01-01",
+       "end": "1567-12-31",
+       "explicit": true
+      },
+      "stem": "Música de las misiones jesuitas de la Araucanía",
+      "title": "Música de las misiones jesuitas de la Araucanía",
+      "part": "cronologia",
+      "unit": 16,
+      "char_start": 129,
+      "char_end": 396,
+      "sentence": "1567\nSe celebra el segundo Concilio de Lima. En lo referente a la evangelización de los pueblos indígenas, se establece la catequesis en lengua nativa, se especifican las oraciones que se deben enseñar a los indígenas y las fiestas religiosas que éstos deben observar"
+     }
+    ]
+   },
+   {
+    "n": 22,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_34add487474f",
+      "tier": "periodo",
+      "predicate": "abandonar",
+      "predicate_text": "deben abandonar las ciudades fundadas al sur del Biobio",
+      "canonical": "p_e05ccb484845",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_f60faf39201a",
+        "as": "españoles"
+       },
+       {
+        "role": "tras",
+        "entity": "e_e8d3f2c932c8",
+        "as": "desastre de Curalaba"
+       },
+       {
+        "role": "tras",
+        "entity": "e_27377cf6c264",
+        "as": "mapuches"
+       },
+       {
+        "role": "objeto",
+        "literal": "las ciudades fundadas al sur"
+       },
+       {
+        "role": "del",
+        "entity": "e_df9b32cd6682",
+        "as": "río Biobío"
+       }
+      ],
+      "time": {
+       "value": "1598",
+       "kind": "year",
+       "start": "1598-01-01",
+       "end": "1598-12-31",
+       "explicit": true
+      },
+      "stem": "Angol y Temuco",
+      "title": "Angol y Temuco",
+      "part": "cronologia",
+      "unit": 16,
+      "char_start": 148,
+      "char_end": 278,
+      "sentence": "1598\nTras la batalla de Curalaba y el levantamiento indígena los españoles deben abandonar las ciudades fundadas al sur del Biobio"
+     }
+    ]
+   },
+   {
+    "n": 23,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_7bb5408a4284",
+      "tier": "periodo",
+      "predicate": "alzarse",
+      "predicate_text": "",
+      "canonical": "p_a5add7f04d66",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       }
+      ],
+      "time": {
+       "value": "1598",
+       "kind": "year",
+       "start": "1598-01-01",
+       "end": "1598-12-31",
+       "explicit": true
+      },
+      "stem": "El pueblo Mapuche",
+      "title": "El pueblo Mapuche",
+      "part": "cronologia",
+      "unit": 16,
+      "char_start": 96,
+      "char_end": 186,
+      "sentence": "1598\nAlzamiento general mapuche y destrucción de las ciudades españolas al sur del Bío-Bío"
+     },
+     {
+      "id": "s_d17ac47c2098",
+      "tier": "periodo",
+      "predicate": "alzarse",
+      "predicate_text": "",
+      "canonical": "p_a5add7f04d66",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_27377cf6c264",
+        "as": "mapuche"
+       }
+      ],
+      "time": {
+       "value": "1598",
+       "kind": "year",
+       "start": "1598-01-01",
+       "end": "1598-12-31",
+       "explicit": true
+      },
+      "stem": "Mapudungun",
+      "title": "Mapudungun",
+      "part": "cronologia",
+      "unit": 27,
+      "char_start": 742,
+      "char_end": 831,
+      "sentence": "1598\nAlzamiento general mapuche y destrucción de las ciudades españolas al sur del Biobío"
+     }
+    ]
+   },
+   {
+    "n": 24,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_d35ff41498f8",
+      "tier": "periodo",
+      "predicate": "destruir",
+      "predicate_text": "",
+      "canonical": "p_86e1bae9cc45",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       },
+       {
+        "role": "objeto",
+        "literal": "las ciudades españolas"
+       },
+       {
+        "role": "al sur de",
+        "entity": "e_df9b32cd6682",
+        "as": "Bío-Bío"
+       }
+      ],
+      "time": {
+       "value": "1598",
+       "kind": "year",
+       "start": "1598-01-01",
+       "end": "1598-12-31",
+       "explicit": true
+      },
+      "stem": "El pueblo Mapuche",
+      "title": "El pueblo Mapuche",
+      "part": "cronologia",
+      "unit": 16,
+      "char_start": 96,
+      "char_end": 186,
+      "sentence": "1598\nAlzamiento general mapuche y destrucción de las ciudades españolas al sur del Bío-Bío"
+     }
+    ]
+   },
+   {
+    "n": 25,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_fc301a738e61",
+      "tier": "periodo",
+      "predicate": "expulsar",
+      "predicate_text": "expulsar definitivamente",
+      "canonical": "p_418ec19aec4d",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       },
+       {
+        "role": "objeto",
+        "literal": "los castellanos"
+       },
+       {
+        "role": "de",
+        "literal": "su territorio"
+       }
+      ],
+      "time": {
+       "value": "1598/1602",
+       "kind": "period",
+       "start": "1598-01-01",
+       "end": "1602-12-31",
+       "explicit": false
+      },
+      "stem": "El pueblo Mapuche",
+      "title": "El pueblo Mapuche",
+      "part": "presentacion",
+      "unit": 1,
+      "char_start": 300,
+      "char_end": 697,
+      "sentence": "Asentados históricamente entre los ríos Itata y Toltén, en la zona centro-sur del país, y emparentados lingüísticamente con sus vecinos picunches y huilliches, los mapuches presentaron una encarnizada resistencia a la dominación española durante todo el siglo XVI, hasta el punto de expulsar definitivamente a los castellanos de su territorio, luego de la gran rebelión que duró desde 1598 a 1602."
+     }
+    ]
+   },
+   {
+    "n": 26,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_758faf4893e5",
+      "tier": "periodo",
+      "predicate": "aliarse",
+      "predicate_text": "incluyeron... una alianza con los mapuche",
+      "canonical": "p_0471e2ef49e6",
+      "args": [
+       {
+        "role": "sujeto",
+        "literal": "los corsarios holandeses"
+       },
+       {
+        "role": "con",
+        "entity": "e_27377cf6c264",
+        "as": "mapuche"
+       }
+      ],
+      "time": {
+       "value": "1598/1723",
+       "kind": "period",
+       "start": "1598-01-01",
+       "end": "1723-12-31",
+       "explicit": false
+      },
+      "stem": "Navegantes holandeses en Chile",
+      "title": "Navegantes holandeses en Chile",
+      "part": "presentacion",
+      "unit": 4,
+      "char_start": 513,
+      "char_end": 781,
+      "sentence": "Las actividades de los corsarios holandeses a través las costas de Chile, se dirigieron no sólo a la captura de galeones comerciales y el contrabando de mercancías, sino también incluyeron un intento de colonización en Valdivia e, incluso, una alianza con los mapuche."
+     }
+    ]
+   },
+   {
+    "n": 27,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_e9b494523e7a",
+      "tier": "periodo",
+      "predicate": "destruir",
+      "predicate_text": "",
+      "canonical": "p_86e1bae9cc45",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_27377cf6c264",
+        "as": "mapuches"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_06bd86fb8809",
+        "as": "Valdivia"
+       }
+      ],
+      "time": {
+       "value": "1599-11",
+       "kind": "date",
+       "start": "1599-11-01",
+       "end": "1599-11-30",
+       "explicit": true
+      },
+      "stem": "Valdivia colonial (1552-1820)",
+      "title": "Valdivia colonial (1552-1820)",
+      "part": "cronologia",
+      "unit": 18,
+      "char_start": 791,
+      "char_end": 967,
+      "sentence": "1599\nNoviembre. Destrucción de la ciudad de Valdivia por los mapuches. Algunos sobrevivientes logran escapar y refugiarse en Carelmapu, donde tres años más tarde fundan Calbuco"
+     }
+    ]
+   },
+   {
+    "n": 28,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_47d92e8ea945",
+      "tier": "periodo",
+      "predicate": "convertir",
+      "predicate_text": "para convertir",
+      "canonical": "p_142be787c162",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_d8ce92ccc1c1",
+        "as": "Compañía de Jesús"
+       },
+       {
+        "role": "a",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       }
+      ],
+      "time": {
+       "value": "1601",
+       "kind": "year",
+       "start": "1601-01-01",
+       "end": "1601-12-31",
+       "explicit": true
+      },
+      "stem": "La Compañía de Jesús en Chile",
+      "title": "La Compañía de Jesús en Chile",
+      "part": "cronologia",
+      "unit": 18,
+      "char_start": 1089,
+      "char_end": 1299,
+      "sentence": "1601\nPrimera incursión de huestes españolas en territorio mapuche después del levantamiento indígena de 1598. Sacerdotes jesuitas acompañaban a las tropas para convertir a los indios y moralizar a los españoles"
+     }
+    ]
+   },
+   {
+    "n": 29,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_7e1174ab5ce8",
+      "tier": "periodo",
+      "predicate": "tener",
+      "predicate_text": "tuvo",
+      "canonical": "p_1ab1b3e3530d",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_1cfb69398fa6",
+        "as": "Real Situado"
+       },
+       {
+        "role": "objeto",
+        "literal": "un impacto económico"
+       },
+       {
+        "role": "en",
+        "literal": "el comercio"
+       },
+       {
+        "role": "entre",
+        "entity": "e_27377cf6c264",
+        "as": "mapuches"
+       },
+       {
+        "role": "entre",
+        "entity": "e_f60faf39201a",
+        "as": "españoles"
+       }
+      ],
+      "time": {
+       "value": "1603/..",
+       "kind": "period",
+       "start": "1603-01-01",
+       "end": null,
+       "explicit": false
+      },
+      "stem": "La Guerra de Arauco (1550-1656)",
+      "title": "La Guerra de Arauco (1550-1656)",
+      "part": "presentacion",
+      "unit": 12,
+      "char_start": 2634,
+      "char_end": 2839,
+      "sentence": "Finalmente, en 1603, se autorizó este Socorro de Arauco desde las arcas del Virreinato del Perú, el cual tuvo un impacto económico en el comercio realizado en la misma frontera entre indígenas y españoles."
+     }
+    ]
+   },
+   {
+    "n": 30,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_6c5478bab0d1",
+      "tier": "periodo",
+      "predicate": "renunciar al servicio personal",
+      "predicate_text": "resuelve renunciar al servicio personal de los indígenas",
+      "canonical": "p_1d250a315e12",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_d8ce92ccc1c1",
+        "as": "Compañía de Jesús"
+       },
+       {
+        "role": "de",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       }
+      ],
+      "time": {
+       "value": "1608",
+       "kind": "year",
+       "start": "1608-01-01",
+       "end": "1608-12-31",
+       "explicit": true
+      },
+      "stem": "La Compañía de Jesús en Chile",
+      "title": "La Compañía de Jesús en Chile",
+      "part": "cronologia",
+      "unit": 20,
+      "char_start": 1579,
+      "char_end": 1719,
+      "sentence": "1608\nLa Compañía resuelve renunciar al servicio personal de los indígenas y en cambio retribuirlos con un salario y otras múltiples regalías"
+     }
+    ]
+   },
+   {
+    "n": 31,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_a42805dfb5d0",
+      "tier": "periodo",
+      "predicate": "retribuir",
+      "predicate_text": "retribuirlos",
+      "canonical": "p_667c37dabdbe",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_d8ce92ccc1c1",
+        "as": "Compañía de Jesús"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       },
+       {
+        "role": "con",
+        "literal": "un salario"
+       },
+       {
+        "role": "con",
+        "literal": "otras múltiples regalías"
+       }
+      ],
+      "time": {
+       "value": "1608",
+       "kind": "year",
+       "start": "1608-01-01",
+       "end": "1608-12-31",
+       "explicit": true
+      },
+      "stem": "La Compañía de Jesús en Chile",
+      "title": "La Compañía de Jesús en Chile",
+      "part": "cronologia",
+      "unit": 20,
+      "char_start": 1579,
+      "char_end": 1719,
+      "sentence": "1608\nLa Compañía resuelve renunciar al servicio personal de los indígenas y en cambio retribuirlos con un salario y otras múltiples regalías"
+     }
+    ]
+   },
+   {
+    "n": 32,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_76374af9de8e",
+      "tier": "periodo",
+      "predicate": "autorizar",
+      "predicate_text": "autoriza",
+      "canonical": "p_cc475da0c305",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_52153891d906",
+        "as": "Felipe III"
+       },
+       {
+        "role": "objeto",
+        "literal": "la esclavitud"
+       },
+       {
+        "role": "de",
+        "entity": "e_27377cf6c264",
+        "as": "mapuches"
+       }
+      ],
+      "time": {
+       "value": "1608",
+       "kind": "year",
+       "start": "1608-01-01",
+       "end": "1608-12-31",
+       "explicit": true
+      },
+      "stem": "La Guerra de Arauco (1550-1656)",
+      "title": "La Guerra de Arauco (1550-1656)",
+      "part": "cronologia",
+      "unit": 34,
+      "char_start": 819,
+      "char_end": 873,
+      "sentence": "1608\nFelipe III autoriza la esclavitud de los mapuches"
+     }
+    ]
+   },
+   {
+    "n": 33,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_942493973651",
+      "tier": "periodo",
+      "predicate": "asesinar",
+      "predicate_text": "asesinados",
+      "canonical": "p_f2d1bd4212fb",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_b55264c4a66d",
+        "as": "Martín Aranda"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_c138dbb54444",
+        "as": "Horacio Vecchi"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_031c7fff658d",
+        "as": "Diego Montalbán"
+       },
+       {
+        "role": "en",
+        "entity": "e_ba201aa0ddd0",
+        "as": "Elicura"
+       }
+      ],
+      "time": {
+       "value": "1612-12-14",
+       "kind": "date",
+       "start": "1612-12-14",
+       "end": "1612-12-14",
+       "explicit": true
+      },
+      "stem": "La Compañía de Jesús en Chile",
+      "title": "La Compañía de Jesús en Chile",
+      "part": "cronologia",
+      "unit": 23,
+      "char_start": 2050,
+      "char_end": 2361,
+      "sentence": "1612\n14 de diciembre. Los misioneros jesuitas Martín Aranda, Horacio Vecchi y Diego Montalbán son martirizados y cruelmente asesinados por mapuches en Elicura (Arauco), lo que antecede a un levantamiento indígena y supone un severo revés a la estrategia de guerra defensiva, que en la práctica dejó de aplicarse"
+     }
+    ]
+   },
+   {
+    "n": 34,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_f2b8ffeace2f",
+      "tier": "periodo",
+      "predicate": "martirizar",
+      "predicate_text": "son martirizados",
+      "canonical": "p_bb1dab9448b0",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_b55264c4a66d",
+        "as": "Martín Aranda"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_c138dbb54444",
+        "as": "Horacio Vecchi"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_031c7fff658d",
+        "as": "Diego Montalbán"
+       },
+       {
+        "role": "en",
+        "entity": "e_ba201aa0ddd0",
+        "as": "Elicura"
+       }
+      ],
+      "time": {
+       "value": "1612-12-14",
+       "kind": "date",
+       "start": "1612-12-14",
+       "end": "1612-12-14",
+       "explicit": true
+      },
+      "stem": "La Compañía de Jesús en Chile",
+      "title": "La Compañía de Jesús en Chile",
+      "part": "cronologia",
+      "unit": 23,
+      "char_start": 2050,
+      "char_end": 2361,
+      "sentence": "1612\n14 de diciembre. Los misioneros jesuitas Martín Aranda, Horacio Vecchi y Diego Montalbán son martirizados y cruelmente asesinados por mapuches en Elicura (Arauco), lo que antecede a un levantamiento indígena y supone un severo revés a la estrategia de guerra defensiva, que en la práctica dejó de aplicarse"
+     }
+    ]
+   },
+   {
+    "n": 35,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_f84e489616b9",
+      "tier": "periodo",
+      "predicate": "detener la esclavitud",
+      "predicate_text": "detener ... la esclavitud indígena",
+      "canonical": "p_b1de764f0345",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_485fd4dae818",
+        "as": "Guerra Defensiva"
+       },
+       {
+        "role": "objeto",
+        "literal": "la esclavitud"
+       },
+       {
+        "role": "de",
+        "entity": "e_27377cf6c264",
+        "as": "mapuches"
+       }
+      ],
+      "time": {
+       "value": "1612",
+       "kind": "year",
+       "start": "1612-01-01",
+       "end": "1612-12-31",
+       "explicit": false
+      },
+      "stem": "La Guerra de Arauco (1550-1656)",
+      "title": "La Guerra de Arauco (1550-1656)",
+      "part": "presentacion",
+      "unit": 13,
+      "char_start": 2840,
+      "char_end": 3048,
+      "sentence": "Otra estrategia fue la Guerra Defensiva planteada por el Padre Luis de Valdivia en 1612, que consistió en detener las incursiones españolas y la esclavitud indígena para así convertir a la fe a los araucanos."
+     }
+    ]
+   },
+   {
+    "n": 36,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_9add942bfa4b",
+      "tier": "periodo",
+      "predicate": "incendiar",
+      "predicate_text": "incendian",
+      "canonical": "p_bfb236a16288",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_27377cf6c264",
+        "as": "mapuches"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_ed994654c9f7",
+        "as": "fuerte Yumbel"
+       }
+      ],
+      "time": {
+       "value": "1621",
+       "kind": "year",
+       "start": "1621-01-01",
+       "end": "1621-12-31",
+       "explicit": true
+      },
+      "stem": "La Guerra de Arauco (1550-1656)",
+      "title": "La Guerra de Arauco (1550-1656)",
+      "part": "cronologia",
+      "unit": 38,
+      "char_start": 1043,
+      "char_end": 1080,
+      "sentence": "1621\nMapuches incendian fuerte Yumbel"
+     }
+    ]
+   },
+   {
+    "n": 37,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_27cf64fe8901",
+      "tier": "periodo",
+      "predicate": "restablecer el tráfico",
+      "predicate_text": "se restablece",
+      "canonical": "p_a9c1a5854335",
+      "args": [
+       {
+        "role": "de",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       }
+      ],
+      "time": {
+       "value": "1625",
+       "kind": "year",
+       "start": "1625-01-01",
+       "end": "1625-12-31",
+       "explicit": true
+      },
+      "stem": "Música de las misiones jesuitas de la Araucanía",
+      "title": "Música de las misiones jesuitas de la Araucanía",
+      "part": "cronologia",
+      "unit": 23,
+      "char_start": 1241,
+      "char_end": 1436,
+      "sentence": "1612\nPrimer ensayo de la estrategia de Guerra Defensiva propuesta por el jesuita Luis de Valdivia. En 1625 se decreta el fin de la Guerra Defensiva y se restablece el tráfico de esclavos mapuches"
+     }
+    ]
+   },
+   {
+    "n": 38,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_2e81581d4fb2",
+      "tier": "periodo",
+      "predicate": "derrotar",
+      "predicate_text": "derrota",
+      "canonical": "p_13cfd60b91e8",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_105085817dee",
+        "as": "Laso de la Vega"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_27377cf6c264",
+        "as": "mapuches"
+       },
+       {
+        "role": "en",
+        "entity": "e_9fa0cf9ae9f9",
+        "as": "batalla de La Albarrada"
+       }
+      ],
+      "time": {
+       "value": "1631",
+       "kind": "year",
+       "start": "1631-01-01",
+       "end": "1631-12-31",
+       "explicit": true
+      },
+      "stem": "La Guerra de Arauco (1550-1656)",
+      "title": "La Guerra de Arauco (1550-1656)",
+      "part": "cronologia",
+      "unit": 41,
+      "char_start": 1200,
+      "char_end": 1259,
+      "sentence": "1631\nLaso de la Vega derrota a los mapuches en La Albarrada"
+     }
+    ]
+   },
+   {
+    "n": 39,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_b67ffc1c4b8b",
+      "tier": "periodo",
+      "predicate": "reconocer como límite norte",
+      "predicate_text": "reconocen",
+      "canonical": "p_c2617ae6b1ab",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_62ced7cf7bf6",
+        "as": "España"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_df9b32cd6682",
+        "as": "río Bio-Bío"
+       },
+       {
+        "role": "de",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       }
+      ],
+      "time": {
+       "value": "1640",
+       "kind": "year",
+       "start": "1640-01-01",
+       "end": "1640-12-31",
+       "explicit": true
+      },
+      "stem": "La familia mapuche (1536-1900)",
+      "title": "La familia mapuche (1536-1900)",
+      "part": "cronologia",
+      "unit": 22,
+      "char_start": 256,
+      "char_end": 388,
+      "sentence": "1640\nSe realiza el denominado Pacto de Quilín, donde los españoles reconocen el río Bio-Bío como límite norte del territorio mapuche"
+     }
+    ]
+   },
+   {
+    "n": 40,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_8ab6fe1738f6",
+      "tier": "periodo",
+      "predicate": "ocurrir",
+      "predicate_text": "",
+      "canonical": "p_93aaffb160b8",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_664af015412d",
+        "as": "Parlamento de Quilín"
+       },
+       {
+        "role": "entre",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       },
+       {
+        "role": "entre",
+        "entity": "e_f60faf39201a",
+        "as": "mundo hispano"
+       }
+      ],
+      "time": {
+       "value": "1641-01-06",
+       "kind": "date",
+       "start": "1641-01-06",
+       "end": "1641-01-06",
+       "explicit": true
+      },
+      "stem": "Concepción colonial",
+      "title": "Concepción colonial",
+      "part": "cronologia",
+      "unit": 28,
+      "char_start": 1459,
+      "char_end": 1573,
+      "sentence": "1641\n6 de Enero. Parlamento de Quilín entre indios y españoles. Se acuerda fijar una línea divisoria en el Bío-Bío"
+     }
+    ]
+   },
+   {
+    "n": 41,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_43d5c5dec1ad",
+      "tier": "periodo",
+      "predicate": "intentar establecer",
+      "predicate_text": "intenta establecer",
+      "canonical": "p_9cbd59fe0499",
+      "args": [
+       {
+        "role": "sujeto",
+        "literal": "Un grupo de colonos holandeses"
+       },
+       {
+        "role": "objeto",
+        "literal": "una alianza"
+       },
+       {
+        "role": "con",
+        "entity": "e_27377cf6c264",
+        "as": "mapuches"
+       }
+      ],
+      "time": {
+       "value": "1643",
+       "kind": "year",
+       "start": "1643-01-01",
+       "end": "1643-12-31",
+       "explicit": true
+      },
+      "stem": "Valdivia colonial (1552-1820)",
+      "title": "Valdivia colonial (1552-1820)",
+      "part": "cronologia",
+      "unit": 21,
+      "char_start": 1339,
+      "char_end": 1553,
+      "sentence": "1643\nUn grupo de colonos holandeses conducidos por Hendrik Brouwer se instala en Valdivia e intenta establecer una alianza con los mapuches. El entendimiento no se produce y el intento es abandonado antes de un año"
+     }
+    ]
+   },
+   {
+    "n": 42,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_37a045696b55",
+      "tier": "periodo",
+      "predicate": "destruir",
+      "predicate_text": "destruyen",
+      "canonical": "p_86e1bae9cc45",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_b5bc408b341c",
+        "as": "Concepción"
+       }
+      ],
+      "time": {
+       "value": "1655-02-20",
+       "kind": "date",
+       "start": "1655-02-20",
+       "end": "1655-02-20",
+       "explicit": true
+      },
+      "stem": "Concepción colonial",
+      "title": "Concepción colonial",
+      "part": "cronologia",
+      "unit": 29,
+      "char_start": 1575,
+      "char_end": 1649,
+      "sentence": "1655\n20 de Febrero. Nuevamente los indígenas saquean y destruyen la ciudad"
+     }
+    ]
+   },
+   {
+    "n": 43,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_b95848bd1c2e",
+      "tier": "periodo",
+      "predicate": "saquear",
+      "predicate_text": "saquean",
+      "canonical": "p_1dbb57801be6",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_b5bc408b341c",
+        "as": "Concepción"
+       }
+      ],
+      "time": {
+       "value": "1655-02-20",
+       "kind": "date",
+       "start": "1655-02-20",
+       "end": "1655-02-20",
+       "explicit": true
+      },
+      "stem": "Concepción colonial",
+      "title": "Concepción colonial",
+      "part": "cronologia",
+      "unit": 29,
+      "char_start": 1575,
+      "char_end": 1649,
+      "sentence": "1655\n20 de Febrero. Nuevamente los indígenas saquean y destruyen la ciudad"
+     }
+    ]
+   },
+   {
+    "n": 44,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_bdc2f4a84a23",
+      "tier": "periodo",
+      "predicate": "sublevarse",
+      "predicate_text": "",
+      "canonical": "p_2e1b710d6908",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_27377cf6c264",
+        "as": "mapuches"
+       },
+       {
+        "role": "hasta",
+        "entity": "e_e92f62c99dc3",
+        "as": "Maule"
+       }
+      ],
+      "time": {
+       "value": "1655",
+       "kind": "year",
+       "start": "1655-01-01",
+       "end": "1655-12-31",
+       "explicit": true
+      },
+      "stem": "La Guerra de Arauco (1550-1656)",
+      "title": "La Guerra de Arauco (1550-1656)",
+      "part": "cronologia",
+      "unit": 47,
+      "char_start": 1445,
+      "char_end": 1523,
+      "sentence": "1655\nInsurrección indígena hasta Maule. Fin de las misiones al sur del Bío-Bío"
+     }
+    ]
+   },
+   {
+    "n": 45,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_bd6b21f92b00",
+      "tier": "periodo",
+      "predicate": "predominar",
+      "predicate_text": "predominando",
+      "canonical": "p_dff509ad31c5",
+      "args": [
+       {
+        "role": "sujeto",
+        "literal": "las relaciones fronterizas"
+       },
+       {
+        "role": "entre",
+        "entity": "e_27377cf6c264",
+        "as": "mapuches"
+       },
+       {
+        "role": "entre",
+        "entity": "e_f60faf39201a",
+        "as": "españoles"
+       }
+      ],
+      "time": {
+       "value": "1656/..",
+       "kind": "period",
+       "start": "1656-01-01",
+       "end": null,
+       "explicit": false
+      },
+      "stem": "La Guerra de Arauco (1550-1656)",
+      "title": "La Guerra de Arauco (1550-1656)",
+      "part": "presentacion",
+      "unit": 1,
+      "char_start": 191,
+      "char_end": 655,
+      "sentence": "Sin embargo, la historiografía contemporánea distingue entre un primer siglo de intenso conflicto bélico (1550-1656) y una etapa posterior en la que se hacen más esporádicos los enfrentamientos, predominando las relaciones fronterizas entre el mundo mapuche y los hispano-criollos, las que a la par de incidir en un fuerte proceso de transculturación de los primeros, los transformaron en una de las etnias más poderosas y celosamente independientes de Sudamérica."
+     }
+    ]
+   },
+   {
+    "n": 46,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_d2d80c0e5e2e",
+      "tier": "periodo",
+      "predicate": "transformar",
+      "predicate_text": "los transformaron",
+      "canonical": "p_25c0a8cdc2c8",
+      "args": [
+       {
+        "role": "sujeto",
+        "literal": "las relaciones fronterizas"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_27377cf6c264",
+        "as": "mapuches"
+       },
+       {
+        "role": "atributo",
+        "literal": "una de las etnias más poderosas y celosamente independientes"
+       },
+       {
+        "role": "de",
+        "entity": "e_d2ab5f0c98b6",
+        "as": "Sudamérica"
+       }
+      ],
+      "time": {
+       "value": "1656/..",
+       "kind": "period",
+       "start": "1656-01-01",
+       "end": null,
+       "explicit": false
+      },
+      "stem": "La Guerra de Arauco (1550-1656)",
+      "title": "La Guerra de Arauco (1550-1656)",
+      "part": "presentacion",
+      "unit": 1,
+      "char_start": 191,
+      "char_end": 655,
+      "sentence": "Sin embargo, la historiografía contemporánea distingue entre un primer siglo de intenso conflicto bélico (1550-1656) y una etapa posterior en la que se hacen más esporádicos los enfrentamientos, predominando las relaciones fronterizas entre el mundo mapuche y los hispano-criollos, las que a la par de incidir en un fuerte proceso de transculturación de los primeros, los transformaron en una de las etnias más poderosas y celosamente independientes de Sudamérica."
+     }
+    ]
+   },
+   {
+    "n": 47,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_2ac53a940296",
+      "tier": "periodo",
+      "predicate": "ordenar la enseñanza",
+      "predicate_text": "ordenaba",
+      "canonical": "p_88c002e72332",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_1b5e16b2e54c",
+        "as": "Real Cédula de 1687"
+       },
+       {
+        "role": "de",
+        "literal": "la lengua castellana"
+       },
+       {
+        "role": "a",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       }
+      ],
+      "time": {
+       "value": "1687",
+       "kind": "year",
+       "start": "1687-01-01",
+       "end": "1687-12-31",
+       "explicit": true
+      },
+      "stem": "Música de las misiones jesuitas de la Araucanía",
+      "title": "Música de las misiones jesuitas de la Araucanía",
+      "part": "cronologia",
+      "unit": 26,
+      "char_start": 1734,
+      "char_end": 1862,
+      "sentence": "1687\nLlega a Chile una Real Cédula que ordenaba la enseñanza de la lengua castellana a los aborígenes de las colonias americanas"
+     }
+    ]
+   },
+   {
+    "n": 48,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_935a8a40bf6d",
+      "tier": "periodo",
+      "predicate": "crear",
+      "predicate_text": "Se crea oficialmente",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_70b09f1226a2",
+        "as": "Colegio de Naturales"
+       },
+       {
+        "role": "para",
+        "literal": "los hijos de caciques"
+       },
+       {
+        "role": "de",
+        "entity": "e_27377cf6c264",
+        "as": "mapuche"
+       }
+      ],
+      "time": {
+       "value": "1697",
+       "kind": "year",
+       "start": "1697-01-01",
+       "end": "1697-12-31",
+       "explicit": true
+      },
+      "stem": "La infancia en el período colonial",
+      "title": "La infancia en el período colonial",
+      "part": "cronologia",
+      "unit": 22,
+      "char_start": 752,
+      "char_end": 838,
+      "sentence": "1697\nSe crea oficialmente el Colegio de Naturales, para los hijos de caciques mapuche."
+     }
+    ]
+   },
+   {
+    "n": 49,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_ba807a90cd35",
+      "tier": "periodo",
+      "predicate": "trasladar",
+      "predicate_text": "es trasladado",
+      "canonical": "p_cb1982d30639",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_70b09f1226a2",
+        "as": "Colegio de Naturales"
+       },
+       {
+        "role": "a",
+        "entity": "e_6e4a5777d55e",
+        "as": "Santiago"
+       },
+       {
+        "role": "debido a",
+        "entity": "e_27377cf6c264",
+        "as": "mapuche"
+       }
+      ],
+      "time": {
+       "value": "1723",
+       "kind": "year",
+       "start": "1723-01-01",
+       "end": "1723-12-31",
+       "explicit": true
+      },
+      "stem": "La infancia en el período colonial",
+      "title": "La infancia en el período colonial",
+      "part": "cronologia",
+      "unit": 25,
+      "char_start": 1072,
+      "char_end": 1171,
+      "sentence": "1723\nDebido a una sublevación mapuche, el Colegio de Naturales de Chillán es trasladado a Santiago."
+     }
+    ]
+   },
+   {
+    "n": 50,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_d89465a60440",
+      "tier": "periodo",
+      "predicate": "producir una gran rebelión",
+      "predicate_text": "Se produce",
+      "canonical": "p_bc9b5e420483",
+      "args": [
+       {
+        "role": "de",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       },
+       {
+        "role": "por oposición a",
+        "literal": "la idea de reducirlos como pueblos"
+       }
+      ],
+      "time": {
+       "value": "1766",
+       "kind": "year",
+       "start": "1766-01-01",
+       "end": "1766-12-31",
+       "explicit": true
+      },
+      "stem": "La familia mapuche (1536-1900)",
+      "title": "La familia mapuche (1536-1900)",
+      "part": "cronologia",
+      "unit": 24,
+      "char_start": 561,
+      "char_end": 660,
+      "sentence": "1766\nSe produce una gran rebelión de los mapuche por oposición a la idea de reducirlos como pueblos"
+     }
+    ]
+   },
+   {
+    "n": 51,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_745f09eb8608",
+      "tier": "periodo",
+      "predicate": "resistir la presión",
+      "predicate_text": "debiéron resistir",
+      "canonical": "p_a8f6bf3a730d",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       },
+       {
+        "role": "de",
+        "entity": "e_65051a2c090a",
+        "as": "Chile"
+       },
+       {
+        "role": "de",
+        "entity": "e_05621e536d5a",
+        "as": "Argentina"
+       }
+      ],
+      "time": {
+       "value": "XIX",
+       "kind": "century",
+       "start": "1800-01-01",
+       "end": "1899-12-31",
+       "explicit": true
+      },
+      "stem": "El pueblo Mapuche",
+      "title": "El pueblo Mapuche",
+      "part": "presentacion",
+      "unit": 3,
+      "char_start": 1076,
+      "char_end": 1265,
+      "sentence": "Los mapuches debieron resistir durante todo el siglo XIX la intensa presión de las nuevas repúblicas de Chile y Argentina, que a través de respectivas campañas militares ocuparon la región."
+     }
+    ]
+   },
+   {
+    "n": 52,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_310b31d3cce6",
+      "tier": "periodo",
+      "predicate": "realizar",
+      "predicate_text": "se realizaron los primeros estudios de carácter científico sobre esta etnia",
+      "canonical": "p_42d652e4f94c",
+      "args": [
+       {
+        "role": "objeto",
+        "literal": "los primeros estudios de carácter científico"
+       },
+       {
+        "role": "sobre",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       }
+      ],
+      "time": {
+       "value": "XIX",
+       "kind": "century",
+       "start": "1800-01-01",
+       "end": "1899-12-31",
+       "explicit": true
+      },
+      "stem": "El pueblo Mapuche",
+      "title": "El pueblo Mapuche",
+      "part": "presentacion",
+      "unit": 8,
+      "char_start": 2309,
+      "char_end": 2516,
+      "sentence": "Esta etnia fue descrita por cronistas laicos y eclesiásticos en el período colonial, sin embargo, fue a fines del siglo XIX cuando se realizaron los primeros estudios de carácter científico sobre esta etnia."
+     }
+    ]
+   },
+   {
+    "n": 53,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_3be1e06cd969",
+      "tier": "periodo",
+      "predicate": "transformar la vida social",
+      "predicate_text": "se transformó profundamente",
+      "canonical": "p_f25c5e5e3d41",
+      "args": [
+       {
+        "role": "objeto",
+        "literal": "la vida social"
+       },
+       {
+        "role": "de",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       }
+      ],
+      "time": {
+       "value": "XIX",
+       "kind": "century",
+       "start": "1800-01-01",
+       "end": "1899-12-31",
+       "explicit": true
+      },
+      "stem": "La familia mapuche (1536-1900)",
+      "title": "La familia mapuche (1536-1900)",
+      "part": "presentacion",
+      "unit": 11,
+      "char_start": 1658,
+      "char_end": 1791,
+      "sentence": "Durante el siglo XIX, se transformó profundamente la vida social de los mapuches al constituirse el régimen de reducciones indígenas."
+     }
+    ]
+   },
+   {
+    "n": 54,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_9e7c2c67c12d",
+      "tier": "periodo",
+      "predicate": "fortalecer lazos",
+      "predicate_text": "llevó a las autoridades civiles y militares a fortalecer lazos",
+      "canonical": "p_272ebaefd74e",
+      "args": [
+       {
+        "role": "sujeto",
+        "literal": "las autoridades civiles y militares"
+       },
+       {
+        "role": "con",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo Mapuche"
+       }
+      ],
+      "time": {
+       "value": "1810/1826",
+       "kind": "period",
+       "start": "1810-01-01",
+       "end": "1826-12-31",
+       "explicit": false
+      },
+      "stem": "Revolución y Guerra de Independencia en Chile (1808-1826)",
+      "title": "Revolución y Guerra de Independencia en Chile (1808-1826)",
+      "part": "presentacion",
+      "unit": 10,
+      "char_start": 4652,
+      "char_end": 5081,
+      "sentence": "Por el lado español, la necesidad de mantener el poder político y económico sobre las colonias americanas, llevó a las autoridades civiles y militares a fortalecer lazos con una parte importante del pueblo Mapuche, con quienes se revitalizó antiguos acuerdos políticos y comerciales, además de la movilización de parte del \"bajo pueblo\" no identificado con la elite independentista, lo que dio al proceso ribetes de guerra civil."
+     }
+    ]
+   },
+   {
+    "n": 55,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_e6186347f9ff",
+      "tier": "periodo",
+      "predicate": "revitalizar",
+      "predicate_text": "se revitalizó antiguos acuerdos políticos y comerciales",
+      "canonical": "p_5c546ec1f9ad",
+      "args": [
+       {
+        "role": "objeto",
+        "literal": "antiguos acuerdos políticos y comerciales"
+       },
+       {
+        "role": "con",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo Mapuche"
+       }
+      ],
+      "time": {
+       "value": "1810/1826",
+       "kind": "period",
+       "start": "1810-01-01",
+       "end": "1826-12-31",
+       "explicit": false
+      },
+      "stem": "Revolución y Guerra de Independencia en Chile (1808-1826)",
+      "title": "Revolución y Guerra de Independencia en Chile (1808-1826)",
+      "part": "presentacion",
+      "unit": 10,
+      "char_start": 4652,
+      "char_end": 5081,
+      "sentence": "Por el lado español, la necesidad de mantener el poder político y económico sobre las colonias americanas, llevó a las autoridades civiles y militares a fortalecer lazos con una parte importante del pueblo Mapuche, con quienes se revitalizó antiguos acuerdos políticos y comerciales, además de la movilización de parte del \"bajo pueblo\" no identificado con la elite independentista, lo que dio al proceso ribetes de guerra civil."
+     }
+    ]
+   },
+   {
+    "n": 56,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_678907064641",
+      "tier": "periodo",
+      "predicate": "reemplazar",
+      "predicate_text": "fue reemplazada",
+      "canonical": "p_c02fa64c7d82",
+      "args": [
+       {
+        "role": "sujeto",
+        "literal": "la ayuda a los pobres"
+       },
+       {
+        "role": "objeto",
+        "literal": "la misión evangelizadora"
+       },
+       {
+        "role": "de",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       }
+      ],
+      "time": {
+       "value": "1816",
+       "kind": "year",
+       "start": "1816-01-01",
+       "end": "1816-12-31",
+       "explicit": false
+      },
+      "stem": "La Compañía de Jesús en Chile",
+      "title": "La Compañía de Jesús en Chile",
+      "part": "presentacion",
+      "unit": 10,
+      "char_start": 2300,
+      "char_end": 2511,
+      "sentence": "Al año siguiente, los jesuitas regresaron a Chile donde continuaron su labor apostólica dedicados a la enseñanza, mientras que la misión evangelizadora de los indígenas fue reemplazada por la ayuda a los pobres."
+     }
+    ]
+   },
+   {
+    "n": 57,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_1f0d842b5a4b",
+      "tier": "periodo",
+      "predicate": "cometer fraudes para enajenar y usurpar las tierras",
+      "predicate_text": "el gran número de fraudes para la enajenación y usurpación de las tierras mapuche",
+      "canonical": "p_d95deb7c0808",
+      "args": [
+       {
+        "role": "de",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo Mapuche"
+       }
+      ],
+      "time": {
+       "value": "1848/1883",
+       "kind": "period",
+       "start": "1848-01-01",
+       "end": "1883-12-31",
+       "explicit": false
+      },
+      "stem": "Ocupación militar y colonización de la Araucanía (1851-1883)",
+      "title": "Ocupación militar y colonización de la Araucanía (1851-1883)",
+      "part": "presentacion",
+      "unit": 4,
+      "char_start": 1811,
+      "char_end": 2113,
+      "sentence": "Este proceso se caracterizó por el gran número de fraudes para la enajenación y usurpación de las tierras mapuche y por diversos conflictos de convivencia entre estos y los colonos, además del actuar corrupto de funcionarios del gobierno local y de los jueces encargados de mediar en dichos conflictos."
+     }
+    ]
+   },
+   {
+    "n": 58,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_294a2158712f",
+      "tier": "periodo",
+      "predicate": "suscitar conflictos de convivencia",
+      "predicate_text": "diversos conflictos de convivencia entre estos y los colonos",
+      "canonical": "p_3d1945f9b0a4",
+      "args": [
+       {
+        "role": "entre",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo Mapuche"
+       },
+       {
+        "role": "entre",
+        "literal": "los colonos"
+       }
+      ],
+      "time": {
+       "value": "1848/1883",
+       "kind": "period",
+       "start": "1848-01-01",
+       "end": "1883-12-31",
+       "explicit": false
+      },
+      "stem": "Ocupación militar y colonización de la Araucanía (1851-1883)",
+      "title": "Ocupación militar y colonización de la Araucanía (1851-1883)",
+      "part": "presentacion",
+      "unit": 4,
+      "char_start": 1811,
+      "char_end": 2113,
+      "sentence": "Este proceso se caracterizó por el gran número de fraudes para la enajenación y usurpación de las tierras mapuche y por diversos conflictos de convivencia entre estos y los colonos, además del actuar corrupto de funcionarios del gobierno local y de los jueces encargados de mediar en dichos conflictos."
+     }
+    ]
+   },
+   {
+    "n": 59,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_59c1dbcf22eb",
+      "tier": "periodo",
+      "predicate": "participar",
+      "predicate_text": "participaron",
+      "canonical": "p_0317c965acb6",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo Mapuche"
+       },
+       {
+        "role": "en",
+        "entity": "e_b01523d19ee2",
+        "as": "revolución liberal de 1851"
+       },
+       {
+        "role": "en",
+        "entity": "e_349be71a5892",
+        "as": "revolución liberal de 1859"
+       }
+      ],
+      "time": {
+       "value": "1851/1859",
+       "kind": "period",
+       "start": "1851-01-01",
+       "end": "1859-12-31",
+       "explicit": true
+      },
+      "stem": "Ocupación militar y colonización de la Araucanía (1851-1883)",
+      "title": "Ocupación militar y colonización de la Araucanía (1851-1883)",
+      "part": "presentacion",
+      "unit": 1,
+      "char_start": 803,
+      "char_end": 1044,
+      "sentence": "A esta situación se sumaron las revoluciones liberales de 1851 y 1859, en las que participaron agrupaciones mapuche lideradas por el toqui y ñidolongko Juan Mañilwenü (Mangil Wenu, castellanizado como Mangin Hueno o Mañil Bueno) (1790-1862)."
+     }
+    ]
+   },
+   {
+    "n": 60,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_d3f124fc1422",
+      "tier": "periodo",
+      "predicate": "liderar",
+      "predicate_text": "lideradas por",
+      "canonical": "p_2eee95e84a79",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c0ff641e60f1",
+        "as": "Juan Mañilwenü"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo Mapuche"
+       }
+      ],
+      "time": {
+       "value": "1851/1859",
+       "kind": "period",
+       "start": "1851-01-01",
+       "end": "1859-12-31",
+       "explicit": false
+      },
+      "stem": "Ocupación militar y colonización de la Araucanía (1851-1883)",
+      "title": "Ocupación militar y colonización de la Araucanía (1851-1883)",
+      "part": "presentacion",
+      "unit": 1,
+      "char_start": 803,
+      "char_end": 1044,
+      "sentence": "A esta situación se sumaron las revoluciones liberales de 1851 y 1859, en las que participaron agrupaciones mapuche lideradas por el toqui y ñidolongko Juan Mañilwenü (Mangil Wenu, castellanizado como Mangin Hueno o Mañil Bueno) (1790-1862)."
+     }
+    ]
+   },
+   {
+    "n": 61,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_ef044f5956a1",
+      "tier": "periodo",
+      "predicate": "considerar como prioridad la ocupación y colonización",
+      "predicate_text": "el gobierno central consideró como prioridad la ocupación y colonización de los territorios mapuche",
+      "canonical": "p_07883231a161",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_d0fe885324c3",
+        "as": "Estado chileno"
+       },
+       {
+        "role": "de",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo Mapuche"
+       }
+      ],
+      "time": {
+       "value": "1851/1861",
+       "kind": "period",
+       "start": "1851-01-01",
+       "end": "1861-12-31",
+       "explicit": false
+      },
+      "stem": "Ocupación militar y colonización de la Araucanía (1851-1883)",
+      "title": "Ocupación militar y colonización de la Araucanía (1851-1883)",
+      "part": "presentacion",
+      "unit": 6,
+      "char_start": 2555,
+      "char_end": 2939,
+      "sentence": "Debido a lo anterior y al interés del Estado por conocer el territorio, anexarlo y unificarlo, fomentar la agricultura, la ganadería, la extracción de carbón mineral y otras industrias, el gobierno central consideró como prioridad la ocupación y colonización de los territorios mapuche reconocidos como tal por el Estado colonial, el que pasó a ser tema de debate político en el país."
+     }
+    ]
+   },
+   {
+    "n": 62,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_1b03e1862b8a",
+      "tier": "periodo",
+      "predicate": "conocer",
+      "predicate_text": "conoció",
+      "canonical": "p_b61e0db66a0a",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_0898222dc052",
+        "as": "Rodulfo Amando Philippi Krumwilda"
+       },
+       {
+        "role": "objeto",
+        "literal": "las costumbres"
+       },
+       {
+        "role": "de",
+        "literal": "los chilenos"
+       },
+       {
+        "role": "de",
+        "entity": "e_ae55b42e5636",
+        "as": "Cuncos"
+       },
+       {
+        "role": "de",
+        "entity": "e_27377cf6c264",
+        "as": "Mapuche"
+       }
+      ],
+      "time": {
+       "value": "1852",
+       "kind": "year",
+       "start": "1852-01-01",
+       "end": "1852-12-31",
+       "explicit": false
+      },
+      "stem": "Rodulfo Amando Philippi Krumwilda (1808-1904)",
+      "title": "Rodulfo Amando Philippi Krumwilda (1808-1904)",
+      "part": "presentacion",
+      "unit": 17,
+      "char_start": 3137,
+      "char_end": 3485,
+      "sentence": "Mientras esperaba que su hermano concretara la compra de la hacienda donde se asentaron los nuevos colonos, realizó su primera expedición al interior de Valdivia, recorrió los ríos y bosques del lugar, conoció las costumbres de los chilenos, de los indígenas Cuncos y Mapuche e intentó alcanzar la cima del Volcán Osorno al menos en tres ocasiones."
+     }
+    ]
+   },
+   {
+    "n": 63,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_9c241967e51c",
+      "tier": "periodo",
+      "predicate": "repeler",
+      "predicate_text": "son repelidas",
+      "canonical": "p_06efad233bac",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_77ba0a945357",
+        "as": "Ejército de Chile"
+       },
+       {
+        "role": "objeto",
+        "literal": "las fuerzas revolucionarias"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo Mapuche"
+       }
+      ],
+      "time": {
+       "value": "1859-04/1859-05",
+       "kind": "period",
+       "start": "1859-04-01",
+       "end": "1859-05-31",
+       "explicit": true
+      },
+      "stem": "Ocupación militar y colonización de la Araucanía (1851-1883)",
+      "title": "Ocupación militar y colonización de la Araucanía (1851-1883)",
+      "part": "cronologia",
+      "unit": 33,
+      "char_start": 1927,
+      "char_end": 2091,
+      "sentence": "1859\nAbril y mayo. Las fuerzas revolucionarias y mapuche son repelidas por el ejército del Norte, dando fin a la guerra civil y aplacando el levantamiento indígena."
+     }
+    ]
+   },
+   {
+    "n": 64,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_a5116853bb07",
+      "tier": "periodo",
+      "predicate": "proponer un plan de ocupación progresiva",
+      "predicate_text": "propuso un plan de ocupación progresiva del territorio mapuche",
+      "canonical": "p_f3776887e9b3",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_7065e16fe27d",
+        "as": "Cornelio Saavedra Rodríguez"
+       },
+       {
+        "role": "de",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo Mapuche"
+       }
+      ],
+      "time": {
+       "value": "1861",
+       "kind": "year",
+       "start": "1861-01-01",
+       "end": "1861-12-31",
+       "explicit": true
+      },
+      "stem": "Ocupación militar y colonización de la Araucanía (1851-1883)",
+      "title": "Ocupación militar y colonización de la Araucanía (1851-1883)",
+      "part": "presentacion",
+      "unit": 7,
+      "char_start": 2940,
+      "char_end": 3155,
+      "sentence": "En 1861, por ejemplo, Cornelio Saavedra Rodríguez (1821-1891) propuso un plan de ocupación progresiva del territorio mapuche, que consistió en construir una línea de fortificaciones, la denominada línea del Malleco."
+     }
+    ]
+   },
+   {
+    "n": 65,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_7c6bc9581187",
+      "tier": "periodo",
+      "predicate": "parlamentar",
+      "predicate_text": "parlamentar",
+      "canonical": "p_629a0828bca6",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_d0fe885324c3",
+        "as": "Estado chileno"
+       },
+       {
+        "role": "con",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo Mapuche"
+       }
+      ],
+      "time": {
+       "value": "1861/1883",
+       "kind": "period",
+       "start": "1861-01-01",
+       "end": "1883-12-31",
+       "explicit": false
+      },
+      "stem": "Ocupación militar y colonización de la Araucanía (1851-1883)",
+      "title": "Ocupación militar y colonización de la Araucanía (1851-1883)",
+      "part": "presentacion",
+      "unit": 12,
+      "char_start": 4161,
+      "char_end": 4949,
+      "sentence": "Por una parte, implicó la guerra directa contra las agrupaciones mapuche que se alzaron en armas -ya sea de manera esporádica a modo de guerrillas de asalto (malones) o a través de los levantamientos generales-, y, por otro lado, la política de reconstrucción de la \"frontera\" en el sur, de parlamentar o realizar acuerdos formales, tanto con los mapuche alzados para alcanzar treguas temporales o alcanzar la paz definitiva con aquellos lof (clan familiar o linaje) o ayllarewe (agrupaciones o confederaciones de clanes o linajes, aillarehue en su forma castellanizada) dispuestos desde un comienzo a hacer alianzas políticas, militares y comerciales con los líderes del Ejército y los gobiernos de turno (Bengoa, José. Historia del pueblo mapuche. Siglos XIX y XX. Santiago: LOM, 2017)."
+     }
+    ]
+   },
+   {
+    "n": 66,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_b0361e2f1eb1",
+      "tier": "periodo",
+      "predicate": "implicar la guerra directa",
+      "predicate_text": "implicó la guerra directa",
+      "canonical": "p_97f47fee11c0",
+      "args": [
+       {
+        "role": "sujeto",
+        "literal": "el concepto \"pacificación\""
+       },
+       {
+        "role": "contra",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo Mapuche"
+       }
+      ],
+      "time": {
+       "value": "1861/1883",
+       "kind": "period",
+       "start": "1861-01-01",
+       "end": "1883-12-31",
+       "explicit": false
+      },
+      "stem": "Ocupación militar y colonización de la Araucanía (1851-1883)",
+      "title": "Ocupación militar y colonización de la Araucanía (1851-1883)",
+      "part": "presentacion",
+      "unit": 12,
+      "char_start": 4161,
+      "char_end": 4949,
+      "sentence": "Por una parte, implicó la guerra directa contra las agrupaciones mapuche que se alzaron en armas -ya sea de manera esporádica a modo de guerrillas de asalto (malones) o a través de los levantamientos generales-, y, por otro lado, la política de reconstrucción de la \"frontera\" en el sur, de parlamentar o realizar acuerdos formales, tanto con los mapuche alzados para alcanzar treguas temporales o alcanzar la paz definitiva con aquellos lof (clan familiar o linaje) o ayllarewe (agrupaciones o confederaciones de clanes o linajes, aillarehue en su forma castellanizada) dispuestos desde un comienzo a hacer alianzas políticas, militares y comerciales con los líderes del Ejército y los gobiernos de turno (Bengoa, José. Historia del pueblo mapuche. Siglos XIX y XX. Santiago: LOM, 2017)."
+     }
+    ]
+   },
+   {
+    "n": 67,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_5af97cc6c7d7",
+      "tier": "periodo",
+      "predicate": "organizarse",
+      "predicate_text": "se organizaron",
+      "canonical": "p_9f3925d99fac",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo Mapuche"
+       },
+       {
+        "role": "en",
+        "literal": "parlamentos"
+       }
+      ],
+      "time": {
+       "value": "1862/1866",
+       "kind": "period",
+       "start": "1862-01-01",
+       "end": "1866-12-31",
+       "explicit": false
+      },
+      "stem": "Ocupación militar y colonización de la Araucanía (1851-1883)",
+      "title": "Ocupación militar y colonización de la Araucanía (1851-1883)",
+      "part": "presentacion",
+      "unit": 15,
+      "char_start": 5151,
+      "char_end": 5308,
+      "sentence": "Los grupos indígenas rápidamente se dieron cuenta del carácter colonial del avance chileno y se organizaron en parlamentos para decidir la forma de proceder."
+     }
+    ]
+   },
+   {
+    "n": 68,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_e33046c8a53e",
+      "tier": "periodo",
+      "predicate": "darse cuenta",
+      "predicate_text": "se dieron cuenta",
+      "canonical": "p_7558b81240d3",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo Mapuche"
+       },
+       {
+        "role": "de",
+        "literal": "el carácter colonial del avance chileno"
+       }
+      ],
+      "time": {
+       "value": "1862/1866",
+       "kind": "period",
+       "start": "1862-01-01",
+       "end": "1866-12-31",
+       "explicit": false
+      },
+      "stem": "Ocupación militar y colonización de la Araucanía (1851-1883)",
+      "title": "Ocupación militar y colonización de la Araucanía (1851-1883)",
+      "part": "presentacion",
+      "unit": 15,
+      "char_start": 5151,
+      "char_end": 5308,
+      "sentence": "Los grupos indígenas rápidamente se dieron cuenta del carácter colonial del avance chileno y se organizaron en parlamentos para decidir la forma de proceder."
+     }
+    ]
+   },
+   {
+    "n": 69,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_205e46dd2624",
+      "tier": "periodo",
+      "predicate": "dividirse",
+      "predicate_text": "se dividió",
+      "canonical": "p_cbe4ac1f0936",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo Mapuche"
+       },
+       {
+        "role": "en",
+        "literal": "diferentes bandos"
+       }
+      ],
+      "time": {
+       "value": "1862/1866",
+       "kind": "period",
+       "start": "1862-01-01",
+       "end": "1866-12-31",
+       "explicit": false
+      },
+      "stem": "Ocupación militar y colonización de la Araucanía (1851-1883)",
+      "title": "Ocupación militar y colonización de la Araucanía (1851-1883)",
+      "part": "presentacion",
+      "unit": 16,
+      "char_start": 5309,
+      "char_end": 5505,
+      "sentence": "A partir de estas conversaciones, el pueblo Mapuche se dividió en diferentes bandos, siendo los más confrontacionales los wenteche liderados por Külapang, quienes declararon rápidamente la guerra."
+     }
+    ]
+   },
+   {
+    "n": 70,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_f2cd435f93c7",
+      "tier": "periodo",
+      "predicate": "rematar las tierras",
+      "predicate_text": "se comienzan a rematar",
+      "canonical": "p_7d4e6af58cd8",
+      "args": [
+       {
+        "role": "de",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       },
+       {
+        "role": "en",
+        "entity": "e_6e4a5777d55e",
+        "as": "Santiago"
+       }
+      ],
+      "time": {
+       "value": "1873",
+       "kind": "year",
+       "start": "1873-01-01",
+       "end": "1873-12-31",
+       "explicit": true
+      },
+      "stem": "La familia mapuche (1536-1900)",
+      "title": "La familia mapuche (1536-1900)",
+      "part": "cronologia",
+      "unit": 28,
+      "char_start": 969,
+      "char_end": 1064,
+      "sentence": "1873\nEn Santiago se comienzan a rematar las tierras pertenecientes a los mapuche con gran éxito"
+     }
+    ]
+   },
+   {
+    "n": 71,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_f1a83407f3f0",
+      "tier": "periodo",
+      "predicate": "realizar el segundo remate",
+      "predicate_text": "Se realiza",
+      "canonical": "p_14cee34d8497",
+      "args": [
+       {
+        "role": "de",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       },
+       {
+        "role": "cercanas a",
+        "entity": "e_3edda32d4ea6",
+        "as": "Angol"
+       }
+      ],
+      "time": {
+       "value": "1875",
+       "kind": "year",
+       "start": "1875-01-01",
+       "end": "1875-12-31",
+       "explicit": true
+      },
+      "stem": "La familia mapuche (1536-1900)",
+      "title": "La familia mapuche (1536-1900)",
+      "part": "cronologia",
+      "unit": 29,
+      "char_start": 1066,
+      "char_end": 1148,
+      "sentence": "1875\nSe realiza el segundo remate de tierras mapuche cercanas a la ciudad de Angol"
+     }
+    ]
+   },
+   {
+    "n": 72,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_31f33107231e",
+      "tier": "periodo",
+      "predicate": "entregar nuevas disposiciones legales sobre conflictos relacionados a",
+      "predicate_text": "se entrega nuevas disposiciones legales",
+      "canonical": "p_8ac44e4b939e",
+      "args": [
+       {
+        "role": "objeto",
+        "literal": "nuevas disposiciones legales"
+       },
+       {
+        "role": "sobre",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo Mapuche"
+       }
+      ],
+      "time": {
+       "value": "1875",
+       "kind": "year",
+       "start": "1875-01-01",
+       "end": "1875-12-31",
+       "explicit": true
+      },
+      "stem": "Ocupación militar y colonización de la Araucanía (1851-1883)",
+      "title": "Ocupación militar y colonización de la Araucanía (1851-1883)",
+      "part": "cronologia",
+      "unit": 68,
+      "char_start": 8210,
+      "char_end": 8435,
+      "sentence": "1875\nLa provincia de Arauco se divide en dos y se entrega nuevas disposiciones legales sobre conflictos relacionados a tierras indígenas. Se crea la provincia del Bío-Bío. Külapang muere producto de una enfermedad infecciosa."
+     }
+    ]
+   },
+   {
+    "n": 73,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_061d044404f7",
+      "tier": "periodo",
+      "predicate": "realizar el tercer remate",
+      "predicate_text": "Se realiza",
+      "canonical": "p_14cee34d8497",
+      "args": [
+       {
+        "role": "de",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       },
+       {
+        "role": "correspondientes a",
+        "entity": "e_e6d8ba3f0215",
+        "as": "Lumaco"
+       },
+       {
+        "role": "correspondientes a",
+        "entity": "e_e09c60d7b6a8",
+        "as": "Purén"
+       },
+       {
+        "role": "correspondientes a",
+        "entity": "e_18429a6d0d44",
+        "as": "Los Sauces"
+       },
+       {
+        "role": "hasta",
+        "entity": "e_a5faa95683de",
+        "as": "Malleco"
+       }
+      ],
+      "time": {
+       "value": "1878",
+       "kind": "year",
+       "start": "1878-01-01",
+       "end": "1878-12-31",
+       "explicit": true
+      },
+      "stem": "La familia mapuche (1536-1900)",
+      "title": "La familia mapuche (1536-1900)",
+      "part": "cronologia",
+      "unit": 30,
+      "char_start": 1150,
+      "char_end": 1263,
+      "sentence": "1878\nSe realiza el tercer remate de tierras mapuche correspondientes a Lumaco, Purén, Los Sauces hasta el Malleco"
+     }
+    ]
+   },
+   {
+    "n": 74,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_22461cf65601",
+      "tier": "periodo",
+      "predicate": "quebrantar",
+      "predicate_text": "siendo quebrantado",
+      "canonical": "p_e81f35349713",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_77ba0a945357",
+        "as": "ejército chileno"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       }
+      ],
+      "time": {
+       "value": "1880",
+       "kind": "year",
+       "start": "1880-01-01",
+       "end": "1880-12-31",
+       "explicit": true
+      },
+      "stem": "La familia mapuche (1536-1900)",
+      "title": "La familia mapuche (1536-1900)",
+      "part": "cronologia",
+      "unit": 31,
+      "char_start": 1265,
+      "char_end": 1425,
+      "sentence": "1880\nSe realiza el último levantamiento mapuche, siendo quebrantado por el ejército chileno dando paso al termino del proceso de la pacificación de la Araucania"
+     }
+    ]
+   },
+   {
+    "n": 75,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_fbeb43c5bd2a",
+      "tier": "periodo",
+      "predicate": "realizar el último levantamiento",
+      "predicate_text": "Se realiza",
+      "canonical": "p_8af1982fb441",
+      "args": [
+       {
+        "role": "de",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       }
+      ],
+      "time": {
+       "value": "1880",
+       "kind": "year",
+       "start": "1880-01-01",
+       "end": "1880-12-31",
+       "explicit": true
+      },
+      "stem": "La familia mapuche (1536-1900)",
+      "title": "La familia mapuche (1536-1900)",
+      "part": "cronologia",
+      "unit": 31,
+      "char_start": 1265,
+      "char_end": 1425,
+      "sentence": "1880\nSe realiza el último levantamiento mapuche, siendo quebrantado por el ejército chileno dando paso al termino del proceso de la pacificación de la Araucania"
+     }
+    ]
+   },
+   {
+    "n": 76,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_640cd64d110f",
+      "tier": "periodo",
+      "predicate": "realizar el segundo ataque",
+      "predicate_text": "Se realiza el segundo ataque",
+      "canonical": "p_9f2274ae1d40",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo Mapuche"
+       },
+       {
+        "role": "a",
+        "entity": "e_ce493ea1e817",
+        "as": "línea del Traiguén"
+       }
+      ],
+      "time": {
+       "value": "1881-01",
+       "kind": "date",
+       "start": "1881-01-01",
+       "end": "1881-01-31",
+       "explicit": true
+      },
+      "stem": "Ocupación militar y colonización de la Araucanía (1851-1883)",
+      "title": "Ocupación militar y colonización de la Araucanía (1851-1883)",
+      "part": "cronologia",
+      "unit": 76,
+      "char_start": 9728,
+      "char_end": 9793,
+      "sentence": "1881\nEnero. Se realiza el segundo ataque a la línea del Traiguén."
+     }
+    ]
+   },
+   {
+    "n": 77,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_8083d3e01b52",
+      "tier": "periodo",
+      "predicate": "realizar acciones de sabotaje",
+      "predicate_text": "realizan",
+      "canonical": "p_fb428a4524c9",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo Mapuche"
+       },
+       {
+        "role": "en",
+        "entity": "e_bd67b5f8d6d4",
+        "as": "Ñielol"
+       },
+       {
+        "role": "a",
+        "literal": "caravanas y carretas de carga de pertrechos"
+       },
+       {
+        "role": "de",
+        "entity": "e_77ba0a945357",
+        "as": "Ejército de Chile"
+       }
+      ],
+      "time": {
+       "value": "1881-02",
+       "kind": "date",
+       "start": "1881-02-01",
+       "end": "1881-02-28",
+       "explicit": true
+      },
+      "stem": "Ocupación militar y colonización de la Araucanía (1851-1883)",
+      "title": "Ocupación militar y colonización de la Araucanía (1851-1883)",
+      "part": "cronologia",
+      "unit": 77,
+      "char_start": 9795,
+      "char_end": 10166,
+      "sentence": "1881\nFebrero. Los wenteche atacan Collipulli. El ministro Recabarren nombra a Gregorio Urrutia Comandante del Ejército de la Frontera con la finalidad de controlar el levantamiento y recuperan la línea del Cautín. Se funda el fuerte de Temuco y los mapuche realizan varias acciones de sabotaje en Ñielol a caravanas y carretas de carga de pertrechos del Ejército chileno."
+     }
+    ]
+   },
+   {
+    "n": 78,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_81dacd2f9c4f",
+      "tier": "periodo",
+      "predicate": "atacar",
+      "predicate_text": "atacan",
+      "canonical": "p_5f71dd8824ff",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo Mapuche"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_c85e5c7af0b3",
+        "as": "línea del Malleco"
+       }
+      ],
+      "time": {
+       "value": "1881-05",
+       "kind": "date",
+       "start": "1881-05-01",
+       "end": "1881-05-31",
+       "explicit": true
+      },
+      "stem": "Ocupación militar y colonización de la Araucanía (1851-1883)",
+      "title": "Ocupación militar y colonización de la Araucanía (1851-1883)",
+      "part": "cronologia",
+      "unit": 80,
+      "char_start": 10384,
+      "char_end": 10525,
+      "sentence": "1881\nMayo. Los mapuche atacan la línea del Malleco. Se desata una peste de viruela al interior del territorio, diezmando las fuerzas mapuche."
+     }
+    ]
+   },
+   {
+    "n": 79,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_6eb768d37127",
+      "tier": "periodo",
+      "predicate": "alzarse",
+      "predicate_text": "",
+      "canonical": "p_a5add7f04d66",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       }
+      ],
+      "time": {
+       "value": "1881",
+       "kind": "year",
+       "start": "1881-01-01",
+       "end": "1881-12-31",
+       "explicit": true
+      },
+      "stem": "El pueblo Mapuche",
+      "title": "El pueblo Mapuche",
+      "part": "cronologia",
+      "unit": 21,
+      "char_start": 402,
+      "char_end": 452,
+      "sentence": "1881\nÚltima revuelta importante del pueblo Mapuche"
+     }
+    ]
+   },
+   {
+    "n": 80,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_233ec07f5c28",
+      "tier": "periodo",
+      "predicate": "dedicar varios capítulos",
+      "predicate_text": "le dedicó varios capítulos",
+      "canonical": "p_7a77f51bf67a",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c16e0fff00c7",
+        "as": "Tomás Guevara Silva"
+       },
+       {
+        "role": "a",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       },
+       {
+        "role": "en",
+        "literal": "diferentes obras"
+       }
+      ],
+      "time": {
+       "value": "1890/1918",
+       "kind": "period",
+       "start": "1890-01-01",
+       "end": "1918-12-31",
+       "explicit": false
+      },
+      "stem": "Tomás Guevara Silva (1865-1935)",
+      "title": "Tomás Guevara Silva (1865-1935)",
+      "part": "presentacion",
+      "unit": 19,
+      "char_start": 4702,
+      "char_end": 4904,
+      "sentence": "Un elemento central de sus estudios, y quizás el más profundizado, fue la \"psicología\" del pueblo mapuche, a la que le dedicó varios capítulos en diferentes obras y dos libros específicos sobre el tema."
+     }
+    ]
+   },
+   {
+    "n": 81,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_556efd340ef2",
+      "tier": "periodo",
+      "predicate": "dedicar dos libros específicos",
+      "predicate_text": "le dedicó... dos libros específicos",
+      "canonical": "p_a25cf3801ebc",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c16e0fff00c7",
+        "as": "Tomás Guevara Silva"
+       },
+       {
+        "role": "a",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       }
+      ],
+      "time": {
+       "value": "1890/1918",
+       "kind": "period",
+       "start": "1890-01-01",
+       "end": "1918-12-31",
+       "explicit": false
+      },
+      "stem": "Tomás Guevara Silva (1865-1935)",
+      "title": "Tomás Guevara Silva (1865-1935)",
+      "part": "presentacion",
+      "unit": 19,
+      "char_start": 4702,
+      "char_end": 4904,
+      "sentence": "Un elemento central de sus estudios, y quizás el más profundizado, fue la \"psicología\" del pueblo mapuche, a la que le dedicó varios capítulos en diferentes obras y dos libros específicos sobre el tema."
+     }
+    ]
+   },
+   {
+    "n": 82,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_747ab59066fe",
+      "tier": "periodo",
+      "predicate": "tener los primeros contactos",
+      "predicate_text": "le permitió tener los primeros contactos",
+      "canonical": "p_1cba9488d1cc",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c16e0fff00c7",
+        "as": "Tomás Guevara Silva"
+       },
+       {
+        "role": "con",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       }
+      ],
+      "time": {
+       "value": "1892/1899",
+       "kind": "period",
+       "start": "1892-01-01",
+       "end": "1899-12-31",
+       "explicit": false
+      },
+      "stem": "Tomás Guevara Silva (1865-1935)",
+      "title": "Tomás Guevara Silva (1865-1935)",
+      "part": "presentacion",
+      "unit": 10,
+      "char_start": 1520,
+      "char_end": 1673,
+      "sentence": "Esta experiencia le permitió tener los primeros contactos con las comunidades mapuche de la zona, lo que decantó en su interés por ese pueblo originario."
+     }
+    ]
+   },
+   {
+    "n": 83,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_2522055550ce",
+      "tier": "periodo",
+      "predicate": "comenzar sus primeros trabajos de investigación",
+      "predicate_text": "comenzó sus primeros trabajos de investigación",
+      "canonical": "p_1df571c956ea",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c16e0fff00c7",
+        "as": "Tomás Guevara Silva"
+       },
+       {
+        "role": "sobre",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       }
+      ],
+      "time": {
+       "value": "1899",
+       "kind": "year",
+       "start": "1899-01-01",
+       "end": "1899-12-31",
+       "explicit": true
+      },
+      "stem": "Tomás Guevara Silva (1865-1935)",
+      "title": "Tomás Guevara Silva (1865-1935)",
+      "part": "presentacion",
+      "unit": 12,
+      "char_start": 1750,
+      "char_end": 2027,
+      "sentence": "Allí comenzó sus primeros trabajos de investigación sobre el pueblo mapuche, apoyado por un gabinete u oficina de investigación que formó con algunos alumnos pertenecientes a las comunidades cercanas, entre ellos Lorenzo Coliman y Manuel Segundo Manquilef González (1887-1950)."
+     }
+    ]
+   },
+   {
+    "n": 84,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_410d53970b56",
+      "tier": "periodo",
+      "predicate": "formar",
+      "predicate_text": "formó",
+      "canonical": "p_8aec4aa679d2",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_c16e0fff00c7",
+        "as": "Tomás Guevara Silva"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_b50bad49cbfe",
+        "as": "gabinete antropológico de Tomás Guevara"
+       },
+       {
+        "role": "junto a",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       }
+      ],
+      "time": {
+       "value": "1899",
+       "kind": "year",
+       "start": "1899-01-01",
+       "end": "1899-12-31",
+       "explicit": true
+      },
+      "stem": "Tomás Guevara Silva (1865-1935)",
+      "title": "Tomás Guevara Silva (1865-1935)",
+      "part": "cronologia",
+      "unit": 38,
+      "char_start": 1167,
+      "char_end": 1310,
+      "sentence": "1899\nTomás Guevara Silva es nombrado rector del Liceo de Temuco, donde formó su gabinete antropológico junto a un grupo de estudiantes mapuche."
+     }
+    ]
+   },
+   {
+    "n": 85,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_5d16de83ac1c",
+      "tier": "periodo",
+      "predicate": "visitar",
+      "predicate_text": "para visitar a las comunidades",
+      "canonical": "p_3e0b9f965850",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_b50bad49cbfe",
+        "as": "gabinete antropológico de Tomás Guevara"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       }
+      ],
+      "time": {
+       "value": "1899/1913",
+       "kind": "period",
+       "start": "1899-01-01",
+       "end": "1913-12-31",
+       "explicit": false
+      },
+      "stem": "Tomás Guevara Silva (1865-1935)",
+      "title": "Tomás Guevara Silva (1865-1935)",
+      "part": "presentacion",
+      "unit": 15,
+      "char_start": 2448,
+      "char_end": 2799,
+      "sentence": "El grupo practicó metodológicamente la realización de incursiones en territorio mapuche, para visitar a las comunidades, entrevistar a los longkos y sus familiares y hacer exploraciones arqueológicas (Pavez, Jorge. Laboratorios etnográficos. Los archivos de la antropología en Chile (1880-1980). Santiago: Ediciones Universidad Alberto Hurtado, 2015)."
+     }
+    ]
+   },
+   {
+    "n": 86,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_436b6342e6ec",
+      "tier": "periodo",
+      "predicate": "legalizar",
+      "predicate_text": "legalizadas",
+      "canonical": "p_dd488d5dfe97",
+      "args": [
+       {
+        "role": "objeto",
+        "literal": "los territorios"
+       },
+       {
+        "role": "de",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       },
+       {
+        "role": "en",
+        "literal": "las oficinas de los conservadores de bienes raíces y notarías"
+       }
+      ],
+      "time": {
+       "value": "1900/1930",
+       "kind": "period",
+       "start": "1900-01-01",
+       "end": "1930-12-31",
+       "explicit": false
+      },
+      "stem": "El movimiento mapuche y el Estado en el siglo XX",
+      "title": "El movimiento mapuche y el Estado en el siglo XX",
+      "part": "presentacion",
+      "unit": 9,
+      "char_start": 1162,
+      "char_end": 1454,
+      "sentence": "En las primeras décadas del siglo XX, a pesar de las denuncias de algunos sectores de la sociedad y de ciertos sacerdotes por la violencia estatal, los territorios de más de doscientas comunidades fueron usurpada y legalizadas en las oficinas de los conservadores de bienes raíces y notarías."
+     }
+    ]
+   },
+   {
+    "n": 87,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_5ab5cb96a37e",
+      "tier": "periodo",
+      "predicate": "usurpar",
+      "predicate_text": "fueron usurpada",
+      "canonical": "p_93c1e3fe4e03",
+      "args": [
+       {
+        "role": "objeto",
+        "literal": "los territorios"
+       },
+       {
+        "role": "de",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       }
+      ],
+      "time": {
+       "value": "1900/1930",
+       "kind": "period",
+       "start": "1900-01-01",
+       "end": "1930-12-31",
+       "explicit": false
+      },
+      "stem": "El movimiento mapuche y el Estado en el siglo XX",
+      "title": "El movimiento mapuche y el Estado en el siglo XX",
+      "part": "presentacion",
+      "unit": 9,
+      "char_start": 1162,
+      "char_end": 1454,
+      "sentence": "En las primeras décadas del siglo XX, a pesar de las denuncias de algunos sectores de la sociedad y de ciertos sacerdotes por la violencia estatal, los territorios de más de doscientas comunidades fueron usurpada y legalizadas en las oficinas de los conservadores de bienes raíces y notarías."
+     }
+    ]
+   },
+   {
+    "n": 88,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_e1a77984c469",
+      "tier": "periodo",
+      "predicate": "estafar",
+      "predicate_text": "se sumaron, durante la primera mitad del siglo XX, las exacciones y estafas a comunidades mapuches",
+      "canonical": "p_242744027e93",
+      "args": [
+       {
+        "role": "objeto",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       }
+      ],
+      "time": {
+       "value": "1900/1950",
+       "kind": "period",
+       "start": "1900-01-01",
+       "end": "1950-12-31",
+       "explicit": true
+      },
+      "stem": "El pueblo Mapuche",
+      "title": "El pueblo Mapuche",
+      "part": "presentacion",
+      "unit": 6,
+      "char_start": 1738,
+      "char_end": 2083,
+      "sentence": "La conformación de grandes latifundios a partir del remate de llamadas \"tierras baldías\", por parte del Estado, agravó la situación, creando una estructura agraria fuertemente desigual, a la vez que se sumaron, durante la primera mitad del siglo XX, las exacciones y estafas a comunidades mapuches, que vieron mermadas gran parte de sus tierras."
+     }
+    ]
+   },
+   {
+    "n": 89,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_7a74aaf5e9b4",
+      "tier": "periodo",
+      "predicate": "iniciarse",
+      "predicate_text": "se iniciaron",
+      "canonical": "p_2421c74488c6",
+      "args": [
+       {
+        "role": "sujeto",
+        "literal": "los primeros estudios de campo"
+       },
+       {
+        "role": "entre",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       }
+      ],
+      "time": {
+       "value": "XX",
+       "kind": "century",
+       "start": "1900-01-01",
+       "end": "1999-12-31",
+       "explicit": true
+      },
+      "stem": "El pueblo Mapuche",
+      "title": "El pueblo Mapuche",
+      "part": "presentacion",
+      "unit": 13,
+      "char_start": 3531,
+      "char_end": 3751,
+      "sentence": "A mediados del siglo XX, se iniciaron los primeros estudios de campo entre las comunidades mapuches que aplicaron metodologías etnográficas modernas: de esta modalidad destacan los trabajos de Misha Titiev y Louis Faron."
+     }
+    ]
+   },
+   {
+    "n": 90,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_731809957d89",
+      "tier": "periodo",
+      "predicate": "estudiar",
+      "predicate_text": "existieron trabajos orientados al estudio de",
+      "canonical": "p_1d4d6c819a82",
+      "args": [
+       {
+        "role": "sujeto",
+        "literal": "trabajos"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       }
+      ],
+      "time": {
+       "value": "1909/..",
+       "kind": "period",
+       "start": "1909-01-01",
+       "end": null,
+       "explicit": false
+      },
+      "stem": "Sociedad de Folklore Chileno (1909-1913)",
+      "title": "Sociedad de Folklore Chileno (1909-1913)",
+      "part": "presentacion",
+      "unit": 10,
+      "char_start": 2629,
+      "char_end": 2879,
+      "sentence": "En relación con las publicaciones de los miembros de la Sociedad de Folklore y, posteriormente, de la Sección de Folklore, desde sus orígenes existieron trabajos orientados al estudio de la lengua, ceremonias sagradas y costumbres del pueblo mapuche."
+     }
+    ]
+   },
+   {
+    "n": 91,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_c14798f9da72",
+      "tier": "periodo",
+      "predicate": "realizar una investigación de campo",
+      "predicate_text": "Realiza una investigación de campo",
+      "canonical": "p_6debbf12611f",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_716a78083f34",
+        "as": "Martín Gusinde"
+       },
+       {
+        "role": "entre",
+        "entity": "e_27377cf6c264",
+        "as": "mapuche"
+       },
+       {
+        "role": "en",
+        "entity": "e_01306b18cd19",
+        "as": "región de la Araucanía"
+       }
+      ],
+      "time": {
+       "value": "1916",
+       "kind": "year",
+       "start": "1916-01-01",
+       "end": "1916-12-31",
+       "explicit": true
+      },
+      "stem": "Martín Gusinde (1886-1969)",
+      "title": "Martín Gusinde (1886-1969)",
+      "part": "cronologia",
+      "unit": 24,
+      "char_start": 322,
+      "char_end": 408,
+      "sentence": "1916\nRealiza una investigación de campo entre las comunidades mapuches de la Araucanía"
+     }
+    ]
+   },
+   {
+    "n": 92,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_1b211a020633",
+      "tier": "periodo",
+      "predicate": "realizar",
+      "predicate_text": "realizar",
+      "canonical": "p_42d652e4f94c",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_716a78083f34",
+        "as": "Martín Gusinde"
+       },
+       {
+        "role": "objeto",
+        "literal": "trabajo de campo"
+       },
+       {
+        "role": "en",
+        "entity": "e_27377cf6c264",
+        "as": "mapuche"
+       }
+      ],
+      "time": {
+       "value": "1916/1917",
+       "kind": "period",
+       "start": "1916-01-01",
+       "end": "1917-12-31",
+       "explicit": false
+      },
+      "stem": "Martín Gusinde (1886-1969)",
+      "title": "Martín Gusinde (1886-1969)",
+      "part": "presentacion",
+      "unit": 8,
+      "char_start": 1463,
+      "char_end": 1674,
+      "sentence": "Entre 1916 y 1917, Gusinde realizó un largo viaje hacia la región de la Araucanía, con la intención de reunir nuevas colecciones etnográficas para el museo y realizar trabajo de campo en las comunidades mapuche."
+     }
+    ]
+   },
+   {
+    "n": 93,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_e6e696ff2088",
+      "tier": "periodo",
+      "predicate": "demostrar",
+      "predicate_text": "demostró",
+      "canonical": "p_519cdbaa3a04",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_716a78083f34",
+        "as": "Martín Gusinde"
+       },
+       {
+        "role": "objeto",
+        "literal": "la antigüedad"
+       },
+       {
+        "role": "de",
+        "entity": "e_27377cf6c264",
+        "as": "mapuche"
+       }
+      ],
+      "time": {
+       "value": "1916/1917",
+       "kind": "period",
+       "start": "1916-01-01",
+       "end": "1917-12-31",
+       "explicit": false
+      },
+      "stem": "Martín Gusinde (1886-1969)",
+      "title": "Martín Gusinde (1886-1969)",
+      "part": "presentacion",
+      "unit": 10,
+      "char_start": 1868,
+      "char_end": 1991,
+      "sentence": "También realizó varios descubrimientos arqueológicos en la región, con lo que demostró la antigüedad de la cultura mapuche."
+     }
+    ]
+   },
+   {
+    "n": 94,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_fe07723d896e",
+      "tier": "periodo",
+      "predicate": "publicar un artículo sobre medicina, chamanismo e higiene",
+      "predicate_text": "Publica un artículo sobre medicina, chamanismo e higiene",
+      "canonical": "p_99264e305f67",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_716a78083f34",
+        "as": "Martín Gusinde"
+       },
+       {
+        "role": "en",
+        "entity": "e_27377cf6c264",
+        "as": "mapuche"
+       }
+      ],
+      "time": {
+       "value": "1917",
+       "kind": "year",
+       "start": "1917-01-01",
+       "end": "1917-12-31",
+       "explicit": true
+      },
+      "stem": "Martín Gusinde (1886-1969)",
+      "title": "Martín Gusinde (1886-1969)",
+      "part": "cronologia",
+      "unit": 25,
+      "char_start": 410,
+      "char_end": 585,
+      "sentence": "1917\nPublica un artículo sobre medicina, chamanismo e higiene en la cultura mapuche. Ese mismo año realiza investigaciones arqueológicas en los conchales de Pichilemu y Cahuil"
+     }
+    ]
+   },
+   {
+    "n": 95,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_e779e5a3ad14",
+      "tier": "periodo",
+      "predicate": "publicar",
+      "predicate_text": "publicó",
+      "canonical": "p_6dcdad719fe7",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_716a78083f34",
+        "as": "Martín Gusinde"
+       },
+       {
+        "role": "objeto",
+        "literal": "un completo estudio sobre medicina e higiene"
+       },
+       {
+        "role": "entre",
+        "entity": "e_27377cf6c264",
+        "as": "mapuche"
+       }
+      ],
+      "time": {
+       "value": "1918",
+       "kind": "year",
+       "start": "1918-01-01",
+       "end": "1918-12-31",
+       "explicit": false
+      },
+      "stem": "Martín Gusinde (1886-1969)",
+      "title": "Martín Gusinde (1886-1969)",
+      "part": "presentacion",
+      "unit": 9,
+      "char_start": 1675,
+      "char_end": 1867,
+      "sentence": "Fruto de ello, publicó al año siguiente un completo estudio sobre medicina e higiene entre los mapuche, en donde se adentró en el fenómeno del chamanismo y en las técnicas medicinales mapuche."
+     }
+    ]
+   },
+   {
+    "n": 96,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_f5c499cdbecb",
+      "tier": "periodo",
+      "predicate": "adentrarse",
+      "predicate_text": "se adentró",
+      "canonical": "p_65b525b6757a",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_716a78083f34",
+        "as": "Martín Gusinde"
+       },
+       {
+        "role": "en",
+        "literal": "el fenómeno del chamanismo"
+       },
+       {
+        "role": "en",
+        "literal": "las técnicas medicinales"
+       },
+       {
+        "role": "de",
+        "entity": "e_27377cf6c264",
+        "as": "mapuche"
+       }
+      ],
+      "time": {
+       "value": "1918",
+       "kind": "year",
+       "start": "1918-01-01",
+       "end": "1918-12-31",
+       "explicit": false
+      },
+      "stem": "Martín Gusinde (1886-1969)",
+      "title": "Martín Gusinde (1886-1969)",
+      "part": "presentacion",
+      "unit": 9,
+      "char_start": 1675,
+      "char_end": 1867,
+      "sentence": "Fruto de ello, publicó al año siguiente un completo estudio sobre medicina e higiene entre los mapuche, en donde se adentró en el fenómeno del chamanismo y en las técnicas medicinales mapuche."
+     }
+    ]
+   },
+   {
+    "n": 97,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_4b75371596e2",
+      "tier": "periodo",
+      "predicate": "prestar atención",
+      "predicate_text": "poniendo especial atención",
+      "canonical": "p_d247f9b1e6fc",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_55fab8097c01",
+        "as": "Nguillatun. Periódico de Literatura y Arte Moderno"
+       },
+       {
+        "role": "en",
+        "entity": "e_27377cf6c264",
+        "as": "cultura mapuche"
+       }
+      ],
+      "time": {
+       "value": "1924-12",
+       "kind": "date",
+       "start": "1924-12-01",
+       "end": "1924-12-31",
+       "explicit": false
+      },
+      "stem": "Revistas y publicaciones de las vanguardias chilenas (1920-1938)",
+      "title": "Revistas y publicaciones de las vanguardias chilenas (1920-1938)",
+      "part": "presentacion",
+      "unit": 19,
+      "char_start": 4875,
+      "char_end": 5144,
+      "sentence": "Esta revista de solo un número tuvo un propósito doble: dar cuenta de ideas artísticas y filosóficas de avanzada y el estudio del \"arte aborigen\", poniendo especial atención en la cultura mapuche, con el fin de pensar una estética que fuera a la vez nacional y moderna."
+     }
+    ]
+   },
+   {
+    "n": 98,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_be4b35e6c489",
+      "tier": "periodo",
+      "predicate": "plantear la idea de dividir",
+      "predicate_text": "planteó la idea de dividir las comunidades",
+      "canonical": "p_323ff4fe7a69",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_0a2c5febe0bb",
+        "as": "ley indígena de 1927"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       }
+      ],
+      "time": {
+       "value": "1927",
+       "kind": "year",
+       "start": "1927-01-01",
+       "end": "1927-12-31",
+       "explicit": true
+      },
+      "stem": "El movimiento mapuche y el Estado en el siglo XX",
+      "title": "El movimiento mapuche y el Estado en el siglo XX",
+      "part": "presentacion",
+      "unit": 10,
+      "char_start": 1456,
+      "char_end": 1609,
+      "sentence": "La ley indígena de 1927 terminó con el proceso de radicación y planteó la idea de dividir las comunidades entregando la tierra como propiedad particular."
+     },
+     {
+      "id": "s_8ce194e1292c",
+      "tier": "periodo",
+      "predicate": "plantear la idea de dividir",
+      "predicate_text": "plantea la idea de dividir las comunidades",
+      "canonical": "p_323ff4fe7a69",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_0a2c5febe0bb",
+        "as": "ley indígena de 1927"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       }
+      ],
+      "time": {
+       "value": "1927",
+       "kind": "year",
+       "start": "1927-01-01",
+       "end": "1927-12-31",
+       "explicit": true
+      },
+      "stem": "El movimiento mapuche y el Estado en el siglo XX",
+      "title": "El movimiento mapuche y el Estado en el siglo XX",
+      "part": "cronologia",
+      "unit": 35,
+      "char_start": 426,
+      "char_end": 605,
+      "sentence": "1927\nLa ley indígena concluye con el proceso de radicación de las comunidades indígenas y plantea la idea de dividir las comunidades entregando la tierra como propiedad particular"
+     }
+    ]
+   },
+   {
+    "n": 99,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_45b2ef014c43",
+      "tier": "periodo",
+      "predicate": "permitir la subdivisión",
+      "predicate_text": "permitió",
+      "canonical": "p_4a31a9dcd44d",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_0a2c5febe0bb",
+        "as": "ley indígena de 1927"
+       },
+       {
+        "role": "de",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       }
+      ],
+      "time": {
+       "value": "1927",
+       "kind": "year",
+       "start": "1927-01-01",
+       "end": "1927-12-31",
+       "explicit": true
+      },
+      "stem": "El movimiento mapuche y el Estado en el siglo XX",
+      "title": "El movimiento mapuche y el Estado en el siglo XX",
+      "part": "cronologia",
+      "unit": 36,
+      "char_start": 607,
+      "char_end": 834,
+      "sentence": "1927\nManuel Manquilef participó como redactor principal de la \"Ley de división de comunidades\" (N° 4.169) que permitió la subdivisión de las comunidades y la formación del Tribunal Especial de División de Comunidades Indígenas."
+     }
+    ]
+   },
+   {
+    "n": 100,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_cad92eedbce6",
+      "tier": "periodo",
+      "predicate": "discutir la división",
+      "predicate_text": "estuvieron marcados por la discusión acerca de la división",
+      "canonical": "p_0fd6b9d5bf5b",
+      "args": [
+       {
+        "role": "de",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       }
+      ],
+      "time": {
+       "value": "1927/1968",
+       "kind": "period",
+       "start": "1927-01-01",
+       "end": "1968-12-31",
+       "explicit": true
+      },
+      "stem": "El movimiento mapuche y el Estado en el siglo XX",
+      "title": "El movimiento mapuche y el Estado en el siglo XX",
+      "part": "presentacion",
+      "unit": 11,
+      "char_start": 1610,
+      "char_end": 1772,
+      "sentence": "Los cincuenta años que van desde 1927 a 1968 estuvieron marcados por la discusión acerca de la división de las tierras pertenecientes a las comunidades indígenas."
+     }
+    ]
+   },
+   {
+    "n": 101,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_3666291ccf09",
+      "tier": "periodo",
+      "predicate": "encontrar",
+      "predicate_text": "se encuentran",
+      "canonical": "p_11977b10635f",
+      "args": [
+       {
+        "role": "objeto",
+        "literal": "La mayoría de las piezas"
+       },
+       {
+        "role": "de",
+        "entity": "e_27377cf6c264",
+        "as": "mapuche"
+       },
+       {
+        "role": "en",
+        "literal": "poder de coleccionistas particulares, casas de empeño, almaceneros y profesionales"
+       }
+      ],
+      "time": {
+       "value": "1930",
+       "kind": "year",
+       "start": "1930-01-01",
+       "end": "1930-12-31",
+       "explicit": true
+      },
+      "stem": "Artesanía chilena",
+      "title": "Artesanía chilena",
+      "part": "cronologia",
+      "unit": 31,
+      "char_start": 467,
+      "char_end": 695,
+      "sentence": "1930\nLa mayoría de las piezas de orfebrería mapuche se encuentran en poder de coleccionistas particulares, casas de empeño, almaceneros y profesionales que las habían recibido como pago a los servicios prestados a los indígenas."
+     }
+    ]
+   },
+   {
+    "n": 102,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_434fd9679d1c",
+      "tier": "periodo",
+      "predicate": "reclamar",
+      "predicate_text": "reclamo",
+      "canonical": "p_0869d35c2741",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       },
+       {
+        "role": "por",
+        "literal": "su aplicación"
+       }
+      ],
+      "time": {
+       "value": "1930",
+       "kind": "year",
+       "start": "1930-01-01",
+       "end": "1930-12-31",
+       "explicit": false
+      },
+      "stem": "El movimiento mapuche y el Estado en el siglo XX",
+      "title": "El movimiento mapuche y el Estado en el siglo XX",
+      "part": "cronologia",
+      "unit": 37,
+      "char_start": 836,
+      "char_end": 1011,
+      "sentence": "1930\n11 de febrero. Es derogada la Ley de división de comunidades, luego de una amplia discusión en el parlamento y debido al reclamo de comunidades mapuche por su aplicación."
+     }
+    ]
+   },
+   {
+    "n": 103,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_57f50a82b1a7",
+      "tier": "periodo",
+      "predicate": "estudiar la división",
+      "predicate_text": "cuya misión era estudiar",
+      "canonical": "p_a43df576c53a",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_f266f4117499",
+        "as": "Juzgados de Indios"
+       },
+       {
+        "role": "de",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       }
+      ],
+      "time": {
+       "value": "1930",
+       "kind": "year",
+       "start": "1930-01-01",
+       "end": "1930-12-31",
+       "explicit": true
+      },
+      "stem": "El movimiento mapuche y el Estado en el siglo XX",
+      "title": "El movimiento mapuche y el Estado en el siglo XX",
+      "part": "cronologia",
+      "unit": 38,
+      "char_start": 1013,
+      "char_end": 1155,
+      "sentence": "1930\nSe promulga la Ley 4802 que crea los Juzgados de Indios, cuya misión era estudiar todo lo relacionado con la división de las comunidades."
+     }
+    ]
+   },
+   {
+    "n": 104,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_4796f01a2c95",
+      "tier": "periodo",
+      "predicate": "recibir",
+      "predicate_text": "habían recibido",
+      "canonical": "p_d13ac57f4b47",
+      "args": [
+       {
+        "role": "sujeto",
+        "literal": "coleccionistas particulares, casas de empeño, almaceneros y profesionales"
+       },
+       {
+        "role": "objeto",
+        "literal": "las piezas"
+       },
+       {
+        "role": "de",
+        "entity": "e_27377cf6c264",
+        "as": "mapuche"
+       },
+       {
+        "role": "como",
+        "literal": "pago a los servicios prestados"
+       }
+      ],
+      "time": {
+       "value": "../1930",
+       "kind": "period",
+       "start": null,
+       "end": "1930-12-31",
+       "explicit": false
+      },
+      "stem": "Artesanía chilena",
+      "title": "Artesanía chilena",
+      "part": "cronologia",
+      "unit": 31,
+      "char_start": 467,
+      "char_end": 695,
+      "sentence": "1930\nLa mayoría de las piezas de orfebrería mapuche se encuentran en poder de coleccionistas particulares, casas de empeño, almaceneros y profesionales que las habían recibido como pago a los servicios prestados a los indígenas."
+     }
+    ]
+   },
+   {
+    "n": 105,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_23d457c697db",
+      "tier": "periodo",
+      "predicate": "dedicarse a estudiar",
+      "predicate_text": "se dedica a estudiar su cultura y a la recopilación de música y patrimonio oral",
+      "canonical": "p_1d4d6c819a82",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_ec1e012f2936",
+        "as": "Carlos Isamitt Alarcón"
+       },
+       {
+        "role": "objeto",
+        "literal": "su cultura"
+       },
+       {
+        "role": "en",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       }
+      ],
+      "time": {
+       "value": "1931/1937",
+       "kind": "period",
+       "start": "1931-01-01",
+       "end": "1937-12-31",
+       "explicit": true
+      },
+      "stem": "Carlos Isamitt Alarcón (1887-1974)",
+      "title": "Carlos Isamitt Alarcón (1887-1974)",
+      "part": "cronologia",
+      "unit": 28,
+      "char_start": 1921,
+      "char_end": 2132,
+      "sentence": "1931\nDesde este año y hasta 1937, pasa alrededor de 7 meses anuales en las reducciones mapuche de la zona de Quepe y Toltén, donde se dedica a estudiar su cultura y a la recopilación de música y patrimonio oral."
+     }
+    ]
+   },
+   {
+    "n": 106,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_bf3667ed8b0d",
+      "tier": "periodo",
+      "predicate": "incrementarse la producción poética",
+      "predicate_text": "se incrementó",
+      "canonical": "p_8b9339c00630",
+      "args": [
+       {
+        "role": "de",
+        "entity": "e_27377cf6c264",
+        "as": "mapuches"
+       }
+      ],
+      "time": {
+       "value": "1950/2000",
+       "kind": "period",
+       "start": "1950-01-01",
+       "end": "2000-12-31",
+       "explicit": true
+      },
+      "stem": "Poesía mapuche de fines del siglo XX",
+      "title": "Poesía mapuche de fines del siglo XX",
+      "part": "presentacion",
+      "unit": 4,
+      "char_start": 786,
+      "char_end": 897,
+      "sentence": "En la segunda mitad del siglo XX, la producción poética de escritores mapuches se incrementó considerablemente."
+     }
+    ]
+   },
+   {
+    "n": 107,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_45779128deab",
+      "tier": "periodo",
+      "predicate": "ser",
+      "predicate_text": "son",
+      "canonical": "p_605d3374e661",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_0a858c798b6c",
+        "as": "Adriana Pinda"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_def981d6966f",
+        "as": "Leonel Lienlaf"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_f4c0efa6036d",
+        "as": "Elicura Chihuailaf"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_fdfcc384c97c",
+        "as": "Jaime Huenún"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_39611ea13298",
+        "as": "Jacqueline Canihuan"
+       },
+       {
+        "role": "atributo",
+        "entity": "e_27377cf6c264",
+        "as": "mapuches"
+       }
+      ],
+      "time": {
+       "value": "1950/2000",
+       "kind": "period",
+       "start": "1950-01-01",
+       "end": "2000-12-31",
+       "explicit": false
+      },
+      "stem": "Poesía mapuche de fines del siglo XX",
+      "title": "Poesía mapuche de fines del siglo XX",
+      "part": "presentacion",
+      "unit": 5,
+      "char_start": 898,
+      "char_end": 1202,
+      "sentence": "Adriana Pinda, Leonel Lienlaf, Elicura Chihuailaf, Jaime Huenún, Jacqueline Canihuan -entre otros-, son poetas mapuches que irrumpieron en la escena literaria chilena con una propuesta estética basada en elementos fundamentales de su cultura y en el contexto de vivir como mapuche en la sociedad chilena."
+     }
+    ]
+   },
+   {
+    "n": 108,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_993e3a243048",
+      "tier": "periodo",
+      "predicate": "converger",
+      "predicate_text": "convergieron",
+      "canonical": "p_04a70f90f1f4",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       },
+       {
+        "role": "en",
+        "entity": "e_41063610383e",
+        "as": "Congreso de Ercilla"
+       }
+      ],
+      "time": {
+       "value": "1968",
+       "kind": "year",
+       "start": "1968-01-01",
+       "end": "1968-12-31",
+       "explicit": true
+      },
+      "stem": "El movimiento mapuche y el Estado en el siglo XX",
+      "title": "El movimiento mapuche y el Estado en el siglo XX",
+      "part": "presentacion",
+      "unit": 14,
+      "char_start": 1903,
+      "char_end": 2171,
+      "sentence": "El indigenismo surgido a principios de siglo permitió la creación de decenas de organizaciones mapuches que convergieron en 1968 en el Congreso de Ercilla, donde se estimó que no había un marco jurídico adecuado para encauzar el conflicto por vías pacíficas y legales."
+     }
+    ]
+   },
+   {
+    "n": 109,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_09ac78e26bad",
+      "tier": "periodo",
+      "predicate": "comenzar las tomas de terreno",
+      "predicate_text": "comenzaron las tomas de terreno",
+      "canonical": "p_0bafe6932047",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       }
+      ],
+      "time": {
+       "value": "1968/..",
+       "kind": "period",
+       "start": "1968-01-01",
+       "end": null,
+       "explicit": false
+      },
+      "stem": "El movimiento mapuche y el Estado en el siglo XX",
+      "title": "El movimiento mapuche y el Estado en el siglo XX",
+      "part": "presentacion",
+      "unit": 15,
+      "char_start": 2172,
+      "char_end": 2324,
+      "sentence": "En este contexto, comenzaron las tomas de terreno como un modo de encontrar una estrategia de recuperación de tierras y resolver sus pleitos históricos."
+     }
+    ]
+   },
+   {
+    "n": 110,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_c25ff2b7526f",
+      "tier": "periodo",
+      "predicate": "aprobar la división",
+      "predicate_text": "aprueba",
+      "canonical": "p_774f9865d6ad",
+      "args": [
+       {
+        "role": "sujeto",
+        "literal": "Ley"
+       },
+       {
+        "role": "de",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       }
+      ],
+      "time": {
+       "value": "1978",
+       "kind": "year",
+       "start": "1978-01-01",
+       "end": "1978-12-31",
+       "explicit": true
+      },
+      "stem": "El movimiento mapuche y el Estado en el siglo XX",
+      "title": "El movimiento mapuche y el Estado en el siglo XX",
+      "part": "cronologia",
+      "unit": 41,
+      "char_start": 1288,
+      "char_end": 1358,
+      "sentence": "1978\nLey aprueba la división de las propiedades comunitarias indígenas"
+     }
+    ]
+   },
+   {
+    "n": 111,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_07fe51162ee7",
+      "tier": "periodo",
+      "predicate": "disponer no vender",
+      "predicate_text": "dispuso que no podían ser vendidas",
+      "canonical": "p_15312f85e5ee",
+      "args": [
+       {
+        "role": "sujeto",
+        "literal": "un artículo"
+       },
+       {
+        "role": "objeto",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       },
+       {
+        "role": "a",
+        "literal": "personas no indígenas"
+       }
+      ],
+      "time": {
+       "value": "1990/1993",
+       "kind": "period",
+       "start": "1990-01-01",
+       "end": "1993-12-31",
+       "explicit": false
+      },
+      "stem": "El movimiento mapuche y el Estado en el siglo XX",
+      "title": "El movimiento mapuche y el Estado en el siglo XX",
+      "part": "presentacion",
+      "unit": 19,
+      "char_start": 2772,
+      "char_end": 2976,
+      "sentence": "Finalmente se logró llegar a consenso respecto a uno de los asuntos fundamentales: la defensa de las tierras aborígenes mediante un artículo que dispuso que no podían ser vendidas a personas no indígenas."
+     }
+    ]
+   },
+   {
+    "n": 112,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_1f32df7611e7",
+      "tier": "periodo",
+      "predicate": "llegar a consenso",
+      "predicate_text": "se logró llegar a consenso",
+      "canonical": "p_0d17042ef4cd",
+      "args": [
+       {
+        "role": "respecto a la defensa",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       }
+      ],
+      "time": {
+       "value": "1990/1993",
+       "kind": "period",
+       "start": "1990-01-01",
+       "end": "1993-12-31",
+       "explicit": false
+      },
+      "stem": "El movimiento mapuche y el Estado en el siglo XX",
+      "title": "El movimiento mapuche y el Estado en el siglo XX",
+      "part": "presentacion",
+      "unit": 19,
+      "char_start": 2772,
+      "char_end": 2976,
+      "sentence": "Finalmente se logró llegar a consenso respecto a uno de los asuntos fundamentales: la defensa de las tierras aborígenes mediante un artículo que dispuso que no podían ser vendidas a personas no indígenas."
+     }
+    ]
+   },
+   {
+    "n": 113,
+    "own": true,
+    "query": 0,
+    "cited": true,
+    "statements": [
+     {
+      "id": "s_f6189d0e09b1",
+      "tier": "periodo",
+      "predicate": "desencadenar",
+      "predicate_text": "se desencadenó",
+      "canonical": "p_787bbaea75c2",
+      "args": [
+       {
+        "role": "objeto",
+        "literal": "un nuevo conflicto"
+       },
+       {
+        "role": "entre",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       },
+       {
+        "role": "entre",
+        "literal": "las empresas forestales"
+       }
+      ],
+      "time": {
+       "value": "1990/..",
+       "kind": "period",
+       "start": "1990-01-01",
+       "end": null,
+       "explicit": false
+      },
+      "stem": "El movimiento mapuche y el Estado en el siglo XX",
+      "title": "El movimiento mapuche y el Estado en el siglo XX",
+      "part": "presentacion",
+      "unit": 22,
+      "char_start": 3092,
+      "char_end": 3192,
+      "sentence": "A fines del siglo XX se desencadenó un nuevo conflicto entre los mapuches y las empresas forestales."
+     }
+    ]
+   },
+   {
+    "n": 114,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_abd0de6a38bf",
+      "tier": "periodo",
+      "predicate": "ser clave en el desarrollo",
+      "predicate_text": "es clave en el desarrollo de las nuevas ideas mapuches",
+      "canonical": "p_1063d526dcf1",
+      "args": [
+       {
+        "role": "de",
+        "entity": "e_27377cf6c264",
+        "as": "pueblo mapuche"
+       }
+      ],
+      "time": {
+       "value": "1992",
+       "kind": "year",
+       "start": "1992-01-01",
+       "end": "1992-12-31",
+       "explicit": true
+      },
+      "stem": "El movimiento mapuche y el Estado en el siglo XX",
+      "title": "El movimiento mapuche y el Estado en el siglo XX",
+      "part": "presentacion",
+      "unit": 17,
+      "char_start": 2623,
+      "char_end": 2690,
+      "sentence": "El año 1992 es clave en el desarrollo de las nuevas ideas mapuches."
+     }
+    ]
+   },
+   {
+    "n": 115,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_f306de0eec8a",
+      "tier": "periodo",
+      "predicate": "pertenecer",
+      "predicate_text": "pertenece",
+      "canonical": "p_3c6b8a4233e1",
+      "args": [
+       {
+        "role": "sujeto",
+        "literal": "Cerca del 3% de los copiapinos"
+       },
+       {
+        "role": "a",
+        "entity": "e_a23f6b2dd7a3",
+        "as": "atacameños"
+       },
+       {
+        "role": "a",
+        "entity": "e_27377cf6c264",
+        "as": "mapuches"
+       },
+       {
+        "role": "a",
+        "entity": "e_926cf6dbdd1a",
+        "as": "collas"
+       }
+      ],
+      "time": {
+       "value": "2002",
+       "kind": "year",
+       "start": "2002-01-01",
+       "end": "2002-12-31",
+       "explicit": true
+      },
+      "stem": "Copiapó (1535-2002)",
+      "title": "Copiapó (1535-2002)",
+      "part": "cronologia",
+      "unit": 27,
+      "char_start": 1122,
+      "char_end": 1377,
+      "sentence": "2002\nLa población de Copiapó alcanza los 141.979 habitantes. Cerca del 3% de los copiapinos pertenece a alguno de los ocho principales grupos étnicos señalados en la legislación vigente, siendo los más importantes los atacameños, los mapuches y los collas"
+     }
+    ]
+   },
+   {
+    "n": 116,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_44485400e168",
+      "tier": "sinfecha",
+      "predicate": "fabricar",
+      "predicate_text": "fabricaban",
+      "canonical": "p_fde8ba4e69de",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_a23f6b2dd7a3",
+        "as": "atacameños"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_27377cf6c264",
+        "as": "mapuche"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_23651217223d",
+        "as": "patagones"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_d6c4e063c62a",
+        "as": "fueguinos"
+       },
+       {
+        "role": "con",
+        "literal": "fibras vegetales naturales"
+       }
+      ],
+      "time": {
+       "value": null,
+       "kind": "unknown",
+       "start": null,
+       "end": null,
+       "explicit": false
+      },
+      "stem": "Artesanía chilena",
+      "title": "Artesanía chilena",
+      "part": "presentacion",
+      "unit": 11,
+      "char_start": 1950,
+      "char_end": 2166,
+      "sentence": "Los atacameños, los mapuche, los patagones y fueguinos, fabricaban diversos objetos de uso cotidiano con fibras vegetales naturales que eran entrelazadas mediante diferentes técnicas, siendo la principal la de aduja."
+     }
+    ]
+   },
+   {
+    "n": 117,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_77be01581e53",
+      "tier": "sinfecha",
+      "predicate": "utilizar",
+      "predicate_text": "ha sido utilizada",
+      "canonical": "p_c0a34a4bd21a",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_27377cf6c264",
+        "as": "mapuche"
+       },
+       {
+        "role": "objeto",
+        "literal": "madera"
+       },
+       {
+        "role": "de",
+        "entity": "e_a234fc9cdced",
+        "as": "raulí"
+       },
+       {
+        "role": "de",
+        "entity": "e_5d2c7ef506ab",
+        "as": "roble pellín"
+       },
+       {
+        "role": "de",
+        "entity": "e_ef9e08d9e882",
+        "as": "coigüe"
+       },
+       {
+        "role": "de",
+        "entity": "e_e75872c98102",
+        "as": "araucaria"
+       }
+      ],
+      "time": {
+       "value": null,
+       "kind": "unknown",
+       "start": null,
+       "end": null,
+       "explicit": true
+      },
+      "stem": "Artesanía chilena",
+      "title": "Artesanía chilena",
+      "part": "presentacion",
+      "unit": 21,
+      "char_start": 3538,
+      "char_end": 3746,
+      "sentence": "El raulí, el roble pellín, el coigüe y la araucaria son árboles con madera de gran calidad que ha sido utilizada por esta etnia desde antaño para manufacturar sus viviendas, objetos domésticos y ceremoniales."
+     }
+    ]
+   },
+   {
+    "n": 118,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_e6974868ad46",
+      "tier": "sinfecha",
+      "predicate": "manufacturar",
+      "predicate_text": "para manufacturar",
+      "canonical": "p_be08bcede508",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_27377cf6c264",
+        "as": "mapuche"
+       },
+       {
+        "role": "objeto",
+        "literal": "sus viviendas"
+       },
+       {
+        "role": "objeto",
+        "literal": "objetos domésticos y ceremoniales"
+       }
+      ],
+      "time": {
+       "value": null,
+       "kind": "unknown",
+       "start": null,
+       "end": null,
+       "explicit": true
+      },
+      "stem": "Artesanía chilena",
+      "title": "Artesanía chilena",
+      "part": "presentacion",
+      "unit": 21,
+      "char_start": 3538,
+      "char_end": 3746,
+      "sentence": "El raulí, el roble pellín, el coigüe y la araucaria son árboles con madera de gran calidad que ha sido utilizada por esta etnia desde antaño para manufacturar sus viviendas, objetos domésticos y ceremoniales."
+     }
+    ]
+   },
+   {
+    "n": 119,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_f8355f42f68e",
+      "tier": "sinfecha",
+      "predicate": "dedicarse",
+      "predicate_text": "se dedica",
+      "canonical": "p_a8d15d3097c4",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_27377cf6c264",
+        "as": "mapuche"
+       },
+       {
+        "role": "a",
+        "entity": "e_c1382c7f576a",
+        "as": "talla en madera"
+       },
+       {
+        "role": "en",
+        "entity": "e_5833bb9b8a6e",
+        "as": "Villarrica"
+       }
+      ],
+      "time": {
+       "value": null,
+       "kind": "unknown",
+       "start": null,
+       "end": null,
+       "explicit": false
+      },
+      "stem": "Artesanía chilena",
+      "title": "Artesanía chilena",
+      "part": "presentacion",
+      "unit": 23,
+      "char_start": 3851,
+      "char_end": 3989,
+      "sentence": "Es en los alrededores la localidad de Villarrica donde existe un gran número de artesanos mapuches que se dedica a este tipo de artesanía."
+     }
+    ]
+   },
+   {
+    "n": 120,
+    "own": true,
+    "query": 0,
+    "cited": false,
+    "statements": [
+     {
+      "id": "s_aea98427d744",
+      "tier": "sinfecha",
+      "predicate": "habitar",
+      "predicate_text": "habitaron",
+      "canonical": "p_a8c28ff883d0",
+      "args": [
+       {
+        "role": "sujeto",
+        "entity": "e_27377cf6c264",
+        "as": "comunidades Mapuche"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_ae55b42e5636",
+        "as": "Cunco"
+       },
+       {
+        "role": "sujeto",
+        "entity": "e_190bcf29803e",
+        "as": "Huilliche"
+       },
+       {
+        "role": "en",
+        "literal": "la frontera sur de la provincia"
+       },
+       {
+        "role": "hasta",
+        "entity": "e_bd47705b6cd3",
+        "as": "Chiloé"
+       },
+       {
+        "role": "en",
+        "entity": "e_b0f926b0283d",
+        "as": "provincia de Llanquihue"
+       },
+       {
+        "role": "en",
+        "literal": "las zonas cordilleranas"
+       }
+      ],
+      "time": {
+       "value": null,
+       "kind": "unknown",
+       "start": null,
+       "end": null,
+       "explicit": false
+      },
+      "stem": "Colonización alemana en Valdivia, Osorno y Llanquihue (1823-1910)",
+      "title": "Colonización alemana en Valdivia, Osorno y Llanquihue (1823-1910)",
+      "part": "presentacion",
+      "unit": 8,
+      "char_start": 3360,
+      "char_end": 3618,
+      "sentence": "Hacia 1880 se había evidenciado también el impacto que tuvo la colonización sobre las comunidades Mapuche, Cunco y Huilliche o williche que habitaron la frontera sur de la provincia hasta Chiloé, los alrededores del lago Llanquihue y las zonas cordilleranas."
+     }
+    ]
+   }
+  ],
+  "entities": {
+   "e_27377cf6c264": {
+    "name": "pueblo mapuche",
+    "type": "ORG"
+   },
+   "e_0caeede7e8cb": {
+    "name": "sistema de encomienda",
+    "type": "OTHER"
+   },
+   "e_214612aa4d4e": {
+    "name": "Iglesia Católica",
+    "type": "ORG"
+   },
+   "e_901439b1ccab": {
+    "name": "valle de Aconcagua",
+    "type": "PLACE"
+   },
+   "e_e54523f2e398": {
+    "name": "Gómez de Alvarado",
+    "type": "PERSON"
+   },
+   "e_6c572aee6462": {
+    "name": "batalla de Reinogüelén",
+    "type": "EVENT"
+   },
+   "e_7a10f790e22c": {
+    "name": "La Serena",
+    "type": "PLACE"
+   },
+   "e_f60faf39201a": {
+    "name": "españoles",
+    "type": "ORG"
+   },
+   "e_b5bc408b341c": {
+    "name": "Concepción",
+    "type": "PLACE"
+   },
+   "e_e8d3f2c932c8": {
+    "name": "desastre de Curalaba",
+    "type": "EVENT"
+   },
+   "e_df9b32cd6682": {
+    "name": "Bío-Bío",
+    "type": "PLACE"
+   },
+   "e_06bd86fb8809": {
+    "name": "Valdivia",
+    "type": "PLACE"
+   },
+   "e_d8ce92ccc1c1": {
+    "name": "Compañía de Jesús",
+    "type": "ORG"
+   },
+   "e_1cfb69398fa6": {
+    "name": "Real Situado",
+    "type": "OTHER"
+   },
+   "e_52153891d906": {
+    "name": "Felipe III",
+    "type": "PERSON"
+   },
+   "e_b55264c4a66d": {
+    "name": "Martín Aranda",
+    "type": "PERSON"
+   },
+   "e_c138dbb54444": {
+    "name": "Horacio Vecchi",
+    "type": "PERSON"
+   },
+   "e_031c7fff658d": {
+    "name": "Diego Montalbán",
+    "type": "PERSON"
+   },
+   "e_ba201aa0ddd0": {
+    "name": "Elicura",
+    "type": "PLACE"
+   },
+   "e_485fd4dae818": {
+    "name": "Guerra Defensiva",
+    "type": "EVENT"
+   },
+   "e_ed994654c9f7": {
+    "name": "fuerte Yumbel",
+    "type": "PLACE"
+   },
+   "e_105085817dee": {
+    "name": "Francisco Lasso de la Vega",
+    "type": "PERSON"
+   },
+   "e_9fa0cf9ae9f9": {
+    "name": "batalla de La Albarrada",
+    "type": "EVENT"
+   },
+   "e_62ced7cf7bf6": {
+    "name": "España",
+    "type": "PLACE"
+   },
+   "e_664af015412d": {
+    "name": "Parlamento de Quilín",
+    "type": "EVENT"
+   },
+   "e_e92f62c99dc3": {
+    "name": "río Maule",
+    "type": "PLACE"
+   },
+   "e_d2ab5f0c98b6": {
+    "name": "Sudamérica",
+    "type": "PLACE"
+   },
+   "e_1b5e16b2e54c": {
+    "name": "Real Cédula de 1687",
+    "type": "EVENT"
+   },
+   "e_70b09f1226a2": {
+    "name": "Colegio de Naturales",
+    "type": "ORG"
+   },
+   "e_6e4a5777d55e": {
+    "name": "Santiago",
+    "type": "PLACE"
+   },
+   "e_65051a2c090a": {
+    "name": "Chile",
+    "type": "PLACE"
+   },
+   "e_05621e536d5a": {
+    "name": "Argentina",
+    "type": "PLACE"
+   },
+   "e_b01523d19ee2": {
+    "name": "revolución de 1851",
+    "type": "EVENT"
+   },
+   "e_349be71a5892": {
+    "name": "revolución de 1859",
+    "type": "EVENT"
+   },
+   "e_c0ff641e60f1": {
+    "name": "Juan Mañilwenü",
+    "type": "PERSON"
+   },
+   "e_d0fe885324c3": {
+    "name": "Estado",
+    "type": "ORG"
+   },
+   "e_0898222dc052": {
+    "name": "Rodulfo Amando Philippi",
+    "type": "PERSON"
+   },
+   "e_ae55b42e5636": {
+    "name": "Cunco",
+    "type": "OTHER"
+   },
+   "e_77ba0a945357": {
+    "name": "Ejército",
+    "type": "ORG"
+   },
+   "e_7065e16fe27d": {
+    "name": "Cornelio Saavedra",
+    "type": "PERSON"
+   },
+   "e_3edda32d4ea6": {
+    "name": "Angol",
+    "type": "PLACE"
+   },
+   "e_e6d8ba3f0215": {
+    "name": "Lumaco",
+    "type": "PLACE"
+   },
+   "e_e09c60d7b6a8": {
+    "name": "Purén",
+    "type": "PLACE"
+   },
+   "e_18429a6d0d44": {
+    "name": "Los Sauces",
+    "type": "PLACE"
+   },
+   "e_a5faa95683de": {
+    "name": "Malleco",
+    "type": "PLACE"
+   },
+   "e_ce493ea1e817": {
+    "name": "línea del Traiguén",
+    "type": "PLACE"
+   },
+   "e_bd67b5f8d6d4": {
+    "name": "Ñielol",
+    "type": "PLACE"
+   },
+   "e_c85e5c7af0b3": {
+    "name": "línea del Malleco",
+    "type": "PLACE"
+   },
+   "e_c16e0fff00c7": {
+    "name": "Tomás Guevara",
+    "type": "PERSON"
+   },
+   "e_b50bad49cbfe": {
+    "name": "gabinete antropológico de Tomás Guevara",
+    "type": "ORG"
+   },
+   "e_716a78083f34": {
+    "name": "Martín Gusinde",
+    "type": "PERSON"
+   },
+   "e_01306b18cd19": {
+    "name": "región de la Araucanía",
+    "type": "PLACE"
+   },
+   "e_55fab8097c01": {
+    "name": "revista Nguillatun",
+    "type": "WORK"
+   },
+   "e_0a2c5febe0bb": {
+    "name": "ley indígena de 1927",
+    "type": "WORK"
+   },
+   "e_f266f4117499": {
+    "name": "Juzgados de Indios",
+    "type": "ORG"
+   },
+   "e_ec1e012f2936": {
+    "name": "Carlos Isamitt",
+    "type": "PERSON"
+   },
+   "e_0a858c798b6c": {
+    "name": "Adriana Pinda",
+    "type": "PERSON"
+   },
+   "e_def981d6966f": {
+    "name": "Leonel Lienlaf",
+    "type": "PERSON"
+   },
+   "e_f4c0efa6036d": {
+    "name": "Elicura Chihuailaf",
+    "type": "PERSON"
+   },
+   "e_fdfcc384c97c": {
+    "name": "Jaime Huenún",
+    "type": "PERSON"
+   },
+   "e_39611ea13298": {
+    "name": "Jacqueline Canihuan",
+    "type": "PERSON"
+   },
+   "e_41063610383e": {
+    "name": "Congreso de Ercilla",
+    "type": "EVENT"
+   },
+   "e_a23f6b2dd7a3": {
+    "name": "atacameños",
+    "type": "ORG"
+   },
+   "e_926cf6dbdd1a": {
+    "name": "collas",
+    "type": "OTHER"
+   },
+   "e_23651217223d": {
+    "name": "patagones",
+    "type": "OTHER"
+   },
+   "e_d6c4e063c62a": {
+    "name": "indígenas fueguinos",
+    "type": "OTHER"
+   },
+   "e_a234fc9cdced": {
+    "name": "raulí",
+    "type": "OTHER"
+   },
+   "e_5d2c7ef506ab": {
+    "name": "roble pellín",
+    "type": "OTHER"
+   },
+   "e_ef9e08d9e882": {
+    "name": "coigüe",
+    "type": "OTHER"
+   },
+   "e_e75872c98102": {
+    "name": "araucaria",
+    "type": "OTHER"
+   },
+   "e_c1382c7f576a": {
+    "name": "talla en madera",
+    "type": "OTHER"
+   },
+   "e_5833bb9b8a6e": {
+    "name": "Villarrica",
+    "type": "PLACE"
+   },
+   "e_190bcf29803e": {
+    "name": "huilliches",
+    "type": "ORG"
+   },
+   "e_bd47705b6cd3": {
+    "name": "Chiloé",
+    "type": "PLACE"
+   },
+   "e_b0f926b0283d": {
+    "name": "provincia de Llanquihue",
+    "type": "PLACE"
+   }
+  },
+  "focal": [
+   "e_27377cf6c264"
+  ],
+  "queries": [
+   {
+    "label": "C1",
+    "ownLevel": 0,
+    "read": 120,
+    "ownRows": 211,
+    "levels": [
+     {
+      "name": "como se planteó",
+      "title": "pueblo mapuche",
+      "url": "e=e_27377cf6c264",
+      "total": 213,
+      "minisites": 38
+     }
+    ]
+   }
+  ],
+  "bridges": [],
+  "linked": [
+   {
+    "mention": "mapuches",
+    "how": "nombre",
+    "candidates": [
+     {
+      "key": "e_27377cf6c264",
+      "name": "pueblo mapuche",
+      "type": "ORG",
+      "statements": 213,
+      "minisites": 38,
+      "years": [
+       1500,
+       2002
+      ],
+      "description": "Pueblo indígena del sur de Chile, sometido a radicación y división de sus tierras durante los siglos XIX y XX.",
+      "chosen": true
+     },
+     {
+      "key": "e_700fd9ce07a8",
+      "name": "Epu mari ülkatufe ta fachantü = 20 poetas mapuches contemporáneos",
+      "type": "WORK",
+      "statements": 2,
+      "minisites": 1,
+      "years": [
+       2003,
+       2003
+      ],
+      "description": "Antología editada por Jaime Luis Huenún en 2003",
+      "chosen": false
+     },
+     {
+      "key": "e_2134e168957b",
+      "name": "organizaciones mapuches",
+      "type": "ORG",
+      "statements": 1,
+      "minisites": 1,
+      "years": [
+       1968,
+       1968
+      ],
+      "description": "",
+      "chosen": false
+     }
+    ]
+   }
+  ],
+  "missing": [],
+  "read": {
+   "ambito": "grafo",
+   "menciones": [
+    "mapuches"
+   ],
+   "desde": null,
+   "hasta": null,
+   "tipo": "vida"
+  },
+  "stats": {
+   "seconds": 3.57,
+   "cost": 0.000391,
+   "readRows": 120,
+   "cited": 28,
+   "dropped": 0,
+   "flagged": 0,
+   "calls": [
+    {
+     "step": "leer",
+     "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+     "prompt_tokens": 737,
+     "completion_tokens": 39,
+     "cached_tokens": 640,
+     "reasoning_tokens": 0,
+     "cost": 2.2853599999999997e-05,
+     "seconds": 0.51,
+     "finish": "stop"
+    },
+    {
+     "step": "consultar",
+     "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+     "prompt_tokens": 2091,
+     "completion_tokens": 76,
+     "cached_tokens": 1280,
+     "reasoning_tokens": 0,
+     "cost": 0.0001055852,
+     "seconds": 0.71,
+     "finish": "stop"
+    },
+    {
+     "step": "responder",
+     "model": "zai-org/GLM-5.3-Flash",
+     "prompt_tokens": 7166,
+     "completion_tokens": 384,
+     "cached_tokens": 6912,
+     "reasoning_tokens": 0,
+     "cost": 0.00026247600000000004,
+     "seconds": 2.28,
+     "finish": "stop"
+    }
+   ]
+  }
+ },
+ "trace": {
+  "steps": [
+   {
+    "round": 1,
+    "plan": {
+     "consultas": [
+      {
+       "entidades": [
+        {
+         "id": "E1",
+         "rol": null
+        }
+       ],
+       "modo": "cualquiera",
+       "predicados": [],
+       "desde": null,
+       "hasta": null,
+       "palabras": "",
+       "tipo_participante": null
+      }
+     ],
+     "ver_antes": false
+    }
+   }
+  ],
+  "unknown_words": [
+   "usurpaciones"
+  ],
+  "calls": [
+   {
+    "step": "leer",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "sent": "que sabes de los mapuches",
+    "got": "{\"ambito\": \"grafo\", \"menciones\": [\"mapuches\"], \"desde\": null, \"hasta\": null, \"tipo\": \"vida\"}"
+   },
+   {
+    "step": "consultar",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "sent": "Pregunta: «que sabes de los mapuches»\nLeído de la pregunta: tipo «vida»; período: no dice.\n\nEntidades del grafo para «mapuches»:\n[E1] pueblo mapuche · organización · 213 afirmaciones en 38 minisitios · 1500–2002 · «Pueblo indígena del sur de Chile, sometido a radicación y división de sus tierras durante los siglos XIX y XX.»\n     perfil: de (63): realizar el segundo remate 3, estudiar 2, pasar a formar parte 2, realizar el primer levantamiento 2, adaptar, adentrarse, aprobar la división, ayudar la segregación, cometer fraudes para enajenar y usurpar las tierras, conocer, considerar como prioridad la ocupación y colonización, contribuir a la constitución del minifundio, dar cuenta de la influencia, defender el proceso de asimilación, demostrar, devastar todas las tierras, discutir la división, encontrar, entregar nuevas interpretaciones, estudiar la división, favorecer la reducción, formar parte, fundar, garantizar, incrementarse la producción poética, jugar un papel, legalizar, lidiar con la resistencia, no contar con un decidido apoyo, y 29 más; sujeto (62): destruir 7, alzarse 3, vivir 3, levantarse 2, participar 2, presentar una resistencia 2, ser 2, sitiar 2, aprovechar, asesinar, atacar, basar su subsistencia, comenzar las tomas de terreno, conocer, converger, darse cuenta, desarrollar, desempeñarse, dificultar, dividirse, y 27 más; objeto (26): atacar 2, plantear la idea de dividir 2, conocer, convertir, derrotar, describir, desear anexar, disponer no vender, y 16 más; entre (16): derivar, desencadenar, evocar, fomentar la incorporación, impedir, y 11 más; con (11): aliarse, aunar, dar origen la constante guerra, enfrentarse, y 7 más; a (11): convertir, dar, dedicar, dedicar un libro de cuentos, y 7 más; en (9): crear, estudiar, existir, y 6 más; sobre (4): comenzar sus primeros trabajos de investigación, entregar nuevas disposiciones legales sobre conflictos relacionados a, escribir, y 1 más; por (2): advertir de las astucias, ayudar la escasa difusión; contra (2): implicar la guerra directa, poner fin a los avances planificados; tras (1): dejar; debido a (1): enviar; junto a (1): fundar; hacia (1): influir; respecto a la defensa (1): llegar a un acuerdo; atributo (1): ser; al frente de (1): viajar\n     aparece con: Tomás Guevara 8, Compañía de Jesús 8, españoles 8, Martín Gusinde 6, Estado 6, Ejército 5, Concepción 5, Bío-Bío 5\n[E2] Epu mari ülkatufe ta fachantü = 20 poetas mapuches contemporáneos · obra · 2 afirmaciones en 1 minisitios · 2003–2003 · «Antología editada por Jaime Luis Huenún en 2003»\n     perfil: objeto (2): editar 2\n     aparece con: Jaime Huenún 2\n[E3] organizaciones mapuches · organización · 1 afirmaciones en 1 minisitios · 1968–1968",
+    "got": "{\"consultas\": [{\"entidades\": [{\"id\": \"E1\", \"rol\": null}], \"modo\": \"cualquiera\", \"predicados\": [], \"desde\": null, \"hasta\": null, \"palabras\": \"\", \"tipo_participante\": null}], \"ver_antes\": false}"
+   },
+   {
+    "step": "responder",
+    "model": "zai-org/GLM-5.3-Flash",
+    "sent": "Pregunta: «que sabes de los mapuches»\n\n[C1] Consulta 1: pueblo mapuche. La base de datos cuenta 213 afirmaciones de 38 minisitios, entre 1500 y 2002.\nEn ellas participan, en cualquier rol y además de lo consultado, estas entidades distintas: 31 lugares, 29 personas, 20 otras, 13 organizaciones, 10 acontecimientos, 7 obras, 1 cargos (no todas son lo que se pregunta). Las más frecuentes, con su número de afirmaciones: Tomás Guevara (8), Compañía de Jesús (8), españoles (8), Martín Gusinde (6), Estado (6), Ejército (5), Concepción (5), Bío-Bío (5), ley indígena de 1927 (3), Chile (3), atacameños (3), Guerra de Arauco (3), Carlos Isamitt (3), Diego Montalbán (2), Argentina (2).\nSe muestran 120 de 211 filas:\n[1] convertir {objeto: pueblo mapuche, atributo: «una población sometida», a través de: sistema de encomienda}, s. XVI — «Cronistas del siglo XVI»\n[2] garantizar {sujeto: «la cristianización forzada», de: pueblo mapuche, objeto: «la hegemonía cultural hispana»}, s. XVI — «Cronistas del siglo XVI»\n[3] obligar {sujeto: pueblo mapuche, a: «una militarización de la sociedad»}, s. XVI — «Cronistas del siglo XVI»\n[4] presentar una resistencia {sujeto: pueblo mapuche, objeto: «una encarnizada resistencia», a: «la dominación española»}, s. XVI — «El pueblo Mapuche»\n[5] discutir los contenidos doctrinales que debían enseñarse {objeto: «los contenidos doctrinales que debían enseñarse», a: pueblo mapuche, objeto: «la forma en que debía realizarse la prédica»}, s. XVI — «Música de las misiones jesuitas de la Araucanía»\n[6] ser la evangelización {de: pueblo mapuche, atributo: «una de las labores más importantes», de: Iglesia Católica}, s. XVI–s. XVIII — «Música de las misiones jesuitas de la Araucanía»\n[7] ser {sujeto: pueblo mapuche, atributo: «amistosos», en: valle de Aconcagua}, may 1536 — «Diego de Almagro (ca. 1479-1538)»\n[8] enfrentarse {sujeto: Gómez de Alvarado, con: pueblo mapuche, en: batalla de Reinogüelén}, 1536 — «Diego de Almagro (ca. 1479-1538)»\n[9] destruir {sujeto: pueblo mapuche, objeto: La Serena}, 1544–1549 — «Transformación urbana en el Chile colonial (1541-1810)»\n[10] sitiar {sujeto: pueblo mapuche, objeto: «las primeras ciudades del sur»}, 1550–1598 — «La Guerra de Arauco (1550-1656)»\n[11] destruir {sujeto: pueblo mapuche, objeto: «las primeras ciudades del sur»}, 1550–1598 — «La Guerra de Arauco (1550-1656)»\n[12] sacar partido {sujeto: pueblo mapuche, de: «su entorno natural»}, 1550–1656 — «La Guerra de Arauco (1550-1656)»\n[13] desarrollar {sujeto: pueblo mapuche, objeto: «tácticas de combate propias»}, 1550–1656 — «La Guerra de Arauco (1550-1656)»\n[14] aprovechar {sujeto: pueblo mapuche, objeto: «las ventajas iniciales», de: españoles}, 1550–1656 — «La Guerra de Arauco (1550-1656)»\n[15] destruir {sujeto: pueblo mapuche, objeto: Concepción}, 12 dic 1555 — «Concepción colonial»\n[16] levantarse {sujeto: pueblo mapuche, contra: «los conquistadores españoles»}, 1562 — «El pueblo Mapuche»\n[17] realizar el primer levantamiento {de: pueblo mapuche}, 1562 — «La familia mapuche (1536-1900)»\n[18] sitiar {sujeto: pueblo mapuche, objeto: Concepción}, feb 1564–abr 1564 — «Concepción colonial»\n[19] destruir {sujeto: pueblo mapuche, objeto: Concepción}, 1564 — «La Guerra de Arauco (1550-1656)»\n[20] especificar las oraciones {a: pueblo mapuche}, 1567 — «Música de las misiones jesuitas de la Araucanía»\n[21] especificar las fiestas religiosas {sujeto: pueblo mapuche}, 1567 — «Música de las misiones jesuitas de la Araucanía»\n[22] abandonar {sujeto: españoles, tras: desastre de Curalaba, tras: pueblo mapuche, objeto: «las ciudades fundadas al sur», del: Bío-Bío}, 1598 — «Angol y Temuco»\n[23] alzarse {sujeto: pueblo mapuche}, 1598 ×2 — «El pueblo Mapuche» · «Mapudungun»\n[24] destruir {sujeto: pueblo mapuche, objeto: «las ciudades españolas», al sur de: Bío-Bío}, 1598 — «El pueblo Mapuche»\n[25] expulsar {sujeto: pueblo mapuche, objeto: «los castellanos», de: «su territorio»}, 1598–1602 — «El pueblo Mapuche»\n[26] aliarse {sujeto: «los corsarios holandeses», con: pueblo mapuche}, 1598–1723 — «Navegantes holandeses en Chile»\n[27] destruir {sujeto: pueblo mapuche, objeto: Valdivia}, nov 1599 — «Valdivia colonial (1552-1820)»\n[28] convertir {sujeto: Compañía de Jesús, a: pueblo mapuche}, 1601 — «La Compañía de Jesús en Chile»\n[29] tener {sujeto: Real Situado, objeto: «un impacto económico», en: «el comercio», entre: pueblo mapuche, entre: españoles}, desde 1603 — «La Guerra de Arauco (1550-1656)»\n[30] renunciar al servicio personal {sujeto: Compañía de Jesús, de: pueblo mapuche}, 1608 — «La Compañía de Jesús en Chile»\n[31] retribuir {sujeto: Compañía de Jesús, objeto: pueblo mapuche, con: «un salario», con: «otras múltiples regalías»}, 1608 — «La Compañía de Jesús en Chile»\n[32] autorizar {sujeto: Felipe III, objeto: «la esclavitud», de: pueblo mapuche}, 1608 — «La Guerra de Arauco (1550-1656)»\n[33] asesinar {sujeto: pueblo mapuche, objeto: Martín Aranda, objeto: Horacio Vecchi, objeto: Diego Montalbán, en: Elicura}, 14 dic 1612 — «La Compañía de Jesús en Chile»\n[34] martirizar {sujeto: pueblo mapuche, objeto: Martín Aranda, objeto: Horacio Vecchi, objeto: Diego Montalbán, en: Elicura}, 14 dic 1612 — «La Compañía de Jesús en Chile»\n[35] detener la esclavitud {sujeto: Guerra Defensiva, objeto: «la esclavitud», de: pueblo mapuche}, 1612 — «La Guerra de Arauco (1550-1656)»\n[36] incendiar {sujeto: pueblo mapuche, objeto: fuerte Yumbel}, 1621 — «La Guerra de Arauco (1550-1656)»\n[37] restablecer el tráfico {de: pueblo mapuche}, 1625 — «Música de las misiones jesuitas de la Araucanía»\n[38] derrotar {sujeto: Francisco Lasso de la Vega, objeto: pueblo mapuche, en: batalla de La Albarrada}, 1631 — «La Guerra de Arauco (1550-1656)»\n[39] reconocer como límite norte {sujeto: España, objeto: Bío-Bío, de: pueblo mapuche}, 1640 — «La familia mapuche (1536-1900)»\n[40] ocurrir {sujeto: Parlamento de Quilín, entre: pueblo mapuche, entre: españoles}, 6 ene 1641 — «Concepción colonial»\n[41] intentar establecer {sujeto: «Un grupo de colonos holandeses», objeto: «una alianza», con: pueblo mapuche}, 1643 — «Valdivia colonial (1552-1820)»\n[42] destruir {sujeto: pueblo mapuche, objeto: Concepción}, 20 feb 1655 — «Concepción colonial»\n[43] saquear {sujeto: pueblo mapuche, objeto: Concepción}, 20 feb 1655 — «Concepción colonial»\n[44] sublevarse {sujeto: pueblo mapuche, hasta: río Maule}, 1655 — «La Guerra de Arauco (1550-1656)»\n[45] predominar {sujeto: «las relaciones fronterizas», entre: pueblo mapuche, entre: españoles}, desde 1656 — «La Guerra de Arauco (1550-1656)»\n[46] transformar {sujeto: «las relaciones fronterizas», objeto: pueblo mapuche, atributo: «una de las etnias más poderosas y celosamente independientes», de: Sudamérica}, desde 1656 — «La Guerra de Arauco (1550-1656)»\n[47] ordenar la enseñanza {sujeto: Real Cédula de 1687, de: «la lengua castellana», a: pueblo mapuche}, 1687 — «Música de las misiones jesuitas de la Araucanía»\n[48] crear {objeto: Colegio de Naturales, para: «los hijos de caciques», de: pueblo mapuche}, 1697 — «La infancia en el período colonial»\n[49] trasladar {objeto: Colegio de Naturales, a: Santiago, debido a: pueblo mapuche}, 1723 — «La infancia en el período colonial»\n[50] producir una gran rebelión {de: pueblo mapuche, por oposición a: «la idea de reducirlos como pueblos»}, 1766 — «La familia mapuche (1536-1900)»\n[51] resistir la presión {sujeto: pueblo mapuche, de: Chile, de: Argentina}, s. XIX — «El pueblo Mapuche»\n[52] realizar {objeto: «los primeros estudios de carácter científico», sobre: pueblo mapuche}, s. XIX — «El pueblo Mapuche»\n[53] transformar la vida social {objeto: «la vida social», de: pueblo mapuche}, s. XIX — «La familia mapuche (1536-1900)»\n[54] fortalecer lazos {sujeto: «las autoridades civiles y militares», con: pueblo mapuche}, 1810–1826 — «Revolución y Guerra de Independencia en Chile (1808-1826)»\n[55] revitalizar {objeto: «antiguos acuerdos políticos y comerciales», con: pueblo mapuche}, 1810–1826 — «Revolución y Guerra de Independencia en Chile (1808-1826)»\n[56] reemplazar {sujeto: «la ayuda a los pobres», objeto: «la misión evangelizadora», de: pueblo mapuche}, 1816 — «La Compañía de Jesús en Chile»\n[57] cometer fraudes para enajenar y usurpar las tierras {de: pueblo mapuche}, 1848–1883 — «Ocupación militar y colonización de la Araucanía (1851-1883)»\n[58] suscitar conflictos de convivencia {entre: pueblo mapuche, entre: «los colonos»}, 1848–1883 — «Ocupación militar y colonización de la Araucanía (1851-1883)»\n[59] participar {sujeto: pueblo mapuche, en: revolución de 1851, en: revolución de 1859}, 1851–1859 — «Ocupación militar y colonización de la Araucanía (1851-1883)»\n[60] liderar {sujeto: Juan Mañilwenü, objeto: pueblo mapuche}, 1851–1859 — «Ocupación militar y colonización de la Araucanía (1851-1883)»\n[61] considerar como prioridad la ocupación y colonización {sujeto: Estado, de: pueblo mapuche}, 1851–1861 — «Ocupación militar y colonización de la Araucanía (1851-1883)»\n[62] conocer {sujeto: Rodulfo Amando Philippi, objeto: «las costumbres», de: «los chilenos», de: Cunco, de: pueblo mapuche}, 1852 — «Rodulfo Amando Philippi Krumwilda (1808-1904)»\n[63] repeler {sujeto: Ejército, objeto: «las fuerzas revolucionarias», objeto: pueblo mapuche}, abr 1859–may 1859 — «Ocupación militar y colonización de la Araucanía (1851-1883)»\n[64] proponer un plan de ocupación progresiva {sujeto: Cornelio Saavedra, de: pueblo mapuche}, 1861 — «Ocupación militar y colonización de la Araucanía (1851-1883)»\n[65] parlamentar {sujeto: Estado, con: pueblo mapuche}, 1861–1883 — «Ocupación militar y colonización de la Araucanía (1851-1883)»\n[66] implicar la guerra directa {sujeto: «el concepto \"pacificación\"», contra: pueblo mapuche}, 1861–1883 — «Ocupación militar y colonización de la Araucanía (1851-1883)»\n[67] organizarse {sujeto: pueblo mapuche, en: «parlamentos»}, 1862–1866 — «Ocupación militar y colonización de la Araucanía (1851-1883)»\n[68] darse cuenta {sujeto: pueblo mapuche, de: «el carácter colonial del avance chileno»}, 1862–1866 — «Ocupación militar y colonización de la Araucanía (1851-1883)»\n[69] dividirse {sujeto: pueblo mapuche, en: «diferentes bandos»}, 1862–1866 — «Ocupación militar y colonización de la Araucanía (1851-1883)»\n[70] rematar las tierras {de: pueblo mapuche, en: Santiago}, 1873 — «La familia mapuche (1536-1900)»\n[71] realizar el segundo remate {de: pueblo mapuche, cercanas a: Angol}, 1875 — «La familia mapuche (1536-1900)»\n[72] entregar nuevas disposiciones legales sobre conflictos relacionados a {objeto: «nuevas disposiciones legales», sobre: pueblo mapuche}, 1875 — «Ocupación militar y colonización de la Araucanía (1851-1883)»\n[73] realizar el tercer remate {de: pueblo mapuche, correspondientes a: Lumaco, correspondientes a: Purén, correspondientes a: Los Sauces, hasta: Malleco}, 1878 — «La familia mapuche (1536-1900)»\n[74] quebrantar {sujeto: Ejército, objeto: pueblo mapuche}, 1880 — «La familia mapuche (1536-1900)»\n[75] realizar el último levantamiento {de: pueblo mapuche}, 1880 — «La familia mapuche (1536-1900)»\n[76] realizar el segundo ataque {sujeto: pueblo mapuche, a: línea del Traiguén}, ene 1881 — «Ocupación militar y colonización de la Araucanía (1851-1883)»\n[77] realizar acciones de sabotaje {sujeto: pueblo mapuche, en: Ñielol, a: «caravanas y carretas de carga de pertrechos», de: Ejército}, feb 1881 — «Ocupación militar y colonización de la Araucanía (1851-1883)»\n[78] atacar {sujeto: pueblo mapuche, objeto: línea del Malleco}, may 1881 — «Ocupación militar y colonización de la Araucanía (1851-1883)»\n[79] alzarse {sujeto: pueblo mapuche}, 1881 — «El pueblo Mapuche»\n[80] dedicar varios capítulos {sujeto: Tomás Guevara, a: pueblo mapuche, en: «diferentes obras»}, 1890–1918 — «Tomás Guevara Silva (1865-1935)»\n[81] dedicar dos libros específicos {sujeto: Tomás Guevara, a: pueblo mapuche}, 1890–1918 — «Tomás Guevara Silva (1865-1935)»\n[82] tener los primeros contactos {sujeto: Tomás Guevara, con: pueblo mapuche}, 1892–1899 — «Tomás Guevara Silva (1865-1935)»\n[83] comenzar sus primeros trabajos de investigación {sujeto: Tomás Guevara, sobre: pueblo mapuche}, 1899 — «Tomás Guevara Silva (1865-1935)»\n[84] formar {sujeto: Tomás Guevara, objeto: gabinete antropológico de Tomás Guevara, junto a: pueblo mapuche}, 1899 — «Tomás Guevara Silva (1865-1935)»\n[85] visitar {sujeto: gabinete antropológico de Tomás Guevara, objeto: pueblo mapuche}, 1899–1913 — «Tomás Guevara Silva (1865-1935)»\n[86] legalizar {objeto: «los territorios», de: pueblo mapuche, en: «las oficinas de los conservadores de bienes raíces y notarías»}, 1900–1930 — «El movimiento mapuche y el Estado en el siglo XX»\n[87] usurpar {objeto: «los territorios», de: pueblo mapuche}, 1900–1930 — «El movimiento mapuche y el Estado en el siglo XX»\n[88] estafar {objeto: pueblo mapuche}, 1900–1950 — «El pueblo Mapuche»\n[89] iniciarse {sujeto: «los primeros estudios de campo», entre: pueblo mapuche}, s. XX — «El pueblo Mapuche»\n[90] estudiar {sujeto: «trabajos», objeto: pueblo mapuche}, desde 1909 — «Sociedad de Folklore Chileno (1909-1913)»\n[91] realizar una investigación de campo {sujeto: Martín Gusinde, entre: pueblo mapuche, en: región de la Araucanía}, 1916 — «Martín Gusinde (1886-1969)»\n[92] realizar {sujeto: Martín Gusinde, objeto: «trabajo de campo», en: pueblo mapuche}, 1916–1917 — «Martín Gusinde (1886-1969)»\n[93] demostrar {sujeto: Martín Gusinde, objeto: «la antigüedad», de: pueblo mapuche}, 1916–1917 — «Martín Gusinde (1886-1969)»\n[94] publicar un artículo sobre medicina, chamanismo e higiene {sujeto: Martín Gusinde, en: pueblo mapuche}, 1917 — «Martín Gusinde (1886-1969)»\n[95] publicar {sujeto: Martín Gusinde, objeto: «un completo estudio sobre medicina e higiene», entre: pueblo mapuche}, 1918 — «Martín Gusinde (1886-1969)»\n[96] adentrarse {sujeto: Martín Gusinde, en: «el fenómeno del chamanismo», en: «las técnicas medicinales», de: pueblo mapuche}, 1918 — «Martín Gusinde (1886-1969)»\n[97] prestar atención {sujeto: revista Nguillatun, en: pueblo mapuche}, dic 1924 — «Revistas y publicaciones de las vanguardias chilenas (1920-1938)»\n[98] plantear la idea de dividir {sujeto: ley indígena de 1927, objeto: pueblo mapuche}, 1927 ×2 — «El movimiento mapuche y el Estado en el siglo XX»\n[99] permitir la subdivisión {sujeto: ley indígena de 1927, de: pueblo mapuche}, 1927 — «El movimiento mapuche y el Estado en el siglo XX»\n[100] discutir la división {de: pueblo mapuche}, 1927–1968 — «El movimiento mapuche y el Estado en el siglo XX»\n[101] encontrar {objeto: «La mayoría de las piezas», de: pueblo mapuche, en: «poder de coleccionistas particulares, casas de empeño, almaceneros y profesionales»}, 1930 — «Artesanía chilena»\n[102] reclamar {sujeto: pueblo mapuche, por: «su aplicación»}, 1930 — «El movimiento mapuche y el Estado en el siglo XX»\n[103] estudiar la división {sujeto: Juzgados de Indios, de: pueblo mapuche}, 1930 — «El movimiento mapuche y el Estado en el siglo XX»\n[104] recibir {sujeto: «coleccionistas particulares, casas de empeño, almaceneros y profesionales», objeto: «las piezas», de: pueblo mapuche, como: «pago a los servicios prestados»}, hasta 1930 — «Artesanía chilena»\n[105] dedicarse a estudiar {sujeto: Carlos Isamitt, objeto: «su cultura», en: pueblo mapuche}, 1931–1937 — «Carlos Isamitt Alarcón (1887-1974)»\n[106] incrementarse la producción poética {de: pueblo mapuche}, 1950–2000 — «Poesía mapuche de fines del siglo XX»\n[107] ser {sujeto: Adriana Pinda, sujeto: Leonel Lienlaf, sujeto: Elicura Chihuailaf, sujeto: Jaime Huenún, sujeto: Jacqueline Canihuan, atributo: pueblo mapuche}, 1950–2000 — «Poesía mapuche de fines del siglo XX»\n[108] converger {sujeto: pueblo mapuche, en: Congreso de Ercilla}, 1968 — «El movimiento mapuche y el Estado en el siglo XX»\n[109] comenzar las tomas de terreno {sujeto: pueblo mapuche}, desde 1968 — «El movimiento mapuche y el Estado en el siglo XX»\n[110] aprobar la división {sujeto: «Ley», de: pueblo mapuche}, 1978 — «El movimiento mapuche y el Estado en el siglo XX»\n[111] disponer no vender {sujeto: «un artículo», objeto: pueblo mapuche, a: «personas no indígenas»}, 1990–1993 — «El movimiento mapuche y el Estado en el siglo XX»\n[112] llegar a consenso {respecto a la defensa: pueblo mapuche}, 1990–1993 — «El movimiento mapuche y el Estado en el siglo XX»\n[113] desencadenar {objeto: «un nuevo conflicto», entre: pueblo mapuche, entre: «las empresas forestales»}, desde 1990 — «El movimiento mapuche y el Estado en el siglo XX»\n[114] ser clave en el desarrollo {de: pueblo mapuche}, 1992 — «El movimiento mapuche y el Estado en el siglo XX»\n[115] pertenecer {sujeto: «Cerca del 3% de los copiapinos», a: atacameños, a: pueblo mapuche, a: collas}, 2002 — «Copiapó (1535-2002)»\n[116] fabricar {sujeto: atacameños, sujeto: pueblo mapuche, sujeto: patagones, sujeto: indígenas fueguinos, con: «fibras vegetales naturales»} — «Artesanía chilena»\n[117] utilizar {sujeto: pueblo mapuche, objeto: «madera», de: raulí, de: roble pellín, de: coigüe, de: araucaria} — «Artesanía chilena»\n[118] manufacturar {sujeto: pueblo mapuche, objeto: «sus viviendas», objeto: «objetos domésticos y ceremoniales»} — «Artesanía chilena»\n[119] dedicarse {sujeto: pueblo mapuche, a: talla en madera, en: Villarrica} — «Artesanía chilena»\n[120] habitar {sujeto: pueblo mapuche, sujeto: Cunco, sujeto: huilliches, en: «la frontera sur de la provincia», hasta: Chiloé, en: provincia de Llanquihue, en: «las zonas cordilleranas»} — «Colonización alemana en Valdivia, Osorno y Llanquihue (1823-1910)»",
+    "got": "{\"respuesta\": \"El grafo registra 213 afirmaciones sobre el pueblo mapuche, de 38 minisitios, entre 1500 y 2002 [C1]. En el siglo XVI fue sometido mediante el sistema de encomienda y la cristianización forzada [1][2], pero presentó una encarnizada resistencia a la dominación española [4] y se levantó contra los conquistadores en 1562 [16][17]. En 1598, tras el desastre de Curalaba, destruyó las ciudades españolas al sur del Bío-Bío y expulsó a los castellanos de su territorio [22][24][25]; destruyó Concepción en 1555, 1564 y 1655 [15][19][42], y Valdivia en 1599 [27]. El Parlamento de Quilín de 1641 reconoció el Bío-Bío como límite norte de su territorio [39][40]. Desde 1656 fue considerado una de las etnias más poderosas e independientes de Sudamérica [46]. En el siglo XIX resistió la presión de Chile y Argentina [51]; el Estado impulsó la ocupación de la Araucanía [61][64], hubo remates de sus tierras [70][71][73] y su último levantamiento en 1880 [75]. En el siglo XX hubo usurpaciones y estafas de sus territorios [87][88], la ley indígena de 1927 planteó su división [98][99], y desde 1968 comenzaron tomas de terreno [109]; desde 1990 se desencadenó un nuevo conflicto con las empresas forestales [113].\", \"en_grafo\": true}"
+   }
+  ],
+  "setup": "2026-11-30|deepseek-ai/DeepSeek-V4.1-Flash-1017|deepseek-ai/DeepSeek-V4.1-Flash-1017|zai-org/GLM-5.3-Flash"
+ }
+}

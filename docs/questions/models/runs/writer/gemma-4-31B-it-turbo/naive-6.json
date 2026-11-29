@@ -1,0 +1,145 @@
+{
+ "id": "naive-6",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "En 1973 ocurrió un golpe de Estado el 11 de septiembre [57][113], liderado y encabezado por Augusto Pinochet como Comandante en Jefe del Ejército [52][63], quien presidió la Junta Militar [55]. Este hecho derrocó y puso fin al gobierno de Salvador Allende y de la Unidad Popular [51][68][70][74][83], produciendo un quiebre en la historia institucional de Chile [67]. La Junta Militar asumió el poder [53], comenzó la dictadura militar [82] y cerró la Editora Nacional Quimantú [58]. El Bando Nº1 ordenó suspender actividades informativas, clausurar medios de la Unidad Popular, detener y exiliar funcionarios, y confiscar sus bienes [96][97][98][99][100][101].\n\nOtros eventos del año incluyeron:\n* En febrero, Quilapayún actuó en el Festival de Viña del Mar [1] y murió Rolando Alarcón [2].\n* En marzo, Eduardo Frei Montalva fue elegido senador por Santiago y fue Presidente del Senado [6][7].\n* El 19 de abril se creó la Corporación Nacional Forestal [10][11].\n* El 29 de junio ocurrió el Tanquetazo, un intento de golpe de Estado por el regimiento blindado N° 2 [24][26][27], que Augusto Pinochet ayudó a sofocar [23].\n* El 23 de agosto, Salvador Allende nombró a Augusto Pinochet como Comandante en Jefe del Ejército en reemplazo de Carlos Prats [39][40].\n* Fallecieron Benjamín Subercaseaux y Manuel Rojas el 11 de marzo [3][4][5], Fernando Santiván el 12 de julio [31][32] y Pablo Neruda el 23 de septiembre [106].\n* El Movimiento de Izquierda Revolucionaria pasó a la clandestinidad el 11 de septiembre [65].",
+ "sentences": [
+  {
+   "text": "En 1973 ocurrió un golpe de Estado el 11 de septiembre [57][113], liderado y encabezado por Augusto Pinochet como Comandante en Jefe del Ejército [52][63], quien presidió la Junta Militar [55].",
+   "cites": [
+    57,
+    113,
+    52,
+    63,
+    55
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Este hecho derrocó y puso fin al gobierno de Salvador Allende y de la Unidad Popular [51][68][70][74][83], produciendo un quiebre en la historia institucional de Chile [67].",
+   "cites": [
+    51,
+    68,
+    70,
+    74,
+    83,
+    67
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "La Junta Militar asumió el poder [53], comenzó la dictadura militar [82] y cerró la Editora Nacional Quimantú [58].",
+   "cites": [
+    53,
+    82,
+    58
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "El Bando Nº1 ordenó suspender actividades informativas, clausurar medios de la Unidad Popular, detener y exiliar funcionarios, y confiscar sus bienes [96][97][98][99][100][101].",
+   "cites": [
+    96,
+    97,
+    98,
+    99,
+    100,
+    101
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "Otros eventos del año incluyeron:",
+   "cites": [],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "* En febrero, Quilapayún actuó en el Festival de Viña del Mar [1] y murió Rolando Alarcón [2].",
+   "cites": [
+    1,
+    2
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "* En marzo, Eduardo Frei Montalva fue elegido senador por Santiago y fue Presidente del Senado [6][7].",
+   "cites": [
+    6,
+    7
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "* El 19 de abril se creó la Corporación Nacional Forestal [10][11].",
+   "cites": [
+    10,
+    11
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "* El 29 de junio ocurrió el Tanquetazo, un intento de golpe de Estado por el regimiento blindado N° 2 [24][26][27], que Augusto Pinochet ayudó a sofocar [23].",
+   "cites": [
+    24,
+    26,
+    27,
+    23
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "* El 23 de agosto, Salvador Allende nombró a Augusto Pinochet como Comandante en Jefe del Ejército en reemplazo de Carlos Prats [39][40].",
+   "cites": [
+    39,
+    40
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "* Fallecieron Benjamín Subercaseaux y Manuel Rojas el 11 de marzo [3][4][5], Fernando Santiván el 12 de julio [31][32] y Pablo Neruda el 23 de septiembre [106].",
+   "cites": [
+    3,
+    4,
+    5,
+    31,
+    32,
+    106
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "* El Movimiento de Izquierda Revolucionaria pasó a la clandestinidad el 11 de septiembre [65].",
+   "cites": [
+    65
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 120,
+  "cited": 39,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 7.77,
+ "cost": 0.0008464700003072001,
+ "calls": 1,
+ "tokens_in": 7903,
+ "tokens_out": 488,
+ "reasoning": 0
+}

@@ -1,0 +1,140 @@
+{
+ "id": "per-2",
+ "kind": "modelo",
+ "in_graph": true,
+ "text": "En la década de 1920 se fundaron las siguientes revistas:\n- revista Claridad, en octubre de 1920, por Alberto Rojas Jiménez, Raúl Silva Castro y Rafael Yépez [3].\n- revista Babel, en abril de 1921, en Buenos Aires [9].\n- Chile Magazine, en 1921 [12].\n- Nuevos Rumbos, desde 1921, por Carlos Sepúlveda Leyton [14].\n- Los Sports, en 1923 [23].\n- Ariel, en 1925, por Rosamel del Valle, Juan Florit, Gerardo Moraga Bustamante y Homero Arce [38].\n- Match, entre 1925 y 1929 [39], o en 1928 [57], por Enrique Bunster Tagle [39][57].\n- revista Germinal, en 1926, por Roque Esteban Scarpa [45].\n- revista Letras, en 1928, por «el comité editorial» [58].\n- Revista de Educación, en 1928 [60] o 1929 [70], por Tomás Lago [60][70].\n- Acronal, entre 1928 y 1929, en Antofagasta, por Pablo Garrido y Atilio Macchiavello Varas [62].\n- revista Gong, en agosto de 1929 o 1929, en Valparaíso, por Oreste Plath [65] y Jacobo Danke [67].\n- Revista Musical, en 1929, por Centros de Alumnos del Conservatorio Nacional de Música [69].",
+ "sentences": [
+  {
+   "text": "En la década de 1920 se fundaron las siguientes revistas:",
+   "cites": [],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "- revista Claridad, en octubre de 1920, por Alberto Rojas Jiménez, Raúl Silva Castro y Rafael Yépez [3].",
+   "cites": [
+    3
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "- revista Babel, en abril de 1921, en Buenos Aires [9].",
+   "cites": [
+    9
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "- Chile Magazine, en 1921 [12].",
+   "cites": [
+    12
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "- Nuevos Rumbos, desde 1921, por Carlos Sepúlveda Leyton [14].",
+   "cites": [
+    14
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "- Los Sports, en 1923 [23].",
+   "cites": [
+    23
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "- Ariel, en 1925, por Rosamel del Valle, Juan Florit, Gerardo Moraga Bustamante y Homero Arce [38].",
+   "cites": [
+    38
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "- Match, entre 1925 y 1929 [39], o en 1928 [57], por Enrique Bunster Tagle [39][57].",
+   "cites": [
+    39,
+    57,
+    39,
+    57
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "- revista Germinal, en 1926, por Roque Esteban Scarpa [45].",
+   "cites": [
+    45
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "- revista Letras, en 1928, por «el comité editorial» [58].",
+   "cites": [
+    58
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "- Revista de Educación, en 1928 [60] o 1929 [70], por Tomás Lago [60][70].",
+   "cites": [
+    60,
+    70,
+    60,
+    70
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "- Acronal, entre 1928 y 1929, en Antofagasta, por Pablo Garrido y Atilio Macchiavello Varas [62].",
+   "cites": [
+    62
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "- revista Gong, en agosto de 1929 o 1929, en Valparaíso, por Oreste Plath [65] y Jacobo Danke [67].",
+   "cites": [
+    65,
+    67
+   ],
+   "queries": [],
+   "flags": []
+  },
+  {
+   "text": "- Revista Musical, en 1929, por Centros de Alumnos del Conservatorio Nacional de Música [69].",
+   "cites": [
+    69
+   ],
+   "queries": [],
+   "flags": []
+  }
+ ],
+ "stats": {
+  "readRows": 72,
+  "cited": 16,
+  "dropped": 0,
+  "flagged": 0
+ },
+ "unknown": [],
+ "rewritten": null,
+ "failed": null,
+ "seconds": 8.92,
+ "cost": 0.0005501800003968,
+ "calls": 1,
+ "tokens_in": 4956,
+ "tokens_out": 423,
+ "reasoning": 0
+}

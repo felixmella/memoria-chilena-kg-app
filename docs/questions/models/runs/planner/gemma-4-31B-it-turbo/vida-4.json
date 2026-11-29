@@ -1,0 +1,183 @@
+{
+ "id": "vida-4",
+ "kind": "modelo",
+ "plans": [
+  {
+   "consultas": [
+    {
+     "entidades": [
+      {
+       "id": "E1",
+       "rol": null
+      }
+     ],
+     "modo": "cualquiera",
+     "predicados": [
+      "asumir",
+      "designar",
+      "nombrar",
+      "ser",
+      "estar a cargo"
+     ],
+     "desde": null,
+     "hasta": null,
+     "palabras": "",
+     "tipo_participante": "ROLE"
+    }
+   ],
+   "ver_antes": false
+  }
+ ],
+ "failed": null,
+ "queries": [
+  {
+   "label": "C1",
+   "ownLevel": 0,
+   "read": 39,
+   "ownRows": 9,
+   "levels": [
+    {
+     "name": "como se planteó",
+     "title": "Diego Portales · «ser» o «nombrar» o «estar a cargo» o «asumir» o «designar» o «ser hijo» … · con cargo",
+     "url": "e=e_12be5ef24594&p=p_605d3374e661&p=p_aba1c00c537a&p=p_b81ac7ac1db4&p=p_28bb91ab209f&p=p_8f77ae06ca75&p=p_112145af82c2&p=p_adf54e7bd612&p=p_fb2c54ec8814&p=p_7eaa20782c14&tipo=ROLE",
+     "total": 10,
+     "minisites": 2
+    },
+    {
+     "name": "todo lo de estas entidades",
+     "title": "Diego Portales",
+     "url": "e=e_12be5ef24594",
+     "total": 99,
+     "minisites": 32
+    }
+   ]
+  }
+ ],
+ "read": [
+  [
+   "s_c8dfc9c11526"
+  ],
+  [
+   "s_f63b9230a3b6",
+   "s_15c413bdf52e"
+  ],
+  [
+   "s_3f4784f9b7e5"
+  ],
+  [
+   "s_43e15eebd512"
+  ],
+  [
+   "s_0f36d16fa006"
+  ],
+  [
+   "s_fbb30d27dd7b"
+  ],
+  [
+   "s_34f90ce85c71"
+  ],
+  [
+   "s_6df1bccee5e7"
+  ],
+  [
+   "s_b29b29723756"
+  ],
+  [
+   "s_64550e570c8f"
+  ],
+  [
+   "s_829f3be4f538"
+  ],
+  [
+   "s_35832453fb58"
+  ],
+  [
+   "s_7bdd50284562"
+  ],
+  [
+   "s_c92907dab1e8"
+  ],
+  [
+   "s_a7c1eff93427"
+  ],
+  [
+   "s_ca12883cc61e"
+  ],
+  [
+   "s_d7e4f0dbbc35"
+  ],
+  [
+   "s_35c94217c5f6"
+  ],
+  [
+   "s_ebfe8e09d4f4"
+  ],
+  [
+   "s_001c016e9812"
+  ],
+  [
+   "s_ca1da8107827"
+  ],
+  [
+   "s_924d91e9d098"
+  ],
+  [
+   "s_c9932a7518f8"
+  ],
+  [
+   "s_01d80c675a6e"
+  ],
+  [
+   "s_5470db25ff0a"
+  ],
+  [
+   "s_b28f941f8d21"
+  ],
+  [
+   "s_86f7efedc7dc"
+  ],
+  [
+   "s_3f6769166546"
+  ],
+  [
+   "s_a902e4b98e77"
+  ],
+  [
+   "s_28c169513fea"
+  ],
+  [
+   "s_22a396c75b13"
+  ],
+  [
+   "s_25faddaac67d"
+  ],
+  [
+   "s_b6df3857c6a5"
+  ],
+  [
+   "s_4c4e890f5f0d"
+  ],
+  [
+   "s_1bcf7e3642c1"
+  ],
+  [
+   "s_553c68bd31e7"
+  ],
+  [
+   "s_b8fa9e871659",
+   "s_ec058bfa921f",
+   "s_6ed50136828d"
+  ],
+  [
+   "s_37492fa3af56"
+  ],
+  [
+   "s_f0a5ace8d637"
+  ]
+ ],
+ "own": 9,
+ "seconds": 2.63,
+ "cost": 0.0001754400004096,
+ "calls": 1,
+ "tokens_out": 142
+}

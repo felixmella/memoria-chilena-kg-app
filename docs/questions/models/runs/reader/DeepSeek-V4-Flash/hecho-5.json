@@ -1,0 +1,15 @@
+{
+ "id": "hecho-5",
+ "read": {
+  "ambito": "grafo",
+  "menciones": [
+   "Balmaceda"
+  ],
+  "desde": null,
+  "hasta": null,
+  "tipo": "hecho"
+ },
+ "seconds": 0.86,
+ "cost": 3.4524000000000004e-05,
+ "calls": 1
+}
