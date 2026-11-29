@@ -34,7 +34,8 @@ The imported data stays in Docker volumes: later, `docker compose up -d` is enou
 python -m kgapp.importer pilot-v3-01            # the 4-minisite pilot, for tests
 KG_DEV=1 .venv/Scripts/python -m uvicorn kgapp.main:app --port 8000   # API, Browser proxy
 cd web && npm install && npm run dev            # the frontend: http://localhost:5173
-.venv/Scripts/python -m pytest                  # read-only checks need the pilot's container
+.venv/Scripts/python -m pytest                  # read-only checks need the pilot's container;
+                                                 # browser checks, the app at :8080 (KG_APP_URL)
 ```
 
 | Path | What it holds |
