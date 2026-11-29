@@ -6,7 +6,7 @@ import pytest
 
 from kgapp import config, sources
 from kgapp.snapshot import KEYS, counts_of, decode, read_snapshot
-from kgapp.texts import check_offsets, read_text, text_path
+from kgapp.texts import check_offsets, read_text, text_path, warm
 
 PILOT = config.all_graphs()["pilot-v3-01"]
 
@@ -73,6 +73,17 @@ def test_corpus_sources_and_their_texts():
     assert chronology[380:461] == ("1924\nEs nombrado ministro del Interior por el Presidente "
                                    "Arturo Alessandri Palma.")
     assert sources.get_source("No existe") is None
+
+
+def test_texts_are_read_once_and_can_be_read_ahead(tmp_path):
+    (tmp_path / "A. B. (1900-1950).txt").write_bytes(b"uno\r\ndos")
+    (tmp_path / "A. B. (1900-1950)_Chronology.txt").write_bytes(b"1900\ntres")
+    assert warm(tmp_path) == 2
+    (tmp_path / "A. B. (1900-1950).txt").unlink()                 # read ahead: the file is not opened again
+    assert read_text(tmp_path, "A. B. (1900-1950)") == "uno\ndos"  # line ends as the offsets count them
+    assert read_text(tmp_path, "A. B. (1900-1950)_Chronology") == "1900\ntres"
+    with pytest.raises(ValueError):
+        read_text(tmp_path, "../outside")
 
 
 def test_fold_ignores_accents_and_case():

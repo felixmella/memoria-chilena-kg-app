@@ -19,15 +19,25 @@ def text_path(text_root: Path, doc_id: str) -> Path:
     return path
 
 
-@lru_cache(maxsize=256)
-def _read(path: Path) -> str:
+@lru_cache(maxsize=8192)          # every text of the corpus (1,976 files, 5.7 MB) stays read
+def read_text(text_root: Path, doc_id: str) -> str:
     # newline=None: universal newlines, as the pipeline computed the offsets.
-    with open(path, encoding="utf-8", newline=None) as f:
+    with open(text_path(text_root, doc_id), encoding="utf-8", newline=None) as f:
         return f.read()
 
 
-def read_text(text_root: Path, doc_id: str) -> str:
-    return _read(text_path(text_root, doc_id))
+def warm(text_root: Path) -> int:
+    """Read every text of a root ahead of the first request, and say how many. Through a
+    container's mount a file costs milliseconds to find and read, and one part of a result
+    quotes a hundred texts."""
+    read = 0
+    for path in sorted(text_root.glob("*.txt")):
+        try:
+            read_text(text_root, path.name[:-len(".txt")])
+            read += 1
+        except (OSError, ValueError):
+            pass
+    return read
 
 
 def check_offsets(statements: list[dict], text_root: Path) -> list[str]:
