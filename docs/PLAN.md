@@ -1,13 +1,14 @@
 # Plan of the application
 
 Written 2026-11-27, after checking that the author's three views are feasible and building
-the first one with the app's layout; brought up to date on 2026-11-29, when view 2 was designed
-and built. `docs/BRIEF.md` stays the statement of requirements; this document records what was
-found, what is built, the author's decisions, and what comes next.
+the first one with the app's layout; brought up to date on 2026-11-29, when views 2 and 3 were
+designed and built, and on 2026-11-30, when the application was finished and its repository
+laid out for outside readers. `docs/BRIEF.md` stays the statement of requirements; this
+document records what was found, what was built, the author's decisions, and what remains.
 
 ## What was checked
 
-**The three views are feasible**, and the three are built (view 3 on 2026-11-30).
+**The three views are feasible**, and the three are built (views 2 and 3 on 2026-11-29).
 
 **View 1, Neo4j's own interface, works as asked, with five obstacles solved:**
 
@@ -77,7 +78,8 @@ browser ──► app server (FastAPI, kgapp/) ──► neo4j-corpus-final     
   where the graph matters) and the example queries.
 - **Fuentes**: the 991 stored minisites, filterable, and a reader that highlights a span given
   by offsets (`/fuentes/<stem>?parte=cronologia&desde=380&hasta=461`). This is where every
-  provenance link lands: the explorer's "Ver en el texto" now, view 3's when it is built. A
+  provenance link lands: the explorer's "Ver en el texto", and through it every citation of an
+  answer to a question. A
   minisite's page links to its graph in the explorer ("Ver su grafo").
 - **Explorar** (view 2, built 2026-11-29; `docs/EXPLORER.md` is its design and the account of
   how it is built): the statements that a set of filters selects (up to three entities, each
@@ -95,7 +97,7 @@ browser ──► app server (FastAPI, kgapp/) ──► neo4j-corpus-final     
   a statement's permanent link. It runs on both graphs, and the graph switch keeps the query.
   The server side is `kgapp/explorer.py` (read-only Cypher with one fixed `WHERE`), the
   drawing is the app's own SVG (`web/src/explorer/`): no graph library.
-- **Preguntar** (view 3, built 2026-11-30; `docs/QUESTIONS.md` is its design and the account of
+- **Preguntar** (view 3, built 2026-11-29; `docs/QUESTIONS.md` is its design and the account of
   how it is built): a question in Spanish, answered from the graph. A model reads what the
   question names; the server links the names to entities and shows a second call how each
   takes part (roles, predicates, company); that call writes the question as queries of the
@@ -135,7 +137,7 @@ The author approved these on 2026-11-28. Items 2, 3 and 4 are built (2026-11-29)
 3 as part of view 2 (`docs/EXPLORER.md`).
 
 1. **The source reader as a section of its own** (built, basic): it shows the corpus as stored,
-   which is also the archive the author wanted, and every statement will point into it.
+   which is also the archive the author wanted, and every statement points into it.
 2. **A permanent link per statement** (built: `/afirmacion/<id>?grafo=...`): it opens the
    statement selected in the graph of its minisite, with its sentence, its source and its
    roles. Citable from the report and shareable; it names its graph, since a statement is of
@@ -151,35 +153,39 @@ The author approved these on 2026-11-28. Items 2, 3 and 4 are built (2026-11-29)
    a public Cypher console is the part most exposed to abuse. The author wants Cypher easily
    accessible, so it stays open as it is; whether a public deployment needs more (a password,
    tighter limits) is an open question for when deployment is decided. The questions run on
-   a key with a small limit of its own (the author's decision, 2026-11-30), and the app keeps
-   one visitor from spending it. The downloads (21 and 22 MB for the graphs, 3 MB for the texts) cost bandwidth,
-   not computation: the server streams the snapshots from disk and builds the zip once, in
-   memory. On a small server a reverse proxy in front (Caddy or nginx, which HTTPS needs
-   anyway) can cache and rate-limit them; or the files can be published on Zenodo, which
-   gives them a DOI the report can cite, with the app linking there.
+   a key with a small limit of its own (the author's decision, 2026-11-29), and the app keeps
+   one visitor from spending it. The downloads (21 and 22 MB for the graphs, 3 MB for the
+   texts) cost bandwidth, not computation: the server streams the snapshots from disk and
+   builds the zip once, in memory. On a small server a reverse proxy in front (Caddy or nginx,
+   which HTTPS needs anyway) can cache and rate-limit them; or the files can be published on
+   Zenodo, which gives them a DOI the report can cite, with the app linking there. Behind a
+   proxy, the server must be told to trust the visitor's address the proxy forwards (uvicorn's
+   `FORWARDED_ALLOW_IPS`; it trusts only its own machine by default), or the limits per visitor
+   count every visitor as one. The app needs about 2.5 GB of memory at rest (each graph's Neo4j
+   about 1.1 GB, mostly the server's own reserved memory rather than the data).
 
-## Next
+## What remains
 
-Views 2 and 3 were each designed in a dedicated session, from the author's brief, and built
-once the author had read the design (view 2 on 2026-11-29, view 3 on 2026-11-30). What is
-left:
+The application is finished. Views 2 and 3 were each designed in a dedicated session, from the
+author's brief, and built once the author had read the design (both on 2026-11-29). What remains
+is outside it, or optional:
 
-1. **The competency questions, asked through view 3** on each graph, when the author has
-   written them: `python -m kgapp.asklog --export` gives the record. The view's section of
-   chapter 6 was written on 2026-11-30 at the author's request, briefly, with one figure, and
-   annex E's part on it the same day; the report's body ends on page 57 of its 60 (the
-   bibliography follows, on 58 to 60).
-2. **Deployment**, if decided: where, and which views are public.
-3. **The rest of chapter 6**: drafted on 2026-11-29 from the app as it then was, in four pages,
-   with annex E for the detail (`informe/consultas.tex`, `informe/anexoE.tex`; the figures by
-   `docs/explorer/shoot.py --set informe`). Its other pending note is the app's public address.
-4. **View 2, if wanted** (`docs/EXPLORER.md`, "Later"): the same sentence in the other graph;
-   the result as a table to copy or download; the Cypher behind a view.
+1. **The competency questions**, asked through view 3 on each graph, are part of the thesis's
+   evaluation, done in the pipeline's repository when the author has written them;
+   `python -m kgapp.asklog --export` gives the record of what was asked. The report presents
+   the application in its chapter 6 (drafted on 2026-11-29, its section on the questions
+   written that evening) and describes the three views in its annex E (its part on the
+   questions written on 2026-11-30).
+2. **Deployment**, if decided: where, and which views are public (item 5 above).
+3. **Extensions, if wanted** (the "Later" sections of `docs/EXPLORER.md` and
+   `docs/QUESTIONS.md`): the same sentence in the other graph; a result as a table to copy or
+   download; the Cypher behind a view; a follow-up question.
 
 ## Decided, and still open
 
-- **Graphs offered**: the two corpus graphs only, for now (2026-11-28). The pilot is offered
-  only in development (`KG_DEV=1`).
+- **Graphs offered**: the two corpus graphs (2026-11-28); any other graph of the catalogue is an
+  entry in `config/app.json`, a service in the compose file and an import. The pilot is
+  offered only in development (`KG_DEV=1`).
 - **Names**: settled (above).
 - **Look**: plain and institutional, a one-screen welcome, explanations on request (above).
 - **Views 2 and 3**: each designed in its own session from the author's brief, then built
@@ -194,7 +200,7 @@ left:
   inventory's description as a hint, the app's own SVG). Choices made while building, the
   author's to change, are listed at the end of that document: the order inside a year, roles
   and names shown whole, the search's ranking, and a link that names a graph selecting it.
-- **View 3** (2026-11-30, `docs/QUESTIONS.md`): the author read the design, found it simple and
+- **View 3** (2026-11-29, `docs/QUESTIONS.md`): the author read the design, found it simple and
   perhaps what works best here, and answered its ten choices: statements and not sentences
   for the writer; the models to be chosen by trying the open ones (done: DeepSeek V4.1 Flash
   reads and plans, GLM-5.3-Flash writes, thinking off); the layout left to the design; one

@@ -28,7 +28,7 @@ provenance down to the sentence, and the record of the decisions that integrated
 way to query and visualize it without knowing a query language. That second part is this
 project.
 
-## The pipeline (`../memoria_titulo/DEMO`, Python)
+## The pipeline ([memoria-chilena-kg](https://github.com/felixmella/memoria-chilena-kg), `DEMO/`, Python)
 
 1. **Corpus.** `corpus.py` collected the 991 minisites (2026-11-18): 5,617,803 characters
    (3.60 million of presentations, 2.02 million of chronologies), 17,533 chronology entries,
@@ -149,25 +149,22 @@ does not take part in it. Done (the report's chapter 7):
   (on eval-100 and on the whole corpus), and the extraction models against each other on
   eval-100.
 
-Still to do there: labelling a sample of statements against their sentences, the competency
-questions and the classification of discrepancies (its `docs/ROADMAP.md`, section 8.8).
+Still to do there on 2026-11-30: labelling a sample of statements against their sentences, the
+competency questions and the classification of discrepancies (its `docs/ROADMAP.md`, section
+8.8).
 
 The app is what the supervisor suggested for trying examples on the graphs, and it may be
 deployed online for people to try.
 
 ## The report
 
-`informe/` holds the thesis report: its working copy, not part of this repository and under
-no version control. It is in the umemoria class (FCFM). Chapters: 1 introducción, 2 estado del
-arte, 3 diseño (the author's, they hold), 4 extracción, 5 construcción (the frozen process; its
-development in annexes B and C), 6 consultas y visualización (this app: drafted on 2026-11-29
-in four pages, with annex E for the detail; its section on the questions in natural language
-was added on 2026-11-30, from view 3 as built, which makes five, and annex E's part on them
-the same day), 7 evaluación and 8 conclusión (drafted with the results of every run, the
-two corpus graphs included; the labelling, the competency questions and the discrepancies
-still to do). From the introduction to the conclusion it may not pass 60 pages, and stands at
-57 (the conclusion's last page; the bibliography follows, on 58 to 60). The calendar the author proposed: evaluation and chapters 6–7 from 2 to 8 December 2026,
-revision and conclusion from 9 to 15 December.
+The thesis report, in Spanish (LaTeX, the FCFM's umemoria class), is not part of this
+repository. Its chapters: 1 introducción, 2 estado del arte, 3 diseño, 4 extracción, 5
+construcción (the frozen process; its development in annexes B and C), 6 consultas y
+visualización (this application, in five pages, written from the app as built on 2026-11-29,
+with annex E for the detail of its three views, completed on 2026-11-30), 7 evaluación and 8
+conclusión (drafted with the results of every run, the two corpus graphs included; on
+2026-11-30 the labelling, the competency questions and the discrepancies were still to do).
 
 ## The application (this repository)
 
@@ -187,7 +184,7 @@ the two corpus graphs, named as the report names them: "grafo final" (corpus-fin
   its stored text; every view is a URL, and a statement has a permanent link;
 - Fuentes: the 991 stored minisites, and a reader that highlights a statement's sentence;
 - downloads of both graphs and the texts, under CC BY-SA 3.0;
-- Preguntar (view 3, designed on 2026-11-29 and built on 2026-11-30, `docs/QUESTIONS.md`): a
+- Preguntar (view 3, designed and built on 2026-11-29, `docs/QUESTIONS.md`): a
   question in Spanish, answered from the graph. A model turns it into queries of the explorer,
   choosing among the entities, roles and predicates the graph has; another writes the answer
   from the numbered statements they select, never from the sentences or from memory; the
@@ -196,9 +193,9 @@ the two corpus graphs, named as the report names them: "grafo final" (corpus-fin
   thesis's comparison: the final graph answers who appointed whom to what from one statement,
   and the triple graph cannot.
 
-Next: the competency questions asked through the view, when the author has written them; then
-deployment, if decided, and with it the app's
-public address in chapter 6.
+The application is finished. What remains is outside it: the competency questions, asked
+through view 3 as part of the thesis's evaluation, and deployment, if it is decided
+(`docs/PLAN.md`, "What remains").
 
 ## Glossary (the report's terms)
 

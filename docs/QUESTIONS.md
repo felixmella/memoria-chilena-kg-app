@@ -2,7 +2,7 @@
 
 Designed on 2026-11-29, in the session the author set aside for it, from the brief given that
 day; the author read the design, answered its ten choices and asked for it to be built, and it
-was built on 2026-11-30: `http://localhost:8080/preguntar`. This document says what the view is
+was built that evening: `http://localhost:8080/preguntar`. This document says what the view is
 and why, what was measured on the way (a prototype, then a comparison of models, then the built
 view), what was tried and set aside, the author's decisions, and where each part lives in the
 code.
@@ -280,7 +280,7 @@ los cargos». The roles the plan asks for do not exist there, and the widening a
 
 That session spent USD 0.060 on 408 calls (`prototype/ledger.jsonl`).
 
-## Which model for which step (2026-11-30)
+## Which model for which step (2026-11-29)
 
 The author's doubt: a design made with one model fits that model, and DeepSeek V4.1 Flash is not
 the best there is. So each step was given to several open models of DeepInfra, the other two
@@ -499,16 +499,17 @@ through the built pipeline, about USD 0.02.
 
 - **A mirror of the log to Langfuse.** `prototype/trace.py` sent one run as OpenTelemetry over
   HTTP with the keys of `.env`, and Langfuse accepted it (its older ingestion endpoint answers
-  410; how the fields show there was not looked at). The app's log is its own file. `.env`
-  names the address `LANGFUSE_BASE_URL`, `.env.example` said `LANGFUSE_HOST`.
+  410; how the fields show there was not looked at). The app's log is its own file.
+  `.env.example` names Langfuse's address `LANGFUSE_BASE_URL`.
 - **The evaluation**: the competency questions asked through this view on each graph, which
-  the log's export records. The view's section of the report's chapter 6 was written on
-  2026-11-30 at the author's request, briefly, and annex E's part on it the same day (the
-  steps, the page, the choice of models, what was measured, the limits).
+  the log's export records; it is part of the thesis's evaluation. The view's section of the
+  report's chapter 6 was written that evening at the author's request, briefly, and annex E's
+  part on it on 2026-11-30 (the steps, the page, the choice of models, what was measured, the
+  limits).
 - The runs of the design session's intermediate passes (`prototype/runs/pass*`) are not in the
   repository: its final pass and the triples' are.
 
-## The author's decisions (2026-11-30)
+## The author's decisions (2026-11-29)
 
 The design listed ten choices. The answers:
 

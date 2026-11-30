@@ -1,26 +1,32 @@
 # The data contract
 
 What the application reads, exactly as the pipeline writes it. Everything in `data/` was
-copied from `../memoria_titulo/DEMO/data/` on 2026-11-24 (`validation-final-60` on
-2026-11-25; the evaluation's graphs and the two final graphs, with their runs, on
-2026-11-27) and checked byte for byte. It is
-input: the app never edits it. The pipeline's own reader and writer of the snapshot format is
-`docs/reference/pipeline-code/snapshot.py`; the extraction contract is
-`docs/reference/pipeline-code/docgraph.py`.
+copied from the pipeline's repository
+([memoria-chilena-kg](https://github.com/felixmella/memoria-chilena-kg), `DEMO/data/`) on
+2026-11-24 (`validation-final-60` on 2026-11-25; the evaluation's graphs and the two final
+graphs on 2026-11-27) and checked byte for byte. It is input: the app never edits it. The
+pipeline's own reader and writer of the snapshot format is `DEMO/snapshot.py` there, and the
+extraction contract is `DEMO/extraction/docgraph.py`; `docs/reference/pipeline-code/` holds
+copies of both. The data is under CC BY-SA 3.0, as its source (`data/LICENSE.md`).
 
 ## Layout
 
 ```
 data/
   graphs.json            catalogue of the graphs: name, file, text root, versions, counts, costs
-  snapshots/*.json.gz    the graphs without vectors (committed)
-  snapshots/full/        the same graphs with their vectors (gitignored, local only)
+  snapshots/*.json.gz    the graphs without vectors
   corpus/text/           the 991 minisites as text: <stem>.txt and <stem>_Chronology.txt
   corpus/manifest.json   per minisite: id, title, URL, files, sizes, epigraph, site notes
   corpus/links.json      the editors' links, with their spans in the texts
   input/                 the hand-collected pilot and development texts (pilot-v3-01 reads these)
-  runs/<run>/*.json      the extraction outputs behind the graphs, one file per minisite
+  LICENSE.md             the data's licence (CC BY-SA 3.0)
 ```
+
+Two kinds of the pipeline's files are not in this repository, and the application does not
+need them: the snapshots with their vectors (the two final ones are attached to the pipeline's
+release `corpus-final`; a local copy goes in `data/snapshots/full/`, ignored by git), and the
+extraction outputs behind the graphs, one file per minisite (`DEMO/data/output/` there; a local
+copy goes in `data/runs/`). Both are described below.
 
 ## Graph snapshots (`format: 1`)
 

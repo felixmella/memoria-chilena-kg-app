@@ -38,7 +38,7 @@ session for each of views 2 and 3 before it is built) are in `docs/PLAN.md`.
 - **Any graph.** Every graph in `data/graphs.json` works in every view (document graphs and
   triples share the schema). The final graphs (`corpus-final`, `corpus-final-triples`) and
   the evaluation's (`eval100-*`) are catalogued; a graph added later must need an import, not
-  code. The app offers the two corpus graphs for now (the author's decision, 2026-11-28); any
+  code. The app offers the two corpus graphs (the author's decision, 2026-11-28); any
   other is an entry in `config/app.json`, a service in the compose file and an import.
 - **Read-only.** Nothing in the app writes to a graph.
 - **Spanish UI**, accent-insensitive search, dates as the texts give them.
@@ -113,7 +113,7 @@ extend.
 
 ### 3. Questions in natural language
 
-Designed on 2026-11-29 and built on 2026-11-30 (`docs/QUESTIONS.md`): that document says how the
+Designed and built on 2026-11-29 (`docs/QUESTIONS.md`): that document says how the
 view answers the outline below, which was written before it. What changed: the model does more
 than name what the question refers to (a second call writes the question as queries of the
 explorer, from the roles and predicates the graph shows it); a description is resolved by the
@@ -173,11 +173,10 @@ per visitor (the author's decision: a demonstration key carries its own limit).
    the entity's card, the statement's detail with the highlighted sentence, the graph drawing
    with roles, the comparison. Done (2026-11-29, `docs/EXPLORER.md`).
 4. Questions in natural language, likewise designed first in its own session. Done
-   (2026-11-30, `docs/QUESTIONS.md`).
-5. Chapter 6 of the report (`informe/consultas.tex`), written from the app as built. Drafted
-   on 2026-11-29 at the author's request, with annex E for the detail; its section on the
-   questions was added on 2026-11-30, from view 3 as built, and annex E's part on them the
-   same day.
+   (2026-11-29, `docs/QUESTIONS.md`).
+5. Chapter 6 of the report, written from the app as built. Drafted on 2026-11-29 at the
+   author's request, with annex E for the detail; its section on the questions was added that
+   evening, from view 3 as built, and annex E's part on them on 2026-11-30.
 
 ## Done means
 
@@ -198,4 +197,4 @@ per visitor (the author's decision: a demonstration key carries its own limit).
   (2026-11-28).
 - Deployment: whether and where is still open; the Cypher view stays openly accessible
   unless deployment shows it cannot be; if the questions are public, they run on a key limited
-  to a small amount, and the app only keeps a visitor from spending it (2026-11-30).
+  to a small amount, and the app only keeps a visitor from spending it (2026-11-29).
