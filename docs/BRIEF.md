@@ -176,7 +176,8 @@ per visitor (the author's decision: a demonstration key carries its own limit).
    (2026-11-30, `docs/QUESTIONS.md`).
 5. Chapter 6 of the report (`informe/consultas.tex`), written from the app as built. Drafted
    on 2026-11-29 at the author's request, with annex E for the detail; its section on the
-   questions was added on 2026-11-30, from view 3 as built.
+   questions was added on 2026-11-30, from view 3 as built, and annex E's part on them the
+   same day.
 
 ## Done means
 

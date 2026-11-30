@@ -503,7 +503,8 @@ through the built pipeline, about USD 0.02.
   names the address `LANGFUSE_BASE_URL`, `.env.example` said `LANGFUSE_HOST`.
 - **The evaluation**: the competency questions asked through this view on each graph, which
   the log's export records. The view's section of the report's chapter 6 was written on
-  2026-11-30 at the author's request, briefly; annex E has no part on the questions.
+  2026-11-30 at the author's request, briefly, and annex E's part on it the same day (the
+  steps, the page, the choice of models, what was measured, the limits).
 - The runs of the design session's intermediate passes (`prototype/runs/pass*`) are not in the
   repository: its final pass and the triples' are.
 

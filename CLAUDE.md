@@ -138,21 +138,30 @@ gitignored `.env`; `.env.example` lists the names.
   it in detail: both drafted on 2026-11-29, at the author's request, from the app as built.
   The chapter was held to four pages on purpose, with the detail in the annex. On 2026-11-30,
   at the author's request, its section on the questions in natural language was written from
-  view 3 as built, briefly (the chapter is five pages now; annex E still describes only the
-  first two views), with one figure, `app-pregunta.png`, taken by `docs/questions/shoot.py
-  01-un-hecho-con-roles --scale 2 --width 1500 --height 560`; the introduction's draft note
-  and the conclusion's future work were brought in line, and the files touched are backed up
-  in `informe/respaldo-2026-11-30/`. The app's public address is still `\pendiente`. On
+  view 3 as built, briefly (the chapter is five pages now), with one figure, `app-pregunta.png`,
+  taken by `docs/questions/shoot.py 01-un-hecho-con-roles --scale 2 --width 1500 --height
+  560`; the introduction's draft note and the conclusion's future work were brought in line,
+  and the files touched are backed up in `informe/respaldo-2026-11-30/`. Later, at the
+  author's request, annex E got its section on the questions (the steps, the page, the choice
+  of models, what was measured, the limits), with two figures, `app-pregunta-como.png` and
+  `app-pregunta-tripletas.png` (`docs/questions/shoot.py 07-dos-pasos-y-como-se-respondio
+  02-el-mismo-en-tripletas --scale 2 --width 1500 --height 800`); its architecture, tests
+  (191) and reproduction were brought up to date, and chapter 6 refers to it. Those files
+  before the edit are in `informe/respaldo-2026-11-30b/`. The app's public address is still
+  `\pendiente`. On
   2026-11-29
   also: a sentence on the app in the abstract, the introduction and the conclusion, and in
   the evaluation chapter the labelling no longer said to happen in the app (it is done with
   sheets in the pipeline's repository). Its figures are `informe/imagenes/app-*.png`, taken
   from the running app by `docs/explorer/shoot.py --set informe --out informe/imagenes
   --scale 2`.
-- From the introduction to the conclusion the report may not pass 60 pages. It ends on page
-  59 (56 before the section on the questions), which leaves one for the evaluation's pending
-  results: they will need room made elsewhere. Read the last page of the conclusion off the PDF: the table of contents lists the
-  bibliography by its last page.
+- From the introduction to the conclusion the report may not pass 60 pages. The conclusion
+  ends on page 57 (checked on 2026-11-30; earlier notes said 59), and the bibliography takes
+  58 to 60. That leaves three pages for the evaluation's pending results if the bibliography
+  is outside the limit, as the rule reads; whether it is, is worth confirming. Read the last
+  page of the conclusion off the PDF, by the number printed at its foot (the PDF's own page
+  index is offset by the front matter): the table of contents lists the bibliography by its
+  last page.
 - Compile from `informe/` with `latexmk -pdf main.tex` (MiKTeX is installed; `pdftoppm` and
   `pdftotext` are there to look at pages). `\pendiente{...}` (red in the PDF) marks what is
   still missing; the final version leaves none.

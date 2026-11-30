@@ -166,8 +166,9 @@ left:
 
 1. **The competency questions, asked through view 3** on each graph, when the author has
    written them: `python -m kgapp.asklog --export` gives the record. The view's section of
-   chapter 6 was written on 2026-11-30 at the author's request, briefly, with one figure; the
-   report now ends on page 59 of its 60. Annex E has no part on the questions yet.
+   chapter 6 was written on 2026-11-30 at the author's request, briefly, with one figure, and
+   annex E's part on it the same day; the report's body ends on page 57 of its 60 (the
+   bibliography follows, on 58 to 60).
 2. **Deployment**, if decided: where, and which views are public.
 3. **The rest of chapter 6**: drafted on 2026-11-29 from the app as it then was, in four pages,
    with annex E for the detail (`informe/consultas.tex`, `informe/anexoE.tex`; the figures by
