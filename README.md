@@ -18,7 +18,8 @@ statements, each citation a click from its sentence (`docs/QUESTIONS.md`).
 
 ## Run it
 
-Needs Docker, Python 3.13 and Node 24.
+Needs Docker and Python 3.13; Node 24 only to work on the frontend (the app's image builds it).
+On Windows:
 
 ```bash
 python -m venv .venv
@@ -29,11 +30,43 @@ docker compose up -d                             # the app: http://localhost:808
 
 The importer loads each graph's snapshot into its own Neo4j container, checks every
 statement's offsets against the stored text, and leaves the container serving it read-only.
-The imported data stays in Docker volumes: later, `docker compose up -d` is enough.
+The imported data stays in Docker volumes: later, with Docker running, `docker compose up -d`
+starts the app and `docker compose stop` stops it. `docker compose down -v` deletes the
+imported graphs (`-v` removes the volumes), and the importer must run again. After a change to
+the code: `docker compose build app`, then `docker compose up -d --no-deps app`.
 
 The questions call open-weight models on DeepInfra: copy `.env.example` to `.env` and put the
 key there (the compose file gives it to the app). Without a key the view still shows the
 example answers kept in `config/ask_examples/`. A question costs about USD 0.0003.
+
+### On a Mac
+
+The same, with the Mac's paths. Checked on 2026-11-30 for Apple Silicon: every image it uses
+has an arm64 build, and the app's image builds and runs as arm64 (built under emulation on
+Windows; Neo4j itself was not run on a Mac). The browser checks run in Edge, so Chrome or Edge
+is the safer browser; Safari has not been tried.
+
+1. Install Docker Desktop and start it. In Settings → Resources, give it at least 4 GB of
+   memory: each graph's Neo4j takes about 1.1 GB.
+2. Install Python 3.13 (python.org, or `brew install python@3.13`): the system's `python3` is
+   too old.
+3. The repository is private for now: sign in to GitHub first (`brew install gh`, then
+   `gh auth login`).
+
+```bash
+gh repo clone felixmella/memoria-chilena-kg-app
+cd memoria-chilena-kg-app
+python3.13 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt   # requirements-dev.txt to run the tests
+docker pull neo4j:5.26.30-community      # ~1 GB; the importer would otherwise pull it silently
+.venv/bin/python -m kgapp.importer --all  # both graphs, about a minute each
+docker compose up -d                     # builds the app the first time (a few minutes)
+open http://localhost:8080
+```
+
+The first run downloads 1 to 2 GB and takes 3 to 4 GB of disk; after it, only the questions
+need the network. For the questions, `cp .env.example .env`, put the key in it, and run
+`docker compose up -d` again.
 
 ## Develop
 
