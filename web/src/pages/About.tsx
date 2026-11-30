@@ -1,6 +1,6 @@
 // Everything the welcome page leaves out, for whoever wants it, in the report's words: its
-// structure (informe/diseno.tex, "Estructura de la extracción" and "Modelo del grafo") and its
-// comparison of the two corpus graphs (informe/evaluacion.tex, "El corpus completo").
+// structure (chapter 3, "Estructura de la extracción" and "Modelo del grafo") and its
+// comparison of the two corpus graphs (chapter 7, "El corpus completo").
 
 import { useEffect, useState } from 'react'
 import { useLocation } from 'react-router'

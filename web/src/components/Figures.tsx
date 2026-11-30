@@ -1,4 +1,4 @@
-// Drawings in the style of the report's figures (informe/diseno.tex, extraccion.tex): a
+// Drawings in the style of the thesis report's figures (chapters 3 and 4): a
 // statement is a grey box with its predicate and time, entities are rounded boxes, and each
 // edge carries the participant's role. The example is one sentence of Pedro Aguirre Cerda's
 // chronology as the graphs hold it: corpus-final s_f5f78d8c7897; corpus-final-triples
