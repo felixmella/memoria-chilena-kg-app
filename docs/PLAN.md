@@ -216,7 +216,9 @@ is outside it, or optional:
   editor, the database overview and the history (above); the leads of the explorer and of the
   questions in one sentence; under the questions' examples, only that the questions are kept,
   with the link to how one is answered; and each example query described for the graph shown,
-  instead of a note that its figures were the final graph's.
+  instead of a note that its figures were the final graph's. Last, the explorer's timeline got
+  one axis for results that spread alike (both graphs open on 1500), with what lies far
+  beyond it as a bar of its own instead of inside its first or last bar (`docs/EXPLORER.md`).
 - **Views 2 and 3**: each designed in its own session from the author's brief, then built
   (2026-11-29).
 - **View 2** (2026-11-29, `docs/EXPLORER.md`): the author read the design, found the

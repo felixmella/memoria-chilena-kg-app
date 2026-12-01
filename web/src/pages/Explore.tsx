@@ -229,7 +229,8 @@ export default function Explore() {
             <h2>O elija un período</h2>
             <Histogram data={all.histogram} from={null} to={null} onPeriod={(from, to) => change({ from, to })} />
             <p className="muted small">
-              Las {fmt(all.total)} afirmaciones del grafo en el tiempo. Arrastre sobre el gráfico para elegir un período.
+              Las {fmt((all.total ?? 0) - (all.undated ?? 0))} afirmaciones con fecha del grafo, en el tiempo. Arrastre sobre el
+              gráfico para elegir un período.
             </p>
           </>
         )}

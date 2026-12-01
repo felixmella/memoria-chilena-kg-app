@@ -421,13 +421,13 @@ pre.cypher {
 .ex-hist svg { display: block; width: 100%; height: 74px; margin-top: 4px; cursor: crosshair; user-select: none; touch-action: none; }
 .ex-hist .bar { fill: var(--blue-mid); }
 .ex-hist .bar.in { fill: var(--blue); }
-.ex-hist .axis { stroke: var(--line-2); }
+.ex-hist .axis { stroke: var(--line-2); fill: none; }
 .ex-hist .period { fill: var(--blue); fill-opacity: 0.08; stroke: var(--blue); stroke-opacity: 0.5; }
 .ex-hist .hover { fill: var(--ink); fill-opacity: 0.06; pointer-events: none; }
 .ex-hist-ticks { position: relative; height: 0; top: -19px; pointer-events: none; }
 .ex-hist-ticks span { position: absolute; transform: translateX(-50%); font-size: 10.5px; color: var(--ink-3); font-variant-numeric: tabular-nums; }
-.ex-hist-ticks span:first-child { transform: none; }
-.ex-hist-ticks span:last-child { transform: translateX(-100%); }
+.ex-hist-ticks span.start { transform: none; }
+.ex-hist-ticks span.end { transform: translateX(-100%); }
 .ex-tip { position: fixed; z-index: 50; pointer-events: none; background: var(--ink); color: #fff; font-size: 0.78rem; padding: 4px 8px; border-radius: 3px; white-space: nowrap; }
 .ex-start .ex-hist svg { height: 64px; }
 .ex-banner { margin: 10px 24px 0; }

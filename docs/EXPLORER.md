@@ -106,7 +106,16 @@ the specific to the wide; the statements with no time come last.
 - **Without a period**, every dated statement in order (a century sits at its first year,
   marked `s. XIX`), then "Sin fecha", unless "Incluir afirmaciones sin fecha" is unticked
   (`sinfecha=no`).
-- **The histogram** counts each statement in the year it sits in.
+- **The histogram** counts each statement in the year it sits in. Its axis is the bulk of the
+  statements, on round years: from the year by which 1% of them have passed to the year by
+  which 99% have, widened to the first or the last year when what lies beyond is within a
+  quarter of its span, and to the chosen period; it starts on the year of a label, so that
+  results that spread alike share it (both corpus graphs open on 1500). A longer tail
+  (centuries with a few statements each, most dated by their century) is a bar of its own past
+  a break in the axis, "antes" or "después", and selecting it sets an open period ("hasta
+  1499"). Since 2026-12-01: until then the axis began where each graph's statements thicken
+  (1530 on one, 1525 on the other), and its first and last bars also counted the years beyond
+  it, which they did not show.
 
 ![A period and its wider spans](explorer/sketches/12-periodo-y-mas-amplios.png)
 
