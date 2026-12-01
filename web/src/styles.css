@@ -134,15 +134,23 @@ code { font-family: var(--mono); font-size: 0.86em; background: var(--bg-2); pad
 .welcome { text-align: center; max-width: 700px; margin: 0 auto; }
 .welcome h1 { font-size: 2.3rem; font-weight: 400; letter-spacing: -0.015em; margin-bottom: 18px; text-wrap: balance; }
 .welcome p { font-size: 1.1rem; line-height: 1.65; color: var(--ink-2); max-width: 56ch; margin: 0 auto; text-wrap: pretty; }
-.offer { list-style: none; margin: 56px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
-.offer-item {
-  display: flex; flex-direction: column; gap: 6px; height: 100%;
-  padding: 20px 20px 18px; border-radius: 4px; background: var(--bg-2); color: var(--ink);
+.offer {
+  list-style: none; margin: 52px auto 0; padding: 0; max-width: 960px;
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px;
 }
-.offer-item:hover { background: var(--blue-soft); text-decoration: none; }
-.offer-name { font-size: 1.05rem; font-weight: 500; color: var(--blue); }
-.offer-text { font-size: 0.92rem; line-height: 1.5; color: var(--ink-2); }
-.offer-soon { margin-top: auto; padding-top: 6px; font-size: 0.8rem; color: var(--ink-3); }
+.offer-item {
+  display: flex; flex-direction: column; align-items: center; gap: 4px; height: 100%; text-align: center;
+  padding: 24px 16px 22px; border-radius: 6px; color: var(--ink);
+}
+.offer-item:hover { background: var(--bg-2); text-decoration: none; }
+.offer-icon {
+  width: 68px; height: 68px; padding: 16px; margin-bottom: 10px; border-radius: 50%; background: var(--blue-soft);
+  fill: none; stroke: var(--blue); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round;
+  transition: background 0.15s;
+}
+.offer-item:hover .offer-icon { background: #d6e4f4; }
+.offer-name { font-size: 1.15rem; font-weight: 500; color: var(--blue); }
+.offer-text { font-size: 0.9rem; line-height: 1.45; color: var(--ink-3); max-width: 24ch; text-wrap: balance; }
 .more { text-align: center; margin: 44px 0 0; }
 .more a {
   display: inline-flex; align-items: center; gap: 10px;
@@ -557,7 +565,8 @@ pre.cypher {
   .nav a { padding: 10px 8px; font-size: 0.9rem; }
   .home { padding: 36px 16px 48px; }
   .welcome h1 { font-size: 1.8rem; }
-  .offer { grid-template-columns: 1fr; margin-top: 36px; }
+  .offer { margin-top: 32px; gap: 4px; }
+  .offer-item { padding: 18px 8px 16px; }
   .source-list { columns: 1; }
   .cypher-view { grid-template-columns: 0 12px minmax(0, 1fr); }
   .cypher-view .cypher-panel { visibility: hidden; }
