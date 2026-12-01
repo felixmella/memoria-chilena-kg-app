@@ -99,13 +99,16 @@ export function useGraph(): GraphContextValue {
   return ctx
 }
 
-/** A path with the selected graph carried along, unless it is the default one. */
+/** A path with the selected graph carried along, unless it is the default one. The graph goes
+    before a section's #name (/acerca?grafo=…#tripletas), or it would be part of the name. */
 export function useGraphPath() {
   const { graph, defaultName } = useGraph()
   return (path: string) => {
     if (!graph || graph.name === defaultName) return path
-    const sep = path.includes('?') ? '&' : '?'
-    return `${path}${sep}grafo=${encodeURIComponent(graph.name)}`
+    const at = path.indexOf('#')
+    const [base, hash] = at < 0 ? [path, ''] : [path.slice(0, at), path.slice(at)]
+    const sep = base.includes('?') ? '&' : '?'
+    return `${base}${sep}grafo=${encodeURIComponent(graph.name)}${hash}`
   }
 }
 
