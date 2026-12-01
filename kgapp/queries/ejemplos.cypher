@@ -3,11 +3,14 @@
 // Adaptadas de docs/reference/showcase.cypher, la colección del pipeline, y comprobadas el
 // 2026-11-27 sobre corpus-final y corpus-final-triples: todas corren en menos de un
 // segundo. Las cifras de los comentarios son las de corpus-final (el grafo de
-// afirmaciones). #15 y #25 a #27 usan APOC, solo para nodos y relaciones virtuales: no
-// escriben nada.
+// afirmaciones). Donde una consulta da otra cosa en corpus-final-triples, una línea que
+// empieza con «Tripletas:» empieza su descripción en ese grafo, con sus cifras (medidas el
+// 2026-12-01), y la vista muestra la del grafo elegido. #15 y #25 a #27 usan APOC, solo
+// para nodos y relaciones virtuales: no escriben nada.
 //
 // Formato: '// ## Sección', luego por consulta '// === N. Título  [grafo|tabla; APOC]',
-// su descripción en comentarios, y la consulta.
+// su descripción en comentarios, y la consulta. 'destacada' entre los corchetes la muestra
+// primero en la vista: las que mejor dibujan el grafo (elegidas el 2026-12-01).
 
 
 // ## Recorrido: de una oración al corpus completo, y de vuelta
@@ -22,38 +25,52 @@ MATCH (n)
 RETURN labels(n)[0] AS etiqueta, count(*) AS nodos
 ORDER BY nodos DESC
 
-// === 3. Un hecho es un nodo, con cuantos participantes tenga  [grafo]
+// === 3. Un hecho es un nodo, con cuantos participantes tenga  [grafo; destacada]
 // «El Presidente Salvador Allende nombra al general Augusto Pinochet como comandante en
 // jefe del Ejército»: dos minisitios lo afirman, y cada oración es un nodo Statement con
 // quién nombra, a quién, para qué cargo y, en una de ellas, en reemplazo de quién. Haga
 // clic en una afirmación para leer su oración. Pinochet se busca por un alias, porque los
 // textos lo nombran de distintas maneras.
+// Tripletas: En este grafo no. Las dos oraciones que lo afirman quedaron repartidas en
+// tripletas de dos participantes: «nombrar» (Allende, Pinochet), «ser nombrado» (Pinochet,
+// el cargo) y, en una, «reemplazar a» (Pinochet, Carlos Prats). La consulta encuentra solo
+// las de Allende y Pinochet: ninguna une el cargo con quien nombra. Haga clic en una
+// afirmación para leer su oración.
 MATCH (pinochet:Entity {type: 'PERSON'}) WHERE 'Augusto Pinochet' IN pinochet.aliases
 MATCH (:Entity {canonical_name: 'Salvador Allende Gossens'})<-[:ARG {role: 'sujeto'}]-(st:Statement)
       -[:ARG {role: 'objeto'}]->(pinochet)
 MATCH p = (st)-[:ARG|HAS_PREDICATE|FROM]->()
 RETURN p
 
-// === 4. Una vida armada desde 43 minisitios  [tabla]
+// === 4. Una vida armada desde decenas de minisitios  [tabla]
 // 125 afirmaciones sobre Pedro Aguirre Cerda, leídas en 43 minisitios distintos (el suyo,
 // el de Gabriela Mistral, el del Frente Popular…), con el rol que cumple en cada una.
+// Tripletas: 154 tripletas sobre Pedro Aguirre Cerda, leídas en 45 minisitios distintos,
+// con el rol que cumple en cada una: sujeto u objeto, los dos únicos de este grafo.
 MATCH (e:Entity {canonical_name: 'Pedro Aguirre Cerda'})<-[a:ARG]-(st:Statement)-[:FROM]->(s:Source)
 RETURN st.time_value AS fecha, a.role AS rol, st.compact AS `afirmación`, s.title AS minisitio
 ORDER BY st.time_start
 
-// === 5. La misma vida, como grafo  [grafo]
+// === 5. La misma vida, como grafo  [grafo; destacada]
 // Sus primeras 40 afirmaciones con fecha, cada una con todos sus participantes.
+// Tripletas: Sus primeras 40 tripletas con fecha, cada una con dos participantes a lo más:
+// un hecho que en el grafo final reúne a varios aquí queda repartido en varias tripletas.
 MATCH (:Entity {canonical_name: 'Pedro Aguirre Cerda'})<-[:ARG]-(st:Statement)
 WHERE st.time_start IS NOT NULL
 WITH st ORDER BY st.time_start LIMIT 40
 MATCH p = (st)-[:ARG]->(:Entity)
 RETURN p
 
-// === 6. Dos personas: todo lo que el corpus dice de ambas  [grafo]
+// === 6. Dos personas: todo lo que el corpus dice de ambas  [grafo; destacada]
 // Ocho afirmaciones: él la nombra profesora y directora del Liceo de Punta Arenas (1918);
 // Luis Orrego Luco la nombra directora en Los Andes, a pedido de él (1919: cuatro
 // participantes en un solo hecho); ella le escribe (1926); él promueve su Premio Nobel y la
 // designa enviada extraordinaria ante América Central (1939).
+// Tripletas: Seis tripletas: él la nombra (1918) y la designa (1939), sin decir para qué
+// cargo; ella le escribe (1926); él muestra interés en respaldar su candidatura (1930/1939)
+// y promueve que se le otorgue un premio (1939: el Premio Nobel quedó dentro del predicado,
+// escrito «e20»); y una amistad, sin fecha. El nombramiento de 1919, de Luis Orrego Luco a
+// pedido de él, no aparece: quedó en dos tripletas, y ninguna los reúne a ambos.
 MATCH (:Entity {canonical_name: 'Gabriela Mistral', type: 'PERSON'})<-[:ARG]-(st:Statement)
       -[:ARG]->(:Entity {canonical_name: 'Pedro Aguirre Cerda'})
 MATCH p = (st)-[:ARG|FROM]->()
@@ -66,9 +83,12 @@ MATCH (st)-[:FROM]->(s:Source)
 RETURN st.time_value AS fecha, st.compact AS `afirmación`, st.sentence AS `oración`, s.title AS minisitio
 ORDER BY st.time_start
 
-// === 7. De Diego Portales a Víctor Jara, solo por personas  [grafo]
+// === 7. De Diego Portales a Víctor Jara, solo por personas  [grafo; destacada]
 // Cada salto es una afirmación; el camino cruza minisitios que ningún editor enlazó. Otros
-// pares: 'Bernardo O´Higgins' y 'Violeta Parra', 'Pedro de Valdivia' y 'Gabriela Mistral'.
+// pares: "Bernardo O'Higgins" y "Violeta Parra", "Pedro de Valdivia" y "Gabriela Mistral".
+// Tripletas: Cada salto es una tripleta; el camino es otro que en el grafo final, y también
+// cruza minisitios que ningún editor enlazó. Otros pares: "O'Higgins" (así se llama aquí) y
+// "Violeta Parra", "Pedro de Valdivia" y "Gabriela Mistral".
 MATCH (a:Entity {canonical_name: 'Diego Portales', type: 'PERSON'}),
       (b:Entity {canonical_name: 'Víctor Jara', type: 'PERSON'})
 MATCH p = shortestPath((a)-[:ARG*..12]-(b))
@@ -79,6 +99,10 @@ RETURN p
 // De 625 nombramientos de una persona, 153 dicen quién la nombró (los de esta tabla), y
 // 138 de ellos también para qué cargo. En el grafo de tripletas ninguno puede decir las
 // tres cosas a la vez: pruébelo cambiando de grafo arriba.
+// Tripletas: En este grafo una tripleta no puede decir las tres cosas: la consulta
+// encuentra 71 nombramientos con quién nombra, todos del predicado «designar», y ninguno
+// con el cargo, que queda en otra tripleta («ser nombrado»: la persona y el cargo), sin
+// quien nombra.
 MATCH (st:Statement)-[:HAS_PREDICATE]->(p:Predicate) WHERE p.label IN ['nombrar', 'designar']
 MATCH (st)-[:ARG {role: 'objeto'}]->(nombrado:Entity {type: 'PERSON'})
 MATCH (st)-[:ARG {role: 'sujeto'}]->(quien:Entity)
@@ -93,6 +117,10 @@ ORDER BY st.time_start
 // El lugar de estudio es el argumento «en» (o «de») de la afirmación, no un predicado
 // "estudió_en". En el grafo de tripletas no hay roles de preposición y la consulta no
 // devuelve nada.
+// Tripletas: En este grafo no hay roles de preposición, y la consulta no devuelve nada: el
+// Instituto Nacional es el objeto de predicados que llevan la preposición, como «estudiar
+// en», «ingresar a», «egresar de» o «ser alumno de». Con el rol 'objeto' y esos predicados
+// aparecen 59 personas.
 MATCH (st:Statement)-[r:ARG]->(:Entity {canonical_name: 'Instituto Nacional'})
 WHERE r.role IN ['en', 'de']
 MATCH (st)-[:HAS_PREDICATE]->(p:Predicate)
@@ -103,7 +131,9 @@ RETURN quien.canonical_name AS persona, st.predicate AS predicado, st.time_value
 ORDER BY st.time_start
 
 // === 10. Los presidentes de Chile, leídos del corpus  [tabla]
-// Ningún minisitio los enumera: cada fila reúne afirmaciones de varios textos.
+// Ningún minisitio los enumera: la lista se arma con afirmaciones de distintos textos, y la
+// columna textos dice de cuántos sale cada fila. Domingo Faustino Sarmiento (1868) lo fue
+// de Argentina: «presidente de la República» no dice de cuál.
 MATCH (st:Statement)
 WHERE st.predicate IN ['asumir', 'asumir como', 'ser elegido', 'elegir', 'convertirse en']
 MATCH (st)-[:ARG {role: CASE WHEN st.predicate = 'elegir' THEN 'objeto' ELSE 'sujeto' END}]->(quien:Entity {type: 'PERSON'})
@@ -124,6 +154,11 @@ ORDER BY `año`
 // desacuerdos reales del sitio (Pedro Lemebel nace en 1952 según su minisitio y en 1955
 // según «Cronistas del siglo XX»), otros homónimos unidos por el nombre, unos pocos errores
 // de extracción. Cada fila lleva de vuelta a sus oraciones (#12).
+// Tripletas: En este grafo el nacimiento y la mayoría de las muertes llevan la preposición
+// en el predicado («nacer en», «morir en»), y la consulta, que busca «nacer», «morir» y
+// «fundar», solo encuentra 18 hechos, muertes y fundaciones. Con 'nacer en' y 'morir en' en
+// la lista aparecen 31, entre ellos el nacimiento de Pedro Lemebel: 1952 según su minisitio,
+// 1955 según «Cronistas del siglo XX». Cada fila lleva de vuelta a sus oraciones (#12).
 MATCH (st:Statement)-[:HAS_PREDICATE]->(p:Predicate)
 WHERE p.label IN ['nacer', 'morir', 'fundar'] AND st.time_precision IN ['year', 'month', 'day']
 MATCH (st)-[:ARG {role: CASE p.label WHEN 'fundar' THEN 'objeto' ELSE 'sujeto' END}]->(e:Entity)
@@ -134,6 +169,8 @@ RETURN hecho, e.canonical_name AS entidad, e.type AS tipo, `años`, size(textos)
 ORDER BY textos DESC
 
 // === 12. … de vuelta a las oraciones: el nacimiento de Pedro Lemebel  [tabla]
+// Tripletas: En este grafo el predicado canónico es «nacer en», y la consulta, que busca
+// «nacer», no devuelve nada: con 'nacer en' encuentra las mismas tres oraciones.
 MATCH (:Predicate {label: 'nacer'})<-[:HAS_PREDICATE]-(st:Statement)
       -[:ARG {role: 'sujeto'}]->(:Entity {canonical_name: 'Pedro Lemebel'})
 MATCH (st)-[:FROM]->(s:Source)
@@ -165,6 +202,9 @@ LIMIT 30
 // Cerda sobreviven: las demás no tienen una entidad como sujeto o tienen un solo
 // participante. Un grafo de tripletas las perdería; este las conserva y aun así puede
 // dibujar la vista simple.
+// Tripletas: En este grafo las afirmaciones ya son tripletas, y la consulta dibuja como
+// relación las 110 de las 154 sobre Aguirre Cerda que unen dos entidades; las otras 44
+// tienen un literal, o nada, como objeto, o no tienen una entidad como sujeto.
 MATCH (:Entity {canonical_name: 'Pedro Aguirre Cerda'})<-[:ARG]-(st:Statement)
 MATCH (st)-[:ARG {role: 'sujeto'}]->(sujeto:Entity)
 MATCH (st)-[o:ARG]->(otro:Entity) WHERE o.role <> 'sujeto'
@@ -193,6 +233,10 @@ LIMIT 10
 
 // === 17. Un predicado canónico y sus formulaciones  [tabla]
 // «nombrar» reúne 449 afirmaciones escritas de 30 maneras.
+// Tripletas: En este grafo no hay un predicado canónico «nombrar», y la consulta no
+// devuelve nada: las afirmaciones escritas «nombrar» quedaron en «ser nombrado», que reúne
+// 573 escritas de 43 maneras, con quien nombra como sujeto en unas y el nombrado en otras.
+// Cambie 'nombrar' por 'ser nombrado' para verlas.
 MATCH (:Predicate {label: 'nombrar'})<-[:HAS_PREDICATE]-(st:Statement)
 RETURN st.predicate AS predicado_normalizado, count(*) AS afirmaciones
 ORDER BY afirmaciones DESC
@@ -238,6 +282,9 @@ LIMIT 20
 // afirman más de una vez, 4.196 en dos o más textos, y en 568 de ellos los tiempos no
 // coinciden (dos intervalos de textos distintos no se solapan; comparar intervalos y no
 // años evita que un período «trabajó allí 1920-1925» discrepe con un año dentro de él).
+// Tripletas: Tripletas con el mismo predicado canónico y las mismas entidades: 8.594
+// hechos se afirman más de una vez, 6.459 en dos o más textos, y en 989 de ellos los
+// tiempos no coinciden, comparados como intervalos (en el grafo final, 4.933, 4.196 y 568).
 MATCH (st:Statement)-[:HAS_PREDICATE]->(p:Predicate)
 MATCH (st)-[:ARG]->(e:Entity)
 WITH st, p, e ORDER BY e.key
@@ -269,10 +316,13 @@ CALL apoc.nodes.group(['*'], ['type'])
 YIELD nodes, relationships
 RETURN nodes, relationships
 
-// === 26. El mapa de los minisitios  [grafo; APOC]
+// === 26. El mapa de los minisitios  [grafo; APOC; destacada]
 // Cada minisitio es un nodo; dos se unen si comparten al menos 6 entidades (sin lugares:
 // Santiago solo uniría medio corpus). 599 minisitios y 1.455 uniones; aparecen grupos por
 // período y tema. Baje el 6 para un mapa más denso.
+// Tripletas: Cada minisitio es un nodo; dos se unen si comparten al menos 6 entidades (sin
+// lugares: Santiago solo uniría medio corpus). 607 minisitios y 1.473 uniones; aparecen
+// grupos por período y tema. Baje el 6 para un mapa más denso.
 MATCH (s1:Source)<-[:MENTIONED_IN]-(e:Entity)-[:MENTIONED_IN]->(s2:Source)
 WHERE s1.article_id < s2.article_id AND e.type <> 'PLACE'
 WITH s1, s2, count(DISTINCT e) AS compartidas
@@ -284,6 +334,10 @@ RETURN s1, s2, apoc.create.vRelationship(s1, 'COMPARTE', {entidades: compartidas
 // canónico y las mismas entidades, unido a esas entidades; lleva el predicado, cuántas
 // afirmaciones y textos lo afirman, los años que dan y sus oraciones (haga clic en él).
 // 725 hechos. Rotule Hecho por 'predicado'.
+// Tripletas: #23 como imagen: un nodo virtual Hecho por grupo de tripletas con el mismo
+// predicado canónico y las mismas entidades, unido a esas entidades; lleva el predicado,
+// cuántas tripletas y textos lo afirman, los años que dan y sus oraciones (haga clic en
+// él). 1.301 hechos. Rotule Hecho por 'predicado'.
 MATCH (st:Statement)-[:HAS_PREDICATE]->(p:Predicate)
 MATCH (st)-[:ARG]->(e:Entity)
 WITH st, p, e ORDER BY e.key

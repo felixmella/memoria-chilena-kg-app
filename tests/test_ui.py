@@ -3,8 +3,9 @@ request outside this machine; the reader highlights a statement's sentence; the 
 an entity, draws its statements in time order and leads from each to its sentence; an answer
 to a question cites rows that lead to their sentences and opens its queries in the explorer (on
 the answers kept in the repository: no test asks a model); the Cypher view connects Neo4j's
-Browser by itself and shows it without what the view leaves out; the examples of the start
-pages and what each graph is are shown on request.
+Browser by itself, shows it without what the view leaves out, its featured examples first and
+each example described for the graph shown; the examples of the start pages and what each
+graph is are shown on request.
 
 Needs the app running with both corpus graphs (`docker compose up -d`, or the development
 server) and Edge installed for Playwright. KG_APP_URL says where the app is (default
@@ -417,7 +418,14 @@ def test_cypher_view_connects_each_graph(page):
     assert shown == ["Database overview", "History"]
     assert not browser.get_by_test_id("instance-menu-button").is_visible()
     assert browser.get_by_text(":welcome").count() == 0
-    # What each graph is, on request (the same beside the graph's choice in every view).
+    # The examples that draw the graph best come first, all of them on request; what each graph
+    # is, also on request (the same beside the graph's choice in every view).
+    examples = page.locator(".cypher-panel-list .example")
+    examples.first.wait_for()
+    assert examples.count() == 5
+    page.get_by_role("button", name="Ver los 29 ejemplos").click()
+    examples.nth(28).wait_for()
+    assert examples.count() == 29
     assert page.locator(".graph-info-pop").count() == 0
     page.get_by_role("button", name="¿Qué es cada grafo?").click()
     assert "Grafo de tripletas." in page.locator(".graph-info-pop").inner_text()
@@ -428,3 +436,6 @@ def test_cypher_view_connects_each_graph(page):
     page.wait_for_url("**/cypher?grafo=corpus-final-triples")
     assert frame.get_attribute("src") == "/neo4j/corpus-final-triples/browser/"
     browser_connected(page, "corpus-final-triples")
+    # An example says what its query gives on the graph shown.
+    page.locator(".example-head", has_text="Un hecho es un nodo").click()
+    assert page.locator(".example.open p").inner_text().startswith("En este grafo no.")

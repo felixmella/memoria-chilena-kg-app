@@ -74,9 +74,15 @@ def test_examples_file_parses_completely():
     assert len(exs) == 29 and len(set(numbers)) == len(numbers)
     assert {e["kind"] for e in exs} == {"grafo", "tabla"}
     assert [e["number"] for e in exs if e["apoc"]] == ["15", "25", "26", "27"]
+    assert [e["number"] for e in exs if e["featured"]] == ["3", "5", "6", "7", "26"]
+    assert all(e["kind"] == "grafo" for e in exs if e["featured"])
+    # Where a query gives something else on the grafo de tripletas, its description there.
+    assert [e["number"] for e in exs if e["triples"]] == [
+        "3", "4", "5", "6", "7", "8", "9", "11", "12", "15", "17", "23", "26", "27"]
     assert len({e["section"] for e in exs}) == 3
     for e in exs:
         assert e["title"] and e["query"] and not e["query"].startswith("//")
+        assert examples.TRIPLES not in e["description"] + e["triples"]
 
 
 def test_example_format():
@@ -89,14 +95,20 @@ MATCH (n) RETURN n
 // un comentario dentro de la consulta
 LIMIT 1
 
-// === 1b. Segunda  [tabla; APOC]
+// === 1b. Segunda  [tabla; APOC; destacada]
+// Lo que dice en el grafo final.
+// Tripletas: Lo que dice en el de
+// tripletas.
 RETURN 1
 """
     first, second = examples.parse(text)
     assert first.title == "Primera" and first.section == "Sección uno" and first.kind == "grafo"
-    assert first.description == "Una descripción en dos líneas."
+    assert first.description == "Una descripción en dos líneas." and first.triples == ""
     assert first.query == "MATCH (n) RETURN n\n// un comentario dentro de la consulta\nLIMIT 1"
-    assert second.number == "1b" and second.kind == "tabla" and second.apoc
+    assert not first.featured
+    assert second.number == "1b" and second.kind == "tabla" and second.apoc and second.featured
+    assert second.description == "Lo que dice en el grafo final."
+    assert second.triples == "Lo que dice en el de tripletas." and second.query == "RETURN 1"
 
 
 def test_proxy_allows_framing_by_this_origin_only():

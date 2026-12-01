@@ -39,7 +39,12 @@ export type Example = {
   section: string
   kind: 'grafo' | 'tabla'
   apoc: boolean
+  /** Shown first in the Cypher view: the examples that draw the graph best. */
+  featured: boolean
+  /** On the grafo final, whose figures the examples give. */
   description: string
+  /** On the grafo de tripletas, where the query gives something else there ('' where it does not). */
+  triples: string
   query: string
 }
 

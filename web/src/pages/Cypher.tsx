@@ -11,7 +11,7 @@
 // shows its default captions, and the examples can be copied.
 
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { api, fold, type Example, type GraphInfo } from '../api'
+import { api, type Example, type GraphInfo } from '../api'
 import GraphSwitch from '../components/GraphSwitch'
 import { useGraph } from '../graphs'
 
@@ -103,13 +103,20 @@ function seedConnection(graph: GraphInfo) {
   }
 }
 
+// The examples' figures are the grafo final's, and the grafo de tripletas has its own
+// description of each query that gives something else there (kgapp/queries/ejemplos.cypher).
+const FINAL = 'corpus-final'
+const TRIPLES = 'corpus-final-triples'
+
 function ExampleItem({
   ex,
+  description,
   open,
   onToggle,
   onUse,
 }: {
   ex: Example
+  description: string
   open: boolean
   onToggle: () => void
   onUse: (q: string) => void
@@ -123,7 +130,7 @@ function ExampleItem({
       </button>
       {open && (
         <div className="example-body">
-          {ex.description && <p>{ex.description}</p>}
+          {description && <p>{description}</p>}
           <pre className="cypher">{ex.query}</pre>
           <div className="example-actions">
             <button type="button" className="btn primary" onClick={() => onUse(ex.query)}>
@@ -151,7 +158,7 @@ function ExampleItem({
 export default function Cypher() {
   const { graph, status } = useGraph()
   const [examples, setExamples] = useState<Example[]>([])
-  const [filter, setFilter] = useState('')
+  const [all, setAll] = useState(false)
   const [openNum, setOpenNum] = useState<string | null>(null)
   const [panel, setPanel] = useState(true)
   const [reloads, setReloads] = useState(0)
@@ -168,19 +175,19 @@ export default function Cypher() {
     seedConnection(graph)
   }
 
+  // The featured examples first (the ones that draw the graph best); all of them, in their
+  // sections, on request.
+  const featured = useMemo(() => examples.filter((e) => e.featured), [examples])
   const sections = useMemo(() => {
-    const q = fold(filter.trim())
-    const shown = q
-      ? examples.filter((e) => fold(`${e.number} ${e.title} ${e.description} ${e.query}`).includes(q))
-      : examples
     const out: { name: string; items: Example[] }[] = []
-    for (const e of shown) {
+    for (const e of examples) {
       const last = out[out.length - 1]
       if (last && last.name === e.section) last.items.push(e)
       else out.push({ name: e.section, items: [e] })
     }
     return out
-  }, [examples, filter])
+  }, [examples])
+  const whole = all || featured.length === 0
 
   const sendToEditor = (query: string) => {
     const win = frame.current?.contentWindow as (Window & typeof globalThis) | null
@@ -190,6 +197,17 @@ export default function Cypher() {
     setNotice('Consulta en el editor: ejecútela con ▶ o Ctrl+Enter.')
     setTimeout(() => setNotice(null), 3500)
   }
+  const triples = graph?.name === TRIPLES
+  const item = (ex: Example) => (
+    <ExampleItem
+      key={ex.number}
+      ex={ex}
+      description={triples && ex.triples ? ex.triples : ex.description}
+      open={openNum === ex.number}
+      onToggle={() => setOpenNum(openNum === ex.number ? null : ex.number)}
+      onUse={sendToEditor}
+    />
+  )
 
   if (!graph) return <div className="page"><p className="muted">Cargando…</p></div>
 
@@ -209,51 +227,49 @@ export default function Cypher() {
 (:Statement)-[:FROM]->(:Source)
 (:Entity)-[:MENTIONED_IN {name, route,
           score, reason, …}]->(:Source)`}</pre>
-            <p>
-              Una afirmación (<code>Statement</code>) es un nodo con una arista <code>ARG</code> por cada
-              entidad que participa en ella; <code>role</code> es <code>sujeto</code>, <code>objeto</code>,{' '}
-              <code>atributo</code> o la preposición con que el texto la introduce (<code>en</code>,{' '}
-              <code>de</code>, <code>por</code>…). Su tiempo (<code>time_start</code>, <code>time_end</code>) y
-              su oración (<code>sentence</code>) son propiedades del nodo.
-            </p>
+            {triples ? (
+              <p>
+                Una afirmación (<code>Statement</code>) es un nodo con una arista <code>ARG</code> por cada
+                entidad que participa en ella; en este grafo <code>role</code> es <code>sujeto</code> u{' '}
+                <code>objeto</code>, dos a lo más, y la preposición con que el texto introduce a un participante
+                queda en el predicado (<code>estudiar en</code>). Su tiempo (<code>time_start</code>,{' '}
+                <code>time_end</code>) y su oración (<code>sentence</code>) son propiedades del nodo.
+              </p>
+            ) : (
+              <p>
+                Una afirmación (<code>Statement</code>) es un nodo con una arista <code>ARG</code> por cada
+                entidad que participa en ella; <code>role</code> es <code>sujeto</code>, <code>objeto</code>,{' '}
+                <code>atributo</code> o la preposición con que el texto la introduce (<code>en</code>,{' '}
+                <code>de</code>, <code>por</code>…). Su tiempo (<code>time_start</code>, <code>time_end</code>) y
+                su oración (<code>sentence</code>) son propiedades del nodo.
+              </p>
+            )}
             <p>La consola es de solo lectura, y cada consulta dura a lo más 30 segundos.</p>
           </details>
         </div>
-        <div className="panel-block">
-          <span className="panel-label">Consultas de ejemplo</span>
-          <input
-            type="search"
-            className="input"
-            placeholder="Buscar en los ejemplos"
-            value={filter}
-            onChange={(e) => setFilter(e.target.value)}
-            aria-label="Buscar en los ejemplos"
-          />
-        </div>
         <div className="cypher-panel-list">
-          {graph.name !== 'corpus-final' && (
+          <span className="panel-label">Consultas de ejemplo</span>
+          {graph.name !== FINAL && !triples && (
             <p className="panel-note">
               Las cifras de las descripciones son las del grafo final; las consultas corren igual sobre el{' '}
               {graph.label.toLowerCase()}, y sus resultados muestran en qué difiere.
             </p>
           )}
-          {sections.map((s) => (
-            <section key={s.name}>
-              <h2>{s.name}</h2>
-              <ul>
-                {s.items.map((ex) => (
-                  <ExampleItem
-                    key={ex.number}
-                    ex={ex}
-                    open={openNum === ex.number}
-                    onToggle={() => setOpenNum(openNum === ex.number ? null : ex.number)}
-                    onUse={sendToEditor}
-                  />
-                ))}
-              </ul>
-            </section>
-          ))}
-          {examples.length > 0 && sections.length === 0 && <p className="muted small">Ningún ejemplo coincide.</p>}
+          {whole ? (
+            sections.map((s) => (
+              <section key={s.name}>
+                <h2>{s.name}</h2>
+                <ul>{s.items.map(item)}</ul>
+              </section>
+            ))
+          ) : (
+            <ul>{featured.map(item)}</ul>
+          )}
+          {featured.length > 0 && featured.length < examples.length && (
+            <button type="button" className="ex-link examples-all" aria-expanded={all} onClick={() => setAll(!all)}>
+              {all ? 'Ver menos' : `Ver los ${examples.length} ejemplos`}
+            </button>
+          )}
         </div>
         <div className="cypher-panel-foot">
           <button
