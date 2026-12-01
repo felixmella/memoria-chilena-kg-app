@@ -393,6 +393,12 @@ def test_cypher_view_connects_each_graph(page):
     frame = page.locator("iframe")
     assert frame.get_attribute("src") == "/neo4j/corpus-final/browser/"
     page.frame_locator("iframe").get_by_text("Grafo final (corpus-final)").first.wait_for(timeout=30000)
+    # What each graph is, on request (the same beside the graph's choice in every view).
+    assert page.locator(".graph-info-pop").count() == 0
+    page.get_by_role("button", name="¿Qué es cada grafo?").click()
+    assert "Grafo de tripletas." in page.locator(".graph-info-pop").inner_text()
+    page.keyboard.press("Escape")
+    page.locator(".graph-info-pop").wait_for(state="detached")
 
     page.get_by_role("button", name="Grafo de tripletas", exact=True).click()
     page.wait_for_url("**/cypher?grafo=corpus-final-triples")

@@ -258,9 +258,8 @@ details.aside p { margin: 8px 0 0; }
 .cypher-panel { display: flex; flex-direction: column; min-height: 0; background: var(--bg); border-right: 1px solid var(--line); overflow: hidden; }
 .panel-block { padding: 16px 18px; border-bottom: 1px solid var(--line); }
 .panel-label { display: block; font-size: 0.8rem; font-weight: 500; color: var(--ink-3); margin-bottom: 6px; }
-.panel-hint { margin: 8px 0 0; font-size: 0.8rem; color: var(--ink-3); }
 
-.graph-switch { display: flex; align-items: center; gap: 10px; }
+.graph-switch { position: relative; display: flex; align-items: center; gap: 10px; }
 .segmented { display: inline-flex; flex: 1; border: 1px solid var(--line-2); border-radius: 3px; overflow: hidden; }
 .segmented button {
   flex: 1; font: inherit; font-size: 0.875rem; padding: 6px 10px; border: 0; cursor: pointer;
@@ -269,9 +268,25 @@ details.aside p { margin: 8px 0 0; }
 .segmented button + button { border-left: 1px solid var(--line-2); }
 .segmented button:hover { background: var(--bg-2); color: var(--ink); }
 .segmented button.active { background: var(--blue); color: #fff; font-weight: 500; }
+.graph-switch .segmented button { font-size: 0.82rem; padding: 6px 6px; white-space: nowrap; }
 .status-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--line-2); flex-shrink: 0; }
 .status-dot.online { background: var(--ok); }
 .status-dot.offline { background: var(--bad); }
+
+/* What each graph is: beside the choice, on request */
+.graph-info { display: flex; align-self: stretch; align-items: center; margin: 0 -4px; }
+.info-btn { display: flex; padding: 3px; border: 0; border-radius: 50%; background: none; color: var(--ink-3); cursor: pointer; }
+.info-btn:hover, .info-btn.on { color: var(--blue); }
+.info-btn:focus-visible { outline: 2px solid var(--blue-mid); outline-offset: 0; }
+.graph-info-pop {
+  position: absolute; z-index: 40; top: calc(100% + 6px); left: 0; right: 0;
+  padding: 11px 14px 12px; background: var(--bg); border: 1px solid var(--line-2); border-radius: 3px;
+  box-shadow: 0 6px 24px rgb(0 0 0 / 0.12); font-size: 0.84rem; line-height: 1.45; color: var(--ink-2);
+}
+.graph-info-pop::before { content: ''; position: absolute; left: 0; right: 0; top: -8px; height: 8px; }
+.graph-info-pop p { margin: 0 0 9px; }
+.graph-info-pop b { font-weight: 500; color: var(--ink); }
+.graph-info-n { display: block; margin-top: 2px; font-size: 0.78rem; color: var(--ink-3); font-variant-numeric: tabular-nums; }
 
 .schema { margin-top: 12px; font-size: 0.85rem; }
 .schema summary { cursor: pointer; color: var(--blue); }
@@ -336,7 +351,6 @@ pre.cypher {
 .ex-filters { border-right: 1px solid var(--line); overflow-y: auto; padding: 16px 16px 40px; font-size: 0.875rem; min-height: 0; }
 .ex-block { padding: 12px 0; border-bottom: 1px solid var(--line); }
 .ex-filters > .ex-block:first-child { padding-top: 0; }
-.ex-filters .graph-switch .segmented button, .ex-start-graph .segmented button { font-size: 0.82rem; padding: 6px 6px; white-space: nowrap; }
 .ex-label { display: flex; justify-content: space-between; align-items: baseline; font-size: 0.8rem; font-weight: 500; color: var(--ink-3); margin-bottom: 6px; }
 .ex-label .ex-link { font-size: 0.78rem; font-weight: 400; }
 .ex-search { position: relative; }

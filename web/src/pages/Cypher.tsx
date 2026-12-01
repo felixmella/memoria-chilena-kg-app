@@ -202,7 +202,6 @@ export default function Cypher() {
         <div className="panel-block">
           <span className="panel-label" id="graph-label">Grafo</span>
           <GraphSwitch />
-          <p className="panel-hint">{graph.summary} Solo lectura; cada consulta dura a lo más 30 segundos.</p>
           <details className="schema">
             <summary>Modelo del grafo</summary>
             <pre className="cypher">{`(:Statement)-[:ARG {role, order}]->(:Entity)
@@ -217,6 +216,7 @@ export default function Cypher() {
               <code>de</code>, <code>por</code>…). Su tiempo (<code>time_start</code>, <code>time_end</code>) y
               su oración (<code>sentence</code>) son propiedades del nodo.
             </p>
+            <p>La consola es de solo lectura, y cada consulta dura a lo más 30 segundos.</p>
           </details>
         </div>
         <div className="panel-block">
