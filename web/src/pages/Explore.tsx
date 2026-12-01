@@ -5,6 +5,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Navigate, useParams, useSearchParams } from 'react-router'
 import { api, fmt } from '../api'
+import Examples from '../components/Examples'
 import GraphSwitch from '../components/GraphSwitch'
 import EntityPanel from '../explorer/EntityPanel'
 import EntitySearch from '../explorer/EntitySearch'
@@ -199,8 +200,8 @@ export default function Explore() {
         <header className="page-head">
           <h1>Explorar el grafo</h1>
           <p className="lead">
-            Busque una persona, una institución, una obra o un lugar. El resultado es la parte del grafo que le corresponde:
-            sus afirmaciones en orden cronológico, cada una con sus participantes y a un clic de su oración.
+            Busque una persona, una institución, una obra o un lugar y vea sus afirmaciones en orden cronológico, con sus
+            fuentes.
           </p>
         </header>
         {(offline || failed) && (
@@ -214,14 +215,15 @@ export default function Explore() {
           <span className="panel-label" id="graph-label">Grafo</span>
           <GraphSwitch />
         </div>
-        <h2>Por ejemplo</h2>
-        <ul className="ex-examples">
-          {EXAMPLES.map(([title, note, patch]) => (
-            <li key={title}>
-              <GLink to={`/explorar?${writeQuery({ ...blank(), ...patch })}`}>{title}<span>{note}</span></GLink>
-            </li>
-          ))}
-        </ul>
+        <Examples name="explorar">
+          <ul className="ex-examples">
+            {EXAMPLES.map(([title, note, patch]) => (
+              <li key={title}>
+                <GLink to={`/explorar?${writeQuery({ ...blank(), ...patch })}`}>{title}<span>{note}</span></GLink>
+              </li>
+            ))}
+          </ul>
+        </Examples>
         {all?.histogram && all.histogram.length > 0 && (
           <>
             <h2>O elija un período</h2>

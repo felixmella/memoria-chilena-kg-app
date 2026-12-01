@@ -62,7 +62,9 @@ def main() -> None:
                 continue
             if question is None:
                 page.goto(f"{BASE}/preguntar?grafo={graph}")
+                page.get_by_text("Ver ejemplos", exact=True).click()       # shown on request
                 page.locator(".ex-examples a").first.wait_for()
+                page.mouse.move(8, 400)                                     # nothing pointed at
             else:
                 page.goto(f"{BASE}/preguntar/{quote(ids[graph][question])}?grafo={graph}")
                 page.locator(".ask-answer").first.wait_for()

@@ -334,6 +334,9 @@ pre.cypher {
 .ex-start-graph { display: flex; align-items: center; gap: 12px; margin-top: 14px; }
 .ex-start-graph .panel-label { margin: 0; }
 .ex-start-graph .graph-switch { flex: 1; max-width: 360px; }
+.examples { margin-top: 18px; }
+.examples summary { cursor: pointer; color: var(--blue); width: fit-content; font-size: 0.95rem; }
+.examples[open] summary { margin-bottom: 10px; }
 .ex-examples { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
 .ex-examples li { border-bottom: 1px solid var(--line); }
 .ex-examples a { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 16px; padding: 8px 2px; }

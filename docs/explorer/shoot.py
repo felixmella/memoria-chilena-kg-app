@@ -27,7 +27,7 @@ PAGE = (1200, 700)                  # a figure of the report: text still legible
 
 # name: (path and query, (width, height), what to do before the shot, what of the page to keep)
 SHOTS = {
-    "01-inicio": ("/explorar", None, None, None),
+    "01-inicio": ("/explorar", None, "examples", None),
     "02-una-entidad": (f"/explorar?e={PAC}&desde=1938&hasta=1941", None, None, None),
     "03-afirmacion": (f"/explorar?e={PAC}&desde=1918&hasta=1930&sel={NAMED_1924}", WIDE, None, None),
     "04-dos-entidades": (f"/explorar?e={MISTRAL}&e={PAC}", None, None, None),
@@ -100,7 +100,15 @@ def cypher(page, base):
     page.wait_for_timeout(1500)
 
 
-BEFORE = {"point": point, "section": section, "cypher": cypher}
+def examples(page, base):
+    """Open the start page's examples, which are shown on request."""
+    page.get_by_text("Ver ejemplos", exact=True).click()
+    page.locator(".ex-examples a").first.wait_for()
+    page.locator(".ex-hist svg").wait_for()     # the whole graph over time, which may come later
+    page.mouse.move(8, 400)                     # off the examples: nothing pointed at in the picture
+
+
+BEFORE = {"point": point, "section": section, "cypher": cypher, "examples": examples}
 
 
 def kept(page, keep):

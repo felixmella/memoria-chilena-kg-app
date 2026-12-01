@@ -3,7 +3,8 @@ request outside this machine; the reader highlights a statement's sentence; the 
 an entity, draws its statements in time order and leads from each to its sentence; an answer
 to a question cites rows that lead to their sentences and opens its queries in the explorer (on
 the answers kept in the repository: no test asks a model); the Cypher view connects Neo4j's
-Browser by itself.
+Browser by itself; the examples of the start pages and what each graph is are shown on
+request.
 
 Needs the app running with both corpus graphs (`docker compose up -d`, or the development
 server) and Edge installed for Playwright. KG_APP_URL says where the app is (default
@@ -274,12 +275,18 @@ APPOINTED = "¿Quién nombró a Pedro Aguirre Cerda ministro del Interior?"
 
 def open_example(page, question, graph=None):
     page.goto(BASE + "/preguntar" + (f"?grafo={graph}" if graph else ""))
+    page.get_by_text("Ver ejemplos", exact=True).click()
     page.get_by_role("link", name=re.compile(re.escape(question))).click()
     page.locator(".ask-answer").first.wait_for()
 
 
 def test_questions_start_with_the_kept_examples(page):
     page.goto(BASE + "/preguntar")
+    shown = page.get_by_text("Ver ejemplos", exact=True)
+    shown.wait_for()
+    assert not page.locator(".ex-examples").is_visible()          # the examples are shown on request
+    assert "Aguirre Cerda" not in page.locator("#ask-q").get_attribute("placeholder")
+    shown.click()
     page.locator(".ex-examples a").first.wait_for()
     assert len(page.locator(".ex-examples a").all()) >= 8
     assert page.locator(".ex-examples a").first.inner_text().startswith(APPOINTED)

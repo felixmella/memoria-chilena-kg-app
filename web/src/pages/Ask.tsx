@@ -4,7 +4,7 @@
 // the answer where the explorer has its filters: the cited statements drawn in the centre, the
 // detail of one on the right.
 //
-//   /preguntar           the box and the kept examples; with ?q= it asks that question
+//   /preguntar           the box and, on request, the kept examples; with ?q= it asks that question
 //   /preguntar/<id>      an answer, as it was given (its permanent link)
 
 import { useEffect, useMemo, useRef, useState, type FormEvent } from 'react'
@@ -12,6 +12,7 @@ import { Link, useNavigate, useParams, useSearchParams } from 'react-router'
 import { ask, fmt } from '../api'
 import AnswerPanel from '../ask/AnswerPanel'
 import type { Answer, AskEvent, AskExample, AskStatus } from '../ask/types'
+import Examples from '../components/Examples'
 import GraphSwitch from '../components/GraphSwitch'
 import EntityPanel from '../explorer/EntityPanel'
 import Graph, { type Labels, type Selection } from '../explorer/Graph'
@@ -195,15 +196,14 @@ export default function Ask() {
         <header className="page-head">
           <h1>Preguntar al grafo</h1>
           <p className="lead">
-            Escriba una pregunta sobre la historia y la cultura de Chile. La respuesta se redacta solo con afirmaciones del
-            grafo, y cada dato lleva a la oración de la que proviene.
+            Pregunte sobre la historia y la cultura de Chile: la respuesta usa solo afirmaciones del grafo, con sus fuentes.
           </p>
         </header>
         <form className="ask-form big" onSubmit={submit}>
           <label className="panel-label" htmlFor="ask-q">Pregunta</label>
           <textarea
             id="ask-q" name="q" rows={2} maxLength={status?.question_chars ?? 300} defaultValue={q ?? ''} key={q ?? ''} autoFocus
-            placeholder="¿Quién nombró a Pedro Aguirre Cerda ministro del Interior?" disabled={asking !== null}
+            placeholder="Pregunte por una persona, una institución, una obra, un lugar…" disabled={asking !== null}
             onKeyDown={(ev) => { if (ev.key === 'Enter' && !ev.shiftKey) { ev.preventDefault(); ev.currentTarget.form?.requestSubmit() } }}
           />
           <button type="submit" className="btn primary" disabled={asking !== null || cannot}>Preguntar</button>
@@ -219,26 +219,22 @@ export default function Ask() {
         {asking ? <Steps events={asking.events} /> : (
           <>
             {listed && listed.length > 0 ? (
-              <>
-                <h2>Por ejemplo</h2>
+              <Examples name="preguntar">
                 <ul className="ex-examples">
                   {listed.map((e) => (
                     <li key={e.id}><GLink to={`/preguntar/${e.id}`}>{e.question}<span>{e.inGraph ? 'respuesta guardada' : 'el grafo no lo tiene'}</span></GLink></li>
                   ))}
                 </ul>
-              </>
+              </Examples>
             ) : listed && !cannot && (
-              <>
-                <h2>Por ejemplo</h2>
+              <Examples name="preguntar">
                 <ul className="ex-examples">
                   {TRY.map((text) => <li key={text}><button type="button" className="ex-link" onClick={() => put(text)}>{text}</button></li>)}
                 </ul>
-              </>
+              </Examples>
             )}
             <p className="muted small ask-note">
-              Un modelo de lenguaje convierte la pregunta en consultas del explorador y otro redacta la respuesta con las
-              afirmaciones que encuentran; la aplicación comprueba cada cita. Las preguntas y sus respuestas se guardan.{' '}
-              <GLink to="/acerca#preguntas">¿Cómo se responde una pregunta?</GLink>
+              Las preguntas y sus respuestas se guardan. <GLink to="/acerca#preguntas">¿Cómo se responde una pregunta?</GLink>
             </p>
           </>
         )}
