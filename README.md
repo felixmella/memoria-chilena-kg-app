@@ -44,7 +44,9 @@ comparison.
   graph offers; another writes the answer from the numbered statements those queries select,
   citing them; the application checks every citation, year, name and count, and shows the
   answer beside the cited statements, drawn as in the explorer.
-- **Cypher**: Neo4j's own interface, inside the application, read-only, with 29 example queries.
+- **Cypher**: Neo4j's own interface, inside the application, read-only and reduced to its
+  editor, the database overview and the history, with 29 example queries (the five that draw
+  the graph best first), each described for the graph shown.
 - **Fuentes**: the 991 stored minisites, and a reader that highlights any statement's sentence.
 - **Acerca**: what the graph is and how it was built, in the report's words and figures, and
   the data for download: both graphs and the texts, under the texts' licence.

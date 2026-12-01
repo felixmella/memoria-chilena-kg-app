@@ -12,7 +12,7 @@ The app, running (README.md): **Explorar**, or any of these.
 
 | Screenshot (`docs/explorer/sketches/`) | What it shows | In the app |
 |---|---|---|
-| `01-inicio.png` | the start page: a search, examples, the whole graph over time | `/explorar` |
+| `01-inicio.png` | the start page: a search, the examples (opened), the whole graph over time | `/explorar` |
 | `02-una-entidad.png` | one entity in a period: Pedro Aguirre Cerda, 1938 to 1941 | `/explorar?e=e_e76a6a4ae998&desde=1938&hasta=1941` |
 | `03-afirmacion.png` | a statement selected: its sentence, its source, its roles | `…&desde=1918&hasta=1930&sel=s_f5f78d8c7897` |
 | `04-dos-entidades.png` | two entities: what the corpus says of Gabriela Mistral and Aguirre Cerda | `/explorar?e=e_0aaf67b5ace7&e=e_e76a6a4ae998` |
@@ -232,8 +232,10 @@ reading one text, a hint for telling entities apart and not a statement of the g
 
 ## The start page, and the other states
 
-- **Start** (`01`): a search box, eight example queries that show the kinds of question, and
-  the whole graph over time, to drag a period on. One screen.
+- **Start** (`01`): a search box; eight example queries that show the kinds of question,
+  behind "Ver ejemplos" (since 2026-12-01, the author's decision: listed at once, they steered
+  a first visit); and the whole graph over time, to drag a period on. One screen. What each
+  graph is sits behind the ⓘ beside the graph's choice, here and in the filters.
 - **Search**: by any name, without accents or case, the last word as typed so far. The entity
   the graph says most about comes first: the rank is the logarithm of its statements, plus an
   advantage to the name that is what was typed (worth twelve times the statements) or begins

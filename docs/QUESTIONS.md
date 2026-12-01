@@ -9,12 +9,13 @@ code.
 
 ## See it
 
-The app, running (README.md): **Preguntar**. Its start page lists questions whose answers are
-kept in the repository (`config/ask_examples/`), so they open without a model and without a key.
+The app, running (README.md): **Preguntar**. Its start page offers, under "Ver ejemplos",
+questions whose answers are kept in the repository (`config/ask_examples/`), so they open
+without a model and without a key.
 
 | Screenshot (`docs/questions/sketches/`) | What it shows |
 |---|---|
-| `00-inicio.png` | the start page: a box, the graph, the kept examples |
+| `00-inicio.png` | the start page: a box, the graph, the kept examples (opened) |
 | `01-un-hecho-con-roles.png` | «¿Quién nombró a Pedro Aguirre Cerda ministro del Interior?» on the final graph: one statement holds who, whom and to what |
 | `02-el-mismo-en-tripletas.png` | the same question on the triple graph: «…no indica quién lo nombró en ese cargo» |
 | `03-dos-entidades.png` | what the graph says of Gabriela Mistral and Pedro Aguirre Cerda together |
@@ -205,6 +206,10 @@ the filters, and wrote what they found.
 - **The start** (`/preguntar`): a box, the graph, and example questions whose answers are kept
   in the repository, so that a visitor sees real answers at once, a deployment without a key
   still shows the view, and the browser tests need no model. `/preguntar?q=…` asks a question.
+  Since 2026-12-01 (the author's decision) the examples are behind "Ver ejemplos" and the box's
+  placeholder names no question: shown at once, they steered a first visit towards their kind.
+  The note under them says only that the questions are kept, with the link to how one is
+  answered (Acerca), and the lead is one sentence.
 - **The other graph**: "Preguntar lo mismo al grafo de tripletas", under the answer. `01` and
   `02` are the thesis's comparison, made by a question.
 - **Width**: three columns from 1,500 px (420, the drawing, 372); narrower ones below, all

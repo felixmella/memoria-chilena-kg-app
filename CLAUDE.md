@@ -29,6 +29,14 @@ Read first:
   `docs/questions/` hold their screenshots (`shoot.py` takes them from the running app), the
   runs and the design sessions' prototypes (the app imports none of them). Some earlier notes
   dated view 3 to 2026-11-30; its model calls, runs and commits are all of 2026-11-29.
+- **Lightened on 2026-12-01**, at the author's request before a presentation: less at first
+  sight and nothing that steers a first visit. What each graph is sits behind an ⓘ beside the
+  graph's choice (`web/src/components/GraphSwitch.tsx`), the start pages' examples behind "Ver
+  ejemplos" (`web/src/components/Examples.tsx`), the Cypher view shows its five `destacada`
+  examples first, each described for the graph shown (a `Tripletas:` paragraph in
+  `kgapp/queries/ejemplos.cypher`, measured on corpus-final-triples), Neo4j's Browser is
+  reduced to the editor, the database overview and the history (`kgapp/browser_proxy.py`), and
+  Inicio is four pictograms with a few words (`docs/PLAN.md`, "Look").
 - **Checked on 2026-11-30**: the 191 tests pass (78 of them offline); the app's image builds
   and runs as arm64 for Apple Silicon (built under emulation on Windows; Neo4j itself was not
   run on a Mac); each graph's Neo4j uses about 1.1 GB of memory, mostly the server's own
@@ -130,8 +138,12 @@ dimensions). Keys live in a gitignored `.env`; `.env.example` lists the names.
   graph's container writable, loads the snapshot, and restarts it read-only. Everything else
   connects to read-only databases.
 - The Cypher view presets the connection and captions of the Browser bundled with
-  `neo4j:5.26.30-community`, through its storage keys (`web/src/pages/Cypher.tsx`). The image
-  is pinned for that reason: a new version needs those checked again.
+  `neo4j:5.26.30-community`, through its storage keys (`web/src/pages/Cypher.tsx`), and the
+  proxy serves it reduced (`kgapp/browser_proxy.py`: two of its build switches off in its entry
+  script, its connection bar and four side panels hidden by a style in its page; the bar's own
+  switch would stop it reconnecting by itself). The image is pinned for that reason: a new
+  version needs those checked again. The browser tests know the Browser has connected by its
+  database overview's node count, not by the hidden bar.
 - Tests: `pytest` runs everything; `pytest -m "not integration"` only what needs nothing
   running. The integration tests probe each graph's database that is up (writes,
   administration commands, LOAD CSV, APOC: all refused) and, in `tests/test_ui.py`, the app

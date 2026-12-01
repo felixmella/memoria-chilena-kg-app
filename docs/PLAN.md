@@ -2,8 +2,9 @@
 
 Written 2026-11-27, after checking that the author's three views are feasible and building
 the first one with the app's layout; brought up to date on 2026-11-29, when views 2 and 3 were
-designed and built, and on 2026-11-30, when the application was finished and its repository
-laid out for outside readers. `docs/BRIEF.md` stays the statement of requirements; this
+designed and built, on 2026-11-30, when the application was finished and its repository
+laid out for outside readers, and on 2026-12-01, when the author, preparing a presentation,
+asked for less at first sight ("Look", below). `docs/BRIEF.md` stays the statement of requirements; this
 document records what was found, what was built, the author's decisions, and what remains.
 
 ## What was checked
@@ -24,7 +25,15 @@ The bundled Browser (`neo4j-browser-2026.08.24`, inside `neo4j:5.26.30-community
 same "Query" interface as Aura's. The preset connection, captions and "Llevar al editor"
 rely on its internals (storage keys and a `seteditorvalue` event); the image is pinned for
 that reason. If a later Browser ignores them, nothing breaks: it asks to connect (user
-`neo4j`, no password), shows its own captions, and the examples can be copied.
+`neo4j`, no password), shows its own captions, and the examples can be copied. Since
+2026-12-01 (the author's request) the proxy also serves it reduced to what the view needs, the
+editor and its results with the database overview and the history beside them
+(`kgapp/browser_proxy.py`): two of the switches it is built with for where it runs are off
+(the welcome frame it opened with, and the links to Neo4j's cloud service), and a style in its
+page hides its connection bar and the side panel's saved queries, Cypher reference,
+parameters and settings. The bar has a switch too, but it is what reconnects the Browser by
+itself, so it is hidden instead. A later Browser without those switches and labels shows all
+of itself.
 
 **Read-only, checked end to end (2026-11-29)** on both corpus databases and the pilot:
 writes are refused even in write access mode (`CREATE`, `MERGE`, `SET`, `DELETE`, indexes,
@@ -43,7 +52,12 @@ transactions; and any read query can still use CPU for up to 30 s.
 **The data.** Both corpus graphs import in about 30 s each, and the importer checks every
 statement's span in its stored text before loading (53,331 and 75,266, all match). The 29
 example queries (the pipeline's showcase, in Spanish, adapted to corpus-final) run on both
-graphs in under a second each. The full-text index on entity names folds accents and case
+graphs in under a second each. Run again on both on 2026-12-01, fourteen give something else
+on corpus-final-triples (three give nothing there: it has no prepositional roles, its
+births are "nacer en", and "nombrar" went into "ser nombrado"), and each of those now has its
+description on that graph, with its figures; the same run corrected two of the final graph's
+(a pair of names that matched no entity, and a claim the presidents' table did not bear). The
+full-text index on entity names folds accents and case
 (`ibanez del campo` finds Carlos Ibáñez del Campo), which view 2's search uses and view 3's
 entity linking needs.
 
@@ -68,14 +82,18 @@ browser ──► app server (FastAPI, kgapp/) ──► neo4j-corpus-final     
   university's to allow.
 - **Inicio**: a welcome that fits one screen (the author's rule, 2026-11-28: simple and
   welcoming, explanations only for whoever asks): one line on what the graph is, the four
-  sections in a few words each, and a link to Acerca for the rest.
+  sections, each a pictogram and a few words (since 2026-12-01; a box of text each before),
+  and a link to Acerca for the rest.
 - **Names** (the author's decision, 2026-11-28, in the report's language): the app is "Grafo
   de la Historia Chilena", after the report's title, always crediting Memoria Chilena; the
   graphs are "Grafo final" (corpus-final, the definitive structure) and "Grafo de tripletas"
   (corpus-final-triples, constrained by the triples), as the report calls them.
 - **Cypher** (view 1): the Browser framed, with a panel beside it: the graph selector
   (Grafo final / Grafo de tripletas, in the URL as `?grafo=`; it is shown only in the views
-  where the graph matters) and the example queries.
+  where the graph matters) and the example queries, the five that draw the graph best first
+  (tagged `destacada` in `kgapp/queries/ejemplos.cypher`) and all 29 on request, each described
+  for the graph shown. Wherever the selector is, an ⓘ beside it says what each graph is, on
+  pointing at it or on a click.
 - **Fuentes**: the 991 stored minisites, filterable, and a reader that highlights a span given
   by offsets (`/fuentes/<stem>?parte=cronologia&desde=380&hasta=461`). This is where every
   provenance link lands: the explorer's "Ver en el texto", and through it every citation of an
@@ -188,6 +206,17 @@ is outside it, or optional:
   offered only in development (`KG_DEV=1`).
 - **Names**: settled (above).
 - **Look**: plain and institutional, a one-screen welcome, explanations on request (above).
+  On 2026-12-01 the author, preparing a presentation, asked for less at first sight, and for
+  nothing that steers a first visit: what each graph is went behind the ⓘ (the Cypher view
+  alone said it, under the selector), the examples of the explorer and of the questions
+  behind "Ver ejemplos", the questions' box lost its example question for a placeholder like
+  the explorer's, the Cypher view lost the search of its examples and shows the five most
+  visual first, and the welcome's boxes of text became a pictogram and a few words each.
+  Having seen it, the author asked for more the same day: Neo4j's Browser reduced to the
+  editor, the database overview and the history (above); the leads of the explorer and of the
+  questions in one sentence; under the questions' examples, only that the questions are kept,
+  with the link to how one is answered; and each example query described for the graph shown,
+  instead of a note that its figures were the final graph's.
 - **Views 2 and 3**: each designed in its own session from the author's brief, then built
   (2026-11-29).
 - **View 2** (2026-11-29, `docs/EXPLORER.md`): the author read the design, found the
