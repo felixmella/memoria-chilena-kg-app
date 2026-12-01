@@ -3,8 +3,8 @@ request outside this machine; the reader highlights a statement's sentence; the 
 an entity, draws its statements in time order and leads from each to its sentence; an answer
 to a question cites rows that lead to their sentences and opens its queries in the explorer (on
 the answers kept in the repository: no test asks a model); the Cypher view connects Neo4j's
-Browser by itself; the examples of the start pages and what each graph is are shown on
-request.
+Browser by itself and shows it without what the view leaves out; the examples of the start
+pages and what each graph is are shown on request.
 
 Needs the app running with both corpus graphs (`docker compose up -d`, or the development
 server) and Edge installed for Playwright. KG_APP_URL says where the app is (default
@@ -381,10 +381,19 @@ def run_in_browser(page, query):
     page.keyboard.press("Control+Enter")
 
 
+def browser_connected(page, graph):
+    """Wait until the Browser has connected by itself to this graph's database: its database
+    overview counts the graph's nodes, as the catalogue does."""
+    with urllib.request.urlopen(BASE + "/api/graphs") as answer:
+        counts = next(g["counts"] for g in json.load(answer)["graphs"] if g["name"] == graph)
+    nodes = sum(n for label, n in counts.items() if label != "relationships")
+    page.frame_locator("iframe").get_by_text(f"Nodes ({nodes:,})").first.wait_for(timeout=30000)
+
+
 def test_cypher_view_cannot_write(page):
     page.goto(BASE + "/cypher")
     browser = page.frame_locator("iframe")
-    browser.get_by_text("Grafo final (corpus-final)").first.wait_for(timeout=30000)
+    browser_connected(page, "corpus-final")
     # The Browser connects in read access mode and refuses a write itself...
     run_in_browser(page, "CREATE (n:Intruso) RETURN n")
     browser.get_by_text("Writing in read access mode not allowed").first.wait_for(timeout=15000)
@@ -399,7 +408,15 @@ def test_cypher_view_connects_each_graph(page):
     page.goto(BASE + "/cypher")
     frame = page.locator("iframe")
     assert frame.get_attribute("src") == "/neo4j/corpus-final/browser/"
-    page.frame_locator("iframe").get_by_text("Grafo final (corpus-final)").first.wait_for(timeout=30000)
+    browser_connected(page, "corpus-final")
+    # The Browser shows its editor and results, with the database overview and the history
+    # beside them; not its welcome frame, connection bar or other panels (kgapp/browser_proxy.py).
+    browser = page.frame_locator("iframe")
+    shown = [b.get_attribute("aria-label") for b in browser.locator('[data-testid="query-side-nav"] button[aria-label]').all()
+             if b.is_visible()]
+    assert shown == ["Database overview", "History"]
+    assert not browser.get_by_test_id("instance-menu-button").is_visible()
+    assert browser.get_by_text(":welcome").count() == 0
     # What each graph is, on request (the same beside the graph's choice in every view).
     assert page.locator(".graph-info-pop").count() == 0
     page.get_by_role("button", name="¿Qué es cada grafo?").click()
@@ -410,4 +427,4 @@ def test_cypher_view_connects_each_graph(page):
     page.get_by_role("button", name="Grafo de tripletas", exact=True).click()
     page.wait_for_url("**/cypher?grafo=corpus-final-triples")
     assert frame.get_attribute("src") == "/neo4j/corpus-final-triples/browser/"
-    page.frame_locator("iframe").get_by_text("Grafo de tripletas (corpus-final-triples)").first.wait_for(timeout=30000)
+    browser_connected(page, "corpus-final-triples")

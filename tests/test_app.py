@@ -1,4 +1,5 @@
-"""The API, the example queries and the Browser proxy's headers, without any database."""
+"""The API, the example queries and the Browser proxy's headers and adaptations, without any
+database."""
 
 import io
 import zipfile
@@ -111,3 +112,12 @@ def test_proxy_allows_framing_by_this_origin_only():
     assert "x-frame-options" not in lower and "content-length" not in lower and "connection" not in lower
     assert lower["content-type"] == "text/html"
     assert "frame-ancestors 'self'" in lower["content-security-policy"]
+    # The Browser as the Cypher view shows it: its page with the style that hides what the view
+    # leaves out, its entry script with two of its switches off, any other file as it is.
+    page = browser_proxy.adapted("", b"<html><head><title>Neo4j</title></head><body></body></html>")
+    assert page.count(b"<style>") == 1 and page.index(b"<style>") < page.index(b"</head>")
+    assert b'aria-label="Settings"' in page and b'aria-label="History"' not in page
+    entry = b'capabilities:{"framework:connection-bar":!0,"query:welcome-frame":!0,"query:community-punch-out":!0}'
+    off = browser_proxy.adapted("assets/index-BssdZn5i.js", entry)
+    assert off == entry.replace(b'welcome-frame":!0', b'welcome-frame":!1').replace(b'punch-out":!0', b'punch-out":!1')
+    assert browser_proxy.adapted("assets/other-chunk.js", entry) == entry

@@ -10,6 +10,11 @@ The Browser looks for its connection at its own path minus `/browser` (here
 `/neo4j/<graph>/`), and Neo4j's answer there is rewritten to name the graph's Bolt port on
 the host the user's page came from. Only those two paths are proxied: Neo4j's HTTP query
 endpoints stay unreachable from here, and the Browser talks to the database over Bolt.
+
+Two of the Browser's files are served adapted, so that it shows the editor and its results
+with the database overview and the history beside them, and nothing else (2026-12-01, the
+author's request): its entry script with two of its own switches for where it runs turned
+off, and its page with a style that hides what the console does not need (`adapted`).
 """
 
 from __future__ import annotations
@@ -61,6 +66,38 @@ def response_headers(upstream: httpx.Headers) -> dict[str, str]:
     return headers
 
 
+# The Browser is built with switches for where it runs (Aura, Desktop, bundled with Neo4j).
+# Off here: the welcome frame it opens with (Neo4j's cards and guides) and the links to Neo4j's
+# cloud service. Its connection bar has a switch too, but the bar is what reconnects the Browser
+# by itself, so it is hidden instead.
+SWITCHED_OFF = ("query:welcome-frame", "query:community-punch-out")
+# Hidden: the connection bar (the instance, database and user menus: the connection is the
+# app's), and the side panel's items other than the database overview and the history (saved
+# queries, the Cypher reference, parameters and settings: the console is read-only).
+HIDDEN = ('main > div:has(> [data-testid="instance-menu-button"])',
+          *(f'li:has(> button[aria-label="{item}"])'
+            for item in ("Saved Cypher", "Cypher reference", "Parameters", "Settings")))
+STYLE = "<style>" + ", ".join(HIDDEN) + " { display: none !important; }</style>"
+ENTRY = re.compile(r"assets/index-[\w-]+\.js")
+
+
+def adapted(path: str, body: bytes) -> bytes:
+    """A file of the Browser as the Cypher view shows it: its page with the style above, its
+    entry script with the switches above off, anything else as it is. Matched exactly on the
+    Browser bundled with neo4j:5.26.30 (docker-compose.yml pins it): a Browser without them
+    is served unchanged, and shows all of itself."""
+    if path in ("", "index.html"):
+        return body.replace(b"</head>", STYLE.encode() + b"</head>", 1)
+    if ENTRY.fullmatch(path):
+        for switch in SWITCHED_OFF:
+            body = body.replace(f'"{switch}":!0'.encode(), f'"{switch}":!1'.encode())
+    return body
+
+
+def _adapts(path: str) -> bool:
+    return path in ("", "index.html") or ENTRY.fullmatch(path) is not None
+
+
 def _graph(name: str) -> config.Graph:
     graph = config.served_graphs().get(name)
     if graph is None:
@@ -90,6 +127,16 @@ async def browser_files(name: str, path: str, request: Request) -> Response:
     forward = {k: v for k, v in request.headers.items()
                if k.lower() in ("accept", "accept-encoding", "if-none-match", "if-modified-since",
                                 "range", "user-agent")}
+    if request.method == "GET" and _adapts(path):
+        # Read whole (decoded, and never a part or a "not modified"), adapted, and sent as one.
+        keep = {k: v for k, v in forward.items() if k.lower() in ("accept", "user-agent")}
+        try:
+            upstream = await client().get(url, headers=keep, params=request.query_params)
+        except httpx.HTTPError:
+            raise HTTPException(502, f"La base de datos de «{name}» no responde.")
+        body = adapted(path, upstream.content) if upstream.status_code == 200 else upstream.content
+        headers = {k: v for k, v in response_headers(upstream.headers).items() if k.lower() != "content-encoding"}
+        return Response(body, status_code=upstream.status_code, headers=headers)
     try:
         req = client().build_request(request.method, url, headers=forward,
                                      params=request.query_params)

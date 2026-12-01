@@ -84,8 +84,12 @@ def cypher(page, base):
     and let its force layout settle: Neo4j's own drawing of what the explorer draws."""
     with urllib.request.urlopen(base + "/api/examples") as answer:
         query = next(e["query"] for e in json.load(answer) if e["number"] == "5")
+    with urllib.request.urlopen(base + "/api/graphs") as answer:
+        counts = next(g["counts"] for g in json.load(answer)["graphs"] if g["name"] == "corpus-final")
     frame = page.frame_locator("iframe")
-    frame.get_by_text("Grafo final (corpus-final)").first.wait_for(timeout=30000)
+    # Connected by itself: its database overview counts the graph's nodes.
+    nodes = sum(n for label, n in counts.items() if label != "relationships")
+    frame.get_by_text(f"Nodes ({nodes:,})").first.wait_for(timeout=30000)
     page.evaluate("""q => { const f = document.querySelector('iframe');
         f.contentDocument.dispatchEvent(new f.contentWindow.CustomEvent('seteditorvalue', {detail: q})) }""", query)
     frame.locator(".cm-content").first.click()
