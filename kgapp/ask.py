@@ -56,8 +56,13 @@ MONTHS = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", 
 OUT_OF_SCOPE = ("Esta vista responde preguntas sobre lo que el grafo contiene: personas, instituciones, obras, lugares, "
                 "hechos y períodos de la historia y la cultura de Chile.")
 NOT_WRITTEN = "No se pudo redactar la respuesta. Estas son las afirmaciones que el grafo tiene sobre la pregunta."
+# The provider refused the key (401, 402, 403: not active, or out of balance): not a fault of the
+# app's, nor of the question's, but the service to be renewed. The app pauses the questions
+# (kgapp/main.py) and the page says so, as a notice and not as an answer.
+PAUSED = ("Las preguntas están en pausa: el acceso de esta instalación al servicio de modelos de lenguaje "
+          "terminó o agotó su saldo, y debe renovarse. No es una falla de la aplicación: las respuestas "
+          "guardadas y el resto del sitio siguen disponibles.")
 FAILED = {
-    "refused": "La aplicación no puede consultar al modelo de lenguaje en este momento: su clave no está activa o agotó su saldo.",
     "busy": "El modelo de lenguaje no respondió. Intente de nuevo en un momento.",
     "request": "El modelo de lenguaje rechazó la consulta.",
     "invalid": "El modelo de lenguaje no entregó una respuesta que se pudiera leer. Intente de nuevo.",
@@ -641,7 +646,8 @@ def _row(g: dict, cited: set[int]) -> dict:
 def answer(graph: config.Graph, question: str, client: llm.Client, using: dict[str, str] | None = None) -> Iterator[dict]:
     """A question, answered. Yields what each step found, as the page shows it while it waits,
     and last {"step": "respuesta", "answer": what the page shows, "trace": what the log keeps
-    besides}. It never raises for a model's failure: that is an answer too, of kind "error"."""
+    besides}. It never raises for a model's failure: that is an answer too, of kind "error", or of
+    kind "pausa" when the provider refuses the key (the page shows that one as a notice)."""
     using = using or models()
     started = time.monotonic()
     question = " ".join(question.split())
@@ -780,7 +786,10 @@ def answer(graph: config.Graph, question: str, client: llm.Client, using: dict[s
         yield done("modelo", checked["text"], written.get("en_grafo") is not False, checked, rows)
     except llm.ModelError as exc:
         trace["failed"] = str(exc)
-        yield done("error", FAILED.get(exc.kind, FAILED["busy"]), False)
+        if exc.kind == "refused":
+            yield done("pausa", PAUSED, False)
+        else:
+            yield done("error", FAILED.get(exc.kind, FAILED["busy"]), False)
 
 
 def ask(graph: config.Graph, question: str, client: llm.Client, using: dict[str, str] | None = None) -> tuple[dict, dict]:

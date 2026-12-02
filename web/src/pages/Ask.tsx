@@ -10,7 +10,7 @@
 
 import { useEffect, useMemo, useRef, useState, type FormEvent } from 'react'
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router'
-import { ask, fmt } from '../api'
+import { ask, fmt, Paused } from '../api'
 import AnswerPanel from '../ask/AnswerPanel'
 import type { Answer, AskEvent, AskExample, AskStatus } from '../ask/types'
 import Examples from '../components/Examples'
@@ -100,7 +100,7 @@ export default function Ask() {
 
   useEffect(() => {
     let live = true
-    ask.status().then((s) => live && setStatus(s)).catch(() => live && setStatus({ available: false, question_chars: 300, models: {} }))
+    ask.status().then((s) => live && setStatus(s)).catch(() => live && setStatus({ available: false, pause: null, question_chars: 300, models: {} }))
     fontsReady().then(() => live && setReady(true))
     return () => { live = false }
   }, [])
@@ -131,7 +131,10 @@ export default function Ask() {
       .catch((e: Error) => {
         if (abort.signal.aborted) return
         setAsking(null)
-        setFailure(e.message)
+        // The provider refused the key: the questions are paused, which the page says as a
+        // notice, not as a failure (kgapp/main.py, PAUSE).
+        if (e instanceof Paused) setStatus((s) => ({ question_chars: 300, models: {}, ...s, available: false, pause: e.message }))
+        else setFailure(e.message)
       })
     return () => { abort.abort(); started.current = null }
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -215,7 +218,9 @@ export default function Ask() {
         </div>
         {failure && <div className="banner error">{failure}</div>}
         {cannot && !asking && (
-          <div className="banner ex-notice">Esta instalación no tiene un modelo de lenguaje configurado: muestra solo las respuestas guardadas.</div>
+          <div className="banner ex-notice">
+            {status?.pause ?? 'Esta instalación no tiene un modelo de lenguaje configurado: muestra solo las respuestas guardadas.'}
+          </div>
         )}
         {asking ? <Steps events={asking.events} /> : (
           <>
@@ -277,6 +282,7 @@ export default function Ask() {
           />
           <button type="submit" className="btn primary" disabled={status !== null && !status.available}>Preguntar</button>
         </form>
+        {status?.pause && <div className="banner ex-notice ask-pause">{status.pause}</div>}
         <AnswerPanel
           answer={answer} explorer={explorer} onPoint={setPointed}
           onCite={(n) => { const st = rowOf(n)?.statements[0]; if (st) selectIt({ statement: st.id }) }}

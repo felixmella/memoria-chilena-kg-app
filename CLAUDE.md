@@ -49,7 +49,10 @@ Read first:
   databases' 10 s, nothing that sees or stops others' queries, the system database only read,
   turns per visitor and per graph); Neo4j's ports stay on 127.0.0.1; a health check restarts a
   database a query has held for 20 s; each Neo4j container has 2 CPUs and 2 GB. The author
-  declined a password and a second set of databases for the console. 233 tests pass (107
+  declined a password and a second set of databases for the console. A key the provider
+  refuses (401, 402, 403: the demonstration's limit reached) pauses the questions for ten
+  minutes with a notice, not an error (`ask.PAUSED`, `main.PAUSE`, `docs/QUESTIONS.md`); to
+  see it without spending, point `LLM_BASE_URL` at a local stand-in that answers 402. 233 tests pass (107
   offline).
 - **Not done**: the deployment itself, by the university (it needs HTTPS in front,
   `FORWARDED_ALLOW_IPS` for that proxy, and a key with a small limit); and the competency

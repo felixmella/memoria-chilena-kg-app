@@ -158,10 +158,16 @@ def test_what_is_no_question_for_the_graph_stops_at_the_reading(pilot):
 
 
 def test_a_model_that_fails_is_an_answer_too(pilot):
+    # The provider refusing the key is no fault: the questions pause (the page shows a notice).
     def refuse(step, system, user):
         raise llm.ModelError("refused", "402")
     found, trace = ask.ask(pilot, QUESTION, llm.Fake(refuse), USING)
-    assert found["kind"] == "error" and "saldo" in found["text"] and trace["failed"].startswith("refused")
+    assert found["kind"] == "pausa" and found["text"] == ask.PAUSED and trace["failed"].startswith("refused")
+
+    def busy(step, system, user):
+        raise llm.ModelError("busy", "503")
+    found, _ = ask.ask(pilot, QUESTION, llm.Fake(busy), USING)
+    assert found["kind"] == "error" and found["text"] == ask.FAILED["busy"]
 
     def write_badly(step, system, user):
         if step == "responder":
@@ -201,3 +207,42 @@ def test_the_api_streams_the_steps_keeps_the_answer_and_gives_it_again(pilot, mo
     refused = client.post("/api/graphs/pilot-v3-01/ask", json={"question": QUESTION, "again": True})
     assert refused.status_code == 429 and "minuto" in refused.json()["detail"]
     assert asked.count("leer") == 2
+
+
+def test_a_refused_key_pauses_the_questions_and_they_try_again_later(pilot, monkeypatch, tmp_path):
+    monkeypatch.setenv("KG_DEV", "1")
+    monkeypatch.setenv("KG_VAR", str(tmp_path))
+    working, asked = [True], []
+
+    def answer(step, system, user):
+        asked.append(step)
+        if not working[0]:
+            raise llm.ModelError("refused", "402")
+        if step == "leer":
+            return READ
+        if step == "consultar":
+            return {"consultas": [query([("E1", "objeto")], ["nombrar"])], "ver_antes": False}
+        return {"respuesta": "Arturo Alessandri Palma lo nombró en 1924 [2].", "en_grafo": True}
+    monkeypatch.setattr(main, "_ask", {"client": llm.Fake(answer), "limits": asklog.Limits()})
+    client = TestClient(main.app)
+    events = lambda res: [json.loads(line) for line in res.text.splitlines()]
+    assert client.post("/api/graphs/pilot-v3-01/ask", json={"question": QUESTION}).status_code == 200    # kept
+    assert client.get("/api/ask").json()["pause"] is None
+
+    # The balance runs out: a question gets the notice, not an answer, and the questions pause.
+    working[0] = False
+    other = "¿Quién fue Pedro Aguirre Cerda?"
+    assert events(client.post("/api/graphs/pilot-v3-01/ask", json={"question": other})) == [{"step": "pausa", "message": ask.PAUSED}]
+    status = client.get("/api/ask").json()
+    assert status["available"] is False and status["pause"] == ask.PAUSED
+    # Meanwhile nothing is asked of the provider, and the kept answers are still given.
+    before = len(asked)
+    assert events(client.post("/api/graphs/pilot-v3-01/ask", json={"question": other}))[0]["step"] == "pausa"
+    assert events(client.post("/api/graphs/pilot-v3-01/ask", json={"question": QUESTION}))[0]["answer"]["kept"] is True
+    assert len(asked) == before
+
+    # After the pause, the next question tries again: a renewed balance takes over by itself.
+    main._ask["paused"] -= main.PAUSE + 1
+    working[0] = True
+    assert client.get("/api/ask").json() | {"models": None} == {"available": True, "pause": None, "question_chars": 300, "models": None}
+    assert events(client.post("/api/graphs/pilot-v3-01/ask", json={"question": other}))[-1]["step"] == "respuesta"

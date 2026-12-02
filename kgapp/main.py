@@ -13,6 +13,7 @@ from __future__ import annotations
 import json
 import sys
 import threading
+import time
 from contextlib import asynccontextmanager
 from pathlib import Path
 
@@ -196,6 +197,18 @@ def ask_limits() -> asklog.Limits:
         return _ask["limits"]
 
 
+# When the provider refuses the key (not active, or out of balance: ask.PAUSED), the questions
+# pause: for PAUSE seconds the page says so and nothing is asked of the provider; then the next
+# question tries again, so a balance renewed on the same key takes over by itself (a new key
+# goes into .env, and the app started again takes it at once).
+PAUSE = 600.0
+
+
+def paused() -> bool:
+    since = _ask.get("paused")
+    return since is not None and time.monotonic() - since < PAUSE
+
+
 class Asked(BaseModel):
     question: str
     again: bool = False          # ask the model even if an answer to this question is kept
@@ -203,9 +216,11 @@ class Asked(BaseModel):
 
 @app.get("/api/ask")
 def ask_status() -> dict:
-    """Whether questions can be asked here (there is a key), and how long one may be."""
-    return {"available": ask_client() is not None, "question_chars": llm.settings().get("limits", {}).get("question_chars", 300),
-            "models": ask.models()}
+    """Whether questions can be asked here (there is a key, and the provider has not refused it
+    lately: then `pause` is the notice to show), and how long one may be."""
+    stopped = paused()
+    return {"available": ask_client() is not None and not stopped, "pause": ask.PAUSED if stopped else None,
+            "question_chars": llm.settings().get("limits", {}).get("question_chars", 300), "models": ask.models()}
 
 
 @app.get("/api/graphs/{name}/ask/examples")
@@ -247,6 +262,8 @@ def ask_question(name: str, body: Asked, request: Request) -> StreamingResponse:
     client = ask_client()
     if client is None:
         raise HTTPException(503, "Esta instalación no tiene un modelo de lenguaje configurado: solo muestra las respuestas guardadas.")
+    if paused():
+        return StreamingResponse(iter([line({"step": "pausa", "message": ask.PAUSED})]), media_type="application/x-ndjson")
     limits = ask_limits()
     refusal = limits.take(request.client.host if request.client else "?")
     if refusal:
@@ -262,7 +279,14 @@ def ask_question(name: str, body: Asked, request: Request) -> StreamingResponse:
                         asklog.save(event["answer"], event["trace"], key, setup)
                     except Exception as exc:  # noqa: BLE001 (an answer is not lost for its log)
                         print(f"ask: the answer {event['answer']['id']} was not logged: {exc}", file=sys.stderr)
-                    yield line({"step": "respuesta", "answer": event["answer"]})
+                    if event["answer"]["kind"] == "pausa":
+                        # Kept in the log, as the day the service stopped; shown as a notice, not an answer.
+                        _ask["paused"] = time.monotonic()
+                        print(f"ask: the provider refused the key ({event['trace'].get('failed')}): questions paused "
+                              f"for {PAUSE / 60:.0f} min; renew the key or its balance (.env, DEEPINFRA_API_KEY)", file=sys.stderr)
+                        yield line({"step": "pausa", "message": event["answer"]["text"]})
+                    else:
+                        yield line({"step": "respuesta", "answer": event["answer"]})
                 else:
                     yield line(event)
         except (ServiceUnavailable, Neo4jError, OSError):

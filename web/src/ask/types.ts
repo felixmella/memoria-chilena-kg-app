@@ -34,13 +34,14 @@ export type Candidate = {
 export type Call = { step: string; model: string; prompt_tokens: number; completion_tokens: number; seconds: number; cost: number }
 
 /** An answer. `kind`: written by the model, said by the application alone (nothing found, or no
-    question for the graph), the rows without a text (the model failed to write), or an error. */
+    question for the graph), the rows without a text (the model failed to write), an error, or the
+    provider refusing the key (the log keeps it; the page shows a notice instead, `pausa` below). */
 export type Answer = {
   id: string
   graph: string
   question: string
   asked_at: string
-  kind: 'modelo' | 'aplicacion' | 'fuera' | 'sin_texto' | 'error'
+  kind: 'modelo' | 'aplicacion' | 'fuera' | 'sin_texto' | 'error' | 'pausa'
   inGraph: boolean
   text: string
   sentences: Sentence[]
@@ -65,6 +66,9 @@ export type AskEvent =
   | { step: 'redactar'; rows: number }
   | { step: 'respuesta'; answer: Answer }
   | { step: 'error'; message: string }
+  /** The provider refused the key: the questions are paused (not a fault), and this is why. */
+  | { step: 'pausa'; message: string }
 
-export type AskStatus = { available: boolean; question_chars: number; models: Record<string, string> }
+/** `pause`: while the questions are paused (the provider refused the key), the notice to show. */
+export type AskStatus = { available: boolean; pause: string | null; question_chars: number; models: Record<string, string> }
 export type AskExample = { id: string; question: string; inGraph: boolean }

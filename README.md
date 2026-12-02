@@ -151,7 +151,11 @@ run in Edge (Chromium); Safari has not been tried.
 again. A question costs about USD 0.0003; a key with a spending limit of its own is the
 budget, and the application keeps one visitor from spending it (`config/app.json`, `ask`).
 Without a key, Preguntar shows the eleven example answers kept in `config/ask_examples/`, and
-everything else works offline.
+everything else works offline. When the key's limit is reached (or the key ends), Preguntar
+says that the questions are paused until the access is renewed, as a notice and not as an
+error, and keeps the kept answers. It tries the provider again every ten minutes, so a balance
+renewed on the same key takes over by itself; a new key goes into `.env`, and `docker compose
+up -d` starts the app again with it.
 
 **On a server**, the steps above on Linux with Docker Compose v2 and Python 3.13 (the importer
 runs on the host). 4 GB of memory and 2 CPUs are enough: the app uses about 2.5 GB at rest.

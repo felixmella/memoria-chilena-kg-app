@@ -462,7 +462,15 @@ script from emptying it (`config/app.json`, `ask.limits`): a question of at most
 characters; per visitor, 4 questions a minute and 30 an hour; for everyone together, 20 a
 minute; 4 answered at once. A question answered from what is kept counts for nothing. One
 question is at most five model calls of bounded size (USD 0.002 at the very most; 0.0003 as a
-rule). When the key is refused or out of balance the answer says so, and the kept answers stay.
+rule). When the provider refuses the key (401, 402, 403: not active, or out of balance), the
+questions pause (since 2026-12-02, the author's request: the limit running out is the plan, not
+a fault, and should not read as one). The page says so as a notice, in the app's blue and not
+as an error or an answer, with no permanent link: the access to the service of language
+models ended or ran out and is to be renewed, and the kept answers and the rest of the site
+are there. For ten minutes nothing is asked of the provider and the button is off; then the
+next question tries again, so a balance renewed on the same key takes over by itself; a new
+key goes into `.env`, and the app, started again, takes it at once. The server's log says what
+to renew, and the question log keeps the attempt (kind `pausa`).
 
 **What a question can do.** It reaches a model only as the text of a user message. What the
 first model returns is cut to a reading (up to six names of 80 characters, two years, one of

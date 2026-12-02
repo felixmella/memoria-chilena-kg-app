@@ -125,6 +125,9 @@ export const api = {
 
 const graphPath = (graph: string) => `/api/graphs/${encodeURIComponent(graph)}`
 
+/** The questions are paused: the provider refused the key. Not a fault; `message` says why. */
+export class Paused extends Error {}
+
 /** The questions (kgapp/ask.py). */
 export const ask = {
   status: () => get<AskStatus>('/api/ask'),
@@ -155,6 +158,7 @@ export const ask = {
       if (!line.trim()) return
       const event = JSON.parse(line) as AskEvent
       if (event.step === 'error') throw new Error(event.message)
+      if (event.step === 'pausa') throw new Paused(event.message)
       if (event.step === 'respuesta') answer = event.answer
       onEvent(event)
     }
