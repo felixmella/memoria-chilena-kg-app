@@ -401,11 +401,11 @@ def test_cypher_view_cannot_write(page):
     page.goto(BASE + "/cypher")
     browser = page.frame_locator("iframe")
     browser_connected(page, "corpus-final")
-    # The Browser connects in read access mode and refuses a write itself...
+    # The console reads, whatever the Browser asks (kgapp/console.py), on a database that is
+    # read-only besides (tests/test_readonly_db.py)...
     run_in_browser(page, "CREATE (n:Intruso) RETURN n")
     browser.get_by_text("Writing in read access mode not allowed").first.wait_for(timeout=15000)
-    # ...and a visitor who switches it to write mode is still read by the console
-    # (kgapp/console.py), on a database that is read-only besides (tests/test_readonly_db.py).
+    # ...even after a visitor switches the Browser to write mode.
     run_in_browser(page, ":access-mode write")
     browser.get_by_text("Access mode set to write").first.wait_for(timeout=15000)
     run_in_browser(page, "CREATE (n:Intruso) RETURN n")
@@ -418,13 +418,15 @@ def test_cypher_view_connects_each_graph(page):
     assert frame.get_attribute("src") == "/neo4j/corpus-final/browser/"
     browser_connected(page, "corpus-final")
     # The Browser shows its editor and results, with the database overview and the history
-    # beside them; not its welcome frame, connection bar or other panels (kgapp/browser_proxy.py).
+    # beside them; not its welcome frame, connection bar or other panels (kgapp/browser_proxy.py),
+    # nor a first frame of its own (`:access-mode read` was one until 2026-12-02).
     browser = page.frame_locator("iframe")
     shown = [b.get_attribute("aria-label") for b in browser.locator('[data-testid="query-side-nav"] button[aria-label]').all()
              if b.is_visible()]
     assert shown == ["Database overview", "History"]
     assert not browser.get_by_test_id("instance-menu-button").is_visible()
     assert browser.get_by_text(":welcome").count() == 0
+    assert browser.get_by_text(":access-mode").count() == 0
     # The examples that draw the graph best come first, all of them on request; what each graph
     # is, also on request (the same beside the graph's choice in every view).
     examples = page.locator(".cypher-panel-list .example")

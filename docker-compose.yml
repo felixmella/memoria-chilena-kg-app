@@ -69,7 +69,9 @@ x-neo4j-env: &neo4j-env
   NEO4J_dbms_security_procedures_allowlist: apoc.create.vNode,apoc.create.vNodes,apoc.create.vRelationship,apoc.create.vPattern,apoc.create.vPatternFull,apoc.nodes.group,apoc.coll.*,apoc.text.*,apoc.map.*,apoc.convert.*,apoc.meta.*,apoc.agg.*,apoc.label.*,apoc.node.*,apoc.nodes.*,apoc.path.*,apoc.date.*,apoc.temporal.*,apoc.number.*,apoc.math.*,apoc.util.md5,apoc.util.sha1
   NEO4J_dbms_usage__report_enabled: "false"
   NEO4J_client_allow__telemetry: "false"
-  NEO4J_browser_post__connect__cmd: access-mode read
+  # No post-connect command: the Browser's own read mode (`:access-mode read`, shown as its first
+  # frame) invited switching it back, and decides nothing: the console reads, whatever the
+  # Browser asks (kgapp/console.py).
   NEO4J_server_memory_heap_initial__size: 512m
   NEO4J_server_memory_heap_max__size: 1G
   NEO4J_server_memory_pagecache_size: 384m
