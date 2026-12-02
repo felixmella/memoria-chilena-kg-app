@@ -219,6 +219,11 @@ is outside it, or optional:
   instead of a note that its figures were the final graph's. Last, the explorer's timeline got
   one axis for results that spread alike (both graphs open on 1500), with what lies far
   beyond it as a bar of its own instead of inside its first or last bar (`docs/EXPLORER.md`).
+  On 2026-12-02, having shown the app, the author found that an answer's drawing drew the eye
+  away from the answer, which the explorer already shows as its own: the answer now leads the
+  page (a blue rule, larger text, the page's heading, the focus), and the drawing stays faded
+  until it, or a citation, is pointed at, or something in it is selected
+  (`docs/QUESTIONS.md`, "The page").
 - **Views 2 and 3**: each designed in its own session from the author's brief, then built
   (2026-11-29).
 - **View 2** (2026-11-29, `docs/EXPLORER.md`): the author read the design, found the

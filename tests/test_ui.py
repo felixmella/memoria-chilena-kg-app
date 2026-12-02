@@ -300,6 +300,9 @@ def test_an_answer_cites_rows_that_lead_to_their_sentences(page):
     assert re.search(r"/preguntar/a_[0-9a-f]+$", page.url)
     answer = page.locator(".ask-answer").first.inner_text()
     assert "Arturo Alessandri Palma" in answer and "1924" in answer
+    # The answer leads the page: its heading is the page's, and it takes the focus.
+    assert page.get_by_role("heading", level=1).all_inner_texts() == ["Respuesta"]
+    assert page.evaluate("document.activeElement.classList.contains('ask-result')")
     cites = page.locator(".ask-cite")
     numbers = cites.all_inner_texts()
     # The rows drawn are the rows cited, each beside the number of its citation.
@@ -352,7 +355,7 @@ def test_when_the_graph_has_no_answer_the_application_says_so(page):
     open_example(page, "¿En qué año recibió Vicente Huidobro el Premio Nobel de Literatura?")
     assert "no tiene ninguna afirmación en que participen a la vez Vicente Huidobro y Premio Nobel de Literatura" in page.locator(".ask-answer").first.inner_text()
     assert "ningún modelo la redactó" in page.locator(".ask-check").first.inner_text()
-    page.get_by_role("heading", level=1, name="Ninguna afirmación").wait_for()
+    page.get_by_role("heading", level=2, name="Ninguna afirmación").wait_for()
     assert page.locator("svg.ex-graph").count() == 0
     bridge = page.locator(".ask-answer a").first                  # the entities that join the two, as in the explorer
     assert bridge.get_attribute("href").count("e=e_") == 3

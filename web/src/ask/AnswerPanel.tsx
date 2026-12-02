@@ -1,8 +1,9 @@
 // An answer, beside the drawing of what it cites (docs/QUESTIONS.md): its text with each
 // citation as a number that lights its row; what it is (who wrote it, what was checked); what
 // was asked of the graph, each query a link into the explorer; and, for whoever asks, how it
-// was answered.
+// was answered. The text is the page's headline, and takes the focus when it arrives.
 
+import { useEffect, useRef } from 'react'
 import { Link } from 'react-router'
 import { fmt } from '../api'
 import { TypeIcon } from '../explorer/icons'
@@ -27,45 +28,49 @@ export default function AnswerPanel({ answer, explorer, onPoint, onCite, onAgain
   const { stats } = answer
   const written = answer.kind === 'modelo'
   const when = new Date(answer.asked_at).toLocaleDateString('es-CL', { day: 'numeric', month: 'long', year: 'numeric' })
+  const result = useRef<HTMLElement>(null)
+  useEffect(() => { result.current?.focus({ preventScroll: true }) }, [answer.id])
   return (
     <>
-      <h2 className="ask-h">Respuesta</h2>
-      <p className={answer.kind === 'error' ? 'ask-answer failed' : 'ask-answer'}>
-        {answer.sentences.map((s, k) => (
-          <span key={k} className={s.flags.length ? 'ask-flagged' : undefined} title={s.flags.length ? `No está en lo que cita: ${s.flags.join(', ')}` : undefined}>
-            {s.text.split(/(\[C?\d+\])/).map((piece, i, pieces) => {
-              const m = /^\[(C?)(\d+)\]$/.exec(piece)
-              if (!m) return i + 1 < pieces.length ? piece.trimEnd() : piece
-              if (m[1]) {
-                const q = answer.queries[Number(m[2]) - 1]
-                const lv = q?.levels[q.ownLevel ?? 0]
-                return lv ? <Link key={i} className="ask-count" to={explorer(lv.url)} title="Conteo de la base de datos: ver estas afirmaciones en el explorador">ver</Link> : null
-              }
-              const n = Number(m[2])
-              return (
-                <button
-                  key={i} type="button" className="ask-cite" aria-label={`Afirmación ${n}`}
-                  onMouseEnter={() => onPoint(n)} onMouseLeave={() => onPoint(null)} onFocus={() => onPoint(n)} onBlur={() => onPoint(null)}
-                  onClick={() => onCite(n)}
-                >
-                  {n}
-                </button>
-              )
-            })}{' '}
-          </span>
-        ))}
-      </p>
-      {answer.bridges.length > 0 && (
-        <p className="ask-answer">
-          Las conectan otras entidades:{' '}
-          {answer.bridges.slice(0, 6).map((b, k) => (
-            <span key={b.key}>
-              {k > 0 && ', '}
-              <Link to={explorer([...answer.focal, b.key].map((e) => `e=${e}`).join('&'))}>{b.name}</Link>
+      <section className="ask-result" ref={result} tabIndex={-1} aria-labelledby="ask-result-h">
+        <h1 className="ask-result-h" id="ask-result-h">Respuesta</h1>
+        <p className={answer.kind === 'error' ? 'ask-answer failed' : 'ask-answer'}>
+          {answer.sentences.map((s, k) => (
+            <span key={k} className={s.flags.length ? 'ask-flagged' : undefined} title={s.flags.length ? `No está en lo que cita: ${s.flags.join(', ')}` : undefined}>
+              {s.text.split(/(\[C?\d+\])/).map((piece, i, pieces) => {
+                const m = /^\[(C?)(\d+)\]$/.exec(piece)
+                if (!m) return i + 1 < pieces.length ? piece.trimEnd() : piece
+                if (m[1]) {
+                  const q = answer.queries[Number(m[2]) - 1]
+                  const lv = q?.levels[q.ownLevel ?? 0]
+                  return lv ? <Link key={i} className="ask-count" to={explorer(lv.url)} title="Conteo de la base de datos: ver estas afirmaciones en el explorador">ver</Link> : null
+                }
+                const n = Number(m[2])
+                return (
+                  <button
+                    key={i} type="button" className="ask-cite" aria-label={`Afirmación ${n}`}
+                    onMouseEnter={() => onPoint(n)} onMouseLeave={() => onPoint(null)} onFocus={() => onPoint(n)} onBlur={() => onPoint(null)}
+                    onClick={() => onCite(n)}
+                  >
+                    {n}
+                  </button>
+                )
+              })}{' '}
             </span>
-          ))}.
+          ))}
         </p>
-      )}
+        {answer.bridges.length > 0 && (
+          <p className="ask-answer">
+            Las conectan otras entidades:{' '}
+            {answer.bridges.slice(0, 6).map((b, k) => (
+              <span key={b.key}>
+                {k > 0 && ', '}
+                <Link to={explorer([...answer.focal, b.key].map((e) => `e=${e}`).join('&'))}>{b.name}</Link>
+              </span>
+            ))}.
+          </p>
+        )}
+      </section>
       <p className="ask-check">
         {written
           ? <>

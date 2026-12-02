@@ -2,7 +2,8 @@
 // model turns it into queries of the explorer, another writes the answer from the statements
 // they select, and the application checks it (kgapp/ask.py). The page is the explorer's, with
 // the answer where the explorer has its filters: the cited statements drawn in the centre, the
-// detail of one on the right.
+// detail of one on the right. The answer is what the page leads with: the drawing stays in the
+// background until it, or a citation, is pointed at, or something in it is selected.
 //
 //   /preguntar           the box and, on request, the kept examples; with ?q= it asks that question
 //   /preguntar/<id>      an answer, as it was given (its permanent link)
@@ -266,7 +267,7 @@ export default function Ask() {
   const others = graphs.filter((g) => g.name !== answer.graph)
   const pointedId = pointed === null ? null : rowOf(pointed)?.statements[0].id ?? null
   return (
-    <div className={`ex ask${selection ? ' with-detail' : ''}`}>
+    <div className={`ex ask${selection ? ' with-detail' : ''}${pointed !== null ? ' pointing' : ''}`}>
       <section className="ask-side">
         <form className="ask-form" onSubmit={submit}>
           <label className="panel-label" htmlFor="ask-q">Pregunta al {graphs.find((g) => g.name === answer.graph)?.label.toLowerCase() ?? 'grafo'}</label>
@@ -294,11 +295,11 @@ export default function Ask() {
 
       <section className="ex-stage">
         <header className="ex-summary ask-summary">
-          <h1>
+          <h2>
             {shown.length === 0 ? 'Ninguna afirmación'
               : every ? `Las ${fmt(shown.length)} afirmaciones que el modelo leyó`
               : cited.length === 1 ? 'La afirmación citada' : `Las ${fmt(cited.length)} afirmaciones citadas`}
-          </h1>
+          </h2>
           <p className="ex-sub">
             {shown.length > 0 && <span>{every ? 'las citadas, con su número en azul' : `de ${some(minisites, 'minisitio', 'minisitios')}`} · en orden cronológico</span>}
             {answer.rows.length > cited.length && (

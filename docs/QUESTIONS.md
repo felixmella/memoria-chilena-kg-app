@@ -179,7 +179,9 @@ The page is the explorer's, with the answer where the explorer has its filters: 
 the filters, and wrote what they found.
 
 - **Left: the question and its answer.** The question; the answer, with each citation as a
-  small number; one line on what the answer is (written by a language model from so many
+  small number, and the page's headline: a blue rule beside it, larger text, the page's
+  heading, and the focus when it arrives (2026-12-02: shown to an audience, the drawing beside
+  it drew the eye first); one line on what the answer is (written by a language model from so many
   statements; its citations checked); then **"Lo que se consultó en el grafo"**, always in
   sight: each query in the explorer's words, how many statements it selects, and "Ver en el
   explorador", which opens exactly that query. This is how the graph's part in the answer
@@ -187,7 +189,9 @@ the filters, and wrote what they found.
 - **Centre: the cited statements, drawn** as view 2 draws them: a chronology that is a graph,
   whoever acts on the left, every other participant on its edge with its role, the entities of
   the question as coloured lanes, the number of each citation beside its row. "Ver las N que
-  leyó" draws every row the model read, the cited ones marked (`10`).
+  leyó" draws every row the model read, the cited ones marked (`10`). It stays faded, behind
+  the answer, until it or a citation is pointed at or something in it is selected: the drawing
+  is the explorer's, which has it as its own subject.
 - **Right: the detail** of a statement, the explorer's own panel: the sentence in its stored
   text, the minisite, the licence, the roles, the other sentences that state the same fact.
 - **Pointing** at a citation lights its row; pointing at a row shows its sentences (`11`);
@@ -212,7 +216,7 @@ the filters, and wrote what they found.
   answered (Acerca), and the lead is one sentence.
 - **The other graph**: "Preguntar lo mismo al grafo de tripletas", under the answer. `01` and
   `02` are the thesis's comparison, made by a question.
-- **Width**: three columns from 1,500 px (420, the drawing, 372); narrower ones below, all
+- **Width**: three columns from 1,500 px (460, the drawing, 372); narrower ones below, all
   three kept, since an answer is read against the sentence of what it cites; one column below
   1,000 px.
 
