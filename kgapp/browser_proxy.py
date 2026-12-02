@@ -7,9 +7,10 @@ headers kept. Being same-origin also lets the Cypher view put an example query i
 Browser's editor.
 
 The Browser looks for its connection at its own path minus `/browser` (here
-`/neo4j/<graph>/`), and Neo4j's answer there is rewritten to name the graph's Bolt port on
-the host the user's page came from. Only those two paths are proxied: Neo4j's HTTP query
-endpoints stay unreachable from here, and the Browser talks to the database over Bolt.
+`/neo4j/<graph>/`), and Neo4j's answer there is rewritten to name the console's address in
+this app. The Browser connects there over HTTP (Neo4j's Query API), and its queries go through
+kgapp/console.py, under that module's rules; nothing else of Neo4j's HTTP is reachable from
+here, and visitors are not offered Bolt (2026-12-02).
 
 Two of the Browser's files are served adapted, so that it shows the editor and its results
 with the database overview and the history beside them, and nothing else (2026-12-01, the
@@ -114,8 +115,11 @@ async def discovery(name: str, request: Request) -> Response:
     except httpx.HTTPError:
         raise HTTPException(502, f"La base de datos de «{name}» no responde.")
     doc = upstream.json()
-    bolt = f"bolt://{request.url.hostname}:{graph.bolt_port}"
-    return JSONResponse({"bolt_routing": bolt, "bolt_direct": bolt,
+    # The console's address is this app's (kgapp/console.py). The Browser fills its connection
+    # form from `bolt_direct`, whatever its scheme: it is named there for a visitor whose
+    # Browser was not handed its connection (web/src/pages/Cypher.tsx).
+    here = f"{request.url.scheme}://{request.url.netloc}/neo4j/{name}"
+    return JSONResponse({"bolt_direct": here, "query": here + "/db/{databaseName}/query/v2",
                          "neo4j_version": doc.get("neo4j_version"),
                          "neo4j_edition": doc.get("neo4j_edition")})
 

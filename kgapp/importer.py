@@ -27,7 +27,7 @@ import subprocess
 import sys
 import time
 
-from neo4j import GraphDatabase
+from neo4j import GraphDatabase, Query
 from neo4j.exceptions import ClientError, Neo4jError, ServiceUnavailable
 
 from . import config
@@ -37,6 +37,9 @@ from .texts import check_offsets
 PIPELINE_PORTS = range(7684, 7701)
 NODE_BATCH = 2000
 REL_BATCH = 5000
+# Seconds a statement of the load may take: the databases' own default is the console's
+# 10 s (docker-compose.yml), and building the indexes alone may take minutes.
+LOAD_TIME = 900.0
 
 # Created before the load: the keys (the load matches relationships' ends on them) and what
 # the app's views search and filter on. The full-text indexes fold accents and case.
@@ -125,19 +128,23 @@ def _batches(rows: list, size: int):
         yield rows[i:i + size]
 
 
+def run(driver, text: str, **params):
+    """A statement of the import, with the time it may take."""
+    return driver.execute_query(Query(text, timeout=LOAD_TIME), database_="neo4j", **params)
+
+
 def load(driver, snap: dict) -> None:
     from .snapshot import decode
 
     for stmt in SCHEMA:
-        driver.execute_query(stmt, database_="neo4j")
+        run(driver, stmt)
 
     for label, rows in snap["nodes"].items():
         # Labels and keys are interpolated only from the KEYS constant (read_snapshot refuses
         # any other label).
         for batch in _batches(rows, NODE_BATCH):
-            driver.execute_query(f"UNWIND $rows AS r CREATE (n:{label}) SET n = r",
-                                 rows=[{k: decode(v) for k, v in r.items()} for r in batch],
-                                 database_="neo4j")
+            run(driver, f"UNWIND $rows AS r CREATE (n:{label}) SET n = r",
+                rows=[{k: decode(v) for k, v in r.items()} for r in batch])
         log(f"  {len(rows):>7,} {label}")
 
     groups: dict[tuple, list] = {}
@@ -149,20 +156,18 @@ def load(driver, snap: dict) -> None:
         query = (f"UNWIND $rows AS r MATCH (a:{sl} {{{KEYS[sl]}: r.s}}) "
                  f"MATCH (b:{el} {{{KEYS[el]}: r.e}}) CREATE (a)-[x:{rtype}]->(b) SET x = r.p")
         for batch in _batches(rows, REL_BATCH):
-            driver.execute_query(query, rows=[
+            run(driver, query, rows=[
                 {"s": r["start"][1], "e": r["end"][1],
-                 "p": {k: decode(v) for k, v in r["props"].items()}} for r in batch],
-                database_="neo4j")
+                 "p": {k: decode(v) for k, v in r["props"].items()}} for r in batch])
         log(f"  {len(rows):>7,} {rtype} ({sl} -> {el})")
 
-    driver.execute_query("CALL db.awaitIndexes(600)", database_="neo4j")
+    run(driver, "CALL db.awaitIndexes(600)")
 
 
 def graph_counts(driver) -> dict[str, int]:
-    rec, _, _ = driver.execute_query(
-        "MATCH (n) RETURN labels(n)[0] AS label, count(*) AS n", database_="neo4j")
+    rec, _, _ = run(driver, "MATCH (n) RETURN labels(n)[0] AS label, count(*) AS n")
     counts = {r["label"]: r["n"] for r in rec}
-    rec, _, _ = driver.execute_query("MATCH ()-[r]->() RETURN count(r) AS n", database_="neo4j")
+    rec, _, _ = run(driver, "MATCH ()-[r]->() RETURN count(r) AS n")
     counts["relationships"] = rec[0]["n"]
     return counts
 
@@ -221,7 +226,7 @@ def import_graph(graph: config.Graph) -> None:
         if not refuses_writes(driver):
             raise SystemExit(f"{graph.name}: the database accepted a write after the restart; "
                              "it is NOT read-only. Check KG_READ_ONLY in docker-compose.yml.")
-    log(f"{graph.name}: done, read-only on bolt://localhost:{graph.bolt_port}")
+    log(f"{graph.name}: done, read-only on bolt://localhost:{graph.bolt_port} (this machine only)")
 
 
 def main(argv: list[str] | None = None) -> None:

@@ -6,35 +6,61 @@
 #   docker compose --profile dev up -d    also the pilot (tests, quick checks)
 #   docker compose stop                   stop; the imported data stays in the volumes
 #
-# Served read-only to anyone who opens the Cypher view, including Neo4j's own Browser:
+# Their ports are bound to 127.0.0.1: only the app server and this machine reach them. Visitors
+# reach a database only through the app: the explorer and the questions through its API, and
+# the Cypher view, Neo4j's own Browser, through kgapp/console.py, which passes its queries on to
+# Neo4j's Query API under rules a visitor's program cannot change (read access, nothing that
+# sees or stops other people's work, the system database only read, a few queries at a time per
+# visitor and per graph). Besides:
 # - the database is read-only (KG_READ_ONLY is set to false only by the importer, for one
 #   container, while it loads);
-# - every transaction has a timeout and a memory ceiling;
+# - every transaction has a memory ceiling, and 10 s unless its client names another time,
+#   longer or none (measured on 2026-12-02, docs/PLAN.md): the app's own queries and the
+#   importer's do, over Bolt; the console drops the time a visitor's request names, so a
+#   console query has 10 s, whatever it asks;
+# - a query that loops inside one expression ignores both its timeout and termination: the
+#   health check below stops Neo4j once a query has run for 20 s, and Docker starts it again
+#   (in about 15 s; the data is read-only, nothing is lost). It stands down while the importer
+#   loads, whose index build may take minutes;
+# - each container has a ceiling of CPUs (KG_NEO4J_CPUS, 2 unless set; it may not exceed the
+#   machine's) and of memory;
 # - LOAD CSV can reach neither files nor the network; APOC is limited to the virtual
 #   nodes and relationships that the example queries draw (no loads, exports or jobs);
 # - no telemetry is sent (the Browser makes no outgoing requests unless the server sets
 #   browser.allow_outgoing_connections, which this version does not even declare);
 # - no authentication: there is no account to take over, and nothing to write anyway.
 #
-# Ports are bound to 127.0.0.1 and stay clear of the pipeline's (7684-7700): Bolt on 77xx,
-# for the Browser in the user's page and for the app server; HTTP (the Browser's files and
-# the discovery document) on 771x, reached only through the app server's proxy.
+# Ports stay clear of the pipeline's (7684-7700): Bolt on 77xx, for the app server; HTTP (the
+# Browser's files, the discovery document and the Query API) on 771x, reached through the app.
 
 name: kgapp
 
 x-neo4j: &neo4j
   image: neo4j:5.26.30-community
   restart: unless-stopped
+  cpus: ${KG_NEO4J_CPUS:-2}
+  mem_limit: 2g
   healthcheck:
-    test: ["CMD-SHELL", "wget -q -O /dev/null http://localhost:7474/ || exit 1"]
+    # Healthy while Neo4j answers. While it is read-only, a query that has run for 20 s has
+    # escaped both the console's 10 s and termination (above): Neo4j is stopped, and Docker
+    # starts it again. A transaction left open with no query running is not counted.
+    test:
+      - CMD-SHELL
+      - >-
+        r=$$(wget -q -O - --header='Content-Type: application/json'
+        --post-data='{"statement": "SHOW TRANSACTIONS YIELD currentQueryElapsedTime AS t WHERE t.seconds >= 20 RETURN count(*) AS n"}'
+        http://localhost:7474/db/neo4j/query/v2) || exit 1;
+        [ "$$NEO4J_server_databases_default__to__read__only" = true ] || exit 0;
+        case "$$r" in *'"values":[[0]]'*) exit 0 ;; esac;
+        echo "a query has run for 20 s: restarting Neo4j" >&2; pkill -9 java; exit 1
     interval: 5s
-    timeout: 3s
+    timeout: 4s
     retries: 30
 
 x-neo4j-env: &neo4j-env
   NEO4J_AUTH: none
   NEO4J_server_databases_default__to__read__only: ${KG_READ_ONLY:-true}
-  NEO4J_db_transaction_timeout: 30s
+  NEO4J_db_transaction_timeout: 10s
   NEO4J_db_memory_transaction_max: 512m
   NEO4J_db_memory_transaction_total_max: 768m
   NEO4J_dbms_security_allow__csv__import__from__file__urls: "false"

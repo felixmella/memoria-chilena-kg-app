@@ -37,12 +37,22 @@ Read first:
   `kgapp/queries/ejemplos.cypher`, measured on corpus-final-triples), Neo4j's Browser is
   reduced to the editor, the database overview and the history (`kgapp/browser_proxy.py`), and
   Inicio is four pictograms with a few words (`docs/PLAN.md`, "Look").
-- **Checked on 2026-11-30**: the 191 tests pass (78 of them offline); the app's image builds
+- **Checked on 2026-11-30**: the 191 tests then passed (78 of them offline); the app's image builds
   and runs as arm64 for Apple Silicon (built under emulation on Windows; Neo4j itself was not
   run on a Mac); each graph's Neo4j uses about 1.1 GB of memory, mostly the server's own
   reserved heap rather than the data.
-- **Not done**: deployment, undecided (`docs/PLAN.md`, item 5 of "Beyond the outline", says
-  what it needs, `FORWARDED_ALLOW_IPS` behind a reverse proxy included); and the competency
+- **Before the university's deployment, 2026-12-02**, at the author's request: the answer
+  leads view 3's page (a blue rule, larger text, the page's `h1`, the focus), its drawing faded
+  until pointed at (`docs/QUESTIONS.md`); and the Cypher console was stress-tested and bounded
+  (`docs/PLAN.md`, item 5 of "Beyond the outline"). Neo4j's Browser now connects over HTTP to
+  the app's own address and its queries go through `kgapp/console.py` (read access, the
+  databases' 10 s, nothing that sees or stops others' queries, the system database only read,
+  turns per visitor and per graph); Neo4j's ports stay on 127.0.0.1; a health check restarts a
+  database a query has held for 20 s; each Neo4j container has 2 CPUs and 2 GB. The author
+  declined a password and a second set of databases for the console. 233 tests pass (107
+  offline).
+- **Not done**: the deployment itself, by the university (it needs HTTPS in front,
+  `FORWARDED_ALLOW_IPS` for that proxy, and a key with a small limit); and the competency
   questions, asked through view 3 as part of the thesis's evaluation when the author has
   written them (`python -m kgapp.asklog --export` gives the record).
 - **Licences**: the code is MIT (`LICENSE`); the data is CC BY-SA 3.0, as its source
@@ -116,7 +126,11 @@ dimensions). Keys live in a gitignored `.env`; `.env.example` lists the names.
   has room, and what is cut shows on pointing at it. A period includes generously and orders
   from the specific to the wide (`docs/EXPLORER.md`, "Time").
 - The app never writes to a graph: whatever runs Cypher, Neo4j's own interface included,
-  runs read-only, with a timeout. The one thing the app writes is the log of the questions
+  runs read-only. The databases' own time is 10 s; a Bolt client may name another, longer or
+  none, so the app's queries name theirs (`kgapp/db.py`), the importer names its own, and
+  visitors never get Bolt: the console drops the time a request names. Keep every Neo4j port
+  bound to 127.0.0.1 (`tests/test_console.py` checks it): the console's rules hold only if it
+  is the one way in. The one thing the app writes is the log of the questions
   (`var/ask.sqlite`, a volume in compose).
 - A model never writes a query and never answers from memory: it fills the explorer's filters
   with what the graph offered, and the writer reads numbered statements and nothing else. What
@@ -142,14 +156,23 @@ dimensions). Keys live in a gitignored `.env`; `.env.example` lists the names.
   proxy serves it reduced (`kgapp/browser_proxy.py`: two of its build switches off in its entry
   script, its connection bar and four side panels hidden by a style in its page; the bar's own
   switch would stop it reconnecting by itself). The image is pinned for that reason: a new
-  version needs those checked again. The browser tests know the Browser has connected by its
-  database overview's node count, not by the hidden bar.
+  version needs those checked again, and so do the console's facts about it: its Query API
+  applies a transaction's `maxExecutionTime` in seconds when it begins (the Browser sends
+  milliseconds), and the system database statements the Browser makes (`console.SYSTEM_READS`).
+  The browser tests know the Browser has connected by its database overview's node count, not
+  by the hidden bar; they take a console's 4xx as Neo4j's answer to a query, not a failure.
+- The health check of the Neo4j containers (docker-compose.yml) kills the JVM when a query has
+  run for 20 s, and stands down while a container is writable (the importer). Anything of the
+  app's own that runs longer than 20 s on a database would restart it: the longest, the
+  explorer's names at start-up, takes under a second.
 - Tests: `pytest` runs everything; `pytest -m "not integration"` only what needs nothing
   running. The integration tests probe each graph's database that is up (writes,
-  administration commands, LOAD CSV, APOC: all refused) and, in `tests/test_ui.py`, the app
-  at :8080 (`KG_APP_URL`) in Edge: every page, the explorer from a search to a sentence in the
-  reader, the questions on the kept answers, and a write through Neo4j's Browser refused by
-  the database. Rebuild the app's image and restart only the app (`docker compose build app`,
+  administration commands, LOAD CSV, APOC: all refused; on the pilot only, a loop that nothing
+  stops, which restarts it), the console through the app (`tests/test_console.py`, about 40 s
+  of queries that run out their time) and, in `tests/test_ui.py`, the app at :8080
+  (`KG_APP_URL`; on Windows use `http://127.0.0.1:8080`, since `localhost` waits on IPv6 first)
+  in Edge: every page, the explorer from a search to a sentence in the reader, the questions on
+  the kept answers, and a write through Neo4j's Browser refused. Rebuild the app's image and restart only the app (`docker compose build app`,
   `docker compose up -d --no-deps app`) before running them on a changed frontend or server.
   `tests/test_explorer_db.py` compares the explorer's answers on the pilot's database with a
   reference in plain Python: a change to the explorer's rules changes both.

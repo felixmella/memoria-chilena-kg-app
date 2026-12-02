@@ -26,7 +26,6 @@ export type GraphInfo = {
   doc_parts: { presentacion: number; cronologia: number }
   exported_at: string
   description: string
-  bolt_port: number
 }
 
 export type GraphStatus =

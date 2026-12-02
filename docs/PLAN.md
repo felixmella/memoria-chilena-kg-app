@@ -17,7 +17,7 @@ document records what was found, what was built, the author's decisions, and wha
 |---|---|
 | Neo4j forbids framing its Browser (`X-Frame-Options: DENY`, `frame-ancestors 'none'`). | The app server serves the Browser's files at `/neo4j/<graph>/browser/`, with framing allowed for its own origin only (`kgapp/browser_proxy.py`). Only the Browser's files and its discovery document are proxied, not Neo4j's HTTP query endpoints. |
 | Community Edition has no read-only users (roles are Enterprise). | The database itself is read-only (`server.databases.default_to_read_only`). Neo4j cannot create a database read-only, so the importer loads it writable and restarts it read-only, then checks that a write is refused. |
-| A visitor could still run expensive or outward-reaching queries. | 30 s transaction timeout and memory ceilings; `LOAD CSV` reaches neither files nor the network; APOC limited to the virtual nodes and relationships the examples draw (no `apoc.load`, `apoc.cypher.run`, exports or jobs); no authentication, so no account to take over. Community supports no database administration (`ALTER`, `CREATE`, `DROP`, `STOP DATABASE`: "Unsupported administration command") and has no `dbms.setConfigValue`, so the read-only setting and the limits cannot be changed from a query. Telemetry is off, and the Browser makes no outside request (checked: none). |
+| A visitor could still run expensive or outward-reaching queries. | (2026-12-02: a client could ask for more than these 30 s, run a loop that ignores them, write the system database's users and stop others' queries; the console now goes through the app, item 5 of "Beyond the outline".) 30 s transaction timeout and memory ceilings; `LOAD CSV` reaches neither files nor the network; APOC limited to the virtual nodes and relationships the examples draw (no `apoc.load`, `apoc.cypher.run`, exports or jobs); no authentication, so no account to take over. Community supports no database administration (`ALTER`, `CREATE`, `DROP`, `STOP DATABASE`: "Unsupported administration command") and has no `dbms.setConfigValue`, so the read-only setting and the limits cannot be changed from a query. Telemetry is off, and the Browser makes no outside request (checked: none). |
 | The Browser asks for credentials. | The Cypher view presets the Browser's saved connection (same origin, so it shares the storage), and it connects by itself, named after the graph. |
 | Its default captions hide the structure. | The Cypher view presets them once per browser: Entity by `canonical_name`, Statement by `predicate`, Predicate by `label`, Source by `title`, `ARG` by `role`. "Restablecer rótulos" puts them back. |
 
@@ -65,12 +65,16 @@ entity linking needs.
 
 ```
 browser ──► app server (FastAPI, kgapp/) ──► neo4j-corpus-final          bolt 7701 (read-only)
-  │          /api/*      graphs, sources,      neo4j-corpus-final-triples  bolt 7702 (read-only)
-  │                      examples, explorer    neo4j-pilot (dev, tests)    bolt 7709 (read-only)
-  │          /neo4j/<g>/ Browser files ◄──── each container's HTTP port (771x)
-  │          /           the frontend (web/, React + TypeScript, built)
-  └──────── Bolt over WebSocket, straight to the graph's port (Neo4j's Browser only)
+             /api/*      graphs, sources,      neo4j-corpus-final-triples  bolt 7702 (read-only)
+                         examples, explorer    neo4j-pilot (dev, tests)    bolt 7709 (read-only)
+             /neo4j/<g>/ Browser files, and its queries (kgapp/console.py) ◄──► each
+                         container's HTTP port (771x): files, Query API
+             /           the frontend (web/, React + TypeScript, built)
 ```
+
+Until 2026-12-02 the Browser reached its graph's Bolt port straight from the visitor's page
+(Bolt over WebSocket); since then it reaches the databases only through the app, whose ports
+are all bound to 127.0.0.1 (item 5 of "Beyond the outline").
 
 - **Layout** (Spanish): a plain header with the sections; footer with the thesis, the
   CC BY-SA 3.0 attribution and a note that this is an independent academic project. The look
@@ -166,11 +170,50 @@ The author approved these on 2026-11-28. Items 2, 3 and 4 are built (2026-11-29)
    sentence in the other graph, from a statement's detail.
 4. **The data for download** (built): the two snapshots and the texts, under the same licence
    (the share-alike clause makes offering them natural, and a historian may want the graph itself).
-5. **For a public deployment**: Bolt must be reachable from the visitor's browser
-   (WebSocket, and `bolt+s`/`wss` under HTTPS, so Neo4j needs a certificate or a TLS proxy);
-   a public Cypher console is the part most exposed to abuse. The author wants Cypher easily
-   accessible, so it stays open as it is; whether a public deployment needs more (a password,
-   tighter limits) is an open question for when deployment is decided. The questions run on
+5. **For a public deployment**: a public Cypher console is the part most exposed to abuse. The
+   author wants Cypher easily accessible, and on 2026-12-02, before the university deploys
+   the app, asked for it to be stress-tested. Reached directly, as Neo4j's Browser then reached
+   it (Bolt over WebSocket, from the visitor's page to the graph's port), a database refused
+   every write to the graph, in every form tried, APOC's included, and `LOAD CSV` reached
+   neither files, nor the network, nor the app, nor a cloud's metadata address; no
+   administration command changed a database or a setting. But a client could:
+   - ask for a longer transaction time than the server's 30 s, or for none: the 30 s were only
+     a default;
+   - run a loop inside one expression (`RETURN size([x IN range(1, 50000000000) WHERE x < 0])`,
+     typed in the Browser itself), which ignores both its time limit and termination, and
+     holds a CPU until Neo4j is restarted by hand; the container stayed "healthy";
+   - write the system database's users (`CREATE USER`, `ALTER USER neo4j SET PASSWORD`):
+     harmless without authentication, but kept. Were authentication ever turned on, `SHOW
+     USERS` first;
+   - see and stop other people's queries, the app's own included (`TERMINATE TRANSACTIONS`,
+     `dbms.killConnections`).
+
+   Memory attacks failed within two seconds, and the server recovered by itself. The author
+   wanted no password in front of the console (it would be public in the report, and would
+   mark the console as something to abuse) and no second set of databases for it (twice the
+   memory), so, with nothing visible changed:
+   - the Browser connects over HTTP to the app's own address, and `kgapp/console.py` passes its
+     queries on to Neo4j's Query API under its rules: read access; no time of the client's own
+     (Neo4j 5.26 applies a transaction's `maxExecutionTime` when it begins, in seconds, which
+     the Browser sends as milliseconds); nothing that sees or stops other people's work; on the
+     system database, only the reads the Browser makes; two requests at a time per visitor and
+     four per graph, the others waiting their turn. Neo4j's ports stay bound to 127.0.0.1, so
+     under HTTPS the console is HTTPS like the rest of the app, with no port, certificate or
+     firewall opening of its own (checked: served over HTTPS, the page contacts only its own
+     origin). The Browser works the same over HTTP: the 29 examples give the same rows;
+   - the databases' own time is 10 s (the slowest example takes 0.7 s); the app's queries and
+     the importer's name their own;
+   - a health check stops Neo4j once a query has run for 20 s, which only such a loop can, and
+     Docker starts it again. On corpus-final, a loop sent through the console held a CPU for
+     23 s, and then the explorer was unanswered for about 8 s;
+   - each Neo4j container has a ceiling of 2 CPUs (`KG_NEO4J_CPUS`, which may not exceed the
+     machine's) and of 2 GB of memory.
+
+   What remains: whoever keeps sending such loops keeps their graph restarting, the explorer
+   and the questions with it, for as long as they keep at it. A separate set of databases for
+   the console would confine that to the console.
+
+   The questions run on
    a key with a small limit of its own (the author's decision, 2026-11-29), and the app keeps
    one visitor from spending it. The downloads (21 and 22 MB for the graphs, 3 MB for the
    texts) cost bandwidth, not computation: the server streams the snapshots from disk and
@@ -179,7 +222,8 @@ The author approved these on 2026-11-28. Items 2, 3 and 4 are built (2026-11-29)
    Zenodo, which gives them a DOI the report can cite, with the app linking there. Behind a
    proxy, the server must be told to trust the visitor's address the proxy forwards (uvicorn's
    `FORWARDED_ALLOW_IPS`; it trusts only its own machine by default), or the limits per visitor
-   count every visitor as one. The app needs about 2.5 GB of memory at rest (each graph's Neo4j
+   (the questions', the console's) count every visitor as one. The app needs about 2.5 GB of
+   memory at rest (each graph's Neo4j
    about 1.1 GB, mostly the server's own reserved memory rather than the data).
 
 ## What remains
@@ -194,7 +238,9 @@ is outside it, or optional:
    the application in its chapter 6 (drafted on 2026-11-29, its section on the questions
    written that evening) and describes the three views in its annex E (its part on the
    questions written on 2026-11-30).
-2. **Deployment**, if decided: where, and which views are public (item 5 above).
+2. **Deployment**, by the university (being arranged on 2026-12-02): the app is ready for it
+   (item 5 above); it needs HTTPS in front of the app, `FORWARDED_ALLOW_IPS` set for that
+   proxy, and a key for the questions with a small limit.
 3. **Extensions, if wanted** (the "Later" sections of `docs/EXPLORER.md` and
    `docs/QUESTIONS.md`): the same sentence in the other graph; a result as a table to copy or
    download; the Cypher behind a view; a follow-up question.
@@ -243,5 +289,8 @@ is outside it, or optional:
   question at a time; counts from the database; the application speaks when nothing is found;
   example answers kept; no daily budget (a deployment gets a key limited to a dollar), only
   limits against one visitor or a script spending it; the questions are kept.
-- **Open: deployment**: whether and where; the Cypher console stays open unless deployment
-  shows it cannot be. The questions, if public, run on a key of their own with a small limit.
+- **Deployment**: by the university, being arranged on 2026-12-02. The Cypher console stays
+  open, with no password and no second set of databases (the author's decisions that day): it
+  reaches the databases only through the app, under its rules, and a health check restarts a
+  database that a query has held for 20 s (item 5 of "Beyond the outline"). The questions run
+  on a key of their own with a small limit.

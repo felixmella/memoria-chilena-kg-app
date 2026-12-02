@@ -62,23 +62,31 @@ unrelated triples, and the answer is that the graph does not say who appointed h
 ## How it works
 
 ```
-browser ──► app server (Python, FastAPI: kgapp/) ──► one Neo4j per graph, read-only
-  │           /api/...     explorer, sources,           corpus-final           (Bolt 7701)
-  │                        questions, downloads         corpus-final-triples   (Bolt 7702)
-  │           /neo4j/<g>/  Neo4j Browser's files        pilot-v3-01, for tests (Bolt 7709)
-  │           /            the frontend (web/: React, TypeScript, its own SVG drawing)
-  │                 ├────► open-weight models on DeepInfra (the questions only)
-  │                 └────► var/ask.sqlite: the log of the questions, the only thing it writes
-  └────────── Bolt over WebSocket, to the graph's port (Neo4j's Browser only)
+browser ──► app server (Python, FastAPI: kgapp/) ──► one Neo4j per graph, read-only,
+              /api/...     explorer, sources,           reached only from its machine:
+                           questions, downloads         corpus-final           (Bolt 7701)
+              /neo4j/<g>/  Neo4j Browser's files,       corpus-final-triples   (Bolt 7702)
+                           and its queries, under       pilot-v3-01, for tests (Bolt 7709)
+                           the console's rules
+              /            the frontend (web/: React, TypeScript, its own SVG drawing)
+                    ├────► open-weight models on DeepInfra (the questions only)
+                    └────► var/ask.sqlite: the log of the questions, the only thing it writes
 ```
 
 - **Provenance is computed, never generated.** A statement's sentence is read from the stored
   text by the offsets the pipeline recorded; the importer checks every one before loading
   (all 53,331 and 75,266 match).
 - **Nothing can write to a graph.** Each database is read-only (Neo4j Community has no
-  read-only users), with a timeout and memory ceilings on every transaction; `LOAD CSV` reaches
-  neither files nor the network, and APOC keeps only what the example queries draw. A write is
-  refused even when a visitor switches Neo4j's Browser to write mode. The tests check all of it.
+  read-only users), with memory ceilings on every transaction; `LOAD CSV` reaches neither files
+  nor the network, and APOC keeps only what the example queries draw. A write is refused even
+  when a visitor switches Neo4j's Browser to write mode. The tests check all of it.
+- **The Cypher console is open, and bounded.** Neo4j's Browser reaches the databases only
+  through the app (`kgapp/console.py`), over HTTP on the app's own address, so under HTTPS it
+  needs nothing of its own. Whatever a visitor's program sends, a query reads, has 10 s, can
+  neither see nor stop anyone else's, and waits its turn (two per visitor, four per graph); a
+  query that escapes its time (a loop inside one expression can) gets its database restarted
+  by a health check after 20 s. A stress test on 2026-12-02 found what this answers
+  (`docs/PLAN.md`, "For a public deployment").
 - **The explorer's query is one fixed text**: what a visitor types reaches the database only as
   parameters.
 - **A model never writes a query and never answers from memory.** It fills the explorer's
@@ -145,6 +153,28 @@ budget, and the application keeps one visitor from spending it (`config/app.json
 Without a key, Preguntar shows the eleven example answers kept in `config/ask_examples/`, and
 everything else works offline.
 
+**On a server**, the steps above on Linux with Docker Compose v2 and Python 3.13 (the importer
+runs on the host). 4 GB of memory and 2 CPUs are enough: the app uses about 2.5 GB at rest.
+Then:
+
+- **HTTPS in front of the app.** The app serves plain HTTP on `127.0.0.1:8080` (`KG_APP_PORT`),
+  for a reverse proxy on the same machine (nginx, Caddy, Apache, or the institution's own) to
+  serve the site with its certificate. Nothing else needs to be reachable: Neo4j's ports stay
+  bound to `127.0.0.1`, and the Cypher view reaches the databases through the app. A proxy on
+  another machine needs the app's port bound to an address it reaches (`ports` of `app` in
+  `docker-compose.yml`). The questions show their steps as they come: a proxy that buffers
+  answers (nginx's `proxy_buffering`) shows them all at the end.
+- **The visitor's address.** Set `FORWARDED_ALLOW_IPS=*` in `.env` when the proxy is on the
+  same machine (the app's port is bound to `127.0.0.1`, so nothing else reaches it), or the
+  limits per visitor, of the questions and of the Cypher console, count every visitor as one.
+  A proxy elsewhere is named by the address the app's container sees it come from.
+- **The questions' key**, in `.env`, with a spending limit of its own.
+- **CPUs**: each Neo4j container may use 2 (`KG_NEO4J_CPUS` in `.env`); Docker refuses more
+  than the machine has.
+
+The containers start again with Docker (`restart: unless-stopped`), and the log of the
+questions is kept in a volume (`kgapp_app-var`).
+
 **Developing it:**
 
 ```bash
@@ -156,11 +186,13 @@ cd web && npm install && npm run dev                            # the frontend: 
 .venv/Scripts/python -m pytest                                  # also the databases and the app at :8080
 ```
 
-The 191 tests make no paid call: the questions are tested with a scripted model, and the
+The 233 tests make no paid call: the questions are tested with a scripted model, and the
 browser checks open only the kept example answers. The integration tests check each graph's
-database that is up (writes, administration commands, `LOAD CSV` and APOC refused), compare the
-explorer's answers on the pilot with a reference computed in plain Python from its snapshot
-file, and drive the running app in Edge through Playwright.
+database that is up (writes, administration commands, `LOAD CSV` and APOC refused; on the
+pilot, a query nothing stops gets its database restarted), send the Cypher console what a
+visitor's own program could (`tests/test_console.py`), compare the explorer's answers on the
+pilot with a reference computed in plain Python from its snapshot file, and drive the running
+app in Edge through Playwright.
 
 ## Repository layout
 
@@ -211,8 +243,12 @@ November 2026), and each speaks in the present tense of its day.
 ## Status
 
 The application is finished: the three views, the source reader, the explanations and the
-downloads, as the brief asked (`docs/BRIEF.md`). It runs on one machine; whether and where it is
-deployed is undecided (`docs/PLAN.md` says what a public deployment needs). The questions view
+downloads, as the brief asked (`docs/BRIEF.md`). It runs on one machine, and is being deployed
+by the university (December 2026): it needs HTTPS in front of the app, uvicorn told to trust
+that proxy's forwarded addresses (`FORWARDED_ALLOW_IPS`), and a key for the questions with a
+small spending limit; nothing else is exposed (`docs/PLAN.md`, "For a public deployment"). The
+Neo4j containers may use 2 CPUs each (`KG_NEO4J_CPUS` changes it; it may not exceed the
+machine's) and 2 GB of memory. The questions view
 was tuned on development questions; its evaluation, with the thesis's competency questions, is
 part of the thesis's evaluation. Extensions considered and left for later are listed at the end
 of `docs/EXPLORER.md` and `docs/QUESTIONS.md`.

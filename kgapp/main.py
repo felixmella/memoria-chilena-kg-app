@@ -1,4 +1,5 @@
-"""The app server: the API of the views, the proxy to Neo4j's Browser, and the built frontend.
+"""The app server: the API of the views, Neo4j's Browser and its console (kgapp/browser_proxy.py,
+kgapp/console.py), and the built frontend.
 
     uvicorn kgapp.main:app --port 8000          (KG_DEV=1 also offers the pilot graph)
 
@@ -22,7 +23,7 @@ from fastapi.staticfiles import StaticFiles
 from neo4j.exceptions import Neo4jError, ServiceUnavailable
 from pydantic import BaseModel
 
-from . import ask, asklog, browser_proxy, config, db, downloads, examples, explorer, llm, sources, texts
+from . import ask, asklog, browser_proxy, config, console, db, downloads, examples, explorer, llm, sources, texts
 
 
 @asynccontextmanager
@@ -61,7 +62,7 @@ def graph_info(graph: config.Graph) -> dict:
         "judge_model": cat.get("alignment", {}).get("judge"),
         "embeddings_model": cat.get("alignment", {}).get("embeddings"),
         "doc_parts": cat.get("doc_parts"), "exported_at": cat.get("exported_at"),
-        "description": cat.get("description"), "bolt_port": graph.bolt_port,
+        "description": cat.get("description"),
     }
 
 
@@ -281,6 +282,7 @@ def browser_slash(name: str, request: Request) -> RedirectResponse:
 
 
 app.include_router(browser_proxy.router)
+app.include_router(console.router)
 
 
 # --- the built frontend --------------------------------------------------------------------

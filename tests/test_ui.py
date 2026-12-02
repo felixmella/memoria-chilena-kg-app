@@ -53,7 +53,10 @@ def page(browser):
     page = context.new_page()
     problems: list[str] = []
     page.on("pageerror", lambda e: problems.append(f"script error: {e}"))
-    page.on("response", lambda r: r.status >= 400 and problems.append(f"{r.status} {r.url}"))
+    # The console's 4xx are Neo4j's answers to queries it refuses (a write; a procedure Community
+    # Edition lacks, which the Browser asks for on connecting), not failures of the page.
+    page.on("response", lambda r: r.status >= 400 and not (r.status < 500 and "/query/v2" in r.url)
+            and problems.append(f"{r.status} {r.url}"))
     page.on("request", lambda r: urlparse(r.url).scheme in ("http", "https", "ws", "wss")
             and urlparse(r.url).hostname not in LOCAL and problems.append(f"outside request: {r.url}"))
     yield page
@@ -401,11 +404,12 @@ def test_cypher_view_cannot_write(page):
     # The Browser connects in read access mode and refuses a write itself...
     run_in_browser(page, "CREATE (n:Intruso) RETURN n")
     browser.get_by_text("Writing in read access mode not allowed").first.wait_for(timeout=15000)
-    # ...and a visitor who switches it to write mode meets the read-only database.
+    # ...and a visitor who switches it to write mode is still read by the console
+    # (kgapp/console.py), on a database that is read-only besides (tests/test_readonly_db.py).
     run_in_browser(page, ":access-mode write")
     browser.get_by_text("Access mode set to write").first.wait_for(timeout=15000)
     run_in_browser(page, "CREATE (n:Intruso) RETURN n")
-    browser.get_by_text("The database is in read-only mode").first.wait_for(timeout=15000)
+    browser.get_by_text("Writing in read access mode not allowed").nth(1).wait_for(timeout=15000)
 
 
 def test_cypher_view_connects_each_graph(page):

@@ -57,12 +57,15 @@ function seedStyling(force = false) {
 
 // On start the Browser reconnects by itself when its active saved connection (localStorage)
 // is a user/password one and this tab's session holds a token for that user. The databases
-// have no authentication, so the token is user neo4j with an empty password.
+// have no authentication, so the token is user neo4j with an empty password. The connection
+// is this app's own address over HTTP (https:// when the page is), where kgapp/console.py
+// passes the Browser's queries on to Neo4j's Query API under its rules: visitors never reach
+// a database's own ports.
 type SavedConnections = { ids: string[]; entities: Record<string, Record<string, unknown>> }
 
 function seedConnection(graph: GraphInfo) {
-  const id = `${window.location.hostname}:${graph.bolt_port}`
-  const url = `bolt://${id}`
+  const url = `${window.location.origin}/neo4j/${encodeURIComponent(graph.name)}`
+  const id = `kgapp:${graph.name}`
   try {
     const key = 'nx.v1.nx.connections'
     let state: Record<string, string> = {}

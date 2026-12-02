@@ -4,8 +4,18 @@ graphs. Runs against each graph's container that is up (the corpus graphs, and t
 with `docker compose --profile dev up -d`); a graph whose container is down is skipped.
 
 Every probe is harmless if it were accepted: administration commands name a database that
-does not exist, and the writes are refused before they touch anything.
+does not exist, and the writes are refused before they touch anything. The last test, on the
+pilot only, runs a query that nothing stops, and checks that the health check restarts its
+database (docker-compose.yml): the pilot is down for some seconds.
+
+Connected directly, as here, a client can do more than a visitor: ask for a longer time than
+the server's, write the system database's users, see and stop other people's queries. Visitors
+reach the databases only through the app, which refuses those (tests/test_console.py).
 """
+
+import subprocess
+import threading
+import time
 
 import pytest
 from neo4j import READ_ACCESS, WRITE_ACCESS, GraphDatabase
@@ -105,3 +115,36 @@ def test_every_example_is_valid_cypher_here(served):
         pytest.skip("checked on the pilot, where it is fast; the corpus graphs ran them on 2026-11-27")
     for e in examples.load():
         run(d, e["query"], READ_ACCESS)
+
+
+def container(graph, field):
+    return subprocess.run(["docker", "inspect", "-f", "{{" + field + "}}", f"kgapp-{graph.service}"],
+                          capture_output=True, text=True, check=True).stdout.strip()
+
+
+def test_a_query_nothing_stops_restarts_its_database(served):
+    """A loop inside one expression ignores its timeout and termination (measured on
+    2026-12-02): the health check stops Neo4j once a query has run for 20 s, and Docker starts
+    it again, with its graph."""
+    graph, _ = served
+    if graph.name != "pilot-v3-01":
+        pytest.skip("on the pilot only: it takes its database down for some seconds")
+    restarts = int(container(graph, ".RestartCount"))
+
+    def loop():
+        with GraphDatabase.driver(f"bolt://127.0.0.1:{graph.bolt_port}", auth=None) as own:
+            try:
+                run(own, "RETURN size([x IN range(1, 50000000000) WHERE x < 0]) AS n", READ_ACCESS)
+            except Exception:  # noqa: BLE001 (its database is stopped under it)
+                pass
+    threading.Thread(target=loop, daemon=True).start()
+    deadline = time.monotonic() + 60
+    while int(container(graph, ".RestartCount")) == restarts:
+        assert time.monotonic() < deadline, "the database was not restarted within 60 s"
+        time.sleep(2)
+    deadline = time.monotonic() + 120
+    while container(graph, ".State.Health.Status") != "healthy":
+        assert time.monotonic() < deadline, "the database did not come back within 120 s"
+        time.sleep(2)
+    with GraphDatabase.driver(f"bolt://127.0.0.1:{graph.bolt_port}", auth=None) as fresh:
+        test_holds_its_graph((graph, fresh))
