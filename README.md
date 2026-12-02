@@ -16,7 +16,7 @@ Author: Félix Mella · Supervisor: Prof. Claudio Gutiérrez
 ## What this is
 
 The web application of the thesis: one place to explore and query the knowledge graphs that
-[memoria-chilena-kg](https://github.com/felixmella/memoria-chilena-kg) built from
+[memoria-kg](https://github.com/felixmella/memoria-kg) built from
 [Memoria Chilena](https://www.memoriachilena.gob.cl/), the Biblioteca Nacional de Chile's site
 on the country's history and culture. In those graphs a statement is not a triple: it has a
 predicate and any number of participants, each with its role, its time, and the sentence it
@@ -105,8 +105,8 @@ uses about 1.1 GB of memory.
 **Windows:**
 
 ```bash
-git clone https://github.com/felixmella/memoria-chilena-kg-app.git
-cd memoria-chilena-kg-app
+git clone https://github.com/felixmella/memoria-kg-app.git
+cd memoria-kg-app
 python -m venv .venv
 .venv/Scripts/python -m pip install -r requirements.txt
 .venv/Scripts/python -m kgapp.importer --all     # load both graphs, about a minute each
@@ -120,8 +120,8 @@ memory (Settings → Resources), and Python 3.13 from python.org or Homebrew (th
 image builds and runs as arm64.
 
 ```bash
-git clone https://github.com/felixmella/memoria-chilena-kg-app.git
-cd memoria-chilena-kg-app
+git clone https://github.com/felixmella/memoria-kg-app.git
+cd memoria-kg-app
 python3.13 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
 docker pull neo4j:5.26.30-community       # ~1 GB; the importer would otherwise pull it silently

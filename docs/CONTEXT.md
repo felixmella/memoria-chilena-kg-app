@@ -28,7 +28,7 @@ provenance down to the sentence, and the record of the decisions that integrated
 way to query and visualize it without knowing a query language. That second part is this
 project.
 
-## The pipeline ([memoria-chilena-kg](https://github.com/felixmella/memoria-chilena-kg), `DEMO/`, Python)
+## The pipeline ([memoria-kg](https://github.com/felixmella/memoria-kg), `DEMO/`, Python)
 
 1. **Corpus.** `corpus.py` collected the 991 minisites (2026-11-18): 5,617,803 characters
    (3.60 million of presentations, 2.02 million of chronologies), 17,533 chronology entries,

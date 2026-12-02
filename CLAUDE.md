@@ -1,4 +1,4 @@
-# memoria-chilena-kg-app — notes for a coding session
+# memoria-kg-app — notes for a coding session
 
 This repository is the web application of the Memoria de Título "Desarrollo de un Knowledge
 Graph sobre la Historia Chilena usando IA" (Félix Mella, FCFM, Universidad de Chile;
@@ -53,7 +53,7 @@ Read first:
   to date, and the record's dates name the day something happened.
 
 The graphs come from the pipeline, `../memoria_titulo` (on GitHub as
-`felixmella/memoria-chilena-kg`), which is finished. The evaluation of the graphs (the
+`felixmella/memoria-kg`), which is finished. The evaluation of the graphs (the
 labelling, the competency questions, the discrepancies) is done there, with its own tools.
 `docs/reference/` holds copies of the pipeline's documents and code, for reading only: the
 process as frozen on 2026-11-25 (git tag `process-final` there), and the documents as they
@@ -122,7 +122,7 @@ dimensions). Keys live in a gitignored `.env`; `.env.example` lists the names.
   with what the graph offered, and the writer reads numbered statements and nothing else. What
   a model returns is reduced to what it may hold before it is used (`kgapp/ask.py`).
 - Commit or push only when the user asks; one small reviewed change per commit. The branch is
-  `main`, pushed to `origin` (https://github.com/felixmella/memoria-chilena-kg-app).
+  `main`, pushed to `origin` (https://github.com/felixmella/memoria-kg-app).
 - Verify offline first: tests on the pilot snapshot (`data/snapshots/pilot-v3-01.json.gz`,
   213 statements) and the 60-minisite graphs before the corpus graphs (53,331 statements in
   corpus-final, 75,266 in its triples).

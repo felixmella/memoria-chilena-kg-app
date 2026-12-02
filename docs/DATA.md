@@ -2,7 +2,7 @@
 
 What the application reads, exactly as the pipeline writes it. Everything in `data/` was
 copied from the pipeline's repository
-([memoria-chilena-kg](https://github.com/felixmella/memoria-chilena-kg), `DEMO/data/`) on
+([memoria-kg](https://github.com/felixmella/memoria-kg), `DEMO/data/`) on
 2026-11-24 (`validation-final-60` on 2026-11-25; the evaluation's graphs and the two final
 graphs on 2026-11-27) and checked byte for byte. It is input: the app never edits it. The
 pipeline's own reader and writer of the snapshot format is `DEMO/snapshot.py` there, and the

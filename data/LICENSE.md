@@ -20,7 +20,7 @@ this same data, under this licence.
 
 **Attribution.** Source texts: Memoria Chilena, Biblioteca Nacional de Chile, CC BY-SA 3.0.
 The graphs are an adaptation by Félix Mella (2026), built by the pipeline in
-[memoria-chilena-kg](https://github.com/felixmella/memoria-chilena-kg). Every statement in the
+[memoria-kg](https://github.com/felixmella/memoria-kg). Every statement in the
 graphs keeps the URL of its minisite, and the application shows it with the attribution.
 
 This is an independent academic project: it is not a site of Memoria Chilena or of the
