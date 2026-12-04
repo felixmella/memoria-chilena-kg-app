@@ -101,8 +101,8 @@ with an entity, a minisite or a predicate, and up to 530 ms for a query over the
 search, 10 to 55 ms. A question takes about 3 s and costs about USD 0.0003: on the 45
 development questions, every one got the kind of answer intended (39 written by the model, 6
 said by the application, when the graph had nothing or the question was not about it), and no
-answer cited a statement it had not read. Those questions were used to tune the view, so they are not its evaluation: that is
-the thesis's competency questions.
+answer cited a statement it had not read. Those questions were used to tune the view, so they
+do not measure its quality: an evaluation with questions written apart is left for future work.
 
 ## Running it
 
@@ -190,7 +190,7 @@ cd web && npm install && npm run dev                            # the frontend: 
 .venv/Scripts/python -m pytest                                  # also the databases and the app at :8080
 ```
 
-The 233 tests make no paid call: the questions are tested with a scripted model, and the
+The 234 tests make no paid call: the questions are tested with a scripted model, and the
 browser checks open only the kept example answers. The integration tests check each graph's
 database that is up (writes, administration commands, `LOAD CSV` and APOC refused; on the
 pilot, a query nothing stops gets its database restarted), send the Cypher console what a
@@ -252,10 +252,10 @@ by the university (December 2026): it needs HTTPS in front of the app, uvicorn t
 that proxy's forwarded addresses (`FORWARDED_ALLOW_IPS`), and a key for the questions with a
 small spending limit; nothing else is exposed (`docs/PLAN.md`, "For a public deployment"). The
 Neo4j containers may use 2 CPUs each (`KG_NEO4J_CPUS` changes it; it may not exceed the
-machine's) and 2 GB of memory. The questions view
-was tuned on development questions; its evaluation, with the thesis's competency questions, is
-part of the thesis's evaluation. Extensions considered and left for later are listed at the end
-of `docs/EXPLORER.md` and `docs/QUESTIONS.md`.
+machine's) and 2 GB of memory. The questions view was tuned on development questions, and its
+evaluation is left for future work. Extensions considered and left for later are listed at the
+end of `docs/EXPLORER.md` and `docs/QUESTIONS.md`. The version the thesis report describes is
+tagged `app-final`.
 
 ## Licence
 
