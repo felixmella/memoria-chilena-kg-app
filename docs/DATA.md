@@ -23,8 +23,9 @@ data/
 ```
 
 Two kinds of the pipeline's files are not in this repository, and the application does not
-need them: the snapshots with their vectors (the two final ones are attached to the pipeline's
-release `corpus-final`; a local copy goes in `data/snapshots/full/`, ignored by git), and the
+need them: the snapshots with their vectors (attached to the pipeline's release
+`corpus-final`, the two final ones since 2026-11-27 and every other graph's since 2026-12-04; a
+local copy goes in `data/snapshots/full/`, ignored by git), and the
 extraction outputs behind the graphs, one file per minisite (`DEMO/data/output/` there; a local
 copy goes in `data/runs/`). Both are described below.
 
