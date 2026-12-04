@@ -195,7 +195,8 @@ the two corpus graphs, named as the report names them: "grafo final" (corpus-fin
 
 The application is finished. What remains is outside it: the competency questions, asked
 through view 3 as part of the thesis's evaluation, and deployment, if it is decided
-(`docs/PLAN.md`, "What remains").
+(`docs/PLAN.md`, "What remains"). The competency questions were dropped on 2026-12-04, with the
+evaluation of view 3 left for future work.
 
 ## Glossary (the report's terms)
 

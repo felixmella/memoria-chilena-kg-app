@@ -4,7 +4,9 @@
 
 They show the answers kept in the repository (config/ask_examples), so taking them asks no
 model. Needs the app at KG_APP_URL (default http://localhost:8080) and Edge for Playwright.
-For the report's figures: --out informe/imagenes --scale 2 --width 1500 --height 800.
+The report's figures, with --scale 2: 01-un-hecho-con-roles with --width 1560 --height 560
+(app-pregunta.png), and 07-dos-pasos-y-como-se-respondio and 02-el-mismo-en-tripletas with
+--width 1500 --height 800 (app-pregunta-como.png and app-pregunta-tripletas.png).
 """
 
 import argparse
@@ -23,7 +25,7 @@ APPOINTED = "¿Quién nombró a Pedro Aguirre Cerda ministro del Interior?"
 # name: (graph, the example's question or None for the start page, what to do before the picture)
 SHOTS = {
     "00-inicio": (FINAL, None, None),
-    "01-un-hecho-con-roles": (FINAL, APPOINTED, None),
+    "01-un-hecho-con-roles": (FINAL, APPOINTED, "cite"),
     "02-el-mismo-en-tripletas": (TRIPLES, APPOINTED, None),
     "03-dos-entidades": (FINAL, "¿Qué relación hubo entre Gabriela Mistral y Pedro Aguirre Cerda?", None),
     "04-dos-versiones": (FINAL, "¿En qué año nació Pedro Lemebel?", None),
@@ -79,6 +81,8 @@ def main() -> None:
             elif action == "read":
                 page.locator(".ask-summary .ex-link").click()
                 page.wait_for_url(lambda url: "ver=leidas" in url)
+            elif action == "cite":                                         # the drawing lit, as in print
+                page.locator(".ask-cite").first.hover()
             elif action == "hover":
                 page.locator(".ask-cite").nth(6).hover()
                 page.locator("svg.ex-graph .g-pill.hl").first.hover()

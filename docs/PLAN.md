@@ -237,7 +237,9 @@ is outside it, or optional:
    `python -m kgapp.asklog --export` gives the record of what was asked. The report presents
    the application in its chapter 6 (drafted on 2026-11-29, its section on the questions
    written that evening) and describes the three views in its annex E (its part on the
-   questions written on 2026-11-30).
+   questions written on 2026-11-30). **Dropped on 2026-12-04:** the thesis's evaluation became
+   a review by hand of the graphs' faithfulness to the text, and the evaluation of view 3 is
+   left for future work.
 2. **Deployment**, by the university (being arranged on 2026-12-02): the app is ready for it
    (item 5 above); it needs HTTPS in front of the app, `FORWARDED_ALLOW_IPS` set for that
    proxy, and a key for the questions with a small limit.
