@@ -4,8 +4,8 @@ This repository is the web application of the Memoria de Título "Desarrollo de 
 Graph sobre la Historia Chilena usando IA" (Félix Mella, FCFM, Universidad de Chile;
 supervisor Claudio Gutiérrez): one app to explore and query the knowledge graphs built from
 Memoria Chilena, with every statement traced to its exact sentence in a stored copy of the
-source text. The application is finished, and the version the thesis report describes is
-tagged `app-final`. This project is the application and nothing else.
+source text. The application is finished, and its final version is tagged
+`app-final`. This project is the application and nothing else.
 
 Read first:
 - `README.md`: the overview for outside readers, and how to run the app on Windows, macOS or
@@ -87,7 +87,7 @@ dimensions). Keys live in a gitignored `.env`; `.env.example` lists the names.
   for the stored texts. No cards, badges, uppercase labels or warm beige. Pages are simple and
   welcoming: the home page fits one screen, and explanations are shown only to whoever asks
   (Acerca, a "¿…?" disclosure, what each graph is behind an ⓘ beside the graph's choice, the
-  start pages' examples behind "Ver ejemplos"). Terms follow the report: "Grafo de la Historia
+  start pages' examples behind "Ver ejemplos"). The terms are fixed: "Grafo de la Historia
   Chilena", "grafo final", "grafo de tripletas", afirmación, minisitio, unidad, procedencia.
 - Every statement shown carries its source: minisite, URL, the sentence highlighted in the
   stored text, and the CC BY-SA 3.0 attribution to Memoria Chilena / Biblioteca Nacional de
@@ -164,5 +164,5 @@ dimensions). Keys live in a gitignored `.env`; `.env.example` lists the names.
   connection; restart the server instead. Screenshots for checks: Playwright with the
   installed Edge (`channel="msedge"`), no browser download needed. In Git Bash, prefix a
   `docker exec` that names a path inside a container with `MSYS_NO_PATHCONV=1`.
-- The report's figures of the application are taken from the running app by
+- Screenshots and print-size figures of the application are taken from the running app by
   `docs/explorer/shoot.py` and `docs/questions/shoot.py` (their docstrings give the commands).

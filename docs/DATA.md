@@ -108,7 +108,7 @@ as optional.
 | `predicate_canonical`, `predicate_route`, `predicate_score` | the canonical predicate's label at load, how it was matched and the similarity |
 | `n_args`, `args_json` | the arguments in order, as JSON: `{"role", "entity", "name", "type"}` for an entity (its graph key and the name as the document gave it) or `{"role", "literal"}` |
 | `literal_roles`, `literal_values` | the literal arguments, as parallel lists |
-| `compact` | the statement in the report's notation: `nombrar {sujeto: X, objeto: Y, atributo: "ministro"}, 1924` |
+| `compact` | the statement in compact notation: `nombrar {sujeto: X, objeto: Y, atributo: "ministro"}, 1924` |
 | `time_value` | the time as the model normalized it: `1924`, `1973-09-11`, `1880/1893`, `XX` (century), ... |
 | `time_kind` | `date`, `year`, `period`, `century`, `unknown` (happened at some time the text does not give), `atemporal` |
 | `time_precision` | `day`, `month`, `year`, `range`, `century` |
@@ -227,7 +227,3 @@ sentence, the ones nothing was extracted from included, needs these files.
 | a graph of eval-100 | 5,188–7,320 | ~3,200 | 1,177–1,680 | 24,000–31,000 | 1.9–2.1 MB (full: 47–58 MB) |
 | a 60-minisite graph | 3,000–4,600 | ~1,300 | 585–1,035 | 13,000–18,000 | 1.1–1.3 MB |
 | pilot-v3-01 | 213 | 106 | 96 | 919 | 2 MB (with vectors) |
-
-Aura Free holds 200,000 nodes and 400,000 relationships. corpus-final has 79,602 nodes and
-247,902 relationships, corpus-final-triples 104,972 and 312,926, and corpus-v3-01 68,811
-and 212,649, so each fits on its own.

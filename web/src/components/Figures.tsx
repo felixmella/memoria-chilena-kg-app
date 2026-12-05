@@ -1,4 +1,4 @@
-// Drawings in the style of the thesis report's figures (chapters 3 and 4): a
+// Drawings of the graph's structure: a
 // statement is a grey box with its predicate and time, entities are rounded boxes, and each
 // edge carries the participant's role. The example is one sentence of Pedro Aguirre Cerda's
 // chronology as the graphs hold it: corpus-final s_f5f78d8c7897; corpus-final-triples
@@ -99,7 +99,7 @@ function Box({ x, y, w, h, title, lines, grey = false }: { x: number; y: number;
   )
 }
 
-// The report's figure "Modelo del grafo".
+// The model of the graph: its kinds of node and their edges.
 export function ModelFigure() {
   const a = 'arrow-model'
   return (

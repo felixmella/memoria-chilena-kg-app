@@ -115,7 +115,7 @@ def fmt_time(value: str | None) -> str:
 
 
 def notation(st: dict, names: dict) -> str:
-    """A statement in the report's notation, with the graph's display names."""
+    """A statement in compact notation, with the graph's display names."""
     args = ", ".join(f"{a['role']}: " + (names[a["entity"]][0] if "entity" in a else f"«{a['literal']}»")
                      for a in st["args"])
     when = fmt_time(st["time"]["value"])
@@ -478,7 +478,7 @@ def row_line(graph: config.Graph, g: dict) -> str:
 
 def context(graph: config.Graph, question: str, kind: str, results: list[dict], rows: list[dict]) -> str:
     """What the writer reads: per query, what the database counts (where a question can need
-    it) and the rows, numbered, in the report's notation with their minisites."""
+    it) and the rows, numbered, in compact notation with their minisites."""
     out = [f"Pregunta: «{question}»", ""]
     for n, res in enumerate(results):
         res["counted"] = False

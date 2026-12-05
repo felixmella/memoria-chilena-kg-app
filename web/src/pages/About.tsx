@@ -1,6 +1,5 @@
-// Everything the welcome page leaves out, for whoever wants it, in the report's words: its
-// structure (chapter 3, "Estructura de la extracción" and "Modelo del grafo") and its
-// comparison of the two corpus graphs (chapter 7, "El corpus completo").
+// Everything the welcome page leaves out, for whoever wants it: the structure of a statement,
+// the model of the graph, and the comparison of the two corpus graphs.
 
 import { useEffect, useState } from 'react'
 import { useLocation } from 'react-router'
@@ -19,8 +18,8 @@ const SECTIONS = [
   ['creditos', 'Créditos y licencia'],
 ] as const
 
-// The report's table of the corpus graphs (tab:corpus-final), for what the graphs themselves do
-// not record: what the extraction wrote, before loading, and the editors' links.
+// The figures of the corpus graphs that the graphs themselves do not record: what the
+// extraction wrote, before loading, and the editors' links.
 const EXTRACTION = {
   final: { extracted: 55571, threePlus: '32 %', preposition: '0 %', normalized: 9868, canonicalOnce: 3587, linked: '91 %' },
   triples: { extracted: 76318, threePlus: '0', preposition: '57 %', normalized: 17165, canonicalOnce: 5003, linked: '91 %' },
@@ -241,7 +240,7 @@ export default function About() {
         <dd>
           Un tercio de las afirmaciones tiene tres o más participantes. Como tripletas, cada una se convierte en varias
           sin el vínculo entre los participantes que no son el sujeto. La conversión es posible en un solo sentido: las
-          afirmaciones se pueden proyectar a tripletas, pero las tripletas no se pueden volver a reunir en sus hechos.
+          afirmaciones se pueden proyectar a tripletas, pero las tripletas no siempre se pueden volver a reunir en sus hechos.
         </dd>
         <dt>El vocabulario de predicados crece</dt>
         <dd>

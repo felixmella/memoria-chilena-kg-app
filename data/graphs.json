@@ -98,7 +98,7 @@
       "full_file": "data/snapshots/full/corpus-v3-01-991-full.json.gz",
       "runs": "data/runs/corpus-v3-01",
       "text_root": "data/corpus/text",
-      "status": "built; frozen as the report's first full run, never modified",
+      "status": "built; the first full run, kept as built, never modified",
       "description": "The whole corpus as a document graph: the first full run, a single pass with no correction afterwards (git tag corpus-v3-01 in the pipeline repo).",
       "minisites": 991,
       "extraction": {
@@ -543,38 +543,6 @@
         "cronologia": 60
       },
       "exported_at": "2026-11-17T04:02:06+00:00"
-    }
-  ],
-  "pending": [
-    {
-      "name": "sample runs (names to be set)",
-      "status": "pending: the final process on one new sample of 60 to 100 minisites, none of the 60: DeepSeek as a document graph and as triples, and other extraction models (the pipeline's ROADMAP.md, section 8.1)",
-      "projected_usd_per_60_minisites": {
-        "document-graph": {
-          "extraction": 0.31,
-          "alignment": 0.37
-        },
-        "document-triples": {
-          "extraction": 0.26,
-          "alignment": 0.5
-        }
-      }
-    },
-    {
-      "name": "corpus-final",
-      "status": "pending: the final process on the whole corpus with the chosen extraction model (ROADMAP.md, section 8.2)",
-      "projected_usd": {
-        "extraction": 4.7,
-        "alignment": 6
-      }
-    },
-    {
-      "name": "corpus-final triples (name to be set)",
-      "status": "optional: the triple method from corpus-final's inventories, if the budget allows",
-      "projected_usd": {
-        "extraction": 3.9,
-        "alignment": 8
-      }
     }
   ]
 }

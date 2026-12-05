@@ -26,7 +26,7 @@ type Props = {
 
 const span = (years: [number, number] | null) => (years ? (years[0] === years[1] ? String(years[0]) : `${years[0]}–${years[1]}`) : '')
 
-// How a mention was aligned, in the report's words (docs/DATA.md, "Routes").
+// How a mention was aligned, in plain words (docs/DATA.md, "Routes").
 const ROUTE: Record<string, string> = {
   'judge:match': 'el juez la unió a esta entidad',
   'judge:new': 'el juez la dejó como entidad nueva',

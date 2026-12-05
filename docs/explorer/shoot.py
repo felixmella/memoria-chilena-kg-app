@@ -1,8 +1,8 @@
-"""Screenshots of the running app: the explorer's, for docs/EXPLORER.md, and the figures of the
-report's chapter 6 and its annex.
+"""Screenshots of the running app: the explorer's, for docs/EXPLORER.md, and print-size figures
+of the application.
 
     .venv/Scripts/python docs/explorer/shoot.py [name ...]                       # docs/explorer/sketches/
-    .venv/Scripts/python docs/explorer/shoot.py --set informe --out informe/imagenes --scale 2
+    .venv/Scripts/python docs/explorer/shoot.py --set figures --out <folder> --scale 2
 
 Needs the app with both corpus graphs (http://localhost:8080) and Edge for Playwright, as
 tests/test_ui.py. Every shot is a URL of the app, so each can be opened and looked at live.
@@ -23,7 +23,7 @@ NOMBRAR, ESTUDIAR = "p_aba1c00c537a", "p_1d4d6c819a82"
 MINISITE = quote("Pedro Aguirre Cerda (1879-1941)")
 NAMED_1924 = "s_f5f78d8c7897"       # «1924. Es nombrado ministro del Interior por el Presidente Arturo Alessandri Palma.»
 WIDE = (1600, 1000)                 # room for the filters, the drawing and the detail side by side
-PAGE = (1200, 700)                  # a figure of the report: text still legible at the width of a page
+PAGE = (1200, 700)                  # a printed figure: text still legible at the width of a page
 
 # name: (path and query, (width, height), what to do before the shot, what of the page to keep)
 SHOTS = {
@@ -41,8 +41,8 @@ SHOTS = {
     "12-periodo-y-mas-amplios": (f"/explorar?e={PAC}&desde=1938&hasta=1938", None, "section", None),
 }
 
-# The report's figures (informe/imagenes/app-*.png): the first five are chapter 6's.
-INFORME = {
+# Print-size figures of the application (app-*.png).
+FIGURES = {
     "app-explorador": (f"/explorar?e={PAC}&desde=1938&hasta=1941", (1200, 620), None, None),
     "app-detalle": (f"/explorar?e={PAC}&desde=1918&hasta=1930&sel={NAMED_1924}", (1200, 884), None, ".ex"),
     "app-grafo-final": (f"/explorar?e={PAC}&desde=1924&hasta=1924&amplios=no", PAGE, None, "drawing"),
@@ -133,17 +133,17 @@ def kept(page, keep):
 def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     parser.add_argument("names", nargs="*", help="the shots to take (all of the set when none is named)")
-    parser.add_argument("--set", choices=("sketches", "informe"), default="sketches")
+    parser.add_argument("--set", choices=("sketches", "figures"), default="sketches")
     parser.add_argument("--out", type=Path, help="where to write them (the sketches go to docs/explorer/sketches)")
     parser.add_argument("--base", default="http://localhost:8080")
     parser.add_argument("--scale", type=float, default=1, help="pixels per CSS pixel (2 or 3 for print)")
     args = parser.parse_args()
-    shots = SHOTS if args.set == "sketches" else INFORME
+    shots = SHOTS if args.set == "sketches" else FIGURES
     unknown = [n for n in args.names if n not in shots]
     if unknown:
         parser.error(f"no such shot: {', '.join(unknown)} (there are: {', '.join(shots)})")
-    if args.set == "informe" and not args.out:
-        parser.error("--set informe needs --out (the report's folder of images)")
+    if args.set == "figures" and not args.out:
+        parser.error("--set figures needs --out (a folder for the figures)")
     out = args.out or HERE / "sketches"
     out.mkdir(parents=True, exist_ok=True)
     base = args.base.rstrip("/")

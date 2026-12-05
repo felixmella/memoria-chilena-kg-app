@@ -7,8 +7,7 @@ de la Computación, Facultad de Ciencias Físicas y Matemáticas, Universidad de
 Author: Félix Mella · Supervisor: Prof. Claudio Gutiérrez
 
 > This README summarizes the application in English; its interface is in Spanish, for the
-> historians and the thesis committee it was made for. The thesis report, in Spanish, presents
-> it in its chapter 6 and describes it in full in its annex E. To run it on your machine, see
+> historians and the thesis committee it was made for. To run it on your machine, see
 > "Running it": it needs Docker and Python, and no model key.
 
 ![The explorer: what the corpus says of Pedro Aguirre Cerda between 1938 and 1941](docs/explorer/sketches/02-una-entidad.png)
@@ -48,8 +47,8 @@ comparison.
   editor, the database overview and the history, with 29 example queries (the five that draw
   the graph best first), each described for the graph shown.
 - **Fuentes**: the 991 stored minisites, and a reader that highlights any statement's sentence.
-- **Acerca**: what the graph is and how it was built, in the report's words and figures, and
-  the data for download: both graphs and the texts, under the texts' licence.
+- **Acerca**: what the graph is and how it was built, and the data for download: both graphs
+  and the texts, under the texts' licence.
 
 ![A question answered from the graph, with the two statements it cites](docs/questions/sketches/01-un-hecho-con-roles.png)
 
@@ -247,15 +246,15 @@ November 2026), and each speaks in the present tense of its day.
 ## Status
 
 The application is finished: the three views, the source reader, the explanations and the
-downloads, as the brief asked (`docs/BRIEF.md`). It runs on one machine, and is being deployed
-by the university (December 2026): it needs HTTPS in front of the app, uvicorn told to trust
+downloads, as the brief asked (`docs/BRIEF.md`). It runs on one machine, and a public deployment
+needs HTTPS in front of the app, uvicorn told to trust
 that proxy's forwarded addresses (`FORWARDED_ALLOW_IPS`), and a key for the questions with a
 small spending limit; nothing else is exposed (`docs/PLAN.md`, "For a public deployment"). The
 Neo4j containers may use 2 CPUs each (`KG_NEO4J_CPUS` changes it; it may not exceed the
 machine's) and 2 GB of memory. The questions view was tuned on development questions, and its
 evaluation is left for future work. Extensions considered and left for later are listed at the
-end of `docs/EXPLORER.md` and `docs/QUESTIONS.md`. The version the thesis report describes is
-tagged `app-final`.
+end of `docs/EXPLORER.md` and `docs/QUESTIONS.md`. The final version is tagged
+`app-final`.
 
 ## Licence
 

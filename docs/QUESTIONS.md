@@ -30,7 +30,7 @@ without a model and without a key.
 | `12-quien-fue.png` | «¿Quién fue Salvador Allende?»: a life in a paragraph, each fact a row of the drawing |
 
 `.venv/Scripts/python docs/questions/shoot.py` takes them again from the running app (kept
-answers only: no model call); `--out informe/imagenes --scale 2` takes them for the report. To
+answers only: no model call), and with `--scale 2` at print size. To
 ask from the command line (a paid call, about USD 0.0004):
 
 ```
@@ -44,8 +44,8 @@ that makes real use of the graph's structure and shows how the graph went into t
 one model call with a prompt. Designed for the final graph, with its statements of any number
 of participants, each with a role; the triple graph must then need little or nothing.
 
-The two usual ways of putting a model in front of a graph, both in the report's state of the
-art, each fail this graph in their own way:
+The two usual ways of putting a model in front of a graph each fail this graph in their own
+way:
 
 | Usual way | Why not here |
 |---|---|
@@ -55,7 +55,7 @@ art, each fail this graph in their own way:
 What this design does instead: **the model operates the explorer**. It turns the question into
 the explorer's own filters, choosing only among what the graph offers (its entities, their
 roles, their predicates); the server runs them; a model writes the answer from the statements
-they select, in the report's notation, citing each by number; and the application checks what
+they select, in compact notation, citing each by number; and the application checks what
 it wrote. Everything shown is something view 2 can open: a query is a URL of the explorer, a
 citation is a row of its drawing, a row leads to its sentence in the stored text.
 
@@ -106,7 +106,7 @@ profile names them; a period; one or two words of the sentence, for what is usua
                 "palabras": "", "tipo_participante": null}], "ver_antes": false}
 ```
 
-Read in the report's notation, that is the question as a statement with a hole:
+Read in compact notation, that is the question as a statement with a hole:
 `nombrar {sujeto: ¿?, objeto: Pedro Aguirre Cerda, atributo: Ministro del Interior}`. With
 `ver_antes` the model asks to see a result before going on: «¿qué otras obras escribió el autor
 de *Martín Rivas*?» first asks who wrote it, sees `escribir {sujeto: Alberto Blest Gana, objeto:
@@ -135,8 +135,8 @@ decade in turn, so that a life is read from its beginning to its end and not onl
 texts say most. A query that found nothing until it became "everything about these entities"
 reads only the 40 nearest rows, to say what there is.
 
-**5. Redactar** (model). The writer receives the question and the numbered rows, in the
-report's notation with the time and the minisite, and nothing else: no sentence of the source,
+**5. Redactar** (model). The writer receives the question and the numbered rows, in
+compact notation with the time and the minisite, and nothing else: no sentence of the source,
 no description, no memory of its own. Counts go with them only where a question can need them
 (a list, a quantity, a period, a result that did not fit), labelled as the query's:
 
@@ -204,7 +204,7 @@ the filters, and wrote what they found.
 - **While it works**, the steps appear as they finish (the entities after a second, the
   queries after two, the answer after three or four), so the wait is the explanation.
 - **Each answer is kept, with a permanent link** (`/preguntar/<id>`): it opens the answer as it
-  was given, without a model call; it can be cited in the report. The same question on the same
+  was given, without a model call; it can be cited. The same question on the same
   graph (its words, whatever their case, accents and punctuation) gives the kept answer, with
   "Preguntar de nuevo" for whoever wants another.
 - **The start** (`/preguntar`): a box, the graph, and example questions whose answers are kept
@@ -234,8 +234,8 @@ accents, «la Mistral», a misspelt name), a life or a timeline (4), two entitie
 discrepancy (1), aggregates (2), a period or a class without any entity (2), two steps (2),
 ambiguous names (2), causes and consequences (2), what the graph does not have or a false
 premise (3), and what is no question for the graph (3). They were used to tune the prompts and
-the retrieval over four passes, so what they give is not a measure of the view: **the report's
-competency questions, which the author writes before looking at the graph, remain its fair test.**
+the retrieval over four passes, so what they give is not a measure of the view: **competency
+questions written before looking at the graph remain its fair test.**
 
 **The final pass** (`runs/final/`, 2026-11-29, corpus-final):
 
@@ -364,7 +364,7 @@ Measured on corpus-final (2026-11-29), these shaped the design:
 
 | Fact | Consequence |
 |---|---|
-| A statement in the report's notation is 90 characters on average (90% under 134); its sentence, 184 | a hundred statements are some 3,000 tokens, USD 0.0005 to read: the notation is the context |
+| A statement in compact notation is 90 characters on average (90% under 134); its sentence, 184 | a hundred statements are some 3,000 tokens, USD 0.0005 to read: the notation is the context |
 | About 18,700 of the 19,531 entities take part in 20 statements or fewer; 34 in more than 150; 5 in more than 400 (Chile 2,053, Santiago 1,409, Pablo Neruda 610) | for nearly every entity, everything fits and the query only says what matters most; narrowing is for the few that people ask about most |
 | One relation is spread over predicates and roles: the laureates of the Premio Nacional de Literatura are `sujeto` of «recibir» (88), `a` of «otorgar» (25), `objeto` of «galardonar» (20), `objeto` of «reconocer» (8) | a pattern too exact loses most of an answer: the model chooses several predicates from the entity's profile, roles are fixed only when the question fixes them, and the server widens |
 | The canonical predicates gather what a question's verb means: «recibir» holds recibir (691), obtener (344), ganar (33); «morir» holds morir (667), fallecer (273), suicidarse (24) | "¿dónde murió Balmaceda?" finds «suicidarse» without anyone asking for it: the pipeline's canonicalization is the retrieval's recall |
@@ -386,11 +386,11 @@ Measured on corpus-final (2026-11-29), these shaped the design:
   hundred statements (the measure above).
 - **An agent that calls tools until it is done.** The same steps, with the model deciding how
   many. A fixed sequence costs a known amount (three calls, at most five), can be tested step
-  by step with a fake client, and explains itself in one line of the report. The one freedom
+  by step with a fake client, and explains itself in one line. The one freedom
   kept is `ver_antes`, bounded to three rounds.
 - **The source's sentences in the writer's context.** They would answer more (a sentence says
   more than its statement) and the citations would still hold. But the answer would then come
-  from the texts with the graph as their index, which is what the report says of GraphRAG, and
+  from the texts with the graph as their index, which is what GraphRAG does, and
   an extraction error would hide behind good prose. The writer reads statements; the reader
   sees each sentence beside its statement, and can tell.
 - **Vectors.** Not needed so far: names are found by the full-text index, verbs by the
@@ -518,11 +518,8 @@ through the built pipeline, about USD 0.02.
   HTTP with the keys of `.env`, and Langfuse accepted it (its older ingestion endpoint answers
   410; how the fields show there was not looked at). The app's log is its own file.
   `.env.example` names Langfuse's address `LANGFUSE_BASE_URL`.
-- **The evaluation**: the competency questions asked through this view on each graph, which
-  the log's export records; it is part of the thesis's evaluation. The view's section of the
-  report's chapter 6 was written that evening at the author's request, briefly, and annex E's
-  part on it on 2026-11-30 (the steps, the page, the choice of models, what was measured, the
-  limits).
+- **The evaluation**: competency questions asked through this view on each graph, which the
+  log's export records, are left for future work.
 - The runs of the design session's intermediate passes (`prototype/runs/pass*`) are not in the
   repository: its final pass and the triples' are.
 
@@ -563,8 +560,8 @@ Choices made while building, the author's to change:
 ## Later, if wanted
 
 A follow-up question that keeps the entities of the answer before it; vectors over the
-statements, if the competency questions show a miss; a mirror of the log to Langfuse; the pattern of a query written in the
-report's notation with its hole (`nombrar {sujeto: ¿?, objeto: …}`) beside the explorer's
+statements, if the competency questions show a miss; a mirror of the log to Langfuse; the pattern of a query written in
+compact notation with its hole (`nombrar {sujeto: ¿?, objeto: …}`) beside the explorer's
 words; the participant that answers highlighted in each row; a question asked from the
 explorer about the view in sight ("resumir esta vista"); the answer on the two graphs side by
 side on one screen; the log as a table for the evaluation.

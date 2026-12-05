@@ -23,7 +23,7 @@ export function foldSame(statements: Statement[]): Statement[][] {
   return [...groups.values()]
 }
 
-/** A statement in the report's notation: nombrar {sujeto: X, objeto: Y, atributo: «ministro»}, 1924 */
+/** A statement in compact notation: nombrar {sujeto: X, objeto: Y, atributo: «ministro»}, 1924 */
 export function compact(st: Statement, nameOf: (key: string) => string, time: string): string {
   const args = st.args.map((a) => `${a.role}: ${'entity' in a ? nameOf(a.entity) : '«' + a.literal + '»'}`).join(', ')
   return `${st.predicate} {${args}}${time ? ', ' + time : ''}`

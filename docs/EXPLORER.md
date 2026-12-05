@@ -25,8 +25,8 @@ The app, running (README.md): **Explorar**, or any of these.
 | `12-periodo-y-mas-amplios.png` | a period: its own statements, then the wider spans | `/explorar?e=e_e76a6a4ae998&desde=1938&hasta=1938` |
 
 `.venv/Scripts/python docs/explorer/shoot.py` takes them again from the running app. The same
-script takes the figures of the report's chapter 6 and annex E, at sizes that stay legible on
-a printed page (`--set informe --out informe/imagenes --scale 2`): among them the same
+script takes print-size figures of the application, at sizes that stay legible on
+a printed page (`--set figures --out <folder> --scale 2`): among them the same
 statements as Neo4j's Browser draws them, and the two entries of 1924 in each graph.
 
 `docs/explorer/prototype/` is the page the design was worked out on: one HTML file that holds
@@ -184,12 +184,12 @@ statements that meet them, whole. Every filter is one of these:
 - **The query is the URL**: `/explorar?e=<key>~<rol>&e=…&modo=cualquiera&desde=1938&hasta=1941
   &amplios=no&sinfecha=no&p=<predicate key>&tipo=PERSON&fuente=<stem>&parte=cronologia
   &participantes=3&texto=…&sel=<statement or entity>` (and `grafo=`, as elsewhere). Any view
-  can be linked, cited in the report and reached again with the back button.
+  can be linked, cited and reached again with the back button.
 - **`/afirmacion/<id>?grafo=<graph>`** is the permanent link of a statement (in its detail,
   under "Más detalles"): it opens the statement selected in the graph of its minisite. A
   statement is of one graph, so its link names it, the default graph included.
 
-These cover the six kinds of competency question of the report's chapter 7: an entity's
+These cover six kinds of competency question: an entity's
 timeline (an entity), statements by role (a predicate, a role, a type), the relation between
 two entities (two entities), from a statement to its source (point, click), disagreements
 between sources (the versions in a statement's detail) and aggregates (the counts).
@@ -208,12 +208,12 @@ between sources (the versions in a statement's detail) and aggregates (the count
 - **"Mostrar las siguientes"**: a result longer than 120 statements is drawn in parts, in
   order, so a long life is read like a chronology, further down.
 - **Keyboard**: statements and entities take focus in reading order; Enter selects, Escape
-  closes the detail. Each has an accessible name (the statement in the report's notation).
+  closes the detail. Each has an accessible name (the statement in compact notation).
 - **"¿Cómo se lee?"**: the legend of the marks, shown to whoever asks.
 
 ### The detail of a statement (`03`)
 
-1. The statement in the report's notation.
+1. The statement in compact notation.
 2. **The sentence**, computed from the stored text by the statement's offsets, with the text
    around it; the minisite and its part, the original's URL, the licence; "Ver en el texto"
    (the reader, with the sentence highlighted) and "Ver el grafo de este minisitio". A folded
@@ -290,7 +290,7 @@ Measured on corpus-final (2026-11-29), these shaped the design:
   The Cypher view keeps it for whoever wants it.
 - **Time across the page.** Text is horizontal, so a horizontal axis fits ten statements in the
   width where a vertical one fits any number, each on its line; and Memoria Chilena's own
-  chronologies read downwards. A figure in the report is also a portrait page.
+  chronologies read downwards.
 - **One node per entity, wherever it appears.** A row then ends in a line that leaves the
   screen, and reading it means following the line. Sharing only between neighbours keeps the
   local hubs and the reading; the first version shared within 96 px and crossed edges.
@@ -336,8 +336,7 @@ same unit there).
 
 The architecture is the app's: the server answers from the read-only databases, the frontend
 draws. No new dependency: the drawing is SVG made by the app's own code, because the layout is
-its own (a graph library would only receive positions), SVG sets type as the report's figures
-do, and it scales and prints.
+its own (a graph library would only receive positions), and SVG scales and prints.
 
 ### Server (`kgapp/explorer.py`, routes in `kgapp/main.py`)
 

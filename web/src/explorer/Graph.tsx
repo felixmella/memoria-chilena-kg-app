@@ -1,4 +1,4 @@
-// The explorer's drawing: a layout (layout.ts) as SVG, in the style of the report's figures
+// The explorer's drawing: a layout (layout.ts) as SVG, in the style of the figures
 // (a statement is a grey box, entities are rounded boxes, each edge carries a role).
 //
 // Pointing at a statement darkens its edges and shows the sentences it comes from; pointing at

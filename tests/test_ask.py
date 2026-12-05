@@ -55,7 +55,7 @@ def test_a_time_reads_as_the_explorer_writes_it(value, words):
     assert ask.fmt_time(value) == words
 
 
-def test_a_statement_is_written_in_the_reports_notation(named):
+def test_a_statement_is_written_in_compact_notation(named):
     st = statement("s_1", "nombrar", [ent("sujeto", "e_b"), ent("objeto", "e_a"), {"role": "atributo", "literal": "ministro"}], 1924)
     assert ask.notation(st, NAMES["entities"]) == "nombrar {sujeto: Arturo Alessandri Palma, objeto: Pedro Aguirre Cerda, atributo: «ministro»}, 1924"
 

@@ -4,7 +4,7 @@
 
 They show the answers kept in the repository (config/ask_examples), so taking them asks no
 model. Needs the app at KG_APP_URL (default http://localhost:8080) and Edge for Playwright.
-The report's figures, with --scale 2: 01-un-hecho-con-roles with --width 1560 --height 560
+Print-size figures, with --scale 2: 01-un-hecho-con-roles with --width 1560 --height 560
 (app-pregunta.png), and 07-dos-pasos-y-como-se-respondio and 02-el-mismo-en-tripletas with
 --width 1500 --height 800 (app-pregunta-como.png and app-pregunta-tripletas.png).
 """
